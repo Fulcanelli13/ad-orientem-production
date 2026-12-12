@@ -36,7 +36,7 @@ export function renderCommunityReview(v){
   body+=panel(t("Example private prayer"),`<p>${st?esc(t(st.phase)+" · "+(st.stepId??t("Awaiting start"))+" · "+t("sequence")+" "+st.sequence):t("Not joined")}</p><div class="controls">${b("join","",t("Join simulation"))}${b("leave","",t("Leave"))}</div>${v.actor==="host"?`<div class="controls">${["START","ADVANCE","PAUSE","RESUME","COMPLETE","END"].map(a=>b("command",a,t(a))).join("")}</div>`:""}`);
   body+=`<p role="status" class="feedback">${esc(v.message?(lang==="fr"?reviewStatus(lang,v.message):v.message.replaceAll("_"," ")):"")}</p>`;
  }
- if(v.tab==="prayer"&&v.churchReviewAvailable===true)body+=panel(t("Church navigation qualification"),`<a class="owner-entrance" href="/church-review/">${esc(t("Enter Church navigation review"))}</a>`);
+ if(v.tab==="prayer"&&v.churchReviewAvailable===true)body+=panel(t("Church navigation qualification"),`<a class="church-review-entrance" href="/church-review/">${esc(t("Enter Church navigation review"))}</a>`);
  const entrance=productionEntrance(v.tab,v.ownerShellVerified);
  if(entrance.ok)body+=panel(t("Existing application entrance"),`<p>${esc(t("Local copy of the current production shell. Canonical module not transferred."))}</p><a class="owner-entrance" href="${esc(entrance.href)}">${esc(t("Open existing entrance"))}</a>`);
  return `<div class="controls" aria-label="Language / Langue">${b("language","en","English",lang==="en")}${b("language","fr","Français",lang==="fr")}</div><nav aria-label="${esc(t("Review sections"))}">${v.tabs.map(t=>b("tab",t,labels[t],v.tab===t)).join("")}</nav><main id="review-main">${body}</main>`;
