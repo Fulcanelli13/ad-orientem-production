@@ -5,13 +5,13 @@ export function createReviewGateway({authenticate,readClock,eventAdapters,prayer
  if(typeof authenticate!=="function"||typeof readClock!=="function"||!eventAdapters||!prayerAdapters||!session)throw TypeError("GATEWAY_ADAPTERS_REQUIRED");
  let active=null,busy=false;
  const actor=()=>active?.actor??null,clock=()=>active?.now??null;
- if(domainStore!==null&&typeof domainStore.transact!=="function")throw TypeError("DOMAIN_STORE_REQUIRED");
+ if(domainStore!==null&&typeof domainStore.transactDomain!=="function")throw TypeError("DOMAIN_STORE_REQUIRED");
  let events,prayer;
- function restore(checkpoint=null){
-  events=createEventParticipation({...eventAdapters,readActor:actor,reviewState:checkpoint?.rsvp??null});
-  prayer=createPrayerSession({...prayerAdapters,session,readActor:actor,readClock:clock,reviewState:checkpoint?.prayer??null});
+ function restore(domain,checkpoint=null){
+  if(domain==="rsvp")events=createEventParticipation({...eventAdapters,readActor:actor,reviewState:checkpoint});
+  else prayer=createPrayerSession({...prayerAdapters,session,readActor:actor,readClock:clock,reviewState:checkpoint});
  }
- if(domainStore===null)restore();
+ if(domainStore===null){restore("rsvp");restore("prayer");}
  const denied=code=>Object.freeze({ok:false,code,reviewOnly:true,publishable:false});
  const id=x=>typeof x==="string"&&/^fixture:[A-Za-z0-9_.:-]{1,240}$/.test(x);
  const instant=x=>typeof x==="string"&&/^\d{4}-\d{2}-\d{2}T\d{2}:\d{2}:\d{2}\.\d{3}Z$/.test(x)&&Number.isFinite(Date.parse(x))&&new Date(x).toISOString()===x;
@@ -52,10 +52,11 @@ export function createReviewGateway({authenticate,readClock,eventAdapters,prayer
     return result;
    }
    if(domainStore===null)return invoke();
-   return domainStore.transact(checkpoint=>{
-    restore(checkpoint);
+   const domain=operation.startsWith("events.")?"rsvp":"prayer";
+   return domainStore.transactDomain(domain,checkpoint=>{
+    restore(domain,checkpoint);
     const response=invoke();
-    return {response,checkpoint:{rsvp:events.exportReviewState(),prayer:prayer.exportReviewState()}};
+    return {response,checkpoint:domain==="rsvp"?events.exportReviewState():prayer.exportReviewState()};
    });
   }catch{return denied("REVIEW_SERVICE_UNAVAILABLE");}
   finally{active=null;busy=false;}
