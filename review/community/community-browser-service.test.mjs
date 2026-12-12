@@ -126,6 +126,25 @@ try{
  check('actual navigation owner served byte for byte',owner.ok&&(await owner.text())===readFileSync(new URL('../../site/app.js',import.meta.url),'utf8'));
  const blocked=await fetch(server.url+'owner-shell/PRODUCTION_CONTRACT.md');
  check('owner preview does not expose arbitrary files',blocked.status===404);
+ await cdp('Page.navigate',{url:server.url+'prayer-donor/'});
+ await until(()=>evaluate("document.querySelectorAll('[data-ao-devo-card]').length===5"),'original donor deck rendered');
+ check('original Angelus deck installs five named cards',await evaluate("Array.from(document.querySelectorAll('[data-ao-devo-card]')).map(x=>x.dataset.aoDevoCard).join(',')==='announcement,fiat,incarnation,intercession,collect'"));
+ check('original source text rendered',await evaluate("document.querySelector('[data-ao-devo-card=announcement]').innerText.includes('Angel of the Lord')"));
+ await evaluate("document.querySelector('#next').click()");
+ check('actual donor navigation changes visible card',await evaluate("!document.querySelector('[data-ao-devo-card=fiat]').hidden&&document.querySelector('[data-ao-devo-card=announcement]').hidden"));
+ await evaluate("document.querySelector('[data-ao-devo-card=fiat] button[data-p435930-card-flip]').click()");
+ check('Latin face switches without reordering cards',await evaluate("!document.querySelector('[data-ao-devo-card=fiat] [data-face-la]').hidden&&document.querySelector('[data-ao-devo-card=fiat] [data-face-v]').hidden"));
+ await evaluate("document.querySelector('#lang').value='fr';document.querySelector('#lang').dispatchEvent(new Event('change'))");
+ check('French source retained in actual deck',await evaluate("document.documentElement.lang==='fr'&&document.querySelector('[data-ao-devo-card=announcement]').innerText.includes('L’Ange du Seigneur')"));
+ await evaluate("document.querySelector('#appendix').click()");
+ check('closing prayer stays within collect',await evaluate("document.querySelectorAll('[data-ao-devo-card]').length===5&&document.querySelectorAll('[data-ao-devo-card=collect] [data-ao-conclusion-part]').length===3"));
+ check('three Gloria repetitions in source donor',await evaluate("document.querySelectorAll('[data-ao-devo-card=collect] [data-face-v] [data-ao-gloria-repeat]').length===3"));
+ await evaluate("document.querySelector('#form').value='regina';document.querySelector('#form').dispatchEvent(new Event('change'))");
+ check('Regina actual deck has four cards and no appendix',await evaluate("document.querySelectorAll('[data-ao-devo-card]').length===4&&document.querySelectorAll('[data-ao-conclusion-part]').length===0"));
+ for(const width of [320,390,1280]){
+  await cdp('Emulation.setDeviceMetricsOverride',{width,height:width===1280?900:844,deviceScaleFactor:1,mobile:width!==1280});
+  check('donor '+width+'px fits horizontal viewport',await evaluate('document.documentElement.scrollWidth<=window.innerWidth+1&&window.innerWidth==='+width));
+ }
  check('no uncaught browser runtime errors',exceptions.length===0);
  console.log(checks+' browser and persistent service checks passed');
 }finally{
