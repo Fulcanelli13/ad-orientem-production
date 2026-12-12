@@ -27,6 +27,7 @@ async function act(action,value){
   feedback.textContent=t('Connection unavailable; outcome not confirmed. Reload to retrieve committed state.');
   // Do not replay mutations or silently switch to the in-memory simulation.
   for(const b of app.querySelectorAll('button[data-action],input[data-action]'))b.disabled=true;
+  for(const a of app.querySelectorAll('a.owner-entrance')){a.removeAttribute('href');a.setAttribute('aria-disabled','true');}
  }finally{busy=false;app.setAttribute('aria-busy','false');}
 }
 app.addEventListener('click',e=>{const b=e.target.closest('button[data-action]');if(b&&!b.disabled)act(b.dataset.action,b.dataset.value);});
