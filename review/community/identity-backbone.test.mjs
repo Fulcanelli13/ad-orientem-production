@@ -1,0 +1,32 @@
+import { resolveIdentity } from './identity-backbone.mjs';
+function checkContract(resolve) {
+ const make=()=>({venues:[{venue_id:"fixture:venue",source_ids:["fixture:source"]}],ministries:[{ministry_id:"fixture:ministry",venue_id:"fixture:venue",community_id:"fixture:institute",affiliation_confidence:"DIRECT",active:true,source_ids:["fixture:source"]}],communities:[{community_id:"fixture:institute"}],places:[{place_id:"fixture:place"}],directoryPlaceLinks:[{link_id:"fixture:link",venue_id:"fixture:venue",place_id:"fixture:place",relationship:"LOCATED_AT",confidence:"CONFIRMED",source_ids:["fixture:source"]}],sources:[{source_id:"fixture:source"}]});
+ const sel={venueId:"fixture:venue",ministryId:"fixture:ministry"};
+ const cases=[];
+ const assert=(name,fn)=>{if(!fn())throw Error(name);cases.push(name);};
+ const altered=(fn,code,selection=sel)=>{const r=make();fn(r);return resolve(selection,r).code===code;};
+ assert("identity separated and source community not local membership",()=>{const x=resolve(sel,make());return x.ok&&x.placeId==="fixture:place"&&x.venueId!==x.placeId&&x.localCommunityId===null&&x.celebrationId===null&&x.publishable===false&&x.reviewOnly===true;});
+ assert("explicit ministry required",()=>resolve({venueId:sel.venueId},make()).code==="EXPLICIT_VENUE_AND_MINISTRY_REQUIRED");
+ assert("unknown venue denied",()=>resolve({...sel,venueId:"missing"},make()).code==="VENUE_MISSING_OR_AMBIGUOUS");
+ assert("duplicate venue denied",()=>altered(r=>r.venues.push({...r.venues[0]}),"VENUE_MISSING_OR_AMBIGUOUS"));
+ assert("ministry wrong venue denied",()=>altered(r=>r.ministries[0].venue_id="other","MINISTRY_NOT_ACTIVE_AT_VENUE"));
+ assert("inactive ministry denied",()=>altered(r=>r.ministries[0].active=false,"MINISTRY_NOT_ACTIVE_AT_VENUE"));
+ assert("missing evidence denied",()=>altered(r=>r.sources=[],"DIRECTORY_EVIDENCE_MISSING"));
+ assert("duplicate source denied",()=>altered(r=>r.sources.push({...r.sources[0]}),"DIRECTORY_EVIDENCE_MISSING"));
+ assert("OTHER not a community identity",()=>altered(r=>r.ministries[0].community_id="OTHER","COMMUNITY_IDENTITY_UNRESOLVED"));
+ assert("review affiliation held",()=>altered(r=>r.ministries[0].affiliation_confidence="REVIEW","COMMUNITY_IDENTITY_UNRESOLVED"));
+ assert("missing community denied",()=>altered(r=>r.communities=[],"COMMUNITY_MISSING_OR_AMBIGUOUS"));
+ assert("proximity not identity",()=>altered(r=>r.directoryPlaceLinks[0].relationship="COLOCATED_WITH","PLACE_LINK_MISSING_OR_AMBIGUOUS"));
+ assert("probable link held",()=>altered(r=>r.directoryPlaceLinks[0].confidence="PROBABLE","PLACE_LINK_MISSING_OR_AMBIGUOUS"));
+ assert("conflicting confirmed links denied",()=>altered(r=>r.directoryPlaceLinks.push({...r.directoryPlaceLinks[0],link_id:"fixture:second"}),"PLACE_LINK_MISSING_OR_AMBIGUOUS"));
+ assert("collapsed identity denied",()=>altered(r=>r.directoryPlaceLinks[0].identity_equivalent=true,"PLACE_LINK_INVALID"));
+ assert("link missing evidence denied",()=>altered(r=>r.directoryPlaceLinks[0].source_ids=[],"PLACE_LINK_INVALID"));
+ assert("missing place denied",()=>altered(r=>r.places=[],"PLACE_MISSING_OR_AMBIGUOUS"));
+ assert("mismatched selected place denied",()=>resolve({...sel,placeId:"other"},make()).code==="PLACE_SELECTION_MISMATCH");
+ assert("mismatched selected community denied",()=>resolve({...sel,communityId:"other"},make()).code==="COMMUNITY_SELECTION_MISMATCH");
+ assert("immutable result and no personal information",()=>{const x=resolve({...sel,personId:"secret",role:"admin",prayer:"private"},make());return Object.isFrozen(x)&&Object.isFrozen(x.sourceIds)&&!Object.hasOwn(x,"personId")&&!Object.hasOwn(x,"role")&&!Object.hasOwn(x,"prayer");});
+ return cases;
+}
+const passed=checkContract(resolveIdentity);
+for(const name of passed) console.log('PASS',name);
+console.log(`${passed.length} identity checks passed`);
