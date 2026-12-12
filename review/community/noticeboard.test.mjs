@@ -1,0 +1,55 @@
+import {createNoticeboard} from './noticeboard.mjs';
+function runNoticeChecks(create){
+ const tests=[];const test=(name,fn)=>{if(!fn())throw Error(name);tests.push(name)};
+ const now="2026-12-12T12:00:00.000Z",a="fixture:local-a",b="fixture:local-b";
+ function fixture(){
+  const row={noticeId:"fixture:notice",revision:"r1",communityId:a,category:"MASS_CHANGE",targetType:"CELEBRATION",targetId:"fixture:celebration",targetRevision:"r1",state:"PUBLISHED",publicationMode:"CENTRAL_CURATED",editorId:"fixture:editor",editorRole:"SCHEDULE_EDITOR",approvalId:"fixture:approval",sourceIds:["fixture:source"],publishedAt:"2026-12-11T10:00:00.000Z",visibleFrom:"2026-12-11T10:00:00.000Z",visibleUntil:"2026-12-13T10:00:00.000Z"};
+  const rows=new Map([[a,[row]],[b,[]]]);let allowed=true,target=true;
+  let personal={reviewOnly:true,publishable:false,homeCommunityId:a,followedCommunityIds:[],activeStatus:"HOME_READY"};
+  const calls=[];
+  const board=create({readPersonalContext:()=>personal,verifyCommunity:id=>rows.has(id),listCurrentNotices:id=>rows.get(id),verifyPublication:r=>allowed&&r.editorId==="fixture:editor"&&r.communityId===a,verifyTarget:(s)=>{calls.push(s);return target&&s.communityId===a&&s.targetRevision==="r1";}});
+  return {row,rows,board,calls,deny:()=>allowed=false,denyTarget:()=>target=false,personal:x=>personal=x,read:()=>board.read({asOf:now})};
+ }
+ const hidden=change=>{const f=fixture();change(f);return f.read().notices.length===0;};
+ test("curated notice projected",()=>{const p=fixture().read();return p.status==="REVIEW_READY"&&p.notices[0].action==="VIEW_SCHEDULE"&&!p.publishable;});
+ test("explicit public community discovery independent of follow",()=>{const f=fixture();f.personal({reviewOnly:true,publishable:false,homeCommunityId:null,followedCommunityIds:[]});return f.board.read({asOf:now,mode:"COMMUNITY",communityId:a}).notices.length===1;});
+ test("followed community included",()=>{const f=fixture();f.personal({reviewOnly:true,publishable:false,homeCommunityId:null,followedCommunityIds:[a]});return f.read().notices.length===1;});
+ test("temporary visit included",()=>{const f=fixture();f.personal({reviewOnly:true,publishable:false,homeCommunityId:b,followedCommunityIds:[],activeStatus:"VISIT_READY",activeContext:{localCommunityId:a}});return f.read().notices.length===1;});
+ test("held visit excluded",()=>hidden(f=>f.personal({reviewOnly:true,publishable:false,homeCommunityId:b,followedCommunityIds:[],activeStatus:"VISIT_HELD",activeContext:{localCommunityId:a}})));
+ test("unfollowed community not in personalized view",()=>hidden(f=>f.personal({reviewOnly:true,publishable:false,homeCommunityId:null,followedCommunityIds:[]})));
+ test("cross community record suppressed",()=>hidden(f=>f.row.communityId=b));
+ test("draft suppressed",()=>hidden(f=>f.row.state="DRAFT"));
+ test("withdrawn suppressed",()=>hidden(f=>f.row.state="WITHDRAWN"));
+ test("superseded suppressed",()=>hidden(f=>f.row.state="SUPERSEDED"));
+ test("expired at exact boundary",()=>hidden(f=>f.row.visibleUntil=now));
+ test("future publication suppressed",()=>hidden(f=>f.row.publishedAt="2026-12-12T12:01:00.000Z"));
+ test("future visibility suppressed",()=>hidden(f=>f.row.visibleFrom="2026-12-12T12:01:00.000Z"));
+ test("invalid date rejected",()=>hidden(f=>f.row.visibleUntil="2026-02-30T10:00:00.000Z"));
+ test("unverified publisher suppressed",()=>hidden(f=>f.deny()));
+ test("forged editor suppressed",()=>hidden(f=>f.row.editorId="fixture:imposter"));
+ test("wrong role suppressed",()=>hidden(f=>f.row.editorRole="SCHOLA_EDITOR"));
+ test("institutional direct publication not enabled",()=>hidden(f=>f.row.publicationMode="ORGANIZER_DIRECT"));
+ test("missing evidence suppressed",()=>hidden(f=>f.row.sourceIds=[]));
+ test("duplicate source IDs suppressed",()=>hidden(f=>f.row.sourceIds.push(f.row.sourceIds[0])));
+ test("unknown target suppressed",()=>hidden(f=>f.denyTarget()));
+ test("stale target revision suppressed",()=>hidden(f=>f.row.targetRevision="r2"));
+ test("category target mismatch suppressed",()=>hidden(f=>f.row.targetType="EVENT"));
+ test("arbitrary text rejected",()=>hidden(f=>f.row.body="free post"));
+ test("uncontrolled URL rejected",()=>hidden(f=>f.row.url="https://example.com"));
+ test("comments rejected",()=>hidden(f=>f.row.comments=[]));
+ test("donation category excluded",()=>hidden(f=>f.row.category="DONATION"));
+ test("future volunteer category excluded",()=>hidden(f=>f.row.category="VOLUNTEER"));
+ test("duplicate notice including withdrawal suppresses prior record",()=>hidden(f=>f.rows.get(a).push({...f.row,revision:"r2",state:"WITHDRAWN"})));
+ test("duplicate cross community notice IDs suppressed",()=>hidden(f=>{f.rows.get(b).push({...f.row,communityId:b});f.personal({reviewOnly:true,publishable:false,homeCommunityId:a,followedCommunityIds:[b]});}));
+ test("output immutable without editor identity",()=>{const p=fixture().read(),n=p.notices[0];return Object.isFrozen(p)&&Object.isFrozen(p.notices)&&Object.isFrozen(n)&&Object.isFrozen(n.sourceIds)&&!Object.hasOwn(n,"editorId")&&!Object.hasOwn(n,"approvalId")});
+ test("invalid community view held",()=>fixture().board.read({mode:"COMMUNITY",communityId:"missing",asOf:now}).code==="COMMUNITY_UNRESOLVED");
+ test("invalid request clock held",()=>fixture().board.read({asOf:"today"}).code==="INVALID_REQUEST");
+ test("all eleven allowed categories have typed target/action",()=>{const map=[["MASS_CHANGE","CELEBRATION","SCHEDULE_EDITOR","VIEW_SCHEDULE"],["CONFESSION_CHANGE","SCHEDULE","SCHEDULE_EDITOR","VIEW_SCHEDULE"],["RETREAT","EVENT","ORGANIZER","VIEW_EVENT"],["SCHOLA","CHANT_PROGRAMME","SCHOLA_EDITOR","PREPARE_CHANT"],["PILGRIMAGE","EVENT","ORGANIZER","VIEW_EVENT"],["PROCESSION","EVENT","ORGANIZER","VIEW_EVENT"],["CATECHESIS","EVENT","ORGANIZER","VIEW_EVENT"],["CONFERENCE","EVENT","ORGANIZER","VIEW_EVENT"],["DEVOTION","PRAYER_PROGRAMME","PRAYER_EDITOR","VIEW_PRAYER_PROGRAMME"],["HOLY_HOUR","PRAYER_PROGRAMME","PRAYER_EDITOR","VIEW_PRAYER_PROGRAMME"],["LOCAL_CUSTOM","REVIEWED_PRACTICE","CUSTOMS_EDITOR","VIEW_REVIEWED_PRACTICE"]];return map.every(([category,targetType,editorRole,action])=>{const f=fixture();Object.assign(f.row,{category,targetType,editorRole});return f.read().notices[0]?.action===action});});
+ test("owner failure held",()=>{const f=fixture();f.rows.set(a,null);return f.read().code==="NOTICE_REGISTRY_UNAVAILABLE"});
+ test("revocation rechecked on each read",()=>{const f=fixture();if(f.read().notices.length!==1)return false;f.deny();return f.read().notices.length===0});
+ test("target scope excludes personal data",()=>{const f=fixture();f.read();return f.calls.length===1&&Object.keys(f.calls[0]).sort().join(",")==="category,communityId,targetId,targetRevision,targetType"});
+ return tests;
+}
+const passed=runNoticeChecks(createNoticeboard);
+for(const name of passed)console.log('PASS',name);
+console.log(`${passed.length} noticeboard checks passed`);
