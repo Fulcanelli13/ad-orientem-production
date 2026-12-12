@@ -1,0 +1,267 @@
+{
+  "schema": "AO_RETAINED_LITURGY_REFERENCES_V1",
+  "commit": "14cd9d3ac11a6f27856f4740ae7c81e1b073bf1a",
+  "manifest": [
+    {
+      "path": "src/calendar/icrsp-france-ordo-evidence.js",
+      "blob": "4ebaac1357181319586d5c2889c66387c712513b"
+    },
+    {
+      "path": "src/calendar/ordo-mass-facts.js",
+      "blob": "c310e086317221c772f390c9e3950c16b0c31030"
+    },
+    {
+      "path": "src/mass/reader-live-direct-curated.js",
+      "blob": "ec558eece3ca01a29ea6dfd914fff386b497f463"
+    },
+    {
+      "path": "src/mass/reader-schola.js",
+      "blob": "7aa18e995e7a6108647788f4f8a9b4bfb3c9af4a"
+    },
+    {
+      "path": "src/pray/devotional-card-deck.js",
+      "blob": "c7ef92dd832d86fb0a3ef25271be9090599e9ff8"
+    },
+    {
+      "path": "data/pray/prayer-multitext-reader-crosswalk.v1.json",
+      "blob": "1222b910cd97027e60e60bcd465fd2a276606d41"
+    }
+  ],
+  "ordo": [
+    {
+      "date": "2026-11-06",
+      "scope": "ICRSP_FRANCE_PARTICULAR_ORDO",
+      "status": "SOURCE_ATTESTED",
+      "confidence": "DIRECT_INSTITUTE_ORDO",
+      "office": {
+        "class": 4,
+        "colour": "GREEN"
+      },
+      "mass": {
+        "kind": "VOTIVE",
+        "introit": "Cogitationes",
+        "class": 3,
+        "colour": "WHITE",
+        "gloria": true,
+        "credo": false,
+        "prayerForPope": true,
+        "selectionPermission": "INSTITUTE_PUBLIC_ORIGINAL_ORDO_ONLY",
+        "principalId": null,
+        "properPath": null,
+        "readingsPresent": true
+      },
+      "sourceOrdo": "https://icrspfrance.fr/ordo.php?d=2026-11-06#j2026-11-06",
+      "sourceTexts": "https://icrspfrance.fr/textes-de-la-messe.php?d=2026-11-06"
+    },
+    {
+      "date": "2026-11-07",
+      "scope": "ICRSP_FRANCE_PARTICULAR_ORDO",
+      "status": "SOURCE_ATTESTED",
+      "confidence": "DIRECT_INSTITUTE_ORDO",
+      "office": {
+        "class": 4,
+        "colour": "WHITE"
+      },
+      "mass": {
+        "kind": "VOTIVE",
+        "introit": "Adeamus",
+        "class": 3,
+        "colour": "WHITE",
+        "gloria": true,
+        "credo": false,
+        "prayerForPope": true,
+        "selectionPermission": "INSTITUTE_PUBLIC_ORIGINAL_ORDO_ONLY",
+        "principalId": null,
+        "properPath": null,
+        "readingsPresent": false
+      },
+      "sourceOrdo": "https://icrspfrance.fr/ordo.php?d=2026-11-07#j2026-11-07",
+      "sourceTexts": "https://icrspfrance.fr/textes-de-la-messe.php?d=2026-11-07"
+    },
+    {
+      "date": "2026-11-08",
+      "scope": "ICRSP_FRANCE_PARTICULAR_ORDO",
+      "status": "SOURCE_ATTESTED",
+      "confidence": "DIRECT_INSTITUTE_ORDO",
+      "office": {
+        "class": 2,
+        "colour": "GREEN"
+      },
+      "mass": {
+        "kind": "SUNDAY",
+        "introit": "Dicit Dominus",
+        "class": 2,
+        "colour": "GREEN",
+        "gloria": true,
+        "credo": true,
+        "prayerForPope": true,
+        "selectionPermission": "INSTITUTE_PUBLIC_ORIGINAL_ORDO_ONLY",
+        "principalId": "tempora:Epi5-0:2:g",
+        "properPath": "Tempora/Epi5-0",
+        "readingsPresent": true
+      },
+      "sourceOrdo": "https://icrspfrance.fr/ordo.php?d=2026-11-08#j2026-11-08",
+      "sourceTexts": "https://icrspfrance.fr/textes-de-la-messe.php?d=2026-11-08"
+    }
+  ],
+  "scholaTracks": [
+    {
+      "id": "INTROIT",
+      "kind": "PROPER",
+      "slot": "INTROIT",
+      "canonicalBlockIds": [
+        "AO.SM.B014"
+      ],
+      "optional": false
+    },
+    {
+      "id": "KYRIE",
+      "kind": "ORDINARY",
+      "macroId": "AO.SM.M02",
+      "optional": false
+    },
+    {
+      "id": "GLORIA",
+      "kind": "ORDINARY",
+      "macroId": "AO.SM.M03",
+      "optional": false
+    },
+    {
+      "id": "GRADUAL",
+      "kind": "PROPER",
+      "slot": "GRADUAL",
+      "canonicalBlockIds": [
+        "AO.SM.B021"
+      ],
+      "optional": false
+    },
+    {
+      "id": "ALLELUIA_TRACT_SEQUENCE",
+      "kind": "PROPER",
+      "slot": "ALLELUIA_TRACT_SEQUENCE",
+      "canonicalBlockIds": [
+        "AO.SM.B022"
+      ],
+      "optional": true
+    },
+    {
+      "id": "CREDO",
+      "kind": "ORDINARY",
+      "macroId": "AO.SM.M09",
+      "optional": false
+    },
+    {
+      "id": "OFFERTORY",
+      "kind": "PROPER",
+      "slot": "OFFERTORY",
+      "canonicalBlockIds": [
+        "AO.SM.B030"
+      ],
+      "optional": false
+    },
+    {
+      "id": "SANCTUS_BENEDICTUS",
+      "kind": "ORDINARY",
+      "macroId": "AO.SM.M13",
+      "optional": false
+    },
+    {
+      "id": "AGNUS_DEI",
+      "kind": "ORDINARY",
+      "macroId": "AO.SM.M21",
+      "optional": false
+    },
+    {
+      "id": "COMMUNION",
+      "kind": "PROPER",
+      "slot": "COMMUNION",
+      "canonicalBlockIds": [
+        "AO.SM.B085"
+      ],
+      "optional": false
+    }
+  ],
+  "prayer": {
+    "route": "pray.angelus_regina",
+    "owner": "src/pray/presentation-runtime.js",
+    "renderer": "renderAngelus",
+    "forms": [
+      {
+        "form": "angelus",
+        "cards": [
+          {
+            "id": "announcement",
+            "unitIndices": [
+              0,
+              1
+            ],
+            "ritual": null
+          },
+          {
+            "id": "fiat",
+            "unitIndices": [
+              2,
+              3
+            ],
+            "ritual": null
+          },
+          {
+            "id": "incarnation",
+            "unitIndices": [
+              4,
+              5
+            ],
+            "ritual": "profound-bow"
+          },
+          {
+            "id": "intercession",
+            "unitIndices": [
+              6
+            ],
+            "ritual": null
+          },
+          {
+            "id": "collect",
+            "unitIndices": [
+              7
+            ],
+            "ritual": null
+          }
+        ]
+      },
+      {
+        "form": "regina",
+        "cards": [
+          {
+            "id": "rejoice",
+            "unitIndices": [
+              0
+            ],
+            "ritual": null
+          },
+          {
+            "id": "resurrection",
+            "unitIndices": [
+              1
+            ],
+            "ritual": null
+          },
+          {
+            "id": "intercession",
+            "unitIndices": [
+              2
+            ],
+            "ritual": null
+          },
+          {
+            "id": "collect",
+            "unitIndices": [
+              3
+            ],
+            "ritual": null
+          }
+        ]
+      }
+    ]
+  }
+}
