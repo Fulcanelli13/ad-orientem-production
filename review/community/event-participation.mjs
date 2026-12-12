@@ -1,12 +1,23 @@
 // AO-CONTEXT-006: private review-only events and simulated RSVP ledger.
 // Trusted synchronous adapters only. Not a production registration service or authentication.
-export function createEventParticipation({lookupEvent,listEventIds,verifyEvent,readActor,authorizeRegistration}={}){
+export function createEventParticipation({lookupEvent,listEventIds,verifyEvent,readActor,authorizeRegistration,reviewState=null}={}){
  if([lookupEvent,listEventIds,verifyEvent,readActor,authorizeRegistration].some(x=>typeof x!=="function"))throw TypeError("EVENT_OWNER_ADAPTERS_REQUIRED");
  const id=x=>typeof x==="string"&&/^[A-Za-z0-9][A-Za-z0-9_.:-]{0,255}$/.test(x);
  const instant=x=>typeof x==="string"&&/^\d{4}-\d{2}-\d{2}T\d{2}:\d{2}:\d{2}\.\d{3}Z$/.test(x)&&Number.isFinite(Date.parse(x))&&new Date(x).toISOString()===x;
  const kinds=new Set(["RETREAT","PILGRIMAGE","PROCESSION","CATECHESIS","CONFERENCE","DEVOTION","HOLY_HOUR","SCHOLA_REHEARSAL"]);
  const result=(ok,code,extra={})=>Object.freeze({ok,code,reviewOnly:true,publishable:false,...extra});
  const saved=new Map(),registrations=new Map();
+ // Trusted fixture storage only; private state is never returned by a public operation.
+ if(reviewState!==null){
+  if(!Array.isArray(reviewState)||reviewState.length>10000)throw TypeError("INVALID_RSVP_CHECKPOINT");
+  for(const row of reviewState){
+   if(!row||!id(row.eventId)||!id(row.communityId)||!Array.isArray(row.actors)||!row.actors.length||row.actors.length>10000||registrations.has(row.eventId))throw TypeError("INVALID_RSVP_CHECKPOINT");
+   const actors=new Map();
+   for(const pair of row.actors){if(!Array.isArray(pair)||pair.length!==2||!pair.every(id)||actors.has(pair[0]))throw TypeError("INVALID_RSVP_CHECKPOINT");actors.set(...pair);}
+   registrations.set(row.eventId,{communityId:row.communityId,actors});
+  }
+ }
+ function exportReviewState(){return [...registrations].map(([eventId,g])=>({eventId,communityId:g.communityId,actors:[...g.actors]}));}
  function resolve(eventId,asOf){
   if(!id(eventId)||!instant(asOf))return null;
   try{
@@ -106,5 +117,5 @@ export function createEventParticipation({lookupEvent,listEventIds,verifyEvent,r
   const e=resolve(eventId,asOf);
   return result(true,"PRIVATE_REGISTRATION_VIEW",{registrationStatus:!e||e.communityId!==group.communityId?"HELD":e.revision!==rev?"RECONFIRM_REQUIRED":"REVIEW_REGISTERED"});
  }
- return Object.freeze({discover,save,unsave,savedEvents,rsvp,withdraw,myRegistration});
+ return Object.freeze({discover,save,unsave,savedEvents,rsvp,withdraw,myRegistration,exportReviewState});
 }
