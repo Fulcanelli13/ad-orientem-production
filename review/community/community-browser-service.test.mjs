@@ -28,7 +28,7 @@ try{
  function cdp(method,params={}){return new Promise((resolve,reject)=>{const id=++seq;pending.set(id,{resolve,reject});ws.send(JSON.stringify({id,method,params}));});}
  await cdp('Runtime.enable');await cdp('Page.enable');
  async function evaluate(expression){const r=await cdp('Runtime.evaluate',{expression,returnByValue:true,awaitPromise:true});if(r.exceptionDetails)throw Error(r.exceptionDetails.text);return r.result.value;}
- const ready=()=>until(()=>evaluate("document.querySelector('#transport-status')?.textContent==='Local review service connected.' && document.querySelector('#app')?.getAttribute('aria-busy')==='false'"),'remote interface connected');
+ const ready=()=>until(()=>evaluate("['Local review service connected.','Service local de consultation connecté.'].includes(document.querySelector('#transport-status')?.textContent) && document.querySelector('#app')?.getAttribute('aria-busy')==='false'"),'remote interface connected');
  async function click(action,value){
   const ok=await evaluate("(()=>{const x=[...document.querySelectorAll('button[data-action]')].find(b=>b.dataset.action==="+JSON.stringify(action)+"&&b.dataset.value==="+JSON.stringify(value)+");if(!x||x.disabled)return false;x.click();return true;})()");
   assert.ok(ok,'missing enabled control '+action+':'+value);await ready();
@@ -48,12 +48,30 @@ try{
    check(width+'px '+tab+' fits horizontal viewport',await evaluate('document.documentElement.scrollWidth<=window.innerWidth+1 && window.innerWidth==='+width));
   }
  }
+ await click('language','fr');
+ check('French browser document and masthead',await evaluate("document.documentElement.lang==='fr'&&document.querySelector('.masthead h1').textContent==='Vie communautaire'"));
+ for(const width of [320,390,1280]){
+  await cdp('Emulation.setDeviceMetricsOverride',{width,height:width===1280?900:844,deviceScaleFactor:1,mobile:width!==1280});
+  for(const tab of ['atlas','calendar','mass','schola','prayer','participation']){
+   await click('tab',tab);
+   check('FR '+width+'px '+tab+' fits viewport',await evaluate('document.documentElement.scrollWidth<=window.innerWidth+1 && window.innerWidth==='+width));
+  }
+ }
+ check('French participation warning and consent', (await body()).includes('Aucun compte, inscription, invitation')&&(await body()).includes('Je consens'));
+ await click('rsvp','');
+ check('French authentication feedback',(await body()).includes('Authentification requise'));
+ await click('tab','calendar');await click('plan','CL27-Tarare-2026-12-13-1030');
+ check('French unknown form and reader hold',(await body()).includes('Inconnue')&&(await body()).includes('Ouvrir LIVE — validation requise'));
+ await click('tab','prayer');await click('prayerForm','regina');
+ check('French prayer references',(await body()).includes('Résurrection')&&(await body()).includes('Oraison'));
+ await click('language','en');
+ check('English restored without changing selected prayer',await evaluate("document.documentElement.lang==='en'&&document.querySelector('#review-main button[data-value=regina]').getAttribute('aria-pressed')==='true'"));
  await click('tab','calendar');await click('plan','CL27-Tarare-2026-12-13-1030');
  check('actual browser displays unknown form and disabled LIVE',await evaluate("document.body.innerText.includes('UNKNOWN')&&[...document.querySelectorAll('button')].some(b=>b.disabled&&b.textContent.includes('Open LIVE'))"));
  await click('tab','schola');await click('scholaForm','LOW');
  check('Low Mass has no Schola controls',await evaluate("document.querySelectorAll('button[data-action=track]').length===0&&document.body.innerText.includes('Structural absence')"));
  await click('tab','prayer');await click('prayerForm','regina');
- check('four actual Regina references rendered',await evaluate("document.querySelectorAll('ol li').length===4"));
+ check('four actual Regina references rendered',await evaluate("document.querySelectorAll('#review-main ol li').length===4"));
  await click('tab','participation');await click('actor','host');await click('rsvp','');
  check('browser RSVP requires consent',(await body()).includes('EXPLICIT CONSENT REQUIRED'));
  await consent();await click('rsvp','');
@@ -77,6 +95,9 @@ try{
  await evaluate("document.querySelector('button[data-action=withdraw]').click()");
  await until(()=>evaluate("document.querySelector('#transport-status')?.textContent.includes('outcome not confirmed')"),'disconnection hold');
  check('offline transport locks actions without fake success',await evaluate("[...document.querySelectorAll('button[data-action],input[data-action]')].every(b=>b.disabled)&&document.body.innerText.includes('REVIEW_REGISTERED')"));
+ await evaluate("document.querySelector('#local-reference-panel button[data-local-form=regina]').click()");
+ check('offline local prayer references remain navigable',await evaluate("document.querySelectorAll('#local-reference-panel ol li').length===4&&document.querySelector('#local-reference-panel').innerText.includes('Existing prayer reader not connected')"));
+ check('offline panel cannot enable remote mutation controls',await evaluate("[...document.querySelectorAll('#app button[data-action],#app input[data-action]')].every(b=>b.disabled)"));
  server=await startCommunityBrowserReview({directory:dir,port:oldPort});
  await cdp('Page.reload');await ready();await click('tab','participation');await click('actor','host');
  check('full service reopen retains RSVP and prayer',(await body()).includes('REVIEW_REGISTERED')&&(await body()).includes('fixture:s2 · sequence 2'));
