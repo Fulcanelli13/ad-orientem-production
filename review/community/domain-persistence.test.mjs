@@ -56,12 +56,13 @@ try{
  check('amended event requires reconfirmation after persistence',call(ga,loser,'events.myRegistration',{eventId:eid}).registrationStatus==='RECONFIRM_REQUIRED');
  steps=['fixture:s1','fixture:changed','fixture:s3'];
  check('same-revision prayer corpus drift held after reload',call(ga,'b','prayer.snapshot',{sessionId:sid}).code==='REVIEW_SERVICE_UNAVAILABLE');
+ check('prayer corpus drift cannot block RSVP reads',call(ga,loser,'events.myRegistration',{eventId:eid}).registrationStatus==='RECONFIRM_REQUIRED');
  steps=['fixture:s1','fixture:s2','fixture:s3'];
  const raw=new DatabaseSync(filename,{readOnly:true});
- const before=raw.prepare('SELECT version,payload FROM review_domain_checkpoint').get();raw.close();
- assert.throws(()=>a.transact(()=>{throw Error('injected transaction failure');}));
+ const before=raw.prepare('SELECT version,payload FROM review_domain_v2 WHERE domain=\'prayer\'').get();raw.close();
+ assert.throws(()=>a.transactDomain('prayer',()=>{throw Error('injected transaction failure');}));
  const raw2=new DatabaseSync(filename,{readOnly:true});
- const after=raw2.prepare('SELECT version,payload FROM review_domain_checkpoint').get();raw2.close();
+ const after=raw2.prepare('SELECT version,payload FROM review_domain_v2 WHERE domain=\'prayer\'').get();raw2.close();
  check('exception rolls back without changing committed checkpoint',before.version===after.version&&before.payload===after.payload);
  check('no invitation code or bearer token persisted',!after.payload.includes('fixture:invite')&&!after.payload.includes('a'.repeat(43))&&!after.payload.includes('b'.repeat(43)));
  now=expiry;
@@ -71,7 +72,28 @@ try{
  now='2026-12-12T13:00:00.000Z';
  check('session expiry persists and denies access',call(ga,'a','prayer.snapshot',{sessionId:sid}).code==='SESSION_EXPIRED');
  const inspect=new DatabaseSync(filename,{readOnly:true});
- const persisted=JSON.parse(inspect.prepare('SELECT payload FROM review_domain_checkpoint').get().payload);inspect.close();
- check('expiry purges member grants',persisted.prayer.phase==='EXPIRED'&&persisted.prayer.members.length===0);
+ const persisted=JSON.parse(inspect.prepare('SELECT payload FROM review_domain_v2 WHERE domain=\'prayer\'').get().payload);inspect.close();
+ check('expiry purges member grants',persisted.phase==='EXPIRED'&&persisted.members.length===0);
+ // Malformed RSVP row must not break valid prayer domain or be silently rewritten.
+ const writer=new DatabaseSync(filename);writer.prepare("UPDATE review_domain_v2 SET payload=? WHERE domain='rsvp'").run('{broken');writer.close();
+ check('malformed RSVP fails closed',call(ga,loser,'events.myRegistration',{eventId:eid}).code==='REVIEW_SERVICE_UNAVAILABLE');
+ check('malformed RSVP does not affect prayer expiry state',call(ga,'a','prayer.snapshot',{sessionId:sid}).code==='SESSION_EXPIRED');
+ // Isolated migration fixture from the exact prior singleton schema.
+ const migrationFile=join(tmp,'legacy.sqlite');
+ const legacy=new DatabaseSync(migrationFile);
+ legacy.exec('CREATE TABLE review_domain_checkpoint(singleton INTEGER PRIMARY KEY, version INTEGER NOT NULL, payload TEXT NOT NULL)');
+ legacy.prepare('INSERT INTO review_domain_checkpoint VALUES(1,7,?)').run(JSON.stringify({rsvp:[{eventId:eid,communityId:event.communityId,actors:[[host,'r1']]}],prayer:persisted}));
+ legacy.close();
+ const migrated=openReviewDomainStore(migrationFile);migrated.close();
+ const verify=new DatabaseSync(migrationFile,{readOnly:true});
+ const migratedRows=verify.prepare('SELECT domain,version,payload FROM review_domain_v2 ORDER BY domain').all();
+ check('migration preserves both domain payloads and version',migratedRows.length===2&&migratedRows.every(x=>x.version===7)&&JSON.parse(migratedRows[1].payload)[0].actors[0][0]===host&&JSON.parse(migratedRows[0].payload).phase==='EXPIRED');
+ check('legacy table removed only after split commit',!verify.prepare("SELECT name FROM sqlite_master WHERE name='review_domain_checkpoint'").get());verify.close();
+ const badfile=join(tmp,'bad-legacy.sqlite'),bad=new DatabaseSync(badfile);
+ bad.exec('CREATE TABLE review_domain_checkpoint(singleton INTEGER PRIMARY KEY, version INTEGER NOT NULL, payload TEXT NOT NULL)');
+ bad.prepare('INSERT INTO review_domain_checkpoint VALUES(1,2,?)').run(JSON.stringify({rsvp:[],prayer:{invalid:true}}));bad.close();
+ assert.throws(()=>openReviewDomainStore(badfile));
+ const retained=new DatabaseSync(badfile,{readOnly:true});
+ check('failed migration retains old checkpoint atomically',retained.prepare('SELECT version FROM review_domain_checkpoint').get().version===2&&!retained.prepare("SELECT name FROM sqlite_master WHERE name='review_domain_v2'").get());retained.close();
  console.log(checks+' domain persistence checks passed');
 }finally{if(serverA)await serverA.close();if(serverB)await serverB.close();if(a)a.close();if(b)b.close();rmSync(tmp,{recursive:true,force:true});}
