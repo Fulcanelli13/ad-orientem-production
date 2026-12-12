@@ -1,0 +1,37 @@
+import {readFileSync} from 'node:fs';
+import {createLiturgicalReferences} from './liturgical-references.mjs';
+function runLiturgicalChecks(create,data){
+ const a=create(data),checks=[];const test=(n,f)=>{if(!f())throw Error(n);checks.push(n)};
+ const scope="ICRSP_FRANCE_PARTICULAR_ORDO";
+ test("three exact Ordo dates retained",()=>data.ordo.length===3);
+ test("first Friday Office differs from Mass",()=>{const r=a.particularOrdo("2026-11-06",scope);return r.office.colour==="GREEN"&&r.mass.colour==="WHITE"&&r.mass.introit==="Cogitationes"});
+ test("first Saturday incomplete readings remain held",()=>{const r=a.particularOrdo("2026-11-07",scope);return !r.mass.readingsPresent&&r.rubricStatus==="HELD"});
+ test("Sunday Proper path preserved",()=>a.particularOrdo("2026-11-08",scope).mass.properPath==="Tempora/Epi5-0");
+ test("no date extrapolation",()=>a.particularOrdo("2026-12-06",scope)===null);
+ test("no institute Ordo applied to unrelated scope",()=>a.particularOrdo("2026-11-06","FSSP")===null);
+ test("Ordo source never grants local selection",()=>{const r=a.particularOrdo("2026-11-06",scope);return r.actualMass===null&&r.occurrenceId===null&&r.localCommunityId===null&&!r.readerLaunchAllowed});
+ const general={status:"SOURCE_PROPER",scope:"GENERAL_ROMAN_1962",date:"2026-11-06",principalId:"fixture:principal",sourcePath:"fixture:proper"};
+ test("actual general owner output shape accepted with trusted witness",()=>a.generalOrdo(general,()=>true).principalId===general.principalId);
+ test("unavailable general Proper held",()=>a.generalOrdo({...general,status:"PROPER_UNAVAILABLE"},()=>true)===null);
+ test("unverified general Proper held",()=>a.generalOrdo(general,()=>false)===null);
+ test("general source not local Mass",()=>a.generalOrdo(general,()=>true).actualMass===null);
+ test("Good Friday not treated as Mass",()=>a.generalOrdo({...general,status:"SPECIAL_LITURGY"},()=>true)===null);
+ test("ten original Schola track references",()=>data.scholaTracks.length===10);
+ test("Low Mass structural absence",()=>a.scholaReference("INTROIT","LOW")===null);
+ test("unknown form held",()=>a.scholaReference("INTROIT","SUNG")===null);
+ test("exact Proper source slot block",()=>a.scholaReference("INTROIT","SOLEMN").canonicalBlockIds[0]==="AO.SM.B014");
+ test("Sanctus Benedictus one Schola track with independent clock",()=>{const r=a.scholaReference("SANCTUS_BENEDICTUS","MISSA_CANTATA_INCENSE");return r.macroId==="AO.SM.M13"&&r.clock==="INDEPENDENT_SCHOLA"&&r.performanceStatus==="NOT_OBSERVED"});
+ test("track does not establish local programme",()=>a.scholaReference("COMMUNION","SOLEMN").programmeId===null);
+ test("unknown track rejected",()=>a.scholaReference("FAKE","SOLEMN")===null);
+ test("five actual Angelus card IDs",()=>a.prayerReference("pray.angelus_regina","angelus").cardIds.join(",")==="announcement,fiat,incarnation,intercession,collect");
+ test("four actual Regina card IDs",()=>a.prayerReference("pray.angelus_regina","regina").cardIds.join(",")==="rejoice,resurrection,intercession,collect");
+ test("incarnation owner ritual reference retained",()=>a.prayerReference("pray.angelus_regina","angelus").cardUnits[2].ritual==="profound-bow");
+ test("intercession independent from Collect",()=>a.prayerReference("pray.angelus_regina","angelus").cardUnits[3].unitIndices[0]===6&&a.prayerReference("pray.angelus_regina","angelus").cardUnits[4].unitIndices[0]===7);
+ test("no fabricated prayer session step package",()=>{const r=a.prayerReference("pray.angelus_regina","angelus");return r.sessionDefinition===null&&!r.completeLanguageCertification&&r.localCommunityId===null&&!r.publishable});
+ test("unrelated Rosary route not mapped to Angelus",()=>a.prayerReference("pray.rosary","angelus")===null);
+ test("unknown Marian form not substituted",()=>a.prayerReference("pray.angelus_regina","other")===null);
+ return checks;
+}
+const checks=runLiturgicalChecks(createLiturgicalReferences,JSON.parse(readFileSync(new URL('./retained-liturgy.json',import.meta.url),'utf8')));
+for(const c of checks)console.log('PASS',c);
+console.log(checks.length+' liturgical reference checks passed');
