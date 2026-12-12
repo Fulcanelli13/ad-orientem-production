@@ -1,6 +1,6 @@
 // AO-CONTEXT-007: single-process review-only prayer coordination; no real transport or account authority.
 // Trusted synchronous owner adapters only; never accept identity, clock or permission from client payloads.
-export function createPrayerSession({session,readClock,readActor,readPrayerDefinition,verifySession,resolveAdmission,verifyAccess}={}){
+export function createPrayerSession({session,readClock,readActor,readPrayerDefinition,verifySession,resolveAdmission,verifyAccess,reviewState=null}={}){
  if([readClock,readActor,readPrayerDefinition,verifySession,resolveAdmission,verifyAccess].some(x=>typeof x!=="function"))throw TypeError("PRAYER_OWNER_ADAPTERS_REQUIRED");
  const id=x=>typeof x==="string"&&/^[A-Za-z0-9][A-Za-z0-9_.:-]{0,255}$/.test(x);
  const instant=x=>typeof x==="string"&&/^\d{4}-\d{2}-\d{2}T\d{2}:\d{2}:\d{2}\.\d{3}Z$/.test(x)&&Number.isFinite(Date.parse(x))&&new Date(x).toISOString()===x;
@@ -36,6 +36,25 @@ export function createPrayerSession({session,readClock,readActor,readPrayerDefin
  if(!initial)throw TypeError("PRAYER_DEFINITION_UNAVAILABLE");
  let phase="SCHEDULED",sequence=0,index=0,lastClock=null;
  const members=new Map();
+ // Bind checkpoint to the exact immutable session and prayer definition, including ordered step IDs.
+ const binding=JSON.stringify([fields.map(k=>spec[k]),initial.steps,initial.locales]);
+ if(reviewState!==null){
+  const r=reviewState;
+  if(r.binding!==binding||!["SCHEDULED","ACTIVE","PAUSED","COMPLETED","ENDED","EXPIRED"].includes(r.phase)||
+   !Number.isSafeInteger(r.sequence)||r.sequence<0||!Number.isSafeInteger(r.index)||r.index<0||r.index>=initial.steps.length||
+   !(r.lastClock===null||instant(r.lastClock))||!Array.isArray(r.members)||r.members.length>spec.capacity||
+   (r.phase==="SCHEDULED"&&(r.sequence!==0||r.index!==0))||
+   (r.phase==="COMPLETED"&&r.index!==initial.steps.length-1)||
+   (["ENDED","EXPIRED"].includes(r.phase)&&r.members.length))throw TypeError("INVALID_PRAYER_CHECKPOINT");
+  for(const pair of r.members){
+   const [who,m]=Array.isArray(pair)?pair:[];
+   if(pair?.length!==2||!id(who)||members.has(who)||!m||!id(m.grantId)||!instant(m.expiresAt)||!initial.locales.includes(m.locale))throw TypeError("INVALID_PRAYER_CHECKPOINT");
+   members.set(who,Object.freeze({grantId:m.grantId,expiresAt:m.expiresAt,locale:m.locale}));
+  }
+  if([...members.keys()].filter(x=>x!==spec.hostActorId).length>=spec.capacity)throw TypeError("INVALID_PRAYER_CHECKPOINT");
+  ({phase,sequence,index,lastClock}=r);
+ }
+ function exportReviewState(){return {binding,phase,sequence,index,lastClock,members:[...members].map(([who,m])=>[who,{...m}])};}
  function check(){
   let now;
   try{now=readClock();}catch{return fail("CLOCK_UNAVAILABLE");}
@@ -121,7 +140,7 @@ export function createPrayerSession({session,readClock,readActor,readPrayerDefin
   const who=actor();if(!who)return fail("REVIEW_ACTOR_REQUIRED");
   members.delete(who);return ok("LEFT_IN_REVIEW",false);
  }
- return Object.freeze({publicSummary,join,snapshot,command,leave});
+ return Object.freeze({publicSummary,join,snapshot,command,leave,exportReviewState});
 }
 export function createPrivateIntention(){
  const choices=new Set(["SICK_AND_SUFFERING","FAITHFUL_DEPARTED","VOCATIONS","FAMILIES","THANKSGIVING","PRIVATE_KNOWN_TO_GOD"]);
