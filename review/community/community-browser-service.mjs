@@ -30,7 +30,9 @@ export async function startCommunityBrowserReview({directory,port=0}={}){
  const clients=new Map();
  const assets=new Map([
  ['/community-review.css',['text/css; charset=utf-8',read('./community-review.css')]],
- ['/community-review-remote.mjs',['text/javascript; charset=utf-8',read('./community-review-remote.mjs')]]
+ ['/community-review-remote.mjs',['text/javascript; charset=utf-8',read('./community-review-remote.mjs')]],
+ ...['community-review-i18n.mjs','local-prayer-handoff.mjs','local-reference-panel.mjs'].map(n=>['/'+n,['text/javascript; charset=utf-8',read('./'+n)]]),
+ ['/review/offline-refs.json',['application/json; charset=utf-8',JSON.stringify(['angelus','regina'].map(f=>liturgical.prayerReference('pray.angelus_regina',f)))]]
  ]);
  const page=read('./community-review.html').replace('community-review-browser.mjs','community-review-remote.mjs');
  const headers={'Cache-Control':'no-store','X-Content-Type-Options':'nosniff','Referrer-Policy':'no-referrer','Content-Security-Policy':"default-src 'none'; script-src 'self'; style-src 'self'; connect-src 'self'; frame-ancestors 'none'; base-uri 'none'; form-action 'none'"};
@@ -39,7 +41,7 @@ export async function startCommunityBrowserReview({directory,port=0}={}){
   res.writeHead(status,{...headers,'Content-Type':type,...extra});res.end(typeof body==='string'?body:JSON.stringify(body));
  };
  const reject=(res,status,code)=>send(res,status,{ok:false,code});
- const actions=new Set(['refresh','tab','site','plan','ordo','prayerForm','scholaForm','track','actor','consent','rsvp','withdraw','join','leave','command']);
+ const actions=new Set(['refresh','language','tab','site','plan','ordo','prayerForm','scholaForm','track','actor','consent','rsvp','withdraw','join','leave','command']);
  const server=createServer({requestTimeout:5000,headersTimeout:5000,maxHeaderSize:8192},(req,res)=>{
   const host='127.0.0.1:'+server.address().port,origin='http://'+host;
   if(req.socket.remoteAddress!=='127.0.0.1'||req.headers.host!==host||req.headers.origin!==undefined&&req.headers.origin!==origin){reject(res,403,'LOOPBACK_ONLY');req.resume();return;}
@@ -65,7 +67,7 @@ export async function startCommunityBrowserReview({directory,port=0}={}){
     const b=JSON.parse(Buffer.concat(chunks).toString('utf8'));
     if(!b||typeof b!=='object'||Array.isArray(b)||Object.keys(b).some(k=>!['action','value'].includes(k))||!actions.has(b.action)||!(b.value===null||typeof b.value==='boolean'||typeof b.value==='string'&&b.value.length<=256)){reject(res,400,'INVALID_ACTION');return;}
     const view=b.action==='refresh'?controller.view():controller.act(b.action,b.value);
-    send(res,200,{ok:true,html:renderCommunityReview({...view,persistent:true})});
+    send(res,200,{ok:true,language:view.language,html:renderCommunityReview({...view,persistent:true})});
    }catch{reject(res,400,'REVIEW_UNAVAILABLE');}
   });
  });
