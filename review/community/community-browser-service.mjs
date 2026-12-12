@@ -1,3 +1,4 @@
+import {createProductionShellPreview} from './production-shell-preview.mjs';
 import {createServer} from 'node:http';
 import {randomBytes} from 'node:crypto';
 import {readFileSync} from 'node:fs';
@@ -28,6 +29,7 @@ export async function startCommunityBrowserReview({directory,port=0}={}){
  for(const [handle,actorId] of [['a','fixture:host'],['b','fixture:guest']])tokens.set(handle.repeat(43),credentials.issue({actorId,now,expiresAt}));
  const gateway=createInterfaceFixture({domainStore:store,authenticate:(handle,t)=>{const token=tokens.get(handle);return token?credentials.authenticate(token,t):null;}});
  const clients=new Map();
+ let shell;try{shell=createProductionShellPreview();}catch{shell={verified:false,asset:()=>null};}
  const assets=new Map([
  ['/community-review.css',['text/css; charset=utf-8',read('./community-review.css')]],
  ['/community-review-remote.mjs',['text/javascript; charset=utf-8',read('./community-review-remote.mjs')]],
@@ -53,6 +55,12 @@ export async function startCommunityBrowserReview({directory,port=0}={}){
    clients.set(id,createCommunityReview({pilot,liturgical,pilotData,liturgyData,gateway}));
    send(res,200,page,'text/html; charset=utf-8',{'Set-Cookie':'ao_review='+id+'; Path=/; HttpOnly; SameSite=Strict'});return;
   }
+  if(req.method==='GET'&&req.url.startsWith('/owner-shell/')){
+   const asset=shell.asset(req.url);
+   if(!asset){reject(res,404,'OWNER_ASSET_HELD');return;}
+   res.writeHead(200,{...headers,'Content-Type':asset.type,'Content-Security-Policy':"default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self'; font-src 'self'; connect-src 'self'; object-src 'none'; frame-ancestors 'none'; base-uri 'none'; form-action 'none'"});
+   res.end(asset.body);return;
+  }
   if(req.method==='GET'&&assets.has(req.url)){const [type,data]=assets.get(req.url);send(res,200,data,type);return;}
   if(req.method!=='POST'||req.url!=='/review/ui'){reject(res,404,'NOT_FOUND');req.resume();return;}
   if(req.headers.origin!==origin||req.headers['x-ao-review']!=='1'||req.headers['content-type']!=='application/json'){reject(res,403,'SAME_ORIGIN_REVIEW_REQUIRED');req.resume();return;}
@@ -67,7 +75,7 @@ export async function startCommunityBrowserReview({directory,port=0}={}){
     const b=JSON.parse(Buffer.concat(chunks).toString('utf8'));
     if(!b||typeof b!=='object'||Array.isArray(b)||Object.keys(b).some(k=>!['action','value'].includes(k))||!actions.has(b.action)||!(b.value===null||typeof b.value==='boolean'||typeof b.value==='string'&&b.value.length<=256)){reject(res,400,'INVALID_ACTION');return;}
     const view=b.action==='refresh'?controller.view():controller.act(b.action,b.value);
-    send(res,200,{ok:true,language:view.language,html:renderCommunityReview({...view,persistent:true})});
+    send(res,200,{ok:true,language:view.language,html:renderCommunityReview({...view,persistent:true,ownerShellVerified:shell.verified})});
    }catch{reject(res,400,'REVIEW_UNAVAILABLE');}
   });
  });
