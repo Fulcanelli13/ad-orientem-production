@@ -154,6 +154,8 @@ const fr=Object.freeze({
   "Available from retained local references, without a participation request. Not the full prayer reader.": "Accessibles à partir des références locales conservées, sans demande de participation. Ceci n’est pas le lecteur de prière complet.",
   "Existing prayer reader not connected in this review.": "Le lecteur de prière existant n’est pas connecté dans cet essai.",
   "Reference preview unavailable": "Aperçu des références indisponible",
+  "Church navigation qualification":"Validation de la navigation dans l’église",
+  "Enter Church navigation review":"Entrer dans l’essai de navigation de l’église",
   "Request unavailable": "Demande indisponible",
   "Existing application entrance": "Entrée de l’application existante",
   "Local copy of the current production shell. Canonical module not transferred.": "Aperçu local de l’application actuelle. Module canonique non transféré.",
