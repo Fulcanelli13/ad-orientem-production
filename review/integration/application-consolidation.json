@@ -1,0 +1,39 @@
+{
+  "schema": "AO_INTEGRATION_004_PATCH_V1",
+  "baselineSha256": "fceef05038ee4b5d76ea64fd19eac07d367eea4df4e9b3f11a0b911386ae7624",
+  "candidateSha256": "c81513c45ba0083f518cec73e339024c040dc15b5703268f203fd9b3f368c0dc",
+  "patchArchiveSha256": "fb43b4679891518d3f7edc798be68bff136639172bc7b902cdf2314865526441",
+  "counts": {
+    "priorFiles": 485,
+    "unchangedPriorFiles": 463,
+    "modifiedPriorFiles": 22,
+    "addedFiles": 1,
+    "candidateFiles": 486
+  },
+  "qualification": {
+    "static": {
+      "passed": 622,
+      "total": 622,
+      "htmlReferences": 128,
+      "routeTargets": 56
+    },
+    "consolidation": {
+      "passed": 209,
+      "total": 209,
+      "type": "Node actual JavaScript functions, synthetic DOM and window events"
+    },
+    "priorFormation": {
+      "passed": 181,
+      "total": 181
+    },
+    "priorLiturgical": {
+      "passed": 273,
+      "total": 273
+    },
+    "patchReplay": "486 member payloads identical",
+    "browser": "NOT_EXECUTED"
+  },
+  "status": "REVIEW_ONLY",
+  "promotion": "HELD",
+  "archiveUploadedToGitHub": false
+}
