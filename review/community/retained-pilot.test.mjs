@@ -1,0 +1,30 @@
+import {readFileSync} from 'node:fs';
+import {createRetainedPilot} from './retained-pilot.mjs';
+import {resolveIdentity} from './identity-backbone.mjs';
+import {adaptCommunityRegistry} from './directory-registry-adapter.mjs';
+function runPilotChecks(create,data,communities,resolveIdentity){
+ const checks=[];const test=(name,f)=>{if(!f())throw Error(name);checks.push(name);};
+ const p=create(data,communities,resolveIdentity);
+ const one=data.ministries.find(x=>x.venue_id.includes("alphonsus")),two=data.ministries.find(x=>x.venue_id.includes("nne-enyemaka"));
+ test("retained geography counts",()=>data.geoCounts.areas===146&&data.geoCounts.places===530&&data.geoCounts.links===26);
+ test("real Baltimore identity resolves",()=>{const r=p.identity(one.venue_id,one.ministry_id);return r.ok&&r.placeId==="place:US:st-alphonsus-baltimore"&&r.sourceCommunityId==="FSSP"&&r.localCommunityId===null&&!r.publishable});
+ test("real Umuaka identity resolves",()=>{const r=p.identity(two.venue_id,two.ministry_id);return r.ok&&r.placeId==="place:NG:nne-enyemaka-umuaka"&&r.sourceCommunityId==="FSSP"&&r.localCommunityId===null});
+ test("different sites of same institute remain distinct",()=>p.identity(one.venue_id,one.ministry_id).placeId!==p.identity(two.venue_id,two.ministry_id).placeId);
+ test("cross ministry denied",()=>!p.identity(one.venue_id,two.ministry_id).ok);
+ test("no invented local group or celebration",()=>{const r=p.identity(one.venue_id,one.ministry_id);return r.localCommunityId===null&&r.celebrationId===null});
+ test("missing actual shrine witness holds identity",()=>!create({...data,shrineSources:data.shrineSources.filter(s=>s.id!=="SHR-ALPHONSUS-BALTIMORE")},communities,resolveIdentity).identity(one.venue_id,one.ministry_id).ok);
+ test("duplicate witness namespace denied",()=>{try{create({...data,shrineSources:[...data.shrineSources,{id:data.directorySources[0].source_id}]},communities,resolveIdentity);return false}catch{return true}});
+ test("Paita exact November event",()=>{const r=p.datedProgramme("RG-51BC2B17C91F","CL27-Paita-2026-11-22-0900");return r.localDate==="2026-11-22"&&r.massType==="SUNG"&&r.timezone==="Pacific/Noumea"});
+ test("Paita exact December event retained",()=>p.datedProgramme("RG-51BC2B17C91F","CL27-Paita-2026-12-20-0900").localDate==="2026-12-20");
+ test("Tarare unknown form stays unknown",()=>p.datedProgramme("RG-874DCE028C98","CL27-Tarare-2026-12-13-1030").massType==="UNKNOWN");
+ test("no recurrence extrapolation",()=>p.datedProgramme("RG-51BC2B17C91F","CL27-Paita-2026-12-13-0900")===null);
+ test("wrong CL2 anchor denied",()=>p.datedProgramme("RG-874DCE028C98","CL27-Paita-2026-12-20-0900")===null);
+ test("no source-listed Mass attached to unrelated FSSP place",()=>p.datedProgramme("place:US:st-alphonsus-baltimore","CL27-Paita-2026-12-20-0900")===null);
+ test("printed plan not verified occurrence",()=>{const r=p.datedProgramme("RG-51BC2B17C91F","CL27-Paita-2026-12-20-0900");return r.status==="RETAINED_PRINTED_PLAN"&&r.occurrenceId===null&&r.localCommunityId===null&&r.actualMass===null&&!r.readerLaunchAllowed&&!r.publishable});
+ test("duplicate event held",()=>{const d=JSON.parse(JSON.stringify(data));d.programmes[0].events.push(d.programmes[0].events[0]);return create(d,communities,resolveIdentity).datedProgramme("RG-51BC2B17C91F","CL27-Paita-2026-11-22-0900")===null});
+ return checks;
+}
+const read=name=>JSON.parse(readFileSync(new URL(name,import.meta.url),'utf8'));
+const checks=runPilotChecks(createRetainedPilot,read('./retained-pilot.json'),adaptCommunityRegistry(read('./directory-classifications.retained.json')),resolveIdentity);
+for(const c of checks)console.log('PASS',c);
+console.log(checks.length+' retained pilot checks passed');
