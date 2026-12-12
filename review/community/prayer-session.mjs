@@ -75,7 +75,7 @@ export function createPrayerSession({session,readClock,readActor,readPrayerDefin
   if(consent!==true)return fail("EXPLICIT_CONSENT_REQUIRED");
   if(prayerRevision!==spec.prayerRevision||!initial.locales.includes(locale))return fail("CLIENT_PRAYER_PACKAGE_MISMATCH");
   const previous=members.get(who);
-  if(previous&&authorized(who,previous.grantId,"READ",gate.now)){
+  if(previous&&previous.expiresAt>gate.now&&authorized(who,previous.grantId,"READ",gate.now)){
    members.set(who,Object.freeze({...previous,locale}));return ok("ALREADY_JOINED");
   }
   if(previous)members.delete(who);
@@ -85,15 +85,17 @@ export function createPrayerSession({session,readClock,readActor,readPrayerDefin
    !id(grant.grantId)||!instant(grant.expiresAt)||grant.expiresAt<=gate.now||
    (spec.mode==="INVITE_ONLY"&&who!==spec.hostActorId&&(typeof inviteCode!=="string"||!inviteCode||inviteCode.length>512||grant.method!=="INVITE"))||
    !authorized(who,grant.grantId,"JOIN",gate.now))return fail("ADMISSION_DENIED");
+  // Remove expired/revoked admissions before capacity allocation.
+  for(const [memberId,member] of members){if(member.expiresAt<=gate.now||!authorized(memberId,member.grantId,"READ",gate.now))members.delete(memberId);}
   // Reserve one capacity slot for host; no public count/roster.
   if(who!==spec.hostActorId&&[...members.keys()].filter(x=>x!==spec.hostActorId).length>=spec.capacity-1)return fail("CAPACITY_REACHED");
-  members.set(who,Object.freeze({grantId:grant.grantId,locale}));
+  members.set(who,Object.freeze({grantId:grant.grantId,expiresAt:grant.expiresAt,locale}));
   return ok("JOINED_IN_REVIEW");
  }
  function getMember(who,operation,now){
   const member=members.get(who);
   if(!member)return null;
-  if(!authorized(who,member.grantId,operation,now)){members.delete(who);return null;}
+  if(member.expiresAt<=now||!authorized(who,member.grantId,operation,now)){members.delete(who);return null;}
   return member;
  }
  function snapshot(){
