@@ -107,6 +107,25 @@ try{
  check('cross-origin browser endpoint denied',denied.status===403);
  const missing=await fetch(server.url+'review/ui',{method:'POST',headers:{'Content-Type':'application/json','X-AO-Review':'1',Origin:server.url.slice(0,-1)},body:JSON.stringify({action:'refresh',value:null})});
  check('unauthorized review browser context denied',missing.status===401);
+ // Navigate into the actual pinned production shell via the review entrance links.
+ await click('tab','schola');
+ check('Schola has no invented production entrance',await evaluate("!document.querySelector('a.owner-entrance')"));
+ await click('tab','participation');
+ check('Community has no invented production entrance',await evaluate("!document.querySelector('a.owner-entrance')"));
+ for(const [section,route,title] of [['atlas','atlas','The Sacred Atlas'],['calendar','calendar','The Calendar'],['mass','mass','The Holy Mass'],['prayer','pray','The Life of Prayer']]){
+  await click('tab',section);
+  check(section+' has exact owner entrance link',await evaluate("document.querySelector('a.owner-entrance')?.getAttribute('href')==="+JSON.stringify('/owner-shell/#'+route)));
+  await evaluate("document.querySelector('a.owner-entrance').click()");
+  await until(()=>evaluate("location.pathname==='/owner-shell/'&&document.querySelector('#module-title')?.textContent==="+JSON.stringify(title)),'pinned owner '+route);
+  check(route+' opens actual shell with transfer hold',await evaluate("location.hash==="+JSON.stringify('#'+route)+"&&location.search===''&&!document.querySelector('#module-view').hidden&&document.querySelector('.module-status').textContent.includes('NOT YET TRANSFERRED')"));
+  await cdp('Page.navigate',{url:server.url});await ready();
+ }
+ await click('tab','prayer');await click('language','fr');
+ check('French entrance link label',await evaluate("document.querySelector('a.owner-entrance')?.textContent==='Ouvrir l’entrée existante'"));
+ const owner=await fetch(server.url+'owner-shell/app.js');
+ check('actual navigation owner served byte for byte',owner.ok&&(await owner.text())===readFileSync(new URL('../../site/app.js',import.meta.url),'utf8'));
+ const blocked=await fetch(server.url+'owner-shell/PRODUCTION_CONTRACT.md');
+ check('owner preview does not expose arbitrary files',blocked.status===404);
  check('no uncaught browser runtime errors',exceptions.length===0);
  console.log(checks+' browser and persistent service checks passed');
 }finally{
