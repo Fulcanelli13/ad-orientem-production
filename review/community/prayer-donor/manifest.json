@@ -1,0 +1,56 @@
+{
+  "commit": "14cd9d3ac11a6f27856f4740ae7c81e1b073bf1a",
+  "sourceRepo": "Fulcanelli13/ad-orientem",
+  "exactFiles": [
+    {
+      "source": "src/pray/devotional-card-deck.js",
+      "local": "devotional-card-deck.js",
+      "blob": "c7ef92dd832d86fb0a3ef25271be9090599e9ff8"
+    },
+    {
+      "source": "src/pray/devotional-focus-geometry.js",
+      "local": "devotional-focus-geometry.js",
+      "blob": "bd3d790686f1e274c0f970b87617d78109c2bcf6"
+    },
+    {
+      "source": "src/pray/devotional-reading-runway.js",
+      "local": "devotional-reading-runway.js",
+      "blob": "47f2b8144d5424ea6036bc9c2df8c9a0a549356d"
+    },
+    {
+      "source": "src/pray/devotional-card-deck-styles.js",
+      "local": "devotional-card-deck-styles.js",
+      "blob": "6640114197ed0c83db0bf581b85115ee7fbcf986"
+    },
+    {
+      "source": "src/pray/devotional-progress.js",
+      "local": "devotional-progress.js",
+      "blob": "18c037a0e0c2236806e0a44bf46dec302ce28fc6"
+    },
+    {
+      "source": "src/pray/angelus-folio-recitation.js",
+      "local": "angelus-folio-recitation.js",
+      "blob": "d82781201907178462b1bda0851ccae5b7c43119"
+    }
+  ],
+  "projections": [
+    {
+      "source": "src/pray/canonical-data.js",
+      "blob": "a30677dcfe4539faec6861fc31a057173effd533",
+      "local": "marian-texts.json",
+      "fields": [
+        "angelus",
+        "regina",
+        "angelusAppendix"
+      ],
+      "note": "Exact retained string values only; no new translation or source certification."
+    },
+    {
+      "source": "src/pray/presentation-runtime.js",
+      "blob": "4766e640e86313de2090cb0e41d78f4f39764ebd",
+      "local": "angelus-units.js",
+      "lines": "1081–1095",
+      "note": "Exact parser body, export prefix only."
+    }
+  ]
+}
