@@ -1,7 +1,7 @@
 // Review presentation controller. Actual retained data never enters the fictional gateway.
 export function createCommunityReview({pilot,liturgical,pilotData,liturgyData,gateway}){
  const tabs=["atlas","calendar","mass","schola","prayer","participation"];
- let tab="atlas",site=null,plan=null,ordo=null,form="angelus",scholaForm="MISSA_CANTATA_SIMPLE",track="INTROIT",actor="guest",consent=false,message="";
+ let language="en",tab="atlas",site=null,plan=null,ordo=null,form="angelus",scholaForm="MISSA_CANTATA_SIMPLE",track="INTROIT",actor="guest",consent=false,message="";
  const sid="fixture:session",eid="fixture:event";
  const names={"place:US:st-alphonsus-baltimore":"National Shrine of St Alphonsus Liguori — Baltimore","place:NG:nne-enyemaka-umuaka":"Nne Enyemaka Shrine — Umuaka"};
  const planNames={"RG-51BC2B17C91F":"Saint-Joseph — Païta","RG-874DCE028C98":"Notre-Dame de Bel Air — Tarare"};
@@ -18,11 +18,12 @@ export function createCommunityReview({pilot,liturgical,pilotData,liturgyData,ga
    const events=call("events.discover",{communityIds:["fixture:community"],from:"2026-12-12T00:00:00.000Z",to:"2026-12-31T00:00:00.000Z"});
    participation={event:events.events?.[0]??null,registration:actor==="guest"?null:call("events.myRegistration",{eventId:eid}),session:actor==="guest"?null:call("prayer.snapshot",{sessionId:sid})};
   }
-  return {tab,tabs,sites,selectedSite,plans,selectedPlan,detail,ordoDates:liturgyData.ordo.map(r=>r.date),ordoDetail,form,prayer:liturgical.prayerReference("pray.angelus_regina",form),scholaForm,track,trackIds:liturgyData.scholaTracks.map(t=>t.id),schola:liturgical.scholaReference(track,scholaForm),actor,consent,message,participation,readerLaunchAllowed:false,publishable:false};
+  return {language,tab,tabs,sites,selectedSite,plans,selectedPlan,detail,ordoDates:liturgyData.ordo.map(r=>r.date),ordoDetail,form,prayer:liturgical.prayerReference("pray.angelus_regina",form),scholaForm,track,trackIds:liturgyData.scholaTracks.map(t=>t.id),schola:liturgical.scholaReference(track,scholaForm),actor,consent,message,participation,readerLaunchAllowed:false,publishable:false};
  }
  function act(action,value){
   message="";
-  if(action==="tab"&&tabs.includes(value))tab=value;
+  if(action==="language"&&["en","fr"].includes(value))language=value;
+  else if(action==="tab"&&tabs.includes(value))tab=value;
   else if(action==="site"&&pilotData.ministries.some(m=>m.venue_id===value)){site=value;plan=null;ordo=null;tab="atlas";}
   else if(action==="plan"&&pilotData.programmes.some(p=>p.events.some(e=>e.event_id===value))){plan=value;site=null;ordo=null;tab="mass";}
   else if(action==="ordo"&&liturgyData.ordo.some(r=>r.date===value)){ordo=value;site=null;plan=null;tab="calendar";}
