@@ -1,0 +1,96 @@
+import assert from 'node:assert/strict';
+import {mkdtempSync,rmSync,readFileSync,existsSync} from 'node:fs';
+import {tmpdir} from 'node:os';
+import {join} from 'node:path';
+import {spawn,spawnSync} from 'node:child_process';
+import {setTimeout as delay} from 'node:timers/promises';
+import {startCommunityBrowserReview} from './community-browser-service.mjs';
+const dir=mkdtempSync(join(tmpdir(),'ao-browser-qa-'));
+let server,chrome,ws,checks=0;
+const check=(n,v)=>{assert.ok(v,n);checks++;console.log('PASS',n);};
+async function until(fn,label,ms=10000){
+ const end=Date.now()+ms;
+ while(Date.now()<end){try{const x=await fn();if(x)return x;}catch{}await delay(80);}
+ throw Error('Timed out: '+label);
+}
+const command=process.env.CHROME_BIN||['google-chrome','google-chrome-stable','chromium','chromium-browser'].map(n=>spawnSync('which',[n],{encoding:'utf8'})).find(x=>x.status===0)?.stdout.trim();
+try{
+ if(!command)throw Error('Chrome/Chromium unavailable; browser gate cannot pass');
+ server=await startCommunityBrowserReview({directory:dir});
+ const profile=join(dir,'chrome-profile');
+ chrome=spawn(command,['--headless=new','--no-sandbox','--disable-dev-shm-usage','--disable-background-networking','--no-first-run','--remote-debugging-port=0','--user-data-dir='+profile,'about:blank'],{stdio:'ignore'});
+ const port=await until(()=>{const p=join(profile,'DevToolsActivePort');return existsSync(p)&&readFileSync(p,'utf8').split('\n')[0];},'Chrome debugging port',15000);
+ const target=await until(async()=>{const r=await fetch('http://127.0.0.1:'+port+'/json/list');return (await r.json()).find(x=>x.type==='page')?.webSocketDebuggerUrl;},'Chrome page');
+ ws=new WebSocket(target);
+ await new Promise((resolve,reject)=>{ws.addEventListener('open',resolve,{once:true});ws.addEventListener('error',reject,{once:true});});
+ let seq=0;const pending=new Map(),exceptions=[];
+ ws.addEventListener('message',e=>{const m=JSON.parse(e.data);if(m.id&&pending.has(m.id)){const p=pending.get(m.id);pending.delete(m.id);m.error?p.reject(Error(JSON.stringify(m.error))):p.resolve(m.result);}if(m.method==='Runtime.exceptionThrown')exceptions.push(m.params.exceptionDetails.text);});
+ function cdp(method,params={}){return new Promise((resolve,reject)=>{const id=++seq;pending.set(id,{resolve,reject});ws.send(JSON.stringify({id,method,params}));});}
+ await cdp('Runtime.enable');await cdp('Page.enable');
+ async function evaluate(expression){const r=await cdp('Runtime.evaluate',{expression,returnByValue:true,awaitPromise:true});if(r.exceptionDetails)throw Error(r.exceptionDetails.text);return r.result.value;}
+ const ready=()=>until(()=>evaluate("document.querySelector('#transport-status')?.textContent==='Local review service connected.' && document.querySelector('#app')?.getAttribute('aria-busy')==='false'"),'remote interface connected');
+ async function click(action,value){
+  const ok=await evaluate("(()=>{const x=[...document.querySelectorAll('button[data-action]')].find(b=>b.dataset.action==="+JSON.stringify(action)+"&&b.dataset.value==="+JSON.stringify(value)+");if(!x||x.disabled)return false;x.click();return true;})()");
+  assert.ok(ok,'missing enabled control '+action+':'+value);await ready();
+ }
+ async function consent(){await evaluate("document.querySelector('input[data-action=consent]').click()");await ready();}
+ const body=()=>evaluate('document.body.innerText');
+ await cdp('Page.navigate',{url:server.url});await ready();
+ check('actual Chrome renders remote Atlas', (await body()).includes('Places and ministries'));
+ check('retained site titles visible', (await body()).includes('Baltimore')&&(await body()).includes('Umuaka'));
+ const site=await evaluate("document.querySelector('button[data-action=site]').dataset.value");
+ await click('site',site);
+ check('site evidence remains held locally',(await body()).includes('Local community identity is unresolved'));
+ for(const width of [320,390,1280]){
+  await cdp('Emulation.setDeviceMetricsOverride',{width,height:width===1280?900:844,deviceScaleFactor:1,mobile:width!==1280});
+  for(const tab of ['atlas','calendar','mass','schola','prayer','participation']){
+   await click('tab',tab);
+   check(width+'px '+tab+' fits horizontal viewport',await evaluate('document.documentElement.scrollWidth<=window.innerWidth+1 && window.innerWidth==='+width));
+  }
+ }
+ await click('tab','calendar');await click('plan','CL27-Tarare-2026-12-13-1030');
+ check('actual browser displays unknown form and disabled LIVE',await evaluate("document.body.innerText.includes('UNKNOWN')&&[...document.querySelectorAll('button')].some(b=>b.disabled&&b.textContent.includes('Open LIVE'))"));
+ await click('tab','schola');await click('scholaForm','LOW');
+ check('Low Mass has no Schola controls',await evaluate("document.querySelectorAll('button[data-action=track]').length===0&&document.body.innerText.includes('Structural absence')"));
+ await click('tab','prayer');await click('prayerForm','regina');
+ check('four actual Regina references rendered',await evaluate("document.querySelectorAll('ol li').length===4"));
+ await click('tab','participation');await click('actor','host');await click('rsvp','');
+ check('browser RSVP requires consent',(await body()).includes('EXPLICIT CONSENT REQUIRED'));
+ await consent();await click('rsvp','');
+ check('browser RSVP persisted',(await body()).includes('REVIEW_REGISTERED'));
+ await click('join','');await click('command','START');
+ check('browser host starts persistent prayer',(await body()).includes('ACTIVE · fixture:s1 · sequence 1'));
+ await click('actor','participant');
+ check('actor switch isolates RSVP and clears consent',await evaluate("document.body.innerText.includes('My registration: NONE')&&!document.querySelector('input[data-action=consent]').checked"));
+ await consent();await click('rsvp','');
+ check('second actor sees capacity rejection',(await body()).includes('CAPACITY REACHED'));
+ await click('join','');
+ check('participant observes host step',(await body()).includes('ACTIVE · fixture:s1 · sequence 1'));
+ check('participant host buttons absent',await evaluate("document.querySelectorAll('button[data-action=command]').length===0"));
+ await click('actor','host');await click('command','ADVANCE');
+ check('host progression committed',(await body()).includes('fixture:s2 · sequence 2'));
+ // Keyboard focus remains on restored control after a remote rerender.
+ check('focus restored after action',await evaluate("document.activeElement?.dataset.action==='command'&&document.activeElement.dataset.value==='ADVANCE'"));
+ await cdp('Page.reload');await ready();await click('tab','participation');await click('actor','host');
+ check('page reload retrieves committed RSVP and prayer state',(await body()).includes('REVIEW_REGISTERED')&&(await body()).includes('fixture:s2 · sequence 2'));
+ const oldPort=server.port;await server.close();server=null;
+ await evaluate("document.querySelector('button[data-action=withdraw]').click()");
+ await until(()=>evaluate("document.querySelector('#transport-status')?.textContent.includes('outcome not confirmed')"),'disconnection hold');
+ check('offline transport locks actions without fake success',await evaluate("[...document.querySelectorAll('button[data-action],input[data-action]')].every(b=>b.disabled)&&document.body.innerText.includes('REVIEW_REGISTERED')"));
+ server=await startCommunityBrowserReview({directory:dir,port:oldPort});
+ await cdp('Page.reload');await ready();await click('tab','participation');await click('actor','host');
+ check('full service reopen retains RSVP and prayer',(await body()).includes('REVIEW_REGISTERED')&&(await body()).includes('fixture:s2 · sequence 2'));
+ await click('withdraw','');
+ check('withdraw works after reconnect',(await body()).includes('My registration: NONE'));
+ const denied=await fetch(server.url+'review/ui',{method:'POST',headers:{'Content-Type':'application/json','X-AO-Review':'1',Origin:'https://example.invalid'},body:JSON.stringify({action:'refresh',value:null})});
+ check('cross-origin browser endpoint denied',denied.status===403);
+ const missing=await fetch(server.url+'review/ui',{method:'POST',headers:{'Content-Type':'application/json','X-AO-Review':'1',Origin:server.url.slice(0,-1)},body:JSON.stringify({action:'refresh',value:null})});
+ check('unauthorized review browser context denied',missing.status===401);
+ check('no uncaught browser runtime errors',exceptions.length===0);
+ console.log(checks+' browser and persistent service checks passed');
+}finally{
+ if(ws)ws.close();
+ if(chrome){chrome.kill();await Promise.race([new Promise(r=>chrome.once('exit',r)),delay(2000)]);}
+ if(server)await server.close();
+ rmSync(dir,{recursive:true,force:true,maxRetries:3,retryDelay:100});
+}
