@@ -1,6 +1,6 @@
 import {createProductionShellPreview} from './production-shell-preview.mjs';
 import {createServer} from 'node:http';
-import {randomBytes} from 'node:crypto';
+import {randomBytes,createHash} from 'node:crypto';
 import {readFileSync} from 'node:fs';
 import {join} from 'node:path';
 import {openFixtureCredentials} from './fixture-credentials.mjs';
@@ -30,7 +30,21 @@ export async function startCommunityBrowserReview({directory,port=0}={}){
  const gateway=createInterfaceFixture({domainStore:store,authenticate:(handle,t)=>{const token=tokens.get(handle);return token?credentials.authenticate(token,t):null;}});
  const clients=new Map();
  let shell;try{shell=createProductionShellPreview();}catch{shell={verified:false,asset:()=>null};}
+ let marianReady=false;
+ try{
+  const manifest=JSON.parse(read('./prayer-donor/manifest.json'));
+  marianReady=manifest.exactFiles.length===6&&manifest.exactFiles.every(f=>{
+   if(!/^[a-z-]+\.js$/.test(f.local))return false;
+   const bytes=readFileSync(new URL('./prayer-donor/'+f.local,import.meta.url));
+   return createHash('sha1').update('blob '+bytes.length+'\0').update(bytes).digest('hex')===f.blob;
+  });
+ }catch{}
  const assets=new Map([
+ ['/church-review/',['text/html; charset=utf-8',read('./church-review.html')]],
+ ['/church-review/browser.mjs',['text/javascript; charset=utf-8',read('./church-review-browser.mjs')]],
+ ['/church-review/navigation.mjs',['text/javascript; charset=utf-8',read('./church-navigation.mjs')]],
+ ['/church-review/index.json',['application/json; charset=utf-8',read('./prayer-book-index.retained.json')]],
+ ['/church-review/availability.json',['application/json; charset=utf-8',JSON.stringify({marian:marianReady,home:shell.verified})]],
  ['/community-review.css',['text/css; charset=utf-8',read('./community-review.css')]],
  ['/community-review-remote.mjs',['text/javascript; charset=utf-8',read('./community-review-remote.mjs')]],
  ...['community-review-i18n.mjs','local-prayer-handoff.mjs','local-reference-panel.mjs'].map(n=>['/'+n,['text/javascript; charset=utf-8',read('./'+n)]]),
@@ -56,6 +70,7 @@ export async function startCommunityBrowserReview({directory,port=0}={}){
    send(res,200,page,'text/html; charset=utf-8',{'Set-Cookie':'ao_review='+id+'; Path=/; HttpOnly; SameSite=Strict'});return;
   }
   if(req.method==='GET'&&req.url.startsWith('/prayer-donor/')){
+   if(!marianReady){reject(res,404,'DONOR_SOURCE_HELD');return;}
    const name=req.url.slice('/prayer-donor/'.length)||'review.html';
    const allow=new Set(['review.html','review.css','review.mjs','marian-texts.json','angelus-units.js','devotional-card-deck.js','devotional-focus-geometry.js','devotional-reading-runway.js','devotional-card-deck-styles.js','devotional-progress.js','angelus-folio-recitation.js']);
    if(!allow.has(name)){reject(res,404,'DONOR_ASSET_HELD');return;}
@@ -85,7 +100,7 @@ export async function startCommunityBrowserReview({directory,port=0}={}){
     const b=JSON.parse(Buffer.concat(chunks).toString('utf8'));
     if(!b||typeof b!=='object'||Array.isArray(b)||Object.keys(b).some(k=>!['action','value'].includes(k))||!actions.has(b.action)||!(b.value===null||typeof b.value==='boolean'||typeof b.value==='string'&&b.value.length<=256)){reject(res,400,'INVALID_ACTION');return;}
     const view=b.action==='refresh'?controller.view():controller.act(b.action,b.value);
-    send(res,200,{ok:true,language:view.language,html:renderCommunityReview({...view,persistent:true,ownerShellVerified:shell.verified})});
+    send(res,200,{ok:true,language:view.language,html:renderCommunityReview({...view,persistent:true,ownerShellVerified:shell.verified,churchReviewAvailable:true})});
    }catch{reject(res,400,'REVIEW_UNAVAILABLE');}
   });
  });
