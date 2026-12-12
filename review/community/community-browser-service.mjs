@@ -55,6 +55,16 @@ export async function startCommunityBrowserReview({directory,port=0}={}){
    clients.set(id,createCommunityReview({pilot,liturgical,pilotData,liturgyData,gateway}));
    send(res,200,page,'text/html; charset=utf-8',{'Set-Cookie':'ao_review='+id+'; Path=/; HttpOnly; SameSite=Strict'});return;
   }
+  if(req.method==='GET'&&req.url.startsWith('/prayer-donor/')){
+   const name=req.url.slice('/prayer-donor/'.length)||'review.html';
+   const allow=new Set(['review.html','review.css','review.mjs','marian-texts.json','angelus-units.js','devotional-card-deck.js','devotional-focus-geometry.js','devotional-reading-runway.js','devotional-card-deck-styles.js','devotional-progress.js','angelus-folio-recitation.js']);
+   if(!allow.has(name)){reject(res,404,'DONOR_ASSET_HELD');return;}
+   try{
+    const body=read('./prayer-donor/'+name),type=name.endsWith('.html')?'text/html; charset=utf-8':name.endsWith('.css')?'text/css; charset=utf-8':name.endsWith('.json')?'application/json; charset=utf-8':'text/javascript; charset=utf-8';
+    // Exact donor installs a style element and per-paragraph style properties. Isolated local review only.
+    send(res,200,body,type,{'Content-Security-Policy':"default-src 'none'; script-src 'self'; style-src 'self' 'unsafe-inline'; connect-src 'self'; base-uri 'none'; frame-ancestors 'none'; form-action 'none'"});return;
+   }catch{reject(res,404,'DONOR_ASSET_HELD');return;}
+  }
   if(req.method==='GET'&&req.url.startsWith('/owner-shell/')){
    const asset=shell.asset(req.url);
    if(!asset){reject(res,404,'OWNER_ASSET_HELD');return;}
