@@ -1,0 +1,56 @@
+import {createCelebrationContext} from './celebration-context.mjs';
+function runChecks(create){
+ const tests=[];
+ const test=(name,f)=>{if(!f())throw Error(name);tests.push(name);};
+ const now="2026-11-06T09:00:00.000Z";
+ const date="2026-11-06";
+ function fixture(){
+  let personal={reviewOnly:true,publishable:false,activeStatus:"VISIT_READY",activeContext:{kind:"VISIT",localCommunityId:"fixture:local",venueId:"fixture:venue",ministryId:"fixture:ministry",placeId:"fixture:place"}};
+  const scope={occurrenceId:"fixture:occurrence",localCommunityId:"fixture:local",venueId:"fixture:venue",ministryId:"fixture:ministry",placeId:"fixture:place",date,form:"SUNG",revision:"r1"};
+  const occ={...scope,scheduleId:"fixture:schedule",status:"REVIEW_APPROVED",scheduleStatus:"VERIFIED",sourceIds:["fixture:schedule-source"],startsAt:"2026-11-06T10:00:00.000Z",timeZone:"Europe/Paris",checkedAt:"2026-11-05T10:00:00.000Z",validUntil:"2026-11-07T10:00:00.000Z"};
+  const g={date,scope:"GENERAL_ROMAN_1962",status:"READY",principalId:"fixture:feria",sourceIds:["fixture:calendar-source"]};
+  const a={...scope,properSourceId:"fixture:votive",sourceStatus:"SOURCE_ATTESTED",rubricStatus:"AUTHORIZED",textStatus:"READY",sourceIds:["fixture:actual-source"]};
+  const c={...scope,properSourceId:a.properSourceId,programmeId:"fixture:chant",status:"REVIEW_APPROVED",sourceIds:["fixture:chant-source"]};
+  let binding=true,chantCalls=0;
+  const ctx=create({readPersonalContext:()=>personal,lookupOccurrence:()=>occ,verifyBinding:()=>binding,readGeneralOrdo:()=>g,readActualMass:()=>a,readChantProgramme:()=>{chantCalls++;return c;}});
+  return {ctx,occ,g,a,c,setPersonal:x=>personal=x,setBinding:x=>binding=x,chantCalls:()=>chantCalls,select:()=>ctx.select({occurrenceId:scope.occurrenceId},now)};
+ }
+ const changed=(change,code)=>{const f=fixture();change(f);return f.select().code===code;};
+ test("universal and actual Proper remain distinct",()=>{const p=fixture().select();return p.status==="REVIEW_READY"&&p.general.principalId==="fixture:feria"&&p.actualMass.properSourceId==="fixture:votive"&&!p.readerLaunchAllowed&&!p.publishable;});
+ test("verified scoped chant reference",()=>fixture().select().chantProgramme.programmeId==="fixture:chant");
+ test("explicit occurrence required",()=>fixture().ctx.select({},now).code==="INVALID_REQUEST");
+ test("invalid clock rejected",()=>fixture().ctx.select({occurrenceId:"fixture:occurrence"},"today").code==="INVALID_REQUEST");
+ test("no context no selection",()=>changed(f=>f.setPersonal({}),"PERSONAL_CONTEXT_UNAVAILABLE"));
+ test("held visit no fallback",()=>changed(f=>f.setPersonal({reviewOnly:true,publishable:false,activeStatus:"VISIT_HELD",activeContext:null}),"PERSONAL_CONTEXT_UNAVAILABLE"));
+ test("home context supports explicit owner checked occurrence",()=>{const f=fixture();f.setPersonal({reviewOnly:true,publishable:false,activeStatus:"HOME_READY",activeContext:{kind:"HOME",localCommunityId:"fixture:local"}});return f.select().status==="REVIEW_READY";});
+ test("wrong local community denied",()=>changed(f=>f.occ.localCommunityId="other","OCCURRENCE_SCOPE_MISMATCH"));
+ test("wrong visit ministry denied",()=>changed(f=>f.occ.ministryId="other","VISIT_SCOPE_MISMATCH"));
+ test("wrong place denied",()=>changed(f=>f.occ.placeId="other","VISIT_SCOPE_MISMATCH"));
+ test("unresolved owner binding denied",()=>changed(f=>f.setBinding(false),"BINDING_NOT_VERIFIED"));
+ test("unknown form held",()=>changed(f=>f.occ.form="UNKNOWN","FORM_UNSUPPORTED"));
+ test("unverified schedule held",()=>changed(f=>f.occ.scheduleStatus="UNKNOWN","SCHEDULE_OR_DATE_HELD"));
+ test("expired schedule held",()=>changed(f=>f.occ.validUntil=now,"SCHEDULE_OR_DATE_HELD"));
+ test("future evidence check held",()=>changed(f=>f.occ.checkedAt="2026-11-06T09:01:00.000Z","SCHEDULE_OR_DATE_HELD"));
+ test("invalid timezone held",()=>changed(f=>f.occ.timeZone="Not/AZone","SCHEDULE_OR_DATE_HELD"));
+ test("civil day follows site timezone",()=>{const f=fixture();f.occ.startsAt="2026-11-05T23:30:00.000Z";return f.select().status==="REVIEW_READY";});
+ test("timezone date conflict held",()=>changed(f=>f.occ.startsAt="2026-11-06T23:30:00.000Z","SCHEDULE_OR_DATE_HELD"));
+ test("schedule source reference required",()=>changed(f=>f.occ.sourceIds=[],"SCHEDULE_OR_DATE_HELD"));
+ test("universal calendar must be independent and ready",()=>changed(f=>f.g.scope="LOCAL","GENERAL_ORDO_UNAVAILABLE"));
+ test("actual mass absent cannot substitute universal",()=>changed(f=>f.a.properSourceId=null,"ACTUAL_MASS_UNAVAILABLE"));
+ test("another community's mass held",()=>changed(f=>f.a.localCommunityId="other","ACTUAL_MASS_UNAVAILABLE"));
+ test("source-attested is not permission",()=>{const f=fixture();f.a.rubricStatus="HELD";const p=f.select();return p.code==="ACTUAL_MASS_PERMISSION_OR_TEXT_HELD"&&p.actualMass===null&&p.attestedMass.rubricStatus==="HELD";});
+ test("missing Proper text holds even authorized mass",()=>changed(f=>f.a.textStatus="MISSING","ACTUAL_MASS_PERMISSION_OR_TEXT_HELD"));
+ test("unattested formulary held",()=>changed(f=>f.a.sourceStatus="UNKNOWN","ACTUAL_MASS_SOURCE_HELD"));
+ test("wrong Proper chant suppressed",()=>{const f=fixture();f.c.properSourceId="fixture:feria";const p=f.select();return p.status==="REVIEW_READY"&&p.chantStatus==="HELD"&&p.chantProgramme===null;});
+ test("different revision chant suppressed",()=>{const f=fixture();f.c.revision="r2";return f.select().chantProgramme===null;});
+ test("Low Mass never requests chant programme",()=>{const f=fixture();f.occ.form=f.a.form="LOW";const p=f.select();return p.chantStatus==="NOT_APPLICABLE"&&f.chantCalls()===0;});
+ test("changed occurrence revision invalidates snapshot",()=>{const f=fixture();f.select();f.occ.revision=f.a.revision=f.c.revision="r2";return f.ctx.snapshot(now).code==="SELECTION_REVISION_CHANGED";});
+ test("revocation rechecked",()=>{const f=fixture();f.select();f.setBinding(false);return f.ctx.snapshot(now).code==="BINDING_NOT_VERIFIED";});
+ test("expired schedule rechecked",()=>{const f=fixture();f.select();return f.ctx.snapshot("2026-11-07T10:00:00.000Z").code==="SCHEDULE_OR_DATE_HELD";});
+ test("clear selection",()=>{const f=fixture();f.select();f.ctx.clear();return f.ctx.snapshot(now).code==="NO_CELEBRATION_SELECTED";});
+ test("immutable reference projection excludes extra fields",()=>{const f=fixture();f.a.privateNotes="secret";const p=f.select();return Object.isFrozen(p)&&Object.isFrozen(p.scope)&&Object.isFrozen(p.actualMass.sourceIds)&&!Object.hasOwn(p.actualMass,"privateNotes");});
+ return tests;
+}
+const checks=runChecks(createCelebrationContext);
+for(const name of checks)console.log('PASS',name);
+console.log(`${checks.length} celebration checks passed`);
