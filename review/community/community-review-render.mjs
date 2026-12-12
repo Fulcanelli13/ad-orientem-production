@@ -1,3 +1,4 @@
+import {productionEntrance} from './production-entrances.mjs';
 import {reviewText,reviewStatus} from './community-review-i18n.mjs';
 // All dynamic text and attributes escaped. No external resources or user data.
 export function renderCommunityReview(v){
@@ -31,9 +32,11 @@ export function renderCommunityReview(v){
  }else if(v.tab==="participation"){
   const p=v.participation,st=p.session?.state;
   body=heading(t("Community life"),t("Fictional simulation — separate from real source records"))+`<p class="notice">${esc(t("No actual account, RSVP, invitation or shared session is created."))} ${v.persistent?t("Fictional state survives reload and local service restart."):t("Refresh clears this simulation.")}</p><div class="controls">${["guest","host","participant"].map(a=>b("actor",a,t(a),v.actor===a)).join("")}</div><label class="consent"><input type="checkbox" data-action="consent" ${v.consent?"checked":""}> ${esc(t("I consent to this fictional participation test."))}</label>`;
-  body+=panel(t("Example retreat"),`<p>${p.event?t("20 December 2026 · Fictional event · One test place"):t("Event unavailable")}</p><p>${esc(t("My registration:"))} ${esc(p.registration?.registrationStatus?t(p.registration.registrationStatus):t("Not signed in"))}</p><div class="controls">${b("rsvp","","Register in simulation")}${b("withdraw","","Withdraw")}</div>`);
-  body+=panel(t("Example private prayer"),`<p>${st?esc(t(st.phase)+" · "+(st.stepId??t("Awaiting start"))+" · "+t("sequence")+" "+st.sequence):t("Not joined")}</p><div class="controls">${b("join","","Join simulation")}${b("leave","","Leave")}</div>${v.actor==="host"?`<div class="controls">${["START","ADVANCE","PAUSE","RESUME","COMPLETE","END"].map(a=>b("command",a,t(a))).join("")}</div>`:""}`);
+  body+=panel(t("Example retreat"),`<p>${p.event?t("20 December 2026 · Fictional event · One test place"):t("Event unavailable")}</p><p>${esc(t("My registration:"))} ${esc(p.registration?.registrationStatus?t(p.registration.registrationStatus):t("Not signed in"))}</p><div class="controls">${b("rsvp","",t("Register in simulation"))}${b("withdraw","",t("Withdraw"))}</div>`);
+  body+=panel(t("Example private prayer"),`<p>${st?esc(t(st.phase)+" · "+(st.stepId??t("Awaiting start"))+" · "+t("sequence")+" "+st.sequence):t("Not joined")}</p><div class="controls">${b("join","",t("Join simulation"))}${b("leave","",t("Leave"))}</div>${v.actor==="host"?`<div class="controls">${["START","ADVANCE","PAUSE","RESUME","COMPLETE","END"].map(a=>b("command",a,t(a))).join("")}</div>`:""}`);
   body+=`<p role="status" class="feedback">${esc(v.message?(lang==="fr"?reviewStatus(lang,v.message):v.message.replaceAll("_"," ")):"")}</p>`;
  }
+ const entrance=productionEntrance(v.tab,v.ownerShellVerified);
+ if(entrance.ok)body+=panel(t("Existing application entrance"),`<p>${esc(t("Local copy of the current production shell. Canonical module not transferred."))}</p><a class="owner-entrance" href="${esc(entrance.href)}">${esc(t("Open existing entrance"))}</a>`);
  return `<div class="controls" aria-label="Language / Langue">${b("language","en","English",lang==="en")}${b("language","fr","Français",lang==="fr")}</div><nav aria-label="${esc(t("Review sections"))}">${v.tabs.map(t=>b("tab",t,labels[t],v.tab===t)).join("")}</nav><main id="review-main">${body}</main>`;
 }
