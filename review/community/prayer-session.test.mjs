@@ -63,6 +63,9 @@ function runPrayerChecks(create,intention){
  test("arbitrary session fields denied",()=>{try{fixture("INVITE_ONLY",{message:"hello"});return false}catch{return true}});
  test("unsupported peer matching denied",()=>{try{fixture("PEER_MATCH");return false}catch{return true}});
  test("duration cap",()=>{try{fixture("INVITE_ONLY",{endsAt:"2026-12-12T17:00:00.000Z"});return false}catch{return true}});
+ test("admitted grant expires independently of permissive access callback",()=>{const f=fixture();f.who(guest);f.join();f.now("2026-12-12T12:30:00.000Z");return f.service.snapshot().code==="NOT_JOINED_OR_REVOKED";});
+ test("expired grant cannot reuse duplicate join",()=>{const f=fixture();f.who(guest);f.join();f.now("2026-12-12T12:30:00.000Z");return f.join().code==="ADMISSION_DENIED";});
+ test("revoked member no longer consumes capacity",()=>{const f=fixture();f.who(guest);f.join();f.revoke(guest);f.who(other);return f.join().ok;});
  return tests;
 }
 const passed=runPrayerChecks(createPrayerSession,createPrivateIntention);
