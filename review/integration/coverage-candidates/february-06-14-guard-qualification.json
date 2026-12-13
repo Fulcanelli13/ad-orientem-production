@@ -1,0 +1,122 @@
+{
+  "schema": "AO_006E_EXACT_RECOVERY_GUARD_V1",
+  "publishable": false,
+  "checks": [
+    {
+      "name": "2027-02-06 structure classification",
+      "pass": true
+    },
+    {
+      "name": "2027-02-06 held",
+      "pass": true
+    },
+    {
+      "name": "2027-02-07 structure classification",
+      "pass": true
+    },
+    {
+      "name": "2027-02-07 held",
+      "pass": true
+    },
+    {
+      "name": "2027-02-08 structure classification",
+      "pass": true
+    },
+    {
+      "name": "2027-02-08 held",
+      "pass": true
+    },
+    {
+      "name": "2027-02-09 structure classification",
+      "pass": true
+    },
+    {
+      "name": "2027-02-09 held",
+      "pass": true
+    },
+    {
+      "name": "2027-02-10 structure classification",
+      "pass": true
+    },
+    {
+      "name": "2027-02-10 held",
+      "pass": true
+    },
+    {
+      "name": "2027-02-11 structure classification",
+      "pass": true
+    },
+    {
+      "name": "2027-02-11 held",
+      "pass": true
+    },
+    {
+      "name": "2027-02-12 structure classification",
+      "pass": true
+    },
+    {
+      "name": "2027-02-12 held",
+      "pass": true
+    },
+    {
+      "name": "2027-02-13 structure classification",
+      "pass": true
+    },
+    {
+      "name": "2027-02-13 held",
+      "pass": true
+    },
+    {
+      "name": "2027-02-14 structure classification",
+      "pass": true
+    },
+    {
+      "name": "2027-02-14 held",
+      "pass": true
+    },
+    {
+      "name": "2027-02-11 rejects erroneous Sunday fallback",
+      "pass": true
+    },
+    {
+      "name": "2027-02-12 rejects erroneous Sunday fallback",
+      "pass": true
+    },
+    {
+      "name": "2027-02-13 rejects erroneous Sunday fallback",
+      "pass": true
+    },
+    {
+      "name": "correct February 11 source accepted",
+      "pass": true
+    },
+    {
+      "name": "wrong expected date rejected",
+      "pass": true
+    },
+    {
+      "name": "wrong expected principal rejected",
+      "pass": true
+    },
+    {
+      "name": "omitted commemoration rejected",
+      "pass": true
+    },
+    {
+      "name": "explicit unknown source request rejected",
+      "pass": true
+    },
+    {
+      "name": "reader launch cannot be granted by mutation",
+      "pass": true
+    },
+    {
+      "name": "missing French paragraph rejected",
+      "pass": true
+    },
+    {
+      "name": "correct Saturday source accepted",
+      "pass": true
+    }
+  ]
+}
