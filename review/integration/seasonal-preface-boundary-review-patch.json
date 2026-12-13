@@ -1,0 +1,111 @@
+{
+  "schema": "AO_006H_PREFACE_BOUNDARY_PATCH_V1",
+  "status": "REVIEW_ONLY_NOT_APPLIED",
+  "publishable": false,
+  "patches": [
+    {
+      "path": "src/mass/1962-preface-decision.js",
+      "needle": "  QUADRAGESIMA:/^de\\s+quadragesima/i,",
+      "replacement": "  QUADRAGESIMA:/^de\\s+quadragesima/i,\n  CRUX:/^de\\s+(?:sancta\\s+)?cruce/i,",
+      "originalBlob": "6703233c5cc2c2a02579e2e23dafde898111bbb4"
+    },
+    {
+      "path": "src/mass/1962-preface-decision.js",
+      "needle": "(/^tempora:Quad[1-4]-[0-6]:[1-3]:v$/i.test(id)?\"QUADRAGESIMA\":",
+      "replacement": "((/^tempora:Quad[1-4]-[0-6]:[1-3]:v$/i.test(id)||(id===\"tempora:Quad4-0:1:pv\"&&sourcePath===\"Tempora/Quad4-0\"))?\"QUADRAGESIMA\":\n     (id===\"tempora:Quad5-0:1:v\"&&sourcePath===\"Tempora/Quad5-0\")?\"CRUX\":",
+      "originalBlob": "6703233c5cc2c2a02579e2e23dafde898111bbb4"
+    },
+    {
+      "path": "src/mass/reader-proper-runtime-recovery.js",
+      "needle": "  const lent=/^tempora:(Quad[1-4]-[0-6]):([1-3]):v$/i.exec(id);",
+      "replacement": "  if(id===\"tempora:Quad4-0:1:pv\"&&path===\"Tempora/Quad4-0\")\n    return Object.freeze({section:\"Quad\",scope:\"LENT_TEMPORAL_1962\",rubric:\"RGMR_486_A\",sourcePath:path});\n  if(id===\"tempora:Quad5-0:1:v\"&&path===\"Tempora/Quad5-0\")\n    return Object.freeze({section:\"Quad5\",scope:\"PASSION_TEMPORAL_1962\",rubric:\"RGMR_487_A\",sourcePath:path});\n  const lent=/^tempora:(Quad[1-4]-[0-6]):([1-3]):v$/i.exec(id);",
+      "originalBlob": "937638fb0bfc8fe3aa40fa3071113fffa9b8446f"
+    },
+    {
+      "path": "src/mass/reader-proper-runtime-recovery.js",
+      "needle": "    if(language===\"la\"&&owner.section===\"Spiritu\"&&",
+      "replacement": "    if(language===\"la\"&&owner.section===\"Quad5\"&&!/^de (?:Sancta )?Cruce(?:\\s|$)/i.test(text))\n      return null;\n    if(language===\"la\"&&owner.section===\"Spiritu\"&&",
+      "originalBlob": "937638fb0bfc8fe3aa40fa3071113fffa9b8446f"
+    }
+  ],
+  "tests": [
+    {
+      "name": "Laetare original Preface match",
+      "pass": true
+    },
+    {
+      "name": "Laetare exact source owner",
+      "pass": true
+    },
+    {
+      "name": "Laetare mismatch source not authorized",
+      "pass": true
+    },
+    {
+      "name": "Laetare wrong rank not authorized",
+      "pass": true
+    },
+    {
+      "name": "Laetare Common contradiction",
+      "pass": true
+    },
+    {
+      "name": "Laetare missing withheld",
+      "pass": true
+    },
+    {
+      "name": "Laetare original engine recovers injected Common",
+      "pass": true
+    },
+    {
+      "name": "Laetare trilingual recovered text",
+      "pass": true
+    },
+    {
+      "name": "Laetare votive not overwritten",
+      "pass": true
+    },
+    {
+      "name": "Passion original Preface match",
+      "pass": true
+    },
+    {
+      "name": "Passion exact source owner",
+      "pass": true
+    },
+    {
+      "name": "Passion mismatch source not authorized",
+      "pass": true
+    },
+    {
+      "name": "Passion wrong rank not authorized",
+      "pass": true
+    },
+    {
+      "name": "Passion Common contradiction",
+      "pass": true
+    },
+    {
+      "name": "Passion missing withheld",
+      "pass": true
+    },
+    {
+      "name": "Passion original engine recovers injected Common",
+      "pass": true
+    },
+    {
+      "name": "Passion trilingual recovered text",
+      "pass": true
+    },
+    {
+      "name": "Passion votive not overwritten",
+      "pass": true
+    },
+    {
+      "name": "zero unpinned requests",
+      "pass": true
+    }
+  ],
+  "unknownRequests": [],
+  "scope": "Exact Laetare and Passion Sunday identities only. No general Passiontide qualification and no translation approval."
+}
