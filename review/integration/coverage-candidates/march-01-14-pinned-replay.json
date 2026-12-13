@@ -1,0 +1,383 @@
+{
+  "schema": "AO_006H_PINNED_REPLAY_V1",
+  "publishable": false,
+  "readerLaunchAllowed": false,
+  "sourceFiles": [
+    "march-11-14-source-resolved-e.json",
+    "march-06-source-resolved-g.json",
+    "march-04-source-resolved-k.json",
+    "march-08-09-source-resolved-m.json",
+    "march-09-10-source-resolved-o.json",
+    "march-10-12-source-resolved-q.json",
+    "march-12-source-resolved-r.json",
+    "march-01-source-resolved-a.json",
+    "march-02-03-source-resolved-b.json",
+    "march-05-07-source-resolved-c.json",
+    "march-07-13-source-resolved-d.json"
+  ],
+  "requests": 0,
+  "unresolvedRequests": [],
+  "records": [
+    {
+      "date": "2027-03-01",
+      "sourcePath": "Tempora/Quad3-1",
+      "commemorations": [],
+      "guard": {
+        "sourceAccepted": true,
+        "errors": [],
+        "publishable": false,
+        "readerLaunchAllowed": false
+      },
+      "integrity": {
+        "expectedLatinSections": 9,
+        "unresolved": [],
+        "clean": true
+      },
+      "diagnosticErrors": [],
+      "diagnosticWarnings": [
+        "Local en source empty for Tempora/Quad3-1; inherited normalized Latin reference structure and resolved it only against en sources.",
+        "Local fr source empty for Tempora/Quad3-1; inherited normalized Latin reference structure and resolved it only against fr sources."
+      ]
+    },
+    {
+      "date": "2027-03-02",
+      "sourcePath": "Tempora/Quad3-2",
+      "commemorations": [],
+      "guard": {
+        "sourceAccepted": true,
+        "errors": [],
+        "publishable": false,
+        "readerLaunchAllowed": false
+      },
+      "integrity": {
+        "expectedLatinSections": 9,
+        "unresolved": [],
+        "clean": true
+      },
+      "diagnosticErrors": [],
+      "diagnosticWarnings": [
+        "Local en source empty for Tempora/Quad3-2; inherited normalized Latin reference structure and resolved it only against en sources.",
+        "Local fr source empty for Tempora/Quad3-2; inherited normalized Latin reference structure and resolved it only against fr sources."
+      ]
+    },
+    {
+      "date": "2027-03-03",
+      "sourcePath": "Tempora/Quad3-3",
+      "commemorations": [],
+      "guard": {
+        "sourceAccepted": true,
+        "errors": [],
+        "publishable": false,
+        "readerLaunchAllowed": false
+      },
+      "integrity": {
+        "expectedLatinSections": 9,
+        "unresolved": [],
+        "clean": true
+      },
+      "diagnosticErrors": [],
+      "diagnosticWarnings": [
+        "Local en source empty for Tempora/Quad3-3; inherited normalized Latin reference structure and resolved it only against en sources.",
+        "Local fr source empty for Tempora/Quad3-3; inherited normalized Latin reference structure and resolved it only against fr sources."
+      ]
+    },
+    {
+      "date": "2027-03-04",
+      "sourcePath": "Tempora/Quad3-4",
+      "commemorations": [
+        "Sancti/03-04",
+        "Sancti/03-04cc"
+      ],
+      "guard": {
+        "sourceAccepted": true,
+        "errors": [],
+        "publishable": false,
+        "readerLaunchAllowed": false
+      },
+      "integrity": {
+        "expectedLatinSections": 15,
+        "unresolved": [],
+        "clean": true
+      },
+      "diagnosticErrors": [],
+      "diagnosticWarnings": [
+        "Local en source empty for Tempora/Quad3-4; inherited normalized Latin reference structure and resolved it only against en sources.",
+        "Local fr source empty for Tempora/Quad3-4; inherited normalized Latin reference structure and resolved it only against fr sources.",
+        "Local en source empty for Sancti/03-04; inherited normalized Latin reference structure and resolved it only against en sources.",
+        "Local fr source empty for Sancti/03-04; inherited normalized Latin reference structure and resolved it only against fr sources.",
+        "Local en source empty for Sancti/03-04cc; inherited normalized Latin reference structure and resolved it only against en sources.",
+        "Local fr source empty for Sancti/03-04cc; inherited normalized Latin reference structure and resolved it only against fr sources."
+      ]
+    },
+    {
+      "date": "2027-03-05",
+      "sourcePath": "Tempora/Quad3-5",
+      "commemorations": [],
+      "guard": {
+        "sourceAccepted": true,
+        "errors": [],
+        "publishable": false,
+        "readerLaunchAllowed": false
+      },
+      "integrity": {
+        "expectedLatinSections": 9,
+        "unresolved": [],
+        "clean": true
+      },
+      "diagnosticErrors": [],
+      "diagnosticWarnings": [
+        "Local en source empty for Tempora/Quad3-5; inherited normalized Latin reference structure and resolved it only against en sources.",
+        "Local fr source empty for Tempora/Quad3-5; inherited normalized Latin reference structure and resolved it only against fr sources."
+      ]
+    },
+    {
+      "date": "2027-03-06",
+      "sourcePath": "Tempora/Quad3-6",
+      "commemorations": [
+        "Sancti/03-06"
+      ],
+      "guard": {
+        "sourceAccepted": true,
+        "errors": [],
+        "publishable": false,
+        "readerLaunchAllowed": false
+      },
+      "integrity": {
+        "expectedLatinSections": 12,
+        "unresolved": [
+          {
+            "section": "Collect 2",
+            "language": "lat",
+            "marker": "N."
+          },
+          {
+            "section": "Collect 2",
+            "language": "en",
+            "marker": "N."
+          }
+        ],
+        "clean": false
+      },
+      "diagnosticErrors": [],
+      "diagnosticWarnings": [
+        "Local en source empty for Tempora/Quad3-6; inherited normalized Latin reference structure and resolved it only against en sources.",
+        "Local fr source empty for Tempora/Quad3-6; inherited normalized Latin reference structure and resolved it only against fr sources.",
+        "Local fr source empty for Sancti/03-06; inherited normalized Latin reference structure and resolved it only against fr sources.",
+        "Composed Proper still has 2 unresolved text/source placeholders; do not certify complete."
+      ]
+    },
+    {
+      "date": "2027-03-07",
+      "sourcePath": "Tempora/Quad4-0",
+      "commemorations": [],
+      "guard": {
+        "sourceAccepted": true,
+        "errors": [],
+        "publishable": false,
+        "readerLaunchAllowed": false
+      },
+      "integrity": {
+        "expectedLatinSections": 9,
+        "unresolved": [],
+        "clean": true
+      },
+      "diagnosticErrors": [],
+      "diagnosticWarnings": [
+        "Local en source empty for Tempora/Quad4-0; inherited normalized Latin reference structure and resolved it only against en sources.",
+        "Local fr source empty for Tempora/Quad4-0; inherited normalized Latin reference structure and resolved it only against fr sources."
+      ]
+    },
+    {
+      "date": "2027-03-08",
+      "sourcePath": "Tempora/Quad4-1",
+      "commemorations": [
+        "Sancti/03-08"
+      ],
+      "guard": {
+        "sourceAccepted": true,
+        "errors": [],
+        "publishable": false,
+        "readerLaunchAllowed": false
+      },
+      "integrity": {
+        "expectedLatinSections": 12,
+        "unresolved": [],
+        "clean": true
+      },
+      "diagnosticErrors": [],
+      "diagnosticWarnings": [
+        "Local en source empty for Tempora/Quad4-1; inherited normalized Latin reference structure and resolved it only against en sources.",
+        "Local fr source empty for Tempora/Quad4-1; inherited normalized Latin reference structure and resolved it only against fr sources.",
+        "Local en source empty for Sancti/03-08; inherited normalized Latin reference structure and resolved it only against en sources.",
+        "Local fr source empty for Sancti/03-08; inherited normalized Latin reference structure and resolved it only against fr sources."
+      ]
+    },
+    {
+      "date": "2027-03-09",
+      "sourcePath": "Tempora/Quad4-2",
+      "commemorations": [
+        "Sancti/03-09"
+      ],
+      "guard": {
+        "sourceAccepted": true,
+        "errors": [],
+        "publishable": false,
+        "readerLaunchAllowed": false
+      },
+      "integrity": {
+        "expectedLatinSections": 12,
+        "unresolved": [
+          {
+            "section": "Secret 2",
+            "language": "lat",
+            "marker": "N."
+          },
+          {
+            "section": "Secret 2",
+            "language": "en",
+            "marker": "N."
+          },
+          {
+            "section": "Postcommunion 2",
+            "language": "lat",
+            "marker": "N."
+          },
+          {
+            "section": "Postcommunion 2",
+            "language": "en",
+            "marker": "N."
+          }
+        ],
+        "clean": false
+      },
+      "diagnosticErrors": [],
+      "diagnosticWarnings": [
+        "Local en source empty for Tempora/Quad4-2; inherited normalized Latin reference structure and resolved it only against en sources.",
+        "Local fr source empty for Tempora/Quad4-2; inherited normalized Latin reference structure and resolved it only against fr sources.",
+        "Local en source empty for Sancti/03-09; inherited normalized Latin reference structure and resolved it only against en sources.",
+        "Local fr source empty for Sancti/03-09; inherited normalized Latin reference structure and resolved it only against fr sources.",
+        "Composed Proper still has 4 unresolved text/source placeholders; do not certify complete."
+      ]
+    },
+    {
+      "date": "2027-03-10",
+      "sourcePath": "Tempora/Quad4-3",
+      "commemorations": [
+        "Sancti/03-10"
+      ],
+      "guard": {
+        "sourceAccepted": true,
+        "errors": [],
+        "publishable": false,
+        "readerLaunchAllowed": false
+      },
+      "integrity": {
+        "expectedLatinSections": 15,
+        "unresolved": [
+          {
+            "section": "Preparatory lesson 1",
+            "language": "fr",
+            "marker": "$Deo Gratias"
+          }
+        ],
+        "clean": false
+      },
+      "diagnosticErrors": [],
+      "diagnosticWarnings": [
+        "Local en source empty for Tempora/Quad4-3; inherited normalized Latin reference structure and resolved it only against en sources.",
+        "Local fr source empty for Tempora/Quad4-3; inherited normalized Latin reference structure and resolved it only against fr sources.",
+        "Local en source empty for Sancti/03-10; inherited normalized Latin reference structure and resolved it only against en sources.",
+        "Local fr source empty for Sancti/03-10; inherited normalized Latin reference structure and resolved it only against fr sources.",
+        "Composed Proper still has 1 unresolved text/source placeholders; do not certify complete."
+      ]
+    },
+    {
+      "date": "2027-03-11",
+      "sourcePath": "Tempora/Quad4-4",
+      "commemorations": [],
+      "guard": {
+        "sourceAccepted": true,
+        "errors": [],
+        "publishable": false,
+        "readerLaunchAllowed": false
+      },
+      "integrity": {
+        "expectedLatinSections": 9,
+        "unresolved": [],
+        "clean": true
+      },
+      "diagnosticErrors": [],
+      "diagnosticWarnings": [
+        "Local en source empty for Tempora/Quad4-4; inherited normalized Latin reference structure and resolved it only against en sources.",
+        "Local fr source empty for Tempora/Quad4-4; inherited normalized Latin reference structure and resolved it only against fr sources."
+      ]
+    },
+    {
+      "date": "2027-03-12",
+      "sourcePath": "Tempora/Quad4-5",
+      "commemorations": [
+        "Sancti/03-12"
+      ],
+      "guard": {
+        "sourceAccepted": true,
+        "errors": [],
+        "publishable": false,
+        "readerLaunchAllowed": false
+      },
+      "integrity": {
+        "expectedLatinSections": 12,
+        "unresolved": [],
+        "clean": true
+      },
+      "diagnosticErrors": [],
+      "diagnosticWarnings": [
+        "Local en source empty for Tempora/Quad4-5; inherited normalized Latin reference structure and resolved it only against en sources.",
+        "Local fr source empty for Tempora/Quad4-5; inherited normalized Latin reference structure and resolved it only against fr sources.",
+        "Local en source empty for Sancti/03-12; inherited normalized Latin reference structure and resolved it only against en sources.",
+        "Local fr source empty for Sancti/03-12; inherited normalized Latin reference structure and resolved it only against fr sources."
+      ]
+    },
+    {
+      "date": "2027-03-13",
+      "sourcePath": "Tempora/Quad4-6",
+      "commemorations": [],
+      "guard": {
+        "sourceAccepted": true,
+        "errors": [],
+        "publishable": false,
+        "readerLaunchAllowed": false
+      },
+      "integrity": {
+        "expectedLatinSections": 9,
+        "unresolved": [],
+        "clean": true
+      },
+      "diagnosticErrors": [],
+      "diagnosticWarnings": [
+        "Local en source empty for Tempora/Quad4-6; inherited normalized Latin reference structure and resolved it only against en sources.",
+        "Local fr source empty for Tempora/Quad4-6; inherited normalized Latin reference structure and resolved it only against fr sources."
+      ]
+    },
+    {
+      "date": "2027-03-14",
+      "sourcePath": "Tempora/Quad5-0",
+      "commemorations": [],
+      "guard": {
+        "sourceAccepted": true,
+        "errors": [],
+        "publishable": false,
+        "readerLaunchAllowed": false
+      },
+      "integrity": {
+        "expectedLatinSections": 9,
+        "unresolved": [],
+        "clean": true
+      },
+      "diagnosticErrors": [],
+      "diagnosticWarnings": [
+        "Local en source empty for Tempora/Quad5-0; inherited normalized Latin reference structure and resolved it only against en sources.",
+        "Local fr source empty for Tempora/Quad5-0; inherited normalized Latin reference structure and resolved it only against fr sources."
+      ]
+    }
+  ]
+}
