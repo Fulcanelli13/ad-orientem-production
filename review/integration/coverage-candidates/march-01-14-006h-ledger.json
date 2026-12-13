@@ -1,0 +1,361 @@
+{
+  "schema": "AO_006H_LEDGER_V1",
+  "baseline": "4a46bea6089d33e1b32c0971e9875ce7b2bdaa43",
+  "publishable": false,
+  "productionChanged": false,
+  "coverage": {
+    "calendarDates": 735,
+    "activeMassDates": 101,
+    "activeFormularies": 105,
+    "priorFebruaryStaged": 28,
+    "newMarchStandardStructureStaged": 14,
+    "totalStaged": 42,
+    "remainingUnrecovered": 592,
+    "activeOrStagedPercent": 19.45578231292517,
+    "activeMissing": 634
+  },
+  "qualification": {
+    "standardComposition": {
+      "pass": 1064,
+      "total": 1064
+    },
+    "exactSourceReplay": {
+      "pass": 14,
+      "total": 14,
+      "newRequests": 0,
+      "unpinned": 0
+    },
+    "prefaceBoundary": {
+      "pass": 19,
+      "total": 19
+    },
+    "sourceIntegrity": {
+      "uniqueUrls": 208,
+      "blobMatches": 149,
+      "blobMismatches": 0,
+      "retainedAbsences": 59,
+      "conflicts": 0
+    },
+    "sourceHashSelfTests": 2
+  },
+  "records": [
+    {
+      "date": "2027-03-01",
+      "principalId": "tempora:Quad3-1:3:v",
+      "path": "Tempora/Quad3-1",
+      "commemorations": [],
+      "sourceAccepted": true,
+      "standardStructureComplete": true,
+      "sourceMarkers": [],
+      "issues": [
+        "TRANSLATION_RIGHTS_PENDING",
+        "EDITORIAL_PENDING",
+        "LIVE_BINDING_PENDING",
+        "SUPER_POPULUM_NOT_BOUND_TO_READER"
+      ],
+      "publishable": false,
+      "readerLaunchAllowed": false,
+      "status": "STAGED_HELD"
+    },
+    {
+      "date": "2027-03-02",
+      "principalId": "tempora:Quad3-2:3:v",
+      "path": "Tempora/Quad3-2",
+      "commemorations": [],
+      "sourceAccepted": true,
+      "standardStructureComplete": true,
+      "sourceMarkers": [],
+      "issues": [
+        "TRANSLATION_RIGHTS_PENDING",
+        "EDITORIAL_PENDING",
+        "LIVE_BINDING_PENDING",
+        "SUPER_POPULUM_NOT_BOUND_TO_READER"
+      ],
+      "publishable": false,
+      "readerLaunchAllowed": false,
+      "status": "STAGED_HELD"
+    },
+    {
+      "date": "2027-03-03",
+      "principalId": "tempora:Quad3-3:3:v",
+      "path": "Tempora/Quad3-3",
+      "commemorations": [],
+      "sourceAccepted": true,
+      "standardStructureComplete": true,
+      "sourceMarkers": [],
+      "issues": [
+        "TRANSLATION_RIGHTS_PENDING",
+        "EDITORIAL_PENDING",
+        "LIVE_BINDING_PENDING",
+        "SUPER_POPULUM_NOT_BOUND_TO_READER"
+      ],
+      "publishable": false,
+      "readerLaunchAllowed": false,
+      "status": "STAGED_HELD"
+    },
+    {
+      "date": "2027-03-04",
+      "principalId": "tempora:Quad3-4:3:v",
+      "path": "Tempora/Quad3-4",
+      "commemorations": [
+        "Sancti/03-04",
+        "Sancti/03-04cc"
+      ],
+      "sourceAccepted": true,
+      "standardStructureComplete": true,
+      "sourceMarkers": [],
+      "issues": [
+        "TRANSLATION_RIGHTS_PENDING",
+        "EDITORIAL_PENDING",
+        "LIVE_BINDING_PENDING",
+        "DOUBLE_COMMEMORATION_COUNT_AND_ORDER_REQUIRE_RUBRICAL_REVIEW",
+        "SUPER_POPULUM_NOT_BOUND_TO_READER"
+      ],
+      "publishable": false,
+      "readerLaunchAllowed": false,
+      "status": "STAGED_HELD"
+    },
+    {
+      "date": "2027-03-05",
+      "principalId": "tempora:Quad3-5:3:v",
+      "path": "Tempora/Quad3-5",
+      "commemorations": [],
+      "sourceAccepted": true,
+      "standardStructureComplete": true,
+      "sourceMarkers": [],
+      "issues": [
+        "TRANSLATION_RIGHTS_PENDING",
+        "EDITORIAL_PENDING",
+        "LIVE_BINDING_PENDING",
+        "SUPER_POPULUM_NOT_BOUND_TO_READER"
+      ],
+      "publishable": false,
+      "readerLaunchAllowed": false,
+      "status": "STAGED_HELD"
+    },
+    {
+      "date": "2027-03-06",
+      "principalId": "tempora:Quad3-6:3:v",
+      "path": "Tempora/Quad3-6",
+      "commemorations": [
+        "Sancti/03-06"
+      ],
+      "sourceAccepted": true,
+      "standardStructureComplete": true,
+      "sourceMarkers": [
+        {
+          "section": "Collect 2",
+          "language": "lat",
+          "marker": "N."
+        },
+        {
+          "section": "Collect 2",
+          "language": "en",
+          "marker": "N."
+        }
+      ],
+      "issues": [
+        "TRANSLATION_RIGHTS_PENDING",
+        "EDITORIAL_PENDING",
+        "LIVE_BINDING_PENDING",
+        "UNRESOLVED_SOURCE_MARKERS",
+        "SUPER_POPULUM_NOT_BOUND_TO_READER"
+      ],
+      "publishable": false,
+      "readerLaunchAllowed": false,
+      "status": "STAGED_HELD"
+    },
+    {
+      "date": "2027-03-07",
+      "principalId": "tempora:Quad4-0:1:pv",
+      "path": "Tempora/Quad4-0",
+      "commemorations": [],
+      "sourceAccepted": true,
+      "standardStructureComplete": true,
+      "sourceMarkers": [],
+      "issues": [
+        "TRANSLATION_RIGHTS_PENDING",
+        "EDITORIAL_PENDING",
+        "LIVE_BINDING_PENDING",
+        "READER_PREFACE_BOUNDARY_PATCH_NOT_INSTALLED"
+      ],
+      "publishable": false,
+      "readerLaunchAllowed": false,
+      "status": "STAGED_HELD"
+    },
+    {
+      "date": "2027-03-08",
+      "principalId": "tempora:Quad4-1:3:v",
+      "path": "Tempora/Quad4-1",
+      "commemorations": [
+        "Sancti/03-08"
+      ],
+      "sourceAccepted": true,
+      "standardStructureComplete": true,
+      "sourceMarkers": [],
+      "issues": [
+        "TRANSLATION_RIGHTS_PENDING",
+        "EDITORIAL_PENDING",
+        "LIVE_BINDING_PENDING",
+        "SUPER_POPULUM_NOT_BOUND_TO_READER"
+      ],
+      "publishable": false,
+      "readerLaunchAllowed": false,
+      "status": "STAGED_HELD"
+    },
+    {
+      "date": "2027-03-09",
+      "principalId": "tempora:Quad4-2:3:v",
+      "path": "Tempora/Quad4-2",
+      "commemorations": [
+        "Sancti/03-09"
+      ],
+      "sourceAccepted": true,
+      "standardStructureComplete": true,
+      "sourceMarkers": [
+        {
+          "section": "Secret 2",
+          "language": "lat",
+          "marker": "N."
+        },
+        {
+          "section": "Secret 2",
+          "language": "en",
+          "marker": "N."
+        },
+        {
+          "section": "Postcommunion 2",
+          "language": "lat",
+          "marker": "N."
+        },
+        {
+          "section": "Postcommunion 2",
+          "language": "en",
+          "marker": "N."
+        }
+      ],
+      "issues": [
+        "TRANSLATION_RIGHTS_PENDING",
+        "EDITORIAL_PENDING",
+        "LIVE_BINDING_PENDING",
+        "UNRESOLVED_SOURCE_MARKERS",
+        "SUPER_POPULUM_NOT_BOUND_TO_READER"
+      ],
+      "publishable": false,
+      "readerLaunchAllowed": false,
+      "status": "STAGED_HELD"
+    },
+    {
+      "date": "2027-03-10",
+      "principalId": "tempora:Quad4-3:3:v",
+      "path": "Tempora/Quad4-3",
+      "commemorations": [
+        "Sancti/03-10"
+      ],
+      "sourceAccepted": true,
+      "standardStructureComplete": true,
+      "sourceMarkers": [
+        {
+          "section": "Preparatory lesson 1",
+          "language": "fr",
+          "marker": "$Deo Gratias"
+        }
+      ],
+      "issues": [
+        "TRANSLATION_RIGHTS_PENDING",
+        "EDITORIAL_PENDING",
+        "LIVE_BINDING_PENDING",
+        "UNRESOLVED_SOURCE_MARKERS",
+        "ADDITIONAL_LESSON_NOT_BOUND_TO_READER",
+        "SUPER_POPULUM_NOT_BOUND_TO_READER"
+      ],
+      "publishable": false,
+      "readerLaunchAllowed": false,
+      "status": "STAGED_HELD"
+    },
+    {
+      "date": "2027-03-11",
+      "principalId": "tempora:Quad4-4:3:v",
+      "path": "Tempora/Quad4-4",
+      "commemorations": [],
+      "sourceAccepted": true,
+      "standardStructureComplete": true,
+      "sourceMarkers": [],
+      "issues": [
+        "TRANSLATION_RIGHTS_PENDING",
+        "EDITORIAL_PENDING",
+        "LIVE_BINDING_PENDING",
+        "SUPER_POPULUM_NOT_BOUND_TO_READER"
+      ],
+      "publishable": false,
+      "readerLaunchAllowed": false,
+      "status": "STAGED_HELD"
+    },
+    {
+      "date": "2027-03-12",
+      "principalId": "tempora:Quad4-5:3:v",
+      "path": "Tempora/Quad4-5",
+      "commemorations": [
+        "Sancti/03-12"
+      ],
+      "sourceAccepted": true,
+      "standardStructureComplete": true,
+      "sourceMarkers": [],
+      "issues": [
+        "TRANSLATION_RIGHTS_PENDING",
+        "EDITORIAL_PENDING",
+        "LIVE_BINDING_PENDING",
+        "SUPER_POPULUM_NOT_BOUND_TO_READER"
+      ],
+      "publishable": false,
+      "readerLaunchAllowed": false,
+      "status": "STAGED_HELD"
+    },
+    {
+      "date": "2027-03-13",
+      "principalId": "tempora:Quad4-6:3:v",
+      "path": "Tempora/Quad4-6",
+      "commemorations": [],
+      "sourceAccepted": true,
+      "standardStructureComplete": true,
+      "sourceMarkers": [],
+      "issues": [
+        "TRANSLATION_RIGHTS_PENDING",
+        "EDITORIAL_PENDING",
+        "LIVE_BINDING_PENDING",
+        "SUPER_POPULUM_NOT_BOUND_TO_READER"
+      ],
+      "publishable": false,
+      "readerLaunchAllowed": false,
+      "status": "STAGED_HELD"
+    },
+    {
+      "date": "2027-03-14",
+      "principalId": "tempora:Quad5-0:1:v",
+      "path": "Tempora/Quad5-0",
+      "commemorations": [],
+      "sourceAccepted": true,
+      "standardStructureComplete": true,
+      "sourceMarkers": [],
+      "issues": [
+        "TRANSLATION_RIGHTS_PENDING",
+        "EDITORIAL_PENDING",
+        "LIVE_BINDING_PENDING",
+        "READER_PREFACE_BOUNDARY_PATCH_NOT_INSTALLED",
+        "FRENCH_HOLY_CROSS_PREFACE_POSSIBLE_OMITTED_CLAUSE",
+        "PASSIONTIDE_OMISSIONS_REQUIRE_LIVE_QUALIFICATION"
+      ],
+      "publishable": false,
+      "readerLaunchAllowed": false,
+      "status": "STAGED_HELD"
+    }
+  ],
+  "remaining": [
+    "All March records held; no active index change",
+    "Source placeholders on March 6, 9, 10; French Holy Cross Preface clause suspect",
+    "Editorial and translation-rights adjudication",
+    "Commemoration selection rule, special ceremonies, independent ordinary rules and full LIVE sequence",
+    "No full cumulative application import, production deployment, browser or device execution"
+  ],
+  "next": "Recover March 15–20 and Palm Sunday through original engines, then isolate Holy Week special rites; repair source markers and qualify Passiontide omissions before promotion."
+}
