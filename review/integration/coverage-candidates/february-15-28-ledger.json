@@ -1,0 +1,475 @@
+{
+  "schema": "AO_INTEGRATION_006F_REVIEW_V1",
+  "baseline": "5bb12201f1974e4c0105a701f286405042dfd85f",
+  "publishable": false,
+  "productionChanged": false,
+  "coverage": {
+    "calendarDates": 735,
+    "activeMassDates": 101,
+    "activeFormularies": 105,
+    "previousStagedDates": 14,
+    "newStagedDates": 14,
+    "totalStagedDates": 28,
+    "unrecoveredDates": 606,
+    "activeMissingDates": 634,
+    "standardSlotsCompleteNewDates": 14
+  },
+  "qualification": {
+    "structural": {
+      "pass": 866,
+      "total": 866
+    },
+    "sourceIntegrity": {
+      "pass": 180,
+      "total": 180,
+      "actualGitBlobDigests": 137,
+      "negativeCacheRecords": 43
+    },
+    "strictLookup": {
+      "pass": 37,
+      "total": 37
+    },
+    "total": 1083,
+    "runtimeReplayUnpinnedRequests": 0,
+    "browser": "NOT_EXECUTED",
+    "device": "NOT_EXECUTED",
+    "fullAppArchiveImport": "NOT_EXECUTED"
+  },
+  "sourceArtifacts": {
+    "replay": "da8b24ae746fc44432190a6cc57be536b0589680",
+    "integrity": "23413a669acfee410b926b29aea4f18b4f3cc3b6",
+    "strictLookup": "e4d8a932694ff7fa5c020089eb3246c336fcbacb"
+  },
+  "records": [
+    {
+      "date": "2027-02-15",
+      "principalId": "tempora:Quad1-1:3:v",
+      "name": "Feria II after the I Sunday of Lent",
+      "rank": "III class",
+      "sourcePath": "Tempora/Quad1-1",
+      "commemorations": [
+        {
+          "name": "Sts. Faustinus & Jovita",
+          "path": "Sancti/02-15",
+          "prayerSourcePath": "Sancti/02-15",
+          "rank": "IV class"
+        }
+      ],
+      "preface": "MATCH",
+      "ordinarySlotsComplete": true,
+      "preparatoryLessons": 0,
+      "unresolvedSourceMarkers": [],
+      "alleluia": [],
+      "issues": [
+        "TRANSLATION_RIGHTS_PENDING",
+        "EDITORIAL_PENDING",
+        "INDEPENDENT_CREDO_RULE_WITHHELD",
+        "SUPER_POPULUM_NOT_BOUND_TO_READER",
+        "TRACT_NOT_SEPARATELY_NAVIGABLE"
+      ],
+      "status": "STAGED_HELD",
+      "publishable": false,
+      "readerLaunchAllowed": false
+    },
+    {
+      "date": "2027-02-16",
+      "principalId": "tempora:Quad1-2:3:v",
+      "name": "Feria III after the I Sunday of Lent",
+      "rank": "III class",
+      "sourcePath": "Tempora/Quad1-2",
+      "commemorations": [],
+      "preface": "MATCH",
+      "ordinarySlotsComplete": true,
+      "preparatoryLessons": 0,
+      "unresolvedSourceMarkers": [],
+      "alleluia": [],
+      "issues": [
+        "TRANSLATION_RIGHTS_PENDING",
+        "EDITORIAL_PENDING",
+        "INDEPENDENT_CREDO_RULE_WITHHELD",
+        "SUPER_POPULUM_NOT_BOUND_TO_READER"
+      ],
+      "status": "STAGED_HELD",
+      "publishable": false,
+      "readerLaunchAllowed": false
+    },
+    {
+      "date": "2027-02-17",
+      "principalId": "tempora:Quad1-3:2:v",
+      "name": "Ember Wednesday of Lent",
+      "rank": "II class",
+      "sourcePath": "Tempora/Quad1-3",
+      "commemorations": [],
+      "preface": "MATCH",
+      "ordinarySlotsComplete": true,
+      "preparatoryLessons": 1,
+      "unresolvedSourceMarkers": [
+        {
+          "section": "Preparatory lesson 1",
+          "language": "fr",
+          "marker": "$Deo Gratias"
+        }
+      ],
+      "alleluia": [],
+      "issues": [
+        "TRANSLATION_RIGHTS_PENDING",
+        "EDITORIAL_PENDING",
+        "INDEPENDENT_CREDO_RULE_WITHHELD",
+        "SUPER_POPULUM_NOT_BOUND_TO_READER",
+        "EMBER_PREPARATORY_LESSONS_NOT_BOUND_TO_READER",
+        "FLECTAMUS_GENUA_LEVATE_CUES_UNQUALIFIED",
+        "UNRESOLVED_SOURCE_MARKERS"
+      ],
+      "status": "STAGED_HELD",
+      "publishable": false,
+      "readerLaunchAllowed": false
+    },
+    {
+      "date": "2027-02-18",
+      "principalId": "tempora:Quad1-4:3:v",
+      "name": "Feria V after the I Sunday of Lent",
+      "rank": "III class",
+      "sourcePath": "Tempora/Quad1-4",
+      "commemorations": [
+        {
+          "name": "St. Simeon",
+          "path": "Sancti/02-18",
+          "prayerSourcePath": "Sancti/02-18",
+          "rank": "IV class"
+        }
+      ],
+      "preface": "MATCH",
+      "ordinarySlotsComplete": true,
+      "preparatoryLessons": 0,
+      "unresolvedSourceMarkers": [],
+      "alleluia": [],
+      "issues": [
+        "TRANSLATION_RIGHTS_PENDING",
+        "EDITORIAL_PENDING",
+        "INDEPENDENT_CREDO_RULE_WITHHELD",
+        "SUPER_POPULUM_NOT_BOUND_TO_READER"
+      ],
+      "status": "STAGED_HELD",
+      "publishable": false,
+      "readerLaunchAllowed": false
+    },
+    {
+      "date": "2027-02-19",
+      "principalId": "tempora:Quad1-5:2:v",
+      "name": "Ember Friday of Lent",
+      "rank": "II class",
+      "sourcePath": "Tempora/Quad1-5",
+      "commemorations": [],
+      "preface": "MATCH",
+      "ordinarySlotsComplete": true,
+      "preparatoryLessons": 0,
+      "unresolvedSourceMarkers": [],
+      "alleluia": [],
+      "issues": [
+        "TRANSLATION_RIGHTS_PENDING",
+        "EDITORIAL_PENDING",
+        "INDEPENDENT_CREDO_RULE_WITHHELD",
+        "SUPER_POPULUM_NOT_BOUND_TO_READER"
+      ],
+      "status": "STAGED_HELD",
+      "publishable": false,
+      "readerLaunchAllowed": false
+    },
+    {
+      "date": "2027-02-20",
+      "principalId": "tempora:Quad1-6:2:v",
+      "name": "Ember Saturday of Lent",
+      "rank": "II class",
+      "sourcePath": "Tempora/Quad1-6",
+      "commemorations": [],
+      "preface": "MATCH",
+      "ordinarySlotsComplete": true,
+      "preparatoryLessons": 5,
+      "unresolvedSourceMarkers": [
+        {
+          "section": "Preparatory lesson 1",
+          "language": "fr",
+          "marker": "$Deo Gratias"
+        },
+        {
+          "section": "Preparatory lesson 2",
+          "language": "fr",
+          "marker": "$Deo Gratias"
+        },
+        {
+          "section": "Preparatory lesson 3",
+          "language": "fr",
+          "marker": "$Deo Gratias"
+        },
+        {
+          "section": "Preparatory lesson 4",
+          "language": "fr",
+          "marker": "$Deo Gratias"
+        }
+      ],
+      "alleluia": [],
+      "issues": [
+        "TRANSLATION_RIGHTS_PENDING",
+        "EDITORIAL_PENDING",
+        "INDEPENDENT_CREDO_RULE_WITHHELD",
+        "SUPER_POPULUM_NOT_BOUND_TO_READER",
+        "EMBER_PREPARATORY_LESSONS_NOT_BOUND_TO_READER",
+        "FLECTAMUS_GENUA_LEVATE_CUES_UNQUALIFIED",
+        "UNRESOLVED_SOURCE_MARKERS",
+        "ENGLISH_THIRD_ORATION_WRONG_SOURCE_BODY",
+        "ENGLISH_FOURTH_LESSON_INITIAL_VERSES_OMITTED",
+        "DANIEL_HYMN_IN_COMBINED_LESSON_REQUIRES_SEPARATE_CUES"
+      ],
+      "status": "STAGED_HELD",
+      "publishable": false,
+      "readerLaunchAllowed": false
+    },
+    {
+      "date": "2027-02-21",
+      "principalId": "tempora:Quad2-0:1:v",
+      "name": "II Sunday of Lent",
+      "rank": "I class",
+      "sourcePath": "Tempora/Quad2-0",
+      "commemorations": [],
+      "preface": "MATCH",
+      "ordinarySlotsComplete": true,
+      "preparatoryLessons": 0,
+      "unresolvedSourceMarkers": [],
+      "alleluia": [],
+      "issues": [
+        "TRANSLATION_RIGHTS_PENDING",
+        "EDITORIAL_PENDING"
+      ],
+      "status": "STAGED_HELD",
+      "publishable": false,
+      "readerLaunchAllowed": false
+    },
+    {
+      "date": "2027-02-22",
+      "principalId": "sancti:02-22:2:w",
+      "name": "Chair of St. Peter",
+      "rank": "II class",
+      "sourcePath": "Sancti/02-22",
+      "commemorations": [
+        {
+          "name": "St. Paul",
+          "path": "Sancti/02-22c",
+          "prayerSourcePath": "Sancti/02-22",
+          "rank": "IV class",
+          "inseparable": true,
+          "underOneConclusion": true
+        },
+        {
+          "name": "Feria II after the II Sunday of Lent",
+          "path": "Tempora/Quad2-1",
+          "prayerSourcePath": "Tempora/Quad2-1",
+          "rank": "III class"
+        }
+      ],
+      "preface": "WITHHELD",
+      "ordinarySlotsComplete": true,
+      "preparatoryLessons": 0,
+      "unresolvedSourceMarkers": [],
+      "alleluia": [
+        {
+          "slot": "GRADUAL",
+          "language": "la"
+        },
+        {
+          "slot": "GRADUAL",
+          "language": "en"
+        },
+        {
+          "slot": "GRADUAL",
+          "language": "fr"
+        },
+        {
+          "slot": "OFFERTORY",
+          "language": "la"
+        },
+        {
+          "slot": "OFFERTORY",
+          "language": "en"
+        },
+        {
+          "slot": "COMMUNION",
+          "language": "la"
+        },
+        {
+          "slot": "COMMUNION",
+          "language": "en"
+        }
+      ],
+      "issues": [
+        "TRANSLATION_RIGHTS_PENDING",
+        "EDITORIAL_PENDING",
+        "PREFACE_SELECTION_WITHHELD",
+        "INDEPENDENT_CREDO_RULE_WITHHELD",
+        "RECIPROCAL_PETER_PAUL_ORATIONS_REQUIRE_SHARED_CONCLUSION_REVIEW",
+        "LENTEN_ALLELUIA_REMAINS"
+      ],
+      "status": "STAGED_HELD",
+      "publishable": false,
+      "readerLaunchAllowed": false
+    },
+    {
+      "date": "2027-02-23",
+      "principalId": "tempora:Quad2-2:3:v",
+      "name": "Feria III after the II Sunday of Lent",
+      "rank": "III class",
+      "sourcePath": "Tempora/Quad2-2",
+      "commemorations": [
+        {
+          "name": "St. Peter Damien",
+          "path": "Sancti/02-23r",
+          "prayerSourcePath": "Sancti/02-23r",
+          "rank": "III class"
+        }
+      ],
+      "preface": "MATCH",
+      "ordinarySlotsComplete": true,
+      "preparatoryLessons": 0,
+      "unresolvedSourceMarkers": [],
+      "alleluia": [],
+      "issues": [
+        "TRANSLATION_RIGHTS_PENDING",
+        "EDITORIAL_PENDING",
+        "INDEPENDENT_CREDO_RULE_WITHHELD",
+        "SUPER_POPULUM_NOT_BOUND_TO_READER"
+      ],
+      "status": "STAGED_HELD",
+      "publishable": false,
+      "readerLaunchAllowed": false
+    },
+    {
+      "date": "2027-02-24",
+      "principalId": "sancti:02-24:2:r",
+      "name": "St. Matthias",
+      "rank": "II class",
+      "sourcePath": "Sancti/02-24",
+      "commemorations": [
+        {
+          "name": "Feria IV after the II Sunday of Lent",
+          "path": "Tempora/Quad2-3",
+          "prayerSourcePath": "Tempora/Quad2-3",
+          "rank": "III class"
+        }
+      ],
+      "preface": "MATCH",
+      "ordinarySlotsComplete": true,
+      "preparatoryLessons": 0,
+      "unresolvedSourceMarkers": [],
+      "alleluia": [],
+      "issues": [
+        "TRANSLATION_RIGHTS_PENDING",
+        "EDITORIAL_PENDING",
+        "INDEPENDENT_CREDO_RULE_WITHHELD"
+      ],
+      "status": "STAGED_HELD",
+      "publishable": false,
+      "readerLaunchAllowed": false
+    },
+    {
+      "date": "2027-02-25",
+      "principalId": "tempora:Quad2-4:3:v",
+      "name": "Feria V after the II Sunday of Lent",
+      "rank": "III class",
+      "sourcePath": "Tempora/Quad2-4",
+      "commemorations": [],
+      "preface": "MATCH",
+      "ordinarySlotsComplete": true,
+      "preparatoryLessons": 0,
+      "unresolvedSourceMarkers": [],
+      "alleluia": [],
+      "issues": [
+        "TRANSLATION_RIGHTS_PENDING",
+        "EDITORIAL_PENDING",
+        "INDEPENDENT_CREDO_RULE_WITHHELD",
+        "SUPER_POPULUM_NOT_BOUND_TO_READER"
+      ],
+      "status": "STAGED_HELD",
+      "publishable": false,
+      "readerLaunchAllowed": false
+    },
+    {
+      "date": "2027-02-26",
+      "principalId": "tempora:Quad2-5:3:v",
+      "name": "Feria VI after the II Sunday of Lent",
+      "rank": "III class",
+      "sourcePath": "Tempora/Quad2-5",
+      "commemorations": [],
+      "preface": "MATCH",
+      "ordinarySlotsComplete": true,
+      "preparatoryLessons": 0,
+      "unresolvedSourceMarkers": [],
+      "alleluia": [],
+      "issues": [
+        "TRANSLATION_RIGHTS_PENDING",
+        "EDITORIAL_PENDING",
+        "INDEPENDENT_CREDO_RULE_WITHHELD",
+        "SUPER_POPULUM_NOT_BOUND_TO_READER",
+        "TRACT_NOT_SEPARATELY_NAVIGABLE"
+      ],
+      "status": "STAGED_HELD",
+      "publishable": false,
+      "readerLaunchAllowed": false
+    },
+    {
+      "date": "2027-02-27",
+      "principalId": "tempora:Quad2-6:3:v",
+      "name": "Saturday after the II Sunday of Lent",
+      "rank": "III class",
+      "sourcePath": "Tempora/Quad2-6",
+      "commemorations": [
+        {
+          "name": "St. Gabriel of Our Lady of Sorrows",
+          "path": "Sancti/02-27",
+          "prayerSourcePath": "Sancti/02-27",
+          "rank": "III class"
+        }
+      ],
+      "preface": "MATCH",
+      "ordinarySlotsComplete": true,
+      "preparatoryLessons": 0,
+      "unresolvedSourceMarkers": [],
+      "alleluia": [],
+      "issues": [
+        "TRANSLATION_RIGHTS_PENDING",
+        "EDITORIAL_PENDING",
+        "INDEPENDENT_CREDO_RULE_WITHHELD",
+        "SUPER_POPULUM_NOT_BOUND_TO_READER"
+      ],
+      "status": "STAGED_HELD",
+      "publishable": false,
+      "readerLaunchAllowed": false
+    },
+    {
+      "date": "2027-02-28",
+      "principalId": "tempora:Quad3-0:1:v",
+      "name": "III Sunday of Lent",
+      "rank": "I class",
+      "sourcePath": "Tempora/Quad3-0",
+      "commemorations": [],
+      "preface": "MATCH",
+      "ordinarySlotsComplete": true,
+      "preparatoryLessons": 0,
+      "unresolvedSourceMarkers": [],
+      "alleluia": [],
+      "issues": [
+        "TRANSLATION_RIGHTS_PENDING",
+        "EDITORIAL_PENDING"
+      ],
+      "status": "STAGED_HELD",
+      "publishable": false,
+      "readerLaunchAllowed": false
+    }
+  ],
+  "engineering": {
+    "strictLookupCandidate": "review/integration/strict-mass-existence-lookup.mjs",
+    "status": "EXECUTED_REVIEW_ONLY",
+    "legacyFault": "Transient access failure yields incorrect Sunday and poisons negative cache",
+    "candidateResult": "Error propagates; same resolver retries exact date successfully; confirmed double absence still caches false",
+    "remaining": "Production installation and commemoration transport failure enforcement not performed"
+  },
+  "next": "March 1–14 exact recovery and Ember source editorial corrections; address production transport failure and seasonal chant binding before activation."
+}
