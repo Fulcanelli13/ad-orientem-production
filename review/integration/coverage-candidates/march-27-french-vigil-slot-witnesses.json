@@ -1,0 +1,180 @@
+{
+  "schema": "AO_006K_FRENCH_VIGIL_SLOTS_V1",
+  "date": "2027-03-27",
+  "principalId": "tempora:Quad6-6r:1:vw",
+  "sourcePath": "Tempora/Quad6-6r",
+  "sourceUrl": "https://raw.githubusercontent.com/DivinumOfficium/divinum-officium/126a07f91ede04664108abb6fb20ace3f4de14b9/web/www/missa/Francais/Tempora/Quad6-6r.txt",
+  "sourceBlob": "42e572a7ef9791aca31fe5ffe3971ea2ae1bcd31",
+  "sourceSection": "Prelude",
+  "normalizedWitnessFile": "march-26-27-source-resolved-c.json",
+  "slots": [
+    {
+      "slot": "COLLECT_SET",
+      "headingLine0": 399,
+      "startLine0": 402,
+      "endLineExclusive": 404,
+      "candidate": "Ô Dieu, qui illuminez cette très sainte nuit de la gloire de la résurrection du Seigneur, conservez dans les nouveaux enfants de votre famille l’esprit d’adoption que vous leur avez donné ; afin que, renouvelés de corps et d’esprit, ils vous servent dans l’innocence.\nPar le même Notre-Seigneur Jésus-Christ, votre Fils, qui vit et règne avec vous dans l’unité du Saint-Esprit, Dieu, dans tous les siècles des siècles. Ainsi soit-il.",
+      "status": "REVIEW_ONLY",
+      "normalizedTargetPreviouslyMissing": true
+    },
+    {
+      "slot": "EPISTLE_OR_LESSON",
+      "headingLine0": 406,
+      "startLine0": 407,
+      "endLineExclusive": 410,
+      "candidate": "Lectio Epistolæ beati Pauli apostoli ad Colossenses.\nCol 3:1-4\nMes frères, si vous êtes ressuscités avec le Christ, recherchez les choses qui sont en haut, où le Christ est assis à la droite de Dieu ; ayez du goût pour les choses d’en haut, non pour celles qui sont sur la terre. Car vous êtes morts, et votre vie est cachée avec le Christ en Dieu. Lorsque le Christ, votre vie, apparaîtra, alors vous apparaîtrez vous aussi avec lui dans la gloire.",
+      "status": "REVIEW_ONLY",
+      "normalizedTargetPreviouslyMissing": true
+    },
+    {
+      "slot": "GRADUAL",
+      "headingLine0": 428,
+      "startLine0": 428,
+      "endLineExclusive": 431,
+      "candidate": "Ps. 116\n℣. Nations, louez toutes le Seigneur ; peuples, louez-le tous.\n℣. Car sa miséricorde a été affermie sur nous, et la vérité du Seigneur demeure éternellement.",
+      "status": "REVIEW_ONLY",
+      "normalizedTargetPreviouslyMissing": true
+    },
+    {
+      "slot": "GOSPEL",
+      "headingLine0": 433,
+      "startLine0": 445,
+      "endLineExclusive": 449,
+      "candidate": "℣. Sequéntia ✠ sancti Evangélii secúndum Matthǽum.\n℟. Gloire à vous, Seigneur.\nMatt, 28. 1-7\nLe sabbat passé, lorsque le premier jour de la semaine commençait à luire, Marie-Madeleine et l’autre Marie vinrent pour voir le sépulcre. Et voici qu’il se fit un grand tremblement de terre ; car un ange du Seigneur descendit du ciel, et s’approchant, il renversa la pierre et s’assit dessus. Son visage était comme l’éclair, et son vêtement comme la neige. A cause de lui les gardes furent atterrés d’effroi, et devinrent comme morts Mais l’ange, prenant la parole, dit aux femmes : Ne craignez point, vous ; car je sais que vous cherchez Jésus qui a été crucifié. Il n’est point ici : car il est ressuscité, comme il l’avait dit. Venez, et voyez le lieu où le Seigneur avait été mis. Et hâtez-vous d’aller dire à ses disciples qu’il est ressuscité, et voici qu’il vous précède en Galilée ; c’est là que vous le verrez. Voici, je vous l’ai prédit.",
+      "status": "REVIEW_ONLY",
+      "normalizedTargetPreviouslyMissing": true
+    },
+    {
+      "slot": "SECRET_SET",
+      "headingLine0": 505,
+      "startLine0": 506,
+      "endLineExclusive": 508,
+      "candidate": "℣. Agréez, nous vous en supplions. Seigneur, les prières de votre peuple avec l’oblation de ces hosties, en sorte qu’empreintes de l’esprit du mystère pascal, elles nous servent, grâce à votre action, de remède pour l’éternité.\nPar Notre-Seigneur Jésus-Christ, votre Fils, qui, étant Dieu, vit et règne avec vous dans l’unité du Saint-Esprit, dans tous les siècles des siècles. Ainsi soit-il.",
+      "status": "REVIEW_ONLY",
+      "normalizedTargetPreviouslyMissing": true
+    },
+    {
+      "slot": "POSTCOMMUNION_SET",
+      "headingLine0": 699,
+      "startLine0": 702,
+      "endLineExclusive": 704,
+      "candidate": "Répandez en nous, Seigneur, l’esprit de votre charité ; afin que ceux que vous avez rassasiés dans les mystères de Pâques soient établis par votre grâce dans une parfaite union.\nPar Notre-Seigneur Jésus-Christ, votre Fils, qui vit et règne avec vous dans l’unité du même Saint-Esprit, Dieu, dans tous les siècles des siècles. Ainsi soit-il.",
+      "status": "REVIEW_ONLY",
+      "normalizedTargetPreviouslyMissing": true
+    }
+  ],
+  "checks": [
+    {
+      "name": "COLLECT_SET heading matches",
+      "pass": true
+    },
+    {
+      "name": "COLLECT_SET heading unique",
+      "pass": true
+    },
+    {
+      "name": "COLLECT_SET exact source phrase",
+      "pass": true
+    },
+    {
+      "name": "COLLECT_SET no empty or unresolved reference lines",
+      "pass": true
+    },
+    {
+      "name": "EPISTLE_OR_LESSON heading matches",
+      "pass": true
+    },
+    {
+      "name": "EPISTLE_OR_LESSON heading unique",
+      "pass": true
+    },
+    {
+      "name": "EPISTLE_OR_LESSON exact source phrase",
+      "pass": true
+    },
+    {
+      "name": "EPISTLE_OR_LESSON no empty or unresolved reference lines",
+      "pass": true
+    },
+    {
+      "name": "GRADUAL heading matches",
+      "pass": true
+    },
+    {
+      "name": "GRADUAL heading unique",
+      "pass": true
+    },
+    {
+      "name": "GRADUAL exact source phrase",
+      "pass": true
+    },
+    {
+      "name": "GRADUAL no empty or unresolved reference lines",
+      "pass": true
+    },
+    {
+      "name": "GOSPEL heading matches",
+      "pass": true
+    },
+    {
+      "name": "GOSPEL heading unique",
+      "pass": true
+    },
+    {
+      "name": "GOSPEL exact source phrase",
+      "pass": true
+    },
+    {
+      "name": "GOSPEL no empty or unresolved reference lines",
+      "pass": true
+    },
+    {
+      "name": "SECRET_SET heading matches",
+      "pass": true
+    },
+    {
+      "name": "SECRET_SET heading unique",
+      "pass": true
+    },
+    {
+      "name": "SECRET_SET exact source phrase",
+      "pass": true
+    },
+    {
+      "name": "SECRET_SET no empty or unresolved reference lines",
+      "pass": true
+    },
+    {
+      "name": "POSTCOMMUNION_SET heading matches",
+      "pass": true
+    },
+    {
+      "name": "POSTCOMMUNION_SET heading unique",
+      "pass": true
+    },
+    {
+      "name": "POSTCOMMUNION_SET exact source phrase",
+      "pass": true
+    },
+    {
+      "name": "POSTCOMMUNION_SET no empty or unresolved reference lines",
+      "pass": true
+    },
+    {
+      "name": "all six missing French normalized slots represented",
+      "pass": true
+    },
+    {
+      "name": "original source witness present",
+      "pass": true
+    }
+  ],
+  "publishable": false,
+  "readerLaunchAllowed": false,
+  "limitations": [
+    "Extracted text from normalized combined Prelude, not a newly authored translation.",
+    "Epistle and Gospel introductions and prayer conclusions need independent editorial alignment; Alleluia threefold intonation separately bound, not duplicated in Gradual.",
+    "Postcommunion uses its own liturgical sequence after Lauds. No ordinary-Mass launch or automatic slot injection.",
+    "No rights or publication approval."
+  ]
+}
