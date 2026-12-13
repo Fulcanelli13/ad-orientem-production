@@ -1,0 +1,347 @@
+{
+  "schema": "AO_INTEGRATION_006E_REVIEW_V1",
+  "baseline": "d28f22760ba4e72062b93a7ec400226b8c0c0b3e",
+  "publishable": false,
+  "productionChanged": false,
+  "coverage": {
+    "calendarDates": 735,
+    "activeMassDates": 101,
+    "activeFormularies": 105,
+    "previousStagedDates": 5,
+    "newStagedDates": 9,
+    "newOrdinarySlotsComplete": 8,
+    "newOrdinarySlotsIncomplete": 1,
+    "totalStagedDates": 14,
+    "unrecoveredDates": 620,
+    "activeMissingDates": 634,
+    "extraPartialDate": "2027-02-15",
+    "extraPartialDateCountedAsStaged": false
+  },
+  "qualification": {
+    "structural": {
+      "pass": 555,
+      "total": 555
+    },
+    "sourceIntegrity": {
+      "pass": 144,
+      "total": 144,
+      "actualGitBlobDigests": 99,
+      "negativeCacheRecords": 45
+    },
+    "guard": {
+      "pass": 29,
+      "total": 29
+    },
+    "runtimeReplayUnpinnedRequests": 0,
+    "device": "NOT_EXECUTED",
+    "fullAppArchiveImport": "NOT_EXECUTED"
+  },
+  "witnesses": {
+    "review": "36e3f29ecbc96b2c2451ddda985eed19cc885b45",
+    "integrity": "b51a8248e3f9be5efaf5e2482fcd7f5a699563f2",
+    "guard": "b52de15b6757535be031059035e0571b4247776d",
+    "targeted": "c4424faa436a73821ef5184fb24daf335d32c6fd"
+  },
+  "records": [
+    {
+      "date": "2027-02-06",
+      "principalId": "sancti:02-06:3:w",
+      "sourcePath": "Sancti/02-06",
+      "name": "St. Titus",
+      "rank": "III class",
+      "status": "STAGED_HELD",
+      "ordinarySlotsComplete": true,
+      "preface": "WITHHELD",
+      "commemorations": [
+        "St. Dorothy"
+      ],
+      "issues": [
+        "TRANSLATION_RIGHTS_PENDING",
+        "EDITORIAL_PENDING",
+        "PREFACE_SELECTION_WITHHELD",
+        "COMMON_PREFACE_FRENCH_SEMANTIC_MISMATCH",
+        "PRE_LENT_SEASONAL_ALLELUIA_REVIEW_REQUIRED"
+      ],
+      "alleluia": [
+        {
+          "slot": "GRADUAL",
+          "language": "la"
+        },
+        {
+          "slot": "GRADUAL",
+          "language": "en"
+        },
+        {
+          "slot": "GRADUAL",
+          "language": "fr"
+        },
+        {
+          "slot": "OFFERTORY",
+          "language": "la"
+        },
+        {
+          "slot": "COMMUNION",
+          "language": "la"
+        },
+        {
+          "slot": "COMMUNION",
+          "language": "en"
+        }
+      ],
+      "readerLaunchAllowed": false,
+      "publishable": false
+    },
+    {
+      "date": "2027-02-07",
+      "principalId": "tempora:Quadp3-0:2:v",
+      "sourcePath": "Tempora/Quadp3-0",
+      "name": "Quinquagesima Sunday",
+      "rank": "II class",
+      "status": "STAGED_HELD",
+      "ordinarySlotsComplete": true,
+      "preface": "MATCH",
+      "commemorations": [],
+      "issues": [
+        "TRANSLATION_RIGHTS_PENDING",
+        "EDITORIAL_PENDING",
+        "TRACT_PRESENT_IN_COMBINED_GRADUAL_NOT_SEPARATE_READER_CARD"
+      ],
+      "alleluia": [],
+      "readerLaunchAllowed": false,
+      "publishable": false
+    },
+    {
+      "date": "2027-02-08",
+      "principalId": "sancti:02-08:3:w",
+      "sourcePath": "Sancti/02-08",
+      "name": "St. John of Matha",
+      "rank": "III class",
+      "status": "STAGED_HELD",
+      "ordinarySlotsComplete": false,
+      "preface": "WITHHELD",
+      "commemorations": [],
+      "issues": [
+        "TRANSLATION_RIGHTS_PENDING",
+        "EDITORIAL_PENDING",
+        "PREFACE_SELECTION_WITHHELD",
+        "COMMON_PREFACE_FRENCH_SEMANTIC_MISMATCH",
+        "INTROIT:language status mismatch",
+        "INTROIT:missing",
+        "PRE_LENT_SEASONAL_ALLELUIA_REVIEW_REQUIRED",
+        "FRENCH_INTROIT_PSALM_VERSE_UNTRANSLATED",
+        "C4C_TRILINGUAL_DONOR_WITNESSES_PENDING_ADJUDICATION"
+      ],
+      "alleluia": [
+        {
+          "slot": "GRADUAL",
+          "language": "la"
+        },
+        {
+          "slot": "GRADUAL",
+          "language": "en"
+        },
+        {
+          "slot": "GRADUAL",
+          "language": "fr"
+        },
+        {
+          "slot": "COMMUNION",
+          "language": "la"
+        },
+        {
+          "slot": "COMMUNION",
+          "language": "en"
+        },
+        {
+          "slot": "COMMUNION",
+          "language": "fr"
+        }
+      ],
+      "readerLaunchAllowed": false,
+      "publishable": false
+    },
+    {
+      "date": "2027-02-09",
+      "principalId": "sancti:02-09:3:w",
+      "sourcePath": "Sancti/02-09",
+      "name": "St. Cyril of Alexandria",
+      "rank": "III class",
+      "status": "STAGED_HELD",
+      "ordinarySlotsComplete": true,
+      "preface": "WITHHELD",
+      "commemorations": [
+        "St. Appollonia"
+      ],
+      "issues": [
+        "TRANSLATION_RIGHTS_PENDING",
+        "EDITORIAL_PENDING",
+        "PREFACE_SELECTION_WITHHELD",
+        "COMMON_PREFACE_FRENCH_SEMANTIC_MISMATCH",
+        "PRE_LENT_SEASONAL_ALLELUIA_REVIEW_REQUIRED"
+      ],
+      "alleluia": [
+        {
+          "slot": "INTROIT",
+          "language": "la"
+        },
+        {
+          "slot": "INTROIT",
+          "language": "en"
+        },
+        {
+          "slot": "INTROIT",
+          "language": "fr"
+        },
+        {
+          "slot": "GRADUAL",
+          "language": "la"
+        },
+        {
+          "slot": "GRADUAL",
+          "language": "en"
+        },
+        {
+          "slot": "GRADUAL",
+          "language": "fr"
+        },
+        {
+          "slot": "OFFERTORY",
+          "language": "la"
+        },
+        {
+          "slot": "OFFERTORY",
+          "language": "en"
+        },
+        {
+          "slot": "OFFERTORY",
+          "language": "fr"
+        },
+        {
+          "slot": "COMMUNION",
+          "language": "la"
+        },
+        {
+          "slot": "COMMUNION",
+          "language": "en"
+        },
+        {
+          "slot": "COMMUNION",
+          "language": "fr"
+        }
+      ],
+      "readerLaunchAllowed": false,
+      "publishable": false
+    },
+    {
+      "date": "2027-02-10",
+      "principalId": "tempora:Quadp3-3:1:v",
+      "sourcePath": "Tempora/Quadp3-3",
+      "name": "Ash Wednesday",
+      "rank": "I class",
+      "status": "STAGED_HELD",
+      "ordinarySlotsComplete": true,
+      "preface": "MATCH",
+      "commemorations": [],
+      "issues": [
+        "TRANSLATION_RIGHTS_PENDING",
+        "EDITORIAL_PENDING",
+        "INDEPENDENT_CREDO_RULE_WITHHELD",
+        "ASH_BLESSING_PRELUDE_AND_ALIAS_NEED_DEDUPLICATION",
+        "ENGLISH_RUBRIC_AND_RESPONSES_INCOMPLETE",
+        "SPECIAL_RITE_NOT_BOUND_TO_READER",
+        "SUPER_POPULUM_RETAINED_IN_SOURCE_NOT_BOUND_TO_READER"
+      ],
+      "alleluia": [],
+      "readerLaunchAllowed": false,
+      "publishable": false
+    },
+    {
+      "date": "2027-02-11",
+      "principalId": "tempora:Quadp3-4:3:v",
+      "sourcePath": "Tempora/Quadp3-4",
+      "name": "Feria V after Ash Wednesday",
+      "rank": "III class",
+      "status": "STAGED_HELD",
+      "ordinarySlotsComplete": true,
+      "preface": "MATCH",
+      "commemorations": [
+        "Our Lady of Lourdes"
+      ],
+      "issues": [
+        "TRANSLATION_RIGHTS_PENDING",
+        "EDITORIAL_PENDING",
+        "INDEPENDENT_CREDO_RULE_WITHHELD",
+        "SUPER_POPULUM_RETAINED_IN_SOURCE_NOT_BOUND_TO_READER"
+      ],
+      "alleluia": [],
+      "readerLaunchAllowed": false,
+      "publishable": false
+    },
+    {
+      "date": "2027-02-12",
+      "principalId": "tempora:Quadp3-5:3:v",
+      "sourcePath": "Tempora/Quadp3-5",
+      "name": "Feria VI after Ash Wednesday",
+      "rank": "III class",
+      "status": "STAGED_HELD",
+      "ordinarySlotsComplete": true,
+      "preface": "MATCH",
+      "commemorations": [
+        "Seven Holy Servite Founders"
+      ],
+      "issues": [
+        "TRANSLATION_RIGHTS_PENDING",
+        "EDITORIAL_PENDING",
+        "INDEPENDENT_CREDO_RULE_WITHHELD",
+        "TRACT_PRESENT_IN_COMBINED_GRADUAL_NOT_SEPARATE_READER_CARD",
+        "SUPER_POPULUM_RETAINED_IN_SOURCE_NOT_BOUND_TO_READER"
+      ],
+      "alleluia": [],
+      "readerLaunchAllowed": false,
+      "publishable": false
+    },
+    {
+      "date": "2027-02-13",
+      "principalId": "tempora:Quadp3-6:3:v",
+      "sourcePath": "Tempora/Quadp3-6",
+      "name": "Saturday after Ash Wednesday",
+      "rank": "III class",
+      "status": "STAGED_HELD",
+      "ordinarySlotsComplete": true,
+      "preface": "MATCH",
+      "commemorations": [],
+      "issues": [
+        "TRANSLATION_RIGHTS_PENDING",
+        "EDITORIAL_PENDING",
+        "INDEPENDENT_CREDO_RULE_WITHHELD",
+        "SUPER_POPULUM_RETAINED_IN_SOURCE_NOT_BOUND_TO_READER"
+      ],
+      "alleluia": [],
+      "readerLaunchAllowed": false,
+      "publishable": false
+    },
+    {
+      "date": "2027-02-14",
+      "principalId": "tempora:Quad1-0:1:v",
+      "sourcePath": "Tempora/Quad1-0",
+      "name": "I Sunday of Lent",
+      "rank": "I class",
+      "status": "STAGED_HELD",
+      "ordinarySlotsComplete": true,
+      "preface": "MATCH",
+      "commemorations": [],
+      "issues": [
+        "TRANSLATION_RIGHTS_PENDING",
+        "EDITORIAL_PENDING"
+      ],
+      "alleluia": [],
+      "readerLaunchAllowed": false,
+      "publishable": false
+    }
+  ],
+  "systemicDefect": {
+    "id": "AO_006E_TRANSIENT_SOURCE_FAILURE_FALLBACK",
+    "finding": "The original runtime catches source-existence lookup exceptions and treats them as absent. Three early passes reported ready using the wrong Quinquagesima Sunday path for Lenten weekdays; two lost commemorations. Final pinned replay recovered exact paths and all expected commemorations; review guard rejects the early results. No production runtime patch applied."
+  },
+  "next": "Complete February 15 commemoration source chain, then recover February 16–28 including Ember days; resolve seasonal chant/Praefatio and special-rite binding holds separately."
+}
