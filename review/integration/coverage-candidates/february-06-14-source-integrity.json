@@ -1,0 +1,871 @@
+{
+  "schema": "AO_006E_SOURCE_INTEGRITY_V1",
+  "publishable": false,
+  "sha1EmptyBlobSelfTest": true,
+  "checks": [
+    {
+      "url": "https://raw.githubusercontent.com/mmolenda/missalemeum/f43359b7a79a5a299158651eedf75cdaf0e43c94/backend/api/constants/common.py",
+      "pin": "803f581181ed3367068239c732dbb70fe5fdd64c",
+      "pass": true,
+      "actual": "803f581181ed3367068239c732dbb70fe5fdd64c"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/mmolenda/missalemeum/f43359b7a79a5a299158651eedf75cdaf0e43c94/backend/api/constants/la/blocks.py",
+      "pin": "06bbdba52294f607b517a7711229bda13a6e8b50",
+      "pass": true,
+      "actual": "06bbdba52294f607b517a7711229bda13a6e8b50"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/mmolenda/missalemeum/f43359b7a79a5a299158651eedf75cdaf0e43c94/backend/api/constants/en/translation.py",
+      "pin": "3d4f32c0e45fb8a1d73b2770cec78f5149bdf5bd",
+      "pass": true,
+      "actual": "3d4f32c0e45fb8a1d73b2770cec78f5149bdf5bd"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/mmolenda/missalemeum/f43359b7a79a5a299158651eedf75cdaf0e43c94/backend/resources/divinum-officium-local/web/www/missa/Latin/Sancti/02-06.txt",
+      "pin": "130fd0950e39013802341a057c6b3a342811747b",
+      "pass": true,
+      "actual": "130fd0950e39013802341a057c6b3a342811747b"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/DivinumOfficium/divinum-officium/126a07f91ede04664108abb6fb20ace3f4de14b9/web/www/missa/Latin/Sancti/02-06.txt",
+      "pin": "7e2e822e6b783a4fbe03d86ec1316a94139d4686",
+      "pass": true,
+      "actual": "7e2e822e6b783a4fbe03d86ec1316a94139d4686"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/DivinumOfficium/divinum-officium/126a07f91ede04664108abb6fb20ace3f4de14b9/web/www/missa/Latin/Commune/C4.txt",
+      "pin": null,
+      "pass": true,
+      "actual": null
+    },
+    {
+      "url": "https://raw.githubusercontent.com/DivinumOfficium/divinum-officium/126a07f91ede04664108abb6fb20ace3f4de14b9/obsolete/missa/Latin/Commune/C4.txt",
+      "pin": "6e1e8e850a71aae0d7311319ad2bb4e9e8cc5339",
+      "pass": true,
+      "actual": "6e1e8e850a71aae0d7311319ad2bb4e9e8cc5339"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/DivinumOfficium/divinum-officium/126a07f91ede04664108abb6fb20ace3f4de14b9/web/www/missa/Latin/Commune/C2-1.txt",
+      "pin": null,
+      "pass": true,
+      "actual": null
+    },
+    {
+      "url": "https://raw.githubusercontent.com/DivinumOfficium/divinum-officium/126a07f91ede04664108abb6fb20ace3f4de14b9/obsolete/missa/Latin/Commune/C2-1.txt",
+      "pin": null,
+      "pass": true,
+      "actual": null
+    },
+    {
+      "url": "https://raw.githubusercontent.com/DivinumOfficium/divinum-officium/126a07f91ede04664108abb6fb20ace3f4de14b9/web/www/horas/Latin/Commune/C2-1.txt",
+      "pin": "f173b03bf7604eda5ab0ac3535e45a4cffd34322",
+      "pass": true,
+      "actual": "f173b03bf7604eda5ab0ac3535e45a4cffd34322"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/DivinumOfficium/divinum-officium/126a07f91ede04664108abb6fb20ace3f4de14b9/web/www/missa/Latin/Commune/C2.txt",
+      "pin": null,
+      "pass": true,
+      "actual": null
+    },
+    {
+      "url": "https://raw.githubusercontent.com/DivinumOfficium/divinum-officium/126a07f91ede04664108abb6fb20ace3f4de14b9/obsolete/missa/Latin/Commune/C2.txt",
+      "pin": "3a7ff57f6c4f1da2fa61aef633cf6c0a3ea93ba9",
+      "pass": true,
+      "actual": "3a7ff57f6c4f1da2fa61aef633cf6c0a3ea93ba9"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/mmolenda/missalemeum/f43359b7a79a5a299158651eedf75cdaf0e43c94/backend/resources/divinum-officium-local/web/www/missa/English/Sancti/02-06.txt",
+      "pin": "5e142eea9bd368dac1968605a86158041e13b158",
+      "pass": true,
+      "actual": "5e142eea9bd368dac1968605a86158041e13b158"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/DivinumOfficium/divinum-officium/126a07f91ede04664108abb6fb20ace3f4de14b9/web/www/missa/English/Sancti/02-06.txt",
+      "pin": "cc3b062d5a92ae449c0462acc538f2893d78db35",
+      "pass": true,
+      "actual": "cc3b062d5a92ae449c0462acc538f2893d78db35"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/DivinumOfficium/divinum-officium/126a07f91ede04664108abb6fb20ace3f4de14b9/web/www/missa/English/Commune/C2.txt",
+      "pin": null,
+      "pass": true,
+      "actual": null
+    },
+    {
+      "url": "https://raw.githubusercontent.com/DivinumOfficium/divinum-officium/126a07f91ede04664108abb6fb20ace3f4de14b9/obsolete/missa/English/Commune/C2.txt",
+      "pin": "892208ef90022f876c20677bd4df42ea74bd97a5",
+      "pass": true,
+      "actual": "892208ef90022f876c20677bd4df42ea74bd97a5"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/DivinumOfficium/divinum-officium/126a07f91ede04664108abb6fb20ace3f4de14b9/web/www/missa/English/Commune/C4.txt",
+      "pin": null,
+      "pass": true,
+      "actual": null
+    },
+    {
+      "url": "https://raw.githubusercontent.com/DivinumOfficium/divinum-officium/126a07f91ede04664108abb6fb20ace3f4de14b9/obsolete/missa/English/Commune/C4.txt",
+      "pin": "99dd18a92fdcfb7215c6be1f58bce5c21ce6c6e3",
+      "pass": true,
+      "actual": "99dd18a92fdcfb7215c6be1f58bce5c21ce6c6e3"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/mmolenda/missalemeum/f43359b7a79a5a299158651eedf75cdaf0e43c94/backend/resources/divinum-officium-local/web/www/missa/Francais/Sancti/02-06.txt",
+      "pin": null,
+      "pass": true,
+      "actual": null
+    },
+    {
+      "url": "https://raw.githubusercontent.com/DivinumOfficium/divinum-officium/126a07f91ede04664108abb6fb20ace3f4de14b9/web/www/missa/Francais/Sancti/02-06.txt",
+      "pin": "f5f6a50b1f8bebccc8daf7d6ac96decc3055db3b",
+      "pass": true,
+      "actual": "f5f6a50b1f8bebccc8daf7d6ac96decc3055db3b"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/DivinumOfficium/divinum-officium/126a07f91ede04664108abb6fb20ace3f4de14b9/web/www/missa/Latin/Ordo/Prefationes.txt",
+      "pin": "607d4f170d72a889c1cdf329a6c501ff8b38b380",
+      "pass": true,
+      "actual": "607d4f170d72a889c1cdf329a6c501ff8b38b380"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/DivinumOfficium/divinum-officium/126a07f91ede04664108abb6fb20ace3f4de14b9/web/www/missa/English/Ordo/Prefationes.txt",
+      "pin": "859cb9b6eb04bd15018e824ad8c5c941d63db9c8",
+      "pass": true,
+      "actual": "859cb9b6eb04bd15018e824ad8c5c941d63db9c8"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/DivinumOfficium/divinum-officium/126a07f91ede04664108abb6fb20ace3f4de14b9/web/www/missa/Francais/Ordo/Prefationes.txt",
+      "pin": "57b1e0374bb42e877d5ac2f8853cf3fab875f8bd",
+      "pass": true,
+      "actual": "57b1e0374bb42e877d5ac2f8853cf3fab875f8bd"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/mmolenda/missalemeum/f43359b7a79a5a299158651eedf75cdaf0e43c94/backend/resources/divinum-officium-local/web/www/missa/Latin/Sancti/02-06o.txt",
+      "pin": "a7441f63949bb3cd1c3f01a7fe8fcffe961c97d3",
+      "pass": true,
+      "actual": "a7441f63949bb3cd1c3f01a7fe8fcffe961c97d3"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/DivinumOfficium/divinum-officium/126a07f91ede04664108abb6fb20ace3f4de14b9/web/www/missa/Latin/Sancti/02-06o.txt",
+      "pin": "7e456a2ad8466417157e8145651c4af820faf901",
+      "pass": true,
+      "actual": "7e456a2ad8466417157e8145651c4af820faf901"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/DivinumOfficium/divinum-officium/126a07f91ede04664108abb6fb20ace3f4de14b9/web/www/missa/Latin/Commune/C6-1.txt",
+      "pin": null,
+      "pass": true,
+      "actual": null
+    },
+    {
+      "url": "https://raw.githubusercontent.com/DivinumOfficium/divinum-officium/126a07f91ede04664108abb6fb20ace3f4de14b9/obsolete/missa/Latin/Commune/C6-1.txt",
+      "pin": null,
+      "pass": true,
+      "actual": null
+    },
+    {
+      "url": "https://raw.githubusercontent.com/DivinumOfficium/divinum-officium/126a07f91ede04664108abb6fb20ace3f4de14b9/web/www/horas/Latin/Commune/C6-1.txt",
+      "pin": "240e6a498420873f27625e3fb947ea092d615205",
+      "pass": true,
+      "actual": "240e6a498420873f27625e3fb947ea092d615205"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/mmolenda/missalemeum/f43359b7a79a5a299158651eedf75cdaf0e43c94/backend/resources/divinum-officium-local/web/www/missa/English/Sancti/02-06o.txt",
+      "pin": "cfc06e9b79313a1cc2e63124da0f5db8798c15c1",
+      "pass": true,
+      "actual": "cfc06e9b79313a1cc2e63124da0f5db8798c15c1"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/DivinumOfficium/divinum-officium/126a07f91ede04664108abb6fb20ace3f4de14b9/web/www/missa/English/Sancti/02-06o.txt",
+      "pin": "ccf74c5579961f39bfa718dffd0fd3df5ea6df43",
+      "pass": true,
+      "actual": "ccf74c5579961f39bfa718dffd0fd3df5ea6df43"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/DivinumOfficium/divinum-officium/126a07f91ede04664108abb6fb20ace3f4de14b9/web/www/missa/English/Commune/C6-1.txt",
+      "pin": null,
+      "pass": true,
+      "actual": null
+    },
+    {
+      "url": "https://raw.githubusercontent.com/DivinumOfficium/divinum-officium/126a07f91ede04664108abb6fb20ace3f4de14b9/obsolete/missa/English/Commune/C6-1.txt",
+      "pin": null,
+      "pass": true,
+      "actual": null
+    },
+    {
+      "url": "https://raw.githubusercontent.com/DivinumOfficium/divinum-officium/126a07f91ede04664108abb6fb20ace3f4de14b9/web/www/horas/English/Commune/C6-1.txt",
+      "pin": "d06742adad543249cf1e483a99bfcbf0453a27f5",
+      "pass": true,
+      "actual": "d06742adad543249cf1e483a99bfcbf0453a27f5"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/mmolenda/missalemeum/f43359b7a79a5a299158651eedf75cdaf0e43c94/backend/resources/divinum-officium-local/web/www/missa/Francais/Sancti/02-06o.txt",
+      "pin": null,
+      "pass": true,
+      "actual": null
+    },
+    {
+      "url": "https://raw.githubusercontent.com/DivinumOfficium/divinum-officium/126a07f91ede04664108abb6fb20ace3f4de14b9/web/www/missa/Francais/Sancti/02-06o.txt",
+      "pin": "6c2441978e82c8a8821fb4ff12c514c175580d8d",
+      "pass": true,
+      "actual": "6c2441978e82c8a8821fb4ff12c514c175580d8d"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/DivinumOfficium/divinum-officium/126a07f91ede04664108abb6fb20ace3f4de14b9/web/www/missa/Francais/Commune/C6-1.txt",
+      "pin": null,
+      "pass": true,
+      "actual": null
+    },
+    {
+      "url": "https://raw.githubusercontent.com/DivinumOfficium/divinum-officium/126a07f91ede04664108abb6fb20ace3f4de14b9/obsolete/missa/French/Commune/C6-1.txt",
+      "pin": null,
+      "pass": true,
+      "actual": null
+    },
+    {
+      "url": "https://raw.githubusercontent.com/DivinumOfficium/divinum-officium/126a07f91ede04664108abb6fb20ace3f4de14b9/web/www/horas/Francais/Commune/C6-1.txt",
+      "pin": "803f35aa64d214fb6fb34c5feadc88884bbd1d41",
+      "pass": true,
+      "actual": "803f35aa64d214fb6fb34c5feadc88884bbd1d41"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/mmolenda/missalemeum/f43359b7a79a5a299158651eedf75cdaf0e43c94/backend/resources/divinum-officium-local/web/www/missa/Latin/Tempora/Quadp3-0.txt",
+      "pin": "3468cd3a6be75d06595981f9af260753dd14be0b",
+      "pass": true,
+      "actual": "3468cd3a6be75d06595981f9af260753dd14be0b"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/DivinumOfficium/divinum-officium/126a07f91ede04664108abb6fb20ace3f4de14b9/web/www/missa/Latin/Tempora/Quadp3-0.txt",
+      "pin": "ba4351128591379e04108d4a32d16ccc7ce15bb1",
+      "pass": true,
+      "actual": "ba4351128591379e04108d4a32d16ccc7ce15bb1"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/DivinumOfficium/divinum-officium/126a07f91ede04664108abb6fb20ace3f4de14b9/web/www/missa/Latin/Tempora/Epi3-0.txt",
+      "pin": "a1c27338ee6b8678f1bdb3bc956857723c3e7e29",
+      "pass": true,
+      "actual": "a1c27338ee6b8678f1bdb3bc956857723c3e7e29"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/mmolenda/missalemeum/f43359b7a79a5a299158651eedf75cdaf0e43c94/backend/resources/divinum-officium-local/web/www/missa/English/Tempora/Quadp3-0.txt",
+      "pin": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+      "pass": true,
+      "actual": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/DivinumOfficium/divinum-officium/126a07f91ede04664108abb6fb20ace3f4de14b9/web/www/missa/English/Tempora/Quadp3-0.txt",
+      "pin": "798c23202575864b8de57c124738d643fdd8c3a5",
+      "pass": true,
+      "actual": "798c23202575864b8de57c124738d643fdd8c3a5"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/mmolenda/missalemeum/f43359b7a79a5a299158651eedf75cdaf0e43c94/backend/resources/divinum-officium-local/web/www/missa/Francais/Tempora/Quadp3-0.txt",
+      "pin": null,
+      "pass": true,
+      "actual": null
+    },
+    {
+      "url": "https://raw.githubusercontent.com/DivinumOfficium/divinum-officium/126a07f91ede04664108abb6fb20ace3f4de14b9/web/www/missa/Francais/Tempora/Quadp3-0.txt",
+      "pin": "a01462040fea4953d673e20ddf71e6b11339b265",
+      "pass": true,
+      "actual": "a01462040fea4953d673e20ddf71e6b11339b265"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/mmolenda/missalemeum/f43359b7a79a5a299158651eedf75cdaf0e43c94/backend/resources/divinum-officium-local/web/www/missa/Latin/Sancti/02-08.txt",
+      "pin": "8e07d685e6acbdc345b940684a47894928546897",
+      "pass": true,
+      "actual": "8e07d685e6acbdc345b940684a47894928546897"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/DivinumOfficium/divinum-officium/126a07f91ede04664108abb6fb20ace3f4de14b9/web/www/missa/Latin/Sancti/02-08.txt",
+      "pin": "9b59d2dbed3ed1c9815c3da175cfdd2f4e129d1f",
+      "pass": true,
+      "actual": "9b59d2dbed3ed1c9815c3da175cfdd2f4e129d1f"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/DivinumOfficium/divinum-officium/126a07f91ede04664108abb6fb20ace3f4de14b9/web/www/missa/Latin/Commune/C5.txt",
+      "pin": null,
+      "pass": true,
+      "actual": null
+    },
+    {
+      "url": "https://raw.githubusercontent.com/DivinumOfficium/divinum-officium/126a07f91ede04664108abb6fb20ace3f4de14b9/obsolete/missa/Latin/Commune/C5.txt",
+      "pin": "47a2c9cc6ab23e645d4978492417329f461d27bf",
+      "pass": true,
+      "actual": "47a2c9cc6ab23e645d4978492417329f461d27bf"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/DivinumOfficium/divinum-officium/126a07f91ede04664108abb6fb20ace3f4de14b9/web/www/missa/Latin/Commune/C4c.txt",
+      "pin": null,
+      "pass": true,
+      "actual": null
+    },
+    {
+      "url": "https://raw.githubusercontent.com/DivinumOfficium/divinum-officium/126a07f91ede04664108abb6fb20ace3f4de14b9/obsolete/missa/Latin/Commune/C4c.txt",
+      "pin": "32cbb833756b227293f889a2aa03640159ffdc0a",
+      "pass": true,
+      "actual": "32cbb833756b227293f889a2aa03640159ffdc0a"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/DivinumOfficium/divinum-officium/126a07f91ede04664108abb6fb20ace3f4de14b9/web/www/missa/Latin/Commune/C4-1.txt",
+      "pin": null,
+      "pass": true,
+      "actual": null
+    },
+    {
+      "url": "https://raw.githubusercontent.com/DivinumOfficium/divinum-officium/126a07f91ede04664108abb6fb20ace3f4de14b9/obsolete/missa/Latin/Commune/C4-1.txt",
+      "pin": null,
+      "pass": true,
+      "actual": null
+    },
+    {
+      "url": "https://raw.githubusercontent.com/DivinumOfficium/divinum-officium/126a07f91ede04664108abb6fb20ace3f4de14b9/web/www/horas/Latin/Commune/C4-1.txt",
+      "pin": "da88fe6842966c6b78af29a47dd87206263ff14a",
+      "pass": true,
+      "actual": "da88fe6842966c6b78af29a47dd87206263ff14a"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/mmolenda/missalemeum/f43359b7a79a5a299158651eedf75cdaf0e43c94/backend/resources/divinum-officium-local/web/www/missa/English/Sancti/02-08.txt",
+      "pin": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+      "pass": true,
+      "actual": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/DivinumOfficium/divinum-officium/126a07f91ede04664108abb6fb20ace3f4de14b9/web/www/missa/English/Sancti/02-08.txt",
+      "pin": "d451520110c13d189021c494dcdc63885ac3edc1",
+      "pass": true,
+      "actual": "d451520110c13d189021c494dcdc63885ac3edc1"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/DivinumOfficium/divinum-officium/126a07f91ede04664108abb6fb20ace3f4de14b9/web/www/missa/English/Commune/C5.txt",
+      "pin": null,
+      "pass": true,
+      "actual": null
+    },
+    {
+      "url": "https://raw.githubusercontent.com/DivinumOfficium/divinum-officium/126a07f91ede04664108abb6fb20ace3f4de14b9/obsolete/missa/English/Commune/C5.txt",
+      "pin": "7f5efc3c9412d4d029fad131f43074de065ebdaf",
+      "pass": true,
+      "actual": "7f5efc3c9412d4d029fad131f43074de065ebdaf"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/DivinumOfficium/divinum-officium/126a07f91ede04664108abb6fb20ace3f4de14b9/web/www/missa/English/Commune/C4-1.txt",
+      "pin": null,
+      "pass": true,
+      "actual": null
+    },
+    {
+      "url": "https://raw.githubusercontent.com/DivinumOfficium/divinum-officium/126a07f91ede04664108abb6fb20ace3f4de14b9/obsolete/missa/English/Commune/C4-1.txt",
+      "pin": null,
+      "pass": true,
+      "actual": null
+    },
+    {
+      "url": "https://raw.githubusercontent.com/DivinumOfficium/divinum-officium/126a07f91ede04664108abb6fb20ace3f4de14b9/web/www/horas/English/Commune/C4-1.txt",
+      "pin": "3bdba351272f4ad769eddd7cbd36180884ec819d",
+      "pass": true,
+      "actual": "3bdba351272f4ad769eddd7cbd36180884ec819d"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/mmolenda/missalemeum/f43359b7a79a5a299158651eedf75cdaf0e43c94/backend/resources/divinum-officium-local/web/www/missa/Francais/Sancti/02-08.txt",
+      "pin": null,
+      "pass": true,
+      "actual": null
+    },
+    {
+      "url": "https://raw.githubusercontent.com/DivinumOfficium/divinum-officium/126a07f91ede04664108abb6fb20ace3f4de14b9/web/www/missa/Francais/Sancti/02-08.txt",
+      "pin": "66e6dde5c27c686c9f52a20821ca4bdbeb0fc743",
+      "pass": true,
+      "actual": "66e6dde5c27c686c9f52a20821ca4bdbeb0fc743"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/DivinumOfficium/divinum-officium/126a07f91ede04664108abb6fb20ace3f4de14b9/web/www/missa/Francais/Commune/C5.txt",
+      "pin": null,
+      "pass": true,
+      "actual": null
+    },
+    {
+      "url": "https://raw.githubusercontent.com/DivinumOfficium/divinum-officium/126a07f91ede04664108abb6fb20ace3f4de14b9/obsolete/missa/French/Commune/C5.txt",
+      "pin": "7bb59db6796cd2ac50df3cfb34d52b56e1ec4531",
+      "pass": true,
+      "actual": "7bb59db6796cd2ac50df3cfb34d52b56e1ec4531"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/DivinumOfficium/divinum-officium/126a07f91ede04664108abb6fb20ace3f4de14b9/web/www/missa/Francais/Commune/C2.txt",
+      "pin": null,
+      "pass": true,
+      "actual": null
+    },
+    {
+      "url": "https://raw.githubusercontent.com/DivinumOfficium/divinum-officium/126a07f91ede04664108abb6fb20ace3f4de14b9/obsolete/missa/French/Commune/C2.txt",
+      "pin": "5b8418233512e50c96887345d0813fabc9221c70",
+      "pass": true,
+      "actual": "5b8418233512e50c96887345d0813fabc9221c70"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/DivinumOfficium/divinum-officium/126a07f91ede04664108abb6fb20ace3f4de14b9/web/www/missa/Francais/Commune/C4-1.txt",
+      "pin": null,
+      "pass": true,
+      "actual": null
+    },
+    {
+      "url": "https://raw.githubusercontent.com/DivinumOfficium/divinum-officium/126a07f91ede04664108abb6fb20ace3f4de14b9/obsolete/missa/French/Commune/C4-1.txt",
+      "pin": null,
+      "pass": true,
+      "actual": null
+    },
+    {
+      "url": "https://raw.githubusercontent.com/DivinumOfficium/divinum-officium/126a07f91ede04664108abb6fb20ace3f4de14b9/web/www/horas/Francais/Commune/C4-1.txt",
+      "pin": "55f7609d21ffd16a7415145a6abdfc7fd8e29a37",
+      "pass": true,
+      "actual": "55f7609d21ffd16a7415145a6abdfc7fd8e29a37"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/mmolenda/missalemeum/f43359b7a79a5a299158651eedf75cdaf0e43c94/backend/resources/divinum-officium-local/web/www/missa/Latin/Sancti/02-09.txt",
+      "pin": "a9b60bb373c3181f00f23b190ddede698d907437",
+      "pass": true,
+      "actual": "a9b60bb373c3181f00f23b190ddede698d907437"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/DivinumOfficium/divinum-officium/126a07f91ede04664108abb6fb20ace3f4de14b9/web/www/missa/Latin/Sancti/02-09.txt",
+      "pin": "3f9fd245cdf16dc2c0e407cba1ebb7d7af49768e",
+      "pass": true,
+      "actual": "3f9fd245cdf16dc2c0e407cba1ebb7d7af49768e"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/DivinumOfficium/divinum-officium/126a07f91ede04664108abb6fb20ace3f4de14b9/web/www/missa/Latin/Commune/C4a.txt",
+      "pin": null,
+      "pass": true,
+      "actual": null
+    },
+    {
+      "url": "https://raw.githubusercontent.com/DivinumOfficium/divinum-officium/126a07f91ede04664108abb6fb20ace3f4de14b9/obsolete/missa/Latin/Commune/C4a.txt",
+      "pin": "f9997e3d330bac317f394b6fcb8b0fb97f606bd3",
+      "pass": true,
+      "actual": "f9997e3d330bac317f394b6fcb8b0fb97f606bd3"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/mmolenda/missalemeum/f43359b7a79a5a299158651eedf75cdaf0e43c94/backend/resources/divinum-officium-local/web/www/missa/English/Sancti/02-09.txt",
+      "pin": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+      "pass": true,
+      "actual": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/DivinumOfficium/divinum-officium/126a07f91ede04664108abb6fb20ace3f4de14b9/web/www/missa/English/Sancti/02-09.txt",
+      "pin": "53da616031b4519ed87f7d2e2e88fec374dbf1ca",
+      "pass": true,
+      "actual": "53da616031b4519ed87f7d2e2e88fec374dbf1ca"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/DivinumOfficium/divinum-officium/126a07f91ede04664108abb6fb20ace3f4de14b9/web/www/missa/English/Commune/C4a.txt",
+      "pin": null,
+      "pass": true,
+      "actual": null
+    },
+    {
+      "url": "https://raw.githubusercontent.com/DivinumOfficium/divinum-officium/126a07f91ede04664108abb6fb20ace3f4de14b9/obsolete/missa/English/Commune/C4a.txt",
+      "pin": "6965090e4fbb529c0eec271dd8fea8d037c66987",
+      "pass": true,
+      "actual": "6965090e4fbb529c0eec271dd8fea8d037c66987"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/mmolenda/missalemeum/f43359b7a79a5a299158651eedf75cdaf0e43c94/backend/resources/divinum-officium-local/web/www/missa/Francais/Sancti/02-09.txt",
+      "pin": null,
+      "pass": true,
+      "actual": null
+    },
+    {
+      "url": "https://raw.githubusercontent.com/DivinumOfficium/divinum-officium/126a07f91ede04664108abb6fb20ace3f4de14b9/web/www/missa/Francais/Sancti/02-09.txt",
+      "pin": "d2e8f256048b7b2e756b6ffa64ffc564da5f019d",
+      "pass": true,
+      "actual": "d2e8f256048b7b2e756b6ffa64ffc564da5f019d"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/DivinumOfficium/divinum-officium/126a07f91ede04664108abb6fb20ace3f4de14b9/web/www/missa/Francais/Commune/C4a.txt",
+      "pin": null,
+      "pass": true,
+      "actual": null
+    },
+    {
+      "url": "https://raw.githubusercontent.com/DivinumOfficium/divinum-officium/126a07f91ede04664108abb6fb20ace3f4de14b9/obsolete/missa/French/Commune/C4a.txt",
+      "pin": "f0fd0f9f9242d62dcabffad8291912d0d79f52be",
+      "pass": true,
+      "actual": "f0fd0f9f9242d62dcabffad8291912d0d79f52be"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/DivinumOfficium/divinum-officium/126a07f91ede04664108abb6fb20ace3f4de14b9/web/www/missa/Francais/Commune/C4.txt",
+      "pin": null,
+      "pass": true,
+      "actual": null
+    },
+    {
+      "url": "https://raw.githubusercontent.com/DivinumOfficium/divinum-officium/126a07f91ede04664108abb6fb20ace3f4de14b9/obsolete/missa/French/Commune/C4.txt",
+      "pin": "5be8b9c407a9b9318c94718027ca14e0ba2d6134",
+      "pass": true,
+      "actual": "5be8b9c407a9b9318c94718027ca14e0ba2d6134"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/mmolenda/missalemeum/f43359b7a79a5a299158651eedf75cdaf0e43c94/backend/resources/divinum-officium-local/web/www/missa/Latin/Sancti/02-09o.txt",
+      "pin": "52c38ac362a08d90119d802ae824953757e94e47",
+      "pass": true,
+      "actual": "52c38ac362a08d90119d802ae824953757e94e47"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/DivinumOfficium/divinum-officium/126a07f91ede04664108abb6fb20ace3f4de14b9/web/www/missa/Latin/Sancti/02-09o.txt",
+      "pin": "c23cebdea754240b0b8d29831c6e75ed1f6d3ffc",
+      "pass": true,
+      "actual": "c23cebdea754240b0b8d29831c6e75ed1f6d3ffc"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/DivinumOfficium/divinum-officium/126a07f91ede04664108abb6fb20ace3f4de14b9/web/www/missa/Latin/Commune/C6.txt",
+      "pin": null,
+      "pass": true,
+      "actual": null
+    },
+    {
+      "url": "https://raw.githubusercontent.com/DivinumOfficium/divinum-officium/126a07f91ede04664108abb6fb20ace3f4de14b9/obsolete/missa/Latin/Commune/C6.txt",
+      "pin": "94e5ba0a5f5e4fa332fd4581d62c66a0fcc8e30d",
+      "pass": true,
+      "actual": "94e5ba0a5f5e4fa332fd4581d62c66a0fcc8e30d"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/mmolenda/missalemeum/f43359b7a79a5a299158651eedf75cdaf0e43c94/backend/resources/divinum-officium-local/web/www/missa/English/Sancti/02-09o.txt",
+      "pin": "6b4238a9634f787abca8f1948718209796d20c7f",
+      "pass": true,
+      "actual": "6b4238a9634f787abca8f1948718209796d20c7f"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/DivinumOfficium/divinum-officium/126a07f91ede04664108abb6fb20ace3f4de14b9/web/www/missa/English/Sancti/02-09o.txt",
+      "pin": "9f456197d3f9e493786148f995b378cbfa352026",
+      "pass": true,
+      "actual": "9f456197d3f9e493786148f995b378cbfa352026"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/DivinumOfficium/divinum-officium/126a07f91ede04664108abb6fb20ace3f4de14b9/web/www/missa/English/Commune/C6.txt",
+      "pin": null,
+      "pass": true,
+      "actual": null
+    },
+    {
+      "url": "https://raw.githubusercontent.com/DivinumOfficium/divinum-officium/126a07f91ede04664108abb6fb20ace3f4de14b9/obsolete/missa/English/Commune/C6.txt",
+      "pin": "9250f5db06d4eac9cd53437ad38fb91e72a32fe9",
+      "pass": true,
+      "actual": "9250f5db06d4eac9cd53437ad38fb91e72a32fe9"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/mmolenda/missalemeum/f43359b7a79a5a299158651eedf75cdaf0e43c94/backend/resources/divinum-officium-local/web/www/missa/Francais/Sancti/02-09o.txt",
+      "pin": null,
+      "pass": true,
+      "actual": null
+    },
+    {
+      "url": "https://raw.githubusercontent.com/DivinumOfficium/divinum-officium/126a07f91ede04664108abb6fb20ace3f4de14b9/web/www/missa/Francais/Sancti/02-09o.txt",
+      "pin": "548ca8aac68c1b48132c67315ffaead76123c885",
+      "pass": true,
+      "actual": "548ca8aac68c1b48132c67315ffaead76123c885"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/DivinumOfficium/divinum-officium/126a07f91ede04664108abb6fb20ace3f4de14b9/web/www/missa/Francais/Commune/C6.txt",
+      "pin": null,
+      "pass": true,
+      "actual": null
+    },
+    {
+      "url": "https://raw.githubusercontent.com/DivinumOfficium/divinum-officium/126a07f91ede04664108abb6fb20ace3f4de14b9/obsolete/missa/French/Commune/C6.txt",
+      "pin": "913c18b113c8e718caf7a0b55a938c4601d0903a",
+      "pass": true,
+      "actual": "913c18b113c8e718caf7a0b55a938c4601d0903a"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/mmolenda/missalemeum/f43359b7a79a5a299158651eedf75cdaf0e43c94/backend/resources/divinum-officium-local/web/www/missa/Latin/Tempora/Quadp3-3.txt",
+      "pin": "bd36a648da6b5d12bd00ab62c56fb115dfd7cc3b",
+      "pass": true,
+      "actual": "bd36a648da6b5d12bd00ab62c56fb115dfd7cc3b"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/DivinumOfficium/divinum-officium/126a07f91ede04664108abb6fb20ace3f4de14b9/web/www/missa/Latin/Tempora/Quadp3-3.txt",
+      "pin": "b011e027b3c96e8b6e94fc75d545b06ee24a78c2",
+      "pass": true,
+      "actual": "b011e027b3c96e8b6e94fc75d545b06ee24a78c2"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/mmolenda/missalemeum/f43359b7a79a5a299158651eedf75cdaf0e43c94/backend/resources/divinum-officium-local/web/www/missa/English/Tempora/Quadp3-3.txt",
+      "pin": "ab979102d8bf137d8ce5e7be2845a4c4958517b3",
+      "pass": true,
+      "actual": "ab979102d8bf137d8ce5e7be2845a4c4958517b3"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/DivinumOfficium/divinum-officium/126a07f91ede04664108abb6fb20ace3f4de14b9/web/www/missa/English/Tempora/Quadp3-3.txt",
+      "pin": "5d7db4c628fd8c56c311decd6108b4b510454dc7",
+      "pass": true,
+      "actual": "5d7db4c628fd8c56c311decd6108b4b510454dc7"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/mmolenda/missalemeum/f43359b7a79a5a299158651eedf75cdaf0e43c94/backend/resources/divinum-officium-local/web/www/missa/Francais/Tempora/Quadp3-3.txt",
+      "pin": null,
+      "pass": true,
+      "actual": null
+    },
+    {
+      "url": "https://raw.githubusercontent.com/DivinumOfficium/divinum-officium/126a07f91ede04664108abb6fb20ace3f4de14b9/web/www/missa/Francais/Tempora/Quadp3-3.txt",
+      "pin": "ac3bee61361ebadac681db087996080643e23876",
+      "pass": true,
+      "actual": "ac3bee61361ebadac681db087996080643e23876"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/mmolenda/missalemeum/f43359b7a79a5a299158651eedf75cdaf0e43c94/backend/resources/divinum-officium-local/web/www/missa/Latin/Tempora/Quadp3-4.txt",
+      "pin": "c68da933c3cda8bca1a92e74c9a763e4502d0943",
+      "pass": true,
+      "actual": "c68da933c3cda8bca1a92e74c9a763e4502d0943"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/DivinumOfficium/divinum-officium/126a07f91ede04664108abb6fb20ace3f4de14b9/web/www/missa/Latin/Tempora/Quadp3-4.txt",
+      "pin": "e4080ecf6a55e65ea3ce3c845622709a39776000",
+      "pass": true,
+      "actual": "e4080ecf6a55e65ea3ce3c845622709a39776000"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/mmolenda/missalemeum/f43359b7a79a5a299158651eedf75cdaf0e43c94/backend/resources/divinum-officium-local/web/www/missa/English/Tempora/Quadp3-4.txt",
+      "pin": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+      "pass": true,
+      "actual": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/DivinumOfficium/divinum-officium/126a07f91ede04664108abb6fb20ace3f4de14b9/web/www/missa/English/Tempora/Quadp3-4.txt",
+      "pin": "60ab32724f04a8acf72aa6c4bb6b40dbe8b3a155",
+      "pass": true,
+      "actual": "60ab32724f04a8acf72aa6c4bb6b40dbe8b3a155"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/mmolenda/missalemeum/f43359b7a79a5a299158651eedf75cdaf0e43c94/backend/resources/divinum-officium-local/web/www/missa/Francais/Tempora/Quadp3-4.txt",
+      "pin": null,
+      "pass": true,
+      "actual": null
+    },
+    {
+      "url": "https://raw.githubusercontent.com/DivinumOfficium/divinum-officium/126a07f91ede04664108abb6fb20ace3f4de14b9/web/www/missa/Francais/Tempora/Quadp3-4.txt",
+      "pin": "aefa26fe68a2edeb6e242d03aef1743fa5d288bb",
+      "pass": true,
+      "actual": "aefa26fe68a2edeb6e242d03aef1743fa5d288bb"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/mmolenda/missalemeum/f43359b7a79a5a299158651eedf75cdaf0e43c94/backend/resources/divinum-officium-local/web/www/missa/Latin/Sancti/02-11.txt",
+      "pin": "9632b8dc55c7416108eb68816406e00540ba74a6",
+      "pass": true,
+      "actual": "9632b8dc55c7416108eb68816406e00540ba74a6"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/DivinumOfficium/divinum-officium/126a07f91ede04664108abb6fb20ace3f4de14b9/web/www/missa/Latin/Sancti/02-11.txt",
+      "pin": "531e88caf016824e493ff4027e767e5b6934e3fa",
+      "pass": true,
+      "actual": "531e88caf016824e493ff4027e767e5b6934e3fa"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/mmolenda/missalemeum/f43359b7a79a5a299158651eedf75cdaf0e43c94/backend/resources/divinum-officium-local/web/www/missa/English/Sancti/02-11.txt",
+      "pin": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+      "pass": true,
+      "actual": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/DivinumOfficium/divinum-officium/126a07f91ede04664108abb6fb20ace3f4de14b9/web/www/missa/English/Sancti/02-11.txt",
+      "pin": "1a33c55d17b9bfdb0d0559c690a5f959e32292a4",
+      "pass": true,
+      "actual": "1a33c55d17b9bfdb0d0559c690a5f959e32292a4"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/mmolenda/missalemeum/f43359b7a79a5a299158651eedf75cdaf0e43c94/backend/resources/divinum-officium-local/web/www/missa/Francais/Sancti/02-11.txt",
+      "pin": null,
+      "pass": true,
+      "actual": null
+    },
+    {
+      "url": "https://raw.githubusercontent.com/DivinumOfficium/divinum-officium/126a07f91ede04664108abb6fb20ace3f4de14b9/web/www/missa/Francais/Sancti/02-11.txt",
+      "pin": "edd565882f1e629594fae56b563809a632f7a7a1",
+      "pass": true,
+      "actual": "edd565882f1e629594fae56b563809a632f7a7a1"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/mmolenda/missalemeum/f43359b7a79a5a299158651eedf75cdaf0e43c94/backend/resources/divinum-officium-local/web/www/missa/Latin/Tempora/Quadp3-5.txt",
+      "pin": "66b63f3df443a5b795e42e3282dae282cef8f9a8",
+      "pass": true,
+      "actual": "66b63f3df443a5b795e42e3282dae282cef8f9a8"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/DivinumOfficium/divinum-officium/126a07f91ede04664108abb6fb20ace3f4de14b9/web/www/missa/Latin/Tempora/Quadp3-5.txt",
+      "pin": "c6eff3857d18cf4d70a7507ae3b85c4ee5d80b33",
+      "pass": true,
+      "actual": "c6eff3857d18cf4d70a7507ae3b85c4ee5d80b33"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/mmolenda/missalemeum/f43359b7a79a5a299158651eedf75cdaf0e43c94/backend/resources/divinum-officium-local/web/www/missa/English/Tempora/Quadp3-5.txt",
+      "pin": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+      "pass": true,
+      "actual": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/DivinumOfficium/divinum-officium/126a07f91ede04664108abb6fb20ace3f4de14b9/web/www/missa/English/Tempora/Quadp3-5.txt",
+      "pin": "b7b1b43ef1d5f5e0cd24d0e9627c0f0d248a140c",
+      "pass": true,
+      "actual": "b7b1b43ef1d5f5e0cd24d0e9627c0f0d248a140c"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/mmolenda/missalemeum/f43359b7a79a5a299158651eedf75cdaf0e43c94/backend/resources/divinum-officium-local/web/www/missa/Francais/Tempora/Quadp3-5.txt",
+      "pin": null,
+      "pass": true,
+      "actual": null
+    },
+    {
+      "url": "https://raw.githubusercontent.com/DivinumOfficium/divinum-officium/126a07f91ede04664108abb6fb20ace3f4de14b9/web/www/missa/Francais/Tempora/Quadp3-5.txt",
+      "pin": "7c1825d419d55a51039d26ed4a669d9bfc738972",
+      "pass": true,
+      "actual": "7c1825d419d55a51039d26ed4a669d9bfc738972"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/mmolenda/missalemeum/f43359b7a79a5a299158651eedf75cdaf0e43c94/backend/resources/divinum-officium-local/web/www/missa/Latin/Sancti/02-12.txt",
+      "pin": "ecd21621ee9bd52d9bd2c0906e7aa842f60d3a0e",
+      "pass": true,
+      "actual": "ecd21621ee9bd52d9bd2c0906e7aa842f60d3a0e"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/DivinumOfficium/divinum-officium/126a07f91ede04664108abb6fb20ace3f4de14b9/web/www/missa/Latin/Sancti/02-12.txt",
+      "pin": "f36002a7d155c24e98242487da1cda2942d52568",
+      "pass": true,
+      "actual": "f36002a7d155c24e98242487da1cda2942d52568"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/DivinumOfficium/divinum-officium/126a07f91ede04664108abb6fb20ace3f4de14b9/web/www/missa/Latin/Commune/C5b.txt",
+      "pin": null,
+      "pass": true,
+      "actual": null
+    },
+    {
+      "url": "https://raw.githubusercontent.com/DivinumOfficium/divinum-officium/126a07f91ede04664108abb6fb20ace3f4de14b9/obsolete/missa/Latin/Commune/C5b.txt",
+      "pin": "c7180dcbf0a53f02c1e67f1f484f8ebf92a9dbe3",
+      "pass": true,
+      "actual": "c7180dcbf0a53f02c1e67f1f484f8ebf92a9dbe3"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/mmolenda/missalemeum/f43359b7a79a5a299158651eedf75cdaf0e43c94/backend/resources/divinum-officium-local/web/www/missa/English/Sancti/02-12.txt",
+      "pin": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+      "pass": true,
+      "actual": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/DivinumOfficium/divinum-officium/126a07f91ede04664108abb6fb20ace3f4de14b9/web/www/missa/English/Sancti/02-12.txt",
+      "pin": "a3def07759a3ef64f1fcc65385ceb6cc41359bfb",
+      "pass": true,
+      "actual": "a3def07759a3ef64f1fcc65385ceb6cc41359bfb"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/DivinumOfficium/divinum-officium/126a07f91ede04664108abb6fb20ace3f4de14b9/web/www/missa/English/Commune/C5b.txt",
+      "pin": null,
+      "pass": true,
+      "actual": null
+    },
+    {
+      "url": "https://raw.githubusercontent.com/DivinumOfficium/divinum-officium/126a07f91ede04664108abb6fb20ace3f4de14b9/obsolete/missa/English/Commune/C5b.txt",
+      "pin": "8ce9ff204c8fa81985b8188252978e68cd0b95f9",
+      "pass": true,
+      "actual": "8ce9ff204c8fa81985b8188252978e68cd0b95f9"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/mmolenda/missalemeum/f43359b7a79a5a299158651eedf75cdaf0e43c94/backend/resources/divinum-officium-local/web/www/missa/Francais/Sancti/02-12.txt",
+      "pin": null,
+      "pass": true,
+      "actual": null
+    },
+    {
+      "url": "https://raw.githubusercontent.com/DivinumOfficium/divinum-officium/126a07f91ede04664108abb6fb20ace3f4de14b9/web/www/missa/Francais/Sancti/02-12.txt",
+      "pin": "21f051b469ef31a58902e56c191872952955d7a7",
+      "pass": true,
+      "actual": "21f051b469ef31a58902e56c191872952955d7a7"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/mmolenda/missalemeum/f43359b7a79a5a299158651eedf75cdaf0e43c94/backend/resources/divinum-officium-local/web/www/missa/Latin/Tempora/Quadp3-6.txt",
+      "pin": "a24810d66d528c27df0ece525a2dc79b27f0aa74",
+      "pass": true,
+      "actual": "a24810d66d528c27df0ece525a2dc79b27f0aa74"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/DivinumOfficium/divinum-officium/126a07f91ede04664108abb6fb20ace3f4de14b9/web/www/missa/Latin/Tempora/Quadp3-6.txt",
+      "pin": "3d9c1bfb621d8c3ee1128b68cdebef27a70331bd",
+      "pass": true,
+      "actual": "3d9c1bfb621d8c3ee1128b68cdebef27a70331bd"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/mmolenda/missalemeum/f43359b7a79a5a299158651eedf75cdaf0e43c94/backend/resources/divinum-officium-local/web/www/missa/English/Tempora/Quadp3-6.txt",
+      "pin": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+      "pass": true,
+      "actual": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/DivinumOfficium/divinum-officium/126a07f91ede04664108abb6fb20ace3f4de14b9/web/www/missa/English/Tempora/Quadp3-6.txt",
+      "pin": "9ea148461764e2e78c9857ce0b90a2c3f1eb58f4",
+      "pass": true,
+      "actual": "9ea148461764e2e78c9857ce0b90a2c3f1eb58f4"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/mmolenda/missalemeum/f43359b7a79a5a299158651eedf75cdaf0e43c94/backend/resources/divinum-officium-local/web/www/missa/Francais/Tempora/Quadp3-6.txt",
+      "pin": null,
+      "pass": true,
+      "actual": null
+    },
+    {
+      "url": "https://raw.githubusercontent.com/DivinumOfficium/divinum-officium/126a07f91ede04664108abb6fb20ace3f4de14b9/web/www/missa/Francais/Tempora/Quadp3-6.txt",
+      "pin": "5f9ea7a4ea4c049a036c5764a55374a97e0865f2",
+      "pass": true,
+      "actual": "5f9ea7a4ea4c049a036c5764a55374a97e0865f2"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/mmolenda/missalemeum/f43359b7a79a5a299158651eedf75cdaf0e43c94/backend/resources/divinum-officium-local/web/www/missa/Latin/Tempora/Quad1-0.txt",
+      "pin": "df9259fc3b5c025c2201e48bdc2ff49b71a554a0",
+      "pass": true,
+      "actual": "df9259fc3b5c025c2201e48bdc2ff49b71a554a0"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/DivinumOfficium/divinum-officium/126a07f91ede04664108abb6fb20ace3f4de14b9/web/www/missa/Latin/Tempora/Quad1-0.txt",
+      "pin": "8c1bfcc7a7ccb926f810c1d3ca41ac84f8573599",
+      "pass": true,
+      "actual": "8c1bfcc7a7ccb926f810c1d3ca41ac84f8573599"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/mmolenda/missalemeum/f43359b7a79a5a299158651eedf75cdaf0e43c94/backend/resources/divinum-officium-local/web/www/missa/English/Tempora/Quad1-0.txt",
+      "pin": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+      "pass": true,
+      "actual": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/DivinumOfficium/divinum-officium/126a07f91ede04664108abb6fb20ace3f4de14b9/web/www/missa/English/Tempora/Quad1-0.txt",
+      "pin": "d42b78be6b589d293028dc597f02210ad8723c7c",
+      "pass": true,
+      "actual": "d42b78be6b589d293028dc597f02210ad8723c7c"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/mmolenda/missalemeum/f43359b7a79a5a299158651eedf75cdaf0e43c94/backend/resources/divinum-officium-local/web/www/missa/Francais/Tempora/Quad1-0.txt",
+      "pin": null,
+      "pass": true,
+      "actual": null
+    },
+    {
+      "url": "https://raw.githubusercontent.com/DivinumOfficium/divinum-officium/126a07f91ede04664108abb6fb20ace3f4de14b9/web/www/missa/Francais/Tempora/Quad1-0.txt",
+      "pin": "cf83357db9588daf8fb40d9a8726c6ddcfb447ae",
+      "pass": true,
+      "actual": "cf83357db9588daf8fb40d9a8726c6ddcfb447ae"
+    },
+    {
+      "url": "obsolete/missa/English/Commune/C4c.txt",
+      "pin": "803993a8a264300d20b966aabe748d98741e1528",
+      "pass": true,
+      "actual": "803993a8a264300d20b966aabe748d98741e1528"
+    },
+    {
+      "url": "obsolete/missa/French/Commune/C4c.txt",
+      "pin": "e1baad004b25d11f5d156c2c57d8fb414e64f897",
+      "pass": true,
+      "actual": "e1baad004b25d11f5d156c2c57d8fb414e64f897"
+    }
+  ]
+}
