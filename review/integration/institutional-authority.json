@@ -1,0 +1,70 @@
+{
+  "schema": "AO_INTEGRATION_005C_PATCH_V1",
+  "baselineSha256": "4fd5cb5059deb9c36f762f975ba661e6d2759a536e18948dba91d3638dad251d",
+  "candidateSha256": "f0693cd5eb13523bba5067b371bfff4f58c95c29a51e6c9f6a832fad5ab7135b",
+  "patchArchiveSha256": "f665d8fe4e20c9b40ffb71bb3eb276c07a07efd9c65790e643c1c17f7d3e0207",
+  "counts": {
+    "priorFiles": 501,
+    "modifiedPriorFiles": 2,
+    "addedFiles": 4,
+    "unchangedPriorFiles": 499,
+    "candidateFiles": 505
+  },
+  "engineSource": {
+    "commit": "fd9119681e0ce018af3ee6c41ffb654b93810ae7",
+    "path": "review/community/",
+    "blobs": {
+      "editorial-review.mjs": "e1bef174be416155fb4d43b15bb155ae1775921c",
+      "noticeboard.mjs": "15f341e5318942084a113e07ceb2fff881a2bed5"
+    },
+    "totalBundledPins": 8
+  },
+  "changedFiles": {
+    "app/community.html": "ebad00da0e75dafef2fe318ae7e99cb3aa28834891611551882da62e213d85c9",
+    "tools/community/institutional-boundary.mjs": "76f0974dc3e89abf24593004a60e5750ed0387e6332b3a1cabd7a0d363ea547f",
+    "tools/community/review-host.mjs": "3a55448e4beea8a61e91ef7dce8ca3910dcde5e28dadaa6539ff8900b4dd2f8b",
+    "tools/community/engines/editorial-review.mjs": "4fcecf6f14b250fe389ca6beec66a474f4cecb3f38791fd3b580b62b080e3b85",
+    "tools/community/engines/noticeboard.mjs": "b87ae6d7cb58632c965dc3d7413f95ce749a9013967576e30b764ea75bb84027",
+    "app/src/community/institutional-review.js": "51b39e40bc9568f0a73d4d47f505f5ee1ca56133aab1100666ad72c02eb81483"
+  },
+  "qualification": {
+    "static": {
+      "passed": 656,
+      "total": 656,
+      "routeTargets": 57,
+      "htmlReferences": 145
+    },
+    "institutional": {
+      "passed": 41,
+      "total": 41,
+      "type": "Original engines, actual local HTTP, client asset served and syntax verified; not browser"
+    },
+    "livingContext": {
+      "passed": 88,
+      "total": 88
+    },
+    "community": {
+      "passed": 70,
+      "total": 70
+    },
+    "consolidation": {
+      "passed": 210,
+      "total": 210
+    },
+    "formation": {
+      "passed": 181,
+      "total": 181
+    },
+    "liturgical": {
+      "passed": 273,
+      "total": 273
+    },
+    "replay": "505 file payloads identical",
+    "browser": "NOT_QUALIFIED"
+  },
+  "scope": "FIXED_FICTIONAL_INSTITUTIONAL_EXERCISE",
+  "institutionalPersistence": "PROCESS_MEMORY_ONLY",
+  "actualAuthority": "NOT_VERIFIED",
+  "noticePublication": "HELD",
+  "archiveUploadedToGitHub": false
+}

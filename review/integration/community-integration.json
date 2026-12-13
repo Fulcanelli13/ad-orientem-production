@@ -1,0 +1,55 @@
+{
+  "schema": "AO_INTEGRATION_005_PATCH_V1",
+  "baselineSha256": "c81513c45ba0083f518cec73e339024c040dc15b5703268f203fd9b3f368c0dc",
+  "candidateSha256": "74194926ee4aa6b2e4904ab9b55fec73d895ede753353d06421dbaac31ce3b2a",
+  "patchArchiveSha256": "d181ddc1488600f945231e730c02457fa6c1550d5423eacd77d31e96d4b0b172",
+  "counts": {
+    "priorFiles": 486,
+    "modifiedPriorFiles": 4,
+    "addedFiles": 11,
+    "unchangedPriorFiles": 482,
+    "candidateFiles": 497
+  },
+  "engineSource": {
+    "commit": "fd9119681e0ce018af3ee6c41ffb654b93810ae7",
+    "path": "review/community/",
+    "blobs": {
+      "event-participation.mjs": "51ce2b33d1f144074cee9b7c2c7295fa12b0874b",
+      "prayer-session.mjs": "ca7939769a53f3ce6eb8f2f27df9f5a84389c788",
+      "domain-store.mjs": "503c3f38912a29fdcac3fbceaa9e66763da4f6ec",
+      "review-gateway.mjs": "abe8a28c9c852cdb8ed8e47c8ec96aa72dc3878e",
+      "community-review-fixture.mjs": "97fba76cf67b5d3734d0c4d0e5574aff9300fbf5",
+      "fixture-credentials.mjs": "6c0a50242f436649438d07f9e35902af10beb867"
+    }
+  },
+  "boundarySha256": "53dcfde3c42af44c40f19f770e4f3797a520f369f9d20a872e942db793f208c6",
+  "hostSha256": "16def9c86ac4d9a062ea444be0d34a2130389a583b6197938b0859e2e694320a",
+  "qualification": {
+    "static": {
+      "passed": 638,
+      "total": 638,
+      "routeTargets": 57
+    },
+    "community": {
+      "passed": 70,
+      "total": 70,
+      "type": "Real Node HTTP and SQLite; actual client in synthetic DOM"
+    },
+    "consolidation": {
+      "passed": 210,
+      "total": 210
+    },
+    "formation": {
+      "passed": 181,
+      "total": 181
+    },
+    "liturgical": {
+      "passed": 273,
+      "total": 273
+    },
+    "replay": "497 file payloads identical",
+    "browser": "NOT_EXECUTED"
+  },
+  "promotion": "HELD",
+  "archiveUploadedToGitHub": false
+}

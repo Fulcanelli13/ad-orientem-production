@@ -1,0 +1,236 @@
+{
+  "schema": "AO_RETAINED_PILOT_V1",
+  "commit": "14cd9d3ac11a6f27856f4740ae7c81e1b073bf1a",
+  "manifest": {
+    "geo": {
+      "path": "data/geography/seed-registry.v1.json",
+      "blob": "5c59fb8ebd4e0f57387485d9b0c008ef9c36a703"
+    },
+    "venues": {
+      "path": "data/directory/generated/fssp/venues.v1.json",
+      "blob": "2e04fdf903063d61dfb930503e7993040ca6565e"
+    },
+    "ministries": {
+      "path": "data/directory/generated/fssp/ministries.v1.json",
+      "blob": "cd61f1e0eee4727944adc13f7f476c8018788b8a"
+    },
+    "sources": {
+      "path": "data/directory/generated/fssp/sources.v1.json",
+      "blob": "ac6aa9d38a96ce4efd6d458073111f08bef69e3e"
+    },
+    "shrines": {
+      "path": "data/shrines/source-registry.v1.json",
+      "blob": "3149b0363daa26664997033334513f6567f7cf4a"
+    },
+    "paita": {
+      "path": "data/directory/cl27-dated-mass-programme-paita-20261108.v1.json",
+      "blob": "384f835a562f0985065d9b178fdb0ce6c0630169"
+    },
+    "tarare": {
+      "path": "data/directory/cl27-dated-mass-programme-tarare-20261108.v1.json",
+      "blob": "db40d696a00535cb8d62ffb543b0bf4e6a556d90"
+    }
+  },
+  "geoCounts": {
+    "areas": 146,
+    "places": 530,
+    "links": 26
+  },
+  "venues": [
+    {
+      "venue_id": "ao-fssp-nne-enyemaka-shrine-umuaka-p-o-box-605-umuaka-imo-state-nigeria",
+      "source_ids": [
+        "src-fssp-nne-enyemaka-shrine-umuaka-p-o-box-605-umuaka-imo-state-nigeria"
+      ]
+    },
+    {
+      "venue_id": "ao-fssp-national-shrine-of-st-alphonsus-liguori-114-w-saratoga-st-baltimore-md-21201-usa",
+      "source_ids": [
+        "src-fssp-national-shrine-of-st-alphonsus-liguori-114-w-saratoga-st-baltimore-md-21201-usa"
+      ]
+    }
+  ],
+  "ministries": [
+    {
+      "ministry_id": "ao-ministry-ao-fssp-nne-enyemaka-shrine-umuaka-p-o-box-605-umuaka-imo-state-nigeria",
+      "venue_id": "ao-fssp-nne-enyemaka-shrine-umuaka-p-o-box-605-umuaka-imo-state-nigeria",
+      "community_id": "FSSP",
+      "affiliation_confidence": "DIRECT",
+      "active": true,
+      "source_ids": [
+        "src-fssp-nne-enyemaka-shrine-umuaka-p-o-box-605-umuaka-imo-state-nigeria"
+      ]
+    },
+    {
+      "ministry_id": "ao-ministry-ao-fssp-national-shrine-of-st-alphonsus-liguori-114-w-saratoga-st-baltimore-md-21201-usa",
+      "venue_id": "ao-fssp-national-shrine-of-st-alphonsus-liguori-114-w-saratoga-st-baltimore-md-21201-usa",
+      "community_id": "FSSP",
+      "affiliation_confidence": "DIRECT",
+      "active": true,
+      "source_ids": [
+        "src-fssp-national-shrine-of-st-alphonsus-liguori-114-w-saratoga-st-baltimore-md-21201-usa"
+      ]
+    }
+  ],
+  "places": [
+    {
+      "place_id": "place:NG:nne-enyemaka-umuaka"
+    },
+    {
+      "place_id": "place:US:st-alphonsus-baltimore"
+    }
+  ],
+  "directoryPlaceLinks": [
+    {
+      "link_id": "link:directory-place:NG:nne-enyemaka-umuaka",
+      "venue_id": "ao-fssp-nne-enyemaka-shrine-umuaka-p-o-box-605-umuaka-imo-state-nigeria",
+      "place_id": "place:NG:nne-enyemaka-umuaka",
+      "relationship": "LOCATED_AT",
+      "confidence": "CONFIRMED",
+      "source_ids": [
+        "src-fssp-nne-enyemaka-shrine-umuaka-p-o-box-605-umuaka-imo-state-nigeria",
+        "SHR-NNE-ENYEMAKA-FSSP"
+      ]
+    },
+    {
+      "link_id": "link:directory-place:US:st-alphonsus-baltimore",
+      "venue_id": "ao-fssp-national-shrine-of-st-alphonsus-liguori-114-w-saratoga-st-baltimore-md-21201-usa",
+      "place_id": "place:US:st-alphonsus-baltimore",
+      "relationship": "LOCATED_AT",
+      "confidence": "CONFIRMED",
+      "source_ids": [
+        "src-fssp-national-shrine-of-st-alphonsus-liguori-114-w-saratoga-st-baltimore-md-21201-usa",
+        "SHR-ALPHONSUS-BALTIMORE"
+      ]
+    }
+  ],
+  "directorySources": [
+    {
+      "source_id": "src-fssp-nne-enyemaka-shrine-umuaka-p-o-box-605-umuaka-imo-state-nigeria"
+    },
+    {
+      "source_id": "src-fssp-national-shrine-of-st-alphonsus-liguori-114-w-saratoga-st-baltimore-md-21201-usa"
+    }
+  ],
+  "shrineSources": [
+    {
+      "id": "SHR-NNE-ENYEMAKA-FSSP"
+    },
+    {
+      "id": "SHR-ALPHONSUS-BALTIMORE"
+    }
+  ],
+  "programmes": [
+    {
+      "cl2_anchor": "RG-51BC2B17C91F",
+      "canonical_source_ids": [
+        "SSPXMAP:OPE-001948",
+        "ao-research-sspx-priority-europe-pacific-20261009-sspx-priority-20261009-10-chapelle-saint-joseph-paita"
+      ],
+      "timezone": "Pacific/Noumea",
+      "publication": "FIRST_PARTY_PRINTED_FUTURE_DATES_NOT_LIVE_AVAILABILITY",
+      "subject_scope": "ONE_NAMED_CHAPEL_DATED_PROGRAMME_NOT_WHOLE_DISTRICT",
+      "events": [
+        {
+          "event_id": "CL27-Paita-2026-11-22-0900",
+          "local_date": "2026-11-22",
+          "local_time": "09:00",
+          "mass_type": "SUNG",
+          "service_type": "MASS",
+          "printed_status": "SOURCE_LISTED_DATE_CONFIRM_LOCALLY"
+        },
+        {
+          "event_id": "CL27-Paita-2026-12-20-0900",
+          "local_date": "2026-12-20",
+          "local_time": "09:00",
+          "mass_type": "SUNG",
+          "service_type": "MASS",
+          "printed_status": "SOURCE_LISTED_DATE_CONFIRM_LOCALLY"
+        }
+      ]
+    },
+    {
+      "cl2_anchor": "RG-874DCE028C98",
+      "canonical_source_ids": [
+        "AO-CL2-FR-TARARE-BEL-AIR-20261108"
+      ],
+      "timezone": "Europe/Paris",
+      "publication": "FIRST_PARTY_PRINTED_FUTURE_DATES_NOT_LIVE_AVAILABILITY",
+      "subject_scope": "ONE_NAMED_CHAPEL_DATED_PROGRAMME_NOT_WHOLE_DISTRICT",
+      "events": [
+        {
+          "event_id": "CL27-Tarare-2026-10-11-1030",
+          "local_date": "2026-10-11",
+          "local_time": "10:30",
+          "mass_type": "UNKNOWN",
+          "service_type": "MASS",
+          "printed_status": "SOURCE_LISTED_DATE_CONFIRM_LOCALLY"
+        },
+        {
+          "event_id": "CL27-Tarare-2026-11-15-1030",
+          "local_date": "2026-11-15",
+          "local_time": "10:30",
+          "mass_type": "UNKNOWN",
+          "service_type": "MASS",
+          "printed_status": "SOURCE_LISTED_DATE_CONFIRM_LOCALLY"
+        },
+        {
+          "event_id": "CL27-Tarare-2026-12-13-1030",
+          "local_date": "2026-12-13",
+          "local_time": "10:30",
+          "mass_type": "UNKNOWN",
+          "service_type": "MASS",
+          "printed_status": "SOURCE_LISTED_DATE_CONFIRM_LOCALLY"
+        },
+        {
+          "event_id": "CL27-Tarare-2027-01-24-1030",
+          "local_date": "2027-01-24",
+          "local_time": "10:30",
+          "mass_type": "UNKNOWN",
+          "service_type": "MASS",
+          "printed_status": "SOURCE_LISTED_DATE_CONFIRM_LOCALLY"
+        },
+        {
+          "event_id": "CL27-Tarare-2027-02-28-1030",
+          "local_date": "2027-02-28",
+          "local_time": "10:30",
+          "mass_type": "UNKNOWN",
+          "service_type": "MASS",
+          "printed_status": "SOURCE_LISTED_DATE_CONFIRM_LOCALLY"
+        },
+        {
+          "event_id": "CL27-Tarare-2027-03-21-1030",
+          "local_date": "2027-03-21",
+          "local_time": "10:30",
+          "mass_type": "UNKNOWN",
+          "service_type": "MASS",
+          "printed_status": "SOURCE_LISTED_DATE_CONFIRM_LOCALLY"
+        },
+        {
+          "event_id": "CL27-Tarare-2027-04-18-1030",
+          "local_date": "2027-04-18",
+          "local_time": "10:30",
+          "mass_type": "UNKNOWN",
+          "service_type": "MASS",
+          "printed_status": "SOURCE_LISTED_DATE_CONFIRM_LOCALLY"
+        },
+        {
+          "event_id": "CL27-Tarare-2027-05-23-1030",
+          "local_date": "2027-05-23",
+          "local_time": "10:30",
+          "mass_type": "UNKNOWN",
+          "service_type": "MASS",
+          "printed_status": "SOURCE_LISTED_DATE_CONFIRM_LOCALLY"
+        },
+        {
+          "event_id": "CL27-Tarare-2027-06-20-1030",
+          "local_date": "2027-06-20",
+          "local_time": "10:30",
+          "mass_type": "UNKNOWN",
+          "service_type": "MASS",
+          "printed_status": "SOURCE_LISTED_DATE_CONFIRM_LOCALLY"
+        }
+      ]
+    }
+  ]
+}

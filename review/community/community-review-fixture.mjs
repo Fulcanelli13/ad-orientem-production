@@ -1,0 +1,10 @@
+import {createReviewGateway} from './review-gateway.mjs';
+// Deliberately fictional, browser-local simulation. No network or durable identity.
+export function createInterfaceFixture({domainStore=null,authenticate=null}={}){
+ const now="2026-12-12T12:00:00.000Z",host="fixture:host",guest="fixture:guest",cid="fixture:community",eventId="fixture:event",sessionId="fixture:session";
+ const tokens={["a".repeat(43)]:host,["b".repeat(43)]:guest};
+ const event={eventId,revision:"r1",communityId:cid,programmeId:"fixture:programme",organizerId:"fixture:organizer",category:"RETREAT",state:"PUBLISHED",publicationMode:"CENTRAL_CURATED",venueType:"IN_PERSON",placeId:"fixture:place",sourceIds:["fixture:source"],startsAt:"2026-12-20T09:00:00.000Z",endsAt:"2026-12-20T16:00:00.000Z",timeZone:"UTC",verifiedAt:"2026-12-11T12:00:00.000Z",validUntil:"2026-12-21T12:00:00.000Z",registrationMode:"PRIVATE_RSVP",registrationOpensAt:"2026-12-01T00:00:00.000Z",registrationClosesAt:"2026-12-19T00:00:00.000Z",capacity:1};
+ const session={sessionId,revision:"r1",hostActorId:host,mode:"INVITE_ONLY",communityId:null,eventId:null,prayerId:"fixture:prayer",prayerRevision:"p1",startsAt:now,endsAt:"2026-12-12T13:00:00.000Z",timeZone:"UTC",capacity:2,groupIntention:null};
+ return createReviewGateway({domainStore,authenticate:authenticate??(token=>tokens[token]?{status:"VERIFIED_REVIEW_ACTOR",actorId:tokens[token]}:null),readClock:()=>now,eventAdapters:{lookupEvent:id=>id===eventId?event:null,listEventIds:id=>id===cid?[eventId]:[],verifyEvent:()=>true,authorizeRegistration:()=>true},
+ prayerAdapters:{readPrayerDefinition:()=>({prayerId:session.prayerId,revision:"p1",status:"REVIEW_APPROVED",steps:["fixture:s1","fixture:s2"],locales:["en","fr"]}),verifySession:()=>true,resolveAdmission:q=>q.actorId===host||q.inviteCode==="fixture:invite"?{status:"REVIEW_APPROVED",actorId:q.actorId,sessionId:q.sessionId,revision:q.revision,grantId:"fixture:grant:"+q.actorId,expiresAt:"2026-12-12T12:30:00.000Z",method:q.actorId===host?"HOST":"INVITE"}:null,verifyAccess:()=>true},session});
+}

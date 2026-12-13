@@ -1,0 +1,76 @@
+{
+  "schema": "AO_INTEGRATION_006C_PATCH_V1",
+  "baselineSha256": "53ca862d799254323893ab63a71467efd60fa82a70bf15a77ea41c4a86c54d5f",
+  "candidateSha256": "75d36179bdc4a395efb5716ba435b3873bff28bf84f2bb40a70bc681b6f5b3e8",
+  "patchArchiveSha256": "63cea29cb1693092bc8b63b03cc9632bd2375ac37b234c79bc766f58fe73d5bc",
+  "counts": {
+    "priorFiles": 516,
+    "candidateFiles": 523,
+    "modifiedPriorFiles": 3,
+    "addedFiles": 7,
+    "unchangedPriorFiles": 513
+  },
+  "canonicalSource": {
+    "repo": "Fulcanelli13/ad-orientem",
+    "commit": "14cd9d3ac11a6f27856f4740ae7c81e1b073bf1a",
+    "runtimeBlob": "74ea99bfe3a4943642f2847734d8ef56e80ec5ec",
+    "identityBlob": "51df3b3005004f22b3c37a127d065d1bafdedb00"
+  },
+  "coverage": {
+    "range": [
+      "2025-11-30",
+      "2027-12-04"
+    ],
+    "calendarIdentities": 735,
+    "detailedCalendarDays": 99,
+    "activeMassDates": 101,
+    "formularies": 105,
+    "missingMassDates": 634,
+    "stagedCandidates": 1,
+    "unrecoveredMassDates": 633,
+    "ferialColourProjectionDifferences": 85,
+    "prefaces": {
+      "MATCH": 68,
+      "SOURCE_CONFLICT": 18,
+      "WITHHELD": 19
+    }
+  },
+  "candidate": {
+    "date": "2027-02-01",
+    "principal": "sancti:02-01:3:r",
+    "sourcePath": "Sancti/02-01",
+    "payloadBlob": "41b232122fd53b25b08134b9972c59d670385996",
+    "status": "HELD_FOR_EDITORIAL_REVIEW",
+    "readerLaunchAllowed": false,
+    "reasons": [
+      "PREFACE_WITHHELD",
+      "FRENCH_ORATION_SOURCE_DIVERGENCE",
+      "TRANSLATION_RIGHTS_PENDING"
+    ]
+  },
+  "cache": {
+    "assets": 466,
+    "bytes": 64972539,
+    "version": "a38c5ca8dd34f4a20807b34f34d4ddbb4cced01843717e205238d19bf4a08c96"
+  },
+  "qualification": {
+    "static": 677,
+    "coverage": 782,
+    "offline": 498,
+    "mobile": 154,
+    "institutionalDurability": 70,
+    "liturgicalBinding": 99,
+    "institutional": 41,
+    "livingContext": 88,
+    "participation": 70,
+    "consolidation": 210,
+    "formation": 181,
+    "liturgicalReview": 273,
+    "replay": 523,
+    "nativeRecoveryCLI": "SYNTAX_AND_FAILURE_PATH_ONLY",
+    "browser": "NOT_EXECUTED",
+    "device": "NOT_EXECUTED"
+  },
+  "promotion": "HELD",
+  "archiveUploadedToGitHub": false
+}

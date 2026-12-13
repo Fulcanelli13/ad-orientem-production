@@ -1,0 +1,337 @@
+{
+  "schema": "AO_PRAYER_BOOK_RETAINED_INDEX_V1",
+  "source": {
+    "repo": "Fulcanelli13/ad-orientem",
+    "commit": "14cd9d3ac11a6f27856f4740ae7c81e1b073bf1a",
+    "path": "src/pray/canonical-data.js",
+    "blob": "a30677dcfe4539faec6861fc31a057173effd533"
+  },
+  "categories": {
+    "essentials": {
+      "en": "Essential prayers",
+      "fr": "Prières essentielles"
+    },
+    "massdev": {
+      "en": "Traditional Mass devotions",
+      "fr": "Dévotions traditionnelles autour de la Messe"
+    },
+    "marian": {
+      "en": "Our Lady",
+      "fr": "Notre-Dame"
+    },
+    "eucharistic": {
+      "en": "Eucharistic devotion",
+      "fr": "Dévotion eucharistique"
+    },
+    "saints": {
+      "en": "Saints, Church & protection",
+      "fr": "Saints, Église et protection"
+    },
+    "holyghost": {
+      "en": "Holy Ghost",
+      "fr": "Saint-Esprit"
+    },
+    "hearts": {
+      "en": "Sacred Heart & reparation",
+      "fr": "Sacré-Cœur et réparation"
+    },
+    "canticles": {
+      "en": "Biblical canticles",
+      "fr": "Cantiques bibliques"
+    },
+    "dead": {
+      "en": "Holy Souls & the dead",
+      "fr": "Âmes du purgatoire et défunts"
+    }
+  },
+  "prayers": [
+    {
+      "id": "foundations_sign_of_cross",
+      "title": "Sign of the Cross",
+      "titleFr": "Signe de la Croix",
+      "category": "essentials"
+    },
+    {
+      "id": "foundations_our_father",
+      "title": "Our Father",
+      "titleFr": "Notre Père",
+      "category": "essentials"
+    },
+    {
+      "id": "foundations_hail_mary",
+      "title": "Hail Mary",
+      "titleFr": "Je vous salue Marie",
+      "category": "essentials"
+    },
+    {
+      "id": "foundations_glory_be",
+      "title": "Glory Be",
+      "titleFr": "Gloire au Père",
+      "category": "essentials"
+    },
+    {
+      "id": "foundations_apostles_creed",
+      "title": "Apostles’ Creed",
+      "titleFr": "Symbole des Apôtres",
+      "category": "essentials"
+    },
+    {
+      "id": "sacrament_act_of_contrition",
+      "title": "Act of Contrition",
+      "titleFr": "Acte de contrition",
+      "category": "essentials"
+    },
+    {
+      "id": "foundations_act_of_faith",
+      "title": "Act of Faith",
+      "titleFr": "Acte de foi",
+      "category": "essentials"
+    },
+    {
+      "id": "foundations_act_of_hope",
+      "title": "Act of Hope",
+      "titleFr": "Acte d'espérance",
+      "category": "essentials"
+    },
+    {
+      "id": "foundations_act_of_love",
+      "title": "Act of Love",
+      "titleFr": "Acte de charité",
+      "category": "essentials"
+    },
+    {
+      "id": "foundations_guardian_angel",
+      "title": "Guardian Angel Prayer",
+      "titleFr": "Prière à l’Ange gardien",
+      "category": "essentials"
+    },
+    {
+      "id": "foundations_grace_before_meals",
+      "title": "Grace Before Meals",
+      "titleFr": "Bénédicité",
+      "category": "essentials"
+    },
+    {
+      "id": "foundations_grace_after_meals",
+      "title": "Grace After Meals",
+      "titleFr": "Grâces après le repas",
+      "category": "essentials"
+    },
+    {
+      "id": "foundations_morning_offering",
+      "title": "Morning Offering",
+      "titleFr": "Offrande du matin",
+      "category": "essentials"
+    },
+    {
+      "id": "foundations_prayer_of_adoration",
+      "title": "My Lord and My God",
+      "titleFr": "Acte d’adoration",
+      "category": "essentials"
+    },
+    {
+      "id": "mass_confiteor",
+      "title": "Confiteor",
+      "titleFr": "Confiteor",
+      "category": "essentials"
+    },
+    {
+      "id": "marian_hail_holy_queen",
+      "title": "Hail Holy Queen (Salve Regina)",
+      "titleFr": "Salve Regina",
+      "category": "marian"
+    },
+    {
+      "id": "marian_memorare",
+      "title": "Memorare (to Mary)",
+      "titleFr": "Souvenez-vous",
+      "category": "marian"
+    },
+    {
+      "id": "weekday_magnificat",
+      "title": "Magnificat (Mary)",
+      "titleFr": "Magnificat",
+      "category": "marian"
+    },
+    {
+      "id": "marian_consecration_immaculate_heart",
+      "title": "Consecration to Immaculate Heart",
+      "titleFr": "Consécration au Cœur Immaculé",
+      "category": "marian"
+    },
+    {
+      "id": "adoration_anima_christi",
+      "title": "Anima Christi",
+      "titleFr": "Anima Christi",
+      "category": "eucharistic"
+    },
+    {
+      "id": "adoration_spiritual_communion",
+      "title": "Spiritual Communion",
+      "titleFr": "Communion spirituelle",
+      "category": "eucharistic"
+    },
+    {
+      "id": "benediction_o_salutaris",
+      "title": "O Salutaris Hostia",
+      "titleFr": "O Salutaris Hostia",
+      "category": "eucharistic"
+    },
+    {
+      "id": "benediction_tantum_ergo",
+      "title": "Tantum Ergo",
+      "titleFr": "Tantum Ergo",
+      "category": "eucharistic"
+    },
+    {
+      "id": "benediction_divine_praises",
+      "title": "Divine Praises",
+      "titleFr": "Louanges divines",
+      "category": "eucharistic"
+    },
+    {
+      "id": "adoration_litany_blessed_sacrament",
+      "title": "Litany of the Most Blessed Sacrament",
+      "titleFr": "Litanies du Très Saint Sacrement",
+      "category": "eucharistic"
+    },
+    {
+      "id": "benediction_versicles",
+      "title": "Versicle & Prayer (English)",
+      "titleFr": "Versets et oraison de la bénédiction",
+      "category": "eucharistic"
+    },
+    {
+      "id": "adoration_lord_i_am_not_worthy",
+      "title": "Lord, I Am Not Worthy",
+      "titleFr": "Domine, non sum dignus",
+      "category": "massdev"
+    },
+    {
+      "id": "mass_devotion_leonine",
+      "title": "Leonine Prayers After Low Mass",
+      "titleFr": "Prières léonines après la Messe basse",
+      "category": "massdev"
+    },
+    {
+      "id": "sacrament_come_holy_spirit",
+      "title": "Come, Holy Spirit",
+      "titleFr": "Venez, Esprit-Saint",
+      "category": "holyghost"
+    },
+    {
+      "id": "weekday_benedictus",
+      "title": "Benedictus (Zechariah)",
+      "titleFr": "Benedictus",
+      "category": "canticles"
+    },
+    {
+      "id": "devotion_prayer_st_michael",
+      "title": "Prayer to St. Michael",
+      "titleFr": "Prière à saint Michel",
+      "category": "saints"
+    },
+    {
+      "id": "devotion_memorare_st_joseph",
+      "title": "Memorare to St. Joseph",
+      "titleFr": "Souvenez-vous à saint Joseph",
+      "category": "saints"
+    },
+    {
+      "id": "devotion_consecration_christ_king",
+      "title": "Consecration to Christ the King",
+      "titleFr": "Consécration au Christ-Roi",
+      "category": "saints"
+    },
+    {
+      "id": "church_prayer_for_pope",
+      "title": "Prayer for the Pope",
+      "titleFr": "Prière pour le Pape",
+      "category": "saints"
+    },
+    {
+      "id": "devotion_st_anthony_lost_items",
+      "title": "Si quæris miracula — St Anthony for Lost Things",
+      "titleFr": "Si quæris miracula — saint Antoine et les objets perdus",
+      "category": "saints"
+    },
+    {
+      "id": "sacred_heart_short_prayer",
+      "title": "Act of Reparation to the Sacred Heart of Jesus",
+      "titleFr": "Acte de réparation au Sacré-Cœur de Jésus",
+      "category": "hearts"
+    },
+    {
+      "id": "sacred_heart_aspiration_trust",
+      "title": "Sacred Heart Aspiration",
+      "titleFr": "Aspiration au Sacré-Cœur",
+      "category": "hearts"
+    },
+    {
+      "id": "foundations_eternal_rest",
+      "title": "Eternal Rest (Requiem)",
+      "titleFr": "Repos éternel",
+      "category": "dead"
+    },
+    {
+      "id": "dead_de_profundis",
+      "title": "De Profundis — Psalm 129",
+      "titleFr": "De profundis · Psaume 129",
+      "category": "dead"
+    },
+    {
+      "id": "devotion_litany_st_joseph",
+      "title": "Litany of Saint Joseph",
+      "titleFr": "Litanies de saint Joseph",
+      "category": "saints"
+    },
+    {
+      "id": "devotion_ad_te_beate_ioseph",
+      "title": "To Thee, O Blessed Joseph",
+      "titleFr": "À vous, bienheureux Joseph",
+      "category": "saints"
+    },
+    {
+      "id": "traditional_veni_sancte_sequence",
+      "title": "Veni Sancte Spiritus · Pentecost Sequence",
+      "titleFr": "Veni Sancte Spiritus",
+      "category": "holyghost"
+    },
+    {
+      "id": "dead_fidelium_deus",
+      "title": "Prayer for All the Faithful Departed",
+      "titleFr": "Prière pour tous les fidèles défunts",
+      "category": "dead"
+    },
+    {
+      "id": "dead_eternal_rest_singular",
+      "title": "Eternal Rest · for one deceased person",
+      "titleFr": "Repos éternel · pour un défunt",
+      "category": "dead"
+    },
+    {
+      "id": "sub_tuum",
+      "title": "Sub Tuum Praesidium",
+      "titleFr": "Sous l’abri de votre miséricorde",
+      "category": "marian"
+    },
+    {
+      "id": "benediction_adoremus_ps116",
+      "title": "Adoremus in aeternum · Psalm 116/117",
+      "titleFr": "Adorons à jamais · Psaume 116/117",
+      "category": "eucharistic"
+    },
+    {
+      "id": "litany_loreto_1962",
+      "title": "Litany of Loreto · 1962-era form",
+      "titleFr": "Litanies de Lorette · forme de 1962",
+      "category": "marian"
+    },
+    {
+      "id": "litany_loreto_current",
+      "title": "Litany of Loreto · current invocations",
+      "titleFr": "Litanies de Lorette · invocations actuelles",
+      "category": "marian"
+    }
+  ]
+}

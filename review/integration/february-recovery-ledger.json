@@ -1,0 +1,111 @@
+{
+  "schema": "AO_RECOVERY_DISCREPANCY_LEDGER_V1",
+  "sourceBatchBlob": "a0f149d7191c837274307fb3903c6752873bc990",
+  "sourceBatchCommit": "d28f22760ba4e72062b93a7ec400226b8c0c0b3e",
+  "sourceWitnessCommit": "0b0950ac1609b5eb965a00c75b7871f7a2597011",
+  "checks": 568,
+  "rows": [
+    {
+      "date": "2027-02-02",
+      "name": "Purification of the Blessed Virgin Mary",
+      "principalId": "sancti:02-02:2:w",
+      "sourcePath": "Sancti/02-02",
+      "rank": "II class",
+      "preface": "MATCH",
+      "prefaceHeading": "de Nativitate Domini",
+      "gloria": true,
+      "credo": true,
+      "ordoCredo": null,
+      "commemorations": [],
+      "paragraphs": 30,
+      "reasons": [
+        "CREDO_DECISION_WITHHELD",
+        "ENGLISH_POSTCOMMUNION_OMITS_MARIAN_INTERCESSION",
+        "SPECIAL_RITE_SCOPE_PENDING",
+        "TRANSLATION_SEMANTICS_PENDING",
+        "TRANSLATION_RIGHTS_PENDING"
+      ],
+      "payloadBlob": "64c5e96075beee5f842fd8e80879b0d1e9398e26",
+      "payloadCommit": "fd4466a50f1fb9656501a07bbbe8d9917768a008",
+      "readerLaunchAllowed": false,
+      "publishable": false
+    },
+    {
+      "date": "2027-02-03",
+      "name": "Feria",
+      "principalId": ":feria:4:w",
+      "sourcePath": "Tempora/Quadp2-0",
+      "rank": "IV class",
+      "preface": "MATCH",
+      "prefaceHeading": "Communis",
+      "gloria": false,
+      "credo": false,
+      "ordoCredo": null,
+      "commemorations": [
+        "St. Blaise"
+      ],
+      "paragraphs": 44,
+      "reasons": [
+        "CREDO_DECISION_WITHHELD",
+        "INHERITED_FERIAL_SOURCE_REVIEW",
+        "TRANSLATION_SEMANTICS_PENDING",
+        "TRANSLATION_RIGHTS_PENDING"
+      ],
+      "payloadBlob": "f77f56da690115a621bc8ba3f5501d32c5c7eb71",
+      "payloadCommit": "c89a50c90afd422e47217d02b83be3d999b314b9",
+      "readerLaunchAllowed": false,
+      "publishable": false
+    },
+    {
+      "date": "2027-02-04",
+      "name": "St. Andrew Corsini",
+      "principalId": "sancti:02-04:3:w",
+      "sourcePath": "Sancti/02-04",
+      "rank": "III class",
+      "preface": "WITHHELD",
+      "prefaceHeading": null,
+      "gloria": true,
+      "credo": false,
+      "ordoCredo": false,
+      "commemorations": [],
+      "paragraphs": 32,
+      "reasons": [
+        "PREFACE_WITHHELD",
+        "TRANSLATION_SEMANTICS_PENDING",
+        "TRANSLATION_RIGHTS_PENDING"
+      ],
+      "payloadBlob": "1f311e7495f3f4f82e2a0faae7ab0d10589b227c",
+      "payloadCommit": "70ad7662b6e51ebd3c290ba6135c1083666b43c1",
+      "readerLaunchAllowed": false,
+      "publishable": false
+    },
+    {
+      "date": "2027-02-05",
+      "name": "St. Agatha",
+      "principalId": "sancti:02-05:3:r",
+      "sourcePath": "Sancti/02-05",
+      "rank": "III class",
+      "preface": "WITHHELD",
+      "prefaceHeading": null,
+      "gloria": true,
+      "credo": false,
+      "ordoCredo": false,
+      "commemorations": [],
+      "paragraphs": 30,
+      "reasons": [
+        "PREFACE_WITHHELD",
+        "TRANSLATION_SEMANTICS_PENDING",
+        "TRANSLATION_RIGHTS_PENDING"
+      ],
+      "payloadBlob": "983970baef809b8ac6eb576f1aab6f3f3921d8e5",
+      "payloadCommit": "1a4df67b1d03f389086ab22e8f4535a12abd3f20",
+      "readerLaunchAllowed": false,
+      "publishable": false
+    }
+  ],
+  "activeMassDatesUnchanged": 101,
+  "activeFormulariesUnchanged": 105,
+  "stagedDatesRepository": 5,
+  "remainingUnrecoveredDates": 629,
+  "publishable": false
+}

@@ -1,0 +1,73 @@
+import {createPrayerSession,createPrivateIntention} from './prayer-session.mjs';
+function runPrayerChecks(create,intention){
+ const tests=[];const test=(n,fn)=>{if(!fn())throw Error(n);tests.push(n);};
+ const host="fixture:host",guest="fixture:guest",other="fixture:other";
+ function fixture(mode="INVITE_ONLY",overrides={}){
+  let who=host,now="2026-12-12T12:00:00.000Z",approved=true,admit=true;
+  const revoked=new Set();
+  const session={sessionId:"fixture:session",revision:"r1",hostActorId:host,mode,communityId:null,eventId:null,prayerId:"fixture:rosary",prayerRevision:"p1",startsAt:"2026-12-12T12:00:00.000Z",endsAt:"2026-12-12T13:00:00.000Z",timeZone:"UTC",capacity:2,groupIntention:null,...overrides};
+  const definition={prayerId:session.prayerId,revision:session.prayerRevision,status:"REVIEW_APPROVED",steps:["fixture:bead-1","fixture:bead-2","fixture:bead-3"],locales:["en","fr","la"]};
+  const service=create({session,readClock:()=>now,readActor:()=>who?{actorId:who,status:"VERIFIED_REVIEW_ACTOR"}:null,readPrayerDefinition:()=>definition,verifySession:()=>approved,
+   resolveAdmission:req=>admit&&(req.actorId===host||mode!=="INVITE_ONLY"||req.inviteCode==="fixture:invite")?{status:"REVIEW_APPROVED",actorId:req.actorId,sessionId:req.sessionId,revision:req.revision,grantId:"grant:"+req.actorId,expiresAt:"2026-12-12T12:30:00.000Z",method:req.actorId===host?"HOST":mode==="INVITE_ONLY"?"INVITE":"PUBLIC"}:null,
+   verifyAccess:req=>!revoked.has(req.actorId)});
+  const join=(locale="en",opts={})=>service.join({locale,consent:true,inviteCode:"fixture:invite",prayerRevision:"p1",...opts});
+  const cmd=(action,expectedSequence)=>service.command({action,expectedSequence});
+  return {service,session,definition,join,cmd,who:x=>who=x,now:x=>now=x,deny:()=>approved=false,denyAdmission:()=>admit=false,revoke:x=>revoked.add(x)};
+ }
+ test("private session is undiscoverable",()=>fixture().service.publicSummary().code==="NOT_DISCOVERABLE");
+ test("global scheduled session needs no community",()=>{const r=fixture("SCHEDULED_PUBLIC").service.publicSummary();return r.ok&&r.communityId===null&&!Object.hasOwn(r,"hostActorId")&&!Object.hasOwn(r,"sequence");});
+ test("community session requires event linkage",()=>{try{fixture("COMMUNITY_SCHEDULED");return false}catch{return true}});
+ test("community session with explicit linkage",()=>fixture("COMMUNITY_SCHEDULED",{communityId:"fixture:community",eventId:"fixture:event"}).service.publicSummary().eventId==="fixture:event");
+ test("anonymous join rejected",()=>{const f=fixture();f.who(null);return f.join().code==="REVIEW_ACTOR_REQUIRED"});
+ test("consent required",()=>fixture().join("en",{consent:false}).code==="EXPLICIT_CONSENT_REQUIRED");
+ test("unapproved language rejected",()=>fixture().join("de").code==="CLIENT_PRAYER_PACKAGE_MISMATCH");
+ test("wrong client prayer revision rejected",()=>fixture().join("en",{prayerRevision:"p2"}).code==="CLIENT_PRAYER_PACKAGE_MISMATCH");
+ test("private guest without invite rejected",()=>{const f=fixture();f.who(guest);return f.join("fr",{inviteCode:null}).code==="ADMISSION_DENIED"});
+ test("invalid invite rejected",()=>{const f=fixture();f.who(guest);return f.join("fr",{inviteCode:"wrong"}).code==="ADMISSION_DENIED"});
+ test("source admission denied",()=>{const f=fixture();f.denyAdmission();return f.join().code==="ADMISSION_DENIED"});
+ test("valid invite and distinct language accepted",()=>{const f=fixture();f.who(guest);return f.join("fr").ok});
+ test("public consented join without invite",()=>{const f=fixture("SCHEDULED_PUBLIC");f.who(guest);return f.join("en",{inviteCode:null}).ok});
+ test("capacity reserves host slot",()=>{const f=fixture();f.who(guest);f.join();f.who(other);return f.join().code==="CAPACITY_REACHED"});
+ test("host can join reserved slot",()=>{const f=fixture();f.who(guest);f.join();f.who(host);return f.join().ok});
+ test("duplicate join does not reset state",()=>{const f=fixture();f.join();f.cmd("START",0);return f.join().code==="ALREADY_JOINED"&&f.service.snapshot().state.sequence===1});
+ test("nonmember cannot read state",()=>{const f=fixture();f.who(guest);return f.service.snapshot().code==="NOT_JOINED_OR_REVOKED"});
+ test("host must join before control",()=>fixture().cmd("START",0).code==="HOST_CONTROL_DENIED");
+ test("start before scheduled instant rejected",()=>{const f=fixture("INVITE_ONLY",{startsAt:"2026-12-12T12:10:00.000Z"});f.join();return f.cmd("START",0).code==="INVALID_TRANSITION"});
+ test("start anchors exact first canonical step",()=>{const f=fixture();f.join();const r=f.cmd("START",0);return r.ok&&r.state.stepId==="fixture:bead-1"&&r.state.sequence===1});
+ test("guest cannot advance even with forged request actor",()=>{const f=fixture();f.join();f.cmd("START",0);f.who(guest);f.join();return f.service.command({action:"ADVANCE",expectedSequence:1,actorId:host}).code==="HOST_CONTROL_DENIED"});
+ test("host advances exactly one canonical step",()=>{const f=fixture();f.join();f.cmd("START",0);const p=f.cmd("ADVANCE",1);return p.state.stepId==="fixture:bead-2"&&p.state.sequence===2});
+ test("two simulated clients share canonical step across languages",()=>{const f=fixture();f.join("en");f.cmd("START",0);f.cmd("ADVANCE",1);const a=f.service.snapshot().state;f.who(guest);f.join("fr");const b=f.service.snapshot().state;return a.stepId===b.stepId&&a.sequence===b.sequence&&a.prayerRevision===b.prayerRevision});
+ test("stale advancement rejected",()=>{const f=fixture();f.join();f.cmd("START",0);f.cmd("ADVANCE",1);return f.cmd("ADVANCE",1).code==="STALE_SEQUENCE"&&f.service.snapshot().state.stepId==="fixture:bead-2"});
+ test("pause prevents progression",()=>{const f=fixture();f.join();f.cmd("START",0);f.cmd("PAUSE",1);return f.cmd("ADVANCE",2).code==="INVALID_TRANSITION"});
+ test("resume retains exact step",()=>{const f=fixture();f.join();f.cmd("START",0);f.cmd("ADVANCE",1);f.cmd("PAUSE",2);return f.cmd("RESUME",3).state.stepId==="fixture:bead-2"});
+ test("completion requires final step",()=>{const f=fixture();f.join();f.cmd("START",0);return f.cmd("COMPLETE",1).code==="INVALID_TRANSITION"});
+ test("cannot advance beyond final step",()=>{const f=fixture();f.join();f.cmd("START",0);f.cmd("ADVANCE",1);f.cmd("ADVANCE",2);return f.cmd("ADVANCE",3).code==="INVALID_TRANSITION"});
+ test("completed session closes admission",()=>{const f=fixture();f.join();f.cmd("START",0);f.cmd("ADVANCE",1);f.cmd("ADVANCE",2);const r=f.cmd("COMPLETE",3);f.who(guest);return r.state.phase==="COMPLETED"&&f.join().code==="SESSION_CLOSED"});
+ test("end clears participant access",()=>{const f=fixture();f.join();f.cmd("START",0);f.who(guest);f.join();f.who(host);f.cmd("END",1);f.who(guest);return f.service.snapshot().code==="NOT_JOINED_OR_REVOKED"});
+ test("leave releases capacity",()=>{const f=fixture();f.who(guest);f.join();f.service.leave();f.who(other);return f.join().ok});
+ test("reconnect snapshot catches up without replaying prayer text",()=>{const f=fixture();f.join();f.cmd("START",0);f.who(guest);f.join("fr");const previous=f.service.snapshot().state;f.who(host);f.cmd("ADVANCE",1);f.who(guest);const current=f.service.snapshot().state;return previous.sequence===1&&current.sequence===2&&current.stepId==="fixture:bead-2"&&!Object.hasOwn(current,"text")});
+ test("revoked grant cannot reconnect",()=>{const f=fixture();f.who(guest);f.join();f.revoke(guest);return f.service.snapshot().code==="NOT_JOINED_OR_REVOKED"&&f.join().code==="ADMISSION_DENIED"});
+ test("owner revocation holds state",()=>{const f=fixture();f.join();f.deny();return f.service.snapshot().code==="SESSION_AUTHORITY_HELD"});
+ test("source revision drift held",()=>{const f=fixture();f.join();f.definition.steps[1]="fixture:changed";return f.service.snapshot().code==="PRAYER_REVISION_HELD"});
+ test("expiry exact boundary",()=>{const f=fixture();f.join();f.now("2026-12-12T13:00:00.000Z");return f.service.snapshot().code==="SESSION_EXPIRED"});
+ test("expired admission rejected",()=>{const f=fixture();f.now("2026-12-12T12:30:00.000Z");f.who(guest);return f.join().code==="ADMISSION_DENIED"});
+ test("clock rollback rejected",()=>{const f=fixture();f.join();f.now("2026-12-12T11:59:00.000Z");return f.service.snapshot().code==="CLOCK_UNAVAILABLE"});
+ test("no member roster or identity in output",()=>{const f=fixture();const r=f.join();return Object.isFrozen(r.state)&&!Object.hasOwn(r.state,"participants")&&!Object.hasOwn(r.state,"actorId")&&!Object.hasOwn(r.state,"grantId")&&!r.publishable});
+ test("free-text group intention prohibited",()=>{try{fixture("SCHEDULED_PUBLIC",{groupIntention:"private story"});return false}catch{return true}});
+ test("controlled group intention only",()=>fixture("SCHEDULED_PUBLIC",{groupIntention:"VOCATIONS"}).service.publicSummary().groupIntention==="VOCATIONS");
+ test("private intention works without session/account",()=>{const i=intention();return i.select("PRIVATE_KNOWN_TO_GOD")&&i.snapshot().localOnly&&i.snapshot().category==="PRIVATE_KNOWN_TO_GOD"});
+ test("private intention rejects arbitrary personal text",()=>{const i=intention();return !i.select("personal story")&&i.snapshot().category===null});
+ test("private intentions isolated",()=>{const a=intention(),b=intention();a.select("FAMILIES");return b.snapshot().category===null});
+ test("private intention clear",()=>{const i=intention();i.select("THANKSGIVING");i.clear();return i.snapshot().category===null});
+ test("private intention never in session snapshot",()=>{const i=intention();i.select("SICK_AND_SUFFERING");const f=fixture();return !Object.hasOwn(f.join().state,"groupIntention")&&!Object.hasOwn(f.service.snapshot().state,"category")});
+ test("arbitrary session fields denied",()=>{try{fixture("INVITE_ONLY",{message:"hello"});return false}catch{return true}});
+ test("unsupported peer matching denied",()=>{try{fixture("PEER_MATCH");return false}catch{return true}});
+ test("duration cap",()=>{try{fixture("INVITE_ONLY",{endsAt:"2026-12-12T17:00:00.000Z"});return false}catch{return true}});
+ test("admitted grant expires independently of permissive access callback",()=>{const f=fixture();f.who(guest);f.join();f.now("2026-12-12T12:30:00.000Z");return f.service.snapshot().code==="NOT_JOINED_OR_REVOKED";});
+ test("expired grant cannot reuse duplicate join",()=>{const f=fixture();f.who(guest);f.join();f.now("2026-12-12T12:30:00.000Z");return f.join().code==="ADMISSION_DENIED";});
+ test("revoked member no longer consumes capacity",()=>{const f=fixture();f.who(guest);f.join();f.revoke(guest);f.who(other);return f.join().ok;});
+ return tests;
+}
+const passed=runPrayerChecks(createPrayerSession,createPrivateIntention);
+for(const name of passed)console.log('PASS',name);
+console.log(`${passed.length} shared prayer checks passed`);

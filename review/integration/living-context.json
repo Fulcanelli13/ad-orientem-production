@@ -1,0 +1,67 @@
+{
+  "schema": "AO_INTEGRATION_005B_PATCH_V1",
+  "baselineSha256": "74194926ee4aa6b2e4904ab9b55fec73d895ede753353d06421dbaac31ce3b2a",
+  "candidateSha256": "4fd5cb5059deb9c36f762f975ba661e6d2759a536e18948dba91d3638dad251d",
+  "patchArchiveSha256": "9f3f4e246187adc887e34942ee58c01a01331b71ac6ec5e8e1dac86af643c24b",
+  "counts": {
+    "priorFiles": 497,
+    "modifiedPriorFiles": 5,
+    "addedFiles": 4,
+    "unchangedPriorFiles": 492,
+    "candidateFiles": 501
+  },
+  "sources": {
+    "existingAtlasVenueRecords": 2569,
+    "eligibleSourceReportedVenueRecords": 2551,
+    "heldNoSource": 18,
+    "datedProgrammeOwners": 2,
+    "exactDatedEntries": 11
+  },
+  "changedFiles": {
+    "app/home.html": "5aaa8d64ca013d91f9d5fd0b61d5221e33af34cdea83ee1be34487842475dca4",
+    "app/community.html": "ce711302accc1120bc026dc2533c406857e834009316af4e2d829a4c23a8391b",
+    "app/atlas.html": "2687ee664350781b83a4d068bcdfc68a97d101e0f4134cc70c3f579a95585eb7",
+    "app/src/find/atlas.js": "80c6c517c67ebd5192eafc882e41330a9c89692528175c8a5779b8dfa32b59c3",
+    "app/src/community/place-context.js": "22784420a184a82fcf01785c17bf5337f42aa8d86ebe53492bf67335345de7dc",
+    "app/src/community/place-context.css": "b6058081cd0dabb10b7c4137dc56763fc05f05b3a2fae60ba4f8981949972de4",
+    "app/src/community/place-context-ui.js": "8a190097edfc2400b538a69fe834cec6f01efa6970d176b11050c9004e83e517",
+    "app/src/community/place-context-community.js": "d8564544e1aa757be64f653d5726ab3136b24d3a995e2d17c512d58c546bdd92",
+    "app/src/calendar/calendar-ordo-ui.js": "4f3728245ef0653b53c30c2391b557770b5c08fce0dc2002a8c96c2da761eeb9"
+  },
+  "qualification": {
+    "static": {
+      "passed": 651,
+      "total": 651,
+      "routeTargets": 57,
+      "htmlReferences": 144
+    },
+    "livingContext": {
+      "passed": 88,
+      "total": 88,
+      "type": "Node actual retained source and UI functions with synthetic DOM"
+    },
+    "community": {
+      "passed": 70,
+      "total": 70
+    },
+    "consolidation": {
+      "passed": 210,
+      "total": 210
+    },
+    "formation": {
+      "passed": 181,
+      "total": 181
+    },
+    "liturgical": {
+      "passed": 273,
+      "total": 273
+    },
+    "replay": "501 file payloads identical",
+    "browser": "SMOKE_TEST_TIMEOUT_NOT_QUALIFIED"
+  },
+  "scope": "LOCAL_VENUE_PREFERENCES_ONLY",
+  "verifiedLocalCommunityAuthority": "NOT_CONNECTED",
+  "verifiedNotices": "UNAVAILABLE",
+  "promotion": "HELD",
+  "archiveUploadedToGitHub": false
+}

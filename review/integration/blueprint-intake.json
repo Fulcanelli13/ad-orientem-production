@@ -1,0 +1,70 @@
+{
+  "schema": "AO_INTEGRATION_BASELINE_V1",
+  "phase": "AO-INTEGRATION-001",
+  "source": {
+    "filename": "Ad Orientem · v1.0 Complete Blueprint Build.zip",
+    "sha256": "a37479e9742098da41be2b2f8b75dae1670270e149310feb1e2b67783013605c",
+    "files": 480,
+    "uncompressedBytes": 66051450,
+    "declaredResearchPin": "14cd9d3"
+  },
+  "supplements": [
+    {
+      "filename": "formation-fr-titles.provisional.json",
+      "sha256": "d8fd075bd0b413a884547e129c3d74c0a8517ea811288d49d5ab43e853a62023",
+      "status": "PROVISIONAL_TRANSLATION",
+      "matched": 141
+    },
+    {
+      "filename": "preface-signoff.json",
+      "sha256": "9f545bfae85a7843a4a2e2061e08da990785bfb48b5651f215b41b60efde3ecb",
+      "status": "PROPOSED_FOR_SIGNOFF",
+      "matched": 37
+    },
+    {
+      "filename": "canon-propers-1962.json",
+      "sha256": "68275b446762e7612225bc6b05ca4495bf15f4af60eeea59a1f03e2c08175c95",
+      "status": "SOURCED_PENDING_SIGNOFF"
+    }
+  ],
+  "independentLocalStaticGate": {
+    "checks": 579,
+    "passed": 578,
+    "failed": 1,
+    "missingRoute": "journey.html",
+    "directHtmlReferences": 91,
+    "typedPageRoutes": 56,
+    "formularyFiles": 105,
+    "prefaces": {
+      "MATCH": 68,
+      "SOURCE_CONFLICT": 18,
+      "WITHHELD": 19
+    },
+    "node": "22.16.0",
+    "browser": "Chromium 144.0.7559.96 installed; actual loopback navigation blocked by ERR_BLOCKED_BY_ADMINISTRATOR"
+  },
+  "suppliedAudit": {
+    "doors": 424,
+    "viewportRows": 328,
+    "viewportPassed": 328,
+    "backChecked": 207,
+    "backPassed": 206,
+    "undersizedTargets": 3,
+    "doorsNotVerifiable": 40
+  },
+  "communityReview": {
+    "codeHead": "fd9119681e0ce018af3ee6c41ffb654b93810ae7",
+    "lastVerifiedChecks": 585,
+    "run": 48986227175,
+    "notIntegrated": true
+  },
+  "holds": [
+    "AO-BUILD-001: missing journey.html route target; recover existing owner, do not invent a reader.",
+    "AO-BUILD-002: shell postMessage listener lacks explicit origin and active iframe source checks, wildcard targetOrigin in module adapter; harden and qualify before online integration.",
+    "AO-BUILD-003: supplied audit reports Mass Begin Back failure; reproduce intentional guard cancel/confirm before editing.",
+    "Source owner reconciliation, rights, full independent browser/device qualification, offline cold start and liturgical editorial signoff pending."
+  ],
+  "promotion": "HELD",
+  "appArchiveUploadedToGitHub": false,
+  "productionModified": false
+}

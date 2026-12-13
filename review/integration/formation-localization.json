@@ -1,0 +1,35 @@
+{
+  "schema": "AO_INTEGRATION_002_PATCH_V1",
+  "baselineSha256": "a37479e9742098da41be2b2f8b75dae1670270e149310feb1e2b67783013605c",
+  "candidateSha256": "da9812e44f3e23c36b888bbc4ac8d260f04adaf753c00b88bb05d1ee64d42256",
+  "changes": {
+    "app/src/learn/data/formation-fr-titles.provisional.json": {
+      "oldSha256": null,
+      "newSha256": "d8fd075bd0b413a884547e129c3d74c0a8517ea811288d49d5ab43e853a62023"
+    },
+    "app/src/learn/formation-title-overlay.mjs": {
+      "oldSha256": null,
+      "newSha256": "34df414c2c7c4c119a03be0a7d82dee76c29116fcd8686c5b94e0622cc79f890"
+    },
+    "app/src/learn/study-reader.js": {
+      "oldSha256": "8442f221940faf6a3f277411a5d0670fbed49f89329f9a11ba3a00ae940896a3",
+      "newSha256": "285292c02c9a9e89e3e6e6a101104cc34650abb5e369cf9c864c889e44b5a84d"
+    }
+  },
+  "status": "PROVISIONAL_TRANSLATION",
+  "productionPromotion": "HELD",
+  "tests": {
+    "passed": 181,
+    "total": 181,
+    "kind": "Node module and actual study reader in synthetic DOM; not browser"
+  },
+  "counts": {
+    "apologetics": 60,
+    "crisis": 81,
+    "unchangedOriginalFiles": 479,
+    "changedOriginalFiles": 1,
+    "addedFiles": 2,
+    "candidateFiles": 482
+  },
+  "archiveUploadedToGitHub": false
+}

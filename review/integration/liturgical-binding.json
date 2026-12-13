@@ -1,0 +1,45 @@
+{
+  "schema": "AO_INTEGRATION_005D_PATCH_V1",
+  "baselineSha256": "f0693cd5eb13523bba5067b371bfff4f58c95c29a51e6c9f6a832fad5ab7135b",
+  "candidateSha256": "51058942792c829474699437bb3e4be0831d951f2981af2c78921f3cc1c5fcb3",
+  "patchArchiveSha256": "a6a3502bf0427a492e38dda881160113475c690f531a9ff1457c5cdc8b05eb89",
+  "counts": {
+    "priorFiles": 505,
+    "modifiedPriorFiles": 2,
+    "addedFiles": 3,
+    "unchangedPriorFiles": 503,
+    "candidateFiles": 508
+  },
+  "engineSource": {
+    "commit": "fd9119681e0ce018af3ee6c41ffb654b93810ae7",
+    "path": "review/community/celebration-context.mjs",
+    "blob": "213b0496d544c01273d1e3e6c95e2afcea8f04ac",
+    "totalBundledPins": 9
+  },
+  "changes": {
+    "app/community.html": "a9c8785b39735e58c67db78e7416cb3b5e8515362b76a64ff0cabaa1a9544ba9",
+    "tools/community/review-host.mjs": "d478dbeeb984df338d2232608aed0c4da8adff213b1904f0eb864d27ec3a41bf",
+    "tools/community/liturgical-binding.mjs": "3bb619f37a3beb3809405056597c8df3261114fae5662cd6e0799ee916893f05",
+    "tools/community/engines/celebration-context.mjs": "e096387b1b091ae8e209cc8cd71deb2a502b688287ec8c9ae27b2fc479fa0734",
+    "app/src/community/liturgical-binding.js": "a45ae6419e2dbeb27807f6d4d494dba8dd0cf1b1964963250f7f9d06d9082f76"
+  },
+  "sourcePins": 6,
+  "qualification": {
+    "static": 660,
+    "binding": 99,
+    "institutional": 41,
+    "context": 88,
+    "participation": 70,
+    "consolidation": 210,
+    "formation": 181,
+    "liturgical": 273,
+    "replay": 508,
+    "browser": "NOT_EXECUTED"
+  },
+  "promotion": "HELD",
+  "scope": "FIXED_FICTIONAL_LITURGICAL_BINDING",
+  "actualCommunityVerified": false,
+  "actualCelebrationId": null,
+  "readerLaunchAllowed": false,
+  "archiveUploadedToGitHub": false
+}

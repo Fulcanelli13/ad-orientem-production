@@ -1,0 +1,38 @@
+{
+  "schema": "AO_INTEGRATION_003_PATCH_V1",
+  "baselineSha256": "da9812e44f3e23c36b888bbc4ac8d260f04adaf753c00b88bb05d1ee64d42256",
+  "candidateSha256": "fceef05038ee4b5d76ea64fd19eac07d367eea4df4e9b3f11a0b911386ae7624",
+  "changes": {
+    "app/src/mass/data/canon-propers-1962.json": {
+      "oldSha256": null,
+      "newSha256": "68275b446762e7612225bc6b05ca4495bf15f4af60eeea59a1f03e2c08175c95"
+    },
+    "app/src/mass/data/preface-signoff.json": {
+      "oldSha256": null,
+      "newSha256": "9f545bfae85a7843a4a2e2061e08da990785bfb48b5651f215b41b60efde3ecb"
+    },
+    "app/src/mass/liturgical-review.mjs": {
+      "oldSha256": null,
+      "newSha256": "7f368959548a57a3099042e2022b9fae3eb3490da4373f5f802806f258ff85b4"
+    },
+    "app/src/mass/mass-reader.js": {
+      "oldSha256": "12f81c47ab49250a3074639e245de7988f9363e6a73f8ea4ceb22551a1284acf",
+      "newSha256": "1c9eb91c67716d776ad44acdb5ba1a097247a5c20f13877ac0c370f59eae9116"
+    }
+  },
+  "tests": {
+    "passed": 273,
+    "total": 273,
+    "type": "Node module and actual review sheet renderer with stub bindings; no browser"
+  },
+  "status": "REVIEW_ONLY",
+  "promotion": "HELD",
+  "counts": {
+    "priorFiles": 482,
+    "unchangedPriorFiles": 481,
+    "modifiedPriorFiles": 1,
+    "addedFiles": 3,
+    "candidateFiles": 485
+  },
+  "archiveUploadedToGitHub": false
+}

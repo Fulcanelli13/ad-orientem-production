@@ -1,0 +1,31 @@
+{
+  "schema": "AO_INTEGRATION_005E_PATCH_V1",
+  "baselineSha256": "51058942792c829474699437bb3e4be0831d951f2981af2c78921f3cc1c5fcb3",
+  "candidateSha256": "832b1854dd477a9362788c7fa22be4365df625439afac8e0dd3e951af6c04e7c",
+  "counts": {
+    "priorFiles": 508,
+    "candidateFiles": 509,
+    "modifiedPriorFiles": 2,
+    "addedFiles": 1,
+    "unchangedPriorFiles": 506
+  },
+  "changes": {
+    "tools/community/institutional-store.mjs": "0da246e9b66608d207d8b216cdbdc955a5b3c141a4494af4fdddeb1f834fd328",
+    "tools/community/review-host.mjs": "0c03ad03fa2562e3bb9ddce7726d7da1c8e5503ade4ac11f4bc5e03975b6b4b8",
+    "app/src/community/institutional-review.js": "e6bb4caca3c521c7c08481022592bcca48b6e7dcf2dfd895e577ad0b3b39492c"
+  },
+  "qualification": {
+    "static": 661,
+    "durability": 70,
+    "binding": 99,
+    "institutional": 41,
+    "context": 88,
+    "participation": 70,
+    "consolidation": 210,
+    "formation": 181,
+    "liturgical": 273
+  },
+  "scope": "FICTIONAL_LOCAL_REVIEW",
+  "promotion": "HELD",
+  "archiveUploadedToGitHub": false
+}

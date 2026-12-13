@@ -1,0 +1,24 @@
+name: Community review qualification (no deployment)
+on:
+  pull_request:
+    paths:
+      - 'review/community/**'
+      - '.github/workflows/community-review.yml'
+permissions:
+  contents: read
+concurrency:
+  group: community-review-${{ github.event.pull_request.number }}
+  cancel-in-progress: true
+jobs:
+  review:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '24'
+      - name: Verify review modules and loopback-only fixture service
+        run: node review/community/run-review-suite.mjs
