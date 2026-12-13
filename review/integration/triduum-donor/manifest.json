@@ -1,0 +1,69 @@
+{
+  "schema": "AO_006L_TRIDUUM_DONOR_PIN_V1",
+  "repo": "Fulcanelli13/ad-orientem",
+  "ref": "14cd9d3ac11a6f27856f4740ae7c81e1b073bf1a",
+  "base": "71ddf08c5f359e37cb39ebe644960750a55c6463",
+  "sourceFiles": [
+    {
+      "path": "src/mass/reader-good-friday.js",
+      "blob": "8297f8625d521cadf49c253f5f28d7974e988e52"
+    },
+    {
+      "path": "src/mass/reader-easter-vigil.js",
+      "blob": "38739104eb49ac9bdfd105da7472f951c29dfb28"
+    },
+    {
+      "path": "src/mass/reader-easter-vigil-prophecy-index.js",
+      "blob": "3d694ba1ce45b8c145901e61e213538940e421de"
+    },
+    {
+      "path": "src/mass/reader-holy-thursday-post.js",
+      "blob": "994f424ae8d20d4f2bdfda45112d59227bf44fde"
+    },
+    {
+      "path": "src/mass/reader-holy-thursday-canon.js",
+      "blob": "7700b12e80f86e7a4238822f21172fb27048a944"
+    },
+    {
+      "path": "src/mass/reader-holy-thursday-mandatum-events.js",
+      "blob": "2337b4134f5d533d903222cc3c328096d05f82e2"
+    },
+    {
+      "path": "src/mass/reader-holy-thursday-mandatum.js",
+      "blob": "4383eaed1e76a8df198153f52d1b51f3a1c523c0"
+    },
+    {
+      "path": "src/mass/reader-triduum-bells.js",
+      "blob": "d9966012aac0ac6e1935c3067d490f5eddf08f79"
+    },
+    {
+      "path": "data/mass/special-days-core.v1.1.json",
+      "blob": "4089c08d5a443cc84869a7c512e7103b4f13ce07"
+    },
+    {
+      "path": "data/mass/special-days-extension.v1.3.json",
+      "blob": "effbdd5e187406c2cfafe79a68b4917b5e2d8f32"
+    },
+    {
+      "path": "data/presentation/reader-good-friday.v1.json",
+      "blob": "d83150ce0b88a3ea7824b27949cf260c9d2cb490"
+    },
+    {
+      "path": "data/presentation/reader-easter-vigil.v1.json",
+      "blob": "4dc87edc812fc62767c0bd0361969aabb9fe8603"
+    },
+    {
+      "path": "data/presentation/reader-holy-thursday-post.v1.json",
+      "blob": "cd845d1ac43b92affb8d8ba1bc38fbb3fe2fafd2"
+    }
+  ],
+  "reviewOnly": true,
+  "publishable": false,
+  "limitations": [
+    "Source donor text and graph reused as-is; translation rights and independent printed collation remain pending.",
+    "Form/mode carried as review metadata; renderer not executed.",
+    "Holy Thursday post-Mass controller is a separate preview, not a qualified lifecycle transition.",
+    "Vigil Mass overlay available only after controller handoff; full native 65-card model not executed.",
+    "Paschal Canon variants, French Holy Cross Preface, complete four-Passion and schola qualification pending."
+  ]
+}
