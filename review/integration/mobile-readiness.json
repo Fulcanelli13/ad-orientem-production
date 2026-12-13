@@ -1,0 +1,48 @@
+{
+  "schema": "AO_INTEGRATION_006B_PATCH_V1",
+  "baselineSha256": "2f31176948d203ef3169192139fbb8b4d1abc13dc25edc09bedd785e9e4e6d93",
+  "candidateSha256": "53ca862d799254323893ab63a71467efd60fa82a70bf15a77ea41c4a86c54d5f",
+  "patchArchiveSha256": "301f2e223b13db4398880d37c41e18cc87399035439ec17f38bd3e25c68f730b",
+  "counts": {
+    "priorFiles": 515,
+    "candidateFiles": 516,
+    "modifiedPriorFiles": 9,
+    "addedFiles": 1,
+    "unchangedPriorFiles": 506
+  },
+  "sourceFiles": {
+    "app/src/mass/exact-day.mjs": "0ea0b5ec5bb517725cf02b2aaaad40f13b80785614c4f07263b349ab8524d2b1",
+    "app/src/mass/mass-reader.js": "66717e49303522889f679d53f761ce12c84b1121f6490a7cad3a4a02f8aa9cd5",
+    "app/src/calendar/calendar-ordo-ui.js": "517d3de49dd0b8fd7dd56683b23125e3e2410f70f0705c0e3bcb5c53f37c0a75",
+    "app/offline-worker.js": "f0e856597e66931ecc72ae90126c47c2fa436d0691965f85e089fb46b350ccec"
+  },
+  "coverage": {
+    "compactCalendarDays": 735,
+    "detailedCalendarDays": 99,
+    "exactMassDates": 101,
+    "formularies": 105
+  },
+  "cache": {
+    "assets": 461,
+    "bytes": 64769342,
+    "version": "678075c7e5cbd197b409968cc8c96c79d4fde82c468409ac97e7f71727e4da08"
+  },
+  "qualification": {
+    "static": 669,
+    "mobile": 154,
+    "offline": 493,
+    "institutionalDurability": 70,
+    "liturgicalBinding": 99,
+    "institutional": 41,
+    "livingContext": 88,
+    "participation": 70,
+    "consolidation": 210,
+    "formation": 181,
+    "liturgicalReview": 273,
+    "replay": 516,
+    "browser": "ERR_BLOCKED_BY_ADMINISTRATOR",
+    "device": "NOT_EXECUTED"
+  },
+  "promotion": "HELD",
+  "archiveUploadedToGitHub": false
+}
