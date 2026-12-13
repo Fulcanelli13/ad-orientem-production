@@ -1,0 +1,156 @@
+{
+  "schema": "AO_006F_STRICT_LOOKUP_QUALIFICATION_V1",
+  "publishable": false,
+  "productionChanged": false,
+  "runtimeBlob": "74ea99bfe3a4943642f2847734d8ef56e80ec5ec",
+  "checks": [
+    {
+      "name": "legacy failure reproduces incorrect ready Sunday",
+      "pass": true
+    },
+    {
+      "name": "legacy negative cache persists incorrect Sunday",
+      "pass": true
+    },
+    {
+      "name": "strict lookup rejects transient error instead of inheritance",
+      "pass": true
+    },
+    {
+      "name": "strict lookup does not cache transport failure",
+      "pass": true
+    },
+    {
+      "name": "same resolver retries and recovers exact weekday",
+      "pass": true
+    },
+    {
+      "name": "confirmed double absence returns false",
+      "pass": true
+    },
+    {
+      "name": "confirmed negative cached",
+      "pass": true
+    },
+    {
+      "name": "upstream present after local absence",
+      "pass": true
+    },
+    {
+      "name": "upstream outage rejected and not cached",
+      "pass": true
+    },
+    {
+      "name": "2027-02-15 strict exact source and commemoration",
+      "pass": true
+    },
+    {
+      "name": "2027-02-15 held ordinary structure",
+      "pass": true
+    },
+    {
+      "name": "2027-02-16 strict exact source and commemoration",
+      "pass": true
+    },
+    {
+      "name": "2027-02-16 held ordinary structure",
+      "pass": true
+    },
+    {
+      "name": "2027-02-17 strict exact source and commemoration",
+      "pass": true
+    },
+    {
+      "name": "2027-02-17 held ordinary structure",
+      "pass": true
+    },
+    {
+      "name": "2027-02-18 strict exact source and commemoration",
+      "pass": true
+    },
+    {
+      "name": "2027-02-18 held ordinary structure",
+      "pass": true
+    },
+    {
+      "name": "2027-02-19 strict exact source and commemoration",
+      "pass": true
+    },
+    {
+      "name": "2027-02-19 held ordinary structure",
+      "pass": true
+    },
+    {
+      "name": "2027-02-20 strict exact source and commemoration",
+      "pass": true
+    },
+    {
+      "name": "2027-02-20 held ordinary structure",
+      "pass": true
+    },
+    {
+      "name": "2027-02-21 strict exact source and commemoration",
+      "pass": true
+    },
+    {
+      "name": "2027-02-21 held ordinary structure",
+      "pass": true
+    },
+    {
+      "name": "2027-02-22 strict exact source and commemoration",
+      "pass": true
+    },
+    {
+      "name": "2027-02-22 held ordinary structure",
+      "pass": true
+    },
+    {
+      "name": "2027-02-23 strict exact source and commemoration",
+      "pass": true
+    },
+    {
+      "name": "2027-02-23 held ordinary structure",
+      "pass": true
+    },
+    {
+      "name": "2027-02-24 strict exact source and commemoration",
+      "pass": true
+    },
+    {
+      "name": "2027-02-24 held ordinary structure",
+      "pass": true
+    },
+    {
+      "name": "2027-02-25 strict exact source and commemoration",
+      "pass": true
+    },
+    {
+      "name": "2027-02-25 held ordinary structure",
+      "pass": true
+    },
+    {
+      "name": "2027-02-26 strict exact source and commemoration",
+      "pass": true
+    },
+    {
+      "name": "2027-02-26 held ordinary structure",
+      "pass": true
+    },
+    {
+      "name": "2027-02-27 strict exact source and commemoration",
+      "pass": true
+    },
+    {
+      "name": "2027-02-27 held ordinary structure",
+      "pass": true
+    },
+    {
+      "name": "2027-02-28 strict exact source and commemoration",
+      "pass": true
+    },
+    {
+      "name": "2027-02-28 held ordinary structure",
+      "pass": true
+    }
+  ]
+}
