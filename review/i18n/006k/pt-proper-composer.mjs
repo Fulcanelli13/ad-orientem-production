@@ -30,10 +30,10 @@ function rows(section,source){
  return out;
 }
 function sectionWitness(section,source){return rows(section,source);}
-function composeSlot(slot,key,formulary,prayers,policy){
+function composeSlot(slot,key,formulary,prayers,policy,sourceKind="proper"){
  const section=exact(formulary,key);
  if(!section)return {slot,sourceKey:key,status:"HELD_SECTION",rows:[],issues:["MISSING_OR_AMBIGUOUS_SECTION"]};
- const input=rows(section,"proper"),out=[],issues=[];
+ const input=rows(section,sourceKind),out=[],issues=[];
  for(const row of input){
   if(row.kind==="CONTROL_REVIEW"){issues.push("CONTROL_REVIEW");out.push(row);continue;}
   if(row.kind!=="MACRO"){out.push(row);continue;}
@@ -75,7 +75,7 @@ export function composePTProperReview(bundle,id,policy){
  const source=bundle.sources[id],by=parse(source.raw),prayers=parse(bundle.common.prayers.raw),prefaces=parse(bundle.common.prefaces.raw);
  const slots=Object.fromEntries(Object.entries(SLOT_KEYS).map(([slot,key])=>[slot,composeSlot(slot,slot==="GRADUAL"?policy.gradualKey:key,by,prayers,policy)]));
  // A selected Paschal preface still contains conditional alternatives; never choose a clause from its heading.
- slots.PREFACE=composeSlot("PREFACE",policy.prefaceKey,prefaces,prayers,policy);
+ slots.PREFACE=composeSlot("PREFACE",policy.prefaceKey,prefaces,prayers,policy,"prefaces");
  if(policy.prefaceKey==="Pasch"&&["VIGIL_NIGHT","OCTAVE_DAY","EASTERTIDE"].includes(policy.paschalVariant)){
    const s=exact(prefaces,"Pasch"),r=s?rows(s,"prefaces"):[];
    const expected=["ANNOTATION_REVIEW","TEXT","TEXT","CONTROL_REVIEW","TEXT","CONTROL_REVIEW","TEXT","TEXT"];
