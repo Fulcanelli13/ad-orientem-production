@@ -20,7 +20,7 @@ export function section(w,key){
 }
 const body=s=>s.lines.map(x=>x.raw.trim());
 const roleStrip=s=>s.replace(/^[vVrRsSmM]\.\s*/,"");
-const compose=(ss,{substitutions={},splitSecret=false}={})=>{
+const compose=(ss,{substitutions={}}={})=>{
  const rows=[];
  for(const s of ss)for(const x of s.lines){
   const raw=x.raw.trim();
@@ -32,7 +32,7 @@ const compose=(ss,{substitutions={},splitSecret=false}={})=>{
   if(/[<>]|\bwait\d+\b/.test(raw))throw Error("UNSUPPORTED_MARKUP");
   const role=/^([vVrRsS])\.\s*/.exec(raw)?.[1]??null;
   const source={path:s.path,blobSha:s.blobSha,line:x.line};
-  rows.push({kind:role?.toUpperCase()==="R"?"RESPONSE":"TEXT",sourceRole:role,text:roleStrip(raw),source});
+  rows.push({kind:role==="R"?"RESPONSE":"TEXT",sourceRole:role,text:roleStrip(raw),source});
  }
  return rows;
 };
