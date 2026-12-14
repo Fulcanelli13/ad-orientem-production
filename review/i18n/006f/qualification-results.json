@@ -1,0 +1,35 @@
+{
+  "status": "REVIEW_ONLY",
+  "environment": "Isolated V8, pinned GitHub content; import/export adapted for replay, not Node/browser/device.",
+  "result": {
+    "passed": 6540,
+    "total": 6540,
+    "failures": []
+  },
+  "blobs": {
+    "pt-sung-cue-candidates.json": "0e1a97b0f4de2d329144606b852925e4ecc0baf0",
+    "pt-ordinary-review-projection.json": "8086981dce8da13b7d01513a7f340e54c4841d39",
+    "pt-editorial-cue-segments.json": "f31df3567ea6f386b427db91489e380e0d6f56cf",
+    "pt-review-cue-text.json": "5b2bb5e2321836cca97eeadf9f715ee4d11453f9",
+    "pt-candidate-compiler.mjs": "c651f03295f769429959e1e28ac59234af24cf98",
+    "pt-candidate-qualification.mjs": "8f3debf5e7477d3b77b47cc0e59312913360f02f"
+  },
+  "canonical": {
+    "sung": "29dd8a6da521cf1c16b2c3d13005bd1e3bb76f25",
+    "low": "afabbd1679f88a45a19f6a24a7795692803d594a"
+  },
+  "sourcePins": {
+    "ordinary": {
+      "path": "web/www/missa/Portugues/Ordo/Ordo.txt",
+      "blob": "4c8d1fc3a12f6f97d71b58a7f90e863652890be1"
+    },
+    "communion": {
+      "path": "web/www/missa/Portugues/Ordo/Communio.txt",
+      "blob": "ac98e79be3f917221f6461f0ac3d4561d247cbd6"
+    },
+    "prayers": {
+      "path": "web/www/missa/Portugues/Ordo/Prayers.txt",
+      "blob": "a776bd4f401ef9173a46c99c7cd46b0cc1b45d99"
+    }
+  }
+}
