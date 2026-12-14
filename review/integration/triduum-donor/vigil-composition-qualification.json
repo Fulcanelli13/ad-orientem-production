@@ -1,0 +1,3289 @@
+{
+  "schema": "AO_006M_VIGIL_COMPOSITION_QUALIFICATION_V1",
+  "checks": [
+    {
+      "scenario": "source",
+      "name": "six French source slots",
+      "pass": true
+    },
+    {
+      "scenario": "source",
+      "name": "raw resolver unchanged",
+      "pass": true
+    },
+    {
+      "scenario": "source",
+      "name": "wrong date",
+      "pass": true
+    },
+    {
+      "scenario": "source",
+      "name": "ordinary profile rejected",
+      "pass": true
+    },
+    {
+      "scenario": "source",
+      "name": "missing French source slot",
+      "pass": true
+    },
+    {
+      "scenario": "source",
+      "name": "source language ownership",
+      "pass": true
+    },
+    {
+      "scenario": "source",
+      "name": "three absent Propers",
+      "pass": true
+    },
+    {
+      "scenario": "source",
+      "name": "threefold chant moved out of Epistle",
+      "pass": true
+    },
+    {
+      "scenario": "en/LIVE/LOW",
+      "name": "actual native source model count",
+      "pass": true
+    },
+    {
+      "scenario": "en/LIVE/LOW",
+      "name": "no premature Mass composition",
+      "pass": true
+    },
+    {
+      "scenario": "en/LIVE/LOW/CONFITEOR_OFF",
+      "name": "ordinary source rows exact parity, order and content",
+      "pass": true
+    },
+    {
+      "scenario": "en/LIVE/LOW/CONFITEOR_OFF",
+      "name": "unique card IDs",
+      "pass": true
+    },
+    {
+      "scenario": "en/LIVE/LOW/CONFITEOR_OFF",
+      "name": "native paragraph display contract",
+      "pass": true
+    },
+    {
+      "scenario": "en/LIVE/LOW/CONFITEOR_OFF",
+      "name": "correct first card",
+      "pass": true
+    },
+    {
+      "scenario": "en/LIVE/LOW/CONFITEOR_OFF",
+      "name": "no omitted whole sections",
+      "pass": true
+    },
+    {
+      "scenario": "en/LIVE/LOW/CONFITEOR_OFF",
+      "name": "no suppressed proper/peace blocks",
+      "pass": true
+    },
+    {
+      "scenario": "en/LIVE/LOW/CONFITEOR_OFF",
+      "name": "optional second Confiteor isolated",
+      "pass": true
+    },
+    {
+      "scenario": "en/LIVE/LOW/CONFITEOR_OFF",
+      "name": "homily state-only card retained",
+      "pass": true
+    },
+    {
+      "scenario": "en/LIVE/LOW/CONFITEOR_OFF",
+      "name": "six Proper slots each exactly once",
+      "pass": true
+    },
+    {
+      "scenario": "en/LIVE/LOW/CONFITEOR_OFF",
+      "name": "one Gloria source cue",
+      "pass": true
+    },
+    {
+      "scenario": "en/LIVE/LOW/CONFITEOR_OFF",
+      "name": "three independently focusable intonations",
+      "pass": true
+    },
+    {
+      "scenario": "en/LIVE/LOW/CONFITEOR_OFF",
+      "name": "intonation roles and native bilingual cue display",
+      "pass": true
+    },
+    {
+      "scenario": "en/LIVE/LOW/CONFITEOR_OFF",
+      "name": "pitch ascends",
+      "pass": true
+    },
+    {
+      "scenario": "en/LIVE/LOW/CONFITEOR_OFF",
+      "name": "Epistle > three Alleluias > Psalm 117 > Tract > Gospel",
+      "pass": true
+    },
+    {
+      "scenario": "en/LIVE/LOW/CONFITEOR_OFF",
+      "name": "Ablutions > Psalm 150 > Benedictus > Postcommunion",
+      "pass": true
+    },
+    {
+      "scenario": "en/LIVE/LOW/CONFITEOR_OFF",
+      "name": "complete bilingual Lauds, not French explanatory placeholder",
+      "pass": true
+    },
+    {
+      "scenario": "en/LIVE/LOW/CONFITEOR_OFF",
+      "name": "night Communicantes",
+      "pass": true
+    },
+    {
+      "scenario": "en/LIVE/LOW/CONFITEOR_OFF",
+      "name": "proper Hanc igitur, separate conclusion",
+      "pass": true
+    },
+    {
+      "scenario": "en/LIVE/LOW/CONFITEOR_OFF",
+      "name": "double Alleluia dismissal and response",
+      "pass": true
+    },
+    {
+      "scenario": "en/LIVE/LOW/CONFITEOR_OFF",
+      "name": "final blessing retained, Last Gospel omitted",
+      "pass": true
+    },
+    {
+      "scenario": "en/LIVE/LOW/CONFITEOR_OFF",
+      "name": "Paschal night Preface",
+      "pass": true
+    },
+    {
+      "scenario": "en/LIVE/LOW/CONFITEOR_OFF",
+      "name": "sequence lookup and bidirectional navigation",
+      "pass": true
+    },
+    {
+      "scenario": "en/LIVE/LOW/CONFITEOR_OFF",
+      "name": "no production or ordinary event-router activation",
+      "pass": true
+    },
+    {
+      "scenario": "en/LIVE/LOW/CONFITEOR_ON",
+      "name": "ordinary source rows exact parity, order and content",
+      "pass": true
+    },
+    {
+      "scenario": "en/LIVE/LOW/CONFITEOR_ON",
+      "name": "unique card IDs",
+      "pass": true
+    },
+    {
+      "scenario": "en/LIVE/LOW/CONFITEOR_ON",
+      "name": "native paragraph display contract",
+      "pass": true
+    },
+    {
+      "scenario": "en/LIVE/LOW/CONFITEOR_ON",
+      "name": "correct first card",
+      "pass": true
+    },
+    {
+      "scenario": "en/LIVE/LOW/CONFITEOR_ON",
+      "name": "no omitted whole sections",
+      "pass": true
+    },
+    {
+      "scenario": "en/LIVE/LOW/CONFITEOR_ON",
+      "name": "no suppressed proper/peace blocks",
+      "pass": true
+    },
+    {
+      "scenario": "en/LIVE/LOW/CONFITEOR_ON",
+      "name": "optional second Confiteor isolated",
+      "pass": true
+    },
+    {
+      "scenario": "en/LIVE/LOW/CONFITEOR_ON",
+      "name": "homily state-only card retained",
+      "pass": true
+    },
+    {
+      "scenario": "en/LIVE/LOW/CONFITEOR_ON",
+      "name": "six Proper slots each exactly once",
+      "pass": true
+    },
+    {
+      "scenario": "en/LIVE/LOW/CONFITEOR_ON",
+      "name": "one Gloria source cue",
+      "pass": true
+    },
+    {
+      "scenario": "en/LIVE/LOW/CONFITEOR_ON",
+      "name": "three independently focusable intonations",
+      "pass": true
+    },
+    {
+      "scenario": "en/LIVE/LOW/CONFITEOR_ON",
+      "name": "intonation roles and native bilingual cue display",
+      "pass": true
+    },
+    {
+      "scenario": "en/LIVE/LOW/CONFITEOR_ON",
+      "name": "pitch ascends",
+      "pass": true
+    },
+    {
+      "scenario": "en/LIVE/LOW/CONFITEOR_ON",
+      "name": "Epistle > three Alleluias > Psalm 117 > Tract > Gospel",
+      "pass": true
+    },
+    {
+      "scenario": "en/LIVE/LOW/CONFITEOR_ON",
+      "name": "Ablutions > Psalm 150 > Benedictus > Postcommunion",
+      "pass": true
+    },
+    {
+      "scenario": "en/LIVE/LOW/CONFITEOR_ON",
+      "name": "complete bilingual Lauds, not French explanatory placeholder",
+      "pass": true
+    },
+    {
+      "scenario": "en/LIVE/LOW/CONFITEOR_ON",
+      "name": "night Communicantes",
+      "pass": true
+    },
+    {
+      "scenario": "en/LIVE/LOW/CONFITEOR_ON",
+      "name": "proper Hanc igitur, separate conclusion",
+      "pass": true
+    },
+    {
+      "scenario": "en/LIVE/LOW/CONFITEOR_ON",
+      "name": "double Alleluia dismissal and response",
+      "pass": true
+    },
+    {
+      "scenario": "en/LIVE/LOW/CONFITEOR_ON",
+      "name": "final blessing retained, Last Gospel omitted",
+      "pass": true
+    },
+    {
+      "scenario": "en/LIVE/LOW/CONFITEOR_ON",
+      "name": "Paschal night Preface",
+      "pass": true
+    },
+    {
+      "scenario": "en/LIVE/LOW/CONFITEOR_ON",
+      "name": "sequence lookup and bidirectional navigation",
+      "pass": true
+    },
+    {
+      "scenario": "en/LIVE/LOW/CONFITEOR_ON",
+      "name": "no production or ordinary event-router activation",
+      "pass": true
+    },
+    {
+      "scenario": "en/LIVE/MISSA_CANTATA_INCENSE",
+      "name": "actual native source model count",
+      "pass": true
+    },
+    {
+      "scenario": "en/LIVE/MISSA_CANTATA_INCENSE",
+      "name": "no premature Mass composition",
+      "pass": true
+    },
+    {
+      "scenario": "en/LIVE/MISSA_CANTATA_INCENSE/CONFITEOR_OFF",
+      "name": "ordinary source rows exact parity, order and content",
+      "pass": true
+    },
+    {
+      "scenario": "en/LIVE/MISSA_CANTATA_INCENSE/CONFITEOR_OFF",
+      "name": "unique card IDs",
+      "pass": true
+    },
+    {
+      "scenario": "en/LIVE/MISSA_CANTATA_INCENSE/CONFITEOR_OFF",
+      "name": "native paragraph display contract",
+      "pass": true
+    },
+    {
+      "scenario": "en/LIVE/MISSA_CANTATA_INCENSE/CONFITEOR_OFF",
+      "name": "correct first card",
+      "pass": true
+    },
+    {
+      "scenario": "en/LIVE/MISSA_CANTATA_INCENSE/CONFITEOR_OFF",
+      "name": "no omitted whole sections",
+      "pass": true
+    },
+    {
+      "scenario": "en/LIVE/MISSA_CANTATA_INCENSE/CONFITEOR_OFF",
+      "name": "no suppressed proper/peace blocks",
+      "pass": true
+    },
+    {
+      "scenario": "en/LIVE/MISSA_CANTATA_INCENSE/CONFITEOR_OFF",
+      "name": "optional second Confiteor isolated",
+      "pass": true
+    },
+    {
+      "scenario": "en/LIVE/MISSA_CANTATA_INCENSE/CONFITEOR_OFF",
+      "name": "homily state-only card retained",
+      "pass": true
+    },
+    {
+      "scenario": "en/LIVE/MISSA_CANTATA_INCENSE/CONFITEOR_OFF",
+      "name": "six Proper slots each exactly once",
+      "pass": true
+    },
+    {
+      "scenario": "en/LIVE/MISSA_CANTATA_INCENSE/CONFITEOR_OFF",
+      "name": "one Gloria source cue",
+      "pass": true
+    },
+    {
+      "scenario": "en/LIVE/MISSA_CANTATA_INCENSE/CONFITEOR_OFF",
+      "name": "three independently focusable intonations",
+      "pass": true
+    },
+    {
+      "scenario": "en/LIVE/MISSA_CANTATA_INCENSE/CONFITEOR_OFF",
+      "name": "intonation roles and native bilingual cue display",
+      "pass": true
+    },
+    {
+      "scenario": "en/LIVE/MISSA_CANTATA_INCENSE/CONFITEOR_OFF",
+      "name": "pitch ascends",
+      "pass": true
+    },
+    {
+      "scenario": "en/LIVE/MISSA_CANTATA_INCENSE/CONFITEOR_OFF",
+      "name": "Epistle > three Alleluias > Psalm 117 > Tract > Gospel",
+      "pass": true
+    },
+    {
+      "scenario": "en/LIVE/MISSA_CANTATA_INCENSE/CONFITEOR_OFF",
+      "name": "Ablutions > Psalm 150 > Benedictus > Postcommunion",
+      "pass": true
+    },
+    {
+      "scenario": "en/LIVE/MISSA_CANTATA_INCENSE/CONFITEOR_OFF",
+      "name": "complete bilingual Lauds, not French explanatory placeholder",
+      "pass": true
+    },
+    {
+      "scenario": "en/LIVE/MISSA_CANTATA_INCENSE/CONFITEOR_OFF",
+      "name": "night Communicantes",
+      "pass": true
+    },
+    {
+      "scenario": "en/LIVE/MISSA_CANTATA_INCENSE/CONFITEOR_OFF",
+      "name": "proper Hanc igitur, separate conclusion",
+      "pass": true
+    },
+    {
+      "scenario": "en/LIVE/MISSA_CANTATA_INCENSE/CONFITEOR_OFF",
+      "name": "double Alleluia dismissal and response",
+      "pass": true
+    },
+    {
+      "scenario": "en/LIVE/MISSA_CANTATA_INCENSE/CONFITEOR_OFF",
+      "name": "final blessing retained, Last Gospel omitted",
+      "pass": true
+    },
+    {
+      "scenario": "en/LIVE/MISSA_CANTATA_INCENSE/CONFITEOR_OFF",
+      "name": "Paschal night Preface",
+      "pass": true
+    },
+    {
+      "scenario": "en/LIVE/MISSA_CANTATA_INCENSE/CONFITEOR_OFF",
+      "name": "sequence lookup and bidirectional navigation",
+      "pass": true
+    },
+    {
+      "scenario": "en/LIVE/MISSA_CANTATA_INCENSE/CONFITEOR_OFF",
+      "name": "no production or ordinary event-router activation",
+      "pass": true
+    },
+    {
+      "scenario": "en/LIVE/MISSA_CANTATA_INCENSE/CONFITEOR_ON",
+      "name": "ordinary source rows exact parity, order and content",
+      "pass": true
+    },
+    {
+      "scenario": "en/LIVE/MISSA_CANTATA_INCENSE/CONFITEOR_ON",
+      "name": "unique card IDs",
+      "pass": true
+    },
+    {
+      "scenario": "en/LIVE/MISSA_CANTATA_INCENSE/CONFITEOR_ON",
+      "name": "native paragraph display contract",
+      "pass": true
+    },
+    {
+      "scenario": "en/LIVE/MISSA_CANTATA_INCENSE/CONFITEOR_ON",
+      "name": "correct first card",
+      "pass": true
+    },
+    {
+      "scenario": "en/LIVE/MISSA_CANTATA_INCENSE/CONFITEOR_ON",
+      "name": "no omitted whole sections",
+      "pass": true
+    },
+    {
+      "scenario": "en/LIVE/MISSA_CANTATA_INCENSE/CONFITEOR_ON",
+      "name": "no suppressed proper/peace blocks",
+      "pass": true
+    },
+    {
+      "scenario": "en/LIVE/MISSA_CANTATA_INCENSE/CONFITEOR_ON",
+      "name": "optional second Confiteor isolated",
+      "pass": true
+    },
+    {
+      "scenario": "en/LIVE/MISSA_CANTATA_INCENSE/CONFITEOR_ON",
+      "name": "homily state-only card retained",
+      "pass": true
+    },
+    {
+      "scenario": "en/LIVE/MISSA_CANTATA_INCENSE/CONFITEOR_ON",
+      "name": "six Proper slots each exactly once",
+      "pass": true
+    },
+    {
+      "scenario": "en/LIVE/MISSA_CANTATA_INCENSE/CONFITEOR_ON",
+      "name": "one Gloria source cue",
+      "pass": true
+    },
+    {
+      "scenario": "en/LIVE/MISSA_CANTATA_INCENSE/CONFITEOR_ON",
+      "name": "three independently focusable intonations",
+      "pass": true
+    },
+    {
+      "scenario": "en/LIVE/MISSA_CANTATA_INCENSE/CONFITEOR_ON",
+      "name": "intonation roles and native bilingual cue display",
+      "pass": true
+    },
+    {
+      "scenario": "en/LIVE/MISSA_CANTATA_INCENSE/CONFITEOR_ON",
+      "name": "pitch ascends",
+      "pass": true
+    },
+    {
+      "scenario": "en/LIVE/MISSA_CANTATA_INCENSE/CONFITEOR_ON",
+      "name": "Epistle > three Alleluias > Psalm 117 > Tract > Gospel",
+      "pass": true
+    },
+    {
+      "scenario": "en/LIVE/MISSA_CANTATA_INCENSE/CONFITEOR_ON",
+      "name": "Ablutions > Psalm 150 > Benedictus > Postcommunion",
+      "pass": true
+    },
+    {
+      "scenario": "en/LIVE/MISSA_CANTATA_INCENSE/CONFITEOR_ON",
+      "name": "complete bilingual Lauds, not French explanatory placeholder",
+      "pass": true
+    },
+    {
+      "scenario": "en/LIVE/MISSA_CANTATA_INCENSE/CONFITEOR_ON",
+      "name": "night Communicantes",
+      "pass": true
+    },
+    {
+      "scenario": "en/LIVE/MISSA_CANTATA_INCENSE/CONFITEOR_ON",
+      "name": "proper Hanc igitur, separate conclusion",
+      "pass": true
+    },
+    {
+      "scenario": "en/LIVE/MISSA_CANTATA_INCENSE/CONFITEOR_ON",
+      "name": "double Alleluia dismissal and response",
+      "pass": true
+    },
+    {
+      "scenario": "en/LIVE/MISSA_CANTATA_INCENSE/CONFITEOR_ON",
+      "name": "final blessing retained, Last Gospel omitted",
+      "pass": true
+    },
+    {
+      "scenario": "en/LIVE/MISSA_CANTATA_INCENSE/CONFITEOR_ON",
+      "name": "Paschal night Preface",
+      "pass": true
+    },
+    {
+      "scenario": "en/LIVE/MISSA_CANTATA_INCENSE/CONFITEOR_ON",
+      "name": "sequence lookup and bidirectional navigation",
+      "pass": true
+    },
+    {
+      "scenario": "en/LIVE/MISSA_CANTATA_INCENSE/CONFITEOR_ON",
+      "name": "no production or ordinary event-router activation",
+      "pass": true
+    },
+    {
+      "scenario": "en/LIVE/SOLEMN",
+      "name": "actual native source model count",
+      "pass": true
+    },
+    {
+      "scenario": "en/LIVE/SOLEMN",
+      "name": "no premature Mass composition",
+      "pass": true
+    },
+    {
+      "scenario": "en/LIVE/SOLEMN/CONFITEOR_OFF",
+      "name": "ordinary source rows exact parity, order and content",
+      "pass": true
+    },
+    {
+      "scenario": "en/LIVE/SOLEMN/CONFITEOR_OFF",
+      "name": "unique card IDs",
+      "pass": true
+    },
+    {
+      "scenario": "en/LIVE/SOLEMN/CONFITEOR_OFF",
+      "name": "native paragraph display contract",
+      "pass": true
+    },
+    {
+      "scenario": "en/LIVE/SOLEMN/CONFITEOR_OFF",
+      "name": "correct first card",
+      "pass": true
+    },
+    {
+      "scenario": "en/LIVE/SOLEMN/CONFITEOR_OFF",
+      "name": "no omitted whole sections",
+      "pass": true
+    },
+    {
+      "scenario": "en/LIVE/SOLEMN/CONFITEOR_OFF",
+      "name": "no suppressed proper/peace blocks",
+      "pass": true
+    },
+    {
+      "scenario": "en/LIVE/SOLEMN/CONFITEOR_OFF",
+      "name": "optional second Confiteor isolated",
+      "pass": true
+    },
+    {
+      "scenario": "en/LIVE/SOLEMN/CONFITEOR_OFF",
+      "name": "homily state-only card retained",
+      "pass": true
+    },
+    {
+      "scenario": "en/LIVE/SOLEMN/CONFITEOR_OFF",
+      "name": "six Proper slots each exactly once",
+      "pass": true
+    },
+    {
+      "scenario": "en/LIVE/SOLEMN/CONFITEOR_OFF",
+      "name": "one Gloria source cue",
+      "pass": true
+    },
+    {
+      "scenario": "en/LIVE/SOLEMN/CONFITEOR_OFF",
+      "name": "three independently focusable intonations",
+      "pass": true
+    },
+    {
+      "scenario": "en/LIVE/SOLEMN/CONFITEOR_OFF",
+      "name": "intonation roles and native bilingual cue display",
+      "pass": true
+    },
+    {
+      "scenario": "en/LIVE/SOLEMN/CONFITEOR_OFF",
+      "name": "pitch ascends",
+      "pass": true
+    },
+    {
+      "scenario": "en/LIVE/SOLEMN/CONFITEOR_OFF",
+      "name": "Epistle > three Alleluias > Psalm 117 > Tract > Gospel",
+      "pass": true
+    },
+    {
+      "scenario": "en/LIVE/SOLEMN/CONFITEOR_OFF",
+      "name": "Ablutions > Psalm 150 > Benedictus > Postcommunion",
+      "pass": true
+    },
+    {
+      "scenario": "en/LIVE/SOLEMN/CONFITEOR_OFF",
+      "name": "complete bilingual Lauds, not French explanatory placeholder",
+      "pass": true
+    },
+    {
+      "scenario": "en/LIVE/SOLEMN/CONFITEOR_OFF",
+      "name": "night Communicantes",
+      "pass": true
+    },
+    {
+      "scenario": "en/LIVE/SOLEMN/CONFITEOR_OFF",
+      "name": "proper Hanc igitur, separate conclusion",
+      "pass": true
+    },
+    {
+      "scenario": "en/LIVE/SOLEMN/CONFITEOR_OFF",
+      "name": "double Alleluia dismissal and response",
+      "pass": true
+    },
+    {
+      "scenario": "en/LIVE/SOLEMN/CONFITEOR_OFF",
+      "name": "final blessing retained, Last Gospel omitted",
+      "pass": true
+    },
+    {
+      "scenario": "en/LIVE/SOLEMN/CONFITEOR_OFF",
+      "name": "Paschal night Preface",
+      "pass": true
+    },
+    {
+      "scenario": "en/LIVE/SOLEMN/CONFITEOR_OFF",
+      "name": "sequence lookup and bidirectional navigation",
+      "pass": true
+    },
+    {
+      "scenario": "en/LIVE/SOLEMN/CONFITEOR_OFF",
+      "name": "no production or ordinary event-router activation",
+      "pass": true
+    },
+    {
+      "scenario": "en/LIVE/SOLEMN/CONFITEOR_ON",
+      "name": "ordinary source rows exact parity, order and content",
+      "pass": true
+    },
+    {
+      "scenario": "en/LIVE/SOLEMN/CONFITEOR_ON",
+      "name": "unique card IDs",
+      "pass": true
+    },
+    {
+      "scenario": "en/LIVE/SOLEMN/CONFITEOR_ON",
+      "name": "native paragraph display contract",
+      "pass": true
+    },
+    {
+      "scenario": "en/LIVE/SOLEMN/CONFITEOR_ON",
+      "name": "correct first card",
+      "pass": true
+    },
+    {
+      "scenario": "en/LIVE/SOLEMN/CONFITEOR_ON",
+      "name": "no omitted whole sections",
+      "pass": true
+    },
+    {
+      "scenario": "en/LIVE/SOLEMN/CONFITEOR_ON",
+      "name": "no suppressed proper/peace blocks",
+      "pass": true
+    },
+    {
+      "scenario": "en/LIVE/SOLEMN/CONFITEOR_ON",
+      "name": "optional second Confiteor isolated",
+      "pass": true
+    },
+    {
+      "scenario": "en/LIVE/SOLEMN/CONFITEOR_ON",
+      "name": "homily state-only card retained",
+      "pass": true
+    },
+    {
+      "scenario": "en/LIVE/SOLEMN/CONFITEOR_ON",
+      "name": "six Proper slots each exactly once",
+      "pass": true
+    },
+    {
+      "scenario": "en/LIVE/SOLEMN/CONFITEOR_ON",
+      "name": "one Gloria source cue",
+      "pass": true
+    },
+    {
+      "scenario": "en/LIVE/SOLEMN/CONFITEOR_ON",
+      "name": "three independently focusable intonations",
+      "pass": true
+    },
+    {
+      "scenario": "en/LIVE/SOLEMN/CONFITEOR_ON",
+      "name": "intonation roles and native bilingual cue display",
+      "pass": true
+    },
+    {
+      "scenario": "en/LIVE/SOLEMN/CONFITEOR_ON",
+      "name": "pitch ascends",
+      "pass": true
+    },
+    {
+      "scenario": "en/LIVE/SOLEMN/CONFITEOR_ON",
+      "name": "Epistle > three Alleluias > Psalm 117 > Tract > Gospel",
+      "pass": true
+    },
+    {
+      "scenario": "en/LIVE/SOLEMN/CONFITEOR_ON",
+      "name": "Ablutions > Psalm 150 > Benedictus > Postcommunion",
+      "pass": true
+    },
+    {
+      "scenario": "en/LIVE/SOLEMN/CONFITEOR_ON",
+      "name": "complete bilingual Lauds, not French explanatory placeholder",
+      "pass": true
+    },
+    {
+      "scenario": "en/LIVE/SOLEMN/CONFITEOR_ON",
+      "name": "night Communicantes",
+      "pass": true
+    },
+    {
+      "scenario": "en/LIVE/SOLEMN/CONFITEOR_ON",
+      "name": "proper Hanc igitur, separate conclusion",
+      "pass": true
+    },
+    {
+      "scenario": "en/LIVE/SOLEMN/CONFITEOR_ON",
+      "name": "double Alleluia dismissal and response",
+      "pass": true
+    },
+    {
+      "scenario": "en/LIVE/SOLEMN/CONFITEOR_ON",
+      "name": "final blessing retained, Last Gospel omitted",
+      "pass": true
+    },
+    {
+      "scenario": "en/LIVE/SOLEMN/CONFITEOR_ON",
+      "name": "Paschal night Preface",
+      "pass": true
+    },
+    {
+      "scenario": "en/LIVE/SOLEMN/CONFITEOR_ON",
+      "name": "sequence lookup and bidirectional navigation",
+      "pass": true
+    },
+    {
+      "scenario": "en/LIVE/SOLEMN/CONFITEOR_ON",
+      "name": "no production or ordinary event-router activation",
+      "pass": true
+    },
+    {
+      "scenario": "en/MISSAL/LOW",
+      "name": "actual native source model count",
+      "pass": true
+    },
+    {
+      "scenario": "en/MISSAL/LOW",
+      "name": "no premature Mass composition",
+      "pass": true
+    },
+    {
+      "scenario": "en/MISSAL/LOW/CONFITEOR_OFF",
+      "name": "ordinary source rows exact parity, order and content",
+      "pass": true
+    },
+    {
+      "scenario": "en/MISSAL/LOW/CONFITEOR_OFF",
+      "name": "unique card IDs",
+      "pass": true
+    },
+    {
+      "scenario": "en/MISSAL/LOW/CONFITEOR_OFF",
+      "name": "native paragraph display contract",
+      "pass": true
+    },
+    {
+      "scenario": "en/MISSAL/LOW/CONFITEOR_OFF",
+      "name": "correct first card",
+      "pass": true
+    },
+    {
+      "scenario": "en/MISSAL/LOW/CONFITEOR_OFF",
+      "name": "no omitted whole sections",
+      "pass": true
+    },
+    {
+      "scenario": "en/MISSAL/LOW/CONFITEOR_OFF",
+      "name": "no suppressed proper/peace blocks",
+      "pass": true
+    },
+    {
+      "scenario": "en/MISSAL/LOW/CONFITEOR_OFF",
+      "name": "optional second Confiteor isolated",
+      "pass": true
+    },
+    {
+      "scenario": "en/MISSAL/LOW/CONFITEOR_OFF",
+      "name": "homily state-only card retained",
+      "pass": true
+    },
+    {
+      "scenario": "en/MISSAL/LOW/CONFITEOR_OFF",
+      "name": "six Proper slots each exactly once",
+      "pass": true
+    },
+    {
+      "scenario": "en/MISSAL/LOW/CONFITEOR_OFF",
+      "name": "one Gloria source cue",
+      "pass": true
+    },
+    {
+      "scenario": "en/MISSAL/LOW/CONFITEOR_OFF",
+      "name": "three independently focusable intonations",
+      "pass": true
+    },
+    {
+      "scenario": "en/MISSAL/LOW/CONFITEOR_OFF",
+      "name": "intonation roles and native bilingual cue display",
+      "pass": true
+    },
+    {
+      "scenario": "en/MISSAL/LOW/CONFITEOR_OFF",
+      "name": "pitch ascends",
+      "pass": true
+    },
+    {
+      "scenario": "en/MISSAL/LOW/CONFITEOR_OFF",
+      "name": "Epistle > three Alleluias > Psalm 117 > Tract > Gospel",
+      "pass": true
+    },
+    {
+      "scenario": "en/MISSAL/LOW/CONFITEOR_OFF",
+      "name": "Ablutions > Psalm 150 > Benedictus > Postcommunion",
+      "pass": true
+    },
+    {
+      "scenario": "en/MISSAL/LOW/CONFITEOR_OFF",
+      "name": "complete bilingual Lauds, not French explanatory placeholder",
+      "pass": true
+    },
+    {
+      "scenario": "en/MISSAL/LOW/CONFITEOR_OFF",
+      "name": "night Communicantes",
+      "pass": true
+    },
+    {
+      "scenario": "en/MISSAL/LOW/CONFITEOR_OFF",
+      "name": "proper Hanc igitur, separate conclusion",
+      "pass": true
+    },
+    {
+      "scenario": "en/MISSAL/LOW/CONFITEOR_OFF",
+      "name": "double Alleluia dismissal and response",
+      "pass": true
+    },
+    {
+      "scenario": "en/MISSAL/LOW/CONFITEOR_OFF",
+      "name": "final blessing retained, Last Gospel omitted",
+      "pass": true
+    },
+    {
+      "scenario": "en/MISSAL/LOW/CONFITEOR_OFF",
+      "name": "Paschal night Preface",
+      "pass": true
+    },
+    {
+      "scenario": "en/MISSAL/LOW/CONFITEOR_OFF",
+      "name": "sequence lookup and bidirectional navigation",
+      "pass": true
+    },
+    {
+      "scenario": "en/MISSAL/LOW/CONFITEOR_OFF",
+      "name": "no production or ordinary event-router activation",
+      "pass": true
+    },
+    {
+      "scenario": "en/MISSAL/LOW/CONFITEOR_ON",
+      "name": "ordinary source rows exact parity, order and content",
+      "pass": true
+    },
+    {
+      "scenario": "en/MISSAL/LOW/CONFITEOR_ON",
+      "name": "unique card IDs",
+      "pass": true
+    },
+    {
+      "scenario": "en/MISSAL/LOW/CONFITEOR_ON",
+      "name": "native paragraph display contract",
+      "pass": true
+    },
+    {
+      "scenario": "en/MISSAL/LOW/CONFITEOR_ON",
+      "name": "correct first card",
+      "pass": true
+    },
+    {
+      "scenario": "en/MISSAL/LOW/CONFITEOR_ON",
+      "name": "no omitted whole sections",
+      "pass": true
+    },
+    {
+      "scenario": "en/MISSAL/LOW/CONFITEOR_ON",
+      "name": "no suppressed proper/peace blocks",
+      "pass": true
+    },
+    {
+      "scenario": "en/MISSAL/LOW/CONFITEOR_ON",
+      "name": "optional second Confiteor isolated",
+      "pass": true
+    },
+    {
+      "scenario": "en/MISSAL/LOW/CONFITEOR_ON",
+      "name": "homily state-only card retained",
+      "pass": true
+    },
+    {
+      "scenario": "en/MISSAL/LOW/CONFITEOR_ON",
+      "name": "six Proper slots each exactly once",
+      "pass": true
+    },
+    {
+      "scenario": "en/MISSAL/LOW/CONFITEOR_ON",
+      "name": "one Gloria source cue",
+      "pass": true
+    },
+    {
+      "scenario": "en/MISSAL/LOW/CONFITEOR_ON",
+      "name": "three independently focusable intonations",
+      "pass": true
+    },
+    {
+      "scenario": "en/MISSAL/LOW/CONFITEOR_ON",
+      "name": "intonation roles and native bilingual cue display",
+      "pass": true
+    },
+    {
+      "scenario": "en/MISSAL/LOW/CONFITEOR_ON",
+      "name": "pitch ascends",
+      "pass": true
+    },
+    {
+      "scenario": "en/MISSAL/LOW/CONFITEOR_ON",
+      "name": "Epistle > three Alleluias > Psalm 117 > Tract > Gospel",
+      "pass": true
+    },
+    {
+      "scenario": "en/MISSAL/LOW/CONFITEOR_ON",
+      "name": "Ablutions > Psalm 150 > Benedictus > Postcommunion",
+      "pass": true
+    },
+    {
+      "scenario": "en/MISSAL/LOW/CONFITEOR_ON",
+      "name": "complete bilingual Lauds, not French explanatory placeholder",
+      "pass": true
+    },
+    {
+      "scenario": "en/MISSAL/LOW/CONFITEOR_ON",
+      "name": "night Communicantes",
+      "pass": true
+    },
+    {
+      "scenario": "en/MISSAL/LOW/CONFITEOR_ON",
+      "name": "proper Hanc igitur, separate conclusion",
+      "pass": true
+    },
+    {
+      "scenario": "en/MISSAL/LOW/CONFITEOR_ON",
+      "name": "double Alleluia dismissal and response",
+      "pass": true
+    },
+    {
+      "scenario": "en/MISSAL/LOW/CONFITEOR_ON",
+      "name": "final blessing retained, Last Gospel omitted",
+      "pass": true
+    },
+    {
+      "scenario": "en/MISSAL/LOW/CONFITEOR_ON",
+      "name": "Paschal night Preface",
+      "pass": true
+    },
+    {
+      "scenario": "en/MISSAL/LOW/CONFITEOR_ON",
+      "name": "sequence lookup and bidirectional navigation",
+      "pass": true
+    },
+    {
+      "scenario": "en/MISSAL/LOW/CONFITEOR_ON",
+      "name": "no production or ordinary event-router activation",
+      "pass": true
+    },
+    {
+      "scenario": "en/MISSAL/MISSA_CANTATA_INCENSE",
+      "name": "actual native source model count",
+      "pass": true
+    },
+    {
+      "scenario": "en/MISSAL/MISSA_CANTATA_INCENSE",
+      "name": "no premature Mass composition",
+      "pass": true
+    },
+    {
+      "scenario": "en/MISSAL/MISSA_CANTATA_INCENSE/CONFITEOR_OFF",
+      "name": "ordinary source rows exact parity, order and content",
+      "pass": true
+    },
+    {
+      "scenario": "en/MISSAL/MISSA_CANTATA_INCENSE/CONFITEOR_OFF",
+      "name": "unique card IDs",
+      "pass": true
+    },
+    {
+      "scenario": "en/MISSAL/MISSA_CANTATA_INCENSE/CONFITEOR_OFF",
+      "name": "native paragraph display contract",
+      "pass": true
+    },
+    {
+      "scenario": "en/MISSAL/MISSA_CANTATA_INCENSE/CONFITEOR_OFF",
+      "name": "correct first card",
+      "pass": true
+    },
+    {
+      "scenario": "en/MISSAL/MISSA_CANTATA_INCENSE/CONFITEOR_OFF",
+      "name": "no omitted whole sections",
+      "pass": true
+    },
+    {
+      "scenario": "en/MISSAL/MISSA_CANTATA_INCENSE/CONFITEOR_OFF",
+      "name": "no suppressed proper/peace blocks",
+      "pass": true
+    },
+    {
+      "scenario": "en/MISSAL/MISSA_CANTATA_INCENSE/CONFITEOR_OFF",
+      "name": "optional second Confiteor isolated",
+      "pass": true
+    },
+    {
+      "scenario": "en/MISSAL/MISSA_CANTATA_INCENSE/CONFITEOR_OFF",
+      "name": "homily state-only card retained",
+      "pass": true
+    },
+    {
+      "scenario": "en/MISSAL/MISSA_CANTATA_INCENSE/CONFITEOR_OFF",
+      "name": "six Proper slots each exactly once",
+      "pass": true
+    },
+    {
+      "scenario": "en/MISSAL/MISSA_CANTATA_INCENSE/CONFITEOR_OFF",
+      "name": "one Gloria source cue",
+      "pass": true
+    },
+    {
+      "scenario": "en/MISSAL/MISSA_CANTATA_INCENSE/CONFITEOR_OFF",
+      "name": "three independently focusable intonations",
+      "pass": true
+    },
+    {
+      "scenario": "en/MISSAL/MISSA_CANTATA_INCENSE/CONFITEOR_OFF",
+      "name": "intonation roles and native bilingual cue display",
+      "pass": true
+    },
+    {
+      "scenario": "en/MISSAL/MISSA_CANTATA_INCENSE/CONFITEOR_OFF",
+      "name": "pitch ascends",
+      "pass": true
+    },
+    {
+      "scenario": "en/MISSAL/MISSA_CANTATA_INCENSE/CONFITEOR_OFF",
+      "name": "Epistle > three Alleluias > Psalm 117 > Tract > Gospel",
+      "pass": true
+    },
+    {
+      "scenario": "en/MISSAL/MISSA_CANTATA_INCENSE/CONFITEOR_OFF",
+      "name": "Ablutions > Psalm 150 > Benedictus > Postcommunion",
+      "pass": true
+    },
+    {
+      "scenario": "en/MISSAL/MISSA_CANTATA_INCENSE/CONFITEOR_OFF",
+      "name": "complete bilingual Lauds, not French explanatory placeholder",
+      "pass": true
+    },
+    {
+      "scenario": "en/MISSAL/MISSA_CANTATA_INCENSE/CONFITEOR_OFF",
+      "name": "night Communicantes",
+      "pass": true
+    },
+    {
+      "scenario": "en/MISSAL/MISSA_CANTATA_INCENSE/CONFITEOR_OFF",
+      "name": "proper Hanc igitur, separate conclusion",
+      "pass": true
+    },
+    {
+      "scenario": "en/MISSAL/MISSA_CANTATA_INCENSE/CONFITEOR_OFF",
+      "name": "double Alleluia dismissal and response",
+      "pass": true
+    },
+    {
+      "scenario": "en/MISSAL/MISSA_CANTATA_INCENSE/CONFITEOR_OFF",
+      "name": "final blessing retained, Last Gospel omitted",
+      "pass": true
+    },
+    {
+      "scenario": "en/MISSAL/MISSA_CANTATA_INCENSE/CONFITEOR_OFF",
+      "name": "Paschal night Preface",
+      "pass": true
+    },
+    {
+      "scenario": "en/MISSAL/MISSA_CANTATA_INCENSE/CONFITEOR_OFF",
+      "name": "sequence lookup and bidirectional navigation",
+      "pass": true
+    },
+    {
+      "scenario": "en/MISSAL/MISSA_CANTATA_INCENSE/CONFITEOR_OFF",
+      "name": "no production or ordinary event-router activation",
+      "pass": true
+    },
+    {
+      "scenario": "en/MISSAL/MISSA_CANTATA_INCENSE/CONFITEOR_ON",
+      "name": "ordinary source rows exact parity, order and content",
+      "pass": true
+    },
+    {
+      "scenario": "en/MISSAL/MISSA_CANTATA_INCENSE/CONFITEOR_ON",
+      "name": "unique card IDs",
+      "pass": true
+    },
+    {
+      "scenario": "en/MISSAL/MISSA_CANTATA_INCENSE/CONFITEOR_ON",
+      "name": "native paragraph display contract",
+      "pass": true
+    },
+    {
+      "scenario": "en/MISSAL/MISSA_CANTATA_INCENSE/CONFITEOR_ON",
+      "name": "correct first card",
+      "pass": true
+    },
+    {
+      "scenario": "en/MISSAL/MISSA_CANTATA_INCENSE/CONFITEOR_ON",
+      "name": "no omitted whole sections",
+      "pass": true
+    },
+    {
+      "scenario": "en/MISSAL/MISSA_CANTATA_INCENSE/CONFITEOR_ON",
+      "name": "no suppressed proper/peace blocks",
+      "pass": true
+    },
+    {
+      "scenario": "en/MISSAL/MISSA_CANTATA_INCENSE/CONFITEOR_ON",
+      "name": "optional second Confiteor isolated",
+      "pass": true
+    },
+    {
+      "scenario": "en/MISSAL/MISSA_CANTATA_INCENSE/CONFITEOR_ON",
+      "name": "homily state-only card retained",
+      "pass": true
+    },
+    {
+      "scenario": "en/MISSAL/MISSA_CANTATA_INCENSE/CONFITEOR_ON",
+      "name": "six Proper slots each exactly once",
+      "pass": true
+    },
+    {
+      "scenario": "en/MISSAL/MISSA_CANTATA_INCENSE/CONFITEOR_ON",
+      "name": "one Gloria source cue",
+      "pass": true
+    },
+    {
+      "scenario": "en/MISSAL/MISSA_CANTATA_INCENSE/CONFITEOR_ON",
+      "name": "three independently focusable intonations",
+      "pass": true
+    },
+    {
+      "scenario": "en/MISSAL/MISSA_CANTATA_INCENSE/CONFITEOR_ON",
+      "name": "intonation roles and native bilingual cue display",
+      "pass": true
+    },
+    {
+      "scenario": "en/MISSAL/MISSA_CANTATA_INCENSE/CONFITEOR_ON",
+      "name": "pitch ascends",
+      "pass": true
+    },
+    {
+      "scenario": "en/MISSAL/MISSA_CANTATA_INCENSE/CONFITEOR_ON",
+      "name": "Epistle > three Alleluias > Psalm 117 > Tract > Gospel",
+      "pass": true
+    },
+    {
+      "scenario": "en/MISSAL/MISSA_CANTATA_INCENSE/CONFITEOR_ON",
+      "name": "Ablutions > Psalm 150 > Benedictus > Postcommunion",
+      "pass": true
+    },
+    {
+      "scenario": "en/MISSAL/MISSA_CANTATA_INCENSE/CONFITEOR_ON",
+      "name": "complete bilingual Lauds, not French explanatory placeholder",
+      "pass": true
+    },
+    {
+      "scenario": "en/MISSAL/MISSA_CANTATA_INCENSE/CONFITEOR_ON",
+      "name": "night Communicantes",
+      "pass": true
+    },
+    {
+      "scenario": "en/MISSAL/MISSA_CANTATA_INCENSE/CONFITEOR_ON",
+      "name": "proper Hanc igitur, separate conclusion",
+      "pass": true
+    },
+    {
+      "scenario": "en/MISSAL/MISSA_CANTATA_INCENSE/CONFITEOR_ON",
+      "name": "double Alleluia dismissal and response",
+      "pass": true
+    },
+    {
+      "scenario": "en/MISSAL/MISSA_CANTATA_INCENSE/CONFITEOR_ON",
+      "name": "final blessing retained, Last Gospel omitted",
+      "pass": true
+    },
+    {
+      "scenario": "en/MISSAL/MISSA_CANTATA_INCENSE/CONFITEOR_ON",
+      "name": "Paschal night Preface",
+      "pass": true
+    },
+    {
+      "scenario": "en/MISSAL/MISSA_CANTATA_INCENSE/CONFITEOR_ON",
+      "name": "sequence lookup and bidirectional navigation",
+      "pass": true
+    },
+    {
+      "scenario": "en/MISSAL/MISSA_CANTATA_INCENSE/CONFITEOR_ON",
+      "name": "no production or ordinary event-router activation",
+      "pass": true
+    },
+    {
+      "scenario": "en/MISSAL/SOLEMN",
+      "name": "actual native source model count",
+      "pass": true
+    },
+    {
+      "scenario": "en/MISSAL/SOLEMN",
+      "name": "no premature Mass composition",
+      "pass": true
+    },
+    {
+      "scenario": "en/MISSAL/SOLEMN/CONFITEOR_OFF",
+      "name": "ordinary source rows exact parity, order and content",
+      "pass": true
+    },
+    {
+      "scenario": "en/MISSAL/SOLEMN/CONFITEOR_OFF",
+      "name": "unique card IDs",
+      "pass": true
+    },
+    {
+      "scenario": "en/MISSAL/SOLEMN/CONFITEOR_OFF",
+      "name": "native paragraph display contract",
+      "pass": true
+    },
+    {
+      "scenario": "en/MISSAL/SOLEMN/CONFITEOR_OFF",
+      "name": "correct first card",
+      "pass": true
+    },
+    {
+      "scenario": "en/MISSAL/SOLEMN/CONFITEOR_OFF",
+      "name": "no omitted whole sections",
+      "pass": true
+    },
+    {
+      "scenario": "en/MISSAL/SOLEMN/CONFITEOR_OFF",
+      "name": "no suppressed proper/peace blocks",
+      "pass": true
+    },
+    {
+      "scenario": "en/MISSAL/SOLEMN/CONFITEOR_OFF",
+      "name": "optional second Confiteor isolated",
+      "pass": true
+    },
+    {
+      "scenario": "en/MISSAL/SOLEMN/CONFITEOR_OFF",
+      "name": "homily state-only card retained",
+      "pass": true
+    },
+    {
+      "scenario": "en/MISSAL/SOLEMN/CONFITEOR_OFF",
+      "name": "six Proper slots each exactly once",
+      "pass": true
+    },
+    {
+      "scenario": "en/MISSAL/SOLEMN/CONFITEOR_OFF",
+      "name": "one Gloria source cue",
+      "pass": true
+    },
+    {
+      "scenario": "en/MISSAL/SOLEMN/CONFITEOR_OFF",
+      "name": "three independently focusable intonations",
+      "pass": true
+    },
+    {
+      "scenario": "en/MISSAL/SOLEMN/CONFITEOR_OFF",
+      "name": "intonation roles and native bilingual cue display",
+      "pass": true
+    },
+    {
+      "scenario": "en/MISSAL/SOLEMN/CONFITEOR_OFF",
+      "name": "pitch ascends",
+      "pass": true
+    },
+    {
+      "scenario": "en/MISSAL/SOLEMN/CONFITEOR_OFF",
+      "name": "Epistle > three Alleluias > Psalm 117 > Tract > Gospel",
+      "pass": true
+    },
+    {
+      "scenario": "en/MISSAL/SOLEMN/CONFITEOR_OFF",
+      "name": "Ablutions > Psalm 150 > Benedictus > Postcommunion",
+      "pass": true
+    },
+    {
+      "scenario": "en/MISSAL/SOLEMN/CONFITEOR_OFF",
+      "name": "complete bilingual Lauds, not French explanatory placeholder",
+      "pass": true
+    },
+    {
+      "scenario": "en/MISSAL/SOLEMN/CONFITEOR_OFF",
+      "name": "night Communicantes",
+      "pass": true
+    },
+    {
+      "scenario": "en/MISSAL/SOLEMN/CONFITEOR_OFF",
+      "name": "proper Hanc igitur, separate conclusion",
+      "pass": true
+    },
+    {
+      "scenario": "en/MISSAL/SOLEMN/CONFITEOR_OFF",
+      "name": "double Alleluia dismissal and response",
+      "pass": true
+    },
+    {
+      "scenario": "en/MISSAL/SOLEMN/CONFITEOR_OFF",
+      "name": "final blessing retained, Last Gospel omitted",
+      "pass": true
+    },
+    {
+      "scenario": "en/MISSAL/SOLEMN/CONFITEOR_OFF",
+      "name": "Paschal night Preface",
+      "pass": true
+    },
+    {
+      "scenario": "en/MISSAL/SOLEMN/CONFITEOR_OFF",
+      "name": "sequence lookup and bidirectional navigation",
+      "pass": true
+    },
+    {
+      "scenario": "en/MISSAL/SOLEMN/CONFITEOR_OFF",
+      "name": "no production or ordinary event-router activation",
+      "pass": true
+    },
+    {
+      "scenario": "en/MISSAL/SOLEMN/CONFITEOR_ON",
+      "name": "ordinary source rows exact parity, order and content",
+      "pass": true
+    },
+    {
+      "scenario": "en/MISSAL/SOLEMN/CONFITEOR_ON",
+      "name": "unique card IDs",
+      "pass": true
+    },
+    {
+      "scenario": "en/MISSAL/SOLEMN/CONFITEOR_ON",
+      "name": "native paragraph display contract",
+      "pass": true
+    },
+    {
+      "scenario": "en/MISSAL/SOLEMN/CONFITEOR_ON",
+      "name": "correct first card",
+      "pass": true
+    },
+    {
+      "scenario": "en/MISSAL/SOLEMN/CONFITEOR_ON",
+      "name": "no omitted whole sections",
+      "pass": true
+    },
+    {
+      "scenario": "en/MISSAL/SOLEMN/CONFITEOR_ON",
+      "name": "no suppressed proper/peace blocks",
+      "pass": true
+    },
+    {
+      "scenario": "en/MISSAL/SOLEMN/CONFITEOR_ON",
+      "name": "optional second Confiteor isolated",
+      "pass": true
+    },
+    {
+      "scenario": "en/MISSAL/SOLEMN/CONFITEOR_ON",
+      "name": "homily state-only card retained",
+      "pass": true
+    },
+    {
+      "scenario": "en/MISSAL/SOLEMN/CONFITEOR_ON",
+      "name": "six Proper slots each exactly once",
+      "pass": true
+    },
+    {
+      "scenario": "en/MISSAL/SOLEMN/CONFITEOR_ON",
+      "name": "one Gloria source cue",
+      "pass": true
+    },
+    {
+      "scenario": "en/MISSAL/SOLEMN/CONFITEOR_ON",
+      "name": "three independently focusable intonations",
+      "pass": true
+    },
+    {
+      "scenario": "en/MISSAL/SOLEMN/CONFITEOR_ON",
+      "name": "intonation roles and native bilingual cue display",
+      "pass": true
+    },
+    {
+      "scenario": "en/MISSAL/SOLEMN/CONFITEOR_ON",
+      "name": "pitch ascends",
+      "pass": true
+    },
+    {
+      "scenario": "en/MISSAL/SOLEMN/CONFITEOR_ON",
+      "name": "Epistle > three Alleluias > Psalm 117 > Tract > Gospel",
+      "pass": true
+    },
+    {
+      "scenario": "en/MISSAL/SOLEMN/CONFITEOR_ON",
+      "name": "Ablutions > Psalm 150 > Benedictus > Postcommunion",
+      "pass": true
+    },
+    {
+      "scenario": "en/MISSAL/SOLEMN/CONFITEOR_ON",
+      "name": "complete bilingual Lauds, not French explanatory placeholder",
+      "pass": true
+    },
+    {
+      "scenario": "en/MISSAL/SOLEMN/CONFITEOR_ON",
+      "name": "night Communicantes",
+      "pass": true
+    },
+    {
+      "scenario": "en/MISSAL/SOLEMN/CONFITEOR_ON",
+      "name": "proper Hanc igitur, separate conclusion",
+      "pass": true
+    },
+    {
+      "scenario": "en/MISSAL/SOLEMN/CONFITEOR_ON",
+      "name": "double Alleluia dismissal and response",
+      "pass": true
+    },
+    {
+      "scenario": "en/MISSAL/SOLEMN/CONFITEOR_ON",
+      "name": "final blessing retained, Last Gospel omitted",
+      "pass": true
+    },
+    {
+      "scenario": "en/MISSAL/SOLEMN/CONFITEOR_ON",
+      "name": "Paschal night Preface",
+      "pass": true
+    },
+    {
+      "scenario": "en/MISSAL/SOLEMN/CONFITEOR_ON",
+      "name": "sequence lookup and bidirectional navigation",
+      "pass": true
+    },
+    {
+      "scenario": "en/MISSAL/SOLEMN/CONFITEOR_ON",
+      "name": "no production or ordinary event-router activation",
+      "pass": true
+    },
+    {
+      "scenario": "fr/LIVE/LOW",
+      "name": "actual native source model count",
+      "pass": true
+    },
+    {
+      "scenario": "fr/LIVE/LOW",
+      "name": "no premature Mass composition",
+      "pass": true
+    },
+    {
+      "scenario": "fr/LIVE/LOW/CONFITEOR_OFF",
+      "name": "ordinary source rows exact parity, order and content",
+      "pass": true
+    },
+    {
+      "scenario": "fr/LIVE/LOW/CONFITEOR_OFF",
+      "name": "unique card IDs",
+      "pass": true
+    },
+    {
+      "scenario": "fr/LIVE/LOW/CONFITEOR_OFF",
+      "name": "native paragraph display contract",
+      "pass": true
+    },
+    {
+      "scenario": "fr/LIVE/LOW/CONFITEOR_OFF",
+      "name": "correct first card",
+      "pass": true
+    },
+    {
+      "scenario": "fr/LIVE/LOW/CONFITEOR_OFF",
+      "name": "no omitted whole sections",
+      "pass": true
+    },
+    {
+      "scenario": "fr/LIVE/LOW/CONFITEOR_OFF",
+      "name": "no suppressed proper/peace blocks",
+      "pass": true
+    },
+    {
+      "scenario": "fr/LIVE/LOW/CONFITEOR_OFF",
+      "name": "optional second Confiteor isolated",
+      "pass": true
+    },
+    {
+      "scenario": "fr/LIVE/LOW/CONFITEOR_OFF",
+      "name": "homily state-only card retained",
+      "pass": true
+    },
+    {
+      "scenario": "fr/LIVE/LOW/CONFITEOR_OFF",
+      "name": "six Proper slots each exactly once",
+      "pass": true
+    },
+    {
+      "scenario": "fr/LIVE/LOW/CONFITEOR_OFF",
+      "name": "one Gloria source cue",
+      "pass": true
+    },
+    {
+      "scenario": "fr/LIVE/LOW/CONFITEOR_OFF",
+      "name": "three independently focusable intonations",
+      "pass": true
+    },
+    {
+      "scenario": "fr/LIVE/LOW/CONFITEOR_OFF",
+      "name": "intonation roles and native bilingual cue display",
+      "pass": true
+    },
+    {
+      "scenario": "fr/LIVE/LOW/CONFITEOR_OFF",
+      "name": "pitch ascends",
+      "pass": true
+    },
+    {
+      "scenario": "fr/LIVE/LOW/CONFITEOR_OFF",
+      "name": "Epistle > three Alleluias > Psalm 117 > Tract > Gospel",
+      "pass": true
+    },
+    {
+      "scenario": "fr/LIVE/LOW/CONFITEOR_OFF",
+      "name": "Ablutions > Psalm 150 > Benedictus > Postcommunion",
+      "pass": true
+    },
+    {
+      "scenario": "fr/LIVE/LOW/CONFITEOR_OFF",
+      "name": "complete bilingual Lauds, not French explanatory placeholder",
+      "pass": true
+    },
+    {
+      "scenario": "fr/LIVE/LOW/CONFITEOR_OFF",
+      "name": "night Communicantes",
+      "pass": true
+    },
+    {
+      "scenario": "fr/LIVE/LOW/CONFITEOR_OFF",
+      "name": "proper Hanc igitur, separate conclusion",
+      "pass": true
+    },
+    {
+      "scenario": "fr/LIVE/LOW/CONFITEOR_OFF",
+      "name": "double Alleluia dismissal and response",
+      "pass": true
+    },
+    {
+      "scenario": "fr/LIVE/LOW/CONFITEOR_OFF",
+      "name": "final blessing retained, Last Gospel omitted",
+      "pass": true
+    },
+    {
+      "scenario": "fr/LIVE/LOW/CONFITEOR_OFF",
+      "name": "Paschal night Preface",
+      "pass": true
+    },
+    {
+      "scenario": "fr/LIVE/LOW/CONFITEOR_OFF",
+      "name": "sequence lookup and bidirectional navigation",
+      "pass": true
+    },
+    {
+      "scenario": "fr/LIVE/LOW/CONFITEOR_OFF",
+      "name": "no production or ordinary event-router activation",
+      "pass": true
+    },
+    {
+      "scenario": "fr/LIVE/LOW/CONFITEOR_ON",
+      "name": "ordinary source rows exact parity, order and content",
+      "pass": true
+    },
+    {
+      "scenario": "fr/LIVE/LOW/CONFITEOR_ON",
+      "name": "unique card IDs",
+      "pass": true
+    },
+    {
+      "scenario": "fr/LIVE/LOW/CONFITEOR_ON",
+      "name": "native paragraph display contract",
+      "pass": true
+    },
+    {
+      "scenario": "fr/LIVE/LOW/CONFITEOR_ON",
+      "name": "correct first card",
+      "pass": true
+    },
+    {
+      "scenario": "fr/LIVE/LOW/CONFITEOR_ON",
+      "name": "no omitted whole sections",
+      "pass": true
+    },
+    {
+      "scenario": "fr/LIVE/LOW/CONFITEOR_ON",
+      "name": "no suppressed proper/peace blocks",
+      "pass": true
+    },
+    {
+      "scenario": "fr/LIVE/LOW/CONFITEOR_ON",
+      "name": "optional second Confiteor isolated",
+      "pass": true
+    },
+    {
+      "scenario": "fr/LIVE/LOW/CONFITEOR_ON",
+      "name": "homily state-only card retained",
+      "pass": true
+    },
+    {
+      "scenario": "fr/LIVE/LOW/CONFITEOR_ON",
+      "name": "six Proper slots each exactly once",
+      "pass": true
+    },
+    {
+      "scenario": "fr/LIVE/LOW/CONFITEOR_ON",
+      "name": "one Gloria source cue",
+      "pass": true
+    },
+    {
+      "scenario": "fr/LIVE/LOW/CONFITEOR_ON",
+      "name": "three independently focusable intonations",
+      "pass": true
+    },
+    {
+      "scenario": "fr/LIVE/LOW/CONFITEOR_ON",
+      "name": "intonation roles and native bilingual cue display",
+      "pass": true
+    },
+    {
+      "scenario": "fr/LIVE/LOW/CONFITEOR_ON",
+      "name": "pitch ascends",
+      "pass": true
+    },
+    {
+      "scenario": "fr/LIVE/LOW/CONFITEOR_ON",
+      "name": "Epistle > three Alleluias > Psalm 117 > Tract > Gospel",
+      "pass": true
+    },
+    {
+      "scenario": "fr/LIVE/LOW/CONFITEOR_ON",
+      "name": "Ablutions > Psalm 150 > Benedictus > Postcommunion",
+      "pass": true
+    },
+    {
+      "scenario": "fr/LIVE/LOW/CONFITEOR_ON",
+      "name": "complete bilingual Lauds, not French explanatory placeholder",
+      "pass": true
+    },
+    {
+      "scenario": "fr/LIVE/LOW/CONFITEOR_ON",
+      "name": "night Communicantes",
+      "pass": true
+    },
+    {
+      "scenario": "fr/LIVE/LOW/CONFITEOR_ON",
+      "name": "proper Hanc igitur, separate conclusion",
+      "pass": true
+    },
+    {
+      "scenario": "fr/LIVE/LOW/CONFITEOR_ON",
+      "name": "double Alleluia dismissal and response",
+      "pass": true
+    },
+    {
+      "scenario": "fr/LIVE/LOW/CONFITEOR_ON",
+      "name": "final blessing retained, Last Gospel omitted",
+      "pass": true
+    },
+    {
+      "scenario": "fr/LIVE/LOW/CONFITEOR_ON",
+      "name": "Paschal night Preface",
+      "pass": true
+    },
+    {
+      "scenario": "fr/LIVE/LOW/CONFITEOR_ON",
+      "name": "sequence lookup and bidirectional navigation",
+      "pass": true
+    },
+    {
+      "scenario": "fr/LIVE/LOW/CONFITEOR_ON",
+      "name": "no production or ordinary event-router activation",
+      "pass": true
+    },
+    {
+      "scenario": "fr/LIVE/MISSA_CANTATA_INCENSE",
+      "name": "actual native source model count",
+      "pass": true
+    },
+    {
+      "scenario": "fr/LIVE/MISSA_CANTATA_INCENSE",
+      "name": "no premature Mass composition",
+      "pass": true
+    },
+    {
+      "scenario": "fr/LIVE/MISSA_CANTATA_INCENSE/CONFITEOR_OFF",
+      "name": "ordinary source rows exact parity, order and content",
+      "pass": true
+    },
+    {
+      "scenario": "fr/LIVE/MISSA_CANTATA_INCENSE/CONFITEOR_OFF",
+      "name": "unique card IDs",
+      "pass": true
+    },
+    {
+      "scenario": "fr/LIVE/MISSA_CANTATA_INCENSE/CONFITEOR_OFF",
+      "name": "native paragraph display contract",
+      "pass": true
+    },
+    {
+      "scenario": "fr/LIVE/MISSA_CANTATA_INCENSE/CONFITEOR_OFF",
+      "name": "correct first card",
+      "pass": true
+    },
+    {
+      "scenario": "fr/LIVE/MISSA_CANTATA_INCENSE/CONFITEOR_OFF",
+      "name": "no omitted whole sections",
+      "pass": true
+    },
+    {
+      "scenario": "fr/LIVE/MISSA_CANTATA_INCENSE/CONFITEOR_OFF",
+      "name": "no suppressed proper/peace blocks",
+      "pass": true
+    },
+    {
+      "scenario": "fr/LIVE/MISSA_CANTATA_INCENSE/CONFITEOR_OFF",
+      "name": "optional second Confiteor isolated",
+      "pass": true
+    },
+    {
+      "scenario": "fr/LIVE/MISSA_CANTATA_INCENSE/CONFITEOR_OFF",
+      "name": "homily state-only card retained",
+      "pass": true
+    },
+    {
+      "scenario": "fr/LIVE/MISSA_CANTATA_INCENSE/CONFITEOR_OFF",
+      "name": "six Proper slots each exactly once",
+      "pass": true
+    },
+    {
+      "scenario": "fr/LIVE/MISSA_CANTATA_INCENSE/CONFITEOR_OFF",
+      "name": "one Gloria source cue",
+      "pass": true
+    },
+    {
+      "scenario": "fr/LIVE/MISSA_CANTATA_INCENSE/CONFITEOR_OFF",
+      "name": "three independently focusable intonations",
+      "pass": true
+    },
+    {
+      "scenario": "fr/LIVE/MISSA_CANTATA_INCENSE/CONFITEOR_OFF",
+      "name": "intonation roles and native bilingual cue display",
+      "pass": true
+    },
+    {
+      "scenario": "fr/LIVE/MISSA_CANTATA_INCENSE/CONFITEOR_OFF",
+      "name": "pitch ascends",
+      "pass": true
+    },
+    {
+      "scenario": "fr/LIVE/MISSA_CANTATA_INCENSE/CONFITEOR_OFF",
+      "name": "Epistle > three Alleluias > Psalm 117 > Tract > Gospel",
+      "pass": true
+    },
+    {
+      "scenario": "fr/LIVE/MISSA_CANTATA_INCENSE/CONFITEOR_OFF",
+      "name": "Ablutions > Psalm 150 > Benedictus > Postcommunion",
+      "pass": true
+    },
+    {
+      "scenario": "fr/LIVE/MISSA_CANTATA_INCENSE/CONFITEOR_OFF",
+      "name": "complete bilingual Lauds, not French explanatory placeholder",
+      "pass": true
+    },
+    {
+      "scenario": "fr/LIVE/MISSA_CANTATA_INCENSE/CONFITEOR_OFF",
+      "name": "night Communicantes",
+      "pass": true
+    },
+    {
+      "scenario": "fr/LIVE/MISSA_CANTATA_INCENSE/CONFITEOR_OFF",
+      "name": "proper Hanc igitur, separate conclusion",
+      "pass": true
+    },
+    {
+      "scenario": "fr/LIVE/MISSA_CANTATA_INCENSE/CONFITEOR_OFF",
+      "name": "double Alleluia dismissal and response",
+      "pass": true
+    },
+    {
+      "scenario": "fr/LIVE/MISSA_CANTATA_INCENSE/CONFITEOR_OFF",
+      "name": "final blessing retained, Last Gospel omitted",
+      "pass": true
+    },
+    {
+      "scenario": "fr/LIVE/MISSA_CANTATA_INCENSE/CONFITEOR_OFF",
+      "name": "Paschal night Preface",
+      "pass": true
+    },
+    {
+      "scenario": "fr/LIVE/MISSA_CANTATA_INCENSE/CONFITEOR_OFF",
+      "name": "sequence lookup and bidirectional navigation",
+      "pass": true
+    },
+    {
+      "scenario": "fr/LIVE/MISSA_CANTATA_INCENSE/CONFITEOR_OFF",
+      "name": "no production or ordinary event-router activation",
+      "pass": true
+    },
+    {
+      "scenario": "fr/LIVE/MISSA_CANTATA_INCENSE/CONFITEOR_ON",
+      "name": "ordinary source rows exact parity, order and content",
+      "pass": true
+    },
+    {
+      "scenario": "fr/LIVE/MISSA_CANTATA_INCENSE/CONFITEOR_ON",
+      "name": "unique card IDs",
+      "pass": true
+    },
+    {
+      "scenario": "fr/LIVE/MISSA_CANTATA_INCENSE/CONFITEOR_ON",
+      "name": "native paragraph display contract",
+      "pass": true
+    },
+    {
+      "scenario": "fr/LIVE/MISSA_CANTATA_INCENSE/CONFITEOR_ON",
+      "name": "correct first card",
+      "pass": true
+    },
+    {
+      "scenario": "fr/LIVE/MISSA_CANTATA_INCENSE/CONFITEOR_ON",
+      "name": "no omitted whole sections",
+      "pass": true
+    },
+    {
+      "scenario": "fr/LIVE/MISSA_CANTATA_INCENSE/CONFITEOR_ON",
+      "name": "no suppressed proper/peace blocks",
+      "pass": true
+    },
+    {
+      "scenario": "fr/LIVE/MISSA_CANTATA_INCENSE/CONFITEOR_ON",
+      "name": "optional second Confiteor isolated",
+      "pass": true
+    },
+    {
+      "scenario": "fr/LIVE/MISSA_CANTATA_INCENSE/CONFITEOR_ON",
+      "name": "homily state-only card retained",
+      "pass": true
+    },
+    {
+      "scenario": "fr/LIVE/MISSA_CANTATA_INCENSE/CONFITEOR_ON",
+      "name": "six Proper slots each exactly once",
+      "pass": true
+    },
+    {
+      "scenario": "fr/LIVE/MISSA_CANTATA_INCENSE/CONFITEOR_ON",
+      "name": "one Gloria source cue",
+      "pass": true
+    },
+    {
+      "scenario": "fr/LIVE/MISSA_CANTATA_INCENSE/CONFITEOR_ON",
+      "name": "three independently focusable intonations",
+      "pass": true
+    },
+    {
+      "scenario": "fr/LIVE/MISSA_CANTATA_INCENSE/CONFITEOR_ON",
+      "name": "intonation roles and native bilingual cue display",
+      "pass": true
+    },
+    {
+      "scenario": "fr/LIVE/MISSA_CANTATA_INCENSE/CONFITEOR_ON",
+      "name": "pitch ascends",
+      "pass": true
+    },
+    {
+      "scenario": "fr/LIVE/MISSA_CANTATA_INCENSE/CONFITEOR_ON",
+      "name": "Epistle > three Alleluias > Psalm 117 > Tract > Gospel",
+      "pass": true
+    },
+    {
+      "scenario": "fr/LIVE/MISSA_CANTATA_INCENSE/CONFITEOR_ON",
+      "name": "Ablutions > Psalm 150 > Benedictus > Postcommunion",
+      "pass": true
+    },
+    {
+      "scenario": "fr/LIVE/MISSA_CANTATA_INCENSE/CONFITEOR_ON",
+      "name": "complete bilingual Lauds, not French explanatory placeholder",
+      "pass": true
+    },
+    {
+      "scenario": "fr/LIVE/MISSA_CANTATA_INCENSE/CONFITEOR_ON",
+      "name": "night Communicantes",
+      "pass": true
+    },
+    {
+      "scenario": "fr/LIVE/MISSA_CANTATA_INCENSE/CONFITEOR_ON",
+      "name": "proper Hanc igitur, separate conclusion",
+      "pass": true
+    },
+    {
+      "scenario": "fr/LIVE/MISSA_CANTATA_INCENSE/CONFITEOR_ON",
+      "name": "double Alleluia dismissal and response",
+      "pass": true
+    },
+    {
+      "scenario": "fr/LIVE/MISSA_CANTATA_INCENSE/CONFITEOR_ON",
+      "name": "final blessing retained, Last Gospel omitted",
+      "pass": true
+    },
+    {
+      "scenario": "fr/LIVE/MISSA_CANTATA_INCENSE/CONFITEOR_ON",
+      "name": "Paschal night Preface",
+      "pass": true
+    },
+    {
+      "scenario": "fr/LIVE/MISSA_CANTATA_INCENSE/CONFITEOR_ON",
+      "name": "sequence lookup and bidirectional navigation",
+      "pass": true
+    },
+    {
+      "scenario": "fr/LIVE/MISSA_CANTATA_INCENSE/CONFITEOR_ON",
+      "name": "no production or ordinary event-router activation",
+      "pass": true
+    },
+    {
+      "scenario": "fr/LIVE/SOLEMN",
+      "name": "actual native source model count",
+      "pass": true
+    },
+    {
+      "scenario": "fr/LIVE/SOLEMN",
+      "name": "no premature Mass composition",
+      "pass": true
+    },
+    {
+      "scenario": "fr/LIVE/SOLEMN/CONFITEOR_OFF",
+      "name": "ordinary source rows exact parity, order and content",
+      "pass": true
+    },
+    {
+      "scenario": "fr/LIVE/SOLEMN/CONFITEOR_OFF",
+      "name": "unique card IDs",
+      "pass": true
+    },
+    {
+      "scenario": "fr/LIVE/SOLEMN/CONFITEOR_OFF",
+      "name": "native paragraph display contract",
+      "pass": true
+    },
+    {
+      "scenario": "fr/LIVE/SOLEMN/CONFITEOR_OFF",
+      "name": "correct first card",
+      "pass": true
+    },
+    {
+      "scenario": "fr/LIVE/SOLEMN/CONFITEOR_OFF",
+      "name": "no omitted whole sections",
+      "pass": true
+    },
+    {
+      "scenario": "fr/LIVE/SOLEMN/CONFITEOR_OFF",
+      "name": "no suppressed proper/peace blocks",
+      "pass": true
+    },
+    {
+      "scenario": "fr/LIVE/SOLEMN/CONFITEOR_OFF",
+      "name": "optional second Confiteor isolated",
+      "pass": true
+    },
+    {
+      "scenario": "fr/LIVE/SOLEMN/CONFITEOR_OFF",
+      "name": "homily state-only card retained",
+      "pass": true
+    },
+    {
+      "scenario": "fr/LIVE/SOLEMN/CONFITEOR_OFF",
+      "name": "six Proper slots each exactly once",
+      "pass": true
+    },
+    {
+      "scenario": "fr/LIVE/SOLEMN/CONFITEOR_OFF",
+      "name": "one Gloria source cue",
+      "pass": true
+    },
+    {
+      "scenario": "fr/LIVE/SOLEMN/CONFITEOR_OFF",
+      "name": "three independently focusable intonations",
+      "pass": true
+    },
+    {
+      "scenario": "fr/LIVE/SOLEMN/CONFITEOR_OFF",
+      "name": "intonation roles and native bilingual cue display",
+      "pass": true
+    },
+    {
+      "scenario": "fr/LIVE/SOLEMN/CONFITEOR_OFF",
+      "name": "pitch ascends",
+      "pass": true
+    },
+    {
+      "scenario": "fr/LIVE/SOLEMN/CONFITEOR_OFF",
+      "name": "Epistle > three Alleluias > Psalm 117 > Tract > Gospel",
+      "pass": true
+    },
+    {
+      "scenario": "fr/LIVE/SOLEMN/CONFITEOR_OFF",
+      "name": "Ablutions > Psalm 150 > Benedictus > Postcommunion",
+      "pass": true
+    },
+    {
+      "scenario": "fr/LIVE/SOLEMN/CONFITEOR_OFF",
+      "name": "complete bilingual Lauds, not French explanatory placeholder",
+      "pass": true
+    },
+    {
+      "scenario": "fr/LIVE/SOLEMN/CONFITEOR_OFF",
+      "name": "night Communicantes",
+      "pass": true
+    },
+    {
+      "scenario": "fr/LIVE/SOLEMN/CONFITEOR_OFF",
+      "name": "proper Hanc igitur, separate conclusion",
+      "pass": true
+    },
+    {
+      "scenario": "fr/LIVE/SOLEMN/CONFITEOR_OFF",
+      "name": "double Alleluia dismissal and response",
+      "pass": true
+    },
+    {
+      "scenario": "fr/LIVE/SOLEMN/CONFITEOR_OFF",
+      "name": "final blessing retained, Last Gospel omitted",
+      "pass": true
+    },
+    {
+      "scenario": "fr/LIVE/SOLEMN/CONFITEOR_OFF",
+      "name": "Paschal night Preface",
+      "pass": true
+    },
+    {
+      "scenario": "fr/LIVE/SOLEMN/CONFITEOR_OFF",
+      "name": "sequence lookup and bidirectional navigation",
+      "pass": true
+    },
+    {
+      "scenario": "fr/LIVE/SOLEMN/CONFITEOR_OFF",
+      "name": "no production or ordinary event-router activation",
+      "pass": true
+    },
+    {
+      "scenario": "fr/LIVE/SOLEMN/CONFITEOR_ON",
+      "name": "ordinary source rows exact parity, order and content",
+      "pass": true
+    },
+    {
+      "scenario": "fr/LIVE/SOLEMN/CONFITEOR_ON",
+      "name": "unique card IDs",
+      "pass": true
+    },
+    {
+      "scenario": "fr/LIVE/SOLEMN/CONFITEOR_ON",
+      "name": "native paragraph display contract",
+      "pass": true
+    },
+    {
+      "scenario": "fr/LIVE/SOLEMN/CONFITEOR_ON",
+      "name": "correct first card",
+      "pass": true
+    },
+    {
+      "scenario": "fr/LIVE/SOLEMN/CONFITEOR_ON",
+      "name": "no omitted whole sections",
+      "pass": true
+    },
+    {
+      "scenario": "fr/LIVE/SOLEMN/CONFITEOR_ON",
+      "name": "no suppressed proper/peace blocks",
+      "pass": true
+    },
+    {
+      "scenario": "fr/LIVE/SOLEMN/CONFITEOR_ON",
+      "name": "optional second Confiteor isolated",
+      "pass": true
+    },
+    {
+      "scenario": "fr/LIVE/SOLEMN/CONFITEOR_ON",
+      "name": "homily state-only card retained",
+      "pass": true
+    },
+    {
+      "scenario": "fr/LIVE/SOLEMN/CONFITEOR_ON",
+      "name": "six Proper slots each exactly once",
+      "pass": true
+    },
+    {
+      "scenario": "fr/LIVE/SOLEMN/CONFITEOR_ON",
+      "name": "one Gloria source cue",
+      "pass": true
+    },
+    {
+      "scenario": "fr/LIVE/SOLEMN/CONFITEOR_ON",
+      "name": "three independently focusable intonations",
+      "pass": true
+    },
+    {
+      "scenario": "fr/LIVE/SOLEMN/CONFITEOR_ON",
+      "name": "intonation roles and native bilingual cue display",
+      "pass": true
+    },
+    {
+      "scenario": "fr/LIVE/SOLEMN/CONFITEOR_ON",
+      "name": "pitch ascends",
+      "pass": true
+    },
+    {
+      "scenario": "fr/LIVE/SOLEMN/CONFITEOR_ON",
+      "name": "Epistle > three Alleluias > Psalm 117 > Tract > Gospel",
+      "pass": true
+    },
+    {
+      "scenario": "fr/LIVE/SOLEMN/CONFITEOR_ON",
+      "name": "Ablutions > Psalm 150 > Benedictus > Postcommunion",
+      "pass": true
+    },
+    {
+      "scenario": "fr/LIVE/SOLEMN/CONFITEOR_ON",
+      "name": "complete bilingual Lauds, not French explanatory placeholder",
+      "pass": true
+    },
+    {
+      "scenario": "fr/LIVE/SOLEMN/CONFITEOR_ON",
+      "name": "night Communicantes",
+      "pass": true
+    },
+    {
+      "scenario": "fr/LIVE/SOLEMN/CONFITEOR_ON",
+      "name": "proper Hanc igitur, separate conclusion",
+      "pass": true
+    },
+    {
+      "scenario": "fr/LIVE/SOLEMN/CONFITEOR_ON",
+      "name": "double Alleluia dismissal and response",
+      "pass": true
+    },
+    {
+      "scenario": "fr/LIVE/SOLEMN/CONFITEOR_ON",
+      "name": "final blessing retained, Last Gospel omitted",
+      "pass": true
+    },
+    {
+      "scenario": "fr/LIVE/SOLEMN/CONFITEOR_ON",
+      "name": "Paschal night Preface",
+      "pass": true
+    },
+    {
+      "scenario": "fr/LIVE/SOLEMN/CONFITEOR_ON",
+      "name": "sequence lookup and bidirectional navigation",
+      "pass": true
+    },
+    {
+      "scenario": "fr/LIVE/SOLEMN/CONFITEOR_ON",
+      "name": "no production or ordinary event-router activation",
+      "pass": true
+    },
+    {
+      "scenario": "fr/MISSAL/LOW",
+      "name": "actual native source model count",
+      "pass": true
+    },
+    {
+      "scenario": "fr/MISSAL/LOW",
+      "name": "no premature Mass composition",
+      "pass": true
+    },
+    {
+      "scenario": "fr/MISSAL/LOW/CONFITEOR_OFF",
+      "name": "ordinary source rows exact parity, order and content",
+      "pass": true
+    },
+    {
+      "scenario": "fr/MISSAL/LOW/CONFITEOR_OFF",
+      "name": "unique card IDs",
+      "pass": true
+    },
+    {
+      "scenario": "fr/MISSAL/LOW/CONFITEOR_OFF",
+      "name": "native paragraph display contract",
+      "pass": true
+    },
+    {
+      "scenario": "fr/MISSAL/LOW/CONFITEOR_OFF",
+      "name": "correct first card",
+      "pass": true
+    },
+    {
+      "scenario": "fr/MISSAL/LOW/CONFITEOR_OFF",
+      "name": "no omitted whole sections",
+      "pass": true
+    },
+    {
+      "scenario": "fr/MISSAL/LOW/CONFITEOR_OFF",
+      "name": "no suppressed proper/peace blocks",
+      "pass": true
+    },
+    {
+      "scenario": "fr/MISSAL/LOW/CONFITEOR_OFF",
+      "name": "optional second Confiteor isolated",
+      "pass": true
+    },
+    {
+      "scenario": "fr/MISSAL/LOW/CONFITEOR_OFF",
+      "name": "homily state-only card retained",
+      "pass": true
+    },
+    {
+      "scenario": "fr/MISSAL/LOW/CONFITEOR_OFF",
+      "name": "six Proper slots each exactly once",
+      "pass": true
+    },
+    {
+      "scenario": "fr/MISSAL/LOW/CONFITEOR_OFF",
+      "name": "one Gloria source cue",
+      "pass": true
+    },
+    {
+      "scenario": "fr/MISSAL/LOW/CONFITEOR_OFF",
+      "name": "three independently focusable intonations",
+      "pass": true
+    },
+    {
+      "scenario": "fr/MISSAL/LOW/CONFITEOR_OFF",
+      "name": "intonation roles and native bilingual cue display",
+      "pass": true
+    },
+    {
+      "scenario": "fr/MISSAL/LOW/CONFITEOR_OFF",
+      "name": "pitch ascends",
+      "pass": true
+    },
+    {
+      "scenario": "fr/MISSAL/LOW/CONFITEOR_OFF",
+      "name": "Epistle > three Alleluias > Psalm 117 > Tract > Gospel",
+      "pass": true
+    },
+    {
+      "scenario": "fr/MISSAL/LOW/CONFITEOR_OFF",
+      "name": "Ablutions > Psalm 150 > Benedictus > Postcommunion",
+      "pass": true
+    },
+    {
+      "scenario": "fr/MISSAL/LOW/CONFITEOR_OFF",
+      "name": "complete bilingual Lauds, not French explanatory placeholder",
+      "pass": true
+    },
+    {
+      "scenario": "fr/MISSAL/LOW/CONFITEOR_OFF",
+      "name": "night Communicantes",
+      "pass": true
+    },
+    {
+      "scenario": "fr/MISSAL/LOW/CONFITEOR_OFF",
+      "name": "proper Hanc igitur, separate conclusion",
+      "pass": true
+    },
+    {
+      "scenario": "fr/MISSAL/LOW/CONFITEOR_OFF",
+      "name": "double Alleluia dismissal and response",
+      "pass": true
+    },
+    {
+      "scenario": "fr/MISSAL/LOW/CONFITEOR_OFF",
+      "name": "final blessing retained, Last Gospel omitted",
+      "pass": true
+    },
+    {
+      "scenario": "fr/MISSAL/LOW/CONFITEOR_OFF",
+      "name": "Paschal night Preface",
+      "pass": true
+    },
+    {
+      "scenario": "fr/MISSAL/LOW/CONFITEOR_OFF",
+      "name": "sequence lookup and bidirectional navigation",
+      "pass": true
+    },
+    {
+      "scenario": "fr/MISSAL/LOW/CONFITEOR_OFF",
+      "name": "no production or ordinary event-router activation",
+      "pass": true
+    },
+    {
+      "scenario": "fr/MISSAL/LOW/CONFITEOR_ON",
+      "name": "ordinary source rows exact parity, order and content",
+      "pass": true
+    },
+    {
+      "scenario": "fr/MISSAL/LOW/CONFITEOR_ON",
+      "name": "unique card IDs",
+      "pass": true
+    },
+    {
+      "scenario": "fr/MISSAL/LOW/CONFITEOR_ON",
+      "name": "native paragraph display contract",
+      "pass": true
+    },
+    {
+      "scenario": "fr/MISSAL/LOW/CONFITEOR_ON",
+      "name": "correct first card",
+      "pass": true
+    },
+    {
+      "scenario": "fr/MISSAL/LOW/CONFITEOR_ON",
+      "name": "no omitted whole sections",
+      "pass": true
+    },
+    {
+      "scenario": "fr/MISSAL/LOW/CONFITEOR_ON",
+      "name": "no suppressed proper/peace blocks",
+      "pass": true
+    },
+    {
+      "scenario": "fr/MISSAL/LOW/CONFITEOR_ON",
+      "name": "optional second Confiteor isolated",
+      "pass": true
+    },
+    {
+      "scenario": "fr/MISSAL/LOW/CONFITEOR_ON",
+      "name": "homily state-only card retained",
+      "pass": true
+    },
+    {
+      "scenario": "fr/MISSAL/LOW/CONFITEOR_ON",
+      "name": "six Proper slots each exactly once",
+      "pass": true
+    },
+    {
+      "scenario": "fr/MISSAL/LOW/CONFITEOR_ON",
+      "name": "one Gloria source cue",
+      "pass": true
+    },
+    {
+      "scenario": "fr/MISSAL/LOW/CONFITEOR_ON",
+      "name": "three independently focusable intonations",
+      "pass": true
+    },
+    {
+      "scenario": "fr/MISSAL/LOW/CONFITEOR_ON",
+      "name": "intonation roles and native bilingual cue display",
+      "pass": true
+    },
+    {
+      "scenario": "fr/MISSAL/LOW/CONFITEOR_ON",
+      "name": "pitch ascends",
+      "pass": true
+    },
+    {
+      "scenario": "fr/MISSAL/LOW/CONFITEOR_ON",
+      "name": "Epistle > three Alleluias > Psalm 117 > Tract > Gospel",
+      "pass": true
+    },
+    {
+      "scenario": "fr/MISSAL/LOW/CONFITEOR_ON",
+      "name": "Ablutions > Psalm 150 > Benedictus > Postcommunion",
+      "pass": true
+    },
+    {
+      "scenario": "fr/MISSAL/LOW/CONFITEOR_ON",
+      "name": "complete bilingual Lauds, not French explanatory placeholder",
+      "pass": true
+    },
+    {
+      "scenario": "fr/MISSAL/LOW/CONFITEOR_ON",
+      "name": "night Communicantes",
+      "pass": true
+    },
+    {
+      "scenario": "fr/MISSAL/LOW/CONFITEOR_ON",
+      "name": "proper Hanc igitur, separate conclusion",
+      "pass": true
+    },
+    {
+      "scenario": "fr/MISSAL/LOW/CONFITEOR_ON",
+      "name": "double Alleluia dismissal and response",
+      "pass": true
+    },
+    {
+      "scenario": "fr/MISSAL/LOW/CONFITEOR_ON",
+      "name": "final blessing retained, Last Gospel omitted",
+      "pass": true
+    },
+    {
+      "scenario": "fr/MISSAL/LOW/CONFITEOR_ON",
+      "name": "Paschal night Preface",
+      "pass": true
+    },
+    {
+      "scenario": "fr/MISSAL/LOW/CONFITEOR_ON",
+      "name": "sequence lookup and bidirectional navigation",
+      "pass": true
+    },
+    {
+      "scenario": "fr/MISSAL/LOW/CONFITEOR_ON",
+      "name": "no production or ordinary event-router activation",
+      "pass": true
+    },
+    {
+      "scenario": "fr/MISSAL/MISSA_CANTATA_INCENSE",
+      "name": "actual native source model count",
+      "pass": true
+    },
+    {
+      "scenario": "fr/MISSAL/MISSA_CANTATA_INCENSE",
+      "name": "no premature Mass composition",
+      "pass": true
+    },
+    {
+      "scenario": "fr/MISSAL/MISSA_CANTATA_INCENSE/CONFITEOR_OFF",
+      "name": "ordinary source rows exact parity, order and content",
+      "pass": true
+    },
+    {
+      "scenario": "fr/MISSAL/MISSA_CANTATA_INCENSE/CONFITEOR_OFF",
+      "name": "unique card IDs",
+      "pass": true
+    },
+    {
+      "scenario": "fr/MISSAL/MISSA_CANTATA_INCENSE/CONFITEOR_OFF",
+      "name": "native paragraph display contract",
+      "pass": true
+    },
+    {
+      "scenario": "fr/MISSAL/MISSA_CANTATA_INCENSE/CONFITEOR_OFF",
+      "name": "correct first card",
+      "pass": true
+    },
+    {
+      "scenario": "fr/MISSAL/MISSA_CANTATA_INCENSE/CONFITEOR_OFF",
+      "name": "no omitted whole sections",
+      "pass": true
+    },
+    {
+      "scenario": "fr/MISSAL/MISSA_CANTATA_INCENSE/CONFITEOR_OFF",
+      "name": "no suppressed proper/peace blocks",
+      "pass": true
+    },
+    {
+      "scenario": "fr/MISSAL/MISSA_CANTATA_INCENSE/CONFITEOR_OFF",
+      "name": "optional second Confiteor isolated",
+      "pass": true
+    },
+    {
+      "scenario": "fr/MISSAL/MISSA_CANTATA_INCENSE/CONFITEOR_OFF",
+      "name": "homily state-only card retained",
+      "pass": true
+    },
+    {
+      "scenario": "fr/MISSAL/MISSA_CANTATA_INCENSE/CONFITEOR_OFF",
+      "name": "six Proper slots each exactly once",
+      "pass": true
+    },
+    {
+      "scenario": "fr/MISSAL/MISSA_CANTATA_INCENSE/CONFITEOR_OFF",
+      "name": "one Gloria source cue",
+      "pass": true
+    },
+    {
+      "scenario": "fr/MISSAL/MISSA_CANTATA_INCENSE/CONFITEOR_OFF",
+      "name": "three independently focusable intonations",
+      "pass": true
+    },
+    {
+      "scenario": "fr/MISSAL/MISSA_CANTATA_INCENSE/CONFITEOR_OFF",
+      "name": "intonation roles and native bilingual cue display",
+      "pass": true
+    },
+    {
+      "scenario": "fr/MISSAL/MISSA_CANTATA_INCENSE/CONFITEOR_OFF",
+      "name": "pitch ascends",
+      "pass": true
+    },
+    {
+      "scenario": "fr/MISSAL/MISSA_CANTATA_INCENSE/CONFITEOR_OFF",
+      "name": "Epistle > three Alleluias > Psalm 117 > Tract > Gospel",
+      "pass": true
+    },
+    {
+      "scenario": "fr/MISSAL/MISSA_CANTATA_INCENSE/CONFITEOR_OFF",
+      "name": "Ablutions > Psalm 150 > Benedictus > Postcommunion",
+      "pass": true
+    },
+    {
+      "scenario": "fr/MISSAL/MISSA_CANTATA_INCENSE/CONFITEOR_OFF",
+      "name": "complete bilingual Lauds, not French explanatory placeholder",
+      "pass": true
+    },
+    {
+      "scenario": "fr/MISSAL/MISSA_CANTATA_INCENSE/CONFITEOR_OFF",
+      "name": "night Communicantes",
+      "pass": true
+    },
+    {
+      "scenario": "fr/MISSAL/MISSA_CANTATA_INCENSE/CONFITEOR_OFF",
+      "name": "proper Hanc igitur, separate conclusion",
+      "pass": true
+    },
+    {
+      "scenario": "fr/MISSAL/MISSA_CANTATA_INCENSE/CONFITEOR_OFF",
+      "name": "double Alleluia dismissal and response",
+      "pass": true
+    },
+    {
+      "scenario": "fr/MISSAL/MISSA_CANTATA_INCENSE/CONFITEOR_OFF",
+      "name": "final blessing retained, Last Gospel omitted",
+      "pass": true
+    },
+    {
+      "scenario": "fr/MISSAL/MISSA_CANTATA_INCENSE/CONFITEOR_OFF",
+      "name": "Paschal night Preface",
+      "pass": true
+    },
+    {
+      "scenario": "fr/MISSAL/MISSA_CANTATA_INCENSE/CONFITEOR_OFF",
+      "name": "sequence lookup and bidirectional navigation",
+      "pass": true
+    },
+    {
+      "scenario": "fr/MISSAL/MISSA_CANTATA_INCENSE/CONFITEOR_OFF",
+      "name": "no production or ordinary event-router activation",
+      "pass": true
+    },
+    {
+      "scenario": "fr/MISSAL/MISSA_CANTATA_INCENSE/CONFITEOR_ON",
+      "name": "ordinary source rows exact parity, order and content",
+      "pass": true
+    },
+    {
+      "scenario": "fr/MISSAL/MISSA_CANTATA_INCENSE/CONFITEOR_ON",
+      "name": "unique card IDs",
+      "pass": true
+    },
+    {
+      "scenario": "fr/MISSAL/MISSA_CANTATA_INCENSE/CONFITEOR_ON",
+      "name": "native paragraph display contract",
+      "pass": true
+    },
+    {
+      "scenario": "fr/MISSAL/MISSA_CANTATA_INCENSE/CONFITEOR_ON",
+      "name": "correct first card",
+      "pass": true
+    },
+    {
+      "scenario": "fr/MISSAL/MISSA_CANTATA_INCENSE/CONFITEOR_ON",
+      "name": "no omitted whole sections",
+      "pass": true
+    },
+    {
+      "scenario": "fr/MISSAL/MISSA_CANTATA_INCENSE/CONFITEOR_ON",
+      "name": "no suppressed proper/peace blocks",
+      "pass": true
+    },
+    {
+      "scenario": "fr/MISSAL/MISSA_CANTATA_INCENSE/CONFITEOR_ON",
+      "name": "optional second Confiteor isolated",
+      "pass": true
+    },
+    {
+      "scenario": "fr/MISSAL/MISSA_CANTATA_INCENSE/CONFITEOR_ON",
+      "name": "homily state-only card retained",
+      "pass": true
+    },
+    {
+      "scenario": "fr/MISSAL/MISSA_CANTATA_INCENSE/CONFITEOR_ON",
+      "name": "six Proper slots each exactly once",
+      "pass": true
+    },
+    {
+      "scenario": "fr/MISSAL/MISSA_CANTATA_INCENSE/CONFITEOR_ON",
+      "name": "one Gloria source cue",
+      "pass": true
+    },
+    {
+      "scenario": "fr/MISSAL/MISSA_CANTATA_INCENSE/CONFITEOR_ON",
+      "name": "three independently focusable intonations",
+      "pass": true
+    },
+    {
+      "scenario": "fr/MISSAL/MISSA_CANTATA_INCENSE/CONFITEOR_ON",
+      "name": "intonation roles and native bilingual cue display",
+      "pass": true
+    },
+    {
+      "scenario": "fr/MISSAL/MISSA_CANTATA_INCENSE/CONFITEOR_ON",
+      "name": "pitch ascends",
+      "pass": true
+    },
+    {
+      "scenario": "fr/MISSAL/MISSA_CANTATA_INCENSE/CONFITEOR_ON",
+      "name": "Epistle > three Alleluias > Psalm 117 > Tract > Gospel",
+      "pass": true
+    },
+    {
+      "scenario": "fr/MISSAL/MISSA_CANTATA_INCENSE/CONFITEOR_ON",
+      "name": "Ablutions > Psalm 150 > Benedictus > Postcommunion",
+      "pass": true
+    },
+    {
+      "scenario": "fr/MISSAL/MISSA_CANTATA_INCENSE/CONFITEOR_ON",
+      "name": "complete bilingual Lauds, not French explanatory placeholder",
+      "pass": true
+    },
+    {
+      "scenario": "fr/MISSAL/MISSA_CANTATA_INCENSE/CONFITEOR_ON",
+      "name": "night Communicantes",
+      "pass": true
+    },
+    {
+      "scenario": "fr/MISSAL/MISSA_CANTATA_INCENSE/CONFITEOR_ON",
+      "name": "proper Hanc igitur, separate conclusion",
+      "pass": true
+    },
+    {
+      "scenario": "fr/MISSAL/MISSA_CANTATA_INCENSE/CONFITEOR_ON",
+      "name": "double Alleluia dismissal and response",
+      "pass": true
+    },
+    {
+      "scenario": "fr/MISSAL/MISSA_CANTATA_INCENSE/CONFITEOR_ON",
+      "name": "final blessing retained, Last Gospel omitted",
+      "pass": true
+    },
+    {
+      "scenario": "fr/MISSAL/MISSA_CANTATA_INCENSE/CONFITEOR_ON",
+      "name": "Paschal night Preface",
+      "pass": true
+    },
+    {
+      "scenario": "fr/MISSAL/MISSA_CANTATA_INCENSE/CONFITEOR_ON",
+      "name": "sequence lookup and bidirectional navigation",
+      "pass": true
+    },
+    {
+      "scenario": "fr/MISSAL/MISSA_CANTATA_INCENSE/CONFITEOR_ON",
+      "name": "no production or ordinary event-router activation",
+      "pass": true
+    },
+    {
+      "scenario": "fr/MISSAL/SOLEMN",
+      "name": "actual native source model count",
+      "pass": true
+    },
+    {
+      "scenario": "fr/MISSAL/SOLEMN",
+      "name": "no premature Mass composition",
+      "pass": true
+    },
+    {
+      "scenario": "fr/MISSAL/SOLEMN/CONFITEOR_OFF",
+      "name": "ordinary source rows exact parity, order and content",
+      "pass": true
+    },
+    {
+      "scenario": "fr/MISSAL/SOLEMN/CONFITEOR_OFF",
+      "name": "unique card IDs",
+      "pass": true
+    },
+    {
+      "scenario": "fr/MISSAL/SOLEMN/CONFITEOR_OFF",
+      "name": "native paragraph display contract",
+      "pass": true
+    },
+    {
+      "scenario": "fr/MISSAL/SOLEMN/CONFITEOR_OFF",
+      "name": "correct first card",
+      "pass": true
+    },
+    {
+      "scenario": "fr/MISSAL/SOLEMN/CONFITEOR_OFF",
+      "name": "no omitted whole sections",
+      "pass": true
+    },
+    {
+      "scenario": "fr/MISSAL/SOLEMN/CONFITEOR_OFF",
+      "name": "no suppressed proper/peace blocks",
+      "pass": true
+    },
+    {
+      "scenario": "fr/MISSAL/SOLEMN/CONFITEOR_OFF",
+      "name": "optional second Confiteor isolated",
+      "pass": true
+    },
+    {
+      "scenario": "fr/MISSAL/SOLEMN/CONFITEOR_OFF",
+      "name": "homily state-only card retained",
+      "pass": true
+    },
+    {
+      "scenario": "fr/MISSAL/SOLEMN/CONFITEOR_OFF",
+      "name": "six Proper slots each exactly once",
+      "pass": true
+    },
+    {
+      "scenario": "fr/MISSAL/SOLEMN/CONFITEOR_OFF",
+      "name": "one Gloria source cue",
+      "pass": true
+    },
+    {
+      "scenario": "fr/MISSAL/SOLEMN/CONFITEOR_OFF",
+      "name": "three independently focusable intonations",
+      "pass": true
+    },
+    {
+      "scenario": "fr/MISSAL/SOLEMN/CONFITEOR_OFF",
+      "name": "intonation roles and native bilingual cue display",
+      "pass": true
+    },
+    {
+      "scenario": "fr/MISSAL/SOLEMN/CONFITEOR_OFF",
+      "name": "pitch ascends",
+      "pass": true
+    },
+    {
+      "scenario": "fr/MISSAL/SOLEMN/CONFITEOR_OFF",
+      "name": "Epistle > three Alleluias > Psalm 117 > Tract > Gospel",
+      "pass": true
+    },
+    {
+      "scenario": "fr/MISSAL/SOLEMN/CONFITEOR_OFF",
+      "name": "Ablutions > Psalm 150 > Benedictus > Postcommunion",
+      "pass": true
+    },
+    {
+      "scenario": "fr/MISSAL/SOLEMN/CONFITEOR_OFF",
+      "name": "complete bilingual Lauds, not French explanatory placeholder",
+      "pass": true
+    },
+    {
+      "scenario": "fr/MISSAL/SOLEMN/CONFITEOR_OFF",
+      "name": "night Communicantes",
+      "pass": true
+    },
+    {
+      "scenario": "fr/MISSAL/SOLEMN/CONFITEOR_OFF",
+      "name": "proper Hanc igitur, separate conclusion",
+      "pass": true
+    },
+    {
+      "scenario": "fr/MISSAL/SOLEMN/CONFITEOR_OFF",
+      "name": "double Alleluia dismissal and response",
+      "pass": true
+    },
+    {
+      "scenario": "fr/MISSAL/SOLEMN/CONFITEOR_OFF",
+      "name": "final blessing retained, Last Gospel omitted",
+      "pass": true
+    },
+    {
+      "scenario": "fr/MISSAL/SOLEMN/CONFITEOR_OFF",
+      "name": "Paschal night Preface",
+      "pass": true
+    },
+    {
+      "scenario": "fr/MISSAL/SOLEMN/CONFITEOR_OFF",
+      "name": "sequence lookup and bidirectional navigation",
+      "pass": true
+    },
+    {
+      "scenario": "fr/MISSAL/SOLEMN/CONFITEOR_OFF",
+      "name": "no production or ordinary event-router activation",
+      "pass": true
+    },
+    {
+      "scenario": "fr/MISSAL/SOLEMN/CONFITEOR_ON",
+      "name": "ordinary source rows exact parity, order and content",
+      "pass": true
+    },
+    {
+      "scenario": "fr/MISSAL/SOLEMN/CONFITEOR_ON",
+      "name": "unique card IDs",
+      "pass": true
+    },
+    {
+      "scenario": "fr/MISSAL/SOLEMN/CONFITEOR_ON",
+      "name": "native paragraph display contract",
+      "pass": true
+    },
+    {
+      "scenario": "fr/MISSAL/SOLEMN/CONFITEOR_ON",
+      "name": "correct first card",
+      "pass": true
+    },
+    {
+      "scenario": "fr/MISSAL/SOLEMN/CONFITEOR_ON",
+      "name": "no omitted whole sections",
+      "pass": true
+    },
+    {
+      "scenario": "fr/MISSAL/SOLEMN/CONFITEOR_ON",
+      "name": "no suppressed proper/peace blocks",
+      "pass": true
+    },
+    {
+      "scenario": "fr/MISSAL/SOLEMN/CONFITEOR_ON",
+      "name": "optional second Confiteor isolated",
+      "pass": true
+    },
+    {
+      "scenario": "fr/MISSAL/SOLEMN/CONFITEOR_ON",
+      "name": "homily state-only card retained",
+      "pass": true
+    },
+    {
+      "scenario": "fr/MISSAL/SOLEMN/CONFITEOR_ON",
+      "name": "six Proper slots each exactly once",
+      "pass": true
+    },
+    {
+      "scenario": "fr/MISSAL/SOLEMN/CONFITEOR_ON",
+      "name": "one Gloria source cue",
+      "pass": true
+    },
+    {
+      "scenario": "fr/MISSAL/SOLEMN/CONFITEOR_ON",
+      "name": "three independently focusable intonations",
+      "pass": true
+    },
+    {
+      "scenario": "fr/MISSAL/SOLEMN/CONFITEOR_ON",
+      "name": "intonation roles and native bilingual cue display",
+      "pass": true
+    },
+    {
+      "scenario": "fr/MISSAL/SOLEMN/CONFITEOR_ON",
+      "name": "pitch ascends",
+      "pass": true
+    },
+    {
+      "scenario": "fr/MISSAL/SOLEMN/CONFITEOR_ON",
+      "name": "Epistle > three Alleluias > Psalm 117 > Tract > Gospel",
+      "pass": true
+    },
+    {
+      "scenario": "fr/MISSAL/SOLEMN/CONFITEOR_ON",
+      "name": "Ablutions > Psalm 150 > Benedictus > Postcommunion",
+      "pass": true
+    },
+    {
+      "scenario": "fr/MISSAL/SOLEMN/CONFITEOR_ON",
+      "name": "complete bilingual Lauds, not French explanatory placeholder",
+      "pass": true
+    },
+    {
+      "scenario": "fr/MISSAL/SOLEMN/CONFITEOR_ON",
+      "name": "night Communicantes",
+      "pass": true
+    },
+    {
+      "scenario": "fr/MISSAL/SOLEMN/CONFITEOR_ON",
+      "name": "proper Hanc igitur, separate conclusion",
+      "pass": true
+    },
+    {
+      "scenario": "fr/MISSAL/SOLEMN/CONFITEOR_ON",
+      "name": "double Alleluia dismissal and response",
+      "pass": true
+    },
+    {
+      "scenario": "fr/MISSAL/SOLEMN/CONFITEOR_ON",
+      "name": "final blessing retained, Last Gospel omitted",
+      "pass": true
+    },
+    {
+      "scenario": "fr/MISSAL/SOLEMN/CONFITEOR_ON",
+      "name": "Paschal night Preface",
+      "pass": true
+    },
+    {
+      "scenario": "fr/MISSAL/SOLEMN/CONFITEOR_ON",
+      "name": "sequence lookup and bidirectional navigation",
+      "pass": true
+    },
+    {
+      "scenario": "fr/MISSAL/SOLEMN/CONFITEOR_ON",
+      "name": "no production or ordinary event-router activation",
+      "pass": true
+    },
+    {
+      "scenario": "navigation/NONE/false",
+      "name": "native prelude runs into actual Kyrie exactly once",
+      "pass": true
+    },
+    {
+      "scenario": "navigation/NONE/false",
+      "name": "previous from Kyrie returns to second Litany",
+      "pass": true
+    },
+    {
+      "scenario": "navigation/NONE/false",
+      "name": "repeat handoff remains single Kyrie",
+      "pass": true
+    },
+    {
+      "scenario": "navigation/NONE/false",
+      "name": "following card Gloria",
+      "pass": true
+    },
+    {
+      "scenario": "navigation/IN_CHURCH/false",
+      "name": "native prelude runs into actual Kyrie exactly once",
+      "pass": true
+    },
+    {
+      "scenario": "navigation/IN_CHURCH/false",
+      "name": "previous from Kyrie returns to second Litany",
+      "pass": true
+    },
+    {
+      "scenario": "navigation/IN_CHURCH/false",
+      "name": "repeat handoff remains single Kyrie",
+      "pass": true
+    },
+    {
+      "scenario": "navigation/IN_CHURCH/false",
+      "name": "following card Gloria",
+      "pass": true
+    },
+    {
+      "scenario": "navigation/IN_CHURCH/true",
+      "name": "native prelude runs into actual Kyrie exactly once",
+      "pass": true
+    },
+    {
+      "scenario": "navigation/IN_CHURCH/true",
+      "name": "previous from Kyrie returns to second Litany",
+      "pass": true
+    },
+    {
+      "scenario": "navigation/IN_CHURCH/true",
+      "name": "repeat handoff remains single Kyrie",
+      "pass": true
+    },
+    {
+      "scenario": "navigation/IN_CHURCH/true",
+      "name": "following card Gloria",
+      "pass": true
+    },
+    {
+      "scenario": "navigation/SEPARATE_BAPTISTERY/false",
+      "name": "native prelude runs into actual Kyrie exactly once",
+      "pass": true
+    },
+    {
+      "scenario": "navigation/SEPARATE_BAPTISTERY/false",
+      "name": "previous from Kyrie returns to second Litany",
+      "pass": true
+    },
+    {
+      "scenario": "navigation/SEPARATE_BAPTISTERY/false",
+      "name": "repeat handoff remains single Kyrie",
+      "pass": true
+    },
+    {
+      "scenario": "navigation/SEPARATE_BAPTISTERY/false",
+      "name": "following card Gloria",
+      "pass": true
+    },
+    {
+      "scenario": "navigation/SEPARATE_BAPTISTERY/true",
+      "name": "native prelude runs into actual Kyrie exactly once",
+      "pass": true
+    },
+    {
+      "scenario": "navigation/SEPARATE_BAPTISTERY/true",
+      "name": "previous from Kyrie returns to second Litany",
+      "pass": true
+    },
+    {
+      "scenario": "navigation/SEPARATE_BAPTISTERY/true",
+      "name": "repeat handoff remains single Kyrie",
+      "pass": true
+    },
+    {
+      "scenario": "navigation/SEPARATE_BAPTISTERY/true",
+      "name": "following card Gloria",
+      "pass": true
+    },
+    {
+      "scenario": "invariants",
+      "name": "original ordinary corpora unchanged",
+      "pass": true
+    },
+    {
+      "scenario": "invariants",
+      "name": "raw resolver unchanged after all scenarios",
+      "pass": true
+    }
+  ],
+  "failures": [],
+  "scenarios": [
+    {
+      "language": "en",
+      "mode": "LIVE",
+      "form": "LOW",
+      "includeSecondConfiteor": false,
+      "sourceCards": 39,
+      "projectedCards": 56,
+      "canonicalParagraphs": 183,
+      "addedParagraphs": 9
+    },
+    {
+      "language": "en",
+      "mode": "LIVE",
+      "form": "LOW",
+      "includeSecondConfiteor": true,
+      "sourceCards": 39,
+      "projectedCards": 57,
+      "canonicalParagraphs": 190,
+      "addedParagraphs": 9
+    },
+    {
+      "language": "en",
+      "mode": "LIVE",
+      "form": "MISSA_CANTATA_INCENSE",
+      "includeSecondConfiteor": false,
+      "sourceCards": 39,
+      "projectedCards": 57,
+      "canonicalParagraphs": 188,
+      "addedParagraphs": 9
+    },
+    {
+      "language": "en",
+      "mode": "LIVE",
+      "form": "MISSA_CANTATA_INCENSE",
+      "includeSecondConfiteor": true,
+      "sourceCards": 39,
+      "projectedCards": 58,
+      "canonicalParagraphs": 195,
+      "addedParagraphs": 9
+    },
+    {
+      "language": "en",
+      "mode": "LIVE",
+      "form": "SOLEMN",
+      "includeSecondConfiteor": false,
+      "sourceCards": 39,
+      "projectedCards": 57,
+      "canonicalParagraphs": 188,
+      "addedParagraphs": 9
+    },
+    {
+      "language": "en",
+      "mode": "LIVE",
+      "form": "SOLEMN",
+      "includeSecondConfiteor": true,
+      "sourceCards": 39,
+      "projectedCards": 58,
+      "canonicalParagraphs": 195,
+      "addedParagraphs": 9
+    },
+    {
+      "language": "en",
+      "mode": "MISSAL",
+      "form": "LOW",
+      "includeSecondConfiteor": false,
+      "sourceCards": 30,
+      "projectedCards": 61,
+      "canonicalParagraphs": 183,
+      "addedParagraphs": 9
+    },
+    {
+      "language": "en",
+      "mode": "MISSAL",
+      "form": "LOW",
+      "includeSecondConfiteor": true,
+      "sourceCards": 30,
+      "projectedCards": 62,
+      "canonicalParagraphs": 190,
+      "addedParagraphs": 9
+    },
+    {
+      "language": "en",
+      "mode": "MISSAL",
+      "form": "MISSA_CANTATA_INCENSE",
+      "includeSecondConfiteor": false,
+      "sourceCards": 30,
+      "projectedCards": 62,
+      "canonicalParagraphs": 188,
+      "addedParagraphs": 9
+    },
+    {
+      "language": "en",
+      "mode": "MISSAL",
+      "form": "MISSA_CANTATA_INCENSE",
+      "includeSecondConfiteor": true,
+      "sourceCards": 30,
+      "projectedCards": 63,
+      "canonicalParagraphs": 195,
+      "addedParagraphs": 9
+    },
+    {
+      "language": "en",
+      "mode": "MISSAL",
+      "form": "SOLEMN",
+      "includeSecondConfiteor": false,
+      "sourceCards": 30,
+      "projectedCards": 62,
+      "canonicalParagraphs": 188,
+      "addedParagraphs": 9
+    },
+    {
+      "language": "en",
+      "mode": "MISSAL",
+      "form": "SOLEMN",
+      "includeSecondConfiteor": true,
+      "sourceCards": 30,
+      "projectedCards": 63,
+      "canonicalParagraphs": 195,
+      "addedParagraphs": 9
+    },
+    {
+      "language": "fr",
+      "mode": "LIVE",
+      "form": "LOW",
+      "includeSecondConfiteor": false,
+      "sourceCards": 39,
+      "projectedCards": 56,
+      "canonicalParagraphs": 183,
+      "addedParagraphs": 9
+    },
+    {
+      "language": "fr",
+      "mode": "LIVE",
+      "form": "LOW",
+      "includeSecondConfiteor": true,
+      "sourceCards": 39,
+      "projectedCards": 57,
+      "canonicalParagraphs": 190,
+      "addedParagraphs": 9
+    },
+    {
+      "language": "fr",
+      "mode": "LIVE",
+      "form": "MISSA_CANTATA_INCENSE",
+      "includeSecondConfiteor": false,
+      "sourceCards": 39,
+      "projectedCards": 57,
+      "canonicalParagraphs": 188,
+      "addedParagraphs": 9
+    },
+    {
+      "language": "fr",
+      "mode": "LIVE",
+      "form": "MISSA_CANTATA_INCENSE",
+      "includeSecondConfiteor": true,
+      "sourceCards": 39,
+      "projectedCards": 58,
+      "canonicalParagraphs": 195,
+      "addedParagraphs": 9
+    },
+    {
+      "language": "fr",
+      "mode": "LIVE",
+      "form": "SOLEMN",
+      "includeSecondConfiteor": false,
+      "sourceCards": 39,
+      "projectedCards": 57,
+      "canonicalParagraphs": 188,
+      "addedParagraphs": 9
+    },
+    {
+      "language": "fr",
+      "mode": "LIVE",
+      "form": "SOLEMN",
+      "includeSecondConfiteor": true,
+      "sourceCards": 39,
+      "projectedCards": 58,
+      "canonicalParagraphs": 195,
+      "addedParagraphs": 9
+    },
+    {
+      "language": "fr",
+      "mode": "MISSAL",
+      "form": "LOW",
+      "includeSecondConfiteor": false,
+      "sourceCards": 30,
+      "projectedCards": 61,
+      "canonicalParagraphs": 183,
+      "addedParagraphs": 9
+    },
+    {
+      "language": "fr",
+      "mode": "MISSAL",
+      "form": "LOW",
+      "includeSecondConfiteor": true,
+      "sourceCards": 30,
+      "projectedCards": 62,
+      "canonicalParagraphs": 190,
+      "addedParagraphs": 9
+    },
+    {
+      "language": "fr",
+      "mode": "MISSAL",
+      "form": "MISSA_CANTATA_INCENSE",
+      "includeSecondConfiteor": false,
+      "sourceCards": 30,
+      "projectedCards": 62,
+      "canonicalParagraphs": 188,
+      "addedParagraphs": 9
+    },
+    {
+      "language": "fr",
+      "mode": "MISSAL",
+      "form": "MISSA_CANTATA_INCENSE",
+      "includeSecondConfiteor": true,
+      "sourceCards": 30,
+      "projectedCards": 63,
+      "canonicalParagraphs": 195,
+      "addedParagraphs": 9
+    },
+    {
+      "language": "fr",
+      "mode": "MISSAL",
+      "form": "SOLEMN",
+      "includeSecondConfiteor": false,
+      "sourceCards": 30,
+      "projectedCards": 62,
+      "canonicalParagraphs": 188,
+      "addedParagraphs": 9
+    },
+    {
+      "language": "fr",
+      "mode": "MISSAL",
+      "form": "SOLEMN",
+      "includeSecondConfiteor": true,
+      "sourceCards": 30,
+      "projectedCards": 63,
+      "canonicalParagraphs": 195,
+      "addedParagraphs": 9
+    }
+  ],
+  "sourceRef": "14cd9d3ac11a6f27856f4740ae7c81e1b073bf1a",
+  "publishable": false,
+  "readerLaunchAllowed": false,
+  "execution": "Executed original JavaScript modules in isolated runtime with explicit import linkage; not browser or physical-device qualification.",
+  "qualificationFunction": "function qualify({a,model,curate,missal,ev,projection,load,batch,ledger,french,canon,ceremonial}){\n const payload=load(\"data/presentation/reader-easter-vigil.v1.json\"),core=load(\"data/mass/special-days-core.v1.1.json\"),raw=batch.raw.find(x=>x.date===\"2027-03-27\"),row=ledger.rows.find(x=>x.date===\"2027-03-27\");\n const rawBefore=JSON.stringify(raw),p=a.prepareVigilReview(raw,row,french,canon,ceremonial,batch,payload);\n const checks=[],scenarios=[],failures=[];let scenario=\"source\";\n const check=(name,value)=>{const pass=!!value;checks.push({scenario,name,pass});if(!pass)failures.push({scenario,name});};\n const eq=(x,y)=>JSON.stringify(x)===JSON.stringify(y);\n const rejects=(name,fn)=>{let rejected=false;try{fn()}catch{rejected=true}check(name,rejected)};\n check(\"six French source slots\",p.frenchSlotsRecovered.length===6);\n check(\"raw resolver unchanged\",rawBefore===JSON.stringify(raw));\n rejects(\"wrong date\",()=>a.prepareVigilReview({...raw,date:\"2027-03-28\"},row,french,canon,ceremonial,batch,payload));\n rejects(\"ordinary profile rejected\",()=>a.prepareVigilReview(raw,{...row,after:{...row.after,profile:\"ordinary_mass\"}},french,canon,ceremonial,batch,payload));\n rejects(\"missing French source slot\",()=>a.prepareVigilReview(raw,row,{...french,slots:french.slots.slice(1)},canon,ceremonial,batch,payload));\n check(\"source language ownership\",p.sourcePath===\"Tempora/Quad6-6r\"&&p.sourcePrincipalId===\"tempora:Quad6-6r:1:vw\");\n check(\"three absent Propers\",eq(p.notApplicableSlots,[\"INTROIT\",\"OFFERTORY\",\"COMMUNION\"]));\n check(\"threefold chant moved out of Epistle\",!p.proper.epistle.lat.includes(\"Allelúia\")&&!p.proper.epistle.en.includes(\"Alleluia!\")&&p.alleluia.lat.length===2);\n const data={sectionMap:load(\"data/presentation/reader-section-map.v0.13.1.json\"),lowCorpus:load(\"data/presentation/reader-text-low.v1.json\"),sungCorpus:load(\"data/presentation/reader-text-sung.v1.json\"),canonSourceMap:load(\"data/presentation/reader-canon-source-map.v1.json\"),frenchOrdinary:load(\"data/presentation/reader-french-ordinary.v1.json\")};\n const sourceBefore=JSON.stringify(data);\n const whole=new Set([\"AO.CARD.001\",\"AO.CARD.009\",\"AO.CARD.021\",\"AO.CARD.030\"]),omitted=new Set([\"AO.SM.B030\",\"AO.SM.B069\",\"AO.SM.B085\"]),optional=new Set([\"AO.SM.B077\",\"AO.SM.B078\",\"AO.SM.B079\"]);\n const sid=c=>c.sourceSectionId??c.sectionId;\n const texts=r=>[r.primary,r.secondary,r.alternate].filter(Boolean).join(\"\\n\");\n const create=(language,mode,form)=>model.createMassReaderModel({resolvedMass:{schema:\"ao-resolved-mass-v2\",date:\"2027-03-27\",form,presentationMode:mode,calendarCelebration:{id:\"holy-saturday\",type:\"CALENDAR\"},actualCelebration:{id:\"easter-vigil\",type:\"CALENDAR\"},explicitlySelectedCelebration:true,proper:{status:\"READY\",data:p.proper,sourcePath:p.sourcePath},overlays:[],precedingRites:[],followingActions:[],distinctRite:null},...data,properNotApplicableSlots:p.notApplicableSlots,vernacularLanguage:language,reviewOrdinaryVariants:p.variants});\n const build=(controller,base,language,mode,includeSecondConfiteor)=>a.composeVigilReview({controller,prepared:p,base,language,mode,curatedCuts:curate.curatedSourceCardCuts,granularMissal:missal.projectGranularMissalCards,projectText:projection.projectResolvedReaderText,includeSecondConfiteor});\n const makeController=(fontMode=\"IN_CHURCH\",baptismPresent=false)=>ev.createEasterVigilReaderController({graph:core.graphs.EV,payload,fontMode,baptismPresent});\n for(const language of [\"en\",\"fr\"])for(const mode of [\"LIVE\",\"MISSAL\"])for(const form of [\"LOW\",\"MISSA_CANTATA_INCENSE\",\"SOLEMN\"]){\n   scenario=[language,mode,form].join(\"/\");\n   let base;try{base=create(language,mode,form);}catch(e){check(\"actual original reader model: \"+e.message,false);continue}\n   check(\"actual native source model count\",base.totalCards===(mode===\"LIVE\"?39:30));\n   const noHandoff=makeController();rejects(\"no premature Mass composition\",()=>build(noHandoff,base,language,mode,false));\n   for(const include of [false,true]){\n    scenario=[language,mode,form,include?\"CONFITEOR_ON\":\"CONFITEOR_OFF\"].join(\"/\");\n    const controller=makeController();controller.goToRecord(\"EV-MASS-700\");\n    let final;try{final=build(controller,base,language,mode,include)}catch(e){check(\"composition: \"+e.message,false);continue}\n    const cards=final.cards,all=cards.flatMap(c=>c.paragraphs),native=cards.filter(c=>!c.sectionId.startsWith(\"EV.MASS.\")).flatMap(c=>c.paragraphs);\n    const ids=cards.map(c=>c.sectionId),blocks=cards.flatMap(c=>c.blocks??[]).map(b=>b.blockId);\n    const expected=base.cards.filter(c=>!whole.has(sid(c))).flatMap(c=>{if(!c.blocks?.length)return c.paragraphs;return c.blocks.filter(b=>!omitted.has(b.blockId)&&(include||!optional.has(b.blockId))).flatMap(b=>b.firstParagraphIndex==null?[]:c.paragraphs.slice(b.firstParagraphIndex,b.firstParagraphIndex+b.paragraphCount))});\n    check(\"ordinary source rows exact parity, order and content\",eq(native,expected));\n    check(\"unique card IDs\",new Set(ids).size===ids.length);\n    check(\"native paragraph display contract\",all.every(x=>typeof x.primary===\"string\"&&x.primary.trim()));\n    check(\"correct first card\",sid(cards[0])===\"AO.CARD.002\"&&cards[0].title===\"Kyrie\");\n    check(\"no omitted whole sections\",cards.every(c=>!whole.has(sid(c))));\n    check(\"no suppressed proper/peace blocks\",blocks.every(b=>!omitted.has(b)));\n    check(\"optional second Confiteor isolated\",blocks.some(b=>optional.has(b))===include);\n    check(\"homily state-only card retained\",cards.some(c=>sid(c)===\"AO.CARD.008\"&&c.optionalHomily&&c.stateOnly));\n    check(\"six Proper slots each exactly once\",[\"COLLECT_SET\",\"EPISTLE_OR_LESSON\",\"GRADUAL\",\"GOSPEL\",\"SECRET_SET\",\"POSTCOMMUNION_SET\"].every(slot=>all.filter(x=>x.id===slot+\".1\").length===1));\n    check(\"one Gloria source cue\",all.filter(x=>x.sourceCueIds?.includes(\"AO.SM.C0053\")).length===1);\n    const alleluia=cards.filter(c=>/^EV\\.MASS\\.ALLELUIA\\./.test(c.sectionId));\n    check(\"three independently focusable intonations\",alleluia.length===3&&alleluia.every(c=>c.paragraphs.length===2&&c.posture===\"STAND\"));\n    check(\"intonation roles and native bilingual cue display\",alleluia.every(c=>eq(c.paragraphs.map(r=>r.speakerRole),[\"PRIEST\",\"ALL\"])&&c.paragraphs.every(r=>r.primary&&r.secondary&&!r.replaceOnToggle)));\n    check(\"pitch ascends\",eq(alleluia.map(c=>c.pitchDirection),[\"INITIAL\",\"HIGHER\",\"HIGHER\"]));\n    const at=(x)=>ids.indexOf(x),sectionIndex=x=>cards.findIndex(c=>sid(c)===x);\n    check(\"Epistle > three Alleluias > Psalm 117 > Tract > Gospel\",sectionIndex(\"AO.CARD.005\")<at(\"EV.MASS.ALLELUIA.1\")&&at(\"EV.MASS.ALLELUIA.1\")+1===at(\"EV.MASS.ALLELUIA.2\")&&at(\"EV.MASS.ALLELUIA.2\")+1===at(\"EV.MASS.ALLELUIA.3\")&&at(\"EV.MASS.ALLELUIA.3\")+1===at(\"EV.MASS.PS117\")&&at(\"EV.MASS.PS117\")<sectionIndex(\"AO.CARD.006\")&&sectionIndex(\"AO.CARD.006\")<sectionIndex(\"AO.CARD.007\"));\n    const lastAblution=cards.findLastIndex(c=>sid(c)===\"AO.CARD.026\");\n    check(\"Ablutions > Psalm 150 > Benedictus > Postcommunion\",lastAblution+1===at(\"EV.MASS.LAUDS.PS150\")&&at(\"EV.MASS.LAUDS.PS150\")+1===at(\"EV.MASS.LAUDS.BENEDICTUS\")&&at(\"EV.MASS.LAUDS.BENEDICTUS\")+1===sectionIndex(\"AO.CARD.027\"));\n    const lauds=cards.filter(c=>c.sectionId.startsWith(\"EV.MASS.LAUDS.\"));\n    check(\"complete bilingual Lauds, not French explanatory placeholder\",lauds.length===2&&lauds.every(c=>c.paragraphs[0].primary.length>400&&c.paragraphs[0].alternate.length>400)&&/Benedíctus/.test(lauds[1].paragraphs[0].primary)&&(!language.startsWith(\"fr\")||/Béni soit/.test(lauds[1].paragraphs[0].alternate)));\n    const cue=id=>all.find(x=>x.sourceCueIds?.includes(\"AO.SM.\"+id));\n    check(\"night Communicantes\",/noctem sacratíssimam/.test(texts(cue(\"C0157\")))&&!/(?:rubrica 1960)/.test(texts(cue(\"C0157\"))));\n    check(\"proper Hanc igitur, separate conclusion\",/regeneráre dignátus es ex aqua/.test(texts(cue(\"C0161\")))&&all.filter(x=>x.sourceCueIds?.includes(\"AO.SM.C0162\")).length===1);\n    check(\"double Alleluia dismissal and response\",/allelúia, allelúia/.test(cue(\"C0259\").primary)&&/allelúia, allelúia/.test(cue(\"C0260\").primary));\n    check(\"final blessing retained, Last Gospel omitted\",blocks.includes(\"AO.SM.B092\")&&!blocks.includes(\"AO.SM.B095\"));\n    check(\"Paschal night Preface\",/hac potíssimum nocte/.test(texts(all.find(x=>x.id===\"PREFACE.1\")))&&!/hac potíssimum die/.test(texts(all.find(x=>x.id===\"PREFACE.1\"))));\n    check(\"sequence lookup and bidirectional navigation\",cards.every((c,i)=>c.sequence===i+1&&final.cardBySequence(i+1)===c&&final.previousCard(c.sectionId)===(cards[i-1]??null)&&final.nextCard(c.sectionId)===(cards[i+1]??null)));\n    check(\"no production or ordinary event-router activation\",final.reviewOnly&&!final.publishable&&!final.readerLaunchAllowed&&final.cardForEvent===undefined);\n    scenarios.push({language,mode,form,includeSecondConfiteor:include,sourceCards:base.totalCards,projectedCards:final.totalCards,canonicalParagraphs:native.length,addedParagraphs:all.length-native.length});\n   }\n }\n scenario=\"navigation\";\n const base=create(\"en\",\"LIVE\",\"SOLEMN\");\n for(const [fontMode,baptismPresent] of [[\"NONE\",false],[\"IN_CHURCH\",false],[\"IN_CHURCH\",true],[\"SEPARATE_BAPTISTERY\",false],[\"SEPARATE_BAPTISTERY\",true]]){\n  scenario=\"navigation/\"+fontMode+\"/\"+baptismPresent;\n  const controller=makeController(fontMode,baptismPresent),session=a.createVigilReviewSession({controller,buildMass:()=>build(controller,base,\"en\",\"LIVE\",false)});\n  const observed=[];let state=session.project();let remaining=100;\n  while(state.stage===\"VIGIL\"&&remaining--){observed.push(state.step.recordId);state=session.next()}\n  check(\"native prelude runs into actual Kyrie exactly once\",state.stage===\"MASS\"&&state.card.title===\"Kyrie\"&&!observed.includes(\"EV-MASS-700\")&&eq(observed,controller.built.steps.slice(0,-1).map(s=>s.recordId)));\n  check(\"previous from Kyrie returns to second Litany\",session.previous().step.recordId===\"EV-LIT2-600\");\n  check(\"repeat handoff remains single Kyrie\",session.next().card.title===\"Kyrie\");\n  check(\"following card Gloria\",session.next().card.sourceSectionId===\"AO.CARD.003\");\n }\n scenario=\"invariants\";check(\"original ordinary corpora unchanged\",sourceBefore===JSON.stringify(data));check(\"raw resolver unchanged after all scenarios\",rawBefore===JSON.stringify(raw));\n return {schema:\"AO_006M_VIGIL_COMPOSITION_QUALIFICATION_V1\",checks,failures,scenarios,sourceRef:\"14cd9d3ac11a6f27856f4740ae7c81e1b073bf1a\",publishable:false,readerLaunchAllowed:false};\n}",
+  "limitations": [
+    "No actual-form or rite permissibility approval.",
+    "French Canon common tail requires independent collation.",
+    "No ordinary canonical event-router or production renderer activation.",
+    "No Easter octave day Canon variant implementation."
+  ]
+}
