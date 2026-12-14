@@ -21,7 +21,17 @@ export function createPortuguesePreview(doc){
   function enabled(search){
     // Strictly one explicit review flag; conflicting or duplicate parameters fail closed.
     if(typeof search!=="string"||search.length>2048)return false;
-    const values=new URLSearchParams(search).getAll("ao-i18n-preview");
+    const values=[];
+    try {
+      for(const pair of search.replace(/^\?/,"").split("&")){
+        if(!pair)continue;
+        const i=pair.indexOf("=");
+        const decode=s=>decodeURIComponent(s.replace(/\+/g," "));
+        const key=decode(i<0?pair:pair.slice(0,i));
+        const value=decode(i<0?"":pair.slice(i+1));
+        if(key==="ao-i18n-preview")values.push(value);
+      }
+    } catch {return false;}
     return values.length===1&&values[0]==="pt";
   }
   function group(module,search){
