@@ -37,10 +37,9 @@
       "CANONICAL_ACTION_ONLY": 13,
       "PROPER_RUNTIME": 19,
       "GROUPED_BOUNDARY_REVIEW": 81,
-      "REUSED_FORMULA_REVIEW": 9,
+      "REUSED_FORMULA_REVIEW": 11,
       "FORM_VARIANT_REVIEW": 2,
       "DYNAMIC_GOSPEL_HEADING": 1,
-      "SECTION_LOOKUP_REQUIRED": 2,
       "TEXT_VARIANCE_REVIEW": 1,
       "INTERLEAVED_CANONICAL_ACTION": 7,
       "MACRO_DEPENDENCY": 6,
@@ -1004,10 +1003,17 @@
       "cueIds": [
         "AO.SM.C0085"
       ],
-      "source": null,
-      "status": "SECTION_LOOKUP_REQUIRED",
-      "note": "Gloria tibi",
-      "runtimeAllowed": false
+      "source": {
+        "key": "prayers",
+        "startLine": 126,
+        "endLine": 126
+      },
+      "status": "REUSED_FORMULA_REVIEW",
+      "note": "Exact Gloria tibi prayer section; canonical context determines response.",
+      "runtimeAllowed": false,
+      "rawWitnessLines": [
+        "R. Glória a Vós, Senhor."
+      ]
     },
     {
       "cueIds": [
@@ -2900,10 +2906,17 @@
       "cueIds": [
         "AO.SM.C0270"
       ],
-      "source": null,
-      "status": "SECTION_LOOKUP_REQUIRED",
-      "note": "Gloria tibi",
-      "runtimeAllowed": false
+      "source": {
+        "key": "prayers",
+        "startLine": 126,
+        "endLine": 126
+      },
+      "status": "REUSED_FORMULA_REVIEW",
+      "note": "Exact Gloria tibi prayer section; canonical context determines response.",
+      "runtimeAllowed": false,
+      "rawWitnessLines": [
+        "R. Glória a Vós, Senhor."
+      ]
     },
     {
       "cueIds": [
@@ -2973,11 +2986,11 @@
       ],
       "source": {
         "key": "prayers",
-        "startLine": 70,
-        "endLine": 70
+        "startLine": 123,
+        "endLine": 123
       },
       "status": "REUSED_FORMULA_REVIEW",
-      "note": null,
+      "note": "Exact Deo gratias prayer section; canonical context determines response.",
       "runtimeAllowed": false,
       "rawWitnessLines": [
         "R. Graças a Deus."
