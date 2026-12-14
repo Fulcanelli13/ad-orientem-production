@@ -1,0 +1,53 @@
+{
+  "sourceRepo": "Fulcanelli13/ad-orientem",
+  "sourceRef": "14cd9d3ac11a6f27856f4740ae7c81e1b073bf1a",
+  "sourcePath": "data/mass/mc-events-05.v1.json",
+  "blob": "e01acec9bd15946d6022df08124df1c04a29f2c6",
+  "event": {
+    "id": "MC-COM-185",
+    "order": 133,
+    "phase": "COMMUNION_RITE",
+    "title": "Warning bell before Communion of faithful",
+    "sourceMomentRefs": [
+      "E60"
+    ],
+    "actor": "SERVERS",
+    "contentRef": null,
+    "conditions": [
+      "FAITHFUL_COMMUNICANTS_PRESENT"
+    ],
+    "voice": {
+      "audibility": "SILENT_ACTION",
+      "speechAudibility": "NONE"
+    },
+    "forms": {
+      "LOW": "UNAVAILABLE_UNCERTIFIED",
+      "SOLEMN": "CERTIFIED"
+    },
+    "concurrency": {
+      "lane": "SERVERS",
+      "groupIds": [
+        "CG-COMMUNION-WARNING"
+      ],
+      "traversalOnlyOrder": true
+    },
+    "soundEvents": [
+      {
+        "type": "ALTAR_BELL",
+        "audible": true,
+        "legal_status": "PRESCRIBED_CONDITIONALLY_IF_FAITHFUL_COMMUNICATE",
+        "authority": "A",
+        "timing": "SHORTLY_BEFORE_FAITHFUL_COMMUNION",
+        "recommended_anchor": {
+          "value": "SHORTLY_AFTER_AGNUS_DEI",
+          "authority": "B",
+          "source": "O'Connell 1964 p.315"
+        }
+      }
+    ],
+    "evidenceTier": "A"
+  },
+  "reviewOnly": true,
+  "publishable": false,
+  "readerLaunchAllowed": false
+}
