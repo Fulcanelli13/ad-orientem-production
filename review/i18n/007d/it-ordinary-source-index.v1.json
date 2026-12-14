@@ -1,0 +1,2243 @@
+{
+  "schema": "AO_IT_ORDINARY_SOURCE_INDEX_V1",
+  "productionApproved": false,
+  "sourceRepository": "DivinumOfficium/divinum-officium",
+  "sourceDirectory": "web/www/missa",
+  "rightsStatus": "UNVERIFIED; metadata and line references only",
+  "files": [
+    {
+      "lang": "Italiano",
+      "name": "Ordo.txt",
+      "sha": "c5d030b063a8bdb7f83f997524f84883bb881240",
+      "characters": 37797,
+      "lineCount": 423,
+      "headings": [
+        {
+          "line": 3,
+          "heading": "# Incipit"
+        },
+        {
+          "line": 61,
+          "heading": "# Incensamento"
+        },
+        {
+          "line": 72,
+          "heading": "# Introito"
+        },
+        {
+          "line": 75,
+          "heading": "# Kyrie"
+        },
+        {
+          "line": 92,
+          "heading": "# Colletta"
+        },
+        {
+          "line": 98,
+          "heading": "# Epistola"
+        },
+        {
+          "line": 101,
+          "heading": "# Graduale"
+        },
+        {
+          "line": 105,
+          "heading": "# Vangelo"
+        },
+        {
+          "line": 121,
+          "heading": "# Vangelo"
+        },
+        {
+          "line": 132,
+          "heading": "# Vangelo"
+        },
+        {
+          "line": 141,
+          "heading": "# Credo&nbsp;"
+        },
+        {
+          "line": 148,
+          "heading": "# Offertorio"
+        },
+        {
+          "line": 173,
+          "heading": "# Incensamento"
+        },
+        {
+          "line": 205,
+          "heading": "# Prefatio"
+        },
+        {
+          "line": 218,
+          "heading": "# Canone"
+        },
+        {
+          "line": 280,
+          "heading": "# Comunione"
+        },
+        {
+          "line": 360,
+          "heading": "# Communio"
+        },
+        {
+          "line": 363,
+          "heading": "# Postcommunio"
+        },
+        {
+          "line": 369,
+          "heading": "# Conclusione"
+        },
+        {
+          "line": 400,
+          "heading": "# Preghiera di Leone XIII"
+        }
+      ],
+      "directives": [
+        {
+          "line": 1,
+          "directive": "&Vidiaquam"
+        },
+        {
+          "line": 73,
+          "directive": "&introitus"
+        },
+        {
+          "line": 94,
+          "directive": "&DominusVobiscum"
+        },
+        {
+          "line": 96,
+          "directive": "&collect"
+        },
+        {
+          "line": 99,
+          "directive": "&lectio"
+        },
+        {
+          "line": 102,
+          "directive": "&graduale"
+        },
+        {
+          "line": 117,
+          "directive": "&evangelium"
+        },
+        {
+          "line": 129,
+          "directive": "&evangelium"
+        },
+        {
+          "line": 139,
+          "directive": "&evangelium"
+        },
+        {
+          "line": 154,
+          "directive": "&offertorium"
+        },
+        {
+          "line": 189,
+          "directive": "&Gloria"
+        },
+        {
+          "line": 203,
+          "directive": "&secreta"
+        },
+        {
+          "line": 214,
+          "directive": "&prefatio"
+        },
+        {
+          "line": 224,
+          "directive": "&communicantes"
+        },
+        {
+          "line": 229,
+          "directive": "&hancigitur"
+        },
+        {
+          "line": 351,
+          "directive": "&Communio_Populi"
+        },
+        {
+          "line": 361,
+          "directive": "&communio"
+        },
+        {
+          "line": 367,
+          "directive": "&postcommunio"
+        },
+        {
+          "line": 376,
+          "directive": "&itemissaest"
+        },
+        {
+          "line": 396,
+          "directive": "&Ultimaev"
+        }
+      ]
+    },
+    {
+      "lang": "Italiano",
+      "name": "Prefationes.txt",
+      "sha": "4855ed142b7576a000d0df649db237435be176d9",
+      "characters": 19764,
+      "lineCount": 141,
+      "headings": [
+        {
+          "line": 1,
+          "heading": "[Adv_]"
+        },
+        {
+          "line": 5,
+          "heading": "[Nat]"
+        },
+        {
+          "line": 9,
+          "heading": "[Epi]"
+        },
+        {
+          "line": 13,
+          "heading": "[Quad]"
+        },
+        {
+          "line": 17,
+          "heading": "[Sacramento]"
+        },
+        {
+          "line": 22,
+          "heading": "[Quad5]"
+        },
+        {
+          "line": 26,
+          "heading": "[Pasch]"
+        },
+        {
+          "line": 36,
+          "heading": "[Asc]"
+        },
+        {
+          "line": 40,
+          "heading": "[Cord]"
+        },
+        {
+          "line": 44,
+          "heading": "[Regis]"
+        },
+        {
+          "line": 48,
+          "heading": "[Spiritu]"
+        },
+        {
+          "line": 52,
+          "heading": "[Trinitate]"
+        },
+        {
+          "line": 56,
+          "heading": "[Maria]"
+        },
+        {
+          "line": 60,
+          "heading": "[Joseph]"
+        },
+        {
+          "line": 64,
+          "heading": "[Apostolis]"
+        },
+        {
+          "line": 68,
+          "heading": "[Communis]"
+        },
+        {
+          "line": 72,
+          "heading": "[Defunctorum]"
+        },
+        {
+          "line": 76,
+          "heading": "[Sanctis]"
+        },
+        {
+          "line": 80,
+          "heading": "[Dedicatione]"
+        },
+        {
+          "line": 84,
+          "heading": "[Baptista]"
+        },
+        {
+          "line": 88,
+          "heading": "[Chrismatis]"
+        },
+        {
+          "line": 92,
+          "heading": "[C-common]"
+        },
+        {
+          "line": 95,
+          "heading": "[C-Nat]"
+        },
+        {
+          "line": 99,
+          "heading": "[C-Epi]"
+        },
+        {
+          "line": 103,
+          "heading": "[C-Pasc]"
+        },
+        {
+          "line": 107,
+          "heading": "[C-Asc]"
+        },
+        {
+          "line": 111,
+          "heading": "[C-Pent]"
+        },
+        {
+          "line": 115,
+          "heading": "[H-Pent]"
+        },
+        {
+          "line": 119,
+          "heading": "[C-common1962]"
+        },
+        {
+          "line": 122,
+          "heading": "[C-Nat1962]"
+        },
+        {
+          "line": 126,
+          "heading": "[C-Epi1962]"
+        },
+        {
+          "line": 130,
+          "heading": "[C-Pasc1962]"
+        },
+        {
+          "line": 134,
+          "heading": "[C-Asc1962]"
+        },
+        {
+          "line": 138,
+          "heading": "[C-Pent1962]"
+        }
+      ],
+      "directives": []
+    },
+    {
+      "lang": "Italiano",
+      "name": "Prayers.txt",
+      "sha": "b3cd94158c8e4953bc39cbeba8501363b011b6b9",
+      "characters": 11291,
+      "lineCount": 285,
+      "headings": [
+        {
+          "line": 1,
+          "heading": "[Pater noster]"
+        },
+        {
+          "line": 4,
+          "heading": "[Ave Maria]"
+        },
+        {
+          "line": 7,
+          "heading": "[Credo]"
+        },
+        {
+          "line": 10,
+          "heading": "[Gloria]"
+        },
+        {
+          "line": 14,
+          "heading": "[Gloria1]"
+        },
+        {
+          "line": 17,
+          "heading": "[Requiem]"
+        },
+        {
+          "line": 21,
+          "heading": "[Alleluia]"
+        },
+        {
+          "line": 25,
+          "heading": "[Dominus]"
+        },
+        {
+          "line": 32,
+          "heading": "[Flectamus]"
+        },
+        {
+          "line": 36,
+          "heading": "[Dominus vobiscum]"
+        },
+        {
+          "line": 40,
+          "heading": "[IteMissa]"
+        },
+        {
+          "line": 50,
+          "heading": "[Confiteor]"
+        },
+        {
+          "line": 53,
+          "heading": "[Misereatur]"
+        },
+        {
+          "line": 56,
+          "heading": "[Indulgentiam]"
+        },
+        {
+          "line": 59,
+          "heading": "[Domine labia]"
+        },
+        {
+          "line": 63,
+          "heading": "[Deus in adjutorium]"
+        },
+        {
+          "line": 67,
+          "heading": "[Tu autem]"
+        },
+        {
+          "line": 71,
+          "heading": "[Benedicamus Domino]"
+        },
+        {
+          "line": 75,
+          "heading": "[Benedicamus Domino1]"
+        },
+        {
+          "line": 79,
+          "heading": "[Deo gratias]"
+        },
+        {
+          "line": 82,
+          "heading": "[Gloria tibi]"
+        },
+        {
+          "line": 85,
+          "heading": "[Laus tibi]"
+        },
+        {
+          "line": 89,
+          "heading": "[Fidelium animae]"
+        },
+        {
+          "line": 93,
+          "heading": "[Per Dominum]"
+        },
+        {
+          "line": 97,
+          "heading": "[Per Dominum eiusdem]"
+        },
+        {
+          "line": 101,
+          "heading": "[Qui cum Patre]"
+        },
+        {
+          "line": 105,
+          "heading": "[Per eumdem]"
+        },
+        {
+          "line": 109,
+          "heading": "[Per eundem]"
+        },
+        {
+          "line": 113,
+          "heading": "[Qui vivis]"
+        },
+        {
+          "line": 117,
+          "heading": "[Qui tecum]"
+        },
+        {
+          "line": 121,
+          "heading": "[Qui tecum eiusdem]"
+        },
+        {
+          "line": 125,
+          "heading": "[Te Deum]"
+        },
+        {
+          "line": 166,
+          "heading": "[Ante]"
+        },
+        {
+          "line": 171,
+          "heading": "[Post]"
+        },
+        {
+          "line": 181,
+          "heading": "[Conclmart]"
+        },
+        {
+          "line": 185,
+          "heading": "[DefunctV]"
+        },
+        {
+          "line": 192,
+          "heading": "[DefunctM]"
+        },
+        {
+          "line": 195,
+          "heading": "[Oremus]"
+        },
+        {
+          "line": 198,
+          "heading": "[Papa]"
+        },
+        {
+          "line": 201,
+          "heading": "[Te decet]"
+        },
+        {
+          "line": 204,
+          "heading": "[MLitany]"
+        },
+        {
+          "line": 208,
+          "heading": "[Vidi aquam]"
+        },
+        {
+          "line": 209,
+          "heading": "#Vidi aquam"
+        },
+        {
+          "line": 225,
+          "heading": "[Asperges me]"
+        },
+        {
+          "line": 226,
+          "heading": "# Asperges me"
+        },
+        {
+          "line": 241,
+          "heading": "[Ultima Evangelium]"
+        },
+        {
+          "line": 247,
+          "heading": "[Incipit]"
+        },
+        {
+          "line": 250,
+          "heading": "[Introitus]"
+        },
+        {
+          "line": 253,
+          "heading": "[Incensatio]"
+        },
+        {
+          "line": 256,
+          "heading": "[Oratio]"
+        },
+        {
+          "line": 259,
+          "heading": "[Lectio]"
+        },
+        {
+          "line": 262,
+          "heading": "[Graduale]"
+        },
+        {
+          "line": 265,
+          "heading": "[Evangelium]"
+        },
+        {
+          "line": 268,
+          "heading": "[Credo]"
+        },
+        {
+          "line": 271,
+          "heading": "[Offertorium]"
+        },
+        {
+          "line": 274,
+          "heading": "[Prefatio]"
+        },
+        {
+          "line": 277,
+          "heading": "[Communio]"
+        },
+        {
+          "line": 280,
+          "heading": "[Postcommunio]"
+        },
+        {
+          "line": 283,
+          "heading": "[Commemoratio]"
+        }
+      ],
+      "directives": [
+        {
+          "line": 186,
+          "directive": "&Dominus_vobiscum"
+        },
+        {
+          "line": 187,
+          "directive": "&Benedicamus_Domino"
+        },
+        {
+          "line": 206,
+          "directive": "&pater_noster"
+        },
+        {
+          "line": 212,
+          "directive": "&Gloria"
+        },
+        {
+          "line": 229,
+          "directive": "&Gloria"
+        }
+      ]
+    },
+    {
+      "lang": "Latin",
+      "name": "Ordo.txt",
+      "sha": "0801c02351f1588ed90701c65007523ec7c01b3d",
+      "characters": 33927,
+      "lineCount": 416,
+      "headings": [
+        {
+          "line": 3,
+          "heading": "# Incipit"
+        },
+        {
+          "line": 61,
+          "heading": "# Incensatio"
+        },
+        {
+          "line": 71,
+          "heading": "# Introitus"
+        },
+        {
+          "line": 74,
+          "heading": "# Kyrie"
+        },
+        {
+          "line": 91,
+          "heading": "#Oratio"
+        },
+        {
+          "line": 97,
+          "heading": "# Lectio"
+        },
+        {
+          "line": 100,
+          "heading": "# Graduale"
+        },
+        {
+          "line": 104,
+          "heading": "# Evangelium"
+        },
+        {
+          "line": 119,
+          "heading": "# Evangelium"
+        },
+        {
+          "line": 130,
+          "heading": "# Evangelium"
+        },
+        {
+          "line": 139,
+          "heading": "# Credo"
+        },
+        {
+          "line": 144,
+          "heading": "# Offertorium"
+        },
+        {
+          "line": 169,
+          "heading": "# Incensatio"
+        },
+        {
+          "line": 201,
+          "heading": "# Præfatio"
+        },
+        {
+          "line": 214,
+          "heading": "# Canon"
+        },
+        {
+          "line": 274,
+          "heading": "# Preparatio Communionis"
+        },
+        {
+          "line": 352,
+          "heading": "# Communio"
+        },
+        {
+          "line": 355,
+          "heading": "# Postcommunio"
+        },
+        {
+          "line": 362,
+          "heading": "# Conclusio"
+        },
+        {
+          "line": 394,
+          "heading": "# Orationes Leonis XIII"
+        }
+      ],
+      "directives": [
+        {
+          "line": 1,
+          "directive": "&Vidiaquam"
+        },
+        {
+          "line": 72,
+          "directive": "&introitus"
+        },
+        {
+          "line": 93,
+          "directive": "&DominusVobiscum"
+        },
+        {
+          "line": 95,
+          "directive": "&collect"
+        },
+        {
+          "line": 98,
+          "directive": "&lectio"
+        },
+        {
+          "line": 101,
+          "directive": "&graduale"
+        },
+        {
+          "line": 115,
+          "directive": "&evangelium"
+        },
+        {
+          "line": 127,
+          "directive": "&evangelium"
+        },
+        {
+          "line": 137,
+          "directive": "&evangelium"
+        },
+        {
+          "line": 150,
+          "directive": "&offertorium"
+        },
+        {
+          "line": 185,
+          "directive": "&Gloria"
+        },
+        {
+          "line": 199,
+          "directive": "&secreta"
+        },
+        {
+          "line": 210,
+          "directive": "&prefatio"
+        },
+        {
+          "line": 221,
+          "directive": "&communicantes"
+        },
+        {
+          "line": 226,
+          "directive": "&hancigitur"
+        },
+        {
+          "line": 343,
+          "directive": "&Communio_Populi"
+        },
+        {
+          "line": 353,
+          "directive": "&communio"
+        },
+        {
+          "line": 360,
+          "directive": "&postcommunio"
+        },
+        {
+          "line": 369,
+          "directive": "&itemissaest"
+        },
+        {
+          "line": 390,
+          "directive": "&Ultimaev"
+        }
+      ]
+    },
+    {
+      "lang": "Latin",
+      "name": "Prefationes.txt",
+      "sha": "b619f21ffd647ad98069e8c33f92a96bb66bf297",
+      "characters": 17875,
+      "lineCount": 159,
+      "headings": [
+        {
+          "line": 1,
+          "heading": "[Adv_]"
+        },
+        {
+          "line": 5,
+          "heading": "[Adv]"
+        },
+        {
+          "line": 12,
+          "heading": "[Nat]"
+        },
+        {
+          "line": 16,
+          "heading": "[Epi]"
+        },
+        {
+          "line": 20,
+          "heading": "[Quad]"
+        },
+        {
+          "line": 24,
+          "heading": "[Sacramento]"
+        },
+        {
+          "line": 28,
+          "heading": "[Quad5]"
+        },
+        {
+          "line": 32,
+          "heading": "[Pasch]"
+        },
+        {
+          "line": 42,
+          "heading": "[Asc]"
+        },
+        {
+          "line": 46,
+          "heading": "[Cord]"
+        },
+        {
+          "line": 50,
+          "heading": "[Regis]"
+        },
+        {
+          "line": 54,
+          "heading": "[Spiritu]"
+        },
+        {
+          "line": 58,
+          "heading": "[Trinitate]"
+        },
+        {
+          "line": 62,
+          "heading": "[Maria]"
+        },
+        {
+          "line": 66,
+          "heading": "[Joseph]"
+        },
+        {
+          "line": 70,
+          "heading": "[Apostolis]"
+        },
+        {
+          "line": 74,
+          "heading": "[Communis]"
+        },
+        {
+          "line": 78,
+          "heading": "[Defunctorum]"
+        },
+        {
+          "line": 82,
+          "heading": "[Sanctis]"
+        },
+        {
+          "line": 86,
+          "heading": "[Dedicatio]"
+        },
+        {
+          "line": 102,
+          "heading": "[Baptista]"
+        },
+        {
+          "line": 106,
+          "heading": "[Chrismatis]"
+        },
+        {
+          "line": 110,
+          "heading": "[C-common]"
+        },
+        {
+          "line": 113,
+          "heading": "[C-Nat]"
+        },
+        {
+          "line": 117,
+          "heading": "[C-Epi]"
+        },
+        {
+          "line": 121,
+          "heading": "[C-Pasc]"
+        },
+        {
+          "line": 125,
+          "heading": "[C-Asc]"
+        },
+        {
+          "line": 129,
+          "heading": "[C-Pent]"
+        },
+        {
+          "line": 133,
+          "heading": "[H-Pent]"
+        },
+        {
+          "line": 137,
+          "heading": "[C-common1962]"
+        },
+        {
+          "line": 140,
+          "heading": "[C-Nat1962]"
+        },
+        {
+          "line": 144,
+          "heading": "[C-Epi1962]"
+        },
+        {
+          "line": 148,
+          "heading": "[C-Pasc1962]"
+        },
+        {
+          "line": 152,
+          "heading": "[C-Asc1962]"
+        },
+        {
+          "line": 156,
+          "heading": "[C-Pent1962]"
+        }
+      ],
+      "directives": []
+    },
+    {
+      "lang": "Latin",
+      "name": "Prayers.txt",
+      "sha": "ce8cd5b10867182271c0ba1b721c2383bed6728c",
+      "characters": 10341,
+      "lineCount": 253,
+      "headings": [
+        {
+          "line": 1,
+          "heading": "[Pater noster]"
+        },
+        {
+          "line": 4,
+          "heading": "[Ave Maria]"
+        },
+        {
+          "line": 7,
+          "heading": "[Credo]"
+        },
+        {
+          "line": 12,
+          "heading": "[Gloria]"
+        },
+        {
+          "line": 16,
+          "heading": "[Gloria1]"
+        },
+        {
+          "line": 19,
+          "heading": "[Requiem]"
+        },
+        {
+          "line": 23,
+          "heading": "[Alleluia]"
+        },
+        {
+          "line": 27,
+          "heading": "[Dominus]"
+        },
+        {
+          "line": 34,
+          "heading": "[Flectamus]"
+        },
+        {
+          "line": 38,
+          "heading": "[Dominus vobiscum]"
+        },
+        {
+          "line": 42,
+          "heading": "[IteMissa]"
+        },
+        {
+          "line": 52,
+          "heading": "[Confiteor]"
+        },
+        {
+          "line": 55,
+          "heading": "[Misereatur]"
+        },
+        {
+          "line": 58,
+          "heading": "[Indulgentiam]"
+        },
+        {
+          "line": 61,
+          "heading": "[Domine labia]"
+        },
+        {
+          "line": 65,
+          "heading": "[Deus in adjutorium]"
+        },
+        {
+          "line": 69,
+          "heading": "[Tu autem]"
+        },
+        {
+          "line": 73,
+          "heading": "[Benedicamus Domino]"
+        },
+        {
+          "line": 77,
+          "heading": "[Benedicamus Domino1]"
+        },
+        {
+          "line": 81,
+          "heading": "[Deo gratias]"
+        },
+        {
+          "line": 84,
+          "heading": "[Gloria tibi]"
+        },
+        {
+          "line": 87,
+          "heading": "[Laus tibi]"
+        },
+        {
+          "line": 91,
+          "heading": "[Fidelium animae]"
+        },
+        {
+          "line": 95,
+          "heading": "[Per Dominum]"
+        },
+        {
+          "line": 99,
+          "heading": "[Per Dominum eiusdem]"
+        },
+        {
+          "line": 103,
+          "heading": "[Qui cum Patre]"
+        },
+        {
+          "line": 107,
+          "heading": "[Per eumdem]"
+        },
+        {
+          "line": 111,
+          "heading": "[Per eundem]"
+        },
+        {
+          "line": 115,
+          "heading": "[Qui vivis]"
+        },
+        {
+          "line": 119,
+          "heading": "[Qui tecum]"
+        },
+        {
+          "line": 123,
+          "heading": "[Qui tecum eiusdem]"
+        },
+        {
+          "line": 127,
+          "heading": "[Te Deum]"
+        },
+        {
+          "line": 169,
+          "heading": "[Ante]"
+        },
+        {
+          "line": 175,
+          "heading": "[Post]"
+        },
+        {
+          "line": 185,
+          "heading": "[Conclmart]"
+        },
+        {
+          "line": 189,
+          "heading": "[DefunctV]"
+        },
+        {
+          "line": 196,
+          "heading": "[DefunctM]"
+        },
+        {
+          "line": 199,
+          "heading": "[Oremus]"
+        },
+        {
+          "line": 202,
+          "heading": "[Papa]"
+        },
+        {
+          "line": 205,
+          "heading": "[Te decet]"
+        },
+        {
+          "line": 208,
+          "heading": "[MLitany]"
+        },
+        {
+          "line": 212,
+          "heading": "[Vidi aquam]"
+        },
+        {
+          "line": 213,
+          "heading": "#Vidi aquam"
+        },
+        {
+          "line": 229,
+          "heading": "[Asperges me]"
+        },
+        {
+          "line": 230,
+          "heading": "# Asperges me"
+        },
+        {
+          "line": 246,
+          "heading": "[Ultima Evangelium]"
+        }
+      ],
+      "directives": [
+        {
+          "line": 190,
+          "directive": "&Dominus_vobiscum"
+        },
+        {
+          "line": 191,
+          "directive": "&Benedicamus_Domino"
+        },
+        {
+          "line": 210,
+          "directive": "&pater_noster"
+        },
+        {
+          "line": 216,
+          "directive": "&Gloria"
+        },
+        {
+          "line": 233,
+          "directive": "&Gloria"
+        }
+      ]
+    },
+    {
+      "lang": "English",
+      "name": "Ordo.txt",
+      "sha": "7c83130f90c672a0baa70a00d1cee191ea8cd77f",
+      "characters": 33811,
+      "lineCount": 402,
+      "headings": [
+        {
+          "line": 3,
+          "heading": "# Incipit"
+        },
+        {
+          "line": 61,
+          "heading": "#Incense"
+        },
+        {
+          "line": 67,
+          "heading": "#Introit"
+        },
+        {
+          "line": 70,
+          "heading": "# Kyrie"
+        },
+        {
+          "line": 86,
+          "heading": "# Collect"
+        },
+        {
+          "line": 92,
+          "heading": "# Lesson"
+        },
+        {
+          "line": 95,
+          "heading": "# Gradual"
+        },
+        {
+          "line": 99,
+          "heading": "# Evangelium"
+        },
+        {
+          "line": 113,
+          "heading": "# Evangelium"
+        },
+        {
+          "line": 122,
+          "heading": "# Evangelium"
+        },
+        {
+          "line": 130,
+          "heading": "# Creed"
+        },
+        {
+          "line": 137,
+          "heading": "# Offertory"
+        },
+        {
+          "line": 162,
+          "heading": "# Incense"
+        },
+        {
+          "line": 195,
+          "heading": "# Preface"
+        },
+        {
+          "line": 208,
+          "heading": "# Canon"
+        },
+        {
+          "line": 267,
+          "heading": "# Preparation for Communion"
+        },
+        {
+          "line": 344,
+          "heading": "# Communion"
+        },
+        {
+          "line": 347,
+          "heading": "# Post Communion"
+        },
+        {
+          "line": 353,
+          "heading": "# Conclusion"
+        },
+        {
+          "line": 379,
+          "heading": "# Leonine Prayers"
+        }
+      ],
+      "directives": [
+        {
+          "line": 1,
+          "directive": "&Vidiaquam"
+        },
+        {
+          "line": 68,
+          "directive": "&introitus"
+        },
+        {
+          "line": 88,
+          "directive": "&DominusVobiscum"
+        },
+        {
+          "line": 90,
+          "directive": "&collect"
+        },
+        {
+          "line": 93,
+          "directive": "&lectio"
+        },
+        {
+          "line": 96,
+          "directive": "&graduale"
+        },
+        {
+          "line": 110,
+          "directive": "&evangelium"
+        },
+        {
+          "line": 119,
+          "directive": "&evangelium"
+        },
+        {
+          "line": 128,
+          "directive": "&evangelium"
+        },
+        {
+          "line": 143,
+          "directive": "&offertorium"
+        },
+        {
+          "line": 179,
+          "directive": "&Gloria"
+        },
+        {
+          "line": 193,
+          "directive": "&secreta"
+        },
+        {
+          "line": 204,
+          "directive": "&prefatio"
+        },
+        {
+          "line": 214,
+          "directive": "&communicantes"
+        },
+        {
+          "line": 219,
+          "directive": "&hancigitur"
+        },
+        {
+          "line": 335,
+          "directive": "&Communio_Populi"
+        },
+        {
+          "line": 345,
+          "directive": "&communio"
+        },
+        {
+          "line": 351,
+          "directive": "&postcommunio"
+        },
+        {
+          "line": 358,
+          "directive": "&itemissaest"
+        },
+        {
+          "line": 376,
+          "directive": "&Ultimaev"
+        }
+      ]
+    },
+    {
+      "lang": "English",
+      "name": "Prefationes.txt",
+      "sha": "d2b90511665f3a03b17eee99f0b4a2d8fe55e7cc",
+      "characters": 18899,
+      "lineCount": 137,
+      "headings": [
+        {
+          "line": 1,
+          "heading": "[Adv_]"
+        },
+        {
+          "line": 5,
+          "heading": "[Nat]"
+        },
+        {
+          "line": 9,
+          "heading": "[Epi]"
+        },
+        {
+          "line": 13,
+          "heading": "[Quad]"
+        },
+        {
+          "line": 17,
+          "heading": "[Sacramento]"
+        },
+        {
+          "line": 21,
+          "heading": "[Quad5]"
+        },
+        {
+          "line": 25,
+          "heading": "[Pasch]"
+        },
+        {
+          "line": 40,
+          "heading": "[Asc]"
+        },
+        {
+          "line": 44,
+          "heading": "[Cord]"
+        },
+        {
+          "line": 48,
+          "heading": "[Regis]"
+        },
+        {
+          "line": 52,
+          "heading": "[Spiritu]"
+        },
+        {
+          "line": 56,
+          "heading": "[Trinitate]"
+        },
+        {
+          "line": 60,
+          "heading": "[Maria]"
+        },
+        {
+          "line": 64,
+          "heading": "[Joseph]"
+        },
+        {
+          "line": 68,
+          "heading": "[Apostolis]"
+        },
+        {
+          "line": 72,
+          "heading": "[Communis]"
+        },
+        {
+          "line": 76,
+          "heading": "[Defunctorum]"
+        },
+        {
+          "line": 80,
+          "heading": "[Sanctis]"
+        },
+        {
+          "line": 84,
+          "heading": "[Dedicatio]"
+        },
+        {
+          "line": 88,
+          "heading": "[Baptista]"
+        },
+        {
+          "line": 92,
+          "heading": "[C-common]"
+        },
+        {
+          "line": 95,
+          "heading": "[C-Nat]"
+        },
+        {
+          "line": 98,
+          "heading": "[C-Epi]"
+        },
+        {
+          "line": 102,
+          "heading": "[C-Pasc]"
+        },
+        {
+          "line": 106,
+          "heading": "[C-Asc]"
+        },
+        {
+          "line": 110,
+          "heading": "[C-Pent]"
+        },
+        {
+          "line": 113,
+          "heading": "[H-Pent]"
+        },
+        {
+          "line": 117,
+          "heading": "[C-common1962]"
+        },
+        {
+          "line": 120,
+          "heading": "[C-Nat1962]"
+        },
+        {
+          "line": 123,
+          "heading": "[C-Epi1962]"
+        },
+        {
+          "line": 127,
+          "heading": "[C-Pasc1962]"
+        },
+        {
+          "line": 131,
+          "heading": "[C-Asc1962]"
+        },
+        {
+          "line": 135,
+          "heading": "[C-Pent1962]"
+        }
+      ],
+      "directives": []
+    },
+    {
+      "lang": "English",
+      "name": "Prayers.txt",
+      "sha": "ad8361d07d0dd079f0a57c9f099e41d55fd7a1ae",
+      "characters": 10991,
+      "lineCount": 298,
+      "headings": [
+        {
+          "line": 1,
+          "heading": "[Pater noster]"
+        },
+        {
+          "line": 12,
+          "heading": "[Ave Maria]"
+        },
+        {
+          "line": 16,
+          "heading": "[Credo]"
+        },
+        {
+          "line": 19,
+          "heading": "[Gloria]"
+        },
+        {
+          "line": 23,
+          "heading": "[Gloria1]"
+        },
+        {
+          "line": 26,
+          "heading": "[Requiem]"
+        },
+        {
+          "line": 30,
+          "heading": "[Alleluia]"
+        },
+        {
+          "line": 34,
+          "heading": "[Dominus]"
+        },
+        {
+          "line": 41,
+          "heading": "[Flectamus]"
+        },
+        {
+          "line": 45,
+          "heading": "[Dominus vobiscum]"
+        },
+        {
+          "line": 49,
+          "heading": "[IteMissa]"
+        },
+        {
+          "line": 59,
+          "heading": "[Confiteor]"
+        },
+        {
+          "line": 69,
+          "heading": "[Misereatur]"
+        },
+        {
+          "line": 74,
+          "heading": "[Indulgentiam]"
+        },
+        {
+          "line": 79,
+          "heading": "[Domine labia]"
+        },
+        {
+          "line": 83,
+          "heading": "[Deus in adjutorium]"
+        },
+        {
+          "line": 87,
+          "heading": "[Tu autem]"
+        },
+        {
+          "line": 91,
+          "heading": "[Benedicamus Domino]"
+        },
+        {
+          "line": 95,
+          "heading": "[Benedicamus Domino1]"
+        },
+        {
+          "line": 99,
+          "heading": "[Deo gratias]"
+        },
+        {
+          "line": 102,
+          "heading": "[Gloria tibi]"
+        },
+        {
+          "line": 105,
+          "heading": "[Laus tibi]"
+        },
+        {
+          "line": 109,
+          "heading": "[Fidelium animae]"
+        },
+        {
+          "line": 113,
+          "heading": "[Per Dominum]"
+        },
+        {
+          "line": 117,
+          "heading": "[Per Dominum eiusdem]"
+        },
+        {
+          "line": 121,
+          "heading": "[Qui cum Patre]"
+        },
+        {
+          "line": 125,
+          "heading": "[Per eumdem]"
+        },
+        {
+          "line": 129,
+          "heading": "[Per eundem]"
+        },
+        {
+          "line": 133,
+          "heading": "[Qui vivis]"
+        },
+        {
+          "line": 137,
+          "heading": "[Qui tecum]"
+        },
+        {
+          "line": 141,
+          "heading": "[Qui tecum eiusdem]"
+        },
+        {
+          "line": 145,
+          "heading": "[Te Deum]"
+        },
+        {
+          "line": 186,
+          "heading": "[Ante]"
+        },
+        {
+          "line": 196,
+          "heading": "[Post]"
+        },
+        {
+          "line": 210,
+          "heading": "[Conclmart]"
+        },
+        {
+          "line": 214,
+          "heading": "[DefunctV]"
+        },
+        {
+          "line": 221,
+          "heading": "[DefunctM]"
+        },
+        {
+          "line": 224,
+          "heading": "[Oremus]"
+        },
+        {
+          "line": 227,
+          "heading": "[Papa]"
+        },
+        {
+          "line": 230,
+          "heading": "[Te decet]"
+        },
+        {
+          "line": 233,
+          "heading": "[MLitany]"
+        },
+        {
+          "line": 237,
+          "heading": "[Oratio]"
+        },
+        {
+          "line": 240,
+          "heading": "[Lectio]"
+        },
+        {
+          "line": 243,
+          "heading": "[Graduale]"
+        },
+        {
+          "line": 246,
+          "heading": "[Vidi aquam]"
+        },
+        {
+          "line": 247,
+          "heading": "#Vidi aquam"
+        },
+        {
+          "line": 263,
+          "heading": "[Asperges me]"
+        },
+        {
+          "line": 264,
+          "heading": "#Asperges me"
+        },
+        {
+          "line": 280,
+          "heading": "[Ultima Evangelium]"
+        },
+        {
+          "line": 285,
+          "heading": "[Incipit]"
+        },
+        {
+          "line": 288,
+          "heading": "[Evangelium]"
+        },
+        {
+          "line": 291,
+          "heading": "[ ]"
+        },
+        {
+          "line": 293,
+          "heading": "[Credo]"
+        },
+        {
+          "line": 296,
+          "heading": "[Commemoratio]"
+        }
+      ],
+      "directives": [
+        {
+          "line": 215,
+          "directive": "&Dominus_vobiscum"
+        },
+        {
+          "line": 216,
+          "directive": "&Benedicamus_Domino"
+        },
+        {
+          "line": 235,
+          "directive": "&pater_noster"
+        },
+        {
+          "line": 250,
+          "directive": "&Gloria"
+        },
+        {
+          "line": 267,
+          "directive": "&Gloria"
+        }
+      ]
+    },
+    {
+      "lang": "Francais",
+      "name": "Ordo.txt",
+      "sha": "44d183d2512855240f3b9f4b029512a90bcce030",
+      "characters": 43194,
+      "lineCount": 500,
+      "headings": [
+        {
+          "line": 3,
+          "heading": "# Incipit"
+        },
+        {
+          "line": 73,
+          "heading": "# Encensement"
+        },
+        {
+          "line": 85,
+          "heading": "# Introït"
+        },
+        {
+          "line": 88,
+          "heading": "# Kyrie"
+        },
+        {
+          "line": 110,
+          "heading": "# Collecte"
+        },
+        {
+          "line": 118,
+          "heading": "# Épître"
+        },
+        {
+          "line": 121,
+          "heading": "# Graduel"
+        },
+        {
+          "line": 125,
+          "heading": "# Évangile"
+        },
+        {
+          "line": 142,
+          "heading": "# Évangile"
+        },
+        {
+          "line": 153,
+          "heading": "# Évangile"
+        },
+        {
+          "line": 162,
+          "heading": "# Profession de Foi"
+        },
+        {
+          "line": 175,
+          "heading": "# Offertoire"
+        },
+        {
+          "line": 203,
+          "heading": "# Encensement"
+        },
+        {
+          "line": 236,
+          "heading": "# Préface"
+        },
+        {
+          "line": 261,
+          "heading": "# Canon"
+        },
+        {
+          "line": 330,
+          "heading": "# Préparation à la Communion"
+        },
+        {
+          "line": 413,
+          "heading": "# Communion"
+        },
+        {
+          "line": 416,
+          "heading": "# Postcommunion"
+        },
+        {
+          "line": 423,
+          "heading": "# Conclusion"
+        },
+        {
+          "line": 470,
+          "heading": "# Prières de Léon XIII"
+        }
+      ],
+      "directives": [
+        {
+          "line": 1,
+          "directive": "&Vidiaquam"
+        },
+        {
+          "line": 86,
+          "directive": "&introitus"
+        },
+        {
+          "line": 112,
+          "directive": "&DominusVobiscum"
+        },
+        {
+          "line": 116,
+          "directive": "&collect"
+        },
+        {
+          "line": 119,
+          "directive": "&lectio"
+        },
+        {
+          "line": 122,
+          "directive": "&graduale"
+        },
+        {
+          "line": 138,
+          "directive": "&evangelium"
+        },
+        {
+          "line": 150,
+          "directive": "&evangelium"
+        },
+        {
+          "line": 160,
+          "directive": "&evangelium"
+        },
+        {
+          "line": 183,
+          "directive": "&offertorium"
+        },
+        {
+          "line": 220,
+          "directive": "&Gloria"
+        },
+        {
+          "line": 234,
+          "directive": "&secreta"
+        },
+        {
+          "line": 255,
+          "directive": "&prefatio"
+        },
+        {
+          "line": 269,
+          "directive": "&communicantes"
+        },
+        {
+          "line": 275,
+          "directive": "&hancigitur"
+        },
+        {
+          "line": 404,
+          "directive": "&Communio_Populi"
+        },
+        {
+          "line": 414,
+          "directive": "&communio"
+        },
+        {
+          "line": 421,
+          "directive": "&postcommunio"
+        },
+        {
+          "line": 446,
+          "directive": "&itemissaest"
+        },
+        {
+          "line": 467,
+          "directive": "&Ultimaev"
+        }
+      ]
+    },
+    {
+      "lang": "Francais",
+      "name": "Prefationes.txt",
+      "sha": "c8da2db90bea79546dcbe98433f0ad015a0e4bed",
+      "characters": 19937,
+      "lineCount": 167,
+      "headings": [
+        {
+          "line": 1,
+          "heading": "[Adv_]"
+        },
+        {
+          "line": 7,
+          "heading": "[Nat]"
+        },
+        {
+          "line": 13,
+          "heading": "[Epi]"
+        },
+        {
+          "line": 19,
+          "heading": "[Quad]"
+        },
+        {
+          "line": 25,
+          "heading": "[Sacramento]"
+        },
+        {
+          "line": 31,
+          "heading": "[Quad5]"
+        },
+        {
+          "line": 37,
+          "heading": "[Pasch]"
+        },
+        {
+          "line": 42,
+          "heading": "[Asc]"
+        },
+        {
+          "line": 48,
+          "heading": "[Cord]"
+        },
+        {
+          "line": 54,
+          "heading": "[Regis]"
+        },
+        {
+          "line": 60,
+          "heading": "[Spiritu]"
+        },
+        {
+          "line": 66,
+          "heading": "[Trinitate]"
+        },
+        {
+          "line": 72,
+          "heading": "[Maria]"
+        },
+        {
+          "line": 78,
+          "heading": "[Joseph]"
+        },
+        {
+          "line": 84,
+          "heading": "[Apostolis]"
+        },
+        {
+          "line": 89,
+          "heading": "[Communis]"
+        },
+        {
+          "line": 94,
+          "heading": "[Defunctorum]"
+        },
+        {
+          "line": 100,
+          "heading": "[Sanctis]"
+        },
+        {
+          "line": 106,
+          "heading": "[Dedicatio]"
+        },
+        {
+          "line": 112,
+          "heading": "[Baptista]"
+        },
+        {
+          "line": 118,
+          "heading": "[C-common]"
+        },
+        {
+          "line": 121,
+          "heading": "[C-Nat]"
+        },
+        {
+          "line": 125,
+          "heading": "[C-Epi]"
+        },
+        {
+          "line": 129,
+          "heading": "[C-Pasc]"
+        },
+        {
+          "line": 133,
+          "heading": "[C-Asc]"
+        },
+        {
+          "line": 137,
+          "heading": "[C-Pent]"
+        },
+        {
+          "line": 141,
+          "heading": "[H-Pent]"
+        },
+        {
+          "line": 145,
+          "heading": "[C-common1962]"
+        },
+        {
+          "line": 148,
+          "heading": "[C-Nat1962]"
+        },
+        {
+          "line": 152,
+          "heading": "[C-Epi1962]"
+        },
+        {
+          "line": 156,
+          "heading": "[C-Pasc1962]"
+        },
+        {
+          "line": 160,
+          "heading": "[C-Asc1962]"
+        },
+        {
+          "line": 164,
+          "heading": "[C-Pent1962]"
+        }
+      ],
+      "directives": []
+    },
+    {
+      "lang": "Francais",
+      "name": "Prayers.txt",
+      "sha": "0a3292a1e81c82494cf5475fec82c09d90558e52",
+      "characters": 12115,
+      "lineCount": 294,
+      "headings": [
+        {
+          "line": 1,
+          "heading": "[Pater noster]"
+        },
+        {
+          "line": 4,
+          "heading": "[Ave Maria]"
+        },
+        {
+          "line": 7,
+          "heading": "[Credo]"
+        },
+        {
+          "line": 11,
+          "heading": "[Gloria]"
+        },
+        {
+          "line": 16,
+          "heading": "[Gloria1]"
+        },
+        {
+          "line": 19,
+          "heading": "[Requiem]"
+        },
+        {
+          "line": 23,
+          "heading": "[Alleluia]"
+        },
+        {
+          "line": 27,
+          "heading": "[Dominus]"
+        },
+        {
+          "line": 33,
+          "heading": "[Flectamus]"
+        },
+        {
+          "line": 37,
+          "heading": "[Dominus vobiscum]"
+        },
+        {
+          "line": 41,
+          "heading": "[IteMissa]"
+        },
+        {
+          "line": 51,
+          "heading": "[Confiteor]"
+        },
+        {
+          "line": 65,
+          "heading": "[Misereatur]"
+        },
+        {
+          "line": 69,
+          "heading": "[Indulgentiam]"
+        },
+        {
+          "line": 72,
+          "heading": "[Domine labia]"
+        },
+        {
+          "line": 76,
+          "heading": "[Deus in adjutorium]"
+        },
+        {
+          "line": 80,
+          "heading": "[Tu autem]"
+        },
+        {
+          "line": 84,
+          "heading": "[Benedicamus Domino]"
+        },
+        {
+          "line": 88,
+          "heading": "[Benedicamus Domino1]"
+        },
+        {
+          "line": 92,
+          "heading": "[Deo gratias]"
+        },
+        {
+          "line": 95,
+          "heading": "[Gloria tibi]"
+        },
+        {
+          "line": 98,
+          "heading": "[Laus tibi]"
+        },
+        {
+          "line": 102,
+          "heading": "[Fidelium animae]"
+        },
+        {
+          "line": 106,
+          "heading": "[Per Dominum]"
+        },
+        {
+          "line": 110,
+          "heading": "[Per Dominum eiusdem]"
+        },
+        {
+          "line": 114,
+          "heading": "[Qui cum Patre]"
+        },
+        {
+          "line": 118,
+          "heading": "[Per eundem]"
+        },
+        {
+          "line": 122,
+          "heading": "[Per eumdem]"
+        },
+        {
+          "line": 126,
+          "heading": "[Qui vivis]"
+        },
+        {
+          "line": 130,
+          "heading": "[Qui tecum]"
+        },
+        {
+          "line": 134,
+          "heading": "[Qui tecum eiusdem]"
+        },
+        {
+          "line": 138,
+          "heading": "[Te Deum]"
+        },
+        {
+          "line": 185,
+          "heading": "[Ante]"
+        },
+        {
+          "line": 197,
+          "heading": "[Post]"
+        },
+        {
+          "line": 213,
+          "heading": "[Conclmart]"
+        },
+        {
+          "line": 217,
+          "heading": "[DefunctV]"
+        },
+        {
+          "line": 224,
+          "heading": "[DefunctM]"
+        },
+        {
+          "line": 227,
+          "heading": "[Oremus]"
+        },
+        {
+          "line": 230,
+          "heading": "[Papa]"
+        },
+        {
+          "line": 233,
+          "heading": "[Te decet]"
+        },
+        {
+          "line": 236,
+          "heading": "[MLitany]"
+        },
+        {
+          "line": 240,
+          "heading": "[Vidi aquam]"
+        },
+        {
+          "line": 241,
+          "heading": "#Vidi aquam"
+        },
+        {
+          "line": 258,
+          "heading": "[Asperges me]"
+        },
+        {
+          "line": 259,
+          "heading": "# Asperges me"
+        },
+        {
+          "line": 276,
+          "heading": "[Ultima Evangelium]"
+        },
+        {
+          "line": 285,
+          "heading": "[Incipit]"
+        },
+        {
+          "line": 288,
+          "heading": "[Credo]"
+        },
+        {
+          "line": 291,
+          "heading": "[Commemoratio]"
+        }
+      ],
+      "directives": [
+        {
+          "line": 218,
+          "directive": "&Dominus_vobiscum"
+        },
+        {
+          "line": 219,
+          "directive": "&Benedicamus_Domino"
+        },
+        {
+          "line": 238,
+          "directive": "&pater_noster"
+        },
+        {
+          "line": 244,
+          "directive": "&Gloria"
+        },
+        {
+          "line": 262,
+          "directive": "&Gloria"
+        }
+      ]
+    }
+  ],
+  "ordinaryComparison": {
+    "directivesEqual": true,
+    "sourceItalian": "c5d030b063a8bdb7f83f997524f84883bb881240",
+    "sourceLatin": "0801c02351f1588ed90701c65007523ec7c01b3d"
+  },
+  "knownIssues": [
+    "Italian Ordo includes display/ceremonial commentary mixed with prayer text; do not import rubric decisions.",
+    "The Gospel heading and Communion of the faithful are delegated to dynamic directives.",
+    "Conflicting Requiem prose at Italian Ordo line 133: adjacent line 134 contains Munda cor meum; preserve existing canonical rite profile.",
+    "Communicantes and Hanc igitur are dynamic and seasonal; the fixed editorial Ordinary is not a seasonal variant corpus.",
+    "Prayers.txt has duplicate Credo heading; resolve occurrence explicitly before importing.",
+    "Leonine prayers are post-Mass, not part of Ordinary Mass cards."
+  ],
+  "next": "Inspect exact line spans and historic printed Italian witnesses; no imported translation approved."
+}
