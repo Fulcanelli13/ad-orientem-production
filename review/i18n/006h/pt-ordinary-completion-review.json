@@ -1,0 +1,1656 @@
+{
+  "schema": "AO_PT_ORDINARY_COMPLETION_REVIEW_V1",
+  "status": "REVIEW_ONLY",
+  "productionApproved": false,
+  "canonicalBlob": "29dd8a6da521cf1c16b2c3d13005bd1e3bb76f25",
+  "priorMapBlob": "0e1a97b0f4de2d329144606b852925e4ecc0baf0",
+  "priorIndividualBlob": "5b2bb5e2321836cca97eeadf9f715ee4d11453f9",
+  "upstream": {
+    "repo": "DivinumOfficium/divinum-officium",
+    "ref": "1766e470e44d124eca3079e84709862ee8dfc7e0",
+    "sources": {
+      "ordinary": {
+        "path": "web/www/missa/Portugues/Ordo/Ordo.txt",
+        "blob": "4c8d1fc3a12f6f97d71b58a7f90e863652890be1"
+      },
+      "communion": {
+        "path": "web/www/missa/Portugues/Ordo/Communio.txt",
+        "blob": "ac98e79be3f917221f6461f0ac3d4561d247cbd6"
+      },
+      "prayers": {
+        "path": "web/www/missa/Portugues/Ordo/Prayers.txt",
+        "blob": "a776bd4f401ef9173a46c99c7cd46b0cc1b45d99"
+      },
+      "prefaces": {
+        "path": "web/www/missa/Portugues/Ordo/Prefationes.txt",
+        "blob": "5d731dc866e407b7361dd8f109eb26bffce46932"
+      }
+    }
+  },
+  "summary": {
+    "previousIndividual": 178,
+    "additionalWitnessedCueIds": 62,
+    "groups": 54,
+    "allWitnessedCueIds": 240,
+    "remaining": 40,
+    "remainingByKind": {
+      "CANONICAL_ACTION_ONLY": 15,
+      "PROPER_RUNTIME": 19,
+      "NON_PRAYER_ENTRY": 5,
+      "DYNAMIC_HEADING": 1
+    },
+    "counts": {
+      "SINGLE_CUE_CANDIDATE": 17,
+      "EXISTING_COMPOSITE": 2,
+      "GROUP_REVIEW": 12,
+      "REUSED_FORMULA_CANDIDATE": 11,
+      "FORM_REVIEW": 2,
+      "TEXT_VARIANCE_REVIEW": 8,
+      "CONDITIONAL_TEXT_CANDIDATE": 4,
+      "OPTIONAL_CUSTOM_CANDIDATE": 6
+    }
+  },
+  "rows": [
+    {
+      "cueIds": [
+        "AO.SM.C0016"
+      ],
+      "kind": "SINGLE_CUE_CANDIDATE",
+      "fragments": [
+        {
+          "key": "ordinary",
+          "line": 32,
+          "startColumn": 4,
+          "endColumn": 78,
+          "text": "Eu me confesso a Deus, todo-poderoso, à bem-aventurada sempre Virgem Maria,"
+        },
+        {
+          "key": "ordinary",
+          "line": 33,
+          "startColumn": 1,
+          "endColumn": 72,
+          "text": "ao bem-aventurado S. Miguel Arcanjo, ao bem-aventurado S. João Baptista,"
+        },
+        {
+          "key": "ordinary",
+          "line": 34,
+          "startColumn": 1,
+          "endColumn": 77,
+          "text": "aos Santos Apóstolos S. Pedro e S. Paulo, a todos os santos, e a vós, irmãos:"
+        },
+        {
+          "key": "ordinary",
+          "line": 35,
+          "startColumn": 1,
+          "endColumn": 58,
+          "text": "que pequei muitas vezes por pensamentos, palavras e obras:"
+        }
+      ],
+      "text": "Eu me confesso a Deus, todo-poderoso, à bem-aventurada sempre Virgem Maria, ao bem-aventurado S. Miguel Arcanjo, ao bem-aventurado S. João Baptista, aos Santos Apóstolos S. Pedro e S. Paulo, a todos os santos, e a vós, irmãos: que pequei muitas vezes por pensamentos, palavras e obras:",
+      "note": "Exact inline breast-strike instruction excluded.",
+      "status": "PROVISIONAL",
+      "runtimeAllowed": false
+    },
+    {
+      "cueIds": [
+        "AO.SM.C0021"
+      ],
+      "kind": "SINGLE_CUE_CANDIDATE",
+      "fragments": [
+        {
+          "key": "ordinary",
+          "line": 44,
+          "startColumn": 4,
+          "endColumn": 78,
+          "text": "Eu me confesso a Deus, todo-poderoso, à bem-aventurada sempre Virgem Maria,"
+        },
+        {
+          "key": "ordinary",
+          "line": 45,
+          "startColumn": 1,
+          "endColumn": 72,
+          "text": "ao bem-aventurado S. Miguel Arcanjo, ao bem-aventurado S. João Baptista,"
+        },
+        {
+          "key": "ordinary",
+          "line": 46,
+          "startColumn": 1,
+          "endColumn": 76,
+          "text": "aos Santos Apóstolos S. Pedro e S. Paulo, a todos os santos, e a vós, Padre:"
+        },
+        {
+          "key": "ordinary",
+          "line": 47,
+          "startColumn": 1,
+          "endColumn": 58,
+          "text": "que pequei muitas vezes por pensamentos, palavras e obras:"
+        }
+      ],
+      "text": "Eu me confesso a Deus, todo-poderoso, à bem-aventurada sempre Virgem Maria, ao bem-aventurado S. Miguel Arcanjo, ao bem-aventurado S. João Baptista, aos Santos Apóstolos S. Pedro e S. Paulo, a todos os santos, e a vós, Padre: que pequei muitas vezes por pensamentos, palavras e obras:",
+      "note": "Exact inline breast-strike instruction excluded.",
+      "status": "PROVISIONAL",
+      "runtimeAllowed": false
+    },
+    {
+      "cueIds": [
+        "AO.SM.C0038"
+      ],
+      "kind": "SINGLE_CUE_CANDIDATE",
+      "fragments": [
+        {
+          "key": "ordinary",
+          "line": 74,
+          "startColumn": 4,
+          "endColumn": 56,
+          "text": "Vos pedimos, Senhor, pelos méritos dos vossos Santos,"
+        }
+      ],
+      "text": "Vos pedimos, Senhor, pelos méritos dos vossos Santos,",
+      "note": null,
+      "status": "PROVISIONAL",
+      "runtimeAllowed": false
+    },
+    {
+      "cueIds": [
+        "AO.SM.C0039"
+      ],
+      "kind": "SINGLE_CUE_CANDIDATE",
+      "fragments": [
+        {
+          "key": "ordinary",
+          "line": 74,
+          "startColumn": 58,
+          "endColumn": 83,
+          "text": "cujas relíquias estão aqui"
+        },
+        {
+          "key": "ordinary",
+          "line": 75,
+          "startColumn": 1,
+          "endColumn": 70,
+          "text": "e de todos os Santos, que Vos digneis perdoar os nossos pecados. Amém."
+        }
+      ],
+      "text": "cujas relíquias estão aqui e de todos os Santos, que Vos digneis perdoar os nossos pecados. Amém.",
+      "note": "Preserves plural source wording; Latin singular requires review.",
+      "status": "PROVISIONAL",
+      "runtimeAllowed": false
+    },
+    {
+      "cueIds": [
+        "AO.SM.C0053",
+        "AO.SM.C0054"
+      ],
+      "kind": "EXISTING_COMPOSITE",
+      "fragments": [
+        {
+          "key": "ordinary",
+          "line": 102,
+          "startColumn": 4,
+          "endColumn": 28,
+          "text": "Glória a Deus nas alturas"
+        }
+      ],
+      "text": "Glória a Deus nas alturas",
+      "note": "Original canonical B016 composes both cues; Portuguese word order must not be split.",
+      "status": "PROVISIONAL",
+      "runtimeAllowed": false
+    },
+    {
+      "cueIds": [
+        "AO.SM.C0060",
+        "AO.SM.C0061"
+      ],
+      "kind": "GROUP_REVIEW",
+      "fragments": [
+        {
+          "key": "ordinary",
+          "line": 106,
+          "startColumn": 1,
+          "endColumn": 37,
+          "text": "Senhor Jesus Cristo, Filho Unigénito,"
+        }
+      ],
+      "text": "Senhor Jesus Cristo, Filho Unigénito,",
+      "note": "Source order crosses these two cues; no automatic runtime merging.",
+      "status": "PROVISIONAL",
+      "runtimeAllowed": false
+    },
+    {
+      "cueIds": [
+        "AO.SM.C0070"
+      ],
+      "kind": "REUSED_FORMULA_CANDIDATE",
+      "fragments": [
+        {
+          "key": "ordinary",
+          "line": 269,
+          "startColumn": 4,
+          "endColumn": 28,
+          "text": "O Senhor esteja convosco."
+        }
+      ],
+      "text": "O Senhor esteja convosco.",
+      "note": "Same text formula; role and timing remain canonical.",
+      "status": "PROVISIONAL",
+      "runtimeAllowed": false
+    },
+    {
+      "cueIds": [
+        "AO.SM.C0071"
+      ],
+      "kind": "REUSED_FORMULA_CANDIDATE",
+      "fragments": [
+        {
+          "key": "ordinary",
+          "line": 270,
+          "startColumn": 4,
+          "endColumn": 24,
+          "text": "E com o teu espírito."
+        }
+      ],
+      "text": "E com o teu espírito.",
+      "note": "Same text formula; role and timing remain canonical.",
+      "status": "PROVISIONAL",
+      "runtimeAllowed": false
+    },
+    {
+      "cueIds": [
+        "AO.SM.C0072"
+      ],
+      "kind": "REUSED_FORMULA_CANDIDATE",
+      "fragments": [
+        {
+          "key": "prayers",
+          "line": 248,
+          "startColumn": 4,
+          "endColumn": 9,
+          "text": "Oremos"
+        }
+      ],
+      "text": "Oremos",
+      "note": "Same text formula; role and timing remain canonical.",
+      "status": "PROVISIONAL",
+      "runtimeAllowed": false
+    },
+    {
+      "cueIds": [
+        "AO.SM.C0082"
+      ],
+      "kind": "REUSED_FORMULA_CANDIDATE",
+      "fragments": [
+        {
+          "key": "ordinary",
+          "line": 152,
+          "startColumn": 4,
+          "endColumn": 28,
+          "text": "O Senhor esteja convosco."
+        }
+      ],
+      "text": "O Senhor esteja convosco.",
+      "note": "Same text formula; role and timing remain canonical.",
+      "status": "PROVISIONAL",
+      "runtimeAllowed": false
+    },
+    {
+      "cueIds": [
+        "AO.SM.C0083"
+      ],
+      "kind": "REUSED_FORMULA_CANDIDATE",
+      "fragments": [
+        {
+          "key": "ordinary",
+          "line": 153,
+          "startColumn": 4,
+          "endColumn": 23,
+          "text": "E com o teu espírito"
+        }
+      ],
+      "text": "E com o teu espírito",
+      "note": "Same text formula; role and timing remain canonical.",
+      "status": "PROVISIONAL",
+      "runtimeAllowed": false
+    },
+    {
+      "cueIds": [
+        "AO.SM.C0085"
+      ],
+      "kind": "REUSED_FORMULA_CANDIDATE",
+      "fragments": [
+        {
+          "key": "prayers",
+          "line": 126,
+          "startColumn": 4,
+          "endColumn": 24,
+          "text": "Glória a Vós, Senhor."
+        }
+      ],
+      "text": "Glória a Vós, Senhor.",
+      "note": "Same text formula; role and timing remain canonical.",
+      "status": "PROVISIONAL",
+      "runtimeAllowed": false
+    },
+    {
+      "cueIds": [
+        "AO.SM.C0135"
+      ],
+      "kind": "REUSED_FORMULA_CANDIDATE",
+      "fragments": [
+        {
+          "key": "ordinary",
+          "line": 373,
+          "startColumn": 4,
+          "endColumn": 36,
+          "text": "Por todos os séculos dos séculos."
+        }
+      ],
+      "text": "Por todos os séculos dos séculos.",
+      "note": "Same text formula; role and timing remain canonical.",
+      "status": "PROVISIONAL",
+      "runtimeAllowed": false
+    },
+    {
+      "cueIds": [
+        "AO.SM.C0136"
+      ],
+      "kind": "REUSED_FORMULA_CANDIDATE",
+      "fragments": [
+        {
+          "key": "ordinary",
+          "line": 374,
+          "startColumn": 4,
+          "endColumn": 8,
+          "text": "Amém."
+        }
+      ],
+      "text": "Amém.",
+      "note": "Same text formula; role and timing remain canonical.",
+      "status": "PROVISIONAL",
+      "runtimeAllowed": false
+    },
+    {
+      "cueIds": [
+        "AO.SM.C0253"
+      ],
+      "kind": "REUSED_FORMULA_CANDIDATE",
+      "fragments": [
+        {
+          "key": "prayers",
+          "line": 248,
+          "startColumn": 4,
+          "endColumn": 9,
+          "text": "Oremos"
+        }
+      ],
+      "text": "Oremos",
+      "note": "Same text formula; role and timing remain canonical.",
+      "status": "PROVISIONAL",
+      "runtimeAllowed": false
+    },
+    {
+      "cueIds": [
+        "AO.SM.C0270"
+      ],
+      "kind": "REUSED_FORMULA_CANDIDATE",
+      "fragments": [
+        {
+          "key": "prayers",
+          "line": 126,
+          "startColumn": 4,
+          "endColumn": 24,
+          "text": "Glória a Vós, Senhor."
+        }
+      ],
+      "text": "Glória a Vós, Senhor.",
+      "note": "Same text formula; role and timing remain canonical.",
+      "status": "PROVISIONAL",
+      "runtimeAllowed": false
+    },
+    {
+      "cueIds": [
+        "AO.SM.C0275"
+      ],
+      "kind": "REUSED_FORMULA_CANDIDATE",
+      "fragments": [
+        {
+          "key": "prayers",
+          "line": 123,
+          "startColumn": 4,
+          "endColumn": 17,
+          "text": "Graças a Deus."
+        }
+      ],
+      "text": "Graças a Deus.",
+      "note": "Same text formula; role and timing remain canonical.",
+      "status": "PROVISIONAL",
+      "runtimeAllowed": false
+    },
+    {
+      "cueIds": [
+        "AO.SM.C0079"
+      ],
+      "kind": "FORM_REVIEW",
+      "fragments": [
+        {
+          "key": "ordinary",
+          "line": 145,
+          "startColumn": 4,
+          "endColumn": 97,
+          "text": "Ó omnipotente Deus, assim como purificastes os lábios do Profeta Isaías com uma brasa de fogo,"
+        },
+        {
+          "key": "ordinary",
+          "line": 146,
+          "startColumn": 1,
+          "endColumn": 61,
+          "text": "assim também purificais agora o meu coração e os meus lábios."
+        },
+        {
+          "key": "ordinary",
+          "line": 147,
+          "startColumn": 1,
+          "endColumn": 71,
+          "text": "Dignai-Vos, pela vossa benigna misericórdia, purificar-me inteiramente,"
+        },
+        {
+          "key": "ordinary",
+          "line": 148,
+          "startColumn": 1,
+          "endColumn": 59,
+          "text": "para que possa anunciar dignamente o vosso Evangelho. Amém."
+        }
+      ],
+      "text": "Ó omnipotente Deus, assim como purificastes os lábios do Profeta Isaías com uma brasa de fogo, assim também purificais agora o meu coração e os meus lábios. Dignai-Vos, pela vossa benigna misericórdia, purificar-me inteiramente, para que possa anunciar dignamente o vosso Evangelho. Amém.",
+      "note": "Non-Requiem priest version omits explicit Per Christum in this witness; not equivalent yet.",
+      "status": "PROVISIONAL",
+      "runtimeAllowed": false
+    },
+    {
+      "cueIds": [
+        "AO.SM.C0080"
+      ],
+      "kind": "FORM_REVIEW",
+      "fragments": [
+        {
+          "key": "ordinary",
+          "line": 149,
+          "startColumn": 4,
+          "endColumn": 89,
+          "text": "Dignai-Vos, Senhor, abençoar-me. Que o Senhor esteja no meu coração e nos meus lábios,"
+        },
+        {
+          "key": "ordinary",
+          "line": 150,
+          "startColumn": 1,
+          "endColumn": 66,
+          "text": "para que possa anunciar digna e devidamente o seu Evangelho. Amém."
+        }
+      ],
+      "text": "Dignai-Vos, Senhor, abençoar-me. Que o Senhor esteja no meu coração e nos meus lábios, para que possa anunciar digna e devidamente o seu Evangelho. Amém.",
+      "note": "Celebrant's self-blessing; deacon and Requiem variants remain separate.",
+      "status": "PROVISIONAL",
+      "runtimeAllowed": false
+    },
+    {
+      "cueIds": [
+        "AO.SM.C0122"
+      ],
+      "kind": "TEXT_VARIANCE_REVIEW",
+      "fragments": [
+        {
+          "key": "ordinary",
+          "line": 228,
+          "startColumn": 4,
+          "endColumn": 115,
+          "text": "Suba como incenso até Vós, Senhor, a minha oração: a elevação das minhas mãos seja como o sacrifício vespertino."
+        },
+        {
+          "key": "ordinary",
+          "line": 229,
+          "startColumn": 1,
+          "endColumn": 79,
+          "text": "Colocai, Senhor, uma guarda na minha boca, e uma porta à volta dos meus lábios."
+        },
+        {
+          "key": "ordinary",
+          "line": 230,
+          "startColumn": 1,
+          "endColumn": 104,
+          "text": "Não deixes que o meu coração se deixe arrastar por palavras de maldade, procurando desculpas para pecar."
+        }
+      ],
+      "text": "Suba como incenso até Vós, Senhor, a minha oração: a elevação das minhas mãos seja como o sacrifício vespertino. Colocai, Senhor, uma guarda na minha boca, e uma porta à volta dos meus lábios. Não deixes que o meu coração se deixe arrastar por palavras de maldade, procurando desculpas para pecar.",
+      "note": "Psalm 140 last verse translation differs; preserve source, verify.",
+      "status": "PROVISIONAL",
+      "runtimeAllowed": false
+    },
+    {
+      "cueIds": [
+        "AO.SM.C0150"
+      ],
+      "kind": "SINGLE_CUE_CANDIDATE",
+      "fragments": [
+        {
+          "key": "ordinary",
+          "line": 282,
+          "startColumn": 4,
+          "endColumn": 101,
+          "text": "A Vós, pois, rogamos e pedimos, ó clementíssimo Pai, por Jesus Cristo, vosso Filho e Nosso Senhor,"
+        }
+      ],
+      "text": "A Vós, pois, rogamos e pedimos, ó clementíssimo Pai, por Jesus Cristo, vosso Filho e Nosso Senhor,",
+      "note": null,
+      "status": "PROVISIONAL",
+      "runtimeAllowed": false
+    },
+    {
+      "cueIds": [
+        "AO.SM.C0151",
+        "AO.SM.C0152"
+      ],
+      "kind": "GROUP_REVIEW",
+      "fragments": [
+        {
+          "key": "ordinary",
+          "line": 283,
+          "startColumn": 1,
+          "endColumn": 111,
+          "text": "que estes + dons, estas + ofertas, estes + sacrifícios santos e imaculados Vos sejam agradáveis e os abençoeis,"
+        }
+      ],
+      "text": "que estes + dons, estas + ofertas, estes + sacrifícios santos e imaculados Vos sejam agradáveis e os abençoeis,",
+      "note": "Text order crosses gesture cue boundary; retain canonical timing, no automatic runtime merge.",
+      "status": "PROVISIONAL",
+      "runtimeAllowed": false
+    },
+    {
+      "cueIds": [
+        "AO.SM.C0153"
+      ],
+      "kind": "TEXT_VARIANCE_REVIEW",
+      "fragments": [
+        {
+          "key": "ordinary",
+          "line": 284,
+          "startColumn": 1,
+          "endColumn": 115,
+          "text": "os quais, antes de tudo, Vos oferecemos pela nossa santa Igreja Católica: dignai-Vos conceder-lhe a paz, guardá-la,"
+        },
+        {
+          "key": "ordinary",
+          "line": 285,
+          "startColumn": 1,
+          "endColumn": 104,
+          "text": "uni-la e governá-la por toda a terra, em comunhão com vosso servo, o nosso Papa N., com o nosso Bispo N."
+        },
+        {
+          "key": "ordinary",
+          "line": 286,
+          "startColumn": 1,
+          "endColumn": 80,
+          "text": "e com todos os (bispos) ortodoxos e os que professam a fé católica e apostólica."
+        }
+      ],
+      "text": "os quais, antes de tudo, Vos oferecemos pela nossa santa Igreja Católica: dignai-Vos conceder-lhe a paz, guardá-la, uni-la e governá-la por toda a terra, em comunhão com vosso servo, o nosso Papa N., com o nosso Bispo N. e com todos os (bispos) ortodoxos e os que professam a fé católica e apostólica.",
+      "note": "Parenthetical explanatory noun '(bispos)' retained as source gloss; not display-ready.",
+      "status": "PROVISIONAL",
+      "runtimeAllowed": false
+    },
+    {
+      "cueIds": [
+        "AO.SM.C0154"
+      ],
+      "kind": "SINGLE_CUE_CANDIDATE",
+      "fragments": [
+        {
+          "key": "ordinary",
+          "line": 289,
+          "startColumn": 1,
+          "endColumn": 46,
+          "text": "Lembrai-Vos, Senhor, dos vossos servos N. e N."
+        }
+      ],
+      "text": "Lembrai-Vos, Senhor, dos vossos servos N. e N.",
+      "note": null,
+      "status": "PROVISIONAL",
+      "runtimeAllowed": false
+    },
+    {
+      "cueIds": [
+        "AO.SM.C0156"
+      ],
+      "kind": "SINGLE_CUE_CANDIDATE",
+      "fragments": [
+        {
+          "key": "ordinary",
+          "line": 289,
+          "startColumn": 48,
+          "endColumn": 110,
+          "text": "e de todos os que aqui estão presentes, cuja fé Vos é conhecida"
+        },
+        {
+          "key": "ordinary",
+          "line": 290,
+          "startColumn": 1,
+          "endColumn": 114,
+          "text": "e a piedade é notória: pelos quais Vos oferecemos, ou eles Vos oferecem, este sacrifício de louvor por si próprios"
+        },
+        {
+          "key": "ordinary",
+          "line": 291,
+          "startColumn": 1,
+          "endColumn": 118,
+          "text": "e por todos os seus, pela redenção das suas almas, pela esperança da sua salvação: é a Vós que oferecem as homenagens,"
+        },
+        {
+          "key": "ordinary",
+          "line": 292,
+          "startColumn": 1,
+          "endColumn": 46,
+          "text": "como Deus eterno, vivo e verdadeiro, que sois."
+        }
+      ],
+      "text": "e de todos os que aqui estão presentes, cuja fé Vos é conhecida e a piedade é notória: pelos quais Vos oferecemos, ou eles Vos oferecem, este sacrifício de louvor por si próprios e por todos os seus, pela redenção das suas almas, pela esperança da sua salvação: é a Vós que oferecem as homenagens, como Deus eterno, vivo e verdadeiro, que sois.",
+      "note": "Cue 155 remains silent action only.",
+      "status": "PROVISIONAL",
+      "runtimeAllowed": false
+    },
+    {
+      "cueIds": [
+        "AO.SM.C0157",
+        "AO.SM.C0158",
+        "AO.SM.C0159"
+      ],
+      "kind": "GROUP_REVIEW",
+      "fragments": [
+        {
+          "key": "prefaces",
+          "line": 108,
+          "startColumn": 4,
+          "endColumn": 188,
+          "text": "Unidos na mesma comunhão, honramos a memória, em primeiro lugar, da gloriosa sempre Virgem Maria, Mãe de Deus e Senhor nosso Jesus Cristo, e também de S. José, o Esposo da mesma Virgem,"
+        },
+        {
+          "key": "ordinary",
+          "line": 295,
+          "startColumn": 1,
+          "endColumn": 114,
+          "text": "e depois também a dos vossos bem-aventurados Apóstolos e Mártires: Pedro e Paulo, André, Tiago, João, Tomé, Tiago,"
+        },
+        {
+          "key": "ordinary",
+          "line": 296,
+          "startColumn": 1,
+          "endColumn": 113,
+          "text": "Filipe, Bartolomeu, Mateus, Simão e Tadeu: Lino, Cleto, Clemente, Xisto, Cornélio, Cipriano, Lourenço, Crisógono,"
+        },
+        {
+          "key": "ordinary",
+          "line": 297,
+          "startColumn": 1,
+          "endColumn": 55,
+          "text": "João e Paulo, Cosme e Damião: e de todos vossos Santos."
+        },
+        {
+          "key": "ordinary",
+          "line": 298,
+          "startColumn": 1,
+          "endColumn": 99,
+          "text": "Dignai-Vos permitir que pelos seus méritos e preces gozemos do poderoso auxílio da vossa protecção."
+        }
+      ],
+      "text": "Unidos na mesma comunhão, honramos a memória, em primeiro lugar, da gloriosa sempre Virgem Maria, Mãe de Deus e Senhor nosso Jesus Cristo, e também de S. José, o Esposo da mesma Virgem, e depois também a dos vossos bem-aventurados Apóstolos e Mártires: Pedro e Paulo, André, Tiago, João, Tomé, Tiago, Filipe, Bartolomeu, Mateus, Simão e Tadeu: Lino, Cleto, Clemente, Xisto, Cornélio, Cipriano, Lourenço, Crisógono, João e Paulo, Cosme e Damião: e de todos vossos Santos. Dignai-Vos permitir que pelos seus méritos e preces gozemos do poderoso auxílio da vossa protecção.",
+      "note": "Common 1962 Communicantes, includes St Joseph; seasonal variants separately; no resegmentation of gesture timing.",
+      "status": "PROVISIONAL",
+      "runtimeAllowed": false
+    },
+    {
+      "cueIds": [
+        "AO.SM.C0160"
+      ],
+      "kind": "TEXT_VARIANCE_REVIEW",
+      "fragments": [
+        {
+          "key": "ordinary",
+          "line": 299,
+          "startColumn": 1,
+          "endColumn": 32,
+          "text": "Pelo mesmo Cristo, Nosso Senhor."
+        }
+      ],
+      "text": "Pelo mesmo Cristo, Nosso Senhor.",
+      "note": "Terminal Amen not present in this witness; don't synthesize.",
+      "status": "PROVISIONAL",
+      "runtimeAllowed": false
+    },
+    {
+      "cueIds": [
+        "AO.SM.C0161"
+      ],
+      "kind": "CONDITIONAL_TEXT_CANDIDATE",
+      "fragments": [
+        {
+          "key": "ordinary",
+          "line": 302,
+          "startColumn": 4,
+          "endColumn": 98,
+          "text": "Por este motivo, Senhor, Vos rogamos que Vos digneis receber favoravelmente esta oferta que eu,"
+        },
+        {
+          "key": "ordinary",
+          "line": 303,
+          "startColumn": 1,
+          "endColumn": 56,
+          "text": "vosso indigno servo, e toda a vossa família Vos fazemos;"
+        },
+        {
+          "key": "ordinary",
+          "line": 305,
+          "startColumn": 1,
+          "endColumn": 81,
+          "text": "concedei-nos o gozo da vossa paz nos nossos dias, livrai-nos da condenação eterna"
+        },
+        {
+          "key": "ordinary",
+          "line": 306,
+          "startColumn": 1,
+          "endColumn": 45,
+          "text": "e admiti-nos ao número dos vossos escolhidos."
+        }
+      ],
+      "text": "Por este motivo, Senhor, Vos rogamos que Vos digneis receber favoravelmente esta oferta que eu, vosso indigno servo, e toda a vossa família Vos fazemos; concedei-nos o gozo da vossa paz nos nossos dias, livrai-nos da condenação eterna e admiti-nos ao número dos vossos escolhidos.",
+      "note": "Ordinary form excludes seasonal insertion; canonical selection required.",
+      "status": "PROVISIONAL",
+      "runtimeAllowed": false
+    },
+    {
+      "cueIds": [
+        "AO.SM.C0162"
+      ],
+      "kind": "SINGLE_CUE_CANDIDATE",
+      "fragments": [
+        {
+          "key": "ordinary",
+          "line": 306,
+          "startColumn": 47,
+          "endColumn": 77,
+          "text": "Por Cristo, Nosso Senhor. Amém."
+        }
+      ],
+      "text": "Por Cristo, Nosso Senhor. Amém.",
+      "note": null,
+      "status": "PROVISIONAL",
+      "runtimeAllowed": false
+    },
+    {
+      "cueIds": [
+        "AO.SM.C0163"
+      ],
+      "kind": "SINGLE_CUE_CANDIDATE",
+      "fragments": [
+        {
+          "key": "ordinary",
+          "line": 308,
+          "startColumn": 4,
+          "endColumn": 44,
+          "text": "Que esta oblação, ó Deus, Vos imploramos,"
+        }
+      ],
+      "text": "Que esta oblação, ó Deus, Vos imploramos,",
+      "note": null,
+      "status": "PROVISIONAL",
+      "runtimeAllowed": false
+    },
+    {
+      "cueIds": [
+        "AO.SM.C0164"
+      ],
+      "kind": "TEXT_VARIANCE_REVIEW",
+      "fragments": [
+        {
+          "key": "ordinary",
+          "line": 308,
+          "startColumn": 46,
+          "endColumn": 107,
+          "text": "seja abençoada, + aprovada, + confirmada, + digna e aceitável,"
+        }
+      ],
+      "text": "seja abençoada, + aprovada, + confirmada, + digna e aceitável,",
+      "note": "Cross placement differs from Latin source.",
+      "status": "PROVISIONAL",
+      "runtimeAllowed": false
+    },
+    {
+      "cueIds": [
+        "AO.SM.C0165",
+        "AO.SM.C0166",
+        "AO.SM.C0167"
+      ],
+      "kind": "GROUP_REVIEW",
+      "fragments": [
+        {
+          "key": "ordinary",
+          "line": 309,
+          "startColumn": 1,
+          "endColumn": 103,
+          "text": "a fim de que se converta para nós no Corpo e no Sangue do vosso amado Filho, Nosso Senhor Jesus Cristo."
+        }
+      ],
+      "text": "a fim de que se converta para nós no Corpo e no Sangue do vosso amado Filho, Nosso Senhor Jesus Cristo.",
+      "note": "No source cross marks at Body and Blood; no gesture import.",
+      "status": "PROVISIONAL",
+      "runtimeAllowed": false
+    },
+    {
+      "cueIds": [
+        "AO.SM.C0188",
+        "AO.SM.C0189"
+      ],
+      "kind": "GROUP_REVIEW",
+      "fragments": [
+        {
+          "key": "ordinary",
+          "line": 350,
+          "startColumn": 1,
+          "endColumn": 115,
+          "text": "a fim de que todos aqueles que participam deste Altar pela recepção do Santíssimo Corpo + e Sangue + do vosso Filho"
+        }
+      ],
+      "text": "a fim de que todos aqueles que participam deste Altar pela recepção do Santíssimo Corpo + e Sangue + do vosso Filho",
+      "note": "Different word order; no invented cue cuts.",
+      "status": "PROVISIONAL",
+      "runtimeAllowed": false
+    },
+    {
+      "cueIds": [
+        "AO.SM.C0192"
+      ],
+      "kind": "SINGLE_CUE_CANDIDATE",
+      "fragments": [
+        {
+          "key": "ordinary",
+          "line": 354,
+          "startColumn": 4,
+          "endColumn": 92,
+          "text": "Lembrai-Vos também Senhor, dos vossos servos e servas N. e N., que partiram antes de nós,"
+        },
+        {
+          "key": "ordinary",
+          "line": 355,
+          "startColumn": 1,
+          "endColumn": 57,
+          "text": "marcados com o sinal da fé, e agora dormem o sono da paz."
+        }
+      ],
+      "text": "Lembrai-Vos também Senhor, dos vossos servos e servas N. e N., que partiram antes de nós, marcados com o sinal da fé, e agora dormem o sono da paz.",
+      "note": "Exact timing marker excluded; 193 remains silent commemoration.",
+      "status": "PROVISIONAL",
+      "runtimeAllowed": false
+    },
+    {
+      "cueIds": [
+        "AO.SM.C0194"
+      ],
+      "kind": "SINGLE_CUE_CANDIDATE",
+      "fragments": [
+        {
+          "key": "ordinary",
+          "line": 357,
+          "startColumn": 1,
+          "endColumn": 103,
+          "text": "Nós Vos suplicamos, Senhor, dignai-Vos conceder a estes, assim como a todos os que descansam em Cristo,"
+        },
+        {
+          "key": "ordinary",
+          "line": 358,
+          "startColumn": 1,
+          "endColumn": 40,
+          "text": "um lugar de consolação, de luz e de paz."
+        }
+      ],
+      "text": "Nós Vos suplicamos, Senhor, dignai-Vos conceder a estes, assim como a todos os que descansam em Cristo, um lugar de consolação, de luz e de paz.",
+      "note": null,
+      "status": "PROVISIONAL",
+      "runtimeAllowed": false
+    },
+    {
+      "cueIds": [
+        "AO.SM.C0195"
+      ],
+      "kind": "SINGLE_CUE_CANDIDATE",
+      "fragments": [
+        {
+          "key": "ordinary",
+          "line": 358,
+          "startColumn": 42,
+          "endColumn": 79,
+          "text": "Pelo mesmo Cristo, Nosso Senhor. Amém."
+        }
+      ],
+      "text": "Pelo mesmo Cristo, Nosso Senhor. Amém.",
+      "note": null,
+      "status": "PROVISIONAL",
+      "runtimeAllowed": false
+    },
+    {
+      "cueIds": [
+        "AO.SM.C0212"
+      ],
+      "kind": "SINGLE_CUE_CANDIDATE",
+      "fragments": [
+        {
+          "key": "ordinary",
+          "line": 391,
+          "startColumn": 4,
+          "endColumn": 87,
+          "text": "Livrai-nos, Senhor, Vos suplicamos, de todos os males passados, presentes e futuros;"
+        },
+        {
+          "key": "ordinary",
+          "line": 392,
+          "startColumn": 1,
+          "endColumn": 82,
+          "text": "e, pela intercessão da bem-aventurada e gloriosa sempre Virgem Maria, Mãe de Deus,"
+        },
+        {
+          "key": "ordinary",
+          "line": 393,
+          "startColumn": 1,
+          "endColumn": 76,
+          "text": "e dos bem-aventurados Apóstolos Pedro e Paulo e André, e de todos os Santos,"
+        }
+      ],
+      "text": "Livrai-nos, Senhor, Vos suplicamos, de todos os males passados, presentes e futuros; e, pela intercessão da bem-aventurada e gloriosa sempre Virgem Maria, Mãe de Deus, e dos bem-aventurados Apóstolos Pedro e Paulo e André, e de todos os Santos,",
+      "note": null,
+      "status": "PROVISIONAL",
+      "runtimeAllowed": false
+    },
+    {
+      "cueIds": [
+        "AO.SM.C0213"
+      ],
+      "kind": "SINGLE_CUE_CANDIDATE",
+      "fragments": [
+        {
+          "key": "ordinary",
+          "line": 394,
+          "startColumn": 1,
+          "endColumn": 45,
+          "text": "dai-nos, benignamente, a paz nos nossos dias,"
+        }
+      ],
+      "text": "dai-nos, benignamente, a paz nos nossos dias,",
+      "note": null,
+      "status": "PROVISIONAL",
+      "runtimeAllowed": false
+    },
+    {
+      "cueIds": [
+        "AO.SM.C0214"
+      ],
+      "kind": "SINGLE_CUE_CANDIDATE",
+      "fragments": [
+        {
+          "key": "ordinary",
+          "line": 394,
+          "startColumn": 47,
+          "endColumn": 94,
+          "text": "a fim de que auxiliados pela vossa misericórdia,"
+        },
+        {
+          "key": "ordinary",
+          "line": 395,
+          "startColumn": 1,
+          "endColumn": 64,
+          "text": "sejamos sempre livres do pecado e seguros de toda a perturbação."
+        }
+      ],
+      "text": "a fim de que auxiliados pela vossa misericórdia, sejamos sempre livres do pecado e seguros de toda a perturbação.",
+      "note": null,
+      "status": "PROVISIONAL",
+      "runtimeAllowed": false
+    },
+    {
+      "cueIds": [
+        "AO.SM.C0215"
+      ],
+      "kind": "TEXT_VARIANCE_REVIEW",
+      "fragments": [
+        {
+          "key": "ordinary",
+          "line": 397,
+          "startColumn": 4,
+          "endColumn": 65,
+          "text": "Pelo mesmo Nosso Senhor Jesus Cristo, vosso Filho, que é Deus."
+        }
+      ],
+      "text": "Pelo mesmo Nosso Senhor Jesus Cristo, vosso Filho, que é Deus.",
+      "note": "Divinity phrase differs from canonical cue division.",
+      "status": "PROVISIONAL",
+      "runtimeAllowed": false
+    },
+    {
+      "cueIds": [
+        "AO.SM.C0216"
+      ],
+      "kind": "TEXT_VARIANCE_REVIEW",
+      "fragments": [
+        {
+          "key": "ordinary",
+          "line": 400,
+          "startColumn": 1,
+          "endColumn": 55,
+          "text": "Que convosco vive e reina na unidade do Espírito Santo."
+        }
+      ],
+      "text": "Que convosco vive e reina na unidade do Espírito Santo.",
+      "note": "Doxology division differs; explicit 'Deus' occurs in previous line.",
+      "status": "PROVISIONAL",
+      "runtimeAllowed": false
+    },
+    {
+      "cueIds": [
+        "AO.SM.C0225"
+      ],
+      "kind": "CONDITIONAL_TEXT_CANDIDATE",
+      "fragments": [
+        {
+          "key": "ordinary",
+          "line": 428,
+          "startColumn": 4,
+          "endColumn": 102,
+          "text": "Senhor Jesus Cristo, que dissestes aos vossos Apóstolos: «Eu vos deixo a paz, dou-vos a minha paz»,"
+        },
+        {
+          "key": "ordinary",
+          "line": 429,
+          "startColumn": 1,
+          "endColumn": 114,
+          "text": "não olheis para os meus pecados, mas para a fé da vossa Igreja: concedei-lhe paz e união, segundo a vossa vontade:"
+        },
+        {
+          "key": "ordinary",
+          "line": 430,
+          "startColumn": 1,
+          "endColumn": 78,
+          "text": "Vós, que, sendo Deus, viveis e reinais por todos os séculos dos séculos. Amém."
+        }
+      ],
+      "text": "Senhor Jesus Cristo, que dissestes aos vossos Apóstolos: «Eu vos deixo a paz, dou-vos a minha paz», não olheis para os meus pecados, mas para a fé da vossa Igreja: concedei-lhe paz e união, segundo a vossa vontade: Vós, que, sendo Deus, viveis e reinais por todos os séculos dos séculos. Amém.",
+      "note": "Omit if canonical rite omits prayer.",
+      "status": "PROVISIONAL",
+      "runtimeAllowed": false
+    },
+    {
+      "cueIds": [
+        "AO.SM.C0235"
+      ],
+      "kind": "OPTIONAL_CUSTOM_CANDIDATE",
+      "fragments": [
+        {
+          "key": "communion",
+          "line": 2,
+          "startColumn": 4,
+          "endColumn": 40,
+          "text": "Eu me confesso a Deus, todo-poderoso,"
+        },
+        {
+          "key": "communion",
+          "line": 3,
+          "startColumn": 1,
+          "endColumn": 37,
+          "text": "à bem-aventurada sempre Virgem Maria,"
+        },
+        {
+          "key": "communion",
+          "line": 4,
+          "startColumn": 1,
+          "endColumn": 36,
+          "text": "ao bem-aventurado S. Miguel Arcanjo,"
+        },
+        {
+          "key": "communion",
+          "line": 5,
+          "startColumn": 1,
+          "endColumn": 35,
+          "text": "ao bem-aventurado S. João Baptista,"
+        },
+        {
+          "key": "communion",
+          "line": 6,
+          "startColumn": 1,
+          "endColumn": 41,
+          "text": "aos Santos Apóstolos S. Pedro e S. Paulo,"
+        },
+        {
+          "key": "communion",
+          "line": 7,
+          "startColumn": 1,
+          "endColumn": 33,
+          "text": "a todos os santos e a vós, Padre:"
+        },
+        {
+          "key": "communion",
+          "line": 8,
+          "startColumn": 1,
+          "endColumn": 58,
+          "text": "que pequei muitas vezes por pensamentos, palavras e obras:"
+        }
+      ],
+      "text": "Eu me confesso a Deus, todo-poderoso, à bem-aventurada sempre Virgem Maria, ao bem-aventurado S. Miguel Arcanjo, ao bem-aventurado S. João Baptista, aos Santos Apóstolos S. Pedro e S. Paulo, a todos os santos e a vós, Padre: que pequei muitas vezes por pensamentos, palavras e obras:",
+      "note": "Only with explicit optional second Confiteor.",
+      "status": "PROVISIONAL",
+      "runtimeAllowed": false
+    },
+    {
+      "cueIds": [
+        "AO.SM.C0236"
+      ],
+      "kind": "OPTIONAL_CUSTOM_CANDIDATE",
+      "fragments": [
+        {
+          "key": "communion",
+          "line": 10,
+          "startColumn": 1,
+          "endColumn": 61,
+          "text": "Por minha culpa, por minha culpa, por minha tão grande culpa."
+        }
+      ],
+      "text": "Por minha culpa, por minha culpa, por minha tão grande culpa.",
+      "note": "Only with explicit optional second Confiteor.",
+      "status": "PROVISIONAL",
+      "runtimeAllowed": false
+    },
+    {
+      "cueIds": [
+        "AO.SM.C0237"
+      ],
+      "kind": "OPTIONAL_CUSTOM_CANDIDATE",
+      "fragments": [
+        {
+          "key": "communion",
+          "line": 11,
+          "startColumn": 1,
+          "endColumn": 52,
+          "text": "Portanto, rogo à bem-aventurada sempre Virgem Maria,"
+        },
+        {
+          "key": "communion",
+          "line": 12,
+          "startColumn": 1,
+          "endColumn": 36,
+          "text": "ao bem-aventurado S. Miguel Arcanjo,"
+        },
+        {
+          "key": "communion",
+          "line": 13,
+          "startColumn": 1,
+          "endColumn": 35,
+          "text": "ao bem-aventurado S. João Baptista,"
+        },
+        {
+          "key": "communion",
+          "line": 14,
+          "startColumn": 1,
+          "endColumn": 41,
+          "text": "aos Santos Apóstolos S. Pedro e S. Paulo,"
+        },
+        {
+          "key": "communion",
+          "line": 15,
+          "startColumn": 1,
+          "endColumn": 33,
+          "text": "a todos os Santos e a vós, Padre,"
+        },
+        {
+          "key": "communion",
+          "line": 16,
+          "startColumn": 1,
+          "endColumn": 41,
+          "text": "que rogueis por mim a Deus, Nosso Senhor."
+        }
+      ],
+      "text": "Portanto, rogo à bem-aventurada sempre Virgem Maria, ao bem-aventurado S. Miguel Arcanjo, ao bem-aventurado S. João Baptista, aos Santos Apóstolos S. Pedro e S. Paulo, a todos os Santos e a vós, Padre, que rogueis por mim a Deus, Nosso Senhor.",
+      "note": "Only with explicit optional second Confiteor.",
+      "status": "PROVISIONAL",
+      "runtimeAllowed": false
+    },
+    {
+      "cueIds": [
+        "AO.SM.C0238"
+      ],
+      "kind": "OPTIONAL_CUSTOM_CANDIDATE",
+      "fragments": [
+        {
+          "key": "communion",
+          "line": 18,
+          "startColumn": 4,
+          "endColumn": 100,
+          "text": "Que o Deus omnipotente se compadeça de vós, perdoe os vossos pecados e vos conduza à vida eterna."
+        }
+      ],
+      "text": "Que o Deus omnipotente se compadeça de vós, perdoe os vossos pecados e vos conduza à vida eterna.",
+      "note": "Only with explicit optional second Confiteor.",
+      "status": "PROVISIONAL",
+      "runtimeAllowed": false
+    },
+    {
+      "cueIds": [
+        "AO.SM.C0239"
+      ],
+      "kind": "OPTIONAL_CUSTOM_CANDIDATE",
+      "fragments": [
+        {
+          "key": "communion",
+          "line": 19,
+          "startColumn": 4,
+          "endColumn": 8,
+          "text": "Amen."
+        }
+      ],
+      "text": "Amen.",
+      "note": "Only with explicit optional second Confiteor.",
+      "status": "PROVISIONAL",
+      "runtimeAllowed": false
+    },
+    {
+      "cueIds": [
+        "AO.SM.C0240"
+      ],
+      "kind": "TEXT_VARIANCE_REVIEW",
+      "fragments": [
+        {
+          "key": "communion",
+          "line": 21,
+          "startColumn": 4,
+          "endColumn": 114,
+          "text": "Que o Senhor + omnipotente e misericordioso vos conceda o perdão, a absolvição e a remissão dos vossos pecados."
+        }
+      ],
+      "text": "Que o Senhor + omnipotente e misericordioso vos conceda o perdão, a absolvição e a remissão dos vossos pecados.",
+      "note": "Portuguese vobis vs canonical nobis; don't approve silently.",
+      "status": "PROVISIONAL",
+      "runtimeAllowed": false
+    },
+    {
+      "cueIds": [
+        "AO.SM.C0241"
+      ],
+      "kind": "OPTIONAL_CUSTOM_CANDIDATE",
+      "fragments": [
+        {
+          "key": "communion",
+          "line": 22,
+          "startColumn": 4,
+          "endColumn": 8,
+          "text": "Amen."
+        }
+      ],
+      "text": "Amen.",
+      "note": "Only with explicit optional second Confiteor.",
+      "status": "PROVISIONAL",
+      "runtimeAllowed": false
+    },
+    {
+      "cueIds": [
+        "AO.SM.C0259"
+      ],
+      "kind": "CONDITIONAL_TEXT_CANDIDATE",
+      "fragments": [
+        {
+          "key": "prayers",
+          "line": 69,
+          "startColumn": 4,
+          "endColumn": 25,
+          "text": "Ide, a Missa terminou."
+        }
+      ],
+      "text": "Ide, a Missa terminou.",
+      "note": "Ordinary dismissal only.",
+      "status": "PROVISIONAL",
+      "runtimeAllowed": false
+    },
+    {
+      "cueIds": [
+        "AO.SM.C0260"
+      ],
+      "kind": "CONDITIONAL_TEXT_CANDIDATE",
+      "fragments": [
+        {
+          "key": "prayers",
+          "line": 70,
+          "startColumn": 4,
+          "endColumn": 17,
+          "text": "Graças a Deus."
+        }
+      ],
+      "text": "Graças a Deus.",
+      "note": "Ordinary dismissal only.",
+      "status": "PROVISIONAL",
+      "runtimeAllowed": false
+    },
+    {
+      "cueIds": [
+        "AO.SM.C0272"
+      ],
+      "kind": "TEXT_VARIANCE_REVIEW",
+      "fragments": [
+        {
+          "key": "prayers",
+          "line": 310,
+          "startColumn": 1,
+          "endColumn": 53,
+          "text": "Houve um homem, enviado por Deus, cujo nome era João."
+        },
+        {
+          "key": "prayers",
+          "line": 311,
+          "startColumn": 1,
+          "endColumn": 53,
+          "text": "Ele veio como testemunha, para dar testemunho da Luz,"
+        },
+        {
+          "key": "prayers",
+          "line": 312,
+          "startColumn": 1,
+          "endColumn": 41,
+          "text": "a fim de que todos cressem por meio dele."
+        },
+        {
+          "key": "prayers",
+          "line": 313,
+          "startColumn": 1,
+          "endColumn": 55,
+          "text": "Ele não era a Luz, mas veio para dar testemunho da Luz."
+        },
+        {
+          "key": "prayers",
+          "line": 314,
+          "startColumn": 1,
+          "endColumn": 77,
+          "text": "(O Verbo) era a Luz verdadeira que ilumina todo o homem que vem a este mundo."
+        },
+        {
+          "key": "prayers",
+          "line": 315,
+          "startColumn": 1,
+          "endColumn": 73,
+          "text": "Estava no mundo, e o mundo foi feito por Ele, e o mundo não O reconheceu."
+        },
+        {
+          "key": "prayers",
+          "line": 316,
+          "startColumn": 1,
+          "endColumn": 51,
+          "text": "Veio para o que era seu, e os seus não O receberam."
+        },
+        {
+          "key": "prayers",
+          "line": 317,
+          "startColumn": 1,
+          "endColumn": 105,
+          "text": "Mas a todos quantos O receberam, deu o poder de se tornarem filhos de Deus àqueles que crêem no seu nome;"
+        },
+        {
+          "key": "prayers",
+          "line": 318,
+          "startColumn": 1,
+          "endColumn": 104,
+          "text": "os quais não nasceram do sangue, nem da vontade da carne, nem da vontade do homem, mas nasceram de Deus."
+        }
+      ],
+      "text": "Houve um homem, enviado por Deus, cujo nome era João. Ele veio como testemunha, para dar testemunho da Luz, a fim de que todos cressem por meio dele. Ele não era a Luz, mas veio para dar testemunho da Luz. (O Verbo) era a Luz verdadeira que ilumina todo o homem que vem a este mundo. Estava no mundo, e o mundo foi feito por Ele, e o mundo não O reconheceu. Veio para o que era seu, e os seus não O receberam. Mas a todos quantos O receberam, deu o poder de se tornarem filhos de Deus àqueles que crêem no seu nome; os quais não nasceram do sangue, nem da vontade da carne, nem da vontade do homem, mas nasceram de Deus.",
+      "note": "Parenthetical '(O Verbo)' is a textual gloss, not a procedural rubric; preserve for editorial review.",
+      "status": "PROVISIONAL",
+      "runtimeAllowed": false
+    },
+    {
+      "cueIds": [
+        "AO.SM.C0273"
+      ],
+      "kind": "SINGLE_CUE_CANDIDATE",
+      "fragments": [
+        {
+          "key": "prayers",
+          "line": 319,
+          "startColumn": 1,
+          "endColumn": 22,
+          "text": "E o Verbo fez-se carne"
+        }
+      ],
+      "text": "E o Verbo fez-se carne",
+      "note": "Exact genuflection rubric excluded; canonical action preserved.",
+      "status": "PROVISIONAL",
+      "runtimeAllowed": false
+    },
+    {
+      "cueIds": [
+        "AO.SM.C0274"
+      ],
+      "kind": "SINGLE_CUE_CANDIDATE",
+      "fragments": [
+        {
+          "key": "prayers",
+          "line": 319,
+          "startColumn": 40,
+          "endColumn": 59,
+          "text": "e habitou entre nós;"
+        },
+        {
+          "key": "prayers",
+          "line": 320,
+          "startColumn": 1,
+          "endColumn": 89,
+          "text": "e nós vimos a sua glória, glória como a do Unigénito do Pai, cheio de graça e de verdade."
+        }
+      ],
+      "text": "e habitou entre nós; e nós vimos a sua glória, glória como a do Unigénito do Pai, cheio de graça e de verdade.",
+      "note": null,
+      "status": "PROVISIONAL",
+      "runtimeAllowed": false
+    }
+  ],
+  "remaining": [
+    {
+      "id": "AO.SM.C0041",
+      "kind": "CANONICAL_ACTION_ONLY",
+      "runtimeAllowed": false
+    },
+    {
+      "id": "AO.SM.C0042",
+      "kind": "PROPER_RUNTIME",
+      "runtimeAllowed": false
+    },
+    {
+      "id": "AO.SM.C0043",
+      "kind": "PROPER_RUNTIME",
+      "runtimeAllowed": false
+    },
+    {
+      "id": "AO.SM.C0276",
+      "kind": "NON_PRAYER_ENTRY",
+      "runtimeAllowed": false
+    },
+    {
+      "id": "AO.SM.C0277",
+      "kind": "NON_PRAYER_ENTRY",
+      "runtimeAllowed": false
+    },
+    {
+      "id": "AO.SM.C0073",
+      "kind": "PROPER_RUNTIME",
+      "runtimeAllowed": false
+    },
+    {
+      "id": "AO.SM.C0074",
+      "kind": "PROPER_RUNTIME",
+      "runtimeAllowed": false
+    },
+    {
+      "id": "AO.SM.C0075",
+      "kind": "PROPER_RUNTIME",
+      "runtimeAllowed": false
+    },
+    {
+      "id": "AO.SM.C0076",
+      "kind": "PROPER_RUNTIME",
+      "runtimeAllowed": false
+    },
+    {
+      "id": "AO.SM.C0077",
+      "kind": "PROPER_RUNTIME",
+      "runtimeAllowed": false
+    },
+    {
+      "id": "AO.SM.C0078",
+      "kind": "PROPER_RUNTIME",
+      "runtimeAllowed": false
+    },
+    {
+      "id": "AO.SM.C0081",
+      "kind": "CANONICAL_ACTION_ONLY",
+      "runtimeAllowed": false
+    },
+    {
+      "id": "AO.SM.C0084",
+      "kind": "DYNAMIC_HEADING",
+      "runtimeAllowed": false
+    },
+    {
+      "id": "AO.SM.C0086",
+      "kind": "PROPER_RUNTIME",
+      "runtimeAllowed": false
+    },
+    {
+      "id": "AO.SM.C0087",
+      "kind": "PROPER_RUNTIME",
+      "runtimeAllowed": false
+    },
+    {
+      "id": "AO.SM.C0088",
+      "kind": "PROPER_RUNTIME",
+      "runtimeAllowed": false
+    },
+    {
+      "id": "AO.SM.B096.SYN",
+      "kind": "NON_PRAYER_ENTRY",
+      "runtimeAllowed": false
+    },
+    {
+      "id": "AO.SM.C0278",
+      "kind": "NON_PRAYER_ENTRY",
+      "runtimeAllowed": false
+    },
+    {
+      "id": "AO.SM.C0279",
+      "kind": "NON_PRAYER_ENTRY",
+      "runtimeAllowed": false
+    },
+    {
+      "id": "AO.SM.C0109",
+      "kind": "PROPER_RUNTIME",
+      "runtimeAllowed": false
+    },
+    {
+      "id": "AO.SM.C0111",
+      "kind": "CANONICAL_ACTION_ONLY",
+      "runtimeAllowed": false
+    },
+    {
+      "id": "AO.SM.C0115",
+      "kind": "CANONICAL_ACTION_ONLY",
+      "runtimeAllowed": false
+    },
+    {
+      "id": "AO.SM.C0117",
+      "kind": "CANONICAL_ACTION_ONLY",
+      "runtimeAllowed": false
+    },
+    {
+      "id": "AO.SM.C0124",
+      "kind": "CANONICAL_ACTION_ONLY",
+      "runtimeAllowed": false
+    },
+    {
+      "id": "AO.SM.C0129",
+      "kind": "CANONICAL_ACTION_ONLY",
+      "runtimeAllowed": false
+    },
+    {
+      "id": "AO.SM.C0134",
+      "kind": "PROPER_RUNTIME",
+      "runtimeAllowed": false
+    },
+    {
+      "id": "AO.SM.C0144",
+      "kind": "PROPER_RUNTIME",
+      "runtimeAllowed": false
+    },
+    {
+      "id": "AO.SM.C0155",
+      "kind": "CANONICAL_ACTION_ONLY",
+      "runtimeAllowed": false
+    },
+    {
+      "id": "AO.SM.C0174",
+      "kind": "CANONICAL_ACTION_ONLY",
+      "runtimeAllowed": false
+    },
+    {
+      "id": "AO.SM.C0181",
+      "kind": "CANONICAL_ACTION_ONLY",
+      "runtimeAllowed": false
+    },
+    {
+      "id": "AO.SM.C0193",
+      "kind": "CANONICAL_ACTION_ONLY",
+      "runtimeAllowed": false
+    },
+    {
+      "id": "AO.SM.C0201",
+      "kind": "CANONICAL_ACTION_ONLY",
+      "runtimeAllowed": false
+    },
+    {
+      "id": "AO.SM.C0205",
+      "kind": "CANONICAL_ACTION_ONLY",
+      "runtimeAllowed": false
+    },
+    {
+      "id": "AO.SM.C0249",
+      "kind": "PROPER_RUNTIME",
+      "runtimeAllowed": false
+    },
+    {
+      "id": "AO.SM.C0250",
+      "kind": "PROPER_RUNTIME",
+      "runtimeAllowed": false
+    },
+    {
+      "id": "AO.SM.C0254",
+      "kind": "PROPER_RUNTIME",
+      "runtimeAllowed": false
+    },
+    {
+      "id": "AO.SM.C0255",
+      "kind": "PROPER_RUNTIME",
+      "runtimeAllowed": false
+    },
+    {
+      "id": "AO.SM.C0256",
+      "kind": "PROPER_RUNTIME",
+      "runtimeAllowed": false
+    },
+    {
+      "id": "AO.SM.C0262",
+      "kind": "CANONICAL_ACTION_ONLY",
+      "runtimeAllowed": false
+    },
+    {
+      "id": "AO.SM.C0263",
+      "kind": "CANONICAL_ACTION_ONLY",
+      "runtimeAllowed": false
+    }
+  ],
+  "policy": "Witnessed means a source anchor exists, not exact liturgical equivalence. Group review, textual variance, form variants, local custom and conditional text cannot be flattened into runtime cue strings. Canonical ceremony remains unchanged."
+}
