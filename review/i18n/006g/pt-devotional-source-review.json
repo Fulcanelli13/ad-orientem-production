@@ -1,0 +1,61 @@
+{
+  "schema": "AO_PT_DEVOTIONAL_SOURCE_REVIEW_V1",
+  "status": "REVIEW_ONLY",
+  "productionApproved": false,
+  "records": [
+    {
+      "id": "rosary.salve-regina",
+      "source": "Catecismo do Patriarchado, Paris 1865",
+      "url": "https://commons.wikimedia.org/w/index.php?oldid=1078329512&title=File:(1865)_Catecismo_do_Patriarchado.pdf",
+      "printedPage": 27,
+      "pdfPage": 31,
+      "verification": "ORIGINAL_SCAN_VISUALLY_INSPECTED",
+      "rights": "Commons Public Domain Mark; jurisdiction/release review pending",
+      "notes": "Historical Portuguese antiphon and ensuing intercession, distinguish separate reader stages.",
+      "runtimeAllowed": false
+    },
+    {
+      "id": "rosary.credo.alt",
+      "source": "Catecismo do Patriarchado, Paris 1865",
+      "printedPage": 28,
+      "pdfPage": 32,
+      "url": "https://commons.wikimedia.org/w/index.php?oldid=1078329512&title=File:(1865)_Catecismo_do_Patriarchado.pdf",
+      "verification": "ORIGINAL_SCAN_VISUALLY_INSPECTED",
+      "notes": "Historical explicit descent into hell wording; compare against Divinum Officium candidate without silently harmonizing.",
+      "runtimeAllowed": false
+    },
+    {
+      "id": "rosary.fatima",
+      "source": "Santuário de Fátima, official narrative and Rosary page",
+      "url": "https://www.fatima.pt/pt/pages/narrativa-das-aparicoes",
+      "additionalUrl": "https://www.fatima.pt/pt/pages/terco/",
+      "verification": "OFFICIAL_WEB_WITNESS_REFERENCE_ONLY",
+      "notes": "Two attested wording variants. Do not import contemporary site layout or its four-mystery weekly schedule; retain canonical product sequence. Rights and edition comparison pending.",
+      "runtimeAllowed": false
+    },
+    {
+      "id": "angelus",
+      "source": "J. I. Roquette, Novas Horas Marianas (1888)",
+      "url": "https://pt.wikisource.org/w/index.php?title=Página:Novas_Horas_Marianas_ou_Officio_Menor_da_SS._Virgem_Maria_Nossa_Senhora.pdf/48&oldid=376033",
+      "additionalUrl": "https://pt.wikisource.org/w/index.php?title=Página:Novas_Horas_Marianas_ou_Officio_Menor_da_SS._Virgem_Maria_Nossa_Senhora.pdf/49&oldid=376044",
+      "verification": "HISTORICAL_TRANSCRIPTION_ONLY_PDF_BLOCKED",
+      "notes": "Historical free-rendering of third versicle and collect differs from exact Latin. Do not select as canonical Angelus translation without comparison. Wikisource transcription CC BY-SA 4.0; historical scan independently sourced when accessible.",
+      "runtimeAllowed": false
+    },
+    {
+      "id": "regina-caeli",
+      "source": "J. I. Roquette, Novas Horas Marianas (1888)",
+      "url": "https://pt.wikisource.org/w/index.php?title=Página:Novas_Horas_Marianas_ou_Officio_Menor_da_SS._Virgem_Maria_Nossa_Senhora.pdf/49&oldid=376044",
+      "verification": "HISTORICAL_TRANSCRIPTION_ONLY",
+      "notes": "Antiphon and versicles located; collect and exact wording pending. Historical seasonal instruction not automatically imported.",
+      "runtimeAllowed": false
+    },
+    {
+      "id": "rosary.closing-collect",
+      "verification": "UNRESOLVED",
+      "notes": "No exact historical Portuguese witness identified in this pass.",
+      "runtimeAllowed": false
+    }
+  ],
+  "policy": "Reference leads only. No modern provider prayer text copied. Retain stable canonical prayer IDs and posture behavior; independently verify historical edition and rights before actual import."
+}
