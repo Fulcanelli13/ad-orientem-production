@@ -1,0 +1,663 @@
+{
+  "schema": "AO_ES_ORDINARY_SEGMENTS_V1",
+  "productionApproved": false,
+  "blocks": [
+    {
+      "block": "AO.SM.B016",
+      "source": {
+        "blobSha": "650a580717a7eea84b66d152a7324acb3ed58e68",
+        "start": 87,
+        "end": 87,
+        "raw": "v. Gloria a Dios en las alturas, y en la tierra paz a los hombres de buena voluntad. Os alabamos. Os bendecimos. Os adoramos. Os glorificamos. Os damos gracias por vuestra grande gloria. Señor, Dios, Rey de los cielos, Dios Padre omnipotente. Señor, Hijo Unigénito, Jesucristo. Señor Dios, Cordero de Dios, Hijo del Padre. Vos que quitáis los pecados del mundo, compadeceos de nosotros. Vos que quitáis los pecados del mundo, recibid nuestra súplica. Vos que estáis sentado a la diestra del Padre, compadeceos de nosotros. Porque Vos solo sois Santo. Vos solo sois el Señor. Vos solo sois el Altísimo, Jesucristo. Con el Espíritu Santo, + en la gloria de Dios Padre. Amén.\t"
+      },
+      "normalized": "Gloria a Dios en las alturas, y en la tierra paz a los hombres de buena voluntad. Os alabamos. Os bendecimos. Os adoramos. Os glorificamos. Os damos gracias por vuestra grande gloria. Señor, Dios, Rey de los cielos, Dios Padre omnipotente. Señor, Hijo Unigénito, Jesucristo. Señor Dios, Cordero de Dios, Hijo del Padre. Vos que quitáis los pecados del mundo, compadeceos de nosotros. Vos que quitáis los pecados del mundo, recibid nuestra súplica. Vos que estáis sentado a la diestra del Padre, compadeceos de nosotros. Porque Vos solo sois Santo. Vos solo sois el Señor. Vos solo sois el Altísimo, Jesucristo. Con el Espíritu Santo, + en la gloria de Dios Padre. Amén.",
+      "removedRubrics": [],
+      "removedRubricLines": [],
+      "nonTextCues": [],
+      "rows": [
+        {
+          "cueIds": [
+            "AO.SM.C0053",
+            "AO.SM.C0054"
+          ],
+          "status": "HOLD_GROUP",
+          "note": "Spanish word order does not match the separate Deo cue; no reordering.",
+          "start": 0,
+          "end": 30,
+          "text": "Gloria a Dios en las alturas,",
+          "runtimeAllowed": false
+        },
+        {
+          "cueIds": [
+            "AO.SM.C0055"
+          ],
+          "status": "SEGMENT_CANDIDATE",
+          "note": null,
+          "start": 30,
+          "end": 110,
+          "text": "y en la tierra paz a los hombres de buena voluntad. Os alabamos. Os bendecimos.",
+          "runtimeAllowed": false
+        },
+        {
+          "cueIds": [
+            "AO.SM.C0056"
+          ],
+          "status": "SEGMENT_CANDIDATE",
+          "note": null,
+          "start": 110,
+          "end": 123,
+          "text": "Os adoramos.",
+          "runtimeAllowed": false
+        },
+        {
+          "cueIds": [
+            "AO.SM.C0057"
+          ],
+          "status": "SEGMENT_CANDIDATE",
+          "note": null,
+          "start": 123,
+          "end": 140,
+          "text": "Os glorificamos.",
+          "runtimeAllowed": false
+        },
+        {
+          "cueIds": [
+            "AO.SM.C0058"
+          ],
+          "status": "SEGMENT_CANDIDATE",
+          "note": null,
+          "start": 140,
+          "end": 157,
+          "text": "Os damos gracias",
+          "runtimeAllowed": false
+        },
+        {
+          "cueIds": [
+            "AO.SM.C0059"
+          ],
+          "status": "SEGMENT_CANDIDATE",
+          "note": null,
+          "start": 157,
+          "end": 240,
+          "text": "por vuestra grande gloria. Señor, Dios, Rey de los cielos, Dios Padre omnipotente.",
+          "runtimeAllowed": false
+        },
+        {
+          "cueIds": [
+            "AO.SM.C0060"
+          ],
+          "status": "SEGMENT_CANDIDATE",
+          "note": null,
+          "start": 240,
+          "end": 263,
+          "text": "Señor, Hijo Unigénito,",
+          "runtimeAllowed": false
+        },
+        {
+          "cueIds": [
+            "AO.SM.C0061"
+          ],
+          "status": "SEGMENT_CANDIDATE",
+          "note": null,
+          "start": 263,
+          "end": 275,
+          "text": "Jesucristo.",
+          "runtimeAllowed": false
+        },
+        {
+          "cueIds": [
+            "AO.SM.C0062"
+          ],
+          "status": "SEGMENT_CANDIDATE",
+          "note": null,
+          "start": 275,
+          "end": 320,
+          "text": "Señor Dios, Cordero de Dios, Hijo del Padre.",
+          "runtimeAllowed": false
+        },
+        {
+          "cueIds": [
+            "AO.SM.C0063"
+          ],
+          "status": "SEGMENT_CANDIDATE",
+          "note": null,
+          "start": 320,
+          "end": 423,
+          "text": "Vos que quitáis los pecados del mundo, compadeceos de nosotros. Vos que quitáis los pecados del mundo,",
+          "runtimeAllowed": false
+        },
+        {
+          "cueIds": [
+            "AO.SM.C0064"
+          ],
+          "status": "SEGMENT_CANDIDATE",
+          "note": null,
+          "start": 423,
+          "end": 448,
+          "text": "recibid nuestra súplica.",
+          "runtimeAllowed": false
+        },
+        {
+          "cueIds": [
+            "AO.SM.C0065"
+          ],
+          "status": "SEGMENT_CANDIDATE",
+          "note": null,
+          "start": 448,
+          "end": 520,
+          "text": "Vos que estáis sentado a la diestra del Padre, compadeceos de nosotros.",
+          "runtimeAllowed": false
+        },
+        {
+          "cueIds": [
+            "AO.SM.C0066"
+          ],
+          "status": "SEGMENT_CANDIDATE",
+          "note": null,
+          "start": 520,
+          "end": 599,
+          "text": "Porque Vos solo sois Santo. Vos solo sois el Señor. Vos solo sois el Altísimo,",
+          "runtimeAllowed": false
+        },
+        {
+          "cueIds": [
+            "AO.SM.C0067"
+          ],
+          "status": "SEGMENT_CANDIDATE",
+          "note": null,
+          "start": 599,
+          "end": 611,
+          "text": "Jesucristo.",
+          "runtimeAllowed": false
+        },
+        {
+          "cueIds": [
+            "AO.SM.C0068"
+          ],
+          "status": "SEGMENT_CANDIDATE",
+          "note": null,
+          "start": 611,
+          "end": 636,
+          "text": "Con el Espíritu Santo, +",
+          "runtimeAllowed": false
+        },
+        {
+          "cueIds": [
+            "AO.SM.C0069"
+          ],
+          "status": "SEGMENT_CANDIDATE",
+          "note": null,
+          "start": 636,
+          "end": 669,
+          "text": "en la gloria de Dios Padre. Amén.",
+          "runtimeAllowed": false
+        }
+      ],
+      "runtimeAllowed": false
+    },
+    {
+      "block": "AO.SM.B027",
+      "source": {
+        "blobSha": "650a580717a7eea84b66d152a7324acb3ed58e68",
+        "start": 137,
+        "end": 153,
+        "raw": "v. Creo en un solo Dios. Padre todopoderoso, Creador del cielo y de la tierra y~\nde todas las cosas visibles e invisibles. Y en un solo Señor Jesucristo, Hijo~\nUnigénito de Dios. Y nacido del Padre antes de todos los siglos. Dios de Dios,~\nluz de luz, Dios verdadero del verdadero Dios. Engendrado, no hecho, consustancial~\nal Padre, por quien fueron hechas todas las cosas. El cual, por nosotros los~\nhombres y por nuestra salvación, bajó de los cielos. (Aquí se hace genuflexión)~\nY por obra del Espíritu Santo se encarnó de María Virgen, y se hizo Hombre.~\n(Se levantan) Fue crucificado también por nosotros, padeció y fue sepultado~\nbajo el poder de Poncio Pilato. Y resucitó al tercer día, según las Escrituras.~\nSubió al cielo, donde está sentado a la diestra de Dios Padre. Y ha de venir~\nsegunda vez con gloria para juzgar a los vivos y a los muertos y su reino no~\ntendrá fin. Creo en el Espíritu Santo, Señor y vivificador que procede del~\nPadre y del Hijo. Y que con el Padre y el Hijo es juntamente adorado y~\nglorificado; que habló por boca de los profetas. Y creo en la Iglesia,~\nque es una, santa, católica y apostólica. Confieso un solo bautismo para la~\nremisión de los pecados. Y espero la resurrección de los muertos. Y la vida~\ndel + siglo venidero. Amén."
+      },
+      "normalized": "Creo en un solo Dios. Padre todopoderoso, Creador del cielo y de la tierra y de todas las cosas visibles e invisibles. Y en un solo Señor Jesucristo, Hijo Unigénito de Dios. Y nacido del Padre antes de todos los siglos. Dios de Dios, luz de luz, Dios verdadero del verdadero Dios. Engendrado, no hecho, consustancial al Padre, por quien fueron hechas todas las cosas. El cual, por nosotros los hombres y por nuestra salvación, bajó de los cielos. Y por obra del Espíritu Santo se encarnó de María Virgen, y se hizo Hombre. Fue crucificado también por nosotros, padeció y fue sepultado bajo el poder de Poncio Pilato. Y resucitó al tercer día, según las Escrituras. Subió al cielo, donde está sentado a la diestra de Dios Padre. Y ha de venir segunda vez con gloria para juzgar a los vivos y a los muertos y su reino no tendrá fin. Creo en el Espíritu Santo, Señor y vivificador que procede del Padre y del Hijo. Y que con el Padre y el Hijo es juntamente adorado y glorificado; que habló por boca de los profetas. Y creo en la Iglesia, que es una, santa, católica y apostólica. Confieso un solo bautismo para la remisión de los pecados. Y espero la resurrección de los muertos. Y la vida del + siglo venidero. Amén.",
+      "removedRubrics": [
+        "(Aquí se hace genuflexión)",
+        "(Se levantan)"
+      ],
+      "removedRubricLines": [],
+      "nonTextCues": [],
+      "rows": [
+        {
+          "cueIds": [
+            "AO.SM.C0089"
+          ],
+          "status": "SEGMENT_CANDIDATE",
+          "note": null,
+          "start": 0,
+          "end": 5,
+          "text": "Creo",
+          "runtimeAllowed": false
+        },
+        {
+          "cueIds": [
+            "AO.SM.C0090"
+          ],
+          "status": "SEGMENT_CANDIDATE",
+          "note": null,
+          "start": 5,
+          "end": 22,
+          "text": "en un solo Dios.",
+          "runtimeAllowed": false
+        },
+        {
+          "cueIds": [
+            "AO.SM.C0091"
+          ],
+          "status": "SEGMENT_CANDIDATE",
+          "note": null,
+          "start": 22,
+          "end": 119,
+          "text": "Padre todopoderoso, Creador del cielo y de la tierra y de todas las cosas visibles e invisibles.",
+          "runtimeAllowed": false
+        },
+        {
+          "cueIds": [
+            "AO.SM.C0092"
+          ],
+          "status": "SEGMENT_CANDIDATE",
+          "note": null,
+          "start": 119,
+          "end": 138,
+          "text": "Y en un solo Señor",
+          "runtimeAllowed": false
+        },
+        {
+          "cueIds": [
+            "AO.SM.C0093"
+          ],
+          "status": "SEGMENT_CANDIDATE",
+          "note": null,
+          "start": 138,
+          "end": 150,
+          "text": "Jesucristo,",
+          "runtimeAllowed": false
+        },
+        {
+          "cueIds": [
+            "AO.SM.C0094"
+          ],
+          "status": "SEGMENT_CANDIDATE",
+          "note": null,
+          "start": 150,
+          "end": 368,
+          "text": "Hijo Unigénito de Dios. Y nacido del Padre antes de todos los siglos. Dios de Dios, luz de luz, Dios verdadero del verdadero Dios. Engendrado, no hecho, consustancial al Padre, por quien fueron hechas todas las cosas.",
+          "runtimeAllowed": false
+        },
+        {
+          "cueIds": [
+            "AO.SM.C0095"
+          ],
+          "status": "SEGMENT_CANDIDATE",
+          "note": null,
+          "start": 368,
+          "end": 447,
+          "text": "El cual, por nosotros los hombres y por nuestra salvación, bajó de los cielos.",
+          "runtimeAllowed": false
+        },
+        {
+          "cueIds": [
+            "AO.SM.C0096"
+          ],
+          "status": "SEGMENT_CANDIDATE",
+          "note": null,
+          "start": 447,
+          "end": 523,
+          "text": "Y por obra del Espíritu Santo se encarnó de María Virgen, y se hizo Hombre.",
+          "runtimeAllowed": false
+        },
+        {
+          "cueIds": [
+            "AO.SM.C0097"
+          ],
+          "status": "SEGMENT_CANDIDATE",
+          "note": null,
+          "start": 523,
+          "end": 728,
+          "text": "Fue crucificado también por nosotros, padeció y fue sepultado bajo el poder de Poncio Pilato. Y resucitó al tercer día, según las Escrituras. Subió al cielo, donde está sentado a la diestra de Dios Padre.",
+          "runtimeAllowed": false
+        },
+        {
+          "cueIds": [
+            "AO.SM.C0098"
+          ],
+          "status": "SEGMENT_CANDIDATE",
+          "note": null,
+          "start": 728,
+          "end": 831,
+          "text": "Y ha de venir segunda vez con gloria para juzgar a los vivos y a los muertos y su reino no tendrá fin.",
+          "runtimeAllowed": false
+        },
+        {
+          "cueIds": [
+            "AO.SM.C0099"
+          ],
+          "status": "SEGMENT_CANDIDATE",
+          "note": null,
+          "start": 831,
+          "end": 912,
+          "text": "Creo en el Espíritu Santo, Señor y vivificador que procede del Padre y del Hijo.",
+          "runtimeAllowed": false
+        },
+        {
+          "cueIds": [
+            "AO.SM.C0100"
+          ],
+          "status": "SEGMENT_CANDIDATE",
+          "note": null,
+          "start": 912,
+          "end": 941,
+          "text": "Y que con el Padre y el Hijo",
+          "runtimeAllowed": false
+        },
+        {
+          "cueIds": [
+            "AO.SM.C0101"
+          ],
+          "status": "SEGMENT_CANDIDATE",
+          "note": null,
+          "start": 941,
+          "end": 963,
+          "text": "es juntamente adorado",
+          "runtimeAllowed": false
+        },
+        {
+          "cueIds": [
+            "AO.SM.C0102"
+          ],
+          "status": "SEGMENT_CANDIDATE",
+          "note": null,
+          "start": 963,
+          "end": 1014,
+          "text": "y glorificado; que habló por boca de los profetas.",
+          "runtimeAllowed": false
+        },
+        {
+          "cueIds": [
+            "AO.SM.C0103"
+          ],
+          "status": "SEGMENT_CANDIDATE",
+          "note": null,
+          "start": 1014,
+          "end": 1178,
+          "text": "Y creo en la Iglesia, que es una, santa, católica y apostólica. Confieso un solo bautismo para la remisión de los pecados. Y espero la resurrección de los muertos.",
+          "runtimeAllowed": false
+        },
+        {
+          "cueIds": [
+            "AO.SM.C0104",
+            "AO.SM.C0105"
+          ],
+          "status": "HOLD_GROUP",
+          "note": "Source cross mark falls within the latter phrase; keep exact source and donor gesture independent.",
+          "start": 1178,
+          "end": 1215,
+          "text": "Y la vida del + siglo venidero. Amén.",
+          "runtimeAllowed": false
+        }
+      ],
+      "runtimeAllowed": false
+    },
+    {
+      "block": "AO.SM.B046",
+      "source": {
+        "blobSha": "650a580717a7eea84b66d152a7324acb3ed58e68",
+        "start": 223,
+        "end": 223,
+        "raw": "v. Santo, Santo, Santo es el Señor Dios de los ejércitos. Llenos están los cielos y la tierra de vuestra gloria. Hosanna en las alturas. Bendito el que viene en el nombre del Señor. Hosanna en las alturas.\t"
+      },
+      "normalized": "Santo, Santo, Santo es el Señor Dios de los ejércitos. Llenos están los cielos y la tierra de vuestra gloria. Hosanna en las alturas. Bendito el que viene en el nombre del Señor. Hosanna en las alturas.",
+      "removedRubrics": [],
+      "removedRubricLines": [],
+      "nonTextCues": [],
+      "rows": [
+        {
+          "cueIds": [
+            "AO.SM.C0145"
+          ],
+          "status": "SEGMENT_CANDIDATE",
+          "note": null,
+          "start": 0,
+          "end": 55,
+          "text": "Santo, Santo, Santo es el Señor Dios de los ejércitos.",
+          "runtimeAllowed": false
+        },
+        {
+          "cueIds": [
+            "AO.SM.C0146"
+          ],
+          "status": "SEGMENT_CANDIDATE",
+          "note": null,
+          "start": 55,
+          "end": 110,
+          "text": "Llenos están los cielos y la tierra de vuestra gloria.",
+          "runtimeAllowed": false
+        },
+        {
+          "cueIds": [
+            "AO.SM.C0147"
+          ],
+          "status": "SEGMENT_CANDIDATE",
+          "note": null,
+          "start": 110,
+          "end": 134,
+          "text": "Hosanna en las alturas.",
+          "runtimeAllowed": false
+        },
+        {
+          "cueIds": [
+            "AO.SM.C0148"
+          ],
+          "status": "SEGMENT_CANDIDATE",
+          "note": null,
+          "start": 134,
+          "end": 179,
+          "text": "Bendito el que viene en el nombre del Señor.",
+          "runtimeAllowed": false
+        },
+        {
+          "cueIds": [
+            "AO.SM.C0149"
+          ],
+          "status": "SEGMENT_CANDIDATE",
+          "note": null,
+          "start": 179,
+          "end": 202,
+          "text": "Hosanna en las alturas.",
+          "runtimeAllowed": false
+        }
+      ],
+      "runtimeAllowed": false
+    },
+    {
+      "block": "AO.SM.B054",
+      "source": {
+        "blobSha": "650a580717a7eea84b66d152a7324acb3ed58e68",
+        "start": 265,
+        "end": 265,
+        "raw": "v. Por eso, Señor, nosotros, vuestros sacerdotes, y con nosotros vuestro pueblo santo, renovando la memoria de la bendita Pasión del mismo Jesucristo, Señor nuestro, de su Resurrección del sepulcro, como también de su gloriosa Ascensión a los cielos, a vuestra divina Majestad, ofrecemos de vuestros dones y regalos una hostia + pura, hostia + santa, hostia + inmaculada, el Pan + santo de vida eterna y el Cáliz + de perpetua salud."
+      },
+      "normalized": "Por eso, Señor, nosotros, vuestros sacerdotes, y con nosotros vuestro pueblo santo, renovando la memoria de la bendita Pasión del mismo Jesucristo, Señor nuestro, de su Resurrección del sepulcro, como también de su gloriosa Ascensión a los cielos, a vuestra divina Majestad, ofrecemos de vuestros dones y regalos una hostia + pura, hostia + santa, hostia + inmaculada, el Pan + santo de vida eterna y el Cáliz + de perpetua salud.",
+      "removedRubrics": [],
+      "removedRubricLines": [],
+      "nonTextCues": [],
+      "rows": [
+        {
+          "cueIds": [
+            "AO.SM.C0182"
+          ],
+          "status": "SEGMENT_CANDIDATE",
+          "note": null,
+          "start": 0,
+          "end": 248,
+          "text": "Por eso, Señor, nosotros, vuestros sacerdotes, y con nosotros vuestro pueblo santo, renovando la memoria de la bendita Pasión del mismo Jesucristo, Señor nuestro, de su Resurrección del sepulcro, como también de su gloriosa Ascensión a los cielos,",
+          "runtimeAllowed": false
+        },
+        {
+          "cueIds": [
+            "AO.SM.C0183"
+          ],
+          "status": "SEGMENT_CANDIDATE",
+          "note": null,
+          "start": 248,
+          "end": 313,
+          "text": "a vuestra divina Majestad, ofrecemos de vuestros dones y regalos",
+          "runtimeAllowed": false
+        },
+        {
+          "cueIds": [
+            "AO.SM.C0184"
+          ],
+          "status": "SEGMENT_CANDIDATE",
+          "note": null,
+          "start": 313,
+          "end": 369,
+          "text": "una hostia + pura, hostia + santa, hostia + inmaculada,",
+          "runtimeAllowed": false
+        },
+        {
+          "cueIds": [
+            "AO.SM.C0185"
+          ],
+          "status": "SEGMENT_CANDIDATE",
+          "note": null,
+          "start": 369,
+          "end": 430,
+          "text": "el Pan + santo de vida eterna y el Cáliz + de perpetua salud.",
+          "runtimeAllowed": false
+        }
+      ],
+      "runtimeAllowed": false
+    },
+    {
+      "block": "AO.SM.B055",
+      "source": {
+        "blobSha": "650a580717a7eea84b66d152a7324acb3ed58e68",
+        "start": 268,
+        "end": 268,
+        "raw": "v. Dignaos, Señor, mirarlos con rostro propicio y sereno; y aceptarlos como os dignasteis aceptar los dones de vuestro siervo el justo Abel, y el sacrificio de nuestro Patriarca Abraham, y el que os ofreció vuestro sumo sacerdote Melquisedec, sacrificio santo y hostia inmaculada."
+      },
+      "normalized": "Dignaos, Señor, mirarlos con rostro propicio y sereno; y aceptarlos como os dignasteis aceptar los dones de vuestro siervo el justo Abel, y el sacrificio de nuestro Patriarca Abraham, y el que os ofreció vuestro sumo sacerdote Melquisedec, sacrificio santo y hostia inmaculada.",
+      "removedRubrics": [],
+      "removedRubricLines": [],
+      "nonTextCues": [],
+      "rows": [
+        {
+          "cueIds": [
+            "AO.SM.C0186"
+          ],
+          "status": "SEGMENT_CANDIDATE",
+          "note": null,
+          "start": 0,
+          "end": 277,
+          "text": "Dignaos, Señor, mirarlos con rostro propicio y sereno; y aceptarlos como os dignasteis aceptar los dones de vuestro siervo el justo Abel, y el sacrificio de nuestro Patriarca Abraham, y el que os ofreció vuestro sumo sacerdote Melquisedec, sacrificio santo y hostia inmaculada.",
+          "runtimeAllowed": false
+        }
+      ],
+      "runtimeAllowed": false
+    },
+    {
+      "block": "AO.SM.B059",
+      "source": {
+        "blobSha": "650a580717a7eea84b66d152a7324acb3ed58e68",
+        "start": 279,
+        "end": 279,
+        "raw": "v. Por quien siempre creáis, Señor, estos dones, los + santificáis, los + vivificáis, los + bendecís y nos los dais."
+      },
+      "normalized": "Por quien siempre creáis, Señor, estos dones, los + santificáis, los + vivificáis, los + bendecís y nos los dais.",
+      "removedRubrics": [],
+      "removedRubricLines": [],
+      "nonTextCues": [],
+      "rows": [
+        {
+          "cueIds": [
+            "AO.SM.C0199"
+          ],
+          "status": "SEGMENT_CANDIDATE",
+          "note": null,
+          "start": 0,
+          "end": 46,
+          "text": "Por quien siempre creáis, Señor, estos dones,",
+          "runtimeAllowed": false
+        },
+        {
+          "cueIds": [
+            "AO.SM.C0200"
+          ],
+          "status": "SEGMENT_CANDIDATE",
+          "note": null,
+          "start": 46,
+          "end": 113,
+          "text": "los + santificáis, los + vivificáis, los + bendecís y nos los dais.",
+          "runtimeAllowed": false
+        }
+      ],
+      "runtimeAllowed": false
+    },
+    {
+      "block": "AO.SM.B060",
+      "source": {
+        "blobSha": "650a580717a7eea84b66d152a7324acb3ed58e68",
+        "start": 281,
+        "end": 283,
+        "raw": "v. Por + Él, con + Él, y en + Él, a Vos, Dios Padre + todopoderoso en la unidad del Espíritu + Santo,\n!Eleva un poco el Cáliz con la Hostia:\nsea toda honra y gloria.\t"
+      },
+      "normalized": "Por + Él, con + Él, y en + Él, a Vos, Dios Padre + todopoderoso en la unidad del Espíritu + Santo, sea toda honra y gloria.",
+      "removedRubrics": [],
+      "removedRubricLines": [
+        {
+          "line": 282,
+          "raw": "!Eleva un poco el Cáliz con la Hostia:"
+        }
+      ],
+      "nonTextCues": [
+        "AO.SM.C0201",
+        "AO.SM.C0205"
+      ],
+      "rows": [
+        {
+          "cueIds": [
+            "AO.SM.C0202"
+          ],
+          "status": "SEGMENT_CANDIDATE",
+          "note": null,
+          "start": 0,
+          "end": 31,
+          "text": "Por + Él, con + Él, y en + Él,",
+          "runtimeAllowed": false
+        },
+        {
+          "cueIds": [
+            "AO.SM.C0203"
+          ],
+          "status": "SEGMENT_CANDIDATE",
+          "note": null,
+          "start": 31,
+          "end": 99,
+          "text": "a Vos, Dios Padre + todopoderoso en la unidad del Espíritu + Santo,",
+          "runtimeAllowed": false
+        },
+        {
+          "cueIds": [
+            "AO.SM.C0204"
+          ],
+          "status": "SEGMENT_CANDIDATE",
+          "note": null,
+          "start": 99,
+          "end": 123,
+          "text": "sea toda honra y gloria.",
+          "runtimeAllowed": false
+        }
+      ],
+      "runtimeAllowed": false
+    }
+  ],
+  "summary": {
+    "blocks": 7,
+    "segments": 47,
+    "singleCueCandidates": 45,
+    "heldGroups": 2,
+    "heldCues": 4,
+    "coveredTextCues": 49,
+    "approved": 0
+  },
+  "inputBlob": "656b110a976eadf8ac327875113c6de420b693ab",
+  "qualification": {
+    "passed": 207,
+    "total": 207,
+    "failed": []
+  }
+}
