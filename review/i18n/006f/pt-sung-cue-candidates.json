@@ -1,0 +1,3008 @@
+{
+  "schema": "AO_PT_SUNG_CUE_CANDIDATES_V1",
+  "status": "REVIEW_ONLY",
+  "productionApproved": false,
+  "canonical": {
+    "repo": "Fulcanelli13/ad-orientem",
+    "path": "data/presentation/reader-text-sung.v1.json",
+    "blob": "29dd8a6da521cf1c16b2c3d13005bd1e3bb76f25",
+    "form": "SUNG"
+  },
+  "upstream": {
+    "repo": "DivinumOfficium/divinum-officium",
+    "ref": "1766e470e44d124eca3079e84709862ee8dfc7e0",
+    "sources": {
+      "ordinary": {
+        "path": "web/www/missa/Portugues/Ordo/Ordo.txt",
+        "blob": "4c8d1fc3a12f6f97d71b58a7f90e863652890be1"
+      },
+      "communion": {
+        "path": "web/www/missa/Portugues/Ordo/Communio.txt",
+        "blob": "ac98e79be3f917221f6461f0ac3d4561d247cbd6"
+      },
+      "prayers": {
+        "path": "web/www/missa/Portugues/Ordo/Prayers.txt",
+        "blob": "a776bd4f401ef9173a46c99c7cd46b0cc1b45d99"
+      }
+    }
+  },
+  "summary": {
+    "canonicalEntries": 280,
+    "numericCues": 279,
+    "guideEntries": 1,
+    "candidateGroups": 179,
+    "counts": {
+      "DIRECT_CANDIDATE": 110,
+      "INLINE_RUBRIC_REVIEW": 6,
+      "CANONICAL_ACTION_ONLY": 13,
+      "PROPER_RUNTIME": 19,
+      "GROUPED_BOUNDARY_REVIEW": 81,
+      "REUSED_FORMULA_REVIEW": 9,
+      "FORM_VARIANT_REVIEW": 2,
+      "DYNAMIC_GOSPEL_HEADING": 1,
+      "SECTION_LOOKUP_REQUIRED": 2,
+      "TEXT_VARIANCE_REVIEW": 1,
+      "INTERLEAVED_CANONICAL_ACTION": 7,
+      "MACRO_DEPENDENCY": 6,
+      "INTERLEAVED_RUBRIC_REVIEW": 8,
+      "CONDITIONAL_TEXT_REVIEW": 3,
+      "OPTIONAL_LOCAL_CUSTOM": 7,
+      "SOURCE_ONLY_OR_PLACEHOLDER": 4,
+      "GUIDE_ONLY": 1
+    }
+  },
+  "policy": "Raw witness excerpts retain original spelling, roles, markup and known mistakes. Not normalized renderable text. Every group held; exact cue alignment, textual comparison, rights and form qualification remain required. No ceremonial state copied from upstream.",
+  "rows": [
+    {
+      "cueIds": [
+        "AO.SM.C0001"
+      ],
+      "source": {
+        "key": "ordinary",
+        "startLine": 5,
+        "endLine": 5
+      },
+      "status": "DIRECT_CANDIDATE",
+      "note": null,
+      "runtimeAllowed": false,
+      "rawWitnessLines": [
+        "v. Em nome do Pai, + e do Filho, e do Espírito Santo. Amém."
+      ]
+    },
+    {
+      "cueIds": [
+        "AO.SM.C0002"
+      ],
+      "source": {
+        "key": "ordinary",
+        "startLine": 11,
+        "endLine": 11
+      },
+      "status": "DIRECT_CANDIDATE",
+      "note": null,
+      "runtimeAllowed": false,
+      "rawWitnessLines": [
+        "P. Eu irei até ao altar de Deus."
+      ]
+    },
+    {
+      "cueIds": [
+        "AO.SM.C0003"
+      ],
+      "source": {
+        "key": "ordinary",
+        "startLine": 12,
+        "endLine": 12
+      },
+      "status": "DIRECT_CANDIDATE",
+      "note": null,
+      "runtimeAllowed": false,
+      "rawWitnessLines": [
+        "S. Até Deus, que é a alegria da minha juventude."
+      ]
+    },
+    {
+      "cueIds": [
+        "AO.SM.C0004"
+      ],
+      "source": {
+        "key": "ordinary",
+        "startLine": 16,
+        "endLine": 16
+      },
+      "status": "DIRECT_CANDIDATE",
+      "note": null,
+      "runtimeAllowed": false,
+      "rawWitnessLines": [
+        "P. Julgai-me, ó Deus, e defendei a minha causa da gente infiel; livrai-me do homem iníquo e ardiloso."
+      ]
+    },
+    {
+      "cueIds": [
+        "AO.SM.C0005"
+      ],
+      "source": {
+        "key": "ordinary",
+        "startLine": 17,
+        "endLine": 17
+      },
+      "status": "DIRECT_CANDIDATE",
+      "note": null,
+      "runtimeAllowed": false,
+      "rawWitnessLines": [
+        "S. Pois que Vós, ó Deus, sois a minha fortaleza, porque me repelistes? Porque ando triste enquanto o meu inimigo me aflige?"
+      ]
+    },
+    {
+      "cueIds": [
+        "AO.SM.C0006"
+      ],
+      "source": {
+        "key": "ordinary",
+        "startLine": 18,
+        "endLine": 18
+      },
+      "status": "DIRECT_CANDIDATE",
+      "note": null,
+      "runtimeAllowed": false,
+      "rawWitnessLines": [
+        "P. Enviai a vossa luz e a vossa verdade; elas me guiarão e conduzirão até ao vosso santo monte, até aos vossos tabernáculos."
+      ]
+    },
+    {
+      "cueIds": [
+        "AO.SM.C0007"
+      ],
+      "source": {
+        "key": "ordinary",
+        "startLine": 19,
+        "endLine": 19
+      },
+      "status": "DIRECT_CANDIDATE",
+      "note": null,
+      "runtimeAllowed": false,
+      "rawWitnessLines": [
+        "S. E irei até ao Altar de Deus; até Deus, que é a alegria da minha juventude."
+      ]
+    },
+    {
+      "cueIds": [
+        "AO.SM.C0008"
+      ],
+      "source": {
+        "key": "ordinary",
+        "startLine": 20,
+        "endLine": 20
+      },
+      "status": "DIRECT_CANDIDATE",
+      "note": null,
+      "runtimeAllowed": false,
+      "rawWitnessLines": [
+        "P. Ó Deus, ó meu Deus, louvar-Vos-ei com a cítara. Porque estás triste, ó minha alma? Porque te perturbas?"
+      ]
+    },
+    {
+      "cueIds": [
+        "AO.SM.C0009"
+      ],
+      "source": {
+        "key": "ordinary",
+        "startLine": 21,
+        "endLine": 21
+      },
+      "status": "DIRECT_CANDIDATE",
+      "note": null,
+      "runtimeAllowed": false,
+      "rawWitnessLines": [
+        "S. Confia em Deus, pois ainda O louvarei. Ele é a minha salvação e o meu Deus."
+      ]
+    },
+    {
+      "cueIds": [
+        "AO.SM.C0010"
+      ],
+      "source": {
+        "key": "ordinary",
+        "startLine": 22,
+        "endLine": 22
+      },
+      "status": "DIRECT_CANDIDATE",
+      "note": null,
+      "runtimeAllowed": false,
+      "rawWitnessLines": [
+        "P. Glória ao Pai, e ao Filho, e ao Espírito Santo."
+      ]
+    },
+    {
+      "cueIds": [
+        "AO.SM.C0011"
+      ],
+      "source": {
+        "key": "ordinary",
+        "startLine": 23,
+        "endLine": 23
+      },
+      "status": "DIRECT_CANDIDATE",
+      "note": null,
+      "runtimeAllowed": false,
+      "rawWitnessLines": [
+        "S. Como era no princípio, agora e sempre, e por todos os séculos dos séculos. Amém."
+      ]
+    },
+    {
+      "cueIds": [
+        "AO.SM.C0012"
+      ],
+      "source": {
+        "key": "ordinary",
+        "startLine": 25,
+        "endLine": 25
+      },
+      "status": "DIRECT_CANDIDATE",
+      "note": null,
+      "runtimeAllowed": false,
+      "rawWitnessLines": [
+        "P. Eu irei até ao altar de Deus."
+      ]
+    },
+    {
+      "cueIds": [
+        "AO.SM.C0013"
+      ],
+      "source": {
+        "key": "ordinary",
+        "startLine": 26,
+        "endLine": 26
+      },
+      "status": "DIRECT_CANDIDATE",
+      "note": null,
+      "runtimeAllowed": false,
+      "rawWitnessLines": [
+        "S. Até Deus, que é a alegria da minha juventude."
+      ]
+    },
+    {
+      "cueIds": [
+        "AO.SM.C0014"
+      ],
+      "source": {
+        "key": "ordinary",
+        "startLine": 29,
+        "endLine": 29
+      },
+      "status": "DIRECT_CANDIDATE",
+      "note": null,
+      "runtimeAllowed": false,
+      "rawWitnessLines": [
+        "P. O nosso auxílio está + no nome do Senhor."
+      ]
+    },
+    {
+      "cueIds": [
+        "AO.SM.C0015"
+      ],
+      "source": {
+        "key": "ordinary",
+        "startLine": 30,
+        "endLine": 30
+      },
+      "status": "DIRECT_CANDIDATE",
+      "note": null,
+      "runtimeAllowed": false,
+      "rawWitnessLines": [
+        "S. Que criou o céu e a terra."
+      ]
+    },
+    {
+      "cueIds": [
+        "AO.SM.C0016"
+      ],
+      "source": {
+        "key": "ordinary",
+        "startLine": 32,
+        "endLine": 35
+      },
+      "status": "INLINE_RUBRIC_REVIEW",
+      "note": null,
+      "runtimeAllowed": false,
+      "rawWitnessLines": [
+        "P. Eu me confesso a Deus, todo-poderoso, à bem-aventurada sempre Virgem Maria, ~",
+        "ao bem-aventurado S. Miguel Arcanjo, ao bem-aventurado S. João Baptista, ~",
+        "aos Santos Apóstolos S. Pedro e S. Paulo, a todos os santos, e a vós, irmãos: ~",
+        "que pequei muitas vezes por pensamentos, palavras e obras: (aqui baterá no peito três vezes, dizendo:)"
+      ]
+    },
+    {
+      "cueIds": [
+        "AO.SM.C0017"
+      ],
+      "source": {
+        "key": "ordinary",
+        "startLine": 36,
+        "endLine": 36
+      },
+      "status": "DIRECT_CANDIDATE",
+      "note": null,
+      "runtimeAllowed": false,
+      "rawWitnessLines": [
+        "Por minha culpa, por minha culpa, por minha tão grande culpa."
+      ]
+    },
+    {
+      "cueIds": [
+        "AO.SM.C0018"
+      ],
+      "source": {
+        "key": "ordinary",
+        "startLine": 37,
+        "endLine": 39
+      },
+      "status": "DIRECT_CANDIDATE",
+      "note": null,
+      "runtimeAllowed": false,
+      "rawWitnessLines": [
+        "Portanto, rogo à bem-aventurada sempre Virgem Maria, ao bem-aventurado S. Miguel Arcanjo, ~",
+        "ao bem-aventurado S. João Baptista, aos Santos Apóstolos S. Pedro e S. Paulo, ~",
+        "a todos os Santos e a vós, irmãos, que rogueis por mim a Deus, Nosso Senhor."
+      ]
+    },
+    {
+      "cueIds": [
+        "AO.SM.C0019"
+      ],
+      "source": {
+        "key": "ordinary",
+        "startLine": 40,
+        "endLine": 40
+      },
+      "status": "DIRECT_CANDIDATE",
+      "note": null,
+      "runtimeAllowed": false,
+      "rawWitnessLines": [
+        "S. Compadeça-se de ti o Senhor omnipotente; perdoe os teus pecados e te guie até à vida eterna."
+      ]
+    },
+    {
+      "cueIds": [
+        "AO.SM.C0020"
+      ],
+      "source": {
+        "key": "ordinary",
+        "startLine": 42,
+        "endLine": 42
+      },
+      "status": "DIRECT_CANDIDATE",
+      "note": null,
+      "runtimeAllowed": false,
+      "rawWitnessLines": [
+        "P. Amém."
+      ]
+    },
+    {
+      "cueIds": [
+        "AO.SM.C0021"
+      ],
+      "source": {
+        "key": "ordinary",
+        "startLine": 44,
+        "endLine": 47
+      },
+      "status": "INLINE_RUBRIC_REVIEW",
+      "note": null,
+      "runtimeAllowed": false,
+      "rawWitnessLines": [
+        "S. Eu me confesso a Deus, todo-poderoso, à bem-aventurada sempre Virgem Maria, ~",
+        "ao bem-aventurado S. Miguel Arcanjo, ao bem-aventurado S. João Baptista, ~",
+        "aos Santos Apóstolos S. Pedro e S. Paulo, a todos os santos, e a vós, Padre: ~",
+        "que pequei muitas vezes por pensamentos, palavras e obras: (aqui baterá no peito três vezes, dizendo:)"
+      ]
+    },
+    {
+      "cueIds": [
+        "AO.SM.C0022"
+      ],
+      "source": {
+        "key": "ordinary",
+        "startLine": 48,
+        "endLine": 48
+      },
+      "status": "DIRECT_CANDIDATE",
+      "note": null,
+      "runtimeAllowed": false,
+      "rawWitnessLines": [
+        "Por minha culpa, por minha culpa, por minha tão grande culpa."
+      ]
+    },
+    {
+      "cueIds": [
+        "AO.SM.C0023"
+      ],
+      "source": {
+        "key": "ordinary",
+        "startLine": 49,
+        "endLine": 51
+      },
+      "status": "DIRECT_CANDIDATE",
+      "note": null,
+      "runtimeAllowed": false,
+      "rawWitnessLines": [
+        "Portanto, rogo à bem-aventurada sempre Virgem Maria, ao bem-aventurado S. Miguel Arcanjo, ~",
+        "ao bem-aventurado S. João Baptista, aos Santos Apóstolos S. Pedro e S. Paulo, ~",
+        "a todos os Santos e a vós, Padre, que rogueis por mim a Deus, Nosso Senhor."
+      ]
+    },
+    {
+      "cueIds": [
+        "AO.SM.C0024"
+      ],
+      "source": {
+        "key": "ordinary",
+        "startLine": 53,
+        "endLine": 53
+      },
+      "status": "DIRECT_CANDIDATE",
+      "note": null,
+      "runtimeAllowed": false,
+      "rawWitnessLines": [
+        "P. Compadeça-se de vós o Senhor omnipotente; perdoe os vossos pecados e vos guie até à vida eterna."
+      ]
+    },
+    {
+      "cueIds": [
+        "AO.SM.C0025"
+      ],
+      "source": {
+        "key": "ordinary",
+        "startLine": 54,
+        "endLine": 54
+      },
+      "status": "DIRECT_CANDIDATE",
+      "note": null,
+      "runtimeAllowed": false,
+      "rawWitnessLines": [
+        "S. Amém."
+      ]
+    },
+    {
+      "cueIds": [
+        "AO.SM.C0026"
+      ],
+      "source": {
+        "key": "ordinary",
+        "startLine": 56,
+        "endLine": 56
+      },
+      "status": "DIRECT_CANDIDATE",
+      "note": null,
+      "runtimeAllowed": false,
+      "rawWitnessLines": [
+        "P. Que o Senhor + omnipotente e misericordioso nos conceda o perdão, a absolvição e a remissão dos nossos pecados."
+      ]
+    },
+    {
+      "cueIds": [
+        "AO.SM.C0027"
+      ],
+      "source": {
+        "key": "ordinary",
+        "startLine": 57,
+        "endLine": 57
+      },
+      "status": "DIRECT_CANDIDATE",
+      "note": null,
+      "runtimeAllowed": false,
+      "rawWitnessLines": [
+        "S. Amém."
+      ]
+    },
+    {
+      "cueIds": [
+        "AO.SM.C0028"
+      ],
+      "source": {
+        "key": "ordinary",
+        "startLine": 60,
+        "endLine": 60
+      },
+      "status": "DIRECT_CANDIDATE",
+      "note": null,
+      "runtimeAllowed": false,
+      "rawWitnessLines": [
+        "P. Ó Deus, volvei-Vos para nós, e alcançaremos a vida."
+      ]
+    },
+    {
+      "cueIds": [
+        "AO.SM.C0029"
+      ],
+      "source": {
+        "key": "ordinary",
+        "startLine": 61,
+        "endLine": 61
+      },
+      "status": "DIRECT_CANDIDATE",
+      "note": null,
+      "runtimeAllowed": false,
+      "rawWitnessLines": [
+        "S. E o vosso povo alegrar-se-á em Vós."
+      ]
+    },
+    {
+      "cueIds": [
+        "AO.SM.C0030"
+      ],
+      "source": {
+        "key": "ordinary",
+        "startLine": 62,
+        "endLine": 62
+      },
+      "status": "DIRECT_CANDIDATE",
+      "note": null,
+      "runtimeAllowed": false,
+      "rawWitnessLines": [
+        "P. Mostrai-nos, Senhor, a vossa misericórdia."
+      ]
+    },
+    {
+      "cueIds": [
+        "AO.SM.C0031"
+      ],
+      "source": {
+        "key": "ordinary",
+        "startLine": 63,
+        "endLine": 63
+      },
+      "status": "DIRECT_CANDIDATE",
+      "note": null,
+      "runtimeAllowed": false,
+      "rawWitnessLines": [
+        "S. E concedei-nos a vossa salvação."
+      ]
+    },
+    {
+      "cueIds": [
+        "AO.SM.C0032"
+      ],
+      "source": {
+        "key": "ordinary",
+        "startLine": 64,
+        "endLine": 64
+      },
+      "status": "DIRECT_CANDIDATE",
+      "note": null,
+      "runtimeAllowed": false,
+      "rawWitnessLines": [
+        "P. Ouvi, Senhor, a minha oração."
+      ]
+    },
+    {
+      "cueIds": [
+        "AO.SM.C0033"
+      ],
+      "source": {
+        "key": "ordinary",
+        "startLine": 65,
+        "endLine": 65
+      },
+      "status": "DIRECT_CANDIDATE",
+      "note": null,
+      "runtimeAllowed": false,
+      "rawWitnessLines": [
+        "S. E que o meu clamor chegue até Vós."
+      ]
+    },
+    {
+      "cueIds": [
+        "AO.SM.C0034"
+      ],
+      "source": {
+        "key": "ordinary",
+        "startLine": 66,
+        "endLine": 66
+      },
+      "status": "DIRECT_CANDIDATE",
+      "note": null,
+      "runtimeAllowed": false,
+      "rawWitnessLines": [
+        "P. O Senhor esteja convosco."
+      ]
+    },
+    {
+      "cueIds": [
+        "AO.SM.C0035"
+      ],
+      "source": {
+        "key": "ordinary",
+        "startLine": 67,
+        "endLine": 67
+      },
+      "status": "DIRECT_CANDIDATE",
+      "note": null,
+      "runtimeAllowed": false,
+      "rawWitnessLines": [
+        "S. E com o teu espírito."
+      ]
+    },
+    {
+      "cueIds": [
+        "AO.SM.C0036"
+      ],
+      "source": {
+        "key": "ordinary",
+        "startLine": 69,
+        "endLine": 69
+      },
+      "status": "DIRECT_CANDIDATE",
+      "note": null,
+      "runtimeAllowed": false,
+      "rawWitnessLines": [
+        "v. Oremos."
+      ]
+    },
+    {
+      "cueIds": [
+        "AO.SM.C0037"
+      ],
+      "source": {
+        "key": "ordinary",
+        "startLine": 70,
+        "endLine": 72
+      },
+      "status": "DIRECT_CANDIDATE",
+      "note": null,
+      "runtimeAllowed": false,
+      "rawWitnessLines": [
+        "v. Afastai de nós, Senhor, Vos imploramos, as nossas iniquidades, ~",
+        "para que mereçamos entrar no santuário com as almas purificadas. ~",
+        "Por Cristo, Nosso Senhor. Amém."
+      ]
+    },
+    {
+      "cueIds": [
+        "AO.SM.C0038",
+        "AO.SM.C0039"
+      ],
+      "source": {
+        "key": "ordinary",
+        "startLine": 74,
+        "endLine": 75
+      },
+      "status": "INLINE_RUBRIC_REVIEW",
+      "note": "Inline kiss rubric; different source word order.",
+      "runtimeAllowed": false,
+      "rawWitnessLines": [
+        "v. Vos pedimos, Senhor, pelos méritos dos vossos Santos, cujas relíquias estão aqui (beija o altar), ~",
+        "e de todos os Santos, que Vos digneis perdoar os nossos pecados. Amém."
+      ]
+    },
+    {
+      "cueIds": [
+        "AO.SM.C0040"
+      ],
+      "source": {
+        "key": "ordinary",
+        "startLine": 82,
+        "endLine": 82
+      },
+      "status": "DIRECT_CANDIDATE",
+      "note": null,
+      "runtimeAllowed": false,
+      "rawWitnessLines": [
+        "Sê abençoado + por Aquele por cuja honra és queimado. Amém."
+      ]
+    },
+    {
+      "cueIds": [
+        "AO.SM.C0041"
+      ],
+      "source": null,
+      "status": "CANONICAL_ACTION_ONLY",
+      "note": null,
+      "runtimeAllowed": false
+    },
+    {
+      "cueIds": [
+        "AO.SM.C0042",
+        "AO.SM.C0043"
+      ],
+      "source": null,
+      "status": "PROPER_RUNTIME",
+      "note": null,
+      "runtimeAllowed": false
+    },
+    {
+      "cueIds": [
+        "AO.SM.C0044"
+      ],
+      "source": {
+        "key": "ordinary",
+        "startLine": 89,
+        "endLine": 89
+      },
+      "status": "DIRECT_CANDIDATE",
+      "note": null,
+      "runtimeAllowed": false,
+      "rawWitnessLines": [
+        "P. Senhor, tende piedade de nós."
+      ]
+    },
+    {
+      "cueIds": [
+        "AO.SM.C0045"
+      ],
+      "source": {
+        "key": "ordinary",
+        "startLine": 90,
+        "endLine": 90
+      },
+      "status": "DIRECT_CANDIDATE",
+      "note": null,
+      "runtimeAllowed": false,
+      "rawWitnessLines": [
+        "S. Senhor, tende piedade de nós."
+      ]
+    },
+    {
+      "cueIds": [
+        "AO.SM.C0046"
+      ],
+      "source": {
+        "key": "ordinary",
+        "startLine": 91,
+        "endLine": 91
+      },
+      "status": "DIRECT_CANDIDATE",
+      "note": null,
+      "runtimeAllowed": false,
+      "rawWitnessLines": [
+        "P. Senhor, tende piedade de nós."
+      ]
+    },
+    {
+      "cueIds": [
+        "AO.SM.C0047"
+      ],
+      "source": {
+        "key": "ordinary",
+        "startLine": 92,
+        "endLine": 92
+      },
+      "status": "DIRECT_CANDIDATE",
+      "note": null,
+      "runtimeAllowed": false,
+      "rawWitnessLines": [
+        "S. Cristo, tende piedade de nós."
+      ]
+    },
+    {
+      "cueIds": [
+        "AO.SM.C0048"
+      ],
+      "source": {
+        "key": "ordinary",
+        "startLine": 93,
+        "endLine": 93
+      },
+      "status": "DIRECT_CANDIDATE",
+      "note": null,
+      "runtimeAllowed": false,
+      "rawWitnessLines": [
+        "P. Cristo, tende piedade de nós."
+      ]
+    },
+    {
+      "cueIds": [
+        "AO.SM.C0049"
+      ],
+      "source": {
+        "key": "ordinary",
+        "startLine": 94,
+        "endLine": 94
+      },
+      "status": "DIRECT_CANDIDATE",
+      "note": null,
+      "runtimeAllowed": false,
+      "rawWitnessLines": [
+        "S. Cristo, tende piedade de nós."
+      ]
+    },
+    {
+      "cueIds": [
+        "AO.SM.C0050"
+      ],
+      "source": {
+        "key": "ordinary",
+        "startLine": 95,
+        "endLine": 95
+      },
+      "status": "DIRECT_CANDIDATE",
+      "note": null,
+      "runtimeAllowed": false,
+      "rawWitnessLines": [
+        "P. Senhor, tende piedade de nós."
+      ]
+    },
+    {
+      "cueIds": [
+        "AO.SM.C0051"
+      ],
+      "source": {
+        "key": "ordinary",
+        "startLine": 96,
+        "endLine": 96
+      },
+      "status": "DIRECT_CANDIDATE",
+      "note": null,
+      "runtimeAllowed": false,
+      "rawWitnessLines": [
+        "S. Senhor, tende piedade de nós."
+      ]
+    },
+    {
+      "cueIds": [
+        "AO.SM.C0052"
+      ],
+      "source": {
+        "key": "ordinary",
+        "startLine": 97,
+        "endLine": 97
+      },
+      "status": "DIRECT_CANDIDATE",
+      "note": null,
+      "runtimeAllowed": false,
+      "rawWitnessLines": [
+        "P. Senhor, tende piedade de nós."
+      ]
+    },
+    {
+      "cueIds": [
+        "AO.SM.C0053",
+        "AO.SM.C0054",
+        "AO.SM.C0055",
+        "AO.SM.C0056",
+        "AO.SM.C0057",
+        "AO.SM.C0058",
+        "AO.SM.C0059",
+        "AO.SM.C0060",
+        "AO.SM.C0061",
+        "AO.SM.C0062",
+        "AO.SM.C0063",
+        "AO.SM.C0064",
+        "AO.SM.C0065",
+        "AO.SM.C0066",
+        "AO.SM.C0067",
+        "AO.SM.C0068",
+        "AO.SM.C0069"
+      ],
+      "source": {
+        "key": "ordinary",
+        "startLine": 102,
+        "endLine": 110
+      },
+      "status": "GROUPED_BOUNDARY_REVIEW",
+      "note": "Gloria shared-line boundaries.",
+      "runtimeAllowed": false,
+      "rawWitnessLines": [
+        "v. Glória a Deus nas alturas e paz na terra aos homens de boa vontade. ~",
+        "Nós Vos louvamos. Nós Vos bendizemos. Nós Vos adoramos. Nós Vos glorificamos. ~",
+        "Nós Vos damos graças pela vossa imensa glória. ~",
+        "Ó Senhor Deus, Rei dos céus, Deus Pai todo-poderoso. ~",
+        "Senhor Jesus Cristo, Filho Unigénito, Senhor Deus, Cordeiro de Deus, Filho de Deus Pai. ~",
+        "Vós que tirais os pecados do mundo, tende misericórdia de nós. ~",
+        "Vós, que tirais os pecados do mundo, atendei a nossa súplica. ~",
+        "Vós, que estais sentado à direita do Pai, tende misericórdia de nós. ~",
+        "Só Vós sois o Santo; só Vós, o Senhor; só Vós, o Altíssimo, Jesus Cristo: com o Espírito Santo + na glória de Deus Pai. Amém."
+      ]
+    },
+    {
+      "cueIds": [
+        "AO.SM.C0070",
+        "AO.SM.C0071"
+      ],
+      "source": {
+        "key": "ordinary",
+        "startLine": 269,
+        "endLine": 270
+      },
+      "status": "REUSED_FORMULA_REVIEW",
+      "note": null,
+      "runtimeAllowed": false,
+      "rawWitnessLines": [
+        "P. O Senhor esteja convosco.",
+        "S. E com o teu espírito."
+      ]
+    },
+    {
+      "cueIds": [
+        "AO.SM.C0072"
+      ],
+      "source": {
+        "key": "prayers",
+        "startLine": 248,
+        "endLine": 248
+      },
+      "status": "REUSED_FORMULA_REVIEW",
+      "note": null,
+      "runtimeAllowed": false,
+      "rawWitnessLines": [
+        "v. Oremos"
+      ]
+    },
+    {
+      "cueIds": [
+        "AO.SM.C0073",
+        "AO.SM.C0074",
+        "AO.SM.C0075",
+        "AO.SM.C0076",
+        "AO.SM.C0077",
+        "AO.SM.C0078"
+      ],
+      "source": null,
+      "status": "PROPER_RUNTIME",
+      "note": null,
+      "runtimeAllowed": false
+    },
+    {
+      "cueIds": [
+        "AO.SM.C0079",
+        "AO.SM.C0080"
+      ],
+      "source": {
+        "key": "ordinary",
+        "startLine": 145,
+        "endLine": 150
+      },
+      "status": "FORM_VARIANT_REVIEW",
+      "note": "Low form witness, separate solemn/Requiem variants required.",
+      "runtimeAllowed": false,
+      "rawWitnessLines": [
+        "v. Ó omnipotente Deus, assim como purificastes os lábios do Profeta Isaías com uma brasa de fogo, ~",
+        "assim também purificais agora o meu coração e os meus lábios. ~",
+        "Dignai-Vos, pela vossa benigna misericórdia, purificar-me inteiramente, ~",
+        "para que possa anunciar dignamente o vosso Evangelho. Amém.",
+        "v. Dignai-Vos, Senhor, abençoar-me. Que o Senhor esteja no meu coração e nos meus lábios, ~",
+        "para que possa anunciar digna e devidamente o seu Evangelho. Amém."
+      ]
+    },
+    {
+      "cueIds": [
+        "AO.SM.C0081"
+      ],
+      "source": null,
+      "status": "CANONICAL_ACTION_ONLY",
+      "note": null,
+      "runtimeAllowed": false
+    },
+    {
+      "cueIds": [
+        "AO.SM.C0082",
+        "AO.SM.C0083"
+      ],
+      "source": {
+        "key": "ordinary",
+        "startLine": 152,
+        "endLine": 153
+      },
+      "status": "REUSED_FORMULA_REVIEW",
+      "note": null,
+      "runtimeAllowed": false,
+      "rawWitnessLines": [
+        "P. O Senhor esteja convosco.",
+        "S. E com o teu espírito"
+      ]
+    },
+    {
+      "cueIds": [
+        "AO.SM.C0084"
+      ],
+      "source": null,
+      "status": "DYNAMIC_GOSPEL_HEADING",
+      "note": null,
+      "runtimeAllowed": false
+    },
+    {
+      "cueIds": [
+        "AO.SM.C0085"
+      ],
+      "source": null,
+      "status": "SECTION_LOOKUP_REQUIRED",
+      "note": "Gloria tibi",
+      "runtimeAllowed": false
+    },
+    {
+      "cueIds": [
+        "AO.SM.C0086",
+        "AO.SM.C0087",
+        "AO.SM.C0088"
+      ],
+      "source": null,
+      "status": "PROPER_RUNTIME",
+      "note": null,
+      "runtimeAllowed": false
+    },
+    {
+      "cueIds": [
+        "AO.SM.C0089",
+        "AO.SM.C0090",
+        "AO.SM.C0091",
+        "AO.SM.C0092",
+        "AO.SM.C0093",
+        "AO.SM.C0094",
+        "AO.SM.C0095",
+        "AO.SM.C0096",
+        "AO.SM.C0097",
+        "AO.SM.C0098",
+        "AO.SM.C0099",
+        "AO.SM.C0100",
+        "AO.SM.C0101",
+        "AO.SM.C0102",
+        "AO.SM.C0103",
+        "AO.SM.C0104",
+        "AO.SM.C0105"
+      ],
+      "source": {
+        "key": "ordinary",
+        "startLine": 171,
+        "endLine": 185
+      },
+      "status": "GROUPED_BOUNDARY_REVIEW",
+      "note": "Nicene Creed; gesture marker and shared cue boundaries.",
+      "runtimeAllowed": false,
+      "rawWitnessLines": [
+        "v. Creio em um só Deus. Pai, todo-poderoso, ~",
+        "criador do Céu e da Terra, de todas as coisas visíveis e invisíveis. ~",
+        "E creio num só Senhor, Jesus Cristo, Filho Unigénito de Deus, nascido do Pai antes de todos os séculos. ~",
+        "Deus de Deus, Luz da Luz, Deus verdadeiro de Deus verdadeiro. ~",
+        "Gerado, não criado, consubstancial ao Pai: por Ele todas as coisas foram feitas. ~",
+        "E por nós, homens, e para nossa salvação desceu dos céus. (todos se ajoelham.) ~",
+        "E encarnou pelo Espírito Santo, no seio da Virgem Maria: E foi feito homem. ~",
+        "Também por nós foi crucificado sob Pôncio Pilatos, padeceu e foi sepultado. ~",
+        "Ressuscitou ao terceiro dia, conforme as Escrituras, e subiu aos céus, onde está sentado à direita do Pai. ~",
+        "De novo há-de vir em sua glória, para julgar os vivos e os mortos; e o seu reino não terá fim. ~",
+        "Creio no Espírito Santo, Senhor que dá a vida, e procede do Pai e do Filho; ~",
+        "e com o Pai e o Filho é adorado e glorificado: Ele que falou pelos Profetas. ~",
+        "Creio na Igreja una, santa, católica e apostólica. ~",
+        "Confesso um só baptismo para a remissão dos pecados, espero a ressurreição dos mortos, ~",
+        "e + a vida do mundo que há-de vir. Amém."
+      ]
+    },
+    {
+      "cueIds": [
+        "AO.SM.C0106"
+      ],
+      "source": {
+        "key": "ordinary",
+        "startLine": 189,
+        "endLine": 189
+      },
+      "status": "DIRECT_CANDIDATE",
+      "note": null,
+      "runtimeAllowed": false,
+      "rawWitnessLines": [
+        "P. O Senhor esteja convosco."
+      ]
+    },
+    {
+      "cueIds": [
+        "AO.SM.C0107"
+      ],
+      "source": {
+        "key": "ordinary",
+        "startLine": 190,
+        "endLine": 190
+      },
+      "status": "DIRECT_CANDIDATE",
+      "note": null,
+      "runtimeAllowed": false,
+      "rawWitnessLines": [
+        "S. E com o teu espírito"
+      ]
+    },
+    {
+      "cueIds": [
+        "AO.SM.C0108"
+      ],
+      "source": {
+        "key": "ordinary",
+        "startLine": 192,
+        "endLine": 192
+      },
+      "status": "DIRECT_CANDIDATE",
+      "note": null,
+      "runtimeAllowed": false,
+      "rawWitnessLines": [
+        "v. Oremos."
+      ]
+    },
+    {
+      "cueIds": [
+        "AO.SM.C0109"
+      ],
+      "source": null,
+      "status": "PROPER_RUNTIME",
+      "note": null,
+      "runtimeAllowed": false
+    },
+    {
+      "cueIds": [
+        "AO.SM.C0110"
+      ],
+      "source": {
+        "key": "ordinary",
+        "startLine": 196,
+        "endLine": 199
+      },
+      "status": "DIRECT_CANDIDATE",
+      "note": null,
+      "runtimeAllowed": false,
+      "rawWitnessLines": [
+        "v. Recebei, ó Pai santo, Deus omnipotente e eterno, esta hóstia imaculada, que eu, vosso indigno servo, Vos ofereço, ~",
+        "ó meu Deus vivo e verdadeiro, pelos meus inumeráveis pecados, ofensas e negligências, por todos os assistentes ~",
+        "e por todos os cristãos vivos e mortos, a fim de que sirva de proveito para a minha salvação, ~",
+        "para a deles e para a vida eterna. Amém."
+      ]
+    },
+    {
+      "cueIds": [
+        "AO.SM.C0111"
+      ],
+      "source": null,
+      "status": "CANONICAL_ACTION_ONLY",
+      "note": null,
+      "runtimeAllowed": false
+    },
+    {
+      "cueIds": [
+        "AO.SM.C0112",
+        "AO.SM.C0113"
+      ],
+      "source": {
+        "key": "ordinary",
+        "startLine": 202,
+        "endLine": 205
+      },
+      "status": "GROUPED_BOUNDARY_REVIEW",
+      "note": "Requiem cross omission governed by canonical state.",
+      "runtimeAllowed": false,
+      "rawWitnessLines": [
+        "v. Ó Deus, + que maravilhosamente criastes a dignidade da natureza humana e que mais prodigiosamente ainda a reformastes, ~",
+        "permiti que pela mistura simbólica desta água e deste vinho sejamos participantes da divindade ~",
+        "daquele que quis assumir a nossa humanidade, Jesus Cristo, vosso Filho, Nosso Senhor, que, sendo Deus, ~",
+        "vive e reina convosco na unidade do Espírito Santo, por todos os séculos dos séculos. Amém."
+      ]
+    },
+    {
+      "cueIds": [
+        "AO.SM.C0114"
+      ],
+      "source": {
+        "key": "ordinary",
+        "startLine": 211,
+        "endLine": 212
+      },
+      "status": "DIRECT_CANDIDATE",
+      "note": null,
+      "runtimeAllowed": false,
+      "rawWitnessLines": [
+        "v. Nós Vos oferecemos, Senhor, o Cálice da salvação; e Vos suplicamos que misericordiosamente o façais subir, ~",
+        "como suave perfume, diante da vossa divina majestade, para a nossa salvação e de todo o mundo. Amém."
+      ]
+    },
+    {
+      "cueIds": [
+        "AO.SM.C0115"
+      ],
+      "source": null,
+      "status": "CANONICAL_ACTION_ONLY",
+      "note": null,
+      "runtimeAllowed": false
+    },
+    {
+      "cueIds": [
+        "AO.SM.C0116"
+      ],
+      "source": {
+        "key": "ordinary",
+        "startLine": 214,
+        "endLine": 215
+      },
+      "status": "DIRECT_CANDIDATE",
+      "note": null,
+      "runtimeAllowed": false,
+      "rawWitnessLines": [
+        "v. Em humildade e contrição, sejamos recebidos por Vós, Senhor; ~",
+        "e assim este sacrifício, ó Deus, se torne agradável aos vossos olhos."
+      ]
+    },
+    {
+      "cueIds": [
+        "AO.SM.C0117"
+      ],
+      "source": null,
+      "status": "CANONICAL_ACTION_ONLY",
+      "note": null,
+      "runtimeAllowed": false
+    },
+    {
+      "cueIds": [
+        "AO.SM.C0118",
+        "AO.SM.C0119"
+      ],
+      "source": {
+        "key": "ordinary",
+        "startLine": 217,
+        "endLine": 217
+      },
+      "status": "GROUPED_BOUNDARY_REVIEW",
+      "note": null,
+      "runtimeAllowed": false,
+      "rawWitnessLines": [
+        "v. Vinde, ó Santificador omnipotente, Deus eterno, e abençoai + este sacrifício, preparado para a glória do vosso Santo Nome."
+      ]
+    },
+    {
+      "cueIds": [
+        "AO.SM.C0120"
+      ],
+      "source": {
+        "key": "ordinary",
+        "startLine": 222,
+        "endLine": 223
+      },
+      "status": "DIRECT_CANDIDATE",
+      "note": null,
+      "runtimeAllowed": false,
+      "rawWitnessLines": [
+        "v. Dignai-Vos Senhor, pela intercessão do bem-aventurado Arcanjo Miguel, que está de pé à direita do altar do incenso, ~",
+        "e de todos os vossos eleitos, abençoar + este incenso e aceitá-lo como odor de suavidade. Por Cristo, Senhor nosso. Amém."
+      ]
+    },
+    {
+      "cueIds": [
+        "AO.SM.C0121"
+      ],
+      "source": {
+        "key": "ordinary",
+        "startLine": 225,
+        "endLine": 225
+      },
+      "status": "DIRECT_CANDIDATE",
+      "note": null,
+      "runtimeAllowed": false,
+      "rawWitnessLines": [
+        "v. Que este incenso, por Vós abençoado, suba até Vós, Senhor; e desça sobre nós a vossa misericórdia."
+      ]
+    },
+    {
+      "cueIds": [
+        "AO.SM.C0122"
+      ],
+      "source": {
+        "key": "ordinary",
+        "startLine": 228,
+        "endLine": 230
+      },
+      "status": "TEXT_VARIANCE_REVIEW",
+      "note": "Last Psalm verse wording differs.",
+      "runtimeAllowed": false,
+      "rawWitnessLines": [
+        "v. Suba como incenso até Vós, Senhor, a minha oração: a elevação das minhas mãos seja como o sacrifício vespertino. ~",
+        "Colocai, Senhor, uma guarda na minha boca, e uma porta à volta dos meus lábios. ~",
+        "Não deixes que o meu coração se deixe arrastar por palavras de maldade, procurando desculpas para pecar."
+      ]
+    },
+    {
+      "cueIds": [
+        "AO.SM.C0123"
+      ],
+      "source": {
+        "key": "ordinary",
+        "startLine": 232,
+        "endLine": 232
+      },
+      "status": "DIRECT_CANDIDATE",
+      "note": null,
+      "runtimeAllowed": false,
+      "rawWitnessLines": [
+        "v. Que o Senhor acenda em nós o fogo do seu amor e a chama da eterna caridade. Amém."
+      ]
+    },
+    {
+      "cueIds": [
+        "AO.SM.C0124"
+      ],
+      "source": null,
+      "status": "CANONICAL_ACTION_ONLY",
+      "note": null,
+      "runtimeAllowed": false
+    },
+    {
+      "cueIds": [
+        "AO.SM.C0125"
+      ],
+      "source": {
+        "key": "ordinary",
+        "startLine": 237,
+        "endLine": 243
+      },
+      "status": "DIRECT_CANDIDATE",
+      "note": null,
+      "runtimeAllowed": false,
+      "rawWitnessLines": [
+        "v. Lavarei as minhas mãos, como os inocentes, e rodearei, Senhor o vosso altar: ~",
+        "Para ouvir a voz dos vossos louvores e publicar todas as vossas maravilhas. ~",
+        "Amei, Senhor, o decoro da vossa casa e o lugar onde reside a vossa glória. ~",
+        "Não deixeis, ó meu Deus, que a minha alma se perca com os ímpios, nem a minha vida com os homens sanguinários, ~",
+        "que têm as mãos manchadas de iniquidades e a mão direita cheia de dádivas. ~",
+        "Pois que tenho vivido na inocência, salvai-me e tende misericórdia de mim. ~",
+        "Os meus pés continuam firmes no caminho direito: e hei-de bendizer-Vos, Senhor, em todas as assembleias."
+      ]
+    },
+    {
+      "cueIds": [
+        "AO.SM.C0126"
+      ],
+      "source": {
+        "key": "ordinary",
+        "startLine": 22,
+        "endLine": 22
+      },
+      "status": "DIRECT_CANDIDATE",
+      "note": null,
+      "runtimeAllowed": false,
+      "rawWitnessLines": [
+        "P. Glória ao Pai, e ao Filho, e ao Espírito Santo."
+      ]
+    },
+    {
+      "cueIds": [
+        "AO.SM.C0127"
+      ],
+      "source": {
+        "key": "ordinary",
+        "startLine": 23,
+        "endLine": 23
+      },
+      "status": "DIRECT_CANDIDATE",
+      "note": null,
+      "runtimeAllowed": false,
+      "rawWitnessLines": [
+        "S. Como era no princípio, agora e sempre, e por todos os séculos dos séculos. Amém."
+      ]
+    },
+    {
+      "cueIds": [
+        "AO.SM.C0128"
+      ],
+      "source": {
+        "key": "ordinary",
+        "startLine": 248,
+        "endLine": 252
+      },
+      "status": "DIRECT_CANDIDATE",
+      "note": null,
+      "runtimeAllowed": false,
+      "rawWitnessLines": [
+        "v. Recebei, ó Santíssima Trindade, esta oblação, que Vos oferecemos em memória da Paixão, da Ressurreição ~",
+        "e da Ascensão de Nosso Senhor Jesus Cristo: e em honra da bem-aventurada sempre Virgem Maria, do bem-aventurado João Baptista ~",
+        "e dos Santos Apóstolos Pedro e Paulo, e destes, que estão aqui, e de todos os Santos: para que esta oblação ~",
+        "lhes sirva de glória e a nós de salvação: e aqueles, cuja memória honramos na terra, se dignem interceder por nós no céu. ~",
+        "Pelo mesmo Jesus Cristo, Nosso Senhor. Amém."
+      ]
+    },
+    {
+      "cueIds": [
+        "AO.SM.C0129"
+      ],
+      "source": null,
+      "status": "CANONICAL_ACTION_ONLY",
+      "note": null,
+      "runtimeAllowed": false
+    },
+    {
+      "cueIds": [
+        "AO.SM.C0130",
+        "AO.SM.C0131"
+      ],
+      "source": {
+        "key": "ordinary",
+        "startLine": 255,
+        "endLine": 255
+      },
+      "status": "GROUPED_BOUNDARY_REVIEW",
+      "note": null,
+      "runtimeAllowed": false,
+      "rawWitnessLines": [
+        "P. Orai, meus irmãos, a fim de que o meu sacrifício, que é também vosso, seja recebido por Deus Pai omnipotente."
+      ]
+    },
+    {
+      "cueIds": [
+        "AO.SM.C0132"
+      ],
+      "source": {
+        "key": "ordinary",
+        "startLine": 257,
+        "endLine": 258
+      },
+      "status": "DIRECT_CANDIDATE",
+      "note": null,
+      "runtimeAllowed": false,
+      "rawWitnessLines": [
+        "S. Que o Senhor receba pelas tuas mãos este sacrifício para a honra e glória do seu Nome, ~",
+        "e também para a nossa utilidade e de toda sua santa Igreja."
+      ]
+    },
+    {
+      "cueIds": [
+        "AO.SM.C0133"
+      ],
+      "source": {
+        "key": "ordinary",
+        "startLine": 260,
+        "endLine": 260
+      },
+      "status": "DIRECT_CANDIDATE",
+      "note": null,
+      "runtimeAllowed": false,
+      "rawWitnessLines": [
+        "P. Amém."
+      ]
+    },
+    {
+      "cueIds": [
+        "AO.SM.C0134"
+      ],
+      "source": null,
+      "status": "PROPER_RUNTIME",
+      "note": null,
+      "runtimeAllowed": false
+    },
+    {
+      "cueIds": [
+        "AO.SM.C0135",
+        "AO.SM.C0136"
+      ],
+      "source": {
+        "key": "ordinary",
+        "startLine": 373,
+        "endLine": 374
+      },
+      "status": "REUSED_FORMULA_REVIEW",
+      "note": null,
+      "runtimeAllowed": false,
+      "rawWitnessLines": [
+        "P. Por todos os séculos dos séculos.",
+        "S. Amém."
+      ]
+    },
+    {
+      "cueIds": [
+        "AO.SM.C0137"
+      ],
+      "source": {
+        "key": "ordinary",
+        "startLine": 269,
+        "endLine": 269
+      },
+      "status": "DIRECT_CANDIDATE",
+      "note": null,
+      "runtimeAllowed": false,
+      "rawWitnessLines": [
+        "P. O Senhor esteja convosco."
+      ]
+    },
+    {
+      "cueIds": [
+        "AO.SM.C0138"
+      ],
+      "source": {
+        "key": "ordinary",
+        "startLine": 270,
+        "endLine": 270
+      },
+      "status": "DIRECT_CANDIDATE",
+      "note": null,
+      "runtimeAllowed": false,
+      "rawWitnessLines": [
+        "S. E com o teu espírito."
+      ]
+    },
+    {
+      "cueIds": [
+        "AO.SM.C0139"
+      ],
+      "source": {
+        "key": "ordinary",
+        "startLine": 271,
+        "endLine": 271
+      },
+      "status": "DIRECT_CANDIDATE",
+      "note": null,
+      "runtimeAllowed": false,
+      "rawWitnessLines": [
+        "P. Corações ao alto."
+      ]
+    },
+    {
+      "cueIds": [
+        "AO.SM.C0140"
+      ],
+      "source": {
+        "key": "ordinary",
+        "startLine": 272,
+        "endLine": 272
+      },
+      "status": "DIRECT_CANDIDATE",
+      "note": null,
+      "runtimeAllowed": false,
+      "rawWitnessLines": [
+        "S. Assim os temos para o Senhor."
+      ]
+    },
+    {
+      "cueIds": [
+        "AO.SM.C0141",
+        "AO.SM.C0142"
+      ],
+      "source": {
+        "key": "ordinary",
+        "startLine": 273,
+        "endLine": 273
+      },
+      "status": "GROUPED_BOUNDARY_REVIEW",
+      "note": null,
+      "runtimeAllowed": false,
+      "rawWitnessLines": [
+        "P. Demos graças ao Senhor, Nosso Deus."
+      ]
+    },
+    {
+      "cueIds": [
+        "AO.SM.C0143"
+      ],
+      "source": {
+        "key": "ordinary",
+        "startLine": 274,
+        "endLine": 274
+      },
+      "status": "DIRECT_CANDIDATE",
+      "note": null,
+      "runtimeAllowed": false,
+      "rawWitnessLines": [
+        "S. Assim é digno e justo."
+      ]
+    },
+    {
+      "cueIds": [
+        "AO.SM.C0144"
+      ],
+      "source": null,
+      "status": "PROPER_RUNTIME",
+      "note": null,
+      "runtimeAllowed": false
+    },
+    {
+      "cueIds": [
+        "AO.SM.C0145",
+        "AO.SM.C0146",
+        "AO.SM.C0147",
+        "AO.SM.C0148",
+        "AO.SM.C0149"
+      ],
+      "source": {
+        "key": "ordinary",
+        "startLine": 278,
+        "endLine": 279
+      },
+      "status": "GROUPED_BOUNDARY_REVIEW",
+      "note": "Unified Sanctus; Universo wording for Sabaoth requires review.",
+      "runtimeAllowed": false,
+      "rawWitnessLines": [
+        "v. Santo, Santo, Santo, Senhor Deus do Universo. O céu e a terra proclamam a vossa glória. Hossana nas alturas. ~",
+        "Bendito o que vem em nome do Senhor. Hosana nas alturas."
+      ]
+    },
+    {
+      "cueIds": [
+        "AO.SM.C0150",
+        "AO.SM.C0151",
+        "AO.SM.C0152",
+        "AO.SM.C0153"
+      ],
+      "source": {
+        "key": "ordinary",
+        "startLine": 282,
+        "endLine": 286
+      },
+      "status": "GROUPED_BOUNDARY_REVIEW",
+      "note": "Word order differs.",
+      "runtimeAllowed": false,
+      "rawWitnessLines": [
+        "v. A Vós, pois, rogamos e pedimos, ó clementíssimo Pai, por Jesus Cristo, vosso Filho e Nosso Senhor, ~",
+        "que estes + dons, estas + ofertas, estes + sacrifícios santos e imaculados Vos sejam agradáveis e os abençoeis, ~",
+        "os quais, antes de tudo, Vos oferecemos pela nossa santa Igreja Católica: dignai-Vos conceder-lhe a paz, guardá-la, ~",
+        "uni-la e governá-la por toda a terra, em comunhão com vosso servo, o nosso Papa N., com o nosso Bispo N. ~",
+        "e com todos os (bispos) ortodoxos e os que professam a fé católica e apostólica."
+      ]
+    },
+    {
+      "cueIds": [
+        "AO.SM.C0154",
+        "AO.SM.C0155",
+        "AO.SM.C0156"
+      ],
+      "source": {
+        "key": "ordinary",
+        "startLine": 289,
+        "endLine": 292
+      },
+      "status": "INTERLEAVED_CANONICAL_ACTION",
+      "note": "Cue 155 silent commemoration.",
+      "runtimeAllowed": false,
+      "rawWitnessLines": [
+        "Lembrai-Vos, Senhor, dos vossos servos N. e N. e de todos os que aqui estão presentes, cuja fé Vos é conhecida ~",
+        "e a piedade é notória: pelos quais Vos oferecemos, ou eles Vos oferecem, este sacrifício de louvor por si próprios ~",
+        "e por todos os seus, pela redenção das suas almas, pela esperança da sua salvação: é a Vós que oferecem as homenagens, ~",
+        "como Deus eterno, vivo e verdadeiro, que sois."
+      ]
+    },
+    {
+      "cueIds": [
+        "AO.SM.C0157",
+        "AO.SM.C0158",
+        "AO.SM.C0159",
+        "AO.SM.C0160"
+      ],
+      "source": {
+        "key": "ordinary",
+        "startLine": 294,
+        "endLine": 299
+      },
+      "status": "MACRO_DEPENDENCY",
+      "note": "1962 Communicantes variants required; terminal Amen not in tail.",
+      "runtimeAllowed": false,
+      "rawWitnessLines": [
+        "&communicantes",
+        "e depois também a dos vossos bem-aventurados Apóstolos e Mártires: Pedro e Paulo, André, Tiago, João, Tomé, Tiago, ~",
+        "Filipe, Bartolomeu, Mateus, Simão e Tadeu: Lino, Cleto, Clemente, Xisto, Cornélio, Cipriano, Lourenço, Crisógono, ~",
+        "João e Paulo, Cosme e Damião: e de todos vossos Santos. ~",
+        "Dignai-Vos permitir que pelos seus méritos e preces gozemos do poderoso auxílio da vossa protecção. ~",
+        "Pelo mesmo Cristo, Nosso Senhor."
+      ]
+    },
+    {
+      "cueIds": [
+        "AO.SM.C0161",
+        "AO.SM.C0162"
+      ],
+      "source": {
+        "key": "ordinary",
+        "startLine": 302,
+        "endLine": 306
+      },
+      "status": "MACRO_DEPENDENCY",
+      "note": "Seasonal Hanc igitur insertion.",
+      "runtimeAllowed": false,
+      "rawWitnessLines": [
+        "v. Por este motivo, Senhor, Vos rogamos que Vos digneis receber favoravelmente esta oferta que eu, ~",
+        "vosso indigno servo, e toda a vossa família Vos fazemos;",
+        "&hancigitur",
+        "concedei-nos o gozo da vossa paz nos nossos dias, livrai-nos da condenação eterna ~",
+        "e admiti-nos ao número dos vossos escolhidos. Por Cristo, Nosso Senhor. Amém."
+      ]
+    },
+    {
+      "cueIds": [
+        "AO.SM.C0163",
+        "AO.SM.C0164",
+        "AO.SM.C0165",
+        "AO.SM.C0166",
+        "AO.SM.C0167"
+      ],
+      "source": {
+        "key": "ordinary",
+        "startLine": 308,
+        "endLine": 309
+      },
+      "status": "GROUPED_BOUNDARY_REVIEW",
+      "note": "Body/Blood cross marks absent in witness.",
+      "runtimeAllowed": false,
+      "rawWitnessLines": [
+        "v. Que esta oblação, ó Deus, Vos imploramos, seja abençoada, + aprovada, + confirmada, + digna e aceitável, ~",
+        "a fim de que se converta para nós no Corpo e no Sangue do vosso amado Filho, Nosso Senhor Jesus Cristo."
+      ]
+    },
+    {
+      "cueIds": [
+        "AO.SM.C0168",
+        "AO.SM.C0169",
+        "AO.SM.C0170",
+        "AO.SM.C0171",
+        "AO.SM.C0172"
+      ],
+      "source": {
+        "key": "ordinary",
+        "startLine": 311,
+        "endLine": 313
+      },
+      "status": "GROUPED_BOUNDARY_REVIEW",
+      "note": null,
+      "runtimeAllowed": false,
+      "rawWitnessLines": [
+        "v. O qual, na véspera da sua paixão tomou o pão nas suas santas e veneráveis mãos: e, erguendo os olhos ao céu, ~",
+        "a Vós, Deus seu Pai omnipotente, e dando-Vos graças, + abençoou-o, partiu-o e deu-o aos seus discípulos, dizendo: ~",
+        "Tomai todos e comei:"
+      ]
+    },
+    {
+      "cueIds": [
+        "AO.SM.C0173"
+      ],
+      "source": {
+        "key": "ordinary",
+        "startLine": 317,
+        "endLine": 317
+      },
+      "status": "DIRECT_CANDIDATE",
+      "note": null,
+      "runtimeAllowed": false,
+      "rawWitnessLines": [
+        "!!! POIS ISTO É O MEU CORPO."
+      ]
+    },
+    {
+      "cueIds": [
+        "AO.SM.C0174"
+      ],
+      "source": null,
+      "status": "CANONICAL_ACTION_ONLY",
+      "note": null,
+      "runtimeAllowed": false
+    },
+    {
+      "cueIds": [
+        "AO.SM.C0175",
+        "AO.SM.C0176",
+        "AO.SM.C0177",
+        "AO.SM.C0178"
+      ],
+      "source": {
+        "key": "ordinary",
+        "startLine": 323,
+        "endLine": 324
+      },
+      "status": "GROUPED_BOUNDARY_REVIEW",
+      "note": null,
+      "runtimeAllowed": false,
+      "rawWitnessLines": [
+        "v. Do mesmo modo, Jesus, após a Ceia, tomou nas suas santas e veneráveis mãos este precioso Cálice, ~",
+        "e, novamente, dando-Vos graças, abençoou-o + e deu-o aos seus discípulos dizendo: Tomai e bebei dele todos,"
+      ]
+    },
+    {
+      "cueIds": [
+        "AO.SM.C0179"
+      ],
+      "source": {
+        "key": "ordinary",
+        "startLine": 328,
+        "endLine": 328
+      },
+      "status": "DIRECT_CANDIDATE",
+      "note": null,
+      "runtimeAllowed": false,
+      "rawWitnessLines": [
+        "!!! POIS ISTO É O CÁLICE DO MEU SANGUE DO NOVO E ETERNO TESTAMENTO, MISTÉRIO DA FÉ, QUE SERÁ DERRAMADO POR VÓS E POR MUITOS, PARA REMISSÃO DOS PECADOS."
+      ]
+    },
+    {
+      "cueIds": [
+        "AO.SM.C0180"
+      ],
+      "source": {
+        "key": "ordinary",
+        "startLine": 332,
+        "endLine": 332
+      },
+      "status": "DIRECT_CANDIDATE",
+      "note": null,
+      "runtimeAllowed": false,
+      "rawWitnessLines": [
+        "v. Todas as vezes que fizerdes isto, fazei-o em memória de mim."
+      ]
+    },
+    {
+      "cueIds": [
+        "AO.SM.C0181"
+      ],
+      "source": null,
+      "status": "CANONICAL_ACTION_ONLY",
+      "note": null,
+      "runtimeAllowed": false
+    },
+    {
+      "cueIds": [
+        "AO.SM.C0182",
+        "AO.SM.C0183",
+        "AO.SM.C0184",
+        "AO.SM.C0185"
+      ],
+      "source": {
+        "key": "ordinary",
+        "startLine": 336,
+        "endLine": 340
+      },
+      "status": "GROUPED_BOUNDARY_REVIEW",
+      "note": null,
+      "runtimeAllowed": false,
+      "rawWitnessLines": [
+        "v. Por este motivo, Senhor, nós, vossos servos, e o vosso povo santo, ~",
+        "lembrando-nos da bem-aventurada Paixão do mesmo Cristo, vosso Filho e Senhor nosso, ~",
+        "assim como também da sua Ressurreição dos mortos e da sua gloriosa Ascensão aos céus, ~",
+        "oferecemos à vossa divina majestade os mesmos dons que nos foram dados: ~",
+        "a Hóstia + pura, a Hóstia + santa, a Hóstia + imaculada, o Pão + santo da vida eterna e o Cálice + da salvação perpétua."
+      ]
+    },
+    {
+      "cueIds": [
+        "AO.SM.C0186"
+      ],
+      "source": {
+        "key": "ordinary",
+        "startLine": 343,
+        "endLine": 345
+      },
+      "status": "DIRECT_CANDIDATE",
+      "note": null,
+      "runtimeAllowed": false,
+      "rawWitnessLines": [
+        "v. Sobre estas ofertas dignai-Vos lançar um olhar propício e benévolo e aceitá-las, ~",
+        "como Vos dignastes receber os dons do justo Abel, vosso servo, o sacrifício do nosso Patriarca Abraão ~",
+        "e o que Vos ofereceu o Sumo sacerdote Melquisedeque, pois este é um sacrifício santo, uma hóstia imaculada."
+      ]
+    },
+    {
+      "cueIds": [
+        "AO.SM.C0187",
+        "AO.SM.C0188",
+        "AO.SM.C0189",
+        "AO.SM.C0190",
+        "AO.SM.C0191"
+      ],
+      "source": {
+        "key": "ordinary",
+        "startLine": 348,
+        "endLine": 351
+      },
+      "status": "GROUPED_BOUNDARY_REVIEW",
+      "note": null,
+      "runtimeAllowed": false,
+      "rawWitnessLines": [
+        "v. Humildemente Vos rogamos, ó Deus omnipotente, ordeneis que estas ofertas sejam apresentadas ~",
+        "no altar sublime pelas mãos do vosso Santo Anjo, na presença da vossa divina majestade, ~",
+        "a fim de que todos aqueles que participam deste Altar pela recepção do Santíssimo Corpo + e Sangue + do vosso Filho ~",
+        "sejam repletos de todas as bênçãos do céu e de todas as graças. Pelo mesmo Cristo, Nosso Senhor. Amém."
+      ]
+    },
+    {
+      "cueIds": [
+        "AO.SM.C0192",
+        "AO.SM.C0193",
+        "AO.SM.C0194",
+        "AO.SM.C0195"
+      ],
+      "source": {
+        "key": "ordinary",
+        "startLine": 354,
+        "endLine": 358
+      },
+      "status": "INTERLEAVED_CANONICAL_ACTION",
+      "note": "Embedded wait10 and rubric; cue 193 silent commemoration.",
+      "runtimeAllowed": false,
+      "rawWitnessLines": [
+        "v. Lembrai-Vos também Senhor, dos vossos servos e servas N. e N., que partiram antes de nós, ~",
+        "marcados com o sinal da fé, e agora dormem o sono da paz.wait10 ~",
+        "(Junta as mãos e ora por estes defuntos, depois, estendendo as mãos, continua:) ~",
+        "Nós Vos suplicamos, Senhor, dignai-Vos conceder a estes, assim como a todos os que descansam em Cristo, ~",
+        "um lugar de consolação, de luz e de paz. Pelo mesmo Cristo, Nosso Senhor. Amém."
+      ]
+    },
+    {
+      "cueIds": [
+        "AO.SM.C0196",
+        "AO.SM.C0197",
+        "AO.SM.C0198"
+      ],
+      "source": {
+        "key": "ordinary",
+        "startLine": 361,
+        "endLine": 365
+      },
+      "status": "GROUPED_BOUNDARY_REVIEW",
+      "note": null,
+      "runtimeAllowed": false,
+      "rawWitnessLines": [
+        "v. E também a nós, pecadores, vossos servos, que esperamos na grandeza das vossas misericórdias, ~",
+        "dignai-Vos conceder-nos alguma parte na vossa herança e sociedade com vossos Santos Apóstolos e Mártires: ~",
+        "João, Estêvão, Matias, Barnabé, Inácio, Alexandre, Marcelino, Pedro, Felicidade, Perpétua, Águeda, Luzia, Inês, ~",
+        "Cecília, Anastácia e com todos os Santos, em cuja companhia, Vos pedimos, nos recebais, ~",
+        "não em consideração dos nossos merecimentos, mas segundo a liberalidade da vossa misericórdia. Por Cristo, Nosso Senhor."
+      ]
+    },
+    {
+      "cueIds": [
+        "AO.SM.C0199",
+        "AO.SM.C0200"
+      ],
+      "source": {
+        "key": "ordinary",
+        "startLine": 367,
+        "endLine": 367
+      },
+      "status": "GROUPED_BOUNDARY_REVIEW",
+      "note": null,
+      "runtimeAllowed": false,
+      "rawWitnessLines": [
+        "v. Por quem, Senhor, sempre criais estes bens e os + santificais, + vivificais, + abençoais e no-los concedeis."
+      ]
+    },
+    {
+      "cueIds": [
+        "AO.SM.C0201"
+      ],
+      "source": null,
+      "status": "CANONICAL_ACTION_ONLY",
+      "note": null,
+      "runtimeAllowed": false
+    },
+    {
+      "cueIds": [
+        "AO.SM.C0202",
+        "AO.SM.C0203",
+        "AO.SM.C0204"
+      ],
+      "source": {
+        "key": "ordinary",
+        "startLine": 369,
+        "endLine": 371
+      },
+      "status": "INTERLEAVED_RUBRIC_REVIEW",
+      "note": null,
+      "runtimeAllowed": false,
+      "rawWitnessLines": [
+        "v. Por Ele +, com Ele + e n’Ele +, a Vós, ó Deus Pai todo-poderoso +, na unidade do Espírito + Santo",
+        "!Eleva um pouco o Cálice com a Hóstia.",
+        "pertence, e Vos é dada, toda a honra e glória."
+      ]
+    },
+    {
+      "cueIds": [
+        "AO.SM.C0205"
+      ],
+      "source": null,
+      "status": "CANONICAL_ACTION_ONLY",
+      "note": null,
+      "runtimeAllowed": false
+    },
+    {
+      "cueIds": [
+        "AO.SM.C0206"
+      ],
+      "source": {
+        "key": "ordinary",
+        "startLine": 373,
+        "endLine": 373
+      },
+      "status": "DIRECT_CANDIDATE",
+      "note": null,
+      "runtimeAllowed": false,
+      "rawWitnessLines": [
+        "P. Por todos os séculos dos séculos."
+      ]
+    },
+    {
+      "cueIds": [
+        "AO.SM.C0207"
+      ],
+      "source": {
+        "key": "ordinary",
+        "startLine": 374,
+        "endLine": 374
+      },
+      "status": "DIRECT_CANDIDATE",
+      "note": null,
+      "runtimeAllowed": false,
+      "rawWitnessLines": [
+        "S. Amém."
+      ]
+    },
+    {
+      "cueIds": [
+        "AO.SM.C0208"
+      ],
+      "source": {
+        "key": "ordinary",
+        "startLine": 377,
+        "endLine": 377
+      },
+      "status": "DIRECT_CANDIDATE",
+      "note": null,
+      "runtimeAllowed": false,
+      "rawWitnessLines": [
+        "v. Oremos. Instruídos com os salutares preceitos do Salvador e dirigidos pelos seus divinos ensinamentos, ousamos dizer:"
+      ]
+    },
+    {
+      "cueIds": [
+        "AO.SM.C0209"
+      ],
+      "source": {
+        "key": "ordinary",
+        "startLine": 378,
+        "endLine": 386
+      },
+      "status": "DIRECT_CANDIDATE",
+      "note": null,
+      "runtimeAllowed": false,
+      "rawWitnessLines": [
+        "v. Pai nosso que estais nos céus; ~",
+        "santificado seja o vosso nome; ~",
+        "venha a nós o vosso reino; ~",
+        "seja feita a vossa vontade, ~",
+        "assim na terra como no céu. ~",
+        "O pão nosso de cada dia nos dai hoje; ~",
+        "perdoai-nos as nossas dívidas, ~",
+        "assim como nós perdoamos aos nossos devedores ~",
+        "e não nos deixeis cair em tentação:"
+      ]
+    },
+    {
+      "cueIds": [
+        "AO.SM.C0210"
+      ],
+      "source": {
+        "key": "ordinary",
+        "startLine": 387,
+        "endLine": 387
+      },
+      "status": "DIRECT_CANDIDATE",
+      "note": null,
+      "runtimeAllowed": false,
+      "rawWitnessLines": [
+        "M. Mas livrai-nos do mal."
+      ]
+    },
+    {
+      "cueIds": [
+        "AO.SM.C0211"
+      ],
+      "source": {
+        "key": "ordinary",
+        "startLine": 388,
+        "endLine": 388
+      },
+      "status": "DIRECT_CANDIDATE",
+      "note": null,
+      "runtimeAllowed": false,
+      "rawWitnessLines": [
+        "P. Amém."
+      ]
+    },
+    {
+      "cueIds": [
+        "AO.SM.C0212",
+        "AO.SM.C0213",
+        "AO.SM.C0214",
+        "AO.SM.C0215",
+        "AO.SM.C0216"
+      ],
+      "source": {
+        "key": "ordinary",
+        "startLine": 391,
+        "endLine": 400
+      },
+      "status": "INTERLEAVED_RUBRIC_REVIEW",
+      "note": "Ambiguous interleaved procedural lines.",
+      "runtimeAllowed": false,
+      "rawWitnessLines": [
+        "v. Livrai-nos, Senhor, Vos suplicamos, de todos os males passados, presentes e futuros; ~",
+        "e, pela intercessão da bem-aventurada e gloriosa sempre Virgem Maria, Mãe de Deus, ~",
+        "e dos bem-aventurados Apóstolos Pedro e Paulo e André, e de todos os Santos, ~",
+        "dai-nos, benignamente, a paz nos nossos dias, a fim de que auxiliados pela vossa misericórdia, ~",
+        "sejamos sempre livres do pecado e seguros de toda a perturbação.",
+        "!O Sacerdote descobre o Cálice, genuflecte, que ergue até ao cimo do cálice.",
+        "v. Pelo mesmo Nosso Senhor Jesus Cristo, vosso Filho, que é Deus.",
+        "!O Sacerdote parte a Hóstia ao meio, de uma das partes tira um pequeno fragmento que deita no preciosíssimo Sangue, ~",
+        "traçando antes, com ele, sobre o Cálice, três vezes, o sinal da cruz, e dizendo:",
+        "Que convosco vive e reina na unidade do Espírito Santo."
+      ]
+    },
+    {
+      "cueIds": [
+        "AO.SM.C0217"
+      ],
+      "source": {
+        "key": "ordinary",
+        "startLine": 402,
+        "endLine": 402
+      },
+      "status": "DIRECT_CANDIDATE",
+      "note": null,
+      "runtimeAllowed": false,
+      "rawWitnessLines": [
+        "P. Por todos os séculos dos séculos."
+      ]
+    },
+    {
+      "cueIds": [
+        "AO.SM.C0218"
+      ],
+      "source": {
+        "key": "ordinary",
+        "startLine": 403,
+        "endLine": 403
+      },
+      "status": "DIRECT_CANDIDATE",
+      "note": null,
+      "runtimeAllowed": false,
+      "rawWitnessLines": [
+        "S. Amém."
+      ]
+    },
+    {
+      "cueIds": [
+        "AO.SM.C0219"
+      ],
+      "source": {
+        "key": "ordinary",
+        "startLine": 405,
+        "endLine": 405
+      },
+      "status": "DIRECT_CANDIDATE",
+      "note": null,
+      "runtimeAllowed": false,
+      "rawWitnessLines": [
+        "P. Que a paz + do Senhor esteja + sempre + convosco."
+      ]
+    },
+    {
+      "cueIds": [
+        "AO.SM.C0220"
+      ],
+      "source": {
+        "key": "ordinary",
+        "startLine": 406,
+        "endLine": 406
+      },
+      "status": "DIRECT_CANDIDATE",
+      "note": null,
+      "runtimeAllowed": false,
+      "rawWitnessLines": [
+        "S. E com o teu espírito"
+      ]
+    },
+    {
+      "cueIds": [
+        "AO.SM.C0221"
+      ],
+      "source": {
+        "key": "ordinary",
+        "startLine": 409,
+        "endLine": 410
+      },
+      "status": "DIRECT_CANDIDATE",
+      "note": null,
+      "runtimeAllowed": false,
+      "rawWitnessLines": [
+        "v. Que esta mistura e esta consagração do Corpo e do Sangue de Nosso Senhor Jesus Cristo ~",
+        "sejam penhor de vida eterna para nós que a receberemos. Amém."
+      ]
+    },
+    {
+      "cueIds": [
+        "AO.SM.C0222"
+      ],
+      "source": {
+        "key": "ordinary",
+        "startLine": 415,
+        "endLine": 415
+      },
+      "status": "DIRECT_CANDIDATE",
+      "note": null,
+      "runtimeAllowed": false,
+      "rawWitnessLines": [
+        "v. Cordeiro de Deus, que tirais o pecado do mundo, tende piedade de nós."
+      ]
+    },
+    {
+      "cueIds": [
+        "AO.SM.C0223"
+      ],
+      "source": {
+        "key": "ordinary",
+        "startLine": 416,
+        "endLine": 416
+      },
+      "status": "DIRECT_CANDIDATE",
+      "note": null,
+      "runtimeAllowed": false,
+      "rawWitnessLines": [
+        "v. Cordeiro de Deus, que tirais o pecado do mundo, tende piedade de nós."
+      ]
+    },
+    {
+      "cueIds": [
+        "AO.SM.C0224"
+      ],
+      "source": {
+        "key": "ordinary",
+        "startLine": 417,
+        "endLine": 417
+      },
+      "status": "DIRECT_CANDIDATE",
+      "note": null,
+      "runtimeAllowed": false,
+      "rawWitnessLines": [
+        "v. Cordeiro de Deus, que tirais o pecado do mundo, dai-nos a paz."
+      ]
+    },
+    {
+      "cueIds": [
+        "AO.SM.C0225"
+      ],
+      "source": {
+        "key": "ordinary",
+        "startLine": 428,
+        "endLine": 430
+      },
+      "status": "CONDITIONAL_TEXT_REVIEW",
+      "note": "Omitted in Requiem and selected rites.",
+      "runtimeAllowed": false,
+      "rawWitnessLines": [
+        "v. Senhor Jesus Cristo, que dissestes aos vossos Apóstolos: «Eu vos deixo a paz, dou-vos a minha paz», ~",
+        "não olheis para os meus pecados, mas para a fé da vossa Igreja: concedei-lhe paz e união, segundo a vossa vontade: ~",
+        "Vós, que, sendo Deus, viveis e reinais por todos os séculos dos séculos. Amém."
+      ]
+    },
+    {
+      "cueIds": [
+        "AO.SM.C0226"
+      ],
+      "source": {
+        "key": "ordinary",
+        "startLine": 440,
+        "endLine": 443
+      },
+      "status": "DIRECT_CANDIDATE",
+      "note": null,
+      "runtimeAllowed": false,
+      "rawWitnessLines": [
+        "v. Senhor Jesus Cristo, Filho do Deus vivo, que, por vontade do Pai, cooperando o Espírito Santo, ~",
+        "pela vossa morte destes a vida ao mundo: livrai-nos de todos os males por este vosso sacrossanto Corpo e Sangue. ~",
+        "Permiti que cumpra sempre os vossos preceitos e nunca me afaste de Vós, ~",
+        "que sendo Deus, viveis e reinais com o mesmo Deus Pai e Espírito Santo por todos os séculos dos séculos. Amém."
+      ]
+    },
+    {
+      "cueIds": [
+        "AO.SM.C0227"
+      ],
+      "source": {
+        "key": "ordinary",
+        "startLine": 445,
+        "endLine": 448
+      },
+      "status": "DIRECT_CANDIDATE",
+      "note": null,
+      "runtimeAllowed": false,
+      "rawWitnessLines": [
+        "v. Senhor Jesus Cristo, que este vosso Corpo, que eu, ainda que indigno, vou receber, ~",
+        "não seja para o meu juízo e condenação, mas que, pela vossa misericórdia, sirva à minha alma e ao meu corpo ~",
+        "de defesa e de remédio salutar: ~",
+        "Vós que, sendo Deus, viveis e reinais com Deus Pai na unidade do Espírito Santo por todos os séculos dos séculos. Amém."
+      ]
+    },
+    {
+      "cueIds": [
+        "AO.SM.C0228"
+      ],
+      "source": {
+        "key": "ordinary",
+        "startLine": 451,
+        "endLine": 451
+      },
+      "status": "DIRECT_CANDIDATE",
+      "note": null,
+      "runtimeAllowed": false,
+      "rawWitnessLines": [
+        "v. Tomarei o Pão do céu e invocarei o nome do Senhor."
+      ]
+    },
+    {
+      "cueIds": [
+        "AO.SM.C0229"
+      ],
+      "source": {
+        "key": "ordinary",
+        "startLine": 453,
+        "endLine": 453
+      },
+      "status": "DIRECT_CANDIDATE",
+      "note": null,
+      "runtimeAllowed": false,
+      "rawWitnessLines": [
+        "V. Senhor, eu não sou digno que entreis na minha morada, mas dizei uma só palavra e a minha alma será salva."
+      ]
+    },
+    {
+      "cueIds": [
+        "AO.SM.C0230"
+      ],
+      "source": {
+        "key": "ordinary",
+        "startLine": 454,
+        "endLine": 454
+      },
+      "status": "DIRECT_CANDIDATE",
+      "note": null,
+      "runtimeAllowed": false,
+      "rawWitnessLines": [
+        "V. Senhor, eu não sou digno que entreis na minha morada, mas dizei uma só palavra e a minha alma será salva."
+      ]
+    },
+    {
+      "cueIds": [
+        "AO.SM.C0231"
+      ],
+      "source": {
+        "key": "ordinary",
+        "startLine": 455,
+        "endLine": 455
+      },
+      "status": "DIRECT_CANDIDATE",
+      "note": null,
+      "runtimeAllowed": false,
+      "rawWitnessLines": [
+        "V. Senhor, eu não sou digno que entreis na minha morada, mas dizei uma só palavra e a minha alma será salva."
+      ]
+    },
+    {
+      "cueIds": [
+        "AO.SM.C0232"
+      ],
+      "source": {
+        "key": "ordinary",
+        "startLine": 458,
+        "endLine": 458
+      },
+      "status": "DIRECT_CANDIDATE",
+      "note": null,
+      "runtimeAllowed": false,
+      "rawWitnessLines": [
+        "v. Que o Corpo de Nosso Senhor Jesus Cristo guarde a minha alma para a vida eterna. Amém."
+      ]
+    },
+    {
+      "cueIds": [
+        "AO.SM.C0233"
+      ],
+      "source": {
+        "key": "ordinary",
+        "startLine": 462,
+        "endLine": 463
+      },
+      "status": "DIRECT_CANDIDATE",
+      "note": null,
+      "runtimeAllowed": false,
+      "rawWitnessLines": [
+        "v. Como retribuirei ao Senhor os bens que Ele se dignou dispensar-me? ~",
+        "Tomarei o Cálice da salvação e invocarei o nome do Senhor, louvando-O, e ficarei livre dos meus inimigos."
+      ]
+    },
+    {
+      "cueIds": [
+        "AO.SM.C0234"
+      ],
+      "source": {
+        "key": "ordinary",
+        "startLine": 465,
+        "endLine": 465
+      },
+      "status": "DIRECT_CANDIDATE",
+      "note": null,
+      "runtimeAllowed": false,
+      "rawWitnessLines": [
+        "v. Que o Sangue de Nosso Senhor Jesus Cristo guarde a minha alma para a vida eterna. Amém."
+      ]
+    },
+    {
+      "cueIds": [
+        "AO.SM.C0235"
+      ],
+      "source": {
+        "key": "communion",
+        "startLine": 2,
+        "endLine": 8
+      },
+      "status": "OPTIONAL_LOCAL_CUSTOM",
+      "note": null,
+      "runtimeAllowed": false,
+      "rawWitnessLines": [
+        "S. Eu me confesso a Deus, todo-poderoso, ~",
+        "à bem-aventurada sempre Virgem Maria, ~",
+        "ao bem-aventurado S. Miguel Arcanjo, ~",
+        "ao bem-aventurado S. João Baptista, ~",
+        "aos Santos Apóstolos S. Pedro e S. Paulo, ~",
+        "a todos os santos e a vós, Padre: ~",
+        "que pequei muitas vezes por pensamentos, palavras e obras: ~"
+      ]
+    },
+    {
+      "cueIds": [
+        "AO.SM.C0236"
+      ],
+      "source": {
+        "key": "communion",
+        "startLine": 10,
+        "endLine": 10
+      },
+      "status": "OPTIONAL_LOCAL_CUSTOM",
+      "note": null,
+      "runtimeAllowed": false,
+      "rawWitnessLines": [
+        "Por minha culpa, por minha culpa, por minha tão grande culpa. ~"
+      ]
+    },
+    {
+      "cueIds": [
+        "AO.SM.C0237"
+      ],
+      "source": {
+        "key": "communion",
+        "startLine": 11,
+        "endLine": 16
+      },
+      "status": "OPTIONAL_LOCAL_CUSTOM",
+      "note": null,
+      "runtimeAllowed": false,
+      "rawWitnessLines": [
+        "Portanto, rogo à bem-aventurada sempre Virgem Maria, ~",
+        "ao bem-aventurado S. Miguel Arcanjo, ~",
+        "ao bem-aventurado S. João Baptista, ~",
+        "aos Santos Apóstolos S. Pedro e S. Paulo, ~",
+        "a todos os Santos e a vós, Padre, ~",
+        "que rogueis por mim a Deus, Nosso Senhor."
+      ]
+    },
+    {
+      "cueIds": [
+        "AO.SM.C0238"
+      ],
+      "source": {
+        "key": "communion",
+        "startLine": 18,
+        "endLine": 18
+      },
+      "status": "OPTIONAL_LOCAL_CUSTOM",
+      "note": null,
+      "runtimeAllowed": false,
+      "rawWitnessLines": [
+        "P. Que o Deus omnipotente se compadeça de vós, perdoe os vossos pecados e vos conduza à vida eterna."
+      ]
+    },
+    {
+      "cueIds": [
+        "AO.SM.C0239"
+      ],
+      "source": {
+        "key": "communion",
+        "startLine": 19,
+        "endLine": 19
+      },
+      "status": "OPTIONAL_LOCAL_CUSTOM",
+      "note": null,
+      "runtimeAllowed": false,
+      "rawWitnessLines": [
+        "S. Amen."
+      ]
+    },
+    {
+      "cueIds": [
+        "AO.SM.C0240"
+      ],
+      "source": {
+        "key": "communion",
+        "startLine": 21,
+        "endLine": 21
+      },
+      "status": "OPTIONAL_LOCAL_CUSTOM",
+      "note": "nobis/vobis divergence",
+      "runtimeAllowed": false,
+      "rawWitnessLines": [
+        "P. Que o Senhor + omnipotente e misericordioso vos conceda o perdão, a absolvição e a remissão dos vossos pecados."
+      ]
+    },
+    {
+      "cueIds": [
+        "AO.SM.C0241"
+      ],
+      "source": {
+        "key": "communion",
+        "startLine": 22,
+        "endLine": 22
+      },
+      "status": "OPTIONAL_LOCAL_CUSTOM",
+      "note": null,
+      "runtimeAllowed": false,
+      "rawWitnessLines": [
+        "S. Amen."
+      ]
+    },
+    {
+      "cueIds": [
+        "AO.SM.C0242"
+      ],
+      "source": {
+        "key": "communion",
+        "startLine": 24,
+        "endLine": 24
+      },
+      "status": "DIRECT_CANDIDATE",
+      "note": null,
+      "runtimeAllowed": false,
+      "rawWitnessLines": [
+        "P. Eis o Cordeiro de Deus; eis Aquele que tira os pecados do mundo."
+      ]
+    },
+    {
+      "cueIds": [
+        "AO.SM.C0243"
+      ],
+      "source": {
+        "key": "communion",
+        "startLine": 26,
+        "endLine": 26
+      },
+      "status": "DIRECT_CANDIDATE",
+      "note": null,
+      "runtimeAllowed": false,
+      "rawWitnessLines": [
+        "S. Senhor, eu não sou digno que entreis na minha morada, mas dizei uma só palavra e a minha alma será salva."
+      ]
+    },
+    {
+      "cueIds": [
+        "AO.SM.C0244"
+      ],
+      "source": {
+        "key": "communion",
+        "startLine": 27,
+        "endLine": 27
+      },
+      "status": "DIRECT_CANDIDATE",
+      "note": null,
+      "runtimeAllowed": false,
+      "rawWitnessLines": [
+        "S. Senhor, eu não sou digno que entreis na minha morada, mas dizei uma só palavra e a minha alma será salva."
+      ]
+    },
+    {
+      "cueIds": [
+        "AO.SM.C0245"
+      ],
+      "source": {
+        "key": "communion",
+        "startLine": 28,
+        "endLine": 28
+      },
+      "status": "DIRECT_CANDIDATE",
+      "note": null,
+      "runtimeAllowed": false,
+      "rawWitnessLines": [
+        "S. Senhor, eu não sou digno que entreis na minha morada, mas dizei uma só palavra e a minha alma será salva."
+      ]
+    },
+    {
+      "cueIds": [
+        "AO.SM.C0246"
+      ],
+      "source": {
+        "key": "communion",
+        "startLine": 30,
+        "endLine": 30
+      },
+      "status": "DIRECT_CANDIDATE",
+      "note": null,
+      "runtimeAllowed": false,
+      "rawWitnessLines": [
+        "P. Que o Corpo de Nosso Senhor Jesus Cristo guarde a tua alma para a vida eterna. Amen."
+      ]
+    },
+    {
+      "cueIds": [
+        "AO.SM.C0247"
+      ],
+      "source": {
+        "key": "ordinary",
+        "startLine": 472,
+        "endLine": 473
+      },
+      "status": "DIRECT_CANDIDATE",
+      "note": null,
+      "runtimeAllowed": false,
+      "rawWitnessLines": [
+        "v. Que conservemos com pureza de coração, Senhor, o que a boca acaba de receber; ~",
+        "e que esta dádiva temporal se torne para nós remédio sempiterno."
+      ]
+    },
+    {
+      "cueIds": [
+        "AO.SM.C0248"
+      ],
+      "source": {
+        "key": "ordinary",
+        "startLine": 475,
+        "endLine": 477
+      },
+      "status": "DIRECT_CANDIDATE",
+      "note": null,
+      "runtimeAllowed": false,
+      "rawWitnessLines": [
+        "v. Senhor, que o vosso Corpo, que recebi, e o vosso sangue, que bebi, se unam intimamente às minhas entranhas; ~",
+        "dignai-Vos permitir, Senhor, que não fique em mim mancha alguma de pecado, ~",
+        "agora que estou confortado com sacramentos tão puros e santos: Vós, que viveis e reinais em todos os séculos. Amém."
+      ]
+    },
+    {
+      "cueIds": [
+        "AO.SM.C0249",
+        "AO.SM.C0250"
+      ],
+      "source": null,
+      "status": "PROPER_RUNTIME",
+      "note": null,
+      "runtimeAllowed": false
+    },
+    {
+      "cueIds": [
+        "AO.SM.C0251"
+      ],
+      "source": {
+        "key": "ordinary",
+        "startLine": 485,
+        "endLine": 485
+      },
+      "status": "DIRECT_CANDIDATE",
+      "note": null,
+      "runtimeAllowed": false,
+      "rawWitnessLines": [
+        "P. O Senhor esteja convosco."
+      ]
+    },
+    {
+      "cueIds": [
+        "AO.SM.C0252"
+      ],
+      "source": {
+        "key": "ordinary",
+        "startLine": 486,
+        "endLine": 486
+      },
+      "status": "DIRECT_CANDIDATE",
+      "note": null,
+      "runtimeAllowed": false,
+      "rawWitnessLines": [
+        "S. E com o teu espírito"
+      ]
+    },
+    {
+      "cueIds": [
+        "AO.SM.C0253"
+      ],
+      "source": {
+        "key": "prayers",
+        "startLine": 248,
+        "endLine": 248
+      },
+      "status": "REUSED_FORMULA_REVIEW",
+      "note": null,
+      "runtimeAllowed": false,
+      "rawWitnessLines": [
+        "v. Oremos"
+      ]
+    },
+    {
+      "cueIds": [
+        "AO.SM.C0254",
+        "AO.SM.C0255",
+        "AO.SM.C0256"
+      ],
+      "source": null,
+      "status": "PROPER_RUNTIME",
+      "note": null,
+      "runtimeAllowed": false
+    },
+    {
+      "cueIds": [
+        "AO.SM.C0257"
+      ],
+      "source": {
+        "key": "ordinary",
+        "startLine": 491,
+        "endLine": 491
+      },
+      "status": "DIRECT_CANDIDATE",
+      "note": null,
+      "runtimeAllowed": false,
+      "rawWitnessLines": [
+        "P. O Senhor esteja convosco."
+      ]
+    },
+    {
+      "cueIds": [
+        "AO.SM.C0258"
+      ],
+      "source": {
+        "key": "ordinary",
+        "startLine": 492,
+        "endLine": 492
+      },
+      "status": "DIRECT_CANDIDATE",
+      "note": null,
+      "runtimeAllowed": false,
+      "rawWitnessLines": [
+        "S. E com o teu espírito"
+      ]
+    },
+    {
+      "cueIds": [
+        "AO.SM.C0259"
+      ],
+      "source": {
+        "key": "prayers",
+        "startLine": 69,
+        "endLine": 69
+      },
+      "status": "CONDITIONAL_TEXT_REVIEW",
+      "note": null,
+      "runtimeAllowed": false,
+      "rawWitnessLines": [
+        "V. Ide, a Missa terminou."
+      ]
+    },
+    {
+      "cueIds": [
+        "AO.SM.C0260"
+      ],
+      "source": {
+        "key": "prayers",
+        "startLine": 70,
+        "endLine": 70
+      },
+      "status": "CONDITIONAL_TEXT_REVIEW",
+      "note": null,
+      "runtimeAllowed": false,
+      "rawWitnessLines": [
+        "R. Graças a Deus."
+      ]
+    },
+    {
+      "cueIds": [
+        "AO.SM.C0261"
+      ],
+      "source": {
+        "key": "ordinary",
+        "startLine": 497,
+        "endLine": 499
+      },
+      "status": "DIRECT_CANDIDATE",
+      "note": null,
+      "runtimeAllowed": false,
+      "rawWitnessLines": [
+        "v. Santíssima Trindade, seja-Vos agradável a homenagem da minha escravidão, a fim de que este sacrifício, que, ~",
+        "ainda indignamente, ofereci à vossa divina majestade, seja aceite por Vós, e, pela vossa misericórdia, ~",
+        "se torne propiciatório para mim e para todos aqueles por quem o ofereci. Por Cristo, Nosso Senhor. Amém."
+      ]
+    },
+    {
+      "cueIds": [
+        "AO.SM.C0262",
+        "AO.SM.C0263"
+      ],
+      "source": null,
+      "status": "CANONICAL_ACTION_ONLY",
+      "note": null,
+      "runtimeAllowed": false
+    },
+    {
+      "cueIds": [
+        "AO.SM.C0264",
+        "AO.SM.C0265"
+      ],
+      "source": {
+        "key": "ordinary",
+        "startLine": 503,
+        "endLine": 503
+      },
+      "status": "GROUPED_BOUNDARY_REVIEW",
+      "note": null,
+      "runtimeAllowed": false,
+      "rawWitnessLines": [
+        "P. Que desça sobre vós a bênção do omnipotente Deus: Pai, Filho, + e Espírito Santo."
+      ]
+    },
+    {
+      "cueIds": [
+        "AO.SM.C0266"
+      ],
+      "source": {
+        "key": "ordinary",
+        "startLine": 504,
+        "endLine": 504
+      },
+      "status": "DIRECT_CANDIDATE",
+      "note": null,
+      "runtimeAllowed": false,
+      "rawWitnessLines": [
+        "S. Amém."
+      ]
+    },
+    {
+      "cueIds": [
+        "AO.SM.C0267"
+      ],
+      "source": {
+        "key": "ordinary",
+        "startLine": 511,
+        "endLine": 511
+      },
+      "status": "DIRECT_CANDIDATE",
+      "note": null,
+      "runtimeAllowed": false,
+      "rawWitnessLines": [
+        "P. O Senhor esteja convosco."
+      ]
+    },
+    {
+      "cueIds": [
+        "AO.SM.C0268"
+      ],
+      "source": {
+        "key": "ordinary",
+        "startLine": 512,
+        "endLine": 512
+      },
+      "status": "DIRECT_CANDIDATE",
+      "note": null,
+      "runtimeAllowed": false,
+      "rawWitnessLines": [
+        "S. E com o teu espírito"
+      ]
+    },
+    {
+      "cueIds": [
+        "AO.SM.C0269"
+      ],
+      "source": {
+        "key": "prayers",
+        "startLine": 302,
+        "endLine": 302
+      },
+      "status": "DIRECT_CANDIDATE",
+      "note": null,
+      "runtimeAllowed": false,
+      "rawWitnessLines": [
+        "v. Princípio ++ do santo Evangelho segundo S. João."
+      ]
+    },
+    {
+      "cueIds": [
+        "AO.SM.C0270"
+      ],
+      "source": null,
+      "status": "SECTION_LOOKUP_REQUIRED",
+      "note": "Gloria tibi",
+      "runtimeAllowed": false
+    },
+    {
+      "cueIds": [
+        "AO.SM.C0271"
+      ],
+      "source": {
+        "key": "prayers",
+        "startLine": 305,
+        "endLine": 309
+      },
+      "status": "DIRECT_CANDIDATE",
+      "note": null,
+      "runtimeAllowed": false,
+      "rawWitnessLines": [
+        "No princípio era o Verbo, e o Verbo estava com Deus, e o Verbo era Deus. ~",
+        "Ele estava no princípio em Deus. ~",
+        "Todas as coisas foram feitas por Ele, e sem Ele nada se fez do que foi feito. ~",
+        "N’Ele estava a vida, e a vida era a luz dos homens. ~",
+        "E a luz resplandece nas trevas, e as trevas não a receberam."
+      ]
+    },
+    {
+      "cueIds": [
+        "AO.SM.C0272"
+      ],
+      "source": {
+        "key": "prayers",
+        "startLine": 310,
+        "endLine": 318
+      },
+      "status": "DIRECT_CANDIDATE",
+      "note": null,
+      "runtimeAllowed": false,
+      "rawWitnessLines": [
+        "Houve um homem, enviado por Deus, cujo nome era João. ~",
+        "Ele veio como testemunha, para dar testemunho da Luz, ~",
+        "a fim de que todos cressem por meio dele.",
+        "Ele não era a Luz, mas veio para dar testemunho da Luz.",
+        "(O Verbo) era a Luz verdadeira que ilumina todo o homem que vem a este mundo. ~",
+        "Estava no mundo, e o mundo foi feito por Ele, e o mundo não O reconheceu. ~",
+        "Veio para o que era seu, e os seus não O receberam. ~",
+        "Mas a todos quantos O receberam, deu o poder de se tornarem filhos de Deus àqueles que crêem no seu nome; ~",
+        "os quais não nasceram do sangue, nem da vontade da carne, nem da vontade do homem, mas nasceram de Deus. ~"
+      ]
+    },
+    {
+      "cueIds": [
+        "AO.SM.C0273",
+        "AO.SM.C0274"
+      ],
+      "source": {
+        "key": "prayers",
+        "startLine": 319,
+        "endLine": 320
+      },
+      "status": "INLINE_RUBRIC_REVIEW",
+      "note": "Shared line across canonical genuflection boundary.",
+      "runtimeAllowed": false,
+      "rawWitnessLines": [
+        "E o Verbo fez-se carne (genuflecte-se) e habitou entre nós; ~",
+        "e nós vimos a sua glória, glória como a do Unigénito do Pai, cheio de graça e de verdade."
+      ]
+    },
+    {
+      "cueIds": [
+        "AO.SM.C0275"
+      ],
+      "source": {
+        "key": "prayers",
+        "startLine": 70,
+        "endLine": 70
+      },
+      "status": "REUSED_FORMULA_REVIEW",
+      "note": null,
+      "runtimeAllowed": false,
+      "rawWitnessLines": [
+        "R. Graças a Deus."
+      ]
+    },
+    {
+      "cueIds": [
+        "AO.SM.C0276",
+        "AO.SM.C0277",
+        "AO.SM.C0278",
+        "AO.SM.C0279"
+      ],
+      "source": null,
+      "status": "SOURCE_ONLY_OR_PLACEHOLDER",
+      "note": null,
+      "runtimeAllowed": false
+    },
+    {
+      "cueIds": [
+        "AO.SM.B096.SYN"
+      ],
+      "source": null,
+      "status": "GUIDE_ONLY",
+      "note": "Synthetic guide entry, no liturgical text.",
+      "runtimeAllowed": false
+    }
+  ]
+}
