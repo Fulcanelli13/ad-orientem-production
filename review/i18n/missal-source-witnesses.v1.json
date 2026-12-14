@@ -1,0 +1,140 @@
+{
+  "schema": "AO_I18N_002_SOURCE_WITNESSES_V1",
+  "date": "2026-12-14",
+  "status": "RESEARCH_ONLY",
+  "productionApproved": false,
+  "source": "https://github.com/DivinumOfficium/divinum-officium",
+  "root": "web/www/missa",
+  "method": "Recursive tree per language; count .txt blobs, case insensitive; exact relative path overlap with Latin tree. All trees non-truncated. Not a count of 1962 formularies or translated slots. Samples fetched by default branch path, not independently pinned to tree snapshots.",
+  "trees": [
+    {
+      "locale": "la",
+      "folder": "Latin",
+      "treeSha": "e4613bb825cf01468604c0806ac19c5a3ef03321",
+      "txtFiles": 1063,
+      "latinPathMatches": 1063,
+      "commune": 2,
+      "ordo": 14,
+      "sancti": 524,
+      "tempora": 523
+    },
+    {
+      "locale": "en",
+      "folder": "English",
+      "treeSha": "d945182f940989242b3a42bf418858090148e3e1",
+      "txtFiles": 951,
+      "latinPathMatches": 942,
+      "commune": 2,
+      "ordo": 14,
+      "sancti": 458,
+      "tempora": 477
+    },
+    {
+      "locale": "fr",
+      "folder": "Francais",
+      "treeSha": "a8207fc859af113cdb2223d8ab46fe9cb99179f9",
+      "txtFiles": 957,
+      "latinPathMatches": 949,
+      "commune": 1,
+      "ordo": 6,
+      "sancti": 473,
+      "tempora": 476
+    },
+    {
+      "locale": "es",
+      "folder": "Espanol",
+      "treeSha": "3c854c95df80b3b28d650a790d369929ffa32a09",
+      "txtFiles": 1057,
+      "latinPathMatches": 1055,
+      "commune": 2,
+      "ordo": 7,
+      "sancti": 525,
+      "tempora": 523
+    },
+    {
+      "locale": "pt",
+      "folder": "Portugues",
+      "treeSha": "08e72575f015e49984c0335046d60e23b2d214f4",
+      "txtFiles": 566,
+      "latinPathMatches": 563,
+      "commune": 1,
+      "ordo": 8,
+      "sancti": 351,
+      "tempora": 206
+    },
+    {
+      "locale": "it",
+      "folder": "Italiano",
+      "treeSha": "dab70cb59f4ca9542cb7cdd138b5c4ec04ec9fa4",
+      "txtFiles": 943,
+      "latinPathMatches": 936,
+      "commune": 2,
+      "ordo": 8,
+      "sancti": 457,
+      "tempora": 476
+    },
+    {
+      "locale": "de",
+      "folder": "Deutsch",
+      "treeSha": "3d5abe8402a0b6e5172d1f88fc48096be887a223",
+      "txtFiles": 557,
+      "latinPathMatches": 556,
+      "commune": 1,
+      "ordo": 3,
+      "sancti": 335,
+      "tempora": 218
+    },
+    {
+      "locale": "pl",
+      "folder": "Polski",
+      "treeSha": "aa9bba1c4f661ea27c0a003591f91d2b9773c655",
+      "txtFiles": 707,
+      "latinPathMatches": 706,
+      "commune": 1,
+      "ordo": 6,
+      "sancti": 414,
+      "tempora": 286
+    }
+  ],
+  "sample": {
+    "path": "Tempora/Adv1-0.txt",
+    "observations": [
+      {
+        "locale": "es",
+        "blobSha": "8f012bd804a36032452ecd61f9b5a34f7f36ad21",
+        "characters": 3131,
+        "sectionCount": 11,
+        "status": "MULTIPLE_PROPER_SECTIONS_UNQUALIFIED"
+      },
+      {
+        "locale": "pt",
+        "blobSha": "0785eac4211d18f46a0cd6226be08b7c0ef09720",
+        "characters": 3422,
+        "sectionCount": 11,
+        "status": "MULTIPLE_PROPER_SECTIONS_UNQUALIFIED"
+      },
+      {
+        "locale": "it",
+        "blobSha": "c6b3d0739c79632e9e8c469cd975a21091ab7d19",
+        "characters": 3292,
+        "sectionCount": 11,
+        "status": "MULTIPLE_PROPER_SECTIONS_UNQUALIFIED"
+      },
+      {
+        "locale": "de",
+        "blobSha": "2c61b5ee2136d71ff58c2e6d3f68a650911375ba",
+        "characters": 33,
+        "sectionCount": 1,
+        "status": "ONLY_OFFICIUM_HEADER"
+      },
+      {
+        "locale": "pl",
+        "blobSha": "86040b08c333fae9c129ff9b5ec9ed4941a77182",
+        "characters": 3955,
+        "sectionCount": 12,
+        "status": "MULTIPLE_PROPER_SECTIONS_UNQUALIFIED"
+      }
+    ]
+  },
+  "rightsEvidence": "https://github.com/DivinumOfficium/divinum-officium/discussions/5071"
+}
