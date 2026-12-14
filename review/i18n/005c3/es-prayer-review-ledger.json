@@ -1,0 +1,1087 @@
+{
+  "schema": "AO_PRAYER_REVIEW_LEDGER_V1",
+  "language": "es",
+  "productionApproved": false,
+  "slots": [
+    {
+      "id": "rosary.sign",
+      "roles": [
+        "TEXT"
+      ],
+      "sourceType": "SUPPLEMENTAL",
+      "source": {
+        "work": "Vilariño 1923 as reproduced by Ediciones Católicas",
+        "printedPage": 9,
+        "url": "https://edicionescatolicas.org/devocionario/senal-de-la-cruz/"
+      },
+      "status": "HELD",
+      "runtimeAllowed": false,
+      "reason": "SOURCE_VERIFICATION_RIGHTS_TEXT_REVIEW"
+    },
+    {
+      "id": "rosary.credo",
+      "roles": [
+        "TEXT",
+        "TEXT",
+        "TEXT"
+      ],
+      "sourceType": "PINNED_OFFICE",
+      "source": {
+        "path": "web/www/horas/Espanol/Psalterium/Common/Prayers.txt",
+        "blobSha": "2e4df8dbcf2fdbd0938c8a5663aefa7e28a37ed4",
+        "key": "Credo",
+        "startLine": 12,
+        "endLine": 16,
+        "selection": "all"
+      },
+      "status": "HELD",
+      "runtimeAllowed": false,
+      "reason": "EDITION_RIGHTS_TEXT_REVIEW"
+    },
+    {
+      "id": "rosary.pater",
+      "roles": [
+        "TEXT"
+      ],
+      "sourceType": "PINNED_OFFICE",
+      "source": {
+        "path": "web/www/horas/Espanol/Psalterium/Common/Prayers.txt",
+        "blobSha": "2e4df8dbcf2fdbd0938c8a5663aefa7e28a37ed4",
+        "key": "Pater noster",
+        "startLine": 1,
+        "endLine": 3,
+        "selection": "all"
+      },
+      "status": "HELD",
+      "runtimeAllowed": false,
+      "reason": "EDITION_RIGHTS_TEXT_REVIEW"
+    },
+    {
+      "id": "rosary.ave",
+      "roles": [
+        "TEXT"
+      ],
+      "sourceType": "PINNED_OFFICE",
+      "source": {
+        "path": "web/www/horas/Espanol/Psalterium/Common/Prayers.txt",
+        "blobSha": "2e4df8dbcf2fdbd0938c8a5663aefa7e28a37ed4",
+        "key": "Ave Maria",
+        "startLine": 9,
+        "endLine": 11,
+        "selection": "all"
+      },
+      "status": "HELD",
+      "runtimeAllowed": false,
+      "reason": "EDITION_RIGHTS_TEXT_REVIEW"
+    },
+    {
+      "id": "rosary.gloria",
+      "roles": [
+        "V",
+        "R"
+      ],
+      "sourceType": "PINNED_OFFICE",
+      "source": {
+        "path": "web/www/horas/Espanol/Psalterium/Common/Prayers.txt",
+        "blobSha": "2e4df8dbcf2fdbd0938c8a5663aefa7e28a37ed4",
+        "key": "Gloria",
+        "startLine": 36,
+        "endLine": 39,
+        "selection": "all"
+      },
+      "status": "HELD",
+      "runtimeAllowed": false,
+      "reason": "EDITION_RIGHTS_TEXT_REVIEW"
+    },
+    {
+      "id": "rosary.fatima",
+      "roles": [
+        "TEXT"
+      ],
+      "sourceType": "SUPPLEMENTAL",
+      "source": {
+        "work": "Santuário de Fátima, Oraciones de Fatima",
+        "url": "https://www.fatima.pt/es/pages/oraciones-de-fatima"
+      },
+      "status": "HELD",
+      "runtimeAllowed": false,
+      "reason": "SOURCE_VERIFICATION_RIGHTS_TEXT_REVIEW"
+    },
+    {
+      "id": "rosary.salve",
+      "roles": [
+        "TEXT",
+        "TEXT",
+        "TEXT",
+        "TEXT",
+        "TEXT",
+        "TEXT",
+        "TEXT",
+        "TEXT",
+        "TEXT",
+        "TEXT"
+      ],
+      "sourceType": "PINNED_OFFICE",
+      "source": {
+        "path": "web/www/horas/Espanol/Psalterium/Mariaant.txt",
+        "blobSha": "45d2a6f03093fc629157fbd6db087c1bae9d837c",
+        "key": "Postpentecost",
+        "startLine": 56,
+        "endLine": 74,
+        "selection": "antiphon"
+      },
+      "status": "HELD",
+      "runtimeAllowed": false,
+      "reason": "EDITION_RIGHTS_TEXT_REVIEW"
+    },
+    {
+      "id": "rosary.salveVR",
+      "roles": [
+        "V",
+        "R"
+      ],
+      "sourceType": "PINNED_OFFICE",
+      "source": {
+        "path": "web/www/horas/Espanol/Psalterium/Mariaant.txt",
+        "blobSha": "45d2a6f03093fc629157fbd6db087c1bae9d837c",
+        "key": "Postpentecost",
+        "startLine": 56,
+        "endLine": 74,
+        "selection": "pair"
+      },
+      "status": "HELD",
+      "runtimeAllowed": false,
+      "reason": "EDITION_RIGHTS_TEXT_REVIEW"
+    },
+    {
+      "id": "angelus.announcement",
+      "roles": [
+        "V",
+        "R"
+      ],
+      "sourceType": "PINNED_OFFICE",
+      "source": {
+        "path": "web/www/horas/Espanol/Psalterium/Mariaant.txt",
+        "blobSha": "45d2a6f03093fc629157fbd6db087c1bae9d837c",
+        "key": "Advent",
+        "startLine": 1,
+        "endLine": 13,
+        "selection": "pair"
+      },
+      "status": "HELD",
+      "runtimeAllowed": false,
+      "reason": "EDITION_RIGHTS_TEXT_REVIEW"
+    },
+    {
+      "id": "angelus.ecce",
+      "roles": [
+        "V",
+        "R"
+      ],
+      "sourceType": "SUPPLEMENTAL",
+      "source": {
+        "work": "Remigio Vilariño, Devocionario completo",
+        "edition": "5th, Bilbao, 1923",
+        "printedPage": 10,
+        "url": "https://amadoresdecristo.org/LIBROS/DevocionarioVilarino.pdf",
+        "parsedLines": [
+          168,
+          169
+        ],
+        "parallel": "https://edicionescatolicas.org/devocionario/angelus/"
+      },
+      "status": "HELD",
+      "runtimeAllowed": false,
+      "reason": "SOURCE_VERIFICATION_RIGHTS_TEXT_REVIEW"
+    },
+    {
+      "id": "angelus.verbum",
+      "roles": [
+        "V",
+        "R"
+      ],
+      "sourceType": "SUPPLEMENTAL",
+      "source": {
+        "work": "Remigio Vilariño, Devocionario completo",
+        "edition": "5th, Bilbao, 1923",
+        "printedPage": 10,
+        "url": "https://amadoresdecristo.org/LIBROS/DevocionarioVilarino.pdf",
+        "parsedLines": [
+          171,
+          172
+        ],
+        "parallel": "https://edicionescatolicas.org/devocionario/angelus/"
+      },
+      "status": "HELD",
+      "runtimeAllowed": false,
+      "reason": "SOURCE_VERIFICATION_RIGHTS_TEXT_REVIEW"
+    },
+    {
+      "id": "angelus.ave",
+      "roles": [
+        "TEXT"
+      ],
+      "sourceType": "PINNED_OFFICE",
+      "source": {
+        "path": "web/www/horas/Espanol/Psalterium/Common/Prayers.txt",
+        "blobSha": "2e4df8dbcf2fdbd0938c8a5663aefa7e28a37ed4",
+        "key": "Ave Maria",
+        "startLine": 9,
+        "endLine": 11,
+        "selection": "all"
+      },
+      "status": "HELD",
+      "runtimeAllowed": false,
+      "reason": "EDITION_RIGHTS_TEXT_REVIEW"
+    },
+    {
+      "id": "angelus.intercession",
+      "roles": [
+        "V",
+        "R"
+      ],
+      "sourceType": "PINNED_OFFICE",
+      "source": {
+        "path": "web/www/horas/Espanol/Psalterium/Mariaant.txt",
+        "blobSha": "45d2a6f03093fc629157fbd6db087c1bae9d837c",
+        "key": "Postpentecost",
+        "startLine": 56,
+        "endLine": 74,
+        "selection": "pair"
+      },
+      "status": "HELD",
+      "runtimeAllowed": false,
+      "reason": "EDITION_RIGHTS_TEXT_REVIEW"
+    },
+    {
+      "id": "angelus.oremus",
+      "roles": [
+        "TEXT"
+      ],
+      "sourceType": "PINNED_OFFICE",
+      "source": {
+        "path": "web/www/horas/Espanol/Psalterium/Common/Prayers.txt",
+        "blobSha": "2e4df8dbcf2fdbd0938c8a5663aefa7e28a37ed4",
+        "key": "Oremus",
+        "startLine": 208,
+        "endLine": 210,
+        "selection": "all"
+      },
+      "status": "HELD",
+      "runtimeAllowed": false,
+      "reason": "EDITION_RIGHTS_TEXT_REVIEW"
+    },
+    {
+      "id": "angelus.collect",
+      "roles": [
+        "TEXT"
+      ],
+      "sourceType": "PINNED_OFFICE",
+      "source": {
+        "path": "web/www/horas/Espanol/Psalterium/Mariaant.txt",
+        "blobSha": "45d2a6f03093fc629157fbd6db087c1bae9d837c",
+        "key": "Advent",
+        "startLine": 1,
+        "endLine": 13,
+        "selection": "collect"
+      },
+      "status": "HELD",
+      "runtimeAllowed": false,
+      "reason": "EDITION_RIGHTS_TEXT_REVIEW"
+    },
+    {
+      "id": "angelus.gloria",
+      "roles": [
+        "V",
+        "R"
+      ],
+      "sourceType": "PINNED_OFFICE",
+      "source": {
+        "path": "web/www/horas/Espanol/Psalterium/Common/Prayers.txt",
+        "blobSha": "2e4df8dbcf2fdbd0938c8a5663aefa7e28a37ed4",
+        "key": "Gloria",
+        "startLine": 36,
+        "endLine": 39,
+        "selection": "all"
+      },
+      "status": "HELD",
+      "runtimeAllowed": false,
+      "reason": "EDITION_RIGHTS_TEXT_REVIEW"
+    },
+    {
+      "id": "angelus.fidelium",
+      "roles": [
+        "V",
+        "R"
+      ],
+      "sourceType": "PINNED_OFFICE",
+      "source": {
+        "path": "web/www/horas/Espanol/Psalterium/Common/Prayers.txt",
+        "blobSha": "2e4df8dbcf2fdbd0938c8a5663aefa7e28a37ed4",
+        "key": "Fidelium animae",
+        "startLine": 92,
+        "endLine": 95,
+        "selection": "all"
+      },
+      "status": "HELD",
+      "runtimeAllowed": false,
+      "reason": "EDITION_RIGHTS_TEXT_REVIEW"
+    },
+    {
+      "id": "angelus.divinum",
+      "roles": [
+        "V",
+        "R"
+      ],
+      "sourceType": null,
+      "source": null,
+      "status": "MISSING",
+      "runtimeAllowed": false,
+      "reason": "NO_MATCHING_WITNESS"
+    },
+    {
+      "id": "regina.antiphon",
+      "roles": [
+        "TEXT",
+        "TEXT",
+        "TEXT",
+        "TEXT"
+      ],
+      "sourceType": "PINNED_OFFICE",
+      "source": {
+        "path": "web/www/horas/Espanol/Psalterium/Mariaant.txt",
+        "blobSha": "45d2a6f03093fc629157fbd6db087c1bae9d837c",
+        "key": "Paschalis",
+        "startLine": 44,
+        "endLine": 55,
+        "selection": "antiphon"
+      },
+      "status": "HELD",
+      "runtimeAllowed": false,
+      "reason": "EDITION_RIGHTS_TEXT_REVIEW"
+    },
+    {
+      "id": "regina.gaude",
+      "roles": [
+        "V",
+        "R"
+      ],
+      "sourceType": "PINNED_OFFICE",
+      "source": {
+        "path": "web/www/horas/Espanol/Psalterium/Mariaant.txt",
+        "blobSha": "45d2a6f03093fc629157fbd6db087c1bae9d837c",
+        "key": "Paschalis",
+        "startLine": 44,
+        "endLine": 55,
+        "selection": "pair"
+      },
+      "status": "HELD",
+      "runtimeAllowed": false,
+      "reason": "EDITION_RIGHTS_TEXT_REVIEW"
+    },
+    {
+      "id": "regina.oremus",
+      "roles": [
+        "TEXT"
+      ],
+      "sourceType": "PINNED_OFFICE",
+      "source": {
+        "path": "web/www/horas/Espanol/Psalterium/Common/Prayers.txt",
+        "blobSha": "2e4df8dbcf2fdbd0938c8a5663aefa7e28a37ed4",
+        "key": "Oremus",
+        "startLine": 208,
+        "endLine": 210,
+        "selection": "all"
+      },
+      "status": "HELD",
+      "runtimeAllowed": false,
+      "reason": "EDITION_RIGHTS_TEXT_REVIEW"
+    },
+    {
+      "id": "regina.collect",
+      "roles": [
+        "TEXT"
+      ],
+      "sourceType": "PINNED_OFFICE",
+      "source": {
+        "path": "web/www/horas/Espanol/Psalterium/Mariaant.txt",
+        "blobSha": "45d2a6f03093fc629157fbd6db087c1bae9d837c",
+        "key": "Paschalis",
+        "startLine": 44,
+        "endLine": 55,
+        "selection": "collect"
+      },
+      "status": "HELD",
+      "runtimeAllowed": false,
+      "reason": "EDITION_RIGHTS_TEXT_REVIEW"
+    }
+  ],
+  "summary": {
+    "total": 22,
+    "withWitness": 21,
+    "missing": 1,
+    "approved": 0
+  },
+  "inputBlobs": [
+    "a8f0998a1b64fc82896810dd17bfbaa3aad8368a",
+    "7d10efad515a68efc11f3b86ba2682c106b04c08"
+  ],
+  "qualification": {
+    "passed": 163,
+    "total": 163,
+    "checks": [
+      {
+        "name": "22 slots",
+        "pass": true
+      },
+      {
+        "name": "21 held",
+        "pass": true
+      },
+      {
+        "name": "one missing",
+        "pass": true
+      },
+      {
+        "name": "none approved",
+        "pass": true
+      },
+      {
+        "name": "missing conclusion",
+        "pass": true
+      },
+      {
+        "name": "rosary.pater roles",
+        "pass": true
+      },
+      {
+        "name": "rosary.pater held",
+        "pass": true
+      },
+      {
+        "name": "rosary.pater no text in ledger",
+        "pass": true
+      },
+      {
+        "name": "rosary.pater altered role rejected",
+        "pass": true
+      },
+      {
+        "name": "rosary.pater markup rejected",
+        "pass": true
+      },
+      {
+        "name": "rosary.pater empty rejected",
+        "pass": true
+      },
+      {
+        "name": "rosary.pater truncated rejected",
+        "pass": true
+      },
+      {
+        "name": "rosary.ave roles",
+        "pass": true
+      },
+      {
+        "name": "rosary.ave held",
+        "pass": true
+      },
+      {
+        "name": "rosary.ave no text in ledger",
+        "pass": true
+      },
+      {
+        "name": "rosary.ave altered role rejected",
+        "pass": true
+      },
+      {
+        "name": "rosary.ave markup rejected",
+        "pass": true
+      },
+      {
+        "name": "rosary.ave empty rejected",
+        "pass": true
+      },
+      {
+        "name": "rosary.ave truncated rejected",
+        "pass": true
+      },
+      {
+        "name": "rosary.credo roles",
+        "pass": true
+      },
+      {
+        "name": "rosary.credo held",
+        "pass": true
+      },
+      {
+        "name": "rosary.credo no text in ledger",
+        "pass": true
+      },
+      {
+        "name": "rosary.credo altered role rejected",
+        "pass": true
+      },
+      {
+        "name": "rosary.credo markup rejected",
+        "pass": true
+      },
+      {
+        "name": "rosary.credo empty rejected",
+        "pass": true
+      },
+      {
+        "name": "rosary.credo truncated rejected",
+        "pass": true
+      },
+      {
+        "name": "rosary.gloria roles",
+        "pass": true
+      },
+      {
+        "name": "rosary.gloria held",
+        "pass": true
+      },
+      {
+        "name": "rosary.gloria no text in ledger",
+        "pass": true
+      },
+      {
+        "name": "rosary.gloria altered role rejected",
+        "pass": true
+      },
+      {
+        "name": "rosary.gloria markup rejected",
+        "pass": true
+      },
+      {
+        "name": "rosary.gloria empty rejected",
+        "pass": true
+      },
+      {
+        "name": "rosary.gloria truncated rejected",
+        "pass": true
+      },
+      {
+        "name": "rosary.salve roles",
+        "pass": true
+      },
+      {
+        "name": "rosary.salve held",
+        "pass": true
+      },
+      {
+        "name": "rosary.salve no text in ledger",
+        "pass": true
+      },
+      {
+        "name": "rosary.salve altered role rejected",
+        "pass": true
+      },
+      {
+        "name": "rosary.salve markup rejected",
+        "pass": true
+      },
+      {
+        "name": "rosary.salve empty rejected",
+        "pass": true
+      },
+      {
+        "name": "rosary.salve truncated rejected",
+        "pass": true
+      },
+      {
+        "name": "rosary.salveVR roles",
+        "pass": true
+      },
+      {
+        "name": "rosary.salveVR held",
+        "pass": true
+      },
+      {
+        "name": "rosary.salveVR no text in ledger",
+        "pass": true
+      },
+      {
+        "name": "rosary.salveVR altered role rejected",
+        "pass": true
+      },
+      {
+        "name": "rosary.salveVR markup rejected",
+        "pass": true
+      },
+      {
+        "name": "rosary.salveVR empty rejected",
+        "pass": true
+      },
+      {
+        "name": "rosary.salveVR truncated rejected",
+        "pass": true
+      },
+      {
+        "name": "angelus.announcement roles",
+        "pass": true
+      },
+      {
+        "name": "angelus.announcement held",
+        "pass": true
+      },
+      {
+        "name": "angelus.announcement no text in ledger",
+        "pass": true
+      },
+      {
+        "name": "angelus.announcement altered role rejected",
+        "pass": true
+      },
+      {
+        "name": "angelus.announcement markup rejected",
+        "pass": true
+      },
+      {
+        "name": "angelus.announcement empty rejected",
+        "pass": true
+      },
+      {
+        "name": "angelus.announcement truncated rejected",
+        "pass": true
+      },
+      {
+        "name": "angelus.ave roles",
+        "pass": true
+      },
+      {
+        "name": "angelus.ave held",
+        "pass": true
+      },
+      {
+        "name": "angelus.ave no text in ledger",
+        "pass": true
+      },
+      {
+        "name": "angelus.ave altered role rejected",
+        "pass": true
+      },
+      {
+        "name": "angelus.ave markup rejected",
+        "pass": true
+      },
+      {
+        "name": "angelus.ave empty rejected",
+        "pass": true
+      },
+      {
+        "name": "angelus.ave truncated rejected",
+        "pass": true
+      },
+      {
+        "name": "angelus.intercession roles",
+        "pass": true
+      },
+      {
+        "name": "angelus.intercession held",
+        "pass": true
+      },
+      {
+        "name": "angelus.intercession no text in ledger",
+        "pass": true
+      },
+      {
+        "name": "angelus.intercession altered role rejected",
+        "pass": true
+      },
+      {
+        "name": "angelus.intercession markup rejected",
+        "pass": true
+      },
+      {
+        "name": "angelus.intercession empty rejected",
+        "pass": true
+      },
+      {
+        "name": "angelus.intercession truncated rejected",
+        "pass": true
+      },
+      {
+        "name": "angelus.oremus roles",
+        "pass": true
+      },
+      {
+        "name": "angelus.oremus held",
+        "pass": true
+      },
+      {
+        "name": "angelus.oremus no text in ledger",
+        "pass": true
+      },
+      {
+        "name": "angelus.oremus altered role rejected",
+        "pass": true
+      },
+      {
+        "name": "angelus.oremus markup rejected",
+        "pass": true
+      },
+      {
+        "name": "angelus.oremus empty rejected",
+        "pass": true
+      },
+      {
+        "name": "angelus.oremus truncated rejected",
+        "pass": true
+      },
+      {
+        "name": "angelus.collect roles",
+        "pass": true
+      },
+      {
+        "name": "angelus.collect held",
+        "pass": true
+      },
+      {
+        "name": "angelus.collect no text in ledger",
+        "pass": true
+      },
+      {
+        "name": "angelus.collect altered role rejected",
+        "pass": true
+      },
+      {
+        "name": "angelus.collect markup rejected",
+        "pass": true
+      },
+      {
+        "name": "angelus.collect empty rejected",
+        "pass": true
+      },
+      {
+        "name": "angelus.collect truncated rejected",
+        "pass": true
+      },
+      {
+        "name": "angelus.gloria roles",
+        "pass": true
+      },
+      {
+        "name": "angelus.gloria held",
+        "pass": true
+      },
+      {
+        "name": "angelus.gloria no text in ledger",
+        "pass": true
+      },
+      {
+        "name": "angelus.gloria altered role rejected",
+        "pass": true
+      },
+      {
+        "name": "angelus.gloria markup rejected",
+        "pass": true
+      },
+      {
+        "name": "angelus.gloria empty rejected",
+        "pass": true
+      },
+      {
+        "name": "angelus.gloria truncated rejected",
+        "pass": true
+      },
+      {
+        "name": "angelus.fidelium roles",
+        "pass": true
+      },
+      {
+        "name": "angelus.fidelium held",
+        "pass": true
+      },
+      {
+        "name": "angelus.fidelium no text in ledger",
+        "pass": true
+      },
+      {
+        "name": "angelus.fidelium altered role rejected",
+        "pass": true
+      },
+      {
+        "name": "angelus.fidelium markup rejected",
+        "pass": true
+      },
+      {
+        "name": "angelus.fidelium empty rejected",
+        "pass": true
+      },
+      {
+        "name": "angelus.fidelium truncated rejected",
+        "pass": true
+      },
+      {
+        "name": "regina.antiphon roles",
+        "pass": true
+      },
+      {
+        "name": "regina.antiphon held",
+        "pass": true
+      },
+      {
+        "name": "regina.antiphon no text in ledger",
+        "pass": true
+      },
+      {
+        "name": "regina.antiphon altered role rejected",
+        "pass": true
+      },
+      {
+        "name": "regina.antiphon markup rejected",
+        "pass": true
+      },
+      {
+        "name": "regina.antiphon empty rejected",
+        "pass": true
+      },
+      {
+        "name": "regina.antiphon truncated rejected",
+        "pass": true
+      },
+      {
+        "name": "regina.gaude roles",
+        "pass": true
+      },
+      {
+        "name": "regina.gaude held",
+        "pass": true
+      },
+      {
+        "name": "regina.gaude no text in ledger",
+        "pass": true
+      },
+      {
+        "name": "regina.gaude altered role rejected",
+        "pass": true
+      },
+      {
+        "name": "regina.gaude markup rejected",
+        "pass": true
+      },
+      {
+        "name": "regina.gaude empty rejected",
+        "pass": true
+      },
+      {
+        "name": "regina.gaude truncated rejected",
+        "pass": true
+      },
+      {
+        "name": "regina.oremus roles",
+        "pass": true
+      },
+      {
+        "name": "regina.oremus held",
+        "pass": true
+      },
+      {
+        "name": "regina.oremus no text in ledger",
+        "pass": true
+      },
+      {
+        "name": "regina.oremus altered role rejected",
+        "pass": true
+      },
+      {
+        "name": "regina.oremus markup rejected",
+        "pass": true
+      },
+      {
+        "name": "regina.oremus empty rejected",
+        "pass": true
+      },
+      {
+        "name": "regina.oremus truncated rejected",
+        "pass": true
+      },
+      {
+        "name": "regina.collect roles",
+        "pass": true
+      },
+      {
+        "name": "regina.collect held",
+        "pass": true
+      },
+      {
+        "name": "regina.collect no text in ledger",
+        "pass": true
+      },
+      {
+        "name": "regina.collect altered role rejected",
+        "pass": true
+      },
+      {
+        "name": "regina.collect markup rejected",
+        "pass": true
+      },
+      {
+        "name": "regina.collect empty rejected",
+        "pass": true
+      },
+      {
+        "name": "regina.collect truncated rejected",
+        "pass": true
+      },
+      {
+        "name": "angelus.ecce roles",
+        "pass": true
+      },
+      {
+        "name": "angelus.ecce held",
+        "pass": true
+      },
+      {
+        "name": "angelus.ecce no text in ledger",
+        "pass": true
+      },
+      {
+        "name": "angelus.ecce altered role rejected",
+        "pass": true
+      },
+      {
+        "name": "angelus.ecce markup rejected",
+        "pass": true
+      },
+      {
+        "name": "angelus.ecce empty rejected",
+        "pass": true
+      },
+      {
+        "name": "angelus.ecce truncated rejected",
+        "pass": true
+      },
+      {
+        "name": "angelus.verbum roles",
+        "pass": true
+      },
+      {
+        "name": "angelus.verbum held",
+        "pass": true
+      },
+      {
+        "name": "angelus.verbum no text in ledger",
+        "pass": true
+      },
+      {
+        "name": "angelus.verbum altered role rejected",
+        "pass": true
+      },
+      {
+        "name": "angelus.verbum markup rejected",
+        "pass": true
+      },
+      {
+        "name": "angelus.verbum empty rejected",
+        "pass": true
+      },
+      {
+        "name": "angelus.verbum truncated rejected",
+        "pass": true
+      },
+      {
+        "name": "rosary.sign roles",
+        "pass": true
+      },
+      {
+        "name": "rosary.sign held",
+        "pass": true
+      },
+      {
+        "name": "rosary.sign no text in ledger",
+        "pass": true
+      },
+      {
+        "name": "rosary.sign altered role rejected",
+        "pass": true
+      },
+      {
+        "name": "rosary.sign markup rejected",
+        "pass": true
+      },
+      {
+        "name": "rosary.sign empty rejected",
+        "pass": true
+      },
+      {
+        "name": "rosary.sign truncated rejected",
+        "pass": true
+      },
+      {
+        "name": "rosary.fatima roles",
+        "pass": true
+      },
+      {
+        "name": "rosary.fatima held",
+        "pass": true
+      },
+      {
+        "name": "rosary.fatima no text in ledger",
+        "pass": true
+      },
+      {
+        "name": "rosary.fatima altered role rejected",
+        "pass": true
+      },
+      {
+        "name": "rosary.fatima markup rejected",
+        "pass": true
+      },
+      {
+        "name": "rosary.fatima empty rejected",
+        "pass": true
+      },
+      {
+        "name": "rosary.fatima truncated rejected",
+        "pass": true
+      },
+      {
+        "name": "Rosary 8 slots",
+        "pass": true
+      },
+      {
+        "name": "Angelus 7 slots",
+        "pass": true
+      },
+      {
+        "name": "Angelus with conclusion 10",
+        "pass": true
+      },
+      {
+        "name": "Regina 4",
+        "pass": true
+      },
+      {
+        "name": "Regina with conclusion 7",
+        "pass": true
+      },
+      {
+        "name": "invalid form",
+        "pass": true
+      },
+      {
+        "name": "invalid optional flag",
+        "pass": true
+      },
+      {
+        "name": "Rosary no conclusion flag",
+        "pass": true
+      },
+      {
+        "name": "duplicate source ID",
+        "pass": true
+      },
+      {
+        "name": "promoted base rejected",
+        "pass": true
+      },
+      {
+        "name": "unheld base rejected",
+        "pass": true
+      }
+    ]
+  }
+}
