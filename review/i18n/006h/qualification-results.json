@@ -1,0 +1,56 @@
+{
+  "status": "REVIEW_ONLY",
+  "environment": "Isolated V8, independently re-read pinned source files, no application/device run.",
+  "result": {
+    "passed": 7848,
+    "total": 7848,
+    "failures": []
+  },
+  "blobs": {
+    "review/i18n/006h/pt-ordinary-completion-review.json": "37e0d646ecb900ee59289fd030b29f02e1534073",
+    "review/i18n/006h/pt-ordinary-variants-review.json": "cca72bc869536bb95dff7f3bbc95c0bab2198cb1",
+    "review/i18n/006f/pt-review-cue-text.json": "5b2bb5e2321836cca97eeadf9f715ee4d11453f9",
+    "review/i18n/006h/pt-ordinary-completion-qualification.mjs": "fa73ba5a47626eb10a5ed33e424dc3981041d79c"
+  },
+  "canonicalBlob": "29dd8a6da521cf1c16b2c3d13005bd1e3bb76f25",
+  "sourcePins": {
+    "ordinary": {
+      "path": "web/www/missa/Portugues/Ordo/Ordo.txt",
+      "blob": "4c8d1fc3a12f6f97d71b58a7f90e863652890be1"
+    },
+    "communion": {
+      "path": "web/www/missa/Portugues/Ordo/Communio.txt",
+      "blob": "ac98e79be3f917221f6461f0ac3d4561d247cbd6"
+    },
+    "prayers": {
+      "path": "web/www/missa/Portugues/Ordo/Prayers.txt",
+      "blob": "a776bd4f401ef9173a46c99c7cd46b0cc1b45d99"
+    },
+    "prefaces": {
+      "path": "web/www/missa/Portugues/Ordo/Prefationes.txt",
+      "blob": "5d731dc866e407b7361dd8f109eb26bffce46932"
+    }
+  },
+  "variantPins": {
+    "ordinary": {
+      "path": "web/www/missa/Portugues/Ordo/Ordo.txt",
+      "blob": "4c8d1fc3a12f6f97d71b58a7f90e863652890be1"
+    },
+    "prayers": {
+      "path": "web/www/missa/Portugues/Ordo/Prayers.txt",
+      "blob": "a776bd4f401ef9173a46c99c7cd46b0cc1b45d99"
+    },
+    "prefaces": {
+      "path": "web/www/missa/Portugues/Ordo/Prefationes.txt",
+      "blob": "5d731dc866e407b7361dd8f109eb26bffce46932"
+    },
+    "ht": {
+      "path": "web/www/missa/Portugues/Tempora/Quad6-4r.txt",
+      "blob": "e2366e525d7eef3916280fa078f72d9f94d8e6cb"
+    },
+    "htOlder": {
+      "path": "web/www/missa/Portugues/Tempora/Quad6-4.txt",
+      "blob": "8d1bc12c9d669ab59f294c1aa056bbdbc1ff7195"
+    }
+  }
+}
