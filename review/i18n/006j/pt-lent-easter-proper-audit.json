@@ -1,0 +1,1391 @@
+{
+  "schema": "AO_PT_PRINCIPAL_PROPER_SLOT_AUDIT_V1",
+  "productionApproved": false,
+  "status": "REVIEW_ONLY",
+  "canonicalBlob": "51df3b3005004f22b3c37a127d065d1bafdedb00",
+  "inventoryBlob": "0e45ac7e8f4004316015392927144722a694517e",
+  "upstream": {
+    "repo": "DivinumOfficium/divinum-officium",
+    "ref": "1766e470e44d124eca3079e84709862ee8dfc7e0"
+  },
+  "selection": "Septuagesima, Sexagesima, Quinquagesima, Ash Wednesday, five Lent Sundays, Easter Sunday, Low Sunday, Ascension.",
+  "summary": {
+    "selected": 12,
+    "pinMatches": 12,
+    "allNineDirectOrMacro": 12,
+    "slotStates": {
+      "DIRECT_TEXT_WITH_MACROS": 47,
+      "DIRECT_TEXT": 61
+    }
+  },
+  "rows": [
+    {
+      "id": "tempora:Quadp1-0:2:v",
+      "path": "Tempora/Quadp1-0.txt",
+      "expectedSha": "4d14801a4b19dbaa61612d3d3255c12d89c262a4",
+      "actualSha": "4d14801a4b19dbaa61612d3d3255c12d89c262a4",
+      "status": "PIN_MATCH",
+      "slots": {
+        "Introitus": {
+          "state": "DIRECT_TEXT_WITH_MACROS",
+          "anchor": {
+            "key": "Introitus",
+            "condition": "",
+            "startLine": 4,
+            "endLine": 11
+          },
+          "referenceLines": 1,
+          "suspiciousLines": 0
+        },
+        "Oratio": {
+          "state": "DIRECT_TEXT_WITH_MACROS",
+          "anchor": {
+            "key": "Oratio",
+            "condition": "",
+            "startLine": 12,
+            "endLine": 15
+          },
+          "referenceLines": 1,
+          "suspiciousLines": 0
+        },
+        "Lectio": {
+          "state": "DIRECT_TEXT",
+          "anchor": {
+            "key": "Lectio",
+            "condition": "",
+            "startLine": 16,
+            "endLine": 20
+          },
+          "referenceLines": 0,
+          "suspiciousLines": 0
+        },
+        "Graduale": {
+          "state": "DIRECT_TEXT",
+          "anchor": {
+            "key": "Graduale",
+            "condition": "",
+            "startLine": 21,
+            "endLine": 29
+          },
+          "referenceLines": 0,
+          "suspiciousLines": 0
+        },
+        "Evangelium": {
+          "state": "DIRECT_TEXT",
+          "anchor": {
+            "key": "Evangelium",
+            "condition": "",
+            "startLine": 34,
+            "endLine": 38
+          },
+          "referenceLines": 0,
+          "suspiciousLines": 0
+        },
+        "Offertorium": {
+          "state": "DIRECT_TEXT",
+          "anchor": {
+            "key": "Offertorium",
+            "condition": "",
+            "startLine": 39,
+            "endLine": 42
+          },
+          "referenceLines": 0,
+          "suspiciousLines": 0
+        },
+        "Secreta": {
+          "state": "DIRECT_TEXT_WITH_MACROS",
+          "anchor": {
+            "key": "Secreta",
+            "condition": "",
+            "startLine": 43,
+            "endLine": 46
+          },
+          "referenceLines": 1,
+          "suspiciousLines": 0
+        },
+        "Communio": {
+          "state": "DIRECT_TEXT",
+          "anchor": {
+            "key": "Communio",
+            "condition": "",
+            "startLine": 47,
+            "endLine": 50
+          },
+          "referenceLines": 0,
+          "suspiciousLines": 0
+        },
+        "Postcommunio": {
+          "state": "DIRECT_TEXT_WITH_MACROS",
+          "anchor": {
+            "key": "Postcommunio",
+            "condition": "",
+            "startLine": 51,
+            "endLine": 54
+          },
+          "referenceLines": 1,
+          "suspiciousLines": 0
+        }
+      },
+      "sectionCount": 11,
+      "additionalSections": [
+        "Officium",
+        "GradualeF"
+      ],
+      "runtimeAllowed": false
+    },
+    {
+      "id": "tempora:Quadp2-0:2:v",
+      "path": "Tempora/Quadp2-0.txt",
+      "expectedSha": "f8c36c99f9bfe1702d18e9e8ef17edcdfa050741",
+      "actualSha": "f8c36c99f9bfe1702d18e9e8ef17edcdfa050741",
+      "status": "PIN_MATCH",
+      "slots": {
+        "Introitus": {
+          "state": "DIRECT_TEXT_WITH_MACROS",
+          "anchor": {
+            "key": "Introitus",
+            "condition": "",
+            "startLine": 4,
+            "endLine": 11
+          },
+          "referenceLines": 1,
+          "suspiciousLines": 0
+        },
+        "Oratio": {
+          "state": "DIRECT_TEXT_WITH_MACROS",
+          "anchor": {
+            "key": "Oratio",
+            "condition": "",
+            "startLine": 12,
+            "endLine": 15
+          },
+          "referenceLines": 1,
+          "suspiciousLines": 0
+        },
+        "Lectio": {
+          "state": "DIRECT_TEXT",
+          "anchor": {
+            "key": "Lectio",
+            "condition": "",
+            "startLine": 16,
+            "endLine": 20
+          },
+          "referenceLines": 0,
+          "suspiciousLines": 0
+        },
+        "Graduale": {
+          "state": "DIRECT_TEXT",
+          "anchor": {
+            "key": "Graduale",
+            "condition": "",
+            "startLine": 21,
+            "endLine": 29
+          },
+          "referenceLines": 0,
+          "suspiciousLines": 0
+        },
+        "Evangelium": {
+          "state": "DIRECT_TEXT",
+          "anchor": {
+            "key": "Evangelium",
+            "condition": "",
+            "startLine": 35,
+            "endLine": 39
+          },
+          "referenceLines": 0,
+          "suspiciousLines": 0
+        },
+        "Offertorium": {
+          "state": "DIRECT_TEXT",
+          "anchor": {
+            "key": "Offertorium",
+            "condition": "",
+            "startLine": 40,
+            "endLine": 43
+          },
+          "referenceLines": 0,
+          "suspiciousLines": 0
+        },
+        "Secreta": {
+          "state": "DIRECT_TEXT_WITH_MACROS",
+          "anchor": {
+            "key": "Secreta",
+            "condition": "",
+            "startLine": 44,
+            "endLine": 47
+          },
+          "referenceLines": 1,
+          "suspiciousLines": 0
+        },
+        "Communio": {
+          "state": "DIRECT_TEXT",
+          "anchor": {
+            "key": "Communio",
+            "condition": "",
+            "startLine": 48,
+            "endLine": 51
+          },
+          "referenceLines": 0,
+          "suspiciousLines": 0
+        },
+        "Postcommunio": {
+          "state": "DIRECT_TEXT_WITH_MACROS",
+          "anchor": {
+            "key": "Postcommunio",
+            "condition": "",
+            "startLine": 52,
+            "endLine": 55
+          },
+          "referenceLines": 1,
+          "suspiciousLines": 0
+        }
+      },
+      "sectionCount": 11,
+      "additionalSections": [
+        "Officium",
+        "GradualeF"
+      ],
+      "runtimeAllowed": false
+    },
+    {
+      "id": "tempora:Quadp3-0:2:v",
+      "path": "Tempora/Quadp3-0.txt",
+      "expectedSha": "8853c57828e9ead088dfd70279ca5f309a7cf964",
+      "actualSha": "8853c57828e9ead088dfd70279ca5f309a7cf964",
+      "status": "PIN_MATCH",
+      "slots": {
+        "Introitus": {
+          "state": "DIRECT_TEXT_WITH_MACROS",
+          "anchor": {
+            "key": "Introitus",
+            "condition": "",
+            "startLine": 4,
+            "endLine": 11
+          },
+          "referenceLines": 1,
+          "suspiciousLines": 0
+        },
+        "Oratio": {
+          "state": "DIRECT_TEXT_WITH_MACROS",
+          "anchor": {
+            "key": "Oratio",
+            "condition": "",
+            "startLine": 12,
+            "endLine": 15
+          },
+          "referenceLines": 1,
+          "suspiciousLines": 0
+        },
+        "Lectio": {
+          "state": "DIRECT_TEXT",
+          "anchor": {
+            "key": "Lectio",
+            "condition": "",
+            "startLine": 16,
+            "endLine": 20
+          },
+          "referenceLines": 0,
+          "suspiciousLines": 0
+        },
+        "Graduale": {
+          "state": "DIRECT_TEXT",
+          "anchor": {
+            "key": "Graduale",
+            "condition": "",
+            "startLine": 21,
+            "endLine": 31
+          },
+          "referenceLines": 0,
+          "suspiciousLines": 0
+        },
+        "Evangelium": {
+          "state": "DIRECT_TEXT",
+          "anchor": {
+            "key": "Evangelium",
+            "condition": "",
+            "startLine": 37,
+            "endLine": 41
+          },
+          "referenceLines": 0,
+          "suspiciousLines": 0
+        },
+        "Offertorium": {
+          "state": "DIRECT_TEXT",
+          "anchor": {
+            "key": "Offertorium",
+            "condition": "",
+            "startLine": 42,
+            "endLine": 45
+          },
+          "referenceLines": 0,
+          "suspiciousLines": 0
+        },
+        "Secreta": {
+          "state": "DIRECT_TEXT_WITH_MACROS",
+          "anchor": {
+            "key": "Secreta",
+            "condition": "",
+            "startLine": 46,
+            "endLine": 49
+          },
+          "referenceLines": 1,
+          "suspiciousLines": 0
+        },
+        "Communio": {
+          "state": "DIRECT_TEXT",
+          "anchor": {
+            "key": "Communio",
+            "condition": "",
+            "startLine": 50,
+            "endLine": 53
+          },
+          "referenceLines": 0,
+          "suspiciousLines": 0
+        },
+        "Postcommunio": {
+          "state": "DIRECT_TEXT_WITH_MACROS",
+          "anchor": {
+            "key": "Postcommunio",
+            "condition": "",
+            "startLine": 54,
+            "endLine": 57
+          },
+          "referenceLines": 1,
+          "suspiciousLines": 0
+        }
+      },
+      "sectionCount": 11,
+      "additionalSections": [
+        "Officium",
+        "GradualeF"
+      ],
+      "runtimeAllowed": false
+    },
+    {
+      "id": "tempora:Quadp3-3:1:v",
+      "path": "Tempora/Quadp3-3.txt",
+      "expectedSha": "5b78bf3951592ddb5ccbe7474415977fc12a5109",
+      "actualSha": "5b78bf3951592ddb5ccbe7474415977fc12a5109",
+      "status": "PIN_MATCH",
+      "slots": {
+        "Introitus": {
+          "state": "DIRECT_TEXT_WITH_MACROS",
+          "anchor": {
+            "key": "Introitus",
+            "condition": "",
+            "startLine": 71,
+            "endLine": 78
+          },
+          "referenceLines": 1,
+          "suspiciousLines": 0
+        },
+        "Oratio": {
+          "state": "DIRECT_TEXT_WITH_MACROS",
+          "anchor": {
+            "key": "Oratio",
+            "condition": "",
+            "startLine": 79,
+            "endLine": 82
+          },
+          "referenceLines": 1,
+          "suspiciousLines": 0
+        },
+        "Lectio": {
+          "state": "DIRECT_TEXT",
+          "anchor": {
+            "key": "Lectio",
+            "condition": "",
+            "startLine": 83,
+            "endLine": 87
+          },
+          "referenceLines": 0,
+          "suspiciousLines": 0
+        },
+        "Graduale": {
+          "state": "DIRECT_TEXT",
+          "anchor": {
+            "key": "Graduale",
+            "condition": "",
+            "startLine": 88,
+            "endLine": 99
+          },
+          "referenceLines": 0,
+          "suspiciousLines": 0
+        },
+        "Evangelium": {
+          "state": "DIRECT_TEXT",
+          "anchor": {
+            "key": "Evangelium",
+            "condition": "",
+            "startLine": 100,
+            "endLine": 104
+          },
+          "referenceLines": 0,
+          "suspiciousLines": 0
+        },
+        "Offertorium": {
+          "state": "DIRECT_TEXT",
+          "anchor": {
+            "key": "Offertorium",
+            "condition": "",
+            "startLine": 105,
+            "endLine": 108
+          },
+          "referenceLines": 0,
+          "suspiciousLines": 0
+        },
+        "Secreta": {
+          "state": "DIRECT_TEXT_WITH_MACROS",
+          "anchor": {
+            "key": "Secreta",
+            "condition": "",
+            "startLine": 109,
+            "endLine": 112
+          },
+          "referenceLines": 1,
+          "suspiciousLines": 0
+        },
+        "Communio": {
+          "state": "DIRECT_TEXT",
+          "anchor": {
+            "key": "Communio",
+            "condition": "",
+            "startLine": 113,
+            "endLine": 116
+          },
+          "referenceLines": 0,
+          "suspiciousLines": 0
+        },
+        "Postcommunio": {
+          "state": "DIRECT_TEXT_WITH_MACROS",
+          "anchor": {
+            "key": "Postcommunio",
+            "condition": "",
+            "startLine": 117,
+            "endLine": 120
+          },
+          "referenceLines": 1,
+          "suspiciousLines": 0
+        }
+      },
+      "sectionCount": 12,
+      "additionalSections": [
+        "Officium",
+        "Prelude",
+        "Super populum"
+      ],
+      "runtimeAllowed": false
+    },
+    {
+      "id": "tempora:Quad1-0:1:v",
+      "path": "Tempora/Quad1-0.txt",
+      "expectedSha": "8bbcde985690ffe25f9ba4a331008fce46255d52",
+      "actualSha": "8bbcde985690ffe25f9ba4a331008fce46255d52",
+      "status": "PIN_MATCH",
+      "slots": {
+        "Introitus": {
+          "state": "DIRECT_TEXT_WITH_MACROS",
+          "anchor": {
+            "key": "Introitus",
+            "condition": "",
+            "startLine": 4,
+            "endLine": 11
+          },
+          "referenceLines": 1,
+          "suspiciousLines": 0
+        },
+        "Oratio": {
+          "state": "DIRECT_TEXT_WITH_MACROS",
+          "anchor": {
+            "key": "Oratio",
+            "condition": "",
+            "startLine": 12,
+            "endLine": 15
+          },
+          "referenceLines": 1,
+          "suspiciousLines": 0
+        },
+        "Lectio": {
+          "state": "DIRECT_TEXT",
+          "anchor": {
+            "key": "Lectio",
+            "condition": "",
+            "startLine": 16,
+            "endLine": 20
+          },
+          "referenceLines": 0,
+          "suspiciousLines": 0
+        },
+        "Graduale": {
+          "state": "DIRECT_TEXT",
+          "anchor": {
+            "key": "Graduale",
+            "condition": "",
+            "startLine": 21,
+            "endLine": 41
+          },
+          "referenceLines": 0,
+          "suspiciousLines": 0
+        },
+        "Evangelium": {
+          "state": "DIRECT_TEXT",
+          "anchor": {
+            "key": "Evangelium",
+            "condition": "",
+            "startLine": 42,
+            "endLine": 46
+          },
+          "referenceLines": 0,
+          "suspiciousLines": 0
+        },
+        "Offertorium": {
+          "state": "DIRECT_TEXT",
+          "anchor": {
+            "key": "Offertorium",
+            "condition": "",
+            "startLine": 47,
+            "endLine": 50
+          },
+          "referenceLines": 0,
+          "suspiciousLines": 0
+        },
+        "Secreta": {
+          "state": "DIRECT_TEXT_WITH_MACROS",
+          "anchor": {
+            "key": "Secreta",
+            "condition": "",
+            "startLine": 51,
+            "endLine": 54
+          },
+          "referenceLines": 1,
+          "suspiciousLines": 0
+        },
+        "Communio": {
+          "state": "DIRECT_TEXT",
+          "anchor": {
+            "key": "Communio",
+            "condition": "",
+            "startLine": 55,
+            "endLine": 58
+          },
+          "referenceLines": 0,
+          "suspiciousLines": 0
+        },
+        "Postcommunio": {
+          "state": "DIRECT_TEXT_WITH_MACROS",
+          "anchor": {
+            "key": "Postcommunio",
+            "condition": "",
+            "startLine": 59,
+            "endLine": 62
+          },
+          "referenceLines": 1,
+          "suspiciousLines": 0
+        }
+      },
+      "sectionCount": 10,
+      "additionalSections": [
+        "Officium"
+      ],
+      "runtimeAllowed": false
+    },
+    {
+      "id": "tempora:Quad2-0:1:v",
+      "path": "Tempora/Quad2-0.txt",
+      "expectedSha": "3e11274ee91a417e95979b9b1ff769263f0cbb04",
+      "actualSha": "3e11274ee91a417e95979b9b1ff769263f0cbb04",
+      "status": "PIN_MATCH",
+      "slots": {
+        "Introitus": {
+          "state": "DIRECT_TEXT_WITH_MACROS",
+          "anchor": {
+            "key": "Introitus",
+            "condition": "",
+            "startLine": 4,
+            "endLine": 11
+          },
+          "referenceLines": 1,
+          "suspiciousLines": 0
+        },
+        "Oratio": {
+          "state": "DIRECT_TEXT_WITH_MACROS",
+          "anchor": {
+            "key": "Oratio",
+            "condition": "",
+            "startLine": 12,
+            "endLine": 15
+          },
+          "referenceLines": 1,
+          "suspiciousLines": 0
+        },
+        "Lectio": {
+          "state": "DIRECT_TEXT",
+          "anchor": {
+            "key": "Lectio",
+            "condition": "",
+            "startLine": 16,
+            "endLine": 20
+          },
+          "referenceLines": 0,
+          "suspiciousLines": 0
+        },
+        "Graduale": {
+          "state": "DIRECT_TEXT",
+          "anchor": {
+            "key": "Graduale",
+            "condition": "",
+            "startLine": 21,
+            "endLine": 32
+          },
+          "referenceLines": 0,
+          "suspiciousLines": 0
+        },
+        "Evangelium": {
+          "state": "DIRECT_TEXT",
+          "anchor": {
+            "key": "Evangelium",
+            "condition": "",
+            "startLine": 33,
+            "endLine": 37
+          },
+          "referenceLines": 0,
+          "suspiciousLines": 0
+        },
+        "Offertorium": {
+          "state": "DIRECT_TEXT",
+          "anchor": {
+            "key": "Offertorium",
+            "condition": "",
+            "startLine": 38,
+            "endLine": 41
+          },
+          "referenceLines": 0,
+          "suspiciousLines": 0
+        },
+        "Secreta": {
+          "state": "DIRECT_TEXT_WITH_MACROS",
+          "anchor": {
+            "key": "Secreta",
+            "condition": "",
+            "startLine": 42,
+            "endLine": 45
+          },
+          "referenceLines": 1,
+          "suspiciousLines": 0
+        },
+        "Communio": {
+          "state": "DIRECT_TEXT",
+          "anchor": {
+            "key": "Communio",
+            "condition": "",
+            "startLine": 46,
+            "endLine": 49
+          },
+          "referenceLines": 0,
+          "suspiciousLines": 0
+        },
+        "Postcommunio": {
+          "state": "DIRECT_TEXT_WITH_MACROS",
+          "anchor": {
+            "key": "Postcommunio",
+            "condition": "",
+            "startLine": 50,
+            "endLine": 53
+          },
+          "referenceLines": 1,
+          "suspiciousLines": 0
+        }
+      },
+      "sectionCount": 10,
+      "additionalSections": [
+        "Officium"
+      ],
+      "runtimeAllowed": false
+    },
+    {
+      "id": "tempora:Quad3-0:1:v",
+      "path": "Tempora/Quad3-0.txt",
+      "expectedSha": "767d19e10bbd0597eb9da13de80c86fb27b56326",
+      "actualSha": "767d19e10bbd0597eb9da13de80c86fb27b56326",
+      "status": "PIN_MATCH",
+      "slots": {
+        "Introitus": {
+          "state": "DIRECT_TEXT_WITH_MACROS",
+          "anchor": {
+            "key": "Introitus",
+            "condition": "",
+            "startLine": 4,
+            "endLine": 11
+          },
+          "referenceLines": 1,
+          "suspiciousLines": 0
+        },
+        "Oratio": {
+          "state": "DIRECT_TEXT_WITH_MACROS",
+          "anchor": {
+            "key": "Oratio",
+            "condition": "",
+            "startLine": 12,
+            "endLine": 15
+          },
+          "referenceLines": 1,
+          "suspiciousLines": 0
+        },
+        "Lectio": {
+          "state": "DIRECT_TEXT",
+          "anchor": {
+            "key": "Lectio",
+            "condition": "",
+            "startLine": 16,
+            "endLine": 20
+          },
+          "referenceLines": 0,
+          "suspiciousLines": 0
+        },
+        "Graduale": {
+          "state": "DIRECT_TEXT",
+          "anchor": {
+            "key": "Graduale",
+            "condition": "",
+            "startLine": 21,
+            "endLine": 32
+          },
+          "referenceLines": 0,
+          "suspiciousLines": 0
+        },
+        "Evangelium": {
+          "state": "DIRECT_TEXT",
+          "anchor": {
+            "key": "Evangelium",
+            "condition": "",
+            "startLine": 33,
+            "endLine": 37
+          },
+          "referenceLines": 0,
+          "suspiciousLines": 0
+        },
+        "Offertorium": {
+          "state": "DIRECT_TEXT",
+          "anchor": {
+            "key": "Offertorium",
+            "condition": "",
+            "startLine": 38,
+            "endLine": 41
+          },
+          "referenceLines": 0,
+          "suspiciousLines": 0
+        },
+        "Secreta": {
+          "state": "DIRECT_TEXT_WITH_MACROS",
+          "anchor": {
+            "key": "Secreta",
+            "condition": "",
+            "startLine": 42,
+            "endLine": 45
+          },
+          "referenceLines": 1,
+          "suspiciousLines": 0
+        },
+        "Communio": {
+          "state": "DIRECT_TEXT",
+          "anchor": {
+            "key": "Communio",
+            "condition": "",
+            "startLine": 46,
+            "endLine": 49
+          },
+          "referenceLines": 0,
+          "suspiciousLines": 0
+        },
+        "Postcommunio": {
+          "state": "DIRECT_TEXT_WITH_MACROS",
+          "anchor": {
+            "key": "Postcommunio",
+            "condition": "",
+            "startLine": 50,
+            "endLine": 53
+          },
+          "referenceLines": 1,
+          "suspiciousLines": 0
+        }
+      },
+      "sectionCount": 10,
+      "additionalSections": [
+        "Officium"
+      ],
+      "runtimeAllowed": false
+    },
+    {
+      "id": "tempora:Quad4-0:1:pv",
+      "path": "Tempora/Quad4-0.txt",
+      "expectedSha": "eeac00f9aa2883ab0fd28cd294b126ca94e99350",
+      "actualSha": "eeac00f9aa2883ab0fd28cd294b126ca94e99350",
+      "status": "PIN_MATCH",
+      "slots": {
+        "Introitus": {
+          "state": "DIRECT_TEXT_WITH_MACROS",
+          "anchor": {
+            "key": "Introitus",
+            "condition": "",
+            "startLine": 4,
+            "endLine": 11
+          },
+          "referenceLines": 1,
+          "suspiciousLines": 0
+        },
+        "Oratio": {
+          "state": "DIRECT_TEXT_WITH_MACROS",
+          "anchor": {
+            "key": "Oratio",
+            "condition": "",
+            "startLine": 12,
+            "endLine": 15
+          },
+          "referenceLines": 1,
+          "suspiciousLines": 0
+        },
+        "Lectio": {
+          "state": "DIRECT_TEXT",
+          "anchor": {
+            "key": "Lectio",
+            "condition": "",
+            "startLine": 16,
+            "endLine": 20
+          },
+          "referenceLines": 0,
+          "suspiciousLines": 0
+        },
+        "Graduale": {
+          "state": "DIRECT_TEXT",
+          "anchor": {
+            "key": "Graduale",
+            "condition": "",
+            "startLine": 21,
+            "endLine": 30
+          },
+          "referenceLines": 0,
+          "suspiciousLines": 0
+        },
+        "Evangelium": {
+          "state": "DIRECT_TEXT",
+          "anchor": {
+            "key": "Evangelium",
+            "condition": "",
+            "startLine": 31,
+            "endLine": 35
+          },
+          "referenceLines": 0,
+          "suspiciousLines": 0
+        },
+        "Offertorium": {
+          "state": "DIRECT_TEXT",
+          "anchor": {
+            "key": "Offertorium",
+            "condition": "",
+            "startLine": 36,
+            "endLine": 39
+          },
+          "referenceLines": 0,
+          "suspiciousLines": 0
+        },
+        "Secreta": {
+          "state": "DIRECT_TEXT_WITH_MACROS",
+          "anchor": {
+            "key": "Secreta",
+            "condition": "",
+            "startLine": 40,
+            "endLine": 43
+          },
+          "referenceLines": 1,
+          "suspiciousLines": 0
+        },
+        "Communio": {
+          "state": "DIRECT_TEXT",
+          "anchor": {
+            "key": "Communio",
+            "condition": "",
+            "startLine": 44,
+            "endLine": 47
+          },
+          "referenceLines": 0,
+          "suspiciousLines": 0
+        },
+        "Postcommunio": {
+          "state": "DIRECT_TEXT_WITH_MACROS",
+          "anchor": {
+            "key": "Postcommunio",
+            "condition": "",
+            "startLine": 48,
+            "endLine": 51
+          },
+          "referenceLines": 1,
+          "suspiciousLines": 0
+        }
+      },
+      "sectionCount": 10,
+      "additionalSections": [
+        "Officium"
+      ],
+      "runtimeAllowed": false
+    },
+    {
+      "id": "tempora:Quad5-0:1:v",
+      "path": "Tempora/Quad5-0.txt",
+      "expectedSha": "26b15fc06e9b44ebc2fe96b80480a98fa9fb4e27",
+      "actualSha": "26b15fc06e9b44ebc2fe96b80480a98fa9fb4e27",
+      "status": "PIN_MATCH",
+      "slots": {
+        "Introitus": {
+          "state": "DIRECT_TEXT",
+          "anchor": {
+            "key": "Introitus",
+            "condition": "",
+            "startLine": 4,
+            "endLine": 10
+          },
+          "referenceLines": 0,
+          "suspiciousLines": 0
+        },
+        "Oratio": {
+          "state": "DIRECT_TEXT_WITH_MACROS",
+          "anchor": {
+            "key": "Oratio",
+            "condition": "",
+            "startLine": 11,
+            "endLine": 14
+          },
+          "referenceLines": 1,
+          "suspiciousLines": 0
+        },
+        "Lectio": {
+          "state": "DIRECT_TEXT",
+          "anchor": {
+            "key": "Lectio",
+            "condition": "",
+            "startLine": 15,
+            "endLine": 19
+          },
+          "referenceLines": 0,
+          "suspiciousLines": 0
+        },
+        "Graduale": {
+          "state": "DIRECT_TEXT",
+          "anchor": {
+            "key": "Graduale",
+            "condition": "",
+            "startLine": 20,
+            "endLine": 32
+          },
+          "referenceLines": 0,
+          "suspiciousLines": 0
+        },
+        "Evangelium": {
+          "state": "DIRECT_TEXT",
+          "anchor": {
+            "key": "Evangelium",
+            "condition": "",
+            "startLine": 33,
+            "endLine": 37
+          },
+          "referenceLines": 0,
+          "suspiciousLines": 0
+        },
+        "Offertorium": {
+          "state": "DIRECT_TEXT",
+          "anchor": {
+            "key": "Offertorium",
+            "condition": "",
+            "startLine": 38,
+            "endLine": 41
+          },
+          "referenceLines": 0,
+          "suspiciousLines": 0
+        },
+        "Secreta": {
+          "state": "DIRECT_TEXT_WITH_MACROS",
+          "anchor": {
+            "key": "Secreta",
+            "condition": "",
+            "startLine": 42,
+            "endLine": 45
+          },
+          "referenceLines": 1,
+          "suspiciousLines": 0
+        },
+        "Communio": {
+          "state": "DIRECT_TEXT",
+          "anchor": {
+            "key": "Communio",
+            "condition": "",
+            "startLine": 46,
+            "endLine": 49
+          },
+          "referenceLines": 0,
+          "suspiciousLines": 0
+        },
+        "Postcommunio": {
+          "state": "DIRECT_TEXT_WITH_MACROS",
+          "anchor": {
+            "key": "Postcommunio",
+            "condition": "",
+            "startLine": 50,
+            "endLine": 53
+          },
+          "referenceLines": 1,
+          "suspiciousLines": 0
+        }
+      },
+      "sectionCount": 10,
+      "additionalSections": [
+        "Officium"
+      ],
+      "runtimeAllowed": false
+    },
+    {
+      "id": "tempora:Pasc0-0:1:w",
+      "path": "Tempora/Pasc0-0.txt",
+      "expectedSha": "96a3d58c800de7c00cbfb1ddfb77ad3cb18c7238",
+      "actualSha": "96a3d58c800de7c00cbfb1ddfb77ad3cb18c7238",
+      "status": "PIN_MATCH",
+      "slots": {
+        "Introitus": {
+          "state": "DIRECT_TEXT_WITH_MACROS",
+          "anchor": {
+            "key": "Introitus",
+            "condition": "",
+            "startLine": 15,
+            "endLine": 22
+          },
+          "referenceLines": 1,
+          "suspiciousLines": 0
+        },
+        "Oratio": {
+          "state": "DIRECT_TEXT_WITH_MACROS",
+          "anchor": {
+            "key": "Oratio",
+            "condition": "",
+            "startLine": 23,
+            "endLine": 26
+          },
+          "referenceLines": 1,
+          "suspiciousLines": 0
+        },
+        "Lectio": {
+          "state": "DIRECT_TEXT",
+          "anchor": {
+            "key": "Lectio",
+            "condition": "",
+            "startLine": 27,
+            "endLine": 31
+          },
+          "referenceLines": 0,
+          "suspiciousLines": 0
+        },
+        "Graduale": {
+          "state": "DIRECT_TEXT",
+          "anchor": {
+            "key": "Graduale",
+            "condition": "",
+            "startLine": 32,
+            "endLine": 39
+          },
+          "referenceLines": 0,
+          "suspiciousLines": 0
+        },
+        "Evangelium": {
+          "state": "DIRECT_TEXT",
+          "anchor": {
+            "key": "Evangelium",
+            "condition": "",
+            "startLine": 50,
+            "endLine": 54
+          },
+          "referenceLines": 0,
+          "suspiciousLines": 0
+        },
+        "Offertorium": {
+          "state": "DIRECT_TEXT",
+          "anchor": {
+            "key": "Offertorium",
+            "condition": "",
+            "startLine": 55,
+            "endLine": 58
+          },
+          "referenceLines": 0,
+          "suspiciousLines": 0
+        },
+        "Secreta": {
+          "state": "DIRECT_TEXT_WITH_MACROS",
+          "anchor": {
+            "key": "Secreta",
+            "condition": "",
+            "startLine": 59,
+            "endLine": 62
+          },
+          "referenceLines": 1,
+          "suspiciousLines": 0
+        },
+        "Communio": {
+          "state": "DIRECT_TEXT",
+          "anchor": {
+            "key": "Communio",
+            "condition": "",
+            "startLine": 63,
+            "endLine": 66
+          },
+          "referenceLines": 0,
+          "suspiciousLines": 0
+        },
+        "Postcommunio": {
+          "state": "DIRECT_TEXT_WITH_MACROS",
+          "anchor": {
+            "key": "Postcommunio",
+            "condition": "",
+            "startLine": 67,
+            "endLine": 70
+          },
+          "referenceLines": 1,
+          "suspiciousLines": 0
+        }
+      },
+      "sectionCount": 13,
+      "additionalSections": [
+        "Officium",
+        "Rule",
+        "Comment",
+        "Sequentia"
+      ],
+      "runtimeAllowed": false
+    },
+    {
+      "id": "tempora:Pasc1-0:1:w",
+      "path": "Tempora/Pasc1-0.txt",
+      "expectedSha": "df5c4dbf505edf115e085e5dc209a588c1efb652",
+      "actualSha": "df5c4dbf505edf115e085e5dc209a588c1efb652",
+      "status": "PIN_MATCH",
+      "slots": {
+        "Introitus": {
+          "state": "DIRECT_TEXT_WITH_MACROS",
+          "anchor": {
+            "key": "Introitus",
+            "condition": "",
+            "startLine": 14,
+            "endLine": 21
+          },
+          "referenceLines": 1,
+          "suspiciousLines": 0
+        },
+        "Oratio": {
+          "state": "DIRECT_TEXT_WITH_MACROS",
+          "anchor": {
+            "key": "Oratio",
+            "condition": "",
+            "startLine": 22,
+            "endLine": 25
+          },
+          "referenceLines": 1,
+          "suspiciousLines": 0
+        },
+        "Lectio": {
+          "state": "DIRECT_TEXT",
+          "anchor": {
+            "key": "Lectio",
+            "condition": "",
+            "startLine": 26,
+            "endLine": 30
+          },
+          "referenceLines": 0,
+          "suspiciousLines": 0
+        },
+        "Graduale": {
+          "state": "DIRECT_TEXT",
+          "anchor": {
+            "key": "Graduale",
+            "condition": "",
+            "startLine": 31,
+            "endLine": 37
+          },
+          "referenceLines": 0,
+          "suspiciousLines": 0
+        },
+        "Evangelium": {
+          "state": "DIRECT_TEXT",
+          "anchor": {
+            "key": "Evangelium",
+            "condition": "",
+            "startLine": 38,
+            "endLine": 42
+          },
+          "referenceLines": 0,
+          "suspiciousLines": 0
+        },
+        "Offertorium": {
+          "state": "DIRECT_TEXT",
+          "anchor": {
+            "key": "Offertorium",
+            "condition": "",
+            "startLine": 43,
+            "endLine": 46
+          },
+          "referenceLines": 0,
+          "suspiciousLines": 0
+        },
+        "Secreta": {
+          "state": "DIRECT_TEXT_WITH_MACROS",
+          "anchor": {
+            "key": "Secreta",
+            "condition": "",
+            "startLine": 47,
+            "endLine": 50
+          },
+          "referenceLines": 1,
+          "suspiciousLines": 0
+        },
+        "Communio": {
+          "state": "DIRECT_TEXT",
+          "anchor": {
+            "key": "Communio",
+            "condition": "",
+            "startLine": 51,
+            "endLine": 54
+          },
+          "referenceLines": 0,
+          "suspiciousLines": 0
+        },
+        "Postcommunio": {
+          "state": "DIRECT_TEXT_WITH_MACROS",
+          "anchor": {
+            "key": "Postcommunio",
+            "condition": "",
+            "startLine": 55,
+            "endLine": 58
+          },
+          "referenceLines": 1,
+          "suspiciousLines": 0
+        }
+      },
+      "sectionCount": 12,
+      "additionalSections": [
+        "Officium",
+        "Rule",
+        "Comment"
+      ],
+      "runtimeAllowed": false
+    },
+    {
+      "id": "tempora:Pasc5-4:1:w",
+      "path": "Tempora/Pasc5-4.txt",
+      "expectedSha": "a34fdde3be7eb951b98e23c28dc8da0f1fa4d31d",
+      "actualSha": "a34fdde3be7eb951b98e23c28dc8da0f1fa4d31d",
+      "status": "PIN_MATCH",
+      "slots": {
+        "Introitus": {
+          "state": "DIRECT_TEXT_WITH_MACROS",
+          "anchor": {
+            "key": "Introitus",
+            "condition": "",
+            "startLine": 10,
+            "endLine": 17
+          },
+          "referenceLines": 1,
+          "suspiciousLines": 0
+        },
+        "Oratio": {
+          "state": "DIRECT_TEXT_WITH_MACROS",
+          "anchor": {
+            "key": "Oratio",
+            "condition": "",
+            "startLine": 18,
+            "endLine": 21
+          },
+          "referenceLines": 1,
+          "suspiciousLines": 0
+        },
+        "Lectio": {
+          "state": "DIRECT_TEXT",
+          "anchor": {
+            "key": "Lectio",
+            "condition": "",
+            "startLine": 22,
+            "endLine": 26
+          },
+          "referenceLines": 0,
+          "suspiciousLines": 0
+        },
+        "Graduale": {
+          "state": "DIRECT_TEXT",
+          "anchor": {
+            "key": "Graduale",
+            "condition": "",
+            "startLine": 27,
+            "endLine": 34
+          },
+          "referenceLines": 0,
+          "suspiciousLines": 0
+        },
+        "Evangelium": {
+          "state": "DIRECT_TEXT",
+          "anchor": {
+            "key": "Evangelium",
+            "condition": "",
+            "startLine": 35,
+            "endLine": 39
+          },
+          "referenceLines": 0,
+          "suspiciousLines": 0
+        },
+        "Offertorium": {
+          "state": "DIRECT_TEXT",
+          "anchor": {
+            "key": "Offertorium",
+            "condition": "",
+            "startLine": 40,
+            "endLine": 43
+          },
+          "referenceLines": 0,
+          "suspiciousLines": 0
+        },
+        "Secreta": {
+          "state": "DIRECT_TEXT_WITH_MACROS",
+          "anchor": {
+            "key": "Secreta",
+            "condition": "",
+            "startLine": 44,
+            "endLine": 47
+          },
+          "referenceLines": 1,
+          "suspiciousLines": 0
+        },
+        "Communio": {
+          "state": "DIRECT_TEXT",
+          "anchor": {
+            "key": "Communio",
+            "condition": "",
+            "startLine": 48,
+            "endLine": 51
+          },
+          "referenceLines": 0,
+          "suspiciousLines": 0
+        },
+        "Postcommunio": {
+          "state": "DIRECT_TEXT_WITH_MACROS",
+          "anchor": {
+            "key": "Postcommunio",
+            "condition": "",
+            "startLine": 52,
+            "endLine": 55
+          },
+          "referenceLines": 1,
+          "suspiciousLines": 0
+        }
+      },
+      "sectionCount": 11,
+      "additionalSections": [
+        "Officium",
+        "Comment"
+      ],
+      "runtimeAllowed": false
+    }
+  ],
+  "policy": "Raw nine-slot source presence, not full 1962 text, language or liturgical qualification. English token detection is a heuristic and cannot establish language purity. No fallback, rank, rubrics, preface, or feast precedence imported."
+}
