@@ -1,0 +1,32 @@
+{
+  "baseline": "Ad-Orientem-AO-INTEGRATION-006C.zip",
+  "baselineSha256": "75d36179bdc4a395efb5716ba435b3873bff28bf84f2bb40a70bc681b6f5b3e8",
+  "candidate": "Ad-Orientem-AO-I18N-005A-review.zip",
+  "candidateSha256": "08fa35445fbfd5ba762d79485f0d792f464c3ba741bb0e45d7ea84fe64b5acc7",
+  "fileCount": 523,
+  "changedFiles": {
+    "index.html": {
+      "oldSha256": "ff43b7066ab3a27dbdaa1090d087cef836fbde12bbd55b8e01e8fb38b027219d",
+      "newSha256": "7a81a728514c7af5139ae53c7160e82a5bbccd1825d9346d66c22a61d5e11c44"
+    },
+    "offline-worker.js": {
+      "oldSha256": "ea239fac89f3697c6cd9e52289a647c96407bf88e9169314f37bf773261bbc15",
+      "newSha256": "f4854cfbcb8d47a4523821dcc80a5359c3eb41cc0eb38b4cc2b5fd7b42ab1058"
+    },
+    "src/settings/settings-ui.js": {
+      "oldSha256": "a989c13144b9c25b4a49127055eff4e4c8b9dfef5e77bb9f5548f91f5e342b7c",
+      "newSha256": "dcc51920185ba7418af2551d217196f1445fad5b680584709a7c0f538029395f"
+    }
+  },
+  "unchangedFiles": 520,
+  "qualification": {
+    "syntheticNode": 509,
+    "passed": 509,
+    "offlineInventory": 466,
+    "browser": "BLOCKED_BY_ADMINISTRATOR before page load",
+    "serviceWorker": "not executed",
+    "physicalDevice": "not executed"
+  },
+  "productionApproved": false,
+  "engine004Integration": "PENDING"
+}
