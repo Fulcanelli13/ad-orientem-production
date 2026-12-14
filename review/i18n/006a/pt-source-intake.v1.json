@@ -1,0 +1,218 @@
+{
+  "schema": "AO_PT_SOURCE_INTAKE_V1",
+  "date": "2026-12-14",
+  "status": "RESEARCH_ONLY",
+  "productionApproved": false,
+  "locale": "pt",
+  "interfaceRegionCandidate": "BR",
+  "regionalAlternative": "PT",
+  "sourceRoot": "https://github.com/DivinumOfficium/divinum-officium/tree/master/web/www/missa/Portugues",
+  "inventory": {
+    "source": "../missal-source-witnesses.v1.json",
+    "treeSha": "08e72575f015e49984c0335046d60e23b2d214f4",
+    "files": 566,
+    "latinPathMatches": 563,
+    "meaning": "Prior tree inventory, not runtime coverage. Fresh probes used default upstream ref; blob identities recorded."
+  },
+  "probes": [
+    {
+      "path": "Tempora/Adv1-0.txt",
+      "blobSha": "0785eac4211d18f46a0cd6226be08b7c0ef09720",
+      "characters": 3422,
+      "classification": "DIRECT_SECTIONS",
+      "note": "Advent I",
+      "approved": false
+    },
+    {
+      "path": "Tempora/Quad1-0.txt",
+      "blobSha": "8bbcde985690ffe25f9ba4a331008fce46255d52",
+      "characters": 4885,
+      "classification": "DIRECT_SECTIONS",
+      "note": "Lent I",
+      "approved": false
+    },
+    {
+      "path": "Tempora/Quad6-0.txt",
+      "blobSha": "895ab3f41d8f777aa07bd809e6caface06811faf",
+      "characters": 37024,
+      "classification": "INTERNAL_REDIRECTS",
+      "note": "Palm Sunday",
+      "approved": false
+    },
+    {
+      "path": "Tempora/Quad6-5.txt",
+      "blobSha": "5a57796eb03a0d6e851e3441ef4f26a7223fef5c",
+      "characters": 32010,
+      "classification": "SPECIAL_RITE",
+      "note": "Good Friday",
+      "approved": false
+    },
+    {
+      "path": "Tempora/Quad6-6.txt",
+      "blobSha": "059b5b98750ff94cf229812725ef48f4d3cbff12",
+      "characters": 85967,
+      "classification": "SPECIAL_RITE",
+      "note": "Easter Vigil",
+      "approved": false
+    },
+    {
+      "path": "Tempora/Pasc0-0.txt",
+      "blobSha": "96a3d58c800de7c00cbfb1ddfb77ad3cb18c7238",
+      "characters": 3572,
+      "classification": "DIRECT_SECTIONS",
+      "note": "Easter Sunday",
+      "approved": false
+    },
+    {
+      "path": "Sancti/08-15.txt",
+      "blobSha": "44d2250d807ed2f58d042baa8c75f2cfd855ee0b",
+      "characters": 3487,
+      "classification": "DIRECT_SECTIONS",
+      "note": "Assumption",
+      "approved": false
+    },
+    {
+      "path": "Sancti/12-25.txt",
+      "blobSha": "a48614fa9e3c7d9337688efcb848604b871cba0d",
+      "characters": 51,
+      "classification": "METADATA_ONLY",
+      "note": "Christmas container",
+      "approved": false
+    },
+    {
+      "path": "Sancti/12-25m1.txt",
+      "blobSha": "cc5aff6df19edf26673c8a9d361b5323e5fa71e4",
+      "characters": 3906,
+      "classification": "DIRECT_SECTIONS",
+      "note": "Christmas I",
+      "approved": false
+    },
+    {
+      "path": "Sancti/12-25m2.txt",
+      "blobSha": "e847dde7a69aa8186d4f26ec3eee23ac2d95c307",
+      "characters": 4017,
+      "classification": "DIRECT_SECTIONS",
+      "note": "Christmas II",
+      "approved": false
+    },
+    {
+      "path": "Sancti/12-25m3.txt",
+      "blobSha": "44c978487a3a82cab762b16aebecad287ebe2698",
+      "characters": 5806,
+      "classification": "REDIRECTS",
+      "note": "Christmas III",
+      "approved": false
+    },
+    {
+      "path": "Sancti/11-02m1.txt",
+      "blobSha": "8121d97288127e1623382df7a82f58d4b91299ee",
+      "characters": 2573,
+      "classification": "RUBRIC_CONFLICT",
+      "note": "All Souls I; erroneous red vestment comment, typo Prefatioo, common inheritance",
+      "approved": false
+    },
+    {
+      "path": "Sancti/11-02m2.txt",
+      "blobSha": "e6399f9f54d6f8591b6f0f0393193ba556586590",
+      "characters": 2260,
+      "classification": "REDIRECTS",
+      "note": "All Souls II",
+      "approved": false
+    },
+    {
+      "path": "Sancti/11-02m3.txt",
+      "blobSha": "61be8b1098fea91a17e626ebfbf5208100e4426d",
+      "characters": 2378,
+      "classification": "REDIRECTS",
+      "note": "All Souls III",
+      "approved": false
+    },
+    {
+      "path": "Tempora/Pent01-0.txt",
+      "blobSha": "a8da928e9ed0345e3d93d14e23cff50b594b088a",
+      "characters": 454,
+      "classification": "REDIRECTS",
+      "note": "Trinity Sunday",
+      "approved": false
+    },
+    {
+      "path": "Tempora/Pent01-0r.txt",
+      "blobSha": "cb3a5dc4e09284206243638df54a66404b73a3bd",
+      "characters": 3400,
+      "classification": "DIRECT_SECTIONS",
+      "note": "Trinity referenced file; edition and commemoration gates",
+      "approved": false
+    }
+  ],
+  "unresolvedPaths": [
+    {
+      "path": "Sancti/11-02.txt",
+      "note": "Latin exists; Portuguese container unresolved. Three variants found separately."
+    },
+    {
+      "path": "Tempora/Nat25-1.txt",
+      "note": "Both languages unresolved; corrected to Sancti/12-25m1.txt."
+    },
+    {
+      "path": "Tempora/Pent0-0.txt",
+      "note": "Both languages unresolved; canonical Pentecost path not yet resolved."
+    },
+    {
+      "path": "Ordo/Ordinarium.txt",
+      "note": "Portuguese path unresolved; enumerate actual Ordo tree before acquisition."
+    }
+  ],
+  "bible": {
+    "editionId": "pt-figueiredo-1791",
+    "provider": "Emendatio / Reverdin Fides",
+    "index": "https://emendatio.reverdin.eu/api/v1/bibles/pt-figueiredo-1791/index.json",
+    "download": "https://emendatio.reverdin.eu/scarica/pt-figueiredo-1791.usfm.zip",
+    "providerLicence": "CC0-1.0",
+    "providerCanon": "catholic-73",
+    "versification": "vulgate",
+    "providerRevision": "2026-12-03",
+    "printedEdition": "Lisboa 1791–1803; mixed witness dates including 1805; Psalms first impression",
+    "status": "METADATA_VERIFIED_PAYLOAD_UNAVAILABLE",
+    "approved": false
+  },
+  "additionalSources": [
+    {
+      "id": "fsspx-ordo",
+      "url": "https://ordo.fsspx.org/pt/text-sources",
+      "status": "REFERENCE_ONLY",
+      "note": "Source list observed 3732 Portuguese Divinum Officium texts, combining Mass and Office; not additional independent corpus. Publisher/translator rights retained."
+    },
+    {
+      "id": "permanencia",
+      "url": "https://loja.editorapermanencia.com.br/missal-quotidiano-1962",
+      "status": "REFERENCE_ONLY",
+      "note": "Modern edition; do not reproduce."
+    },
+    {
+      "id": "freitas-barros",
+      "url": "https://www.tradestories.pt/leonorvsousa/livro/missal-romano-quotidiano",
+      "status": "HISTORIC_LEAD",
+      "note": "Translator 1883–1958; no digital witness or clearance established; pre-1962 rites require comparison."
+    },
+    {
+      "id": "catechism-1912",
+      "url": "https://www.liriocatolico.com.br/catecismos/catecismo_sao_pio_x_menor/",
+      "status": "REFERENCE_ONLY",
+      "note": "433 questions and prayer appendices, edition/rights to verify; do not conflate with 1905."
+    },
+    {
+      "id": "catechism-1905",
+      "url": "https://www.liriocatolico.com.br/catecismos/catecismo_sao_pio_x/completo/",
+      "status": "REFERENCE_ONLY",
+      "note": "Translation provenance and rights unresolved."
+    }
+  ],
+  "gates": [
+    "Map exact canonical 1962 IDs, variants and reading slots",
+    "Resolve all redirects without hidden language fallback",
+    "Never trust imported rubrics, rank, colours, or preface rules over canonical engine",
+    "Retain historical spelling and provenance in source texts; modern Brazilian interface independent",
+    "Verify edition and rights per source; no fee or permission-dependent path",
+    "Native editorial review and host manifest approval before activation"
+  ]
+}
