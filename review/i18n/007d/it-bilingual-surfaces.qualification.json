@@ -1,0 +1,24 @@
+{
+  "productionApproved": false,
+  "checks": 2574,
+  "results": [
+    {
+      "family": "LOW",
+      "blocks": 83,
+      "paragraphs": 236
+    },
+    {
+      "family": "SUNG",
+      "blocks": 83,
+      "paragraphs": 236
+    }
+  ],
+  "pins": {
+    "src/mass/reader-state.js": "975c8c104ccd6b647f18535c413f02859f069409",
+    "src/mass/reader-projection.js": "2254e00e7c476e79cefc0f5910cd032f3f9f9cef",
+    "src/mass/reader-speaker-roles.js": "8b81e317f79611067541144d70f5f86a6ba28d2e",
+    "data/presentation/reader-text-low.v1.json": "afabbd1679f88a45a19f6a24a7795692803d594a",
+    "data/presentation/reader-text-sung.v1.json": "29dd8a6da521cf1c16b2c3d13005bd1e3bb76f25"
+  },
+  "execution": "Actual pinned dialogue projection and speaker functions evaluated in isolated V8 with source corpora. Review only."
+}
