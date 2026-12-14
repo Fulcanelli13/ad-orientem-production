@@ -1,0 +1,1113 @@
+{
+  "schema": "AO_PT_LIVE65_WITNESS_MAP_V1",
+  "productionApproved": false,
+  "status": "REVIEW_ONLY",
+  "canonicalAuthority": "Existing source-first reader only; editorial titles and raw witness anchors are not cue-level translation approval.",
+  "canonicalRepo": "Fulcanelli13/ad-orientem",
+  "canonicalBlobs": {
+    "src/mass/reader-live-curated-cards.js": "7d041ef260640030bbabf601e73893e185bc09a8",
+    "data/presentation/reader-section-map.v0.13.1.json": "a70699c28b60bd9292cdd7e4a2a825b5b88298dc",
+    "data/presentation/reader-canon-source-map.v1.json": "a63a56301cee7385a8db42d3745fd5a972f47fc0"
+  },
+  "witness": {
+    "repo": "DivinumOfficium/divinum-officium",
+    "ref": "1766e470e44d124eca3079e84709862ee8dfc7e0",
+    "path": "web/www/missa/Portugues/Ordo/Ordo.txt",
+    "blob": "4c8d1fc3a12f6f97d71b58a7f90e863652890be1"
+  },
+  "summary": {
+    "baseUnits": 39,
+    "cards": 65,
+    "counts": {
+      "CONDITIONAL": 6,
+      "DIRECT": 32,
+      "PROPER": 8,
+      "SHARED_LINE_BOUNDARY": 4,
+      "FORM_VARIANTS": 3,
+      "FORM_VARIANTS_PROPER": 1,
+      "NO_FIXED_PRAYER": 1,
+      "MACRO": 9,
+      "RUBRIC_REVIEW": 1
+    }
+  },
+  "limitations": [
+    "Canonical baseline main blobs, not integrated production donor; conditional and special-rite cards excluded from nominal 65.",
+    "Raw line ranges are evidence only, not exact cue segmentation; overlap is intentional where macro or shared source line must be resolved.",
+    "Do not copy rubric instructions or wait markers into engine; preserve source ownership of ceremony, bell and posture.",
+    "Portuguese titles are new editorial candidates, not approved liturgical text."
+  ],
+  "rows": [
+    {
+      "cardId": "AO.LIVECURATED.AO.CARD.001.1",
+      "sourceSectionId": "AO.CARD.001",
+      "ordinal": 1,
+      "englishTitle": "At the Foot of the Altar · Opening and Psalm 42",
+      "ptTitle": "Ao pé do altar · Início e Salmo 42",
+      "sourceCutAfter": {
+        "block": "B004"
+      },
+      "canonCueRange": null,
+      "witness": {
+        "startLine": 4,
+        "endLine": 30
+      },
+      "classification": "CONDITIONAL",
+      "runtimeAllowed": false
+    },
+    {
+      "cardId": "AO.LIVECURATED.AO.CARD.001.2",
+      "sourceSectionId": "AO.CARD.001",
+      "ordinal": 2,
+      "englishTitle": "Confiteor of the Celebrant",
+      "ptTitle": "Confiteor do celebrante",
+      "sourceCutAfter": {
+        "block": "B006"
+      },
+      "canonCueRange": null,
+      "witness": {
+        "startLine": 31,
+        "endLine": 42
+      },
+      "classification": "DIRECT",
+      "runtimeAllowed": false
+    },
+    {
+      "cardId": "AO.LIVECURATED.AO.CARD.001.3",
+      "sourceSectionId": "AO.CARD.001",
+      "ordinal": 3,
+      "englishTitle": "Confiteor of the Servers",
+      "ptTitle": "Confiteor dos acólitos",
+      "sourceCutAfter": {
+        "block": "B009"
+      },
+      "canonCueRange": null,
+      "witness": {
+        "startLine": 43,
+        "endLine": 57
+      },
+      "classification": "DIRECT",
+      "runtimeAllowed": false
+    },
+    {
+      "cardId": "AO.LIVECURATED.AO.CARD.001.4",
+      "sourceSectionId": "AO.CARD.001",
+      "ordinal": 4,
+      "englishTitle": "Versicles and Ascent of the Altar",
+      "ptTitle": "Versículos e subida ao altar",
+      "sourceCutAfter": {
+        "block": "B013"
+      },
+      "canonCueRange": null,
+      "witness": {
+        "startLine": 59,
+        "endLine": 82
+      },
+      "classification": "CONDITIONAL",
+      "runtimeAllowed": false
+    },
+    {
+      "cardId": "AO.LIVECURATED.AO.CARD.001.5",
+      "sourceSectionId": "AO.CARD.001",
+      "ordinal": 5,
+      "englishTitle": "Introit",
+      "ptTitle": "Intróito",
+      "sourceCutAfter": null,
+      "canonCueRange": null,
+      "witness": {
+        "startLine": 84,
+        "endLine": 85
+      },
+      "classification": "PROPER",
+      "runtimeAllowed": false
+    },
+    {
+      "cardId": "AO.LIVECURATED.AO.CARD.002.1",
+      "sourceSectionId": "AO.CARD.002",
+      "ordinal": 1,
+      "englishTitle": "Kyrie",
+      "ptTitle": "Kyrie",
+      "sourceCutAfter": null,
+      "canonCueRange": null,
+      "witness": {
+        "startLine": 87,
+        "endLine": 97
+      },
+      "classification": "DIRECT",
+      "runtimeAllowed": false
+    },
+    {
+      "cardId": "AO.LIVECURATED.AO.CARD.003.1",
+      "sourceSectionId": "AO.CARD.003",
+      "ordinal": 1,
+      "englishTitle": "Gloria · The Celebrant's Intonation",
+      "ptTitle": "Glória · Entoação do celebrante",
+      "sourceCutAfter": {
+        "cue": 54
+      },
+      "canonCueRange": null,
+      "witness": {
+        "startLine": 99,
+        "endLine": 102
+      },
+      "classification": "SHARED_LINE_BOUNDARY",
+      "runtimeAllowed": false
+    },
+    {
+      "cardId": "AO.LIVECURATED.AO.CARD.003.2",
+      "sourceSectionId": "AO.CARD.003",
+      "ordinal": 2,
+      "englishTitle": "Gloria · Praise and Supplication",
+      "ptTitle": "Glória · Louvor e súplica",
+      "sourceCutAfter": {
+        "cue": 65
+      },
+      "canonCueRange": null,
+      "witness": {
+        "startLine": 102,
+        "endLine": 109
+      },
+      "classification": "SHARED_LINE_BOUNDARY",
+      "runtimeAllowed": false
+    },
+    {
+      "cardId": "AO.LIVECURATED.AO.CARD.003.3",
+      "sourceSectionId": "AO.CARD.003",
+      "ordinal": 3,
+      "englishTitle": "Gloria · Doxology",
+      "ptTitle": "Glória · Doxologia",
+      "sourceCutAfter": null,
+      "canonCueRange": null,
+      "witness": {
+        "startLine": 110,
+        "endLine": 110
+      },
+      "classification": "DIRECT",
+      "runtimeAllowed": false
+    },
+    {
+      "cardId": "AO.LIVECURATED.AO.CARD.004.1",
+      "sourceSectionId": "AO.CARD.004",
+      "ordinal": 1,
+      "englishTitle": "Collect",
+      "ptTitle": "Coleta",
+      "sourceCutAfter": null,
+      "canonCueRange": null,
+      "witness": {
+        "startLine": 112,
+        "endLine": 116
+      },
+      "classification": "PROPER",
+      "runtimeAllowed": false
+    },
+    {
+      "cardId": "AO.LIVECURATED.AO.CARD.005.1",
+      "sourceSectionId": "AO.CARD.005",
+      "ordinal": 1,
+      "englishTitle": "Epistle / Lesson",
+      "ptTitle": "Epístola / Lição",
+      "sourceCutAfter": null,
+      "canonCueRange": null,
+      "witness": {
+        "startLine": 118,
+        "endLine": 119
+      },
+      "classification": "PROPER",
+      "runtimeAllowed": false
+    },
+    {
+      "cardId": "AO.LIVECURATED.AO.CARD.006.1",
+      "sourceSectionId": "AO.CARD.006",
+      "ordinal": 1,
+      "englishTitle": "Gradual · Alleluia / Tract / Sequence",
+      "ptTitle": "Gradual · Aleluia / Trato / Sequência",
+      "sourceCutAfter": null,
+      "canonCueRange": null,
+      "witness": {
+        "startLine": 121,
+        "endLine": 122
+      },
+      "classification": "PROPER",
+      "runtimeAllowed": false
+    },
+    {
+      "cardId": "AO.LIVECURATED.AO.CARD.007.1",
+      "sourceSectionId": "AO.CARD.007",
+      "ordinal": 1,
+      "englishTitle": "Preparation for the Gospel",
+      "ptTitle": "Preparação para o Evangelho",
+      "sourceCutAfter": {
+        "block": "B023"
+      },
+      "canonCueRange": null,
+      "witness": {
+        "startLine": 124,
+        "endLine": 166
+      },
+      "classification": "FORM_VARIANTS",
+      "runtimeAllowed": false
+    },
+    {
+      "cardId": "AO.LIVECURATED.AO.CARD.007.2",
+      "sourceSectionId": "AO.CARD.007",
+      "ordinal": 2,
+      "englishTitle": "Proclamation of the Holy Gospel",
+      "ptTitle": "Proclamação do Santo Evangelho",
+      "sourceCutAfter": null,
+      "canonCueRange": null,
+      "witness": {
+        "startLine": 124,
+        "endLine": 166
+      },
+      "classification": "FORM_VARIANTS_PROPER",
+      "runtimeAllowed": false
+    },
+    {
+      "cardId": "AO.LIVECURATED.AO.CARD.008.1",
+      "sourceSectionId": "AO.CARD.008",
+      "ordinal": 1,
+      "englishTitle": "Sermon / Homily",
+      "ptTitle": "Sermão / Homilia",
+      "sourceCutAfter": null,
+      "canonCueRange": null,
+      "witness": null,
+      "classification": "NO_FIXED_PRAYER",
+      "runtimeAllowed": false
+    },
+    {
+      "cardId": "AO.LIVECURATED.AO.CARD.009.1",
+      "sourceSectionId": "AO.CARD.009",
+      "ordinal": 1,
+      "englishTitle": "Credo · The Celebrant's Intonation",
+      "ptTitle": "Credo · Entoação do celebrante",
+      "sourceCutAfter": {
+        "cue": 90
+      },
+      "canonCueRange": null,
+      "witness": {
+        "startLine": 168,
+        "endLine": 171
+      },
+      "classification": "SHARED_LINE_BOUNDARY",
+      "runtimeAllowed": false
+    },
+    {
+      "cardId": "AO.LIVECURATED.AO.CARD.009.2",
+      "sourceSectionId": "AO.CARD.009",
+      "ordinal": 2,
+      "englishTitle": "Credo · The Father and the Son",
+      "ptTitle": "Credo · O Pai e o Filho",
+      "sourceCutAfter": {
+        "cue": 94
+      },
+      "canonCueRange": null,
+      "witness": {
+        "startLine": 171,
+        "endLine": 175
+      },
+      "classification": "SHARED_LINE_BOUNDARY",
+      "runtimeAllowed": false
+    },
+    {
+      "cardId": "AO.LIVECURATED.AO.CARD.009.3",
+      "sourceSectionId": "AO.CARD.009",
+      "ordinal": 3,
+      "englishTitle": "Credo · Incarnation, Passion and Resurrection",
+      "ptTitle": "Credo · Encarnação, Paixão e Ressurreição",
+      "sourceCutAfter": {
+        "cue": 98
+      },
+      "canonCueRange": null,
+      "witness": {
+        "startLine": 176,
+        "endLine": 180
+      },
+      "classification": "DIRECT",
+      "runtimeAllowed": false
+    },
+    {
+      "cardId": "AO.LIVECURATED.AO.CARD.009.4",
+      "sourceSectionId": "AO.CARD.009",
+      "ordinal": 4,
+      "englishTitle": "Credo · The Holy Spirit, Church and Life Eternal",
+      "ptTitle": "Credo · Espírito Santo, Igreja e vida eterna",
+      "sourceCutAfter": null,
+      "canonCueRange": null,
+      "witness": {
+        "startLine": 181,
+        "endLine": 185
+      },
+      "classification": "DIRECT",
+      "runtimeAllowed": false
+    },
+    {
+      "cardId": "AO.LIVECURATED.AO.CARD.010.1",
+      "sourceSectionId": "AO.CARD.010",
+      "ordinal": 1,
+      "englishTitle": "Offertory · Invitation and Antiphon",
+      "ptTitle": "Ofertório · Convite e antífona",
+      "sourceCutAfter": {
+        "block": "B030"
+      },
+      "canonCueRange": null,
+      "witness": {
+        "startLine": 187,
+        "endLine": 193
+      },
+      "classification": "PROPER",
+      "runtimeAllowed": false
+    },
+    {
+      "cardId": "AO.LIVECURATED.AO.CARD.010.2",
+      "sourceSectionId": "AO.CARD.010",
+      "ordinal": 2,
+      "englishTitle": "Offertory · Offering of the Bread",
+      "ptTitle": "Ofertório · Oblação do pão",
+      "sourceCutAfter": {
+        "block": "B031"
+      },
+      "canonCueRange": null,
+      "witness": {
+        "startLine": 195,
+        "endLine": 199
+      },
+      "classification": "DIRECT",
+      "runtimeAllowed": false
+    },
+    {
+      "cardId": "AO.LIVECURATED.AO.CARD.010.3",
+      "sourceSectionId": "AO.CARD.010",
+      "ordinal": 3,
+      "englishTitle": "Offertory · Preparing and Offering the Chalice",
+      "ptTitle": "Ofertório · Preparação e oblação do cálice",
+      "sourceCutAfter": {
+        "block": "B033"
+      },
+      "canonCueRange": null,
+      "witness": {
+        "startLine": 201,
+        "endLine": 212
+      },
+      "classification": "CONDITIONAL",
+      "runtimeAllowed": false
+    },
+    {
+      "cardId": "AO.LIVECURATED.AO.CARD.010.4",
+      "sourceSectionId": "AO.CARD.010",
+      "ordinal": 4,
+      "englishTitle": "Offertory · Humility and Invocation",
+      "ptTitle": "Ofertório · Humildade e invocação",
+      "sourceCutAfter": {
+        "block": "B035"
+      },
+      "canonCueRange": null,
+      "witness": {
+        "startLine": 213,
+        "endLine": 217
+      },
+      "classification": "DIRECT",
+      "runtimeAllowed": false
+    },
+    {
+      "cardId": "AO.LIVECURATED.AO.CARD.010.5",
+      "sourceSectionId": "AO.CARD.010",
+      "ordinal": 5,
+      "englishTitle": "Offertory · Incensation",
+      "ptTitle": "Ofertório · Incensação",
+      "sourceCutAfter": {
+        "block": "B036"
+      },
+      "canonCueRange": null,
+      "witness": {
+        "startLine": 219,
+        "endLine": 233
+      },
+      "classification": "CONDITIONAL",
+      "runtimeAllowed": false
+    },
+    {
+      "cardId": "AO.LIVECURATED.AO.CARD.010.6",
+      "sourceSectionId": "AO.CARD.010",
+      "ordinal": 6,
+      "englishTitle": "Offertory · Lavabo and Offering to the Trinity",
+      "ptTitle": "Ofertório · Lavabo e oblação à Trindade",
+      "sourceCutAfter": null,
+      "canonCueRange": null,
+      "witness": {
+        "startLine": 235,
+        "endLine": 252
+      },
+      "classification": "CONDITIONAL",
+      "runtimeAllowed": false
+    },
+    {
+      "cardId": "AO.LIVECURATED.AO.CARD.011.1",
+      "sourceSectionId": "AO.CARD.011",
+      "ordinal": 1,
+      "englishTitle": "Orate, fratres · Prayer and Response",
+      "ptTitle": "Orate, fratres · Oração e resposta",
+      "sourceCutAfter": {
+        "block": "B039"
+      },
+      "canonCueRange": null,
+      "witness": {
+        "startLine": 254,
+        "endLine": 260
+      },
+      "classification": "DIRECT",
+      "runtimeAllowed": false
+    },
+    {
+      "cardId": "AO.LIVECURATED.AO.CARD.011.2",
+      "sourceSectionId": "AO.CARD.011",
+      "ordinal": 2,
+      "englishTitle": "Secret Prayer and Conclusion",
+      "ptTitle": "Secreta e conclusão",
+      "sourceCutAfter": null,
+      "canonCueRange": null,
+      "witness": {
+        "startLine": 261,
+        "endLine": 265
+      },
+      "classification": "PROPER",
+      "runtimeAllowed": false
+    },
+    {
+      "cardId": "AO.LIVECURATED.AO.CARD.012.1",
+      "sourceSectionId": "AO.CARD.012",
+      "ordinal": 1,
+      "englishTitle": "Preface",
+      "ptTitle": "Prefácio",
+      "sourceCutAfter": null,
+      "canonCueRange": null,
+      "witness": {
+        "startLine": 267,
+        "endLine": 276
+      },
+      "classification": "MACRO",
+      "runtimeAllowed": false
+    },
+    {
+      "cardId": "AO.LIVECURATED.AO.CARD.013.1",
+      "sourceSectionId": "AO.CARD.013",
+      "ordinal": 1,
+      "englishTitle": "Sanctus",
+      "ptTitle": "Sanctus",
+      "sourceCutAfter": null,
+      "canonCueRange": null,
+      "witness": {
+        "startLine": 278,
+        "endLine": 279
+      },
+      "classification": "DIRECT",
+      "runtimeAllowed": false
+    },
+    {
+      "cardId": "AO.LIVECURATED.AO.CANON.01.1",
+      "sourceSectionId": "AO.CANON.01",
+      "ordinal": 1,
+      "englishTitle": "Te igitur",
+      "ptTitle": "Te igitur",
+      "sourceCutAfter": null,
+      "canonCueRange": [
+        "AO.SM.C0150",
+        "AO.SM.C0153"
+      ],
+      "witness": {
+        "startLine": 282,
+        "endLine": 286
+      },
+      "classification": "DIRECT",
+      "runtimeAllowed": false
+    },
+    {
+      "cardId": "AO.LIVECURATED.AO.CANON.02.1",
+      "sourceSectionId": "AO.CANON.02",
+      "ordinal": 1,
+      "englishTitle": "Memento, Domine — Living",
+      "ptTitle": "Memento, Domine · Vivos",
+      "sourceCutAfter": null,
+      "canonCueRange": [
+        "AO.SM.C0154",
+        "AO.SM.C0156"
+      ],
+      "witness": {
+        "startLine": 288,
+        "endLine": 292
+      },
+      "classification": "DIRECT",
+      "runtimeAllowed": false
+    },
+    {
+      "cardId": "AO.LIVECURATED.AO.CANON.03.1",
+      "sourceSectionId": "AO.CANON.03",
+      "ordinal": 1,
+      "englishTitle": "Communicantes",
+      "ptTitle": "Communicantes",
+      "sourceCutAfter": null,
+      "canonCueRange": [
+        "AO.SM.C0157",
+        "AO.SM.C0160"
+      ],
+      "witness": {
+        "startLine": 294,
+        "endLine": 299
+      },
+      "classification": "MACRO",
+      "runtimeAllowed": false
+    },
+    {
+      "cardId": "AO.LIVECURATED.AO.CANON.04.1",
+      "sourceSectionId": "AO.CANON.04",
+      "ordinal": 1,
+      "englishTitle": "Hanc igitur",
+      "ptTitle": "Hanc igitur",
+      "sourceCutAfter": null,
+      "canonCueRange": [
+        "AO.SM.C0161",
+        "AO.SM.C0162"
+      ],
+      "witness": {
+        "startLine": 301,
+        "endLine": 306
+      },
+      "classification": "MACRO",
+      "runtimeAllowed": false
+    },
+    {
+      "cardId": "AO.LIVECURATED.AO.CANON.05.1",
+      "sourceSectionId": "AO.CANON.05",
+      "ordinal": 1,
+      "englishTitle": "Quam oblationem",
+      "ptTitle": "Quam oblationem",
+      "sourceCutAfter": null,
+      "canonCueRange": [
+        "AO.SM.C0163",
+        "AO.SM.C0167"
+      ],
+      "witness": {
+        "startLine": 308,
+        "endLine": 309
+      },
+      "classification": "DIRECT",
+      "runtimeAllowed": false
+    },
+    {
+      "cardId": "AO.LIVECURATED.AO.CANON.06.1",
+      "sourceSectionId": "AO.CANON.06",
+      "ordinal": 1,
+      "englishTitle": "Consecration of the Host · Preparation",
+      "ptTitle": "Consagração da Hóstia · Preparação",
+      "sourceCutAfter": {
+        "cue": 172
+      },
+      "canonCueRange": [
+        "AO.SM.C0168",
+        "AO.SM.C0174"
+      ],
+      "witness": {
+        "startLine": 311,
+        "endLine": 313
+      },
+      "classification": "DIRECT",
+      "runtimeAllowed": false
+    },
+    {
+      "cardId": "AO.LIVECURATED.AO.CANON.06.2",
+      "sourceSectionId": "AO.CANON.06",
+      "ordinal": 2,
+      "englishTitle": "Words of Consecration and Elevation · Host",
+      "ptTitle": "Palavras da Consagração e elevação · Hóstia",
+      "sourceCutAfter": null,
+      "canonCueRange": [
+        "AO.SM.C0168",
+        "AO.SM.C0174"
+      ],
+      "witness": {
+        "startLine": 315,
+        "endLine": 320
+      },
+      "classification": "DIRECT",
+      "runtimeAllowed": false
+    },
+    {
+      "cardId": "AO.LIVECURATED.AO.CANON.07.1",
+      "sourceSectionId": "AO.CANON.07",
+      "ordinal": 1,
+      "englishTitle": "Consecration of the Chalice · Preparation",
+      "ptTitle": "Consagração do cálice · Preparação",
+      "sourceCutAfter": {
+        "cue": 178
+      },
+      "canonCueRange": [
+        "AO.SM.C0175",
+        "AO.SM.C0181"
+      ],
+      "witness": {
+        "startLine": 322,
+        "endLine": 324
+      },
+      "classification": "DIRECT",
+      "runtimeAllowed": false
+    },
+    {
+      "cardId": "AO.LIVECURATED.AO.CANON.07.2",
+      "sourceSectionId": "AO.CANON.07",
+      "ordinal": 2,
+      "englishTitle": "Words of Consecration and Elevation · Chalice",
+      "ptTitle": "Palavras da Consagração e elevação · Cálice",
+      "sourceCutAfter": null,
+      "canonCueRange": [
+        "AO.SM.C0175",
+        "AO.SM.C0181"
+      ],
+      "witness": {
+        "startLine": 326,
+        "endLine": 333
+      },
+      "classification": "DIRECT",
+      "runtimeAllowed": false
+    },
+    {
+      "cardId": "AO.LIVECURATED.AO.CANON.08.1",
+      "sourceSectionId": "AO.CANON.08",
+      "ordinal": 1,
+      "englishTitle": "Unde et memores",
+      "ptTitle": "Unde et memores",
+      "sourceCutAfter": null,
+      "canonCueRange": [
+        "AO.SM.C0182",
+        "AO.SM.C0185"
+      ],
+      "witness": {
+        "startLine": 335,
+        "endLine": 340
+      },
+      "classification": "DIRECT",
+      "runtimeAllowed": false
+    },
+    {
+      "cardId": "AO.LIVECURATED.AO.CANON.09.1",
+      "sourceSectionId": "AO.CANON.09",
+      "ordinal": 1,
+      "englishTitle": "Supra quae",
+      "ptTitle": "Supra quae",
+      "sourceCutAfter": null,
+      "canonCueRange": [
+        "AO.SM.C0186",
+        "AO.SM.C0186"
+      ],
+      "witness": {
+        "startLine": 342,
+        "endLine": 345
+      },
+      "classification": "DIRECT",
+      "runtimeAllowed": false
+    },
+    {
+      "cardId": "AO.LIVECURATED.AO.CANON.10.1",
+      "sourceSectionId": "AO.CANON.10",
+      "ordinal": 1,
+      "englishTitle": "Supplices te rogamus",
+      "ptTitle": "Supplices te rogamus",
+      "sourceCutAfter": null,
+      "canonCueRange": [
+        "AO.SM.C0187",
+        "AO.SM.C0191"
+      ],
+      "witness": {
+        "startLine": 347,
+        "endLine": 351
+      },
+      "classification": "DIRECT",
+      "runtimeAllowed": false
+    },
+    {
+      "cardId": "AO.LIVECURATED.AO.CANON.11.1",
+      "sourceSectionId": "AO.CANON.11",
+      "ordinal": 1,
+      "englishTitle": "Memento etiam, Domine — Dead",
+      "ptTitle": "Memento etiam, Domine · Defuntos",
+      "sourceCutAfter": null,
+      "canonCueRange": [
+        "AO.SM.C0192",
+        "AO.SM.C0195"
+      ],
+      "witness": {
+        "startLine": 353,
+        "endLine": 358
+      },
+      "classification": "DIRECT",
+      "runtimeAllowed": false
+    },
+    {
+      "cardId": "AO.LIVECURATED.AO.CANON.12.1",
+      "sourceSectionId": "AO.CANON.12",
+      "ordinal": 1,
+      "englishTitle": "Nobis quoque peccatoribus",
+      "ptTitle": "Nobis quoque peccatoribus",
+      "sourceCutAfter": null,
+      "canonCueRange": [
+        "AO.SM.C0196",
+        "AO.SM.C0198"
+      ],
+      "witness": {
+        "startLine": 360,
+        "endLine": 365
+      },
+      "classification": "DIRECT",
+      "runtimeAllowed": false
+    },
+    {
+      "cardId": "AO.LIVECURATED.AO.CANON.13.1",
+      "sourceSectionId": "AO.CANON.13",
+      "ordinal": 1,
+      "englishTitle": "Per quem haec omnia",
+      "ptTitle": "Per quem haec omnia",
+      "sourceCutAfter": null,
+      "canonCueRange": [
+        "AO.SM.C0199",
+        "AO.SM.C0200"
+      ],
+      "witness": {
+        "startLine": 367,
+        "endLine": 367
+      },
+      "classification": "DIRECT",
+      "runtimeAllowed": false
+    },
+    {
+      "cardId": "AO.LIVECURATED.AO.CANON.14.1",
+      "sourceSectionId": "AO.CANON.14",
+      "ordinal": 1,
+      "englishTitle": "Per ipsum · Minor Elevation",
+      "ptTitle": "Per ipsum · Pequena elevação",
+      "sourceCutAfter": null,
+      "canonCueRange": [
+        "AO.SM.C0201",
+        "AO.SM.C0207"
+      ],
+      "witness": {
+        "startLine": 368,
+        "endLine": 374
+      },
+      "classification": "DIRECT",
+      "runtimeAllowed": false
+    },
+    {
+      "cardId": "AO.LIVECURATED.AO.CARD.019.1",
+      "sourceSectionId": "AO.CARD.019",
+      "ordinal": 1,
+      "englishTitle": "Pater noster",
+      "ptTitle": "Pater noster",
+      "sourceCutAfter": null,
+      "canonCueRange": null,
+      "witness": {
+        "startLine": 376,
+        "endLine": 388
+      },
+      "classification": "DIRECT",
+      "runtimeAllowed": false
+    },
+    {
+      "cardId": "AO.LIVECURATED.AO.CARD.020.1",
+      "sourceSectionId": "AO.CARD.020",
+      "ordinal": 1,
+      "englishTitle": "Libera nos · Prayer and Conclusion",
+      "ptTitle": "Libera nos · Oração e conclusão",
+      "sourceCutAfter": {
+        "block": "B065"
+      },
+      "canonCueRange": null,
+      "witness": {
+        "startLine": 390,
+        "endLine": 403
+      },
+      "classification": "RUBRIC_REVIEW",
+      "runtimeAllowed": false
+    },
+    {
+      "cardId": "AO.LIVECURATED.AO.CARD.020.2",
+      "sourceSectionId": "AO.CARD.020",
+      "ordinal": 2,
+      "englishTitle": "Pax Domini",
+      "ptTitle": "Pax Domini",
+      "sourceCutAfter": {
+        "block": "B066"
+      },
+      "canonCueRange": null,
+      "witness": {
+        "startLine": 404,
+        "endLine": 406
+      },
+      "classification": "DIRECT",
+      "runtimeAllowed": false
+    },
+    {
+      "cardId": "AO.LIVECURATED.AO.CARD.020.3",
+      "sourceSectionId": "AO.CARD.020",
+      "ordinal": 3,
+      "englishTitle": "Commingling of the Sacred Species",
+      "ptTitle": "Mistura das sagradas espécies",
+      "sourceCutAfter": null,
+      "canonCueRange": null,
+      "witness": {
+        "startLine": 408,
+        "endLine": 411
+      },
+      "classification": "DIRECT",
+      "runtimeAllowed": false
+    },
+    {
+      "cardId": "AO.LIVECURATED.AO.CARD.021.1",
+      "sourceSectionId": "AO.CARD.021",
+      "ordinal": 1,
+      "englishTitle": "Agnus Dei",
+      "ptTitle": "Agnus Dei",
+      "sourceCutAfter": null,
+      "canonCueRange": null,
+      "witness": {
+        "startLine": 413,
+        "endLine": 424
+      },
+      "classification": "FORM_VARIANTS",
+      "runtimeAllowed": false
+    },
+    {
+      "cardId": "AO.LIVECURATED.AO.CARD.022.1",
+      "sourceSectionId": "AO.CARD.022",
+      "ordinal": 1,
+      "englishTitle": "Prayers before the Priest's Communion",
+      "ptTitle": "Orações antes da comunhão do sacerdote",
+      "sourceCutAfter": {
+        "block": "B072"
+      },
+      "canonCueRange": null,
+      "witness": {
+        "startLine": 426,
+        "endLine": 451
+      },
+      "classification": "FORM_VARIANTS",
+      "runtimeAllowed": false
+    },
+    {
+      "cardId": "AO.LIVECURATED.AO.CARD.022.2",
+      "sourceSectionId": "AO.CARD.022",
+      "ordinal": 2,
+      "englishTitle": "Domine, non sum dignus · Celebrant",
+      "ptTitle": "Domine, non sum dignus · Celebrante",
+      "sourceCutAfter": null,
+      "canonCueRange": null,
+      "witness": {
+        "startLine": 452,
+        "endLine": 455
+      },
+      "classification": "DIRECT",
+      "runtimeAllowed": false
+    },
+    {
+      "cardId": "AO.LIVECURATED.AO.CARD.023.1",
+      "sourceSectionId": "AO.CARD.023",
+      "ordinal": 1,
+      "englishTitle": "The Priest receives the Sacred Host",
+      "ptTitle": "O sacerdote recebe a Sagrada Hóstia",
+      "sourceCutAfter": {
+        "block": "B075"
+      },
+      "canonCueRange": null,
+      "witness": {
+        "startLine": 457,
+        "endLine": 459
+      },
+      "classification": "DIRECT",
+      "runtimeAllowed": false
+    },
+    {
+      "cardId": "AO.LIVECURATED.AO.CARD.023.2",
+      "sourceSectionId": "AO.CARD.023",
+      "ordinal": 2,
+      "englishTitle": "The Priest receives the Precious Blood",
+      "ptTitle": "O sacerdote recebe o Preciosíssimo Sangue",
+      "sourceCutAfter": null,
+      "canonCueRange": null,
+      "witness": {
+        "startLine": 461,
+        "endLine": 466
+      },
+      "classification": "DIRECT",
+      "runtimeAllowed": false
+    },
+    {
+      "cardId": "AO.LIVECURATED.AO.CARD.024.1",
+      "sourceSectionId": "AO.CARD.024",
+      "ordinal": 1,
+      "englishTitle": "Second Confiteor · Optional Local Custom",
+      "ptTitle": "Segundo Confiteor · Costume local facultativo",
+      "sourceCutAfter": {
+        "block": "B079"
+      },
+      "canonCueRange": null,
+      "witness": {
+        "startLine": 468,
+        "endLine": 468
+      },
+      "classification": "MACRO",
+      "runtimeAllowed": false
+    },
+    {
+      "cardId": "AO.LIVECURATED.AO.CARD.024.2",
+      "sourceSectionId": "AO.CARD.024",
+      "ordinal": 2,
+      "englishTitle": "Ecce Agnus Dei · Preparation of the Faithful",
+      "ptTitle": "Ecce Agnus Dei · Preparação dos fiéis",
+      "sourceCutAfter": null,
+      "canonCueRange": null,
+      "witness": {
+        "startLine": 468,
+        "endLine": 468
+      },
+      "classification": "MACRO",
+      "runtimeAllowed": false
+    },
+    {
+      "cardId": "AO.LIVECURATED.AO.CARD.025.1",
+      "sourceSectionId": "AO.CARD.025",
+      "ordinal": 1,
+      "englishTitle": "Communion of the Faithful",
+      "ptTitle": "Comunhão dos fiéis",
+      "sourceCutAfter": null,
+      "canonCueRange": null,
+      "witness": {
+        "startLine": 468,
+        "endLine": 469
+      },
+      "classification": "MACRO",
+      "runtimeAllowed": false
+    },
+    {
+      "cardId": "AO.LIVECURATED.AO.CARD.026.1",
+      "sourceSectionId": "AO.CARD.026",
+      "ordinal": 1,
+      "englishTitle": "Ablutions",
+      "ptTitle": "Abluções",
+      "sourceCutAfter": {
+        "block": "B084"
+      },
+      "canonCueRange": null,
+      "witness": {
+        "startLine": 471,
+        "endLine": 478
+      },
+      "classification": "DIRECT",
+      "runtimeAllowed": false
+    },
+    {
+      "cardId": "AO.LIVECURATED.AO.CARD.026.2",
+      "sourceSectionId": "AO.CARD.026",
+      "ordinal": 2,
+      "englishTitle": "Communion Antiphon",
+      "ptTitle": "Antífona da comunhão",
+      "sourceCutAfter": null,
+      "canonCueRange": null,
+      "witness": {
+        "startLine": 480,
+        "endLine": 481
+      },
+      "classification": "PROPER",
+      "runtimeAllowed": false
+    },
+    {
+      "cardId": "AO.LIVECURATED.AO.CARD.027.1",
+      "sourceSectionId": "AO.CARD.027",
+      "ordinal": 1,
+      "englishTitle": "Postcommunion",
+      "ptTitle": "Pós-comunhão",
+      "sourceCutAfter": null,
+      "canonCueRange": null,
+      "witness": {
+        "startLine": 483,
+        "endLine": 487
+      },
+      "classification": "PROPER",
+      "runtimeAllowed": false
+    },
+    {
+      "cardId": "AO.LIVECURATED.AO.CARD.028.1",
+      "sourceSectionId": "AO.CARD.028",
+      "ordinal": 1,
+      "englishTitle": "Dismissal",
+      "ptTitle": "Despedida",
+      "sourceCutAfter": null,
+      "canonCueRange": null,
+      "witness": {
+        "startLine": 489,
+        "endLine": 494
+      },
+      "classification": "MACRO",
+      "runtimeAllowed": false
+    },
+    {
+      "cardId": "AO.LIVECURATED.AO.CARD.029.1",
+      "sourceSectionId": "AO.CARD.029",
+      "ordinal": 1,
+      "englishTitle": "Placeat tibi · Closing Prayer",
+      "ptTitle": "Placeat tibi · Oração final",
+      "sourceCutAfter": {
+        "block": "B091"
+      },
+      "canonCueRange": null,
+      "witness": {
+        "startLine": 496,
+        "endLine": 499
+      },
+      "classification": "DIRECT",
+      "runtimeAllowed": false
+    },
+    {
+      "cardId": "AO.LIVECURATED.AO.CARD.029.2",
+      "sourceSectionId": "AO.CARD.029",
+      "ordinal": 2,
+      "englishTitle": "Final Blessing",
+      "ptTitle": "Bênção final",
+      "sourceCutAfter": null,
+      "canonCueRange": null,
+      "witness": {
+        "startLine": 501,
+        "endLine": 507
+      },
+      "classification": "CONDITIONAL",
+      "runtimeAllowed": false
+    },
+    {
+      "cardId": "AO.LIVECURATED.AO.CARD.030.1",
+      "sourceSectionId": "AO.CARD.030",
+      "ordinal": 1,
+      "englishTitle": "Last Gospel · Prologue of St John",
+      "ptTitle": "Último Evangelho · Prólogo de São João",
+      "sourceCutAfter": {
+        "cue": 272
+      },
+      "canonCueRange": null,
+      "witness": {
+        "startLine": 509,
+        "endLine": 514
+      },
+      "classification": "MACRO",
+      "runtimeAllowed": false
+    },
+    {
+      "cardId": "AO.LIVECURATED.AO.CARD.030.2",
+      "sourceSectionId": "AO.CARD.030",
+      "ordinal": 2,
+      "englishTitle": "Last Gospel · The Word Made Flesh",
+      "ptTitle": "Último Evangelho · O Verbo se fez carne",
+      "sourceCutAfter": null,
+      "canonCueRange": null,
+      "witness": {
+        "startLine": 514,
+        "endLine": 514
+      },
+      "classification": "MACRO",
+      "runtimeAllowed": false
+    }
+  ]
+}
