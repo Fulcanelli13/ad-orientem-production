@@ -1,0 +1,2225 @@
+{
+  "schema": "AO_I18N_TERMINOLOGY_V1",
+  "date": "2026-12-14",
+  "status": "PROVISIONAL_REVIEW_ONLY",
+  "productionApproved": false,
+  "locales": [
+    "la",
+    "en",
+    "fr",
+    "es",
+    "pt",
+    "it",
+    "de",
+    "pl"
+  ],
+  "policy": "Labels only. Latin entries are terminology anchors or descriptive glosses, not canonical text. Existing en/fr labels are candidates, not a replacement of approved wording. Evidence is scoped to the listed locale/term; all other labels are editorial drafts. No canonical prayer or biblical text, no inferred ritual rules. Regional variants require review.",
+  "terms": [
+    {
+      "id": "mass.ordinary",
+      "domain": "mass",
+      "labels": {
+        "la": "Ordinarium Missae",
+        "en": "Ordinary of the Mass",
+        "fr": "Ordinaire de la Messe",
+        "es": "Ordinario de la Misa",
+        "pt": "Ordinário da Missa",
+        "it": "Ordinario della Messa",
+        "de": "Ordinarium der Messe",
+        "pl": "Części stałe Mszy"
+      },
+      "status": "PROVISIONAL",
+      "evidence": [
+        {
+          "locale": "pt",
+          "url": "https://missaemlatim.com.br/ano-liturgico",
+          "scope": "observed terminology usage only"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "mass.proper",
+      "domain": "mass",
+      "labels": {
+        "la": "Proprium Missae",
+        "en": "Proper of the Mass",
+        "fr": "Propre de la Messe",
+        "es": "Propio de la Misa",
+        "pt": "Próprio da Missa",
+        "it": "Proprio della Messa",
+        "de": "Proprium der Messe",
+        "pl": "Części własne Mszy"
+      },
+      "status": "PROVISIONAL",
+      "evidence": [
+        {
+          "locale": "pt",
+          "url": "https://missaemlatim.com.br/ano-liturgico",
+          "scope": "observed terminology usage only"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "mass.low",
+      "domain": "mass",
+      "labels": {
+        "la": "Missa lecta",
+        "en": "Low Mass",
+        "fr": "Messe basse",
+        "es": "Misa rezada",
+        "pt": "Missa rezada",
+        "it": "Messa letta",
+        "de": "Stille Messe",
+        "pl": "Msza czytana"
+      },
+      "status": "PROVISIONAL",
+      "evidence": [],
+      "note": "Do not infer ceremonial form from absence of singing alone; UI maps existing form ID."
+    },
+    {
+      "id": "mass.sung",
+      "domain": "mass",
+      "labels": {
+        "la": "Missa cantata",
+        "en": "Sung Mass",
+        "fr": "Messe chantée",
+        "es": "Misa cantada",
+        "pt": "Missa cantada",
+        "it": "Messa cantata",
+        "de": "Singmesse",
+        "pl": "Msza śpiewana"
+      },
+      "status": "PROVISIONAL",
+      "evidence": [],
+      "note": "German label ambiguous with vernacular hymn Mass; review regional usage; retain Missa cantata disambiguator."
+    },
+    {
+      "id": "mass.solemn",
+      "domain": "mass",
+      "labels": {
+        "la": "Missa solemnis",
+        "en": "Solemn Mass",
+        "fr": "Messe solennelle",
+        "es": "Misa solemne",
+        "pt": "Missa solene",
+        "it": "Messa solenne",
+        "de": "Hochamt",
+        "pl": "Msza uroczysta"
+      },
+      "status": "PROVISIONAL",
+      "evidence": [],
+      "note": "Reserved for existing Solemn profile; Hochamt can also denote sung Mass, review local terminology."
+    },
+    {
+      "id": "mass.foot_prayers",
+      "domain": "mass",
+      "labels": {
+        "la": "Orationes ad pedem altaris",
+        "en": "Prayers at the foot of the altar",
+        "fr": "Prières au bas de l’autel",
+        "es": "Oraciones al pie del altar",
+        "pt": "Orações ao pé do altar",
+        "it": "Preghiere ai piedi dell’altare",
+        "de": "Stufengebet",
+        "pl": "Modlitwy u stopni ołtarza"
+      },
+      "status": "PROVISIONAL",
+      "evidence": [],
+      "note": null
+    },
+    {
+      "id": "mass.introit",
+      "domain": "mass",
+      "labels": {
+        "la": "Introitus",
+        "en": "Introit",
+        "fr": "Introït",
+        "es": "Introito",
+        "pt": "Intróito",
+        "it": "Introito",
+        "de": "Introitus",
+        "pl": "Introit"
+      },
+      "status": "PROVISIONAL",
+      "evidence": [
+        {
+          "locale": "es",
+          "url": "https://ordo.fsspx.org/es/missal/votives/2966",
+          "scope": "observed terminology usage only"
+        },
+        {
+          "locale": "pt",
+          "url": "https://missaemlatim.com.br/ano-liturgico",
+          "scope": "observed terminology usage only"
+        },
+        {
+          "locale": "it",
+          "url": "https://ordo.fsspx.org/it/missal/votives/2729",
+          "scope": "observed terminology usage only"
+        },
+        {
+          "locale": "de",
+          "url": "https://ordo.fsspx.org/de/missal/votives/2953",
+          "scope": "observed terminology usage only"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "mass.collect",
+      "domain": "mass",
+      "labels": {
+        "la": "Oratio",
+        "en": "Collect",
+        "fr": "Collecte",
+        "es": "Colecta",
+        "pt": "Coleta",
+        "it": "Colletta",
+        "de": "Oration",
+        "pl": "Kolekta"
+      },
+      "status": "PROVISIONAL",
+      "evidence": [
+        {
+          "locale": "pt",
+          "url": "https://missaemlatim.com.br/ano-liturgico",
+          "scope": "observed terminology usage only"
+        },
+        {
+          "locale": "de",
+          "url": "https://ordo.fsspx.org/de/missal/votives/2953",
+          "scope": "observed terminology usage only"
+        },
+        {
+          "locale": "pl",
+          "url": "https://missalemeum.com/pl/votive/trinitas",
+          "scope": "observed terminology usage only"
+        }
+      ],
+      "note": "Spanish Oración and Italian Orazione are attested alternate labels; Portuguese Colecta is a regional spelling candidate."
+    },
+    {
+      "id": "mass.epistle",
+      "domain": "mass",
+      "labels": {
+        "la": "Epistola",
+        "en": "Epistle",
+        "fr": "Épître",
+        "es": "Epístola",
+        "pt": "Epístola",
+        "it": "Epistola",
+        "de": "Epistel",
+        "pl": "Epistoła"
+      },
+      "status": "PROVISIONAL",
+      "evidence": [
+        {
+          "locale": "es",
+          "url": "https://ordo.fsspx.org/es/missal/votives/2966",
+          "scope": "observed terminology usage only"
+        },
+        {
+          "locale": "pt",
+          "url": "https://missaemlatim.com.br/ano-liturgico",
+          "scope": "observed terminology usage only"
+        },
+        {
+          "locale": "it",
+          "url": "https://ordo.fsspx.org/it/missal/votives/2729",
+          "scope": "observed terminology usage only"
+        },
+        {
+          "locale": "de",
+          "url": "https://ordo.fsspx.org/de/missal/votives/2953",
+          "scope": "observed terminology usage only"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "mass.lesson",
+      "domain": "mass",
+      "labels": {
+        "la": "Lectio",
+        "en": "Lesson",
+        "fr": "Lecture",
+        "es": "Lectura",
+        "pt": "Leitura",
+        "it": "Lettura",
+        "de": "Lesung",
+        "pl": "Czytanie"
+      },
+      "status": "PROVISIONAL",
+      "evidence": [],
+      "note": "Not interchangeable with Epistle; preserve reading slot identity."
+    },
+    {
+      "id": "mass.gradual",
+      "domain": "mass",
+      "labels": {
+        "la": "Graduale",
+        "en": "Gradual",
+        "fr": "Graduel",
+        "es": "Gradual",
+        "pt": "Gradual",
+        "it": "Graduale",
+        "de": "Graduale",
+        "pl": "Graduał"
+      },
+      "status": "PROVISIONAL",
+      "evidence": [
+        {
+          "locale": "it",
+          "url": "https://ordo.fsspx.org/it/missal/votives/2729",
+          "scope": "observed terminology usage only"
+        },
+        {
+          "locale": "de",
+          "url": "https://ordo.fsspx.org/de/missal/votives/2953",
+          "scope": "observed terminology usage only"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "mass.alleluia",
+      "domain": "mass",
+      "labels": {
+        "la": "Alleluia",
+        "en": "Alleluia",
+        "fr": "Alléluia",
+        "es": "Aleluya",
+        "pt": "Aleluia",
+        "it": "Alleluia",
+        "de": "Alleluja",
+        "pl": "Alleluja"
+      },
+      "status": "PROVISIONAL",
+      "evidence": [
+        {
+          "locale": "es",
+          "url": "https://ordo.fsspx.org/es/missal/votives/2966",
+          "scope": "observed terminology usage only"
+        },
+        {
+          "locale": "it",
+          "url": "https://ordo.fsspx.org/it/missal/votives/2729",
+          "scope": "observed terminology usage only"
+        },
+        {
+          "locale": "de",
+          "url": "https://ordo.fsspx.org/de/missal/votives/2953",
+          "scope": "observed terminology usage only"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "mass.tract",
+      "domain": "mass",
+      "labels": {
+        "la": "Tractus",
+        "en": "Tract",
+        "fr": "Trait",
+        "es": "Tracto",
+        "pt": "Tracto",
+        "it": "Tratto",
+        "de": "Tractus",
+        "pl": "Traktus"
+      },
+      "status": "PROVISIONAL",
+      "evidence": [],
+      "note": null
+    },
+    {
+      "id": "mass.sequence",
+      "domain": "mass",
+      "labels": {
+        "la": "Sequentia",
+        "en": "Sequence",
+        "fr": "Séquence",
+        "es": "Secuencia",
+        "pt": "Sequência",
+        "it": "Sequenza",
+        "de": "Sequenz",
+        "pl": "Sekwencja"
+      },
+      "status": "PROVISIONAL",
+      "evidence": [],
+      "note": null
+    },
+    {
+      "id": "mass.gospel",
+      "domain": "mass",
+      "labels": {
+        "la": "Evangelium",
+        "en": "Gospel",
+        "fr": "Évangile",
+        "es": "Evangelio",
+        "pt": "Evangelho",
+        "it": "Vangelo",
+        "de": "Evangelium",
+        "pl": "Ewangelia"
+      },
+      "status": "PROVISIONAL",
+      "evidence": [
+        {
+          "locale": "es",
+          "url": "https://ordo.fsspx.org/es/missal/votives/2966",
+          "scope": "observed terminology usage only"
+        },
+        {
+          "locale": "it",
+          "url": "https://ordo.fsspx.org/it/missal/votives/2729",
+          "scope": "observed terminology usage only"
+        },
+        {
+          "locale": "de",
+          "url": "https://ordo.fsspx.org/de/missal/votives/2953",
+          "scope": "observed terminology usage only"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "mass.offertory_chant",
+      "domain": "mass",
+      "labels": {
+        "la": "Offertorium",
+        "en": "Offertory chant",
+        "fr": "Chant d’offertoire",
+        "es": "Canto del ofertorio",
+        "pt": "Canto do ofertório",
+        "it": "Canto dell’offertorio",
+        "de": "Offertorium",
+        "pl": "Śpiew na Ofiarowanie"
+      },
+      "status": "PROVISIONAL",
+      "evidence": [],
+      "note": "Distinct from entire Offertory rite despite shared Latin heading."
+    },
+    {
+      "id": "mass.offertory_rite",
+      "domain": "mass",
+      "labels": {
+        "la": "Offertorium",
+        "en": "Offertory",
+        "fr": "Offertoire",
+        "es": "Ofertorio",
+        "pt": "Ofertório",
+        "it": "Offertorio",
+        "de": "Opferung",
+        "pl": "Ofiarowanie"
+      },
+      "status": "PROVISIONAL",
+      "evidence": [],
+      "note": "Distinct from chant; no change to sequence."
+    },
+    {
+      "id": "mass.secret",
+      "domain": "mass",
+      "labels": {
+        "la": "Secreta",
+        "en": "Secret",
+        "fr": "Secrète",
+        "es": "Secreta",
+        "pt": "Secreta",
+        "it": "Secreta",
+        "de": "Stillgebet",
+        "pl": "Sekreta"
+      },
+      "status": "PROVISIONAL",
+      "evidence": [
+        {
+          "locale": "es",
+          "url": "https://ordo.fsspx.org/es/missal/votives/2966",
+          "scope": "observed terminology usage only"
+        },
+        {
+          "locale": "pt",
+          "url": "https://missaemlatim.com.br/ano-liturgico",
+          "scope": "observed terminology usage only"
+        },
+        {
+          "locale": "it",
+          "url": "https://ordo.fsspx.org/it/missal/votives/2729",
+          "scope": "observed terminology usage only"
+        },
+        {
+          "locale": "de",
+          "url": "https://ordo.fsspx.org/de/missal/votives/2953",
+          "scope": "observed terminology usage only"
+        },
+        {
+          "locale": "pl",
+          "url": "https://missalemeum.com/pl/votive/trinitas",
+          "scope": "observed terminology usage only"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "mass.preface",
+      "domain": "mass",
+      "labels": {
+        "la": "Praefatio",
+        "en": "Preface",
+        "fr": "Préface",
+        "es": "Prefacio",
+        "pt": "Prefácio",
+        "it": "Prefazio",
+        "de": "Präfation",
+        "pl": "Prefacja"
+      },
+      "status": "PROVISIONAL",
+      "evidence": [
+        {
+          "locale": "de",
+          "url": "https://ordo.fsspx.org/de/missal/votives/2953",
+          "scope": "observed terminology usage only"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "mass.canon",
+      "domain": "mass",
+      "labels": {
+        "la": "Canon Missae",
+        "en": "Canon of the Mass",
+        "fr": "Canon de la Messe",
+        "es": "Canon de la Misa",
+        "pt": "Cânon da Missa",
+        "it": "Canone della Messa",
+        "de": "Messkanon",
+        "pl": "Kanon Mszy"
+      },
+      "status": "PROVISIONAL",
+      "evidence": [],
+      "note": null
+    },
+    {
+      "id": "mass.consecration",
+      "domain": "mass",
+      "labels": {
+        "la": "Consecratio",
+        "en": "Consecration",
+        "fr": "Consécration",
+        "es": "Consagración",
+        "pt": "Consagração",
+        "it": "Consacrazione",
+        "de": "Konsekration",
+        "pl": "Konsekracja"
+      },
+      "status": "PROVISIONAL",
+      "evidence": [],
+      "note": null
+    },
+    {
+      "id": "mass.host_consecration",
+      "domain": "mass",
+      "labels": {
+        "la": "Consecratio Hostiae",
+        "en": "Consecration of the Host",
+        "fr": "Consécration de l’Hostie",
+        "es": "Consagración de la Hostia",
+        "pt": "Consagração da Hóstia",
+        "it": "Consacrazione dell’Ostia",
+        "de": "Konsekration der Hostie",
+        "pl": "Konsekracja Hostii"
+      },
+      "status": "PROVISIONAL",
+      "evidence": [],
+      "note": null
+    },
+    {
+      "id": "mass.chalice_consecration",
+      "domain": "mass",
+      "labels": {
+        "la": "Consecratio Calicis",
+        "en": "Consecration of the Chalice",
+        "fr": "Consécration du Calice",
+        "es": "Consagración del Cáliz",
+        "pt": "Consagração do Cálice",
+        "it": "Consacrazione del Calice",
+        "de": "Konsekration des Kelches",
+        "pl": "Konsekracja Kielicha"
+      },
+      "status": "PROVISIONAL",
+      "evidence": [],
+      "note": null
+    },
+    {
+      "id": "mass.elevation",
+      "domain": "mass",
+      "labels": {
+        "la": "Elevatio",
+        "en": "Elevation",
+        "fr": "Élévation",
+        "es": "Elevación",
+        "pt": "Elevação",
+        "it": "Elevazione",
+        "de": "Erhebung",
+        "pl": "Podniesienie"
+      },
+      "status": "PROVISIONAL",
+      "evidence": [],
+      "note": null
+    },
+    {
+      "id": "mass.fraction",
+      "domain": "mass",
+      "labels": {
+        "la": "Fractio Hostiae",
+        "en": "Fraction of the Host",
+        "fr": "Fraction de l’Hostie",
+        "es": "Fracción de la Hostia",
+        "pt": "Fração da Hóstia",
+        "it": "Frazione dell’Ostia",
+        "de": "Brechung der Hostie",
+        "pl": "Łamanie Hostii"
+      },
+      "status": "PROVISIONAL",
+      "evidence": [],
+      "note": null
+    },
+    {
+      "id": "mass.commingling",
+      "domain": "mass",
+      "labels": {
+        "la": "Commixtio",
+        "en": "Commingling",
+        "fr": "Immixtion",
+        "es": "Conmixtión",
+        "pt": "Comistão",
+        "it": "Commistione",
+        "de": "Mischung",
+        "pl": "Zmieszanie postaci"
+      },
+      "status": "PROVISIONAL",
+      "evidence": [],
+      "note": null
+    },
+    {
+      "id": "mass.communion_chant",
+      "domain": "mass",
+      "labels": {
+        "la": "Communio",
+        "en": "Communion antiphon",
+        "fr": "Antienne de communion",
+        "es": "Antífona de comunión",
+        "pt": "Antífona da comunhão",
+        "it": "Antifona di comunione",
+        "de": "Kommunionantiphon",
+        "pl": "Antyfona na Komunię"
+      },
+      "status": "PROVISIONAL",
+      "evidence": [],
+      "note": "Distinct from reception of Communion."
+    },
+    {
+      "id": "mass.communion_rite",
+      "domain": "mass",
+      "labels": {
+        "la": "Communio",
+        "en": "Communion",
+        "fr": "Communion",
+        "es": "Comunión",
+        "pt": "Comunhão",
+        "it": "Comunione",
+        "de": "Kommunion",
+        "pl": "Komunia"
+      },
+      "status": "PROVISIONAL",
+      "evidence": [],
+      "note": "Distinct from antiphon and Eucharist as sacrament."
+    },
+    {
+      "id": "mass.ablutions",
+      "domain": "mass",
+      "labels": {
+        "la": "Ablutiones",
+        "en": "Ablutions",
+        "fr": "Ablutions",
+        "es": "Abluciones",
+        "pt": "Abluções",
+        "it": "Abluzioni",
+        "de": "Ablutionen",
+        "pl": "Ablucje"
+      },
+      "status": "PROVISIONAL",
+      "evidence": [],
+      "note": null
+    },
+    {
+      "id": "mass.postcommunion",
+      "domain": "mass",
+      "labels": {
+        "la": "Postcommunio",
+        "en": "Postcommunion",
+        "fr": "Postcommunion",
+        "es": "Poscomunión",
+        "pt": "Pós-comunhão",
+        "it": "Postcommunio",
+        "de": "Schlussgebet",
+        "pl": "Pokomunia"
+      },
+      "status": "PROVISIONAL",
+      "evidence": [
+        {
+          "locale": "es",
+          "url": "https://ordo.fsspx.org/es/missal/votives/2966",
+          "scope": "observed terminology usage only"
+        },
+        {
+          "locale": "pt",
+          "url": "https://missaemlatim.com.br/ano-liturgico",
+          "scope": "observed terminology usage only"
+        },
+        {
+          "locale": "it",
+          "url": "https://ordo.fsspx.org/it/missal/votives/2729",
+          "scope": "observed terminology usage only"
+        },
+        {
+          "locale": "de",
+          "url": "https://ordo.fsspx.org/de/missal/votives/2953",
+          "scope": "observed terminology usage only"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "mass.dismissal",
+      "domain": "mass",
+      "labels": {
+        "la": "Dimissio",
+        "en": "Dismissal",
+        "fr": "Renvoi",
+        "es": "Despedida",
+        "pt": "Despedida",
+        "it": "Congedo",
+        "de": "Entlassung",
+        "pl": "Rozesłanie"
+      },
+      "status": "PROVISIONAL",
+      "evidence": [],
+      "note": null
+    },
+    {
+      "id": "mass.final_blessing",
+      "domain": "mass",
+      "labels": {
+        "la": "Benedictio finalis",
+        "en": "Final blessing",
+        "fr": "Bénédiction finale",
+        "es": "Bendición final",
+        "pt": "Bênção final",
+        "it": "Benedizione finale",
+        "de": "Schlusssegen",
+        "pl": "Błogosławieństwo końcowe"
+      },
+      "status": "PROVISIONAL",
+      "evidence": [],
+      "note": null
+    },
+    {
+      "id": "mass.last_gospel",
+      "domain": "mass",
+      "labels": {
+        "la": "Ultimum Evangelium",
+        "en": "Last Gospel",
+        "fr": "Dernier Évangile",
+        "es": "Último Evangelio",
+        "pt": "Último Evangelho",
+        "it": "Ultimo Vangelo",
+        "de": "Schlussevangelium",
+        "pl": "Ostatnia Ewangelia"
+      },
+      "status": "PROVISIONAL",
+      "evidence": [],
+      "note": null
+    },
+    {
+      "id": "mass.commemoration",
+      "domain": "mass",
+      "labels": {
+        "la": "Commemoratio",
+        "en": "Commemoration",
+        "fr": "Commémoraison",
+        "es": "Conmemoración",
+        "pt": "Comemoração",
+        "it": "Commemorazione",
+        "de": "Gedächtnis",
+        "pl": "Wspomnienie"
+      },
+      "status": "PROVISIONAL",
+      "evidence": [],
+      "note": "1962 liturgical commemoration; not modern optional memorial."
+    },
+    {
+      "id": "rubric.stand",
+      "domain": "rubric",
+      "labels": {
+        "la": "Stare",
+        "en": "Stand",
+        "fr": "Debout",
+        "es": "De pie",
+        "pt": "De pé",
+        "it": "In piedi",
+        "de": "Stehen",
+        "pl": "Stać"
+      },
+      "status": "PROVISIONAL",
+      "evidence": [],
+      "note": null
+    },
+    {
+      "id": "rubric.sit",
+      "domain": "rubric",
+      "labels": {
+        "la": "Sedere",
+        "en": "Sit",
+        "fr": "Assis",
+        "es": "Sentado",
+        "pt": "Sentado",
+        "it": "Seduti",
+        "de": "Sitzen",
+        "pl": "Siedzieć"
+      },
+      "status": "PROVISIONAL",
+      "evidence": [],
+      "note": null
+    },
+    {
+      "id": "rubric.kneel",
+      "domain": "rubric",
+      "labels": {
+        "la": "Genuflexus manere",
+        "en": "Kneel",
+        "fr": "À genoux",
+        "es": "De rodillas",
+        "pt": "De joelhos",
+        "it": "In ginocchio",
+        "de": "Knien",
+        "pl": "Klęczeć"
+      },
+      "status": "PROVISIONAL",
+      "evidence": [],
+      "note": "Sustained posture, not transient genuflection. Latin descriptive gloss only."
+    },
+    {
+      "id": "rubric.genuflect",
+      "domain": "rubric",
+      "labels": {
+        "la": "Genuflectere",
+        "en": "Genuflect",
+        "fr": "Génuflexion",
+        "es": "Hacer genuflexión",
+        "pt": "Fazer genuflexão",
+        "it": "Genuflettersi",
+        "de": "Kniebeuge machen",
+        "pl": "Przyklęknąć"
+      },
+      "status": "PROVISIONAL",
+      "evidence": [],
+      "note": "Discrete gesture, not sustained posture."
+    },
+    {
+      "id": "rubric.bow_head",
+      "domain": "rubric",
+      "labels": {
+        "la": "Inclinare caput",
+        "en": "Bow the head",
+        "fr": "Incliner la tête",
+        "es": "Inclinar la cabeza",
+        "pt": "Inclinar a cabeça",
+        "it": "Inchinare il capo",
+        "de": "Das Haupt neigen",
+        "pl": "Pochylić głowę"
+      },
+      "status": "PROVISIONAL",
+      "evidence": [],
+      "note": null
+    },
+    {
+      "id": "rubric.bow_body",
+      "domain": "rubric",
+      "labels": {
+        "la": "Inclinare corpus",
+        "en": "Bow the body",
+        "fr": "Incliner le corps",
+        "es": "Inclinar el cuerpo",
+        "pt": "Inclinar o corpo",
+        "it": "Inchinare il corpo",
+        "de": "Den Oberkörper neigen",
+        "pl": "Pochylić tułów"
+      },
+      "status": "PROVISIONAL",
+      "evidence": [],
+      "note": null
+    },
+    {
+      "id": "rubric.sign_cross",
+      "domain": "rubric",
+      "labels": {
+        "la": "Signum crucis",
+        "en": "Sign of the Cross",
+        "fr": "Signe de croix",
+        "es": "Señal de la cruz",
+        "pt": "Sinal da cruz",
+        "it": "Segno della croce",
+        "de": "Kreuzzeichen",
+        "pl": "Znak krzyża"
+      },
+      "status": "PROVISIONAL",
+      "evidence": [],
+      "note": null
+    },
+    {
+      "id": "rubric.join_hands",
+      "domain": "rubric",
+      "labels": {
+        "la": "Manus iungere",
+        "en": "Join hands",
+        "fr": "Joindre les mains",
+        "es": "Juntar las manos",
+        "pt": "Juntar as mãos",
+        "it": "Congiungere le mani",
+        "de": "Die Hände falten",
+        "pl": "Złożyć ręce"
+      },
+      "status": "PROVISIONAL",
+      "evidence": [],
+      "note": null
+    },
+    {
+      "id": "rubric.extend_hands",
+      "domain": "rubric",
+      "labels": {
+        "la": "Manus extendere",
+        "en": "Extend hands",
+        "fr": "Étendre les mains",
+        "es": "Extender las manos",
+        "pt": "Estender as mãos",
+        "it": "Estendere le mani",
+        "de": "Die Hände ausbreiten",
+        "pl": "Rozłożyć ręce"
+      },
+      "status": "PROVISIONAL",
+      "evidence": [],
+      "note": null
+    },
+    {
+      "id": "rubric.strike_breast",
+      "domain": "rubric",
+      "labels": {
+        "la": "Pectus percutere",
+        "en": "Strike the breast",
+        "fr": "Se frapper la poitrine",
+        "es": "Golpearse el pecho",
+        "pt": "Bater no peito",
+        "it": "Battersi il petto",
+        "de": "An die Brust schlagen",
+        "pl": "Uderzyć się w pierś"
+      },
+      "status": "PROVISIONAL",
+      "evidence": [],
+      "note": null
+    },
+    {
+      "id": "rubric.incense",
+      "domain": "rubric",
+      "labels": {
+        "la": "Incensare",
+        "en": "Incense",
+        "fr": "Encenser",
+        "es": "Incensar",
+        "pt": "Incensar",
+        "it": "Incensare",
+        "de": "Inzensieren",
+        "pl": "Okadzić"
+      },
+      "status": "PROVISIONAL",
+      "evidence": [],
+      "note": null
+    },
+    {
+      "id": "rubric.audible",
+      "domain": "rubric",
+      "labels": {
+        "la": "Clara voce",
+        "en": "Audible voice",
+        "fr": "À voix audible",
+        "es": "En voz audible",
+        "pt": "Em voz audível",
+        "it": "A voce udibile",
+        "de": "Mit vernehmlicher Stimme",
+        "pl": "Głosem słyszalnym"
+      },
+      "status": "PROVISIONAL",
+      "evidence": [],
+      "note": null
+    },
+    {
+      "id": "rubric.silent",
+      "domain": "rubric",
+      "labels": {
+        "la": "Secreta voce",
+        "en": "In a low voice",
+        "fr": "À voix basse",
+        "es": "En voz baja",
+        "pt": "Em voz baixa",
+        "it": "A voce bassa",
+        "de": "Mit leiser Stimme",
+        "pl": "Cichym głosem"
+      },
+      "status": "PROVISIONAL",
+      "evidence": [],
+      "note": "Low voice does not mean omission; retain audible/sung/silent engine event distinctions."
+    },
+    {
+      "id": "rubric.chant",
+      "domain": "rubric",
+      "labels": {
+        "la": "Cantare",
+        "en": "Chant",
+        "fr": "Chanter",
+        "es": "Cantar",
+        "pt": "Cantar",
+        "it": "Cantare",
+        "de": "Singen",
+        "pl": "Śpiewać"
+      },
+      "status": "PROVISIONAL",
+      "evidence": [],
+      "note": "Do not translate sung Latin response texts via this label."
+    },
+    {
+      "id": "rubric.epistle_side",
+      "domain": "rubric",
+      "labels": {
+        "la": "Cornu Epistolae",
+        "en": "Epistle side",
+        "fr": "Côté de l’Épître",
+        "es": "Lado de la Epístola",
+        "pt": "Lado da Epístola",
+        "it": "Lato dell’Epistola",
+        "de": "Epistelseite",
+        "pl": "Strona Epistoły"
+      },
+      "status": "PROVISIONAL",
+      "evidence": [],
+      "note": null
+    },
+    {
+      "id": "rubric.gospel_side",
+      "domain": "rubric",
+      "labels": {
+        "la": "Cornu Evangelii",
+        "en": "Gospel side",
+        "fr": "Côté de l’Évangile",
+        "es": "Lado del Evangelio",
+        "pt": "Lado do Evangelho",
+        "it": "Lato del Vangelo",
+        "de": "Evangelienseite",
+        "pl": "Strona Ewangelii"
+      },
+      "status": "PROVISIONAL",
+      "evidence": [],
+      "note": null
+    },
+    {
+      "id": "rubric.altar_center",
+      "domain": "rubric",
+      "labels": {
+        "la": "Medium altaris",
+        "en": "Centre of the altar",
+        "fr": "Milieu de l’autel",
+        "es": "Centro del altar",
+        "pt": "Centro do altar",
+        "it": "Centro dell’altare",
+        "de": "Altarmitte",
+        "pl": "Środek ołtarza"
+      },
+      "status": "PROVISIONAL",
+      "evidence": [],
+      "note": null
+    },
+    {
+      "id": "calendar.temporal",
+      "domain": "calendar",
+      "labels": {
+        "la": "Proprium de tempore",
+        "en": "Temporal cycle",
+        "fr": "Temporal",
+        "es": "Temporal",
+        "pt": "Temporal",
+        "it": "Temporale",
+        "de": "Temporale",
+        "pl": "Cykl okresów liturgicznych"
+      },
+      "status": "PROVISIONAL",
+      "evidence": [],
+      "note": null
+    },
+    {
+      "id": "calendar.sanctoral",
+      "domain": "calendar",
+      "labels": {
+        "la": "Proprium sanctorum",
+        "en": "Sanctoral cycle",
+        "fr": "Sanctoral",
+        "es": "Santoral",
+        "pt": "Santoral",
+        "it": "Santorale",
+        "de": "Heiligenkalender",
+        "pl": "Cykl świętych"
+      },
+      "status": "PROVISIONAL",
+      "evidence": [],
+      "note": null
+    },
+    {
+      "id": "calendar.common",
+      "domain": "calendar",
+      "labels": {
+        "la": "Commune sanctorum",
+        "en": "Common of Saints",
+        "fr": "Commun des saints",
+        "es": "Común de los santos",
+        "pt": "Comum dos santos",
+        "it": "Comune dei santi",
+        "de": "Commune der Heiligen",
+        "pl": "Msze wspólne o świętych"
+      },
+      "status": "PROVISIONAL",
+      "evidence": [],
+      "note": null
+    },
+    {
+      "id": "calendar.feria",
+      "domain": "calendar",
+      "labels": {
+        "la": "Feria",
+        "en": "Feria",
+        "fr": "Férie",
+        "es": "Feria",
+        "pt": "Féria",
+        "it": "Feria",
+        "de": "Ferialtag",
+        "pl": "Dzień powszedni"
+      },
+      "status": "PROVISIONAL",
+      "evidence": [],
+      "note": "Liturgical weekday, not holiday."
+    },
+    {
+      "id": "calendar.vigil",
+      "domain": "calendar",
+      "labels": {
+        "la": "Vigilia",
+        "en": "Vigil",
+        "fr": "Vigile",
+        "es": "Vigilia",
+        "pt": "Vigília",
+        "it": "Vigilia",
+        "de": "Vigil",
+        "pl": "Wigilia"
+      },
+      "status": "PROVISIONAL",
+      "evidence": [],
+      "note": null
+    },
+    {
+      "id": "calendar.octave",
+      "domain": "calendar",
+      "labels": {
+        "la": "Octava",
+        "en": "Octave",
+        "fr": "Octave",
+        "es": "Octava",
+        "pt": "Oitava",
+        "it": "Ottava",
+        "de": "Oktav",
+        "pl": "Oktawa"
+      },
+      "status": "PROVISIONAL",
+      "evidence": [],
+      "note": null
+    },
+    {
+      "id": "calendar.advent",
+      "domain": "calendar",
+      "labels": {
+        "la": "Adventus",
+        "en": "Advent",
+        "fr": "Avent",
+        "es": "Adviento",
+        "pt": "Advento",
+        "it": "Avvento",
+        "de": "Advent",
+        "pl": "Adwent"
+      },
+      "status": "PROVISIONAL",
+      "evidence": [],
+      "note": null
+    },
+    {
+      "id": "calendar.lent",
+      "domain": "calendar",
+      "labels": {
+        "la": "Quadragesima",
+        "en": "Lent",
+        "fr": "Carême",
+        "es": "Cuaresma",
+        "pt": "Quaresma",
+        "it": "Quaresima",
+        "de": "Fastenzeit",
+        "pl": "Wielki Post"
+      },
+      "status": "PROVISIONAL",
+      "evidence": [],
+      "note": null
+    },
+    {
+      "id": "calendar.passiontide",
+      "domain": "calendar",
+      "labels": {
+        "la": "Tempus Passionis",
+        "en": "Passiontide",
+        "fr": "Temps de la Passion",
+        "es": "Tiempo de Pasión",
+        "pt": "Tempo da Paixão",
+        "it": "Tempo di Passione",
+        "de": "Passionszeit",
+        "pl": "Okres Męki Pańskiej"
+      },
+      "status": "PROVISIONAL",
+      "evidence": [],
+      "note": null
+    },
+    {
+      "id": "calendar.holy_week",
+      "domain": "calendar",
+      "labels": {
+        "la": "Hebdomada Sancta",
+        "en": "Holy Week",
+        "fr": "Semaine sainte",
+        "es": "Semana Santa",
+        "pt": "Semana Santa",
+        "it": "Settimana Santa",
+        "de": "Karwoche",
+        "pl": "Wielki Tydzień"
+      },
+      "status": "PROVISIONAL",
+      "evidence": [],
+      "note": null
+    },
+    {
+      "id": "calendar.eastertide",
+      "domain": "calendar",
+      "labels": {
+        "la": "Tempus paschale",
+        "en": "Eastertide",
+        "fr": "Temps pascal",
+        "es": "Tiempo pascual",
+        "pt": "Tempo pascal",
+        "it": "Tempo pasquale",
+        "de": "Osterzeit",
+        "pl": "Okres Wielkanocny"
+      },
+      "status": "PROVISIONAL",
+      "evidence": [],
+      "note": null
+    },
+    {
+      "id": "calendar.after_pentecost",
+      "domain": "calendar",
+      "labels": {
+        "la": "Tempus post Pentecosten",
+        "en": "Time after Pentecost",
+        "fr": "Temps après la Pentecôte",
+        "es": "Tiempo después de Pentecostés",
+        "pt": "Tempo depois de Pentecostes",
+        "it": "Tempo dopo Pentecoste",
+        "de": "Zeit nach Pfingsten",
+        "pl": "Okres po Zesłaniu Ducha Świętego"
+      },
+      "status": "PROVISIONAL",
+      "evidence": [],
+      "note": null
+    },
+    {
+      "id": "calendar.ember_days",
+      "domain": "calendar",
+      "labels": {
+        "la": "Quattuor Tempora",
+        "en": "Ember Days",
+        "fr": "Quatre-Temps",
+        "es": "Témporas",
+        "pt": "Têmporas",
+        "it": "Quattro Tempora",
+        "de": "Quatembertage",
+        "pl": "Suche Dni"
+      },
+      "status": "PROVISIONAL",
+      "evidence": [],
+      "note": null
+    },
+    {
+      "id": "calendar.rogations",
+      "domain": "calendar",
+      "labels": {
+        "la": "Rogationes",
+        "en": "Rogation Days",
+        "fr": "Rogations",
+        "es": "Rogativas",
+        "pt": "Rogações",
+        "it": "Rogazioni",
+        "de": "Bittage",
+        "pl": "Dni Krzyżowe"
+      },
+      "status": "PROVISIONAL",
+      "evidence": [],
+      "note": null
+    },
+    {
+      "id": "calendar.votive",
+      "domain": "calendar",
+      "labels": {
+        "la": "Missa votiva",
+        "en": "Votive Mass",
+        "fr": "Messe votive",
+        "es": "Misa votiva",
+        "pt": "Missa votiva",
+        "it": "Messa votiva",
+        "de": "Votivmesse",
+        "pl": "Msza wotywna"
+      },
+      "status": "PROVISIONAL",
+      "evidence": [],
+      "note": null
+    },
+    {
+      "id": "calendar.requiem",
+      "domain": "calendar",
+      "labels": {
+        "la": "Missa pro defunctis",
+        "en": "Requiem Mass",
+        "fr": "Messe de Requiem",
+        "es": "Misa de réquiem",
+        "pt": "Missa de réquiem",
+        "it": "Messa da Requiem",
+        "de": "Requiem",
+        "pl": "Msza żałobna"
+      },
+      "status": "PROVISIONAL",
+      "evidence": [],
+      "note": null
+    },
+    {
+      "id": "calendar.first_class",
+      "domain": "calendar",
+      "labels": {
+        "la": "I classis",
+        "en": "First class",
+        "fr": "Ire classe",
+        "es": "Primera clase",
+        "pt": "Primeira classe",
+        "it": "Prima classe",
+        "de": "Erste Klasse",
+        "pl": "Pierwsza klasa"
+      },
+      "status": "PROVISIONAL",
+      "evidence": [],
+      "note": "Rank is an immutable engine enum, not derived from translated label."
+    },
+    {
+      "id": "calendar.second_class",
+      "domain": "calendar",
+      "labels": {
+        "la": "II classis",
+        "en": "Second class",
+        "fr": "IIe classe",
+        "es": "Segunda clase",
+        "pt": "Segunda classe",
+        "it": "Seconda classe",
+        "de": "Zweite Klasse",
+        "pl": "Druga klasa"
+      },
+      "status": "PROVISIONAL",
+      "evidence": [],
+      "note": null
+    },
+    {
+      "id": "calendar.third_class",
+      "domain": "calendar",
+      "labels": {
+        "la": "III classis",
+        "en": "Third class",
+        "fr": "IIIe classe",
+        "es": "Tercera clase",
+        "pt": "Terceira classe",
+        "it": "Terza classe",
+        "de": "Dritte Klasse",
+        "pl": "Trzecia klasa"
+      },
+      "status": "PROVISIONAL",
+      "evidence": [],
+      "note": null
+    },
+    {
+      "id": "calendar.fourth_class",
+      "domain": "calendar",
+      "labels": {
+        "la": "IV classis",
+        "en": "Fourth class",
+        "fr": "IVe classe",
+        "es": "Cuarta clase",
+        "pt": "Quarta classe",
+        "it": "Quarta classe",
+        "de": "Vierte Klasse",
+        "pl": "Czwarta klasa"
+      },
+      "status": "PROVISIONAL",
+      "evidence": [],
+      "note": null
+    },
+    {
+      "id": "object.altar",
+      "domain": "object",
+      "labels": {
+        "la": "Altare",
+        "en": "Altar",
+        "fr": "Autel",
+        "es": "Altar",
+        "pt": "Altar",
+        "it": "Altare",
+        "de": "Altar",
+        "pl": "Ołtarz"
+      },
+      "status": "PROVISIONAL",
+      "evidence": [],
+      "note": null
+    },
+    {
+      "id": "object.tabernacle",
+      "domain": "object",
+      "labels": {
+        "la": "Tabernaculum",
+        "en": "Tabernacle",
+        "fr": "Tabernacle",
+        "es": "Sagrario",
+        "pt": "Sacrário",
+        "it": "Tabernacolo",
+        "de": "Tabernakel",
+        "pl": "Tabernakulum"
+      },
+      "status": "PROVISIONAL",
+      "evidence": [],
+      "note": null
+    },
+    {
+      "id": "object.chalice",
+      "domain": "object",
+      "labels": {
+        "la": "Calix",
+        "en": "Chalice",
+        "fr": "Calice",
+        "es": "Cáliz",
+        "pt": "Cálice",
+        "it": "Calice",
+        "de": "Kelch",
+        "pl": "Kielich"
+      },
+      "status": "PROVISIONAL",
+      "evidence": [],
+      "note": null
+    },
+    {
+      "id": "object.paten",
+      "domain": "object",
+      "labels": {
+        "la": "Patena",
+        "en": "Paten",
+        "fr": "Patène",
+        "es": "Patena",
+        "pt": "Patena",
+        "it": "Patena",
+        "de": "Patene",
+        "pl": "Patena"
+      },
+      "status": "PROVISIONAL",
+      "evidence": [],
+      "note": null
+    },
+    {
+      "id": "object.ciborium",
+      "domain": "object",
+      "labels": {
+        "la": "Pyxis",
+        "en": "Ciborium",
+        "fr": "Ciboire",
+        "es": "Copón",
+        "pt": "Píxide",
+        "it": "Pisside",
+        "de": "Ziborium",
+        "pl": "Puszka na komunikanty"
+      },
+      "status": "PROVISIONAL",
+      "evidence": [],
+      "note": "Portuguese píxide may denote other vessels; ambula and cibório are regional candidates. Needs review."
+    },
+    {
+      "id": "object.thurible",
+      "domain": "object",
+      "labels": {
+        "la": "Thuribulum",
+        "en": "Thurible",
+        "fr": "Encensoir",
+        "es": "Incensario",
+        "pt": "Turíbulo",
+        "it": "Turibolo",
+        "de": "Weihrauchfass",
+        "pl": "Trybularz"
+      },
+      "status": "PROVISIONAL",
+      "evidence": [],
+      "note": "Liturgical vessel; distinct from thurifer."
+    },
+    {
+      "id": "object.incense_boat",
+      "domain": "object",
+      "labels": {
+        "la": "Navicula",
+        "en": "Incense boat",
+        "fr": "Navette",
+        "es": "Naveta",
+        "pt": "Naveta",
+        "it": "Navicella",
+        "de": "Weihrauchschiffchen",
+        "pl": "Łódka na kadzidło"
+      },
+      "status": "PROVISIONAL",
+      "evidence": [],
+      "note": null
+    },
+    {
+      "id": "object.corporal",
+      "domain": "object",
+      "labels": {
+        "la": "Corporale",
+        "en": "Corporal",
+        "fr": "Corporal",
+        "es": "Corporal",
+        "pt": "Corporal",
+        "it": "Corporale",
+        "de": "Korporale",
+        "pl": "Korporał"
+      },
+      "status": "PROVISIONAL",
+      "evidence": [],
+      "note": null
+    },
+    {
+      "id": "object.purificator",
+      "domain": "object",
+      "labels": {
+        "la": "Purificatorium",
+        "en": "Purificator",
+        "fr": "Purificatoire",
+        "es": "Purificador",
+        "pt": "Sanguíneo",
+        "it": "Purificatoio",
+        "de": "Purifikatorium",
+        "pl": "Puryfikaterz"
+      },
+      "status": "PROVISIONAL",
+      "evidence": [],
+      "note": "Portuguese purificatório is an alternative; verify regional usage."
+    },
+    {
+      "id": "object.chasuble",
+      "domain": "object",
+      "labels": {
+        "la": "Casula",
+        "en": "Chasuble",
+        "fr": "Chasuble",
+        "es": "Casulla",
+        "pt": "Casula",
+        "it": "Pianeta",
+        "de": "Kasel",
+        "pl": "Ornat"
+      },
+      "status": "PROVISIONAL",
+      "evidence": [],
+      "note": null
+    },
+    {
+      "id": "object.maniple",
+      "domain": "object",
+      "labels": {
+        "la": "Manipulus",
+        "en": "Maniple",
+        "fr": "Manipule",
+        "es": "Manípulo",
+        "pt": "Manípulo",
+        "it": "Manipolo",
+        "de": "Manipel",
+        "pl": "Manipularz"
+      },
+      "status": "PROVISIONAL",
+      "evidence": [],
+      "note": null
+    },
+    {
+      "id": "object.stole",
+      "domain": "object",
+      "labels": {
+        "la": "Stola",
+        "en": "Stole",
+        "fr": "Étole",
+        "es": "Estola",
+        "pt": "Estola",
+        "it": "Stola",
+        "de": "Stola",
+        "pl": "Stuła"
+      },
+      "status": "PROVISIONAL",
+      "evidence": [],
+      "note": null
+    },
+    {
+      "id": "object.alb",
+      "domain": "object",
+      "labels": {
+        "la": "Alba",
+        "en": "Alb",
+        "fr": "Aube",
+        "es": "Alba",
+        "pt": "Alva",
+        "it": "Camice",
+        "de": "Albe",
+        "pl": "Alba"
+      },
+      "status": "PROVISIONAL",
+      "evidence": [],
+      "note": null
+    },
+    {
+      "id": "minister.celebrant",
+      "domain": "minister",
+      "labels": {
+        "la": "Celebrans",
+        "en": "Celebrant",
+        "fr": "Célébrant",
+        "es": "Celebrante",
+        "pt": "Celebrante",
+        "it": "Celebrante",
+        "de": "Zelebrant",
+        "pl": "Celebrans"
+      },
+      "status": "PROVISIONAL",
+      "evidence": [],
+      "note": null
+    },
+    {
+      "id": "minister.deacon",
+      "domain": "minister",
+      "labels": {
+        "la": "Diaconus",
+        "en": "Deacon",
+        "fr": "Diacre",
+        "es": "Diácono",
+        "pt": "Diácono",
+        "it": "Diacono",
+        "de": "Diakon",
+        "pl": "Diakon"
+      },
+      "status": "PROVISIONAL",
+      "evidence": [],
+      "note": null
+    },
+    {
+      "id": "minister.subdeacon",
+      "domain": "minister",
+      "labels": {
+        "la": "Subdiaconus",
+        "en": "Subdeacon",
+        "fr": "Sous-diacre",
+        "es": "Subdiácono",
+        "pt": "Subdiácono",
+        "it": "Suddiacono",
+        "de": "Subdiakon",
+        "pl": "Subdiakon"
+      },
+      "status": "PROVISIONAL",
+      "evidence": [],
+      "note": null
+    },
+    {
+      "id": "minister.server",
+      "domain": "minister",
+      "labels": {
+        "la": "Minister altaris",
+        "en": "Altar server",
+        "fr": "Servant de messe",
+        "es": "Monaguillo",
+        "pt": "Acólito",
+        "it": "Chierichetto",
+        "de": "Ministrant",
+        "pl": "Ministrant"
+      },
+      "status": "PROVISIONAL",
+      "evidence": [],
+      "note": "Portuguese acólito may also denote instituted acolyte; coroinha is a Brazilian alternative; role is not ordination."
+    },
+    {
+      "id": "minister.thurifer",
+      "domain": "minister",
+      "labels": {
+        "la": "Thuriferarius",
+        "en": "Thurifer",
+        "fr": "Thuriféraire",
+        "es": "Turiferario",
+        "pt": "Turiferário",
+        "it": "Turiferario",
+        "de": "Thuriferar",
+        "pl": "Turyferariusz"
+      },
+      "status": "PROVISIONAL",
+      "evidence": [],
+      "note": null
+    },
+    {
+      "id": "minister.schola",
+      "domain": "minister",
+      "labels": {
+        "la": "Schola cantorum",
+        "en": "Schola",
+        "fr": "Schola",
+        "es": "Schola cantorum",
+        "pt": "Schola cantorum",
+        "it": "Schola cantorum",
+        "de": "Schola",
+        "pl": "Schola"
+      },
+      "status": "PROVISIONAL",
+      "evidence": [],
+      "note": null
+    },
+    {
+      "id": "prayer.rosary",
+      "domain": "prayer",
+      "labels": {
+        "la": "Rosarium",
+        "en": "Rosary",
+        "fr": "Rosaire",
+        "es": "Rosario",
+        "pt": "Rosário",
+        "it": "Rosario",
+        "de": "Rosenkranz",
+        "pl": "Różaniec"
+      },
+      "status": "PROVISIONAL",
+      "evidence": [],
+      "note": null
+    },
+    {
+      "id": "prayer.angelus",
+      "domain": "prayer",
+      "labels": {
+        "la": "Angelus Domini",
+        "en": "Angelus",
+        "fr": "Angélus",
+        "es": "Ángelus",
+        "pt": "Ângelus",
+        "it": "Angelus",
+        "de": "Engel des Herrn",
+        "pl": "Anioł Pański"
+      },
+      "status": "PROVISIONAL",
+      "evidence": [],
+      "note": null
+    },
+    {
+      "id": "prayer.regina_caeli",
+      "domain": "prayer",
+      "labels": {
+        "la": "Regina caeli",
+        "en": "Regina Caeli",
+        "fr": "Regina cæli",
+        "es": "Regina caeli",
+        "pt": "Regina caeli",
+        "it": "Regina caeli",
+        "de": "Regina caeli",
+        "pl": "Regina caeli"
+      },
+      "status": "PROVISIONAL",
+      "evidence": [],
+      "note": null
+    },
+    {
+      "id": "prayer.novena",
+      "domain": "prayer",
+      "labels": {
+        "la": "Novena",
+        "en": "Novena",
+        "fr": "Neuvaine",
+        "es": "Novena",
+        "pt": "Novena",
+        "it": "Novena",
+        "de": "Novene",
+        "pl": "Nowenna"
+      },
+      "status": "PROVISIONAL",
+      "evidence": [],
+      "note": null
+    },
+    {
+      "id": "prayer.litany",
+      "domain": "prayer",
+      "labels": {
+        "la": "Litaniae",
+        "en": "Litany",
+        "fr": "Litanie",
+        "es": "Letanía",
+        "pt": "Ladainha",
+        "it": "Litania",
+        "de": "Litanei",
+        "pl": "Litania"
+      },
+      "status": "PROVISIONAL",
+      "evidence": [],
+      "note": null
+    },
+    {
+      "id": "prayer.adoration",
+      "domain": "prayer",
+      "labels": {
+        "la": "Adoratio",
+        "en": "Adoration",
+        "fr": "Adoration",
+        "es": "Adoración",
+        "pt": "Adoração",
+        "it": "Adorazione",
+        "de": "Anbetung",
+        "pl": "Adoracja"
+      },
+      "status": "PROVISIONAL",
+      "evidence": [],
+      "note": null
+    },
+    {
+      "id": "prayer.examination",
+      "domain": "prayer",
+      "labels": {
+        "la": "Examen conscientiae",
+        "en": "Examination of conscience",
+        "fr": "Examen de conscience",
+        "es": "Examen de conciencia",
+        "pt": "Exame de consciência",
+        "it": "Esame di coscienza",
+        "de": "Gewissenserforschung",
+        "pl": "Rachunek sumienia"
+      },
+      "status": "PROVISIONAL",
+      "evidence": [],
+      "note": null
+    },
+    {
+      "id": "prayer.contrition",
+      "domain": "prayer",
+      "labels": {
+        "la": "Actus contritionis",
+        "en": "Act of contrition",
+        "fr": "Acte de contrition",
+        "es": "Acto de contrición",
+        "pt": "Ato de contrição",
+        "it": "Atto di contrizione",
+        "de": "Reuegebet",
+        "pl": "Akt żalu"
+      },
+      "status": "PROVISIONAL",
+      "evidence": [],
+      "note": null
+    },
+    {
+      "id": "prayer.stations",
+      "domain": "prayer",
+      "labels": {
+        "la": "Via Crucis",
+        "en": "Stations of the Cross",
+        "fr": "Chemin de croix",
+        "es": "Vía crucis",
+        "pt": "Via-sacra",
+        "it": "Via Crucis",
+        "de": "Kreuzweg",
+        "pl": "Droga krzyżowa"
+      },
+      "status": "PROVISIONAL",
+      "evidence": [],
+      "note": null
+    },
+    {
+      "id": "prayer.compline",
+      "domain": "prayer",
+      "labels": {
+        "la": "Completorium",
+        "en": "Compline",
+        "fr": "Complies",
+        "es": "Completas",
+        "pt": "Completas",
+        "it": "Compieta",
+        "de": "Komplet",
+        "pl": "Kompleta"
+      },
+      "status": "PROVISIONAL",
+      "evidence": [],
+      "note": null
+    },
+    {
+      "id": "sacrament.baptism",
+      "domain": "sacrament",
+      "labels": {
+        "la": "Baptismus",
+        "en": "Baptism",
+        "fr": "Baptême",
+        "es": "Bautismo",
+        "pt": "Batismo",
+        "it": "Battesimo",
+        "de": "Taufe",
+        "pl": "Chrzest"
+      },
+      "status": "PROVISIONAL",
+      "evidence": [],
+      "note": null
+    },
+    {
+      "id": "sacrament.confirmation",
+      "domain": "sacrament",
+      "labels": {
+        "la": "Confirmatio",
+        "en": "Confirmation",
+        "fr": "Confirmation",
+        "es": "Confirmación",
+        "pt": "Confirmação",
+        "it": "Cresima",
+        "de": "Firmung",
+        "pl": "Bierzmowanie"
+      },
+      "status": "PROVISIONAL",
+      "evidence": [],
+      "note": null
+    },
+    {
+      "id": "sacrament.eucharist",
+      "domain": "sacrament",
+      "labels": {
+        "la": "Eucharistia",
+        "en": "Eucharist",
+        "fr": "Eucharistie",
+        "es": "Eucaristía",
+        "pt": "Eucaristia",
+        "it": "Eucaristia",
+        "de": "Eucharistie",
+        "pl": "Eucharystia"
+      },
+      "status": "PROVISIONAL",
+      "evidence": [],
+      "note": null
+    },
+    {
+      "id": "sacrament.penance",
+      "domain": "sacrament",
+      "labels": {
+        "la": "Paenitentia",
+        "en": "Penance",
+        "fr": "Pénitence",
+        "es": "Penitencia",
+        "pt": "Penitência",
+        "it": "Penitenza",
+        "de": "Buße",
+        "pl": "Pokuta"
+      },
+      "status": "PROVISIONAL",
+      "evidence": [],
+      "note": "Sacrament, not generic penitential act or virtue."
+    },
+    {
+      "id": "sacrament.extreme_unction",
+      "domain": "sacrament",
+      "labels": {
+        "la": "Extrema Unctio",
+        "en": "Extreme Unction",
+        "fr": "Extrême-onction",
+        "es": "Extremaunción",
+        "pt": "Extrema-unção",
+        "it": "Estrema unzione",
+        "de": "Letzte Ölung",
+        "pl": "Ostatnie namaszczenie"
+      },
+      "status": "PROVISIONAL",
+      "evidence": [],
+      "note": "Historical sacramental label; not a statement about eligibility."
+    },
+    {
+      "id": "sacrament.orders",
+      "domain": "sacrament",
+      "labels": {
+        "la": "Ordo",
+        "en": "Holy Orders",
+        "fr": "Ordre",
+        "es": "Orden sagrado",
+        "pt": "Ordem",
+        "it": "Ordine sacro",
+        "de": "Weihesakrament",
+        "pl": "Kapłaństwo"
+      },
+      "status": "PROVISIONAL",
+      "evidence": [],
+      "note": null
+    },
+    {
+      "id": "sacrament.matrimony",
+      "domain": "sacrament",
+      "labels": {
+        "la": "Matrimonium",
+        "en": "Matrimony",
+        "fr": "Mariage",
+        "es": "Matrimonio",
+        "pt": "Matrimônio",
+        "it": "Matrimonio",
+        "de": "Ehe",
+        "pl": "Małżeństwo"
+      },
+      "status": "PROVISIONAL",
+      "evidence": [],
+      "note": null
+    },
+    {
+      "id": "scripture.old_testament",
+      "domain": "scripture",
+      "labels": {
+        "la": "Vetus Testamentum",
+        "en": "Old Testament",
+        "fr": "Ancien Testament",
+        "es": "Antiguo Testamento",
+        "pt": "Antigo Testamento",
+        "it": "Antico Testamento",
+        "de": "Altes Testament",
+        "pl": "Stary Testament"
+      },
+      "status": "PROVISIONAL",
+      "evidence": [],
+      "note": null
+    },
+    {
+      "id": "scripture.new_testament",
+      "domain": "scripture",
+      "labels": {
+        "la": "Novum Testamentum",
+        "en": "New Testament",
+        "fr": "Nouveau Testament",
+        "es": "Nuevo Testamento",
+        "pt": "Novo Testamento",
+        "it": "Nuovo Testamento",
+        "de": "Neues Testament",
+        "pl": "Nowy Testament"
+      },
+      "status": "PROVISIONAL",
+      "evidence": [],
+      "note": null
+    },
+    {
+      "id": "scripture.psalm",
+      "domain": "scripture",
+      "labels": {
+        "la": "Psalmus",
+        "en": "Psalm",
+        "fr": "Psaume",
+        "es": "Salmo",
+        "pt": "Salmo",
+        "it": "Salmo",
+        "de": "Psalm",
+        "pl": "Psalm"
+      },
+      "status": "PROVISIONAL",
+      "evidence": [],
+      "note": null
+    },
+    {
+      "id": "scripture.verse",
+      "domain": "scripture",
+      "labels": {
+        "la": "Versiculus",
+        "en": "Verse",
+        "fr": "Verset",
+        "es": "Versículo",
+        "pt": "Versículo",
+        "it": "Versetto",
+        "de": "Vers",
+        "pl": "Werset"
+      },
+      "status": "PROVISIONAL",
+      "evidence": [],
+      "note": "Bible verse, not liturgical versicle; verify Latin label versus versus."
+    },
+    {
+      "id": "scripture.covenant",
+      "domain": "scripture",
+      "labels": {
+        "la": "Foedus",
+        "en": "Covenant",
+        "fr": "Alliance",
+        "es": "Alianza",
+        "pt": "Aliança",
+        "it": "Alleanza",
+        "de": "Bund",
+        "pl": "Przymierze"
+      },
+      "status": "PROVISIONAL",
+      "evidence": [],
+      "note": null
+    },
+    {
+      "id": "formation.catechism",
+      "domain": "formation",
+      "labels": {
+        "la": "Catechismus",
+        "en": "Catechism",
+        "fr": "Catéchisme",
+        "es": "Catecismo",
+        "pt": "Catecismo",
+        "it": "Catechismo",
+        "de": "Katechismus",
+        "pl": "Katechizm"
+      },
+      "status": "PROVISIONAL",
+      "evidence": [],
+      "note": null
+    },
+    {
+      "id": "formation.tradition",
+      "domain": "formation",
+      "labels": {
+        "la": "Traditio",
+        "en": "Tradition",
+        "fr": "Tradition",
+        "es": "Tradición",
+        "pt": "Tradição",
+        "it": "Tradizione",
+        "de": "Tradition",
+        "pl": "Tradycja"
+      },
+      "status": "PROVISIONAL",
+      "evidence": [],
+      "note": null
+    },
+    {
+      "id": "formation.grace",
+      "domain": "formation",
+      "labels": {
+        "la": "Gratia",
+        "en": "Grace",
+        "fr": "Grâce",
+        "es": "Gracia",
+        "pt": "Graça",
+        "it": "Grazia",
+        "de": "Gnade",
+        "pl": "Łaska"
+      },
+      "status": "PROVISIONAL",
+      "evidence": [],
+      "note": null
+    },
+    {
+      "id": "formation.mortal_sin",
+      "domain": "formation",
+      "labels": {
+        "la": "Peccatum mortale",
+        "en": "Mortal sin",
+        "fr": "Péché mortel",
+        "es": "Pecado mortal",
+        "pt": "Pecado mortal",
+        "it": "Peccato mortale",
+        "de": "Todsünde",
+        "pl": "Grzech śmiertelny"
+      },
+      "status": "PROVISIONAL",
+      "evidence": [],
+      "note": null
+    },
+    {
+      "id": "formation.venial_sin",
+      "domain": "formation",
+      "labels": {
+        "la": "Peccatum veniale",
+        "en": "Venial sin",
+        "fr": "Péché véniel",
+        "es": "Pecado venial",
+        "pt": "Pecado venial",
+        "it": "Peccato veniale",
+        "de": "Lässliche Sünde",
+        "pl": "Grzech powszedni"
+      },
+      "status": "PROVISIONAL",
+      "evidence": [],
+      "note": null
+    },
+    {
+      "id": "formation.transubstantiation",
+      "domain": "formation",
+      "labels": {
+        "la": "Transsubstantiatio",
+        "en": "Transubstantiation",
+        "fr": "Transsubstantiation",
+        "es": "Transubstanciación",
+        "pt": "Transubstanciação",
+        "it": "Transustanziazione",
+        "de": "Transsubstantiation",
+        "pl": "Przeistoczenie"
+      },
+      "status": "PROVISIONAL",
+      "evidence": [],
+      "note": "Terminology label only; no doctrinal definition or source quotation."
+    },
+    {
+      "id": "formation.fathers",
+      "domain": "formation",
+      "labels": {
+        "la": "Patres Ecclesiae",
+        "en": "Church Fathers",
+        "fr": "Pères de l’Église",
+        "es": "Padres de la Iglesia",
+        "pt": "Padres da Igreja",
+        "it": "Padri della Chiesa",
+        "de": "Kirchenväter",
+        "pl": "Ojcowie Kościoła"
+      },
+      "status": "PROVISIONAL",
+      "evidence": [],
+      "note": null
+    },
+    {
+      "id": "formation.doctors",
+      "domain": "formation",
+      "labels": {
+        "la": "Doctores Ecclesiae",
+        "en": "Doctors of the Church",
+        "fr": "Docteurs de l’Église",
+        "es": "Doctores de la Iglesia",
+        "pt": "Doutores da Igreja",
+        "it": "Dottori della Chiesa",
+        "de": "Kirchenlehrer",
+        "pl": "Doktorzy Kościoła"
+      },
+      "status": "PROVISIONAL",
+      "evidence": [],
+      "note": "Not medical doctors; distinguish from Church Fathers."
+    }
+  ]
+}
