@@ -24,7 +24,7 @@ export function recoverBilingualRites(input,gfPayload,htPayload){
  addLine("GF-L1-T",gfPayload.firstLesson.text,16,22);
  gfPayload.firstLesson.responsory.forEach((v,i)=>addLine("GF-L1-R"+(i+1),v,19+i,26+i));
  for(const [id,latin,i,j] of [["GF-L1-O","Oremus.",26,35],["GF-L1-K","Flectamus genua.",27,36],["GF-L1-L","Levate.",28,37]])addLine(id,latin,i,j);
- add("GF-L1-C",gfPayload.firstLesson.collect,clean(e[29])+"\n"+clean(e[69]).split("Through the same Jesus Christ,")[1]?.trim().replace(/^/,"Through the same Jesus Christ,")+". Amen.",clean(f[38]),{en:[29,30],fr:[38,39],enConclusionWitness:[69,69]},"SOURCE_CONCLUSION_DIFFERENCE_REVIEW");
+ add("GF-L1-C",gfPayload.firstLesson.collect,clean(e[29]),clean(f[38]),{en:[29,30],fr:[38,39]},"SOURCE_CONCLUSION_DIFFERENCE_REVIEW");
  addLine("GF-L2-T",gfPayload.secondLesson.text,36,46);
  gfPayload.secondLesson.responsory.forEach((v,i)=>addLine("GF-L2-R"+(i+1),v,39+i,51+i));
  const startsE=[65,73,81,89,97,106,114,null,134],startsF=[81,89,97,105,113,121,129,null,150];
@@ -91,6 +91,6 @@ export function bilingualHolyThursdayPost({controller,recovered,language}){
 export function attachMandatumWitnesses(model,recovered,language){
  req(model?.structureOwner?.startsWith("006N_REVIEW_HOLY_THURSDAY_")&&["en","fr"].includes(language),"Native Holy Thursday review required");
  const cards=F(model.cards.map(c=>c.sectionId.includes("AO.HT.MANDATUM")?F({...c,sourceTextPanels:F(recovered.mandatum.map(x=>F({id:x.id,latin:x.lat,vernacular:x[language],mandatoryIfRiteCelebrated:x.mandatoryIfRiteCelebrated??false,alignment:x.alignment,sourceDifference:x.sourceDifference??null}))),sourceTextComplete:false}):c));
- const byId=new Map(cards.map(c=>[c.sectionId,c])),at=n=>cards[n-1]??null;
- return F({...model,cards,cardBySequence:at,previousCard:id=>at((byId.get(id)?.sequence??0)-1),nextCard:id=>at((byId.get(id)?.sequence??0)+1),reviewOnly:true,publishable:false,readerLaunchAllowed:false});
+ const byId=new Map(cards.map(c=>[c.sectionId,c])),at=n=>Number.isInteger(n)&&n>=1?cards[n-1]??null:null;
+ return F({...model,cards,cardBySequence:at,previousCard:id=>byId.has(id)?at(byId.get(id).sequence-1):null,nextCard:id=>byId.has(id)?at(byId.get(id).sequence+1):null,reviewOnly:true,publishable:false,readerLaunchAllowed:false});
 }
