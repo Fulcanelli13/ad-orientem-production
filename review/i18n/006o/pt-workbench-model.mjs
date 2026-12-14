@@ -3,7 +3,7 @@
 // inference. Source excerpts and provisional candidates are editorial evidence.
 const same=(a,b)=>JSON.stringify(a)===JSON.stringify(b);
 const freeze=o=>Array.isArray(o)?Object.freeze(o.map(freeze)):o&&typeof o==="object"?Object.freeze(Object.fromEntries(Object.entries(o).map(([k,v])=>[k,freeze(v)]))):o;
-export function buildPTWorkbench({corpus,sections,canon,cardMap,prior,completion,readerPackage,devotions,calendar,properResults}){
+export function buildPTWorkbench({corpus,sections,canon,cardMap,prior,priorMap,priorSegments,completion,readerPackage,devotions,calendar,properResults}){
  if([cardMap,prior,completion,readerPackage,devotions,calendar].some(d=>d.productionApproved!==false))throw Error("REVIEW_ONLY");
  const ordered=[...corpus.blocks].sort((a,b)=>a.Display_Order-b.Display_Order);
  const units=ordered.flatMap(b=>b.units.map(u=>({...u,blockId:b.Block_ID,macroId:b.Macro_ID})));
@@ -15,7 +15,14 @@ export function buildPTWorkbench({corpus,sections,canon,cardMap,prior,completion
    const entry={key:ids.join("+"),ids,text,kind,source,note};for(const id of ids)candidates.set(id,entry);
  };
  // Use the independently pinned prior candidate and exact fragment review.
- for(const [id,r] of Object.entries(prior.byCue))put([id],r.text,"INDIVIDUAL_WITNESS","006F cue candidate");
+ const sourceByCue=new Map(priorMap.rows.flatMap(r=>r.cueIds.map(id=>[id,r])));
+ const segmentByCue=new Map(priorSegments.rows.map(r=>[r.id,r]));
+ for(const [id,r] of Object.entries(prior.byCue)){
+   const segment=segmentByCue.get(id),witness=sourceByCue.get(id);
+   if(!witness?.source)throw Error("MISSING_PRIOR_WITNESS:"+id);
+   const source=segment?segment.fragments.map(f=>priorSegments.source.path+":"+f.line+":"+f.startColumn+"-"+f.endColumn).join("; "):priorMap.upstream.sources[witness.source.key].path+":"+witness.source.startLine+"-"+witness.source.endLine;
+   put([id],r.text,segment?"EDITORIAL_SEGMENT":"INDIVIDUAL_WITNESS",source,segment?.note??witness.note??null);
+ }
  for(const r of completion.rows)put(r.cueIds,r.text,r.kind,r.fragments.map(x=>x.key+":"+x.line).join("; "),r.note);
  for(const [id,key] of Object.entries(readerPackage.index)){
    const e=readerPackage.packages.find(p=>p.module==="mass-reader").entries[key];
