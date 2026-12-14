@@ -1,0 +1,1692 @@
+{
+  "schema": "AO_PT_UI_DRAFT_V1",
+  "productionApproved": false,
+  "locale": "pt",
+  "regionCandidate": "BR",
+  "mappedModules": [
+    "shell",
+    "home-calendar"
+  ],
+  "unmappedModules": [
+    "mass-reader-draft",
+    "prayer-draft",
+    "formation-draft",
+    "explore-draft"
+  ],
+  "packages": [
+    {
+      "schema": "AO_LOCALE_PACKAGE_V1",
+      "module": "shell",
+      "kind": "ui",
+      "language": "pt",
+      "version": "006b",
+      "entries": {
+        "today": {
+          "text": "Hoje",
+          "status": "PROVISIONAL",
+          "provenance": {
+            "source": "AO-I18N-006B editorial pt-BR candidate",
+            "edition": "review only",
+            "revision": "006b",
+            "rights": "UNVERIFIED"
+          }
+        },
+        "pray": {
+          "text": "Rezar",
+          "status": "PROVISIONAL",
+          "provenance": {
+            "source": "AO-I18N-006B editorial pt-BR candidate",
+            "edition": "review only",
+            "revision": "006b",
+            "rights": "UNVERIFIED"
+          }
+        },
+        "formation": {
+          "text": "Formação",
+          "status": "PROVISIONAL",
+          "provenance": {
+            "source": "AO-I18N-006B editorial pt-BR candidate",
+            "edition": "review only",
+            "revision": "006b",
+            "rights": "UNVERIFIED"
+          }
+        },
+        "explore": {
+          "text": "Explorar",
+          "status": "PROVISIONAL",
+          "provenance": {
+            "source": "AO-I18N-006B editorial pt-BR candidate",
+            "edition": "review only",
+            "revision": "006b",
+            "rights": "UNVERIFIED"
+          }
+        },
+        "outside": {
+          "text": "Fora deste protótipo",
+          "status": "PROVISIONAL",
+          "provenance": {
+            "source": "AO-I18N-006B editorial pt-BR candidate",
+            "edition": "review only",
+            "revision": "006b",
+            "rights": "UNVERIFIED"
+          }
+        },
+        "eyb": {
+          "text": "CONFIGURAÇÕES",
+          "status": "PROVISIONAL",
+          "provenance": {
+            "source": "AO-I18N-006B editorial pt-BR candidate",
+            "edition": "review only",
+            "revision": "006b",
+            "rights": "UNVERIFIED"
+          }
+        },
+        "h": {
+          "text": "Configurações",
+          "status": "PROVISIONAL",
+          "provenance": {
+            "source": "AO-I18N-006B editorial pt-BR candidate",
+            "edition": "review only",
+            "revision": "006b",
+            "rights": "UNVERIFIED"
+          }
+        },
+        "lang": {
+          "text": "Idioma dos módulos",
+          "status": "PROVISIONAL",
+          "provenance": {
+            "source": "AO-I18N-006B editorial pt-BR candidate",
+            "edition": "review only",
+            "revision": "006b",
+            "rights": "UNVERIFIED"
+          }
+        },
+        "art": {
+          "text": "Arte sacra",
+          "status": "PROVISIONAL",
+          "provenance": {
+            "source": "AO-I18N-006B editorial pt-BR candidate",
+            "edition": "review only",
+            "revision": "006b",
+            "rights": "UNVERIFIED"
+          }
+        },
+        "artp": {
+          "text": "Pinturas em todo o aplicativo, um monograma discreto ou apenas texto.",
+          "status": "PROVISIONAL",
+          "provenance": {
+            "source": "AO-I18N-006B editorial pt-BR candidate",
+            "edition": "review only",
+            "revision": "006b",
+            "rights": "UNVERIFIED"
+          }
+        },
+        "full": {
+          "text": "Completo",
+          "status": "PROVISIONAL",
+          "provenance": {
+            "source": "AO-I18N-006B editorial pt-BR candidate",
+            "edition": "review only",
+            "revision": "006b",
+            "rights": "UNVERIFIED"
+          }
+        },
+        "minimal": {
+          "text": "Discreto",
+          "status": "PROVISIONAL",
+          "provenance": {
+            "source": "AO-I18N-006B editorial pt-BR candidate",
+            "edition": "review only",
+            "revision": "006b",
+            "rights": "UNVERIFIED"
+          }
+        },
+        "text": {
+          "text": "Apenas texto",
+          "status": "PROVISIONAL",
+          "provenance": {
+            "source": "AO-I18N-006B editorial pt-BR candidate",
+            "edition": "review only",
+            "revision": "006b",
+            "rights": "UNVERIFIED"
+          }
+        },
+        "motion": {
+          "text": "Movimento",
+          "status": "PROVISIONAL",
+          "provenance": {
+            "source": "AO-I18N-006B editorial pt-BR candidate",
+            "edition": "review only",
+            "revision": "006b",
+            "rights": "UNVERIFIED"
+          }
+        },
+        "motionp": {
+          "text": "Seguir as preferências do dispositivo ou desativar as transições.",
+          "status": "PROVISIONAL",
+          "provenance": {
+            "source": "AO-I18N-006B editorial pt-BR candidate",
+            "edition": "review only",
+            "revision": "006b",
+            "rights": "UNVERIFIED"
+          }
+        },
+        "sys": {
+          "text": "Dispositivo",
+          "status": "PROVISIONAL",
+          "provenance": {
+            "source": "AO-I18N-006B editorial pt-BR candidate",
+            "edition": "review only",
+            "revision": "006b",
+            "rights": "UNVERIFIED"
+          }
+        },
+        "still": {
+          "text": "Sem movimento",
+          "status": "PROVISIONAL",
+          "provenance": {
+            "source": "AO-I18N-006B editorial pt-BR candidate",
+            "edition": "review only",
+            "revision": "006b",
+            "rights": "UNVERIFIED"
+          }
+        },
+        "done": {
+          "text": "Concluído",
+          "status": "PROVISIONAL",
+          "provenance": {
+            "source": "AO-I18N-006B editorial pt-BR candidate",
+            "edition": "review only",
+            "revision": "006b",
+            "rights": "UNVERIFIED"
+          }
+        },
+        "allset": {
+          "text": "Todas as configurações",
+          "status": "PROVISIONAL",
+          "provenance": {
+            "source": "AO-I18N-006B editorial pt-BR candidate",
+            "edition": "review only",
+            "revision": "006b",
+            "rights": "UNVERIFIED"
+          }
+        },
+        "banner": {
+          "text": "Prévia PT · Idioma dos módulos:",
+          "status": "PROVISIONAL",
+          "provenance": {
+            "source": "AO-I18N-006B editorial pt-BR candidate",
+            "edition": "review only",
+            "revision": "006b",
+            "rights": "UNVERIFIED"
+          }
+        },
+        "scope": {
+          "text": "Prévia provisória. Apenas a navegação e este painel estão em português. Os módulos e seus textos permanecem no idioma selecionado abaixo.",
+          "status": "PROVISIONAL",
+          "provenance": {
+            "source": "AO-I18N-006B editorial pt-BR candidate",
+            "edition": "review only",
+            "revision": "006b",
+            "rights": "UNVERIFIED"
+          }
+        }
+      }
+    },
+    {
+      "schema": "AO_LOCALE_PACKAGE_V1",
+      "module": "home-calendar",
+      "kind": "ui",
+      "language": "pt",
+      "version": "006b",
+      "entries": {
+        "today": {
+          "text": "Hoje",
+          "status": "PROVISIONAL",
+          "provenance": {
+            "source": "AO-I18N-006B editorial pt-BR candidate",
+            "edition": "review only",
+            "revision": "006b",
+            "rights": "UNVERIFIED"
+          }
+        },
+        "pray": {
+          "text": "Rezar",
+          "status": "PROVISIONAL",
+          "provenance": {
+            "source": "AO-I18N-006B editorial pt-BR candidate",
+            "edition": "review only",
+            "revision": "006b",
+            "rights": "UNVERIFIED"
+          }
+        },
+        "formation": {
+          "text": "Formação",
+          "status": "PROVISIONAL",
+          "provenance": {
+            "source": "AO-I18N-006B editorial pt-BR candidate",
+            "edition": "review only",
+            "revision": "006b",
+            "rights": "UNVERIFIED"
+          }
+        },
+        "explore": {
+          "text": "Explorar",
+          "status": "PROVISIONAL",
+          "provenance": {
+            "source": "AO-I18N-006B editorial pt-BR candidate",
+            "edition": "review only",
+            "revision": "006b",
+            "rights": "UNVERIFIED"
+          }
+        },
+        "enter": {
+          "text": "Acompanhar a Missa",
+          "status": "PROVISIONAL",
+          "provenance": {
+            "source": "AO-I18N-006B editorial pt-BR candidate",
+            "edition": "review only",
+            "revision": "006b",
+            "rights": "UNVERIFIED"
+          }
+        },
+        "comingup": {
+          "text": "Em breve",
+          "status": "PROVISIONAL",
+          "provenance": {
+            "source": "AO-I18N-006B editorial pt-BR candidate",
+            "edition": "review only",
+            "revision": "006b",
+            "rights": "UNVERIFIED"
+          }
+        },
+        "calendar": {
+          "text": "Calendário",
+          "status": "PROVISIONAL",
+          "provenance": {
+            "source": "AO-I18N-006B editorial pt-BR candidate",
+            "edition": "review only",
+            "revision": "006b",
+            "rights": "UNVERIFIED"
+          }
+        },
+        "custom": {
+          "text": "Costume do dia",
+          "status": "PROVISIONAL",
+          "provenance": {
+            "source": "AO-I18N-006B editorial pt-BR candidate",
+            "edition": "review only",
+            "revision": "006b",
+            "rights": "UNVERIFIED"
+          }
+        },
+        "backtoday": {
+          "text": "Voltar para hoje",
+          "status": "PROVISIONAL",
+          "provenance": {
+            "source": "AO-I18N-006B editorial pt-BR candidate",
+            "edition": "review only",
+            "revision": "006b",
+            "rights": "UNVERIFIED"
+          }
+        },
+        "allprayers": {
+          "text": "Todas as orações",
+          "status": "PROVISIONAL",
+          "provenance": {
+            "source": "AO-I18N-006B editorial pt-BR candidate",
+            "edition": "review only",
+            "revision": "006b",
+            "rights": "UNVERIFIED"
+          }
+        },
+        "day": {
+          "text": "Dia",
+          "status": "PROVISIONAL",
+          "provenance": {
+            "source": "AO-I18N-006B editorial pt-BR candidate",
+            "edition": "review only",
+            "revision": "006b",
+            "rights": "UNVERIFIED"
+          }
+        },
+        "month": {
+          "text": "Mês",
+          "status": "PROVISIONAL",
+          "provenance": {
+            "source": "AO-I18N-006B editorial pt-BR candidate",
+            "edition": "review only",
+            "revision": "006b",
+            "rights": "UNVERIFIED"
+          }
+        },
+        "year": {
+          "text": "Ano litúrgico",
+          "status": "PROVISIONAL",
+          "provenance": {
+            "source": "AO-I18N-006B editorial pt-BR candidate",
+            "edition": "review only",
+            "revision": "006b",
+            "rights": "UNVERIFIED"
+          }
+        },
+        "openmass": {
+          "text": "Abrir esta Missa",
+          "status": "PROVISIONAL",
+          "provenance": {
+            "source": "AO-I18N-006B editorial pt-BR candidate",
+            "edition": "review only",
+            "revision": "006b",
+            "rights": "UNVERIFIED"
+          }
+        },
+        "openday": {
+          "text": "Abrir o dia",
+          "status": "PROVISIONAL",
+          "provenance": {
+            "source": "AO-I18N-006B editorial pt-BR candidate",
+            "edition": "review only",
+            "revision": "006b",
+            "rights": "UNVERIFIED"
+          }
+        },
+        "mass": {
+          "text": "Missa",
+          "status": "PROVISIONAL",
+          "provenance": {
+            "source": "AO-I18N-006B editorial pt-BR candidate",
+            "edition": "review only",
+            "revision": "006b",
+            "rights": "UNVERIFIED"
+          }
+        },
+        "grid": {
+          "text": "Calendário mensal",
+          "status": "PROVISIONAL",
+          "provenance": {
+            "source": "AO-I18N-006B editorial pt-BR candidate",
+            "edition": "review only",
+            "revision": "006b",
+            "rights": "UNVERIFIED"
+          }
+        },
+        "ordo": {
+          "text": "Ordo",
+          "status": "PROVISIONAL",
+          "provenance": {
+            "source": "AO-I18N-006B editorial pt-BR candidate",
+            "edition": "review only",
+            "revision": "006b",
+            "rights": "UNVERIFIED"
+          }
+        },
+        "nextsunday": {
+          "text": "Próximo domingo",
+          "status": "PROVISIONAL",
+          "provenance": {
+            "source": "AO-I18N-006B editorial pt-BR candidate",
+            "edition": "review only",
+            "revision": "006b",
+            "rights": "UNVERIFIED"
+          }
+        },
+        "nextfeast": {
+          "text": "Próxima grande festa",
+          "status": "PROVISIONAL",
+          "provenance": {
+            "source": "AO-I18N-006B editorial pt-BR candidate",
+            "edition": "review only",
+            "revision": "006b",
+            "rights": "UNVERIFIED"
+          }
+        },
+        "seasons": {
+          "text": "Tempos do ano litúrgico",
+          "status": "PROVISIONAL",
+          "provenance": {
+            "source": "AO-I18N-006B editorial pt-BR candidate",
+            "edition": "review only",
+            "revision": "006b",
+            "rights": "UNVERIFIED"
+          }
+        },
+        "greatfeasts": {
+          "text": "Próximas grandes festas",
+          "status": "PROVISIONAL",
+          "provenance": {
+            "source": "AO-I18N-006B editorial pt-BR candidate",
+            "edition": "review only",
+            "revision": "006b",
+            "rights": "UNVERIFIED"
+          }
+        },
+        "withheld": {
+          "text": "Ainda não verificado",
+          "status": "PROVISIONAL",
+          "provenance": {
+            "source": "AO-I18N-006B editorial pt-BR candidate",
+            "edition": "review only",
+            "revision": "006b",
+            "rights": "UNVERIFIED"
+          }
+        },
+        "noproper": {
+          "text": "Próprio indisponível neste protótipo",
+          "status": "PROVISIONAL",
+          "provenance": {
+            "source": "AO-I18N-006B editorial pt-BR candidate",
+            "edition": "review only",
+            "revision": "006b",
+            "rights": "UNVERIFIED"
+          }
+        }
+      }
+    },
+    {
+      "schema": "AO_LOCALE_PACKAGE_V1",
+      "module": "mass-reader-draft",
+      "kind": "ui",
+      "language": "pt",
+      "version": "006b",
+      "entries": {
+        "simple": {
+          "text": "Simples",
+          "status": "PROVISIONAL",
+          "provenance": {
+            "source": "AO-I18N-006B editorial pt-BR candidate",
+            "edition": "review only",
+            "revision": "006b",
+            "rights": "UNVERIFIED"
+          }
+        },
+        "live": {
+          "text": "Acompanhar",
+          "status": "PROVISIONAL",
+          "provenance": {
+            "source": "AO-I18N-006B editorial pt-BR candidate",
+            "edition": "review only",
+            "revision": "006b",
+            "rights": "UNVERIFIED"
+          }
+        },
+        "missal": {
+          "text": "Missal",
+          "status": "PROVISIONAL",
+          "provenance": {
+            "source": "AO-I18N-006B editorial pt-BR candidate",
+            "edition": "review only",
+            "revision": "006b",
+            "rights": "UNVERIFIED"
+          }
+        },
+        "before": {
+          "text": "Antes da Missa",
+          "status": "PROVISIONAL",
+          "provenance": {
+            "source": "AO-I18N-006B editorial pt-BR candidate",
+            "edition": "review only",
+            "revision": "006b",
+            "rights": "UNVERIFIED"
+          }
+        },
+        "after": {
+          "text": "Depois da Missa",
+          "status": "PROVISIONAL",
+          "provenance": {
+            "source": "AO-I18N-006B editorial pt-BR candidate",
+            "edition": "review only",
+            "revision": "006b",
+            "rights": "UNVERIFIED"
+          }
+        },
+        "rites": {
+          "text": "Ritos",
+          "status": "PROVISIONAL",
+          "provenance": {
+            "source": "AO-I18N-006B editorial pt-BR candidate",
+            "edition": "review only",
+            "revision": "006b",
+            "rights": "UNVERIFIED"
+          }
+        },
+        "ordinary": {
+          "text": "Ordinário da Missa",
+          "status": "PROVISIONAL",
+          "provenance": {
+            "source": "AO-I18N-006B editorial pt-BR candidate",
+            "edition": "review only",
+            "revision": "006b",
+            "rights": "UNVERIFIED"
+          }
+        },
+        "proper": {
+          "text": "Próprio da Missa",
+          "status": "PROVISIONAL",
+          "provenance": {
+            "source": "AO-I18N-006B editorial pt-BR candidate",
+            "edition": "review only",
+            "revision": "006b",
+            "rights": "UNVERIFIED"
+          }
+        },
+        "lowmass": {
+          "text": "Missa rezada",
+          "status": "PROVISIONAL",
+          "provenance": {
+            "source": "AO-I18N-006B editorial pt-BR candidate",
+            "edition": "review only",
+            "revision": "006b",
+            "rights": "UNVERIFIED"
+          }
+        },
+        "sungmass": {
+          "text": "Missa cantada",
+          "status": "PROVISIONAL",
+          "provenance": {
+            "source": "AO-I18N-006B editorial pt-BR candidate",
+            "edition": "review only",
+            "revision": "006b",
+            "rights": "UNVERIFIED"
+          }
+        },
+        "solemnmass": {
+          "text": "Missa solene",
+          "status": "PROVISIONAL",
+          "provenance": {
+            "source": "AO-I18N-006B editorial pt-BR candidate",
+            "edition": "review only",
+            "revision": "006b",
+            "rights": "UNVERIFIED"
+          }
+        },
+        "priest": {
+          "text": "Sacerdote",
+          "status": "PROVISIONAL",
+          "provenance": {
+            "source": "AO-I18N-006B editorial pt-BR candidate",
+            "edition": "review only",
+            "revision": "006b",
+            "rights": "UNVERIFIED"
+          }
+        },
+        "celebrant": {
+          "text": "Celebrante",
+          "status": "PROVISIONAL",
+          "provenance": {
+            "source": "AO-I18N-006B editorial pt-BR candidate",
+            "edition": "review only",
+            "revision": "006b",
+            "rights": "UNVERIFIED"
+          }
+        },
+        "deacon": {
+          "text": "Diácono",
+          "status": "PROVISIONAL",
+          "provenance": {
+            "source": "AO-I18N-006B editorial pt-BR candidate",
+            "edition": "review only",
+            "revision": "006b",
+            "rights": "UNVERIFIED"
+          }
+        },
+        "subdeacon": {
+          "text": "Subdiácono",
+          "status": "PROVISIONAL",
+          "provenance": {
+            "source": "AO-I18N-006B editorial pt-BR candidate",
+            "edition": "review only",
+            "revision": "006b",
+            "rights": "UNVERIFIED"
+          }
+        },
+        "thurifer": {
+          "text": "Turiferário",
+          "status": "PROVISIONAL",
+          "provenance": {
+            "source": "AO-I18N-006B editorial pt-BR candidate",
+            "edition": "review only",
+            "revision": "006b",
+            "rights": "UNVERIFIED"
+          }
+        },
+        "faithful": {
+          "text": "Fiéis",
+          "status": "PROVISIONAL",
+          "provenance": {
+            "source": "AO-I18N-006B editorial pt-BR candidate",
+            "edition": "review only",
+            "revision": "006b",
+            "rights": "UNVERIFIED"
+          }
+        },
+        "schola": {
+          "text": "Schola cantorum",
+          "status": "PROVISIONAL",
+          "provenance": {
+            "source": "AO-I18N-006B editorial pt-BR candidate",
+            "edition": "review only",
+            "revision": "006b",
+            "rights": "UNVERIFIED"
+          }
+        },
+        "stand": {
+          "text": "De pé",
+          "status": "PROVISIONAL",
+          "provenance": {
+            "source": "AO-I18N-006B editorial pt-BR candidate",
+            "edition": "review only",
+            "revision": "006b",
+            "rights": "UNVERIFIED"
+          }
+        },
+        "sit": {
+          "text": "Sentado",
+          "status": "PROVISIONAL",
+          "provenance": {
+            "source": "AO-I18N-006B editorial pt-BR candidate",
+            "edition": "review only",
+            "revision": "006b",
+            "rights": "UNVERIFIED"
+          }
+        },
+        "kneel": {
+          "text": "De joelhos",
+          "status": "PROVISIONAL",
+          "provenance": {
+            "source": "AO-I18N-006B editorial pt-BR candidate",
+            "edition": "review only",
+            "revision": "006b",
+            "rights": "UNVERIFIED"
+          }
+        },
+        "bow": {
+          "text": "Inclinação",
+          "status": "PROVISIONAL",
+          "provenance": {
+            "source": "AO-I18N-006B editorial pt-BR candidate",
+            "edition": "review only",
+            "revision": "006b",
+            "rights": "UNVERIFIED"
+          }
+        },
+        "genuflect": {
+          "text": "Genuflexão",
+          "status": "PROVISIONAL",
+          "provenance": {
+            "source": "AO-I18N-006B editorial pt-BR candidate",
+            "edition": "review only",
+            "revision": "006b",
+            "rights": "UNVERIFIED"
+          }
+        },
+        "silence": {
+          "text": "Silêncio",
+          "status": "PROVISIONAL",
+          "provenance": {
+            "source": "AO-I18N-006B editorial pt-BR candidate",
+            "edition": "review only",
+            "revision": "006b",
+            "rights": "UNVERIFIED"
+          }
+        },
+        "bells": {
+          "text": "Campainhas",
+          "status": "PROVISIONAL",
+          "provenance": {
+            "source": "AO-I18N-006B editorial pt-BR candidate",
+            "edition": "review only",
+            "revision": "006b",
+            "rights": "UNVERIFIED"
+          }
+        },
+        "chant": {
+          "text": "Canto",
+          "status": "PROVISIONAL",
+          "provenance": {
+            "source": "AO-I18N-006B editorial pt-BR candidate",
+            "edition": "review only",
+            "revision": "006b",
+            "rights": "UNVERIFIED"
+          }
+        },
+        "audible": {
+          "text": "Em voz audível",
+          "status": "PROVISIONAL",
+          "provenance": {
+            "source": "AO-I18N-006B editorial pt-BR candidate",
+            "edition": "review only",
+            "revision": "006b",
+            "rights": "UNVERIFIED"
+          }
+        },
+        "inaudible": {
+          "text": "Em voz baixa",
+          "status": "PROVISIONAL",
+          "provenance": {
+            "source": "AO-I18N-006B editorial pt-BR candidate",
+            "edition": "review only",
+            "revision": "006b",
+            "rights": "UNVERIFIED"
+          }
+        },
+        "responses": {
+          "text": "Respostas",
+          "status": "PROVISIONAL",
+          "provenance": {
+            "source": "AO-I18N-006B editorial pt-BR candidate",
+            "edition": "review only",
+            "revision": "006b",
+            "rights": "UNVERIFIED"
+          }
+        },
+        "latin": {
+          "text": "Latim",
+          "status": "PROVISIONAL",
+          "provenance": {
+            "source": "AO-I18N-006B editorial pt-BR candidate",
+            "edition": "review only",
+            "revision": "006b",
+            "rights": "UNVERIFIED"
+          }
+        },
+        "vernacular": {
+          "text": "Português",
+          "status": "PROVISIONAL",
+          "provenance": {
+            "source": "AO-I18N-006B editorial pt-BR candidate",
+            "edition": "review only",
+            "revision": "006b",
+            "rights": "UNVERIFIED"
+          }
+        },
+        "bilingual": {
+          "text": "Latim e português",
+          "status": "PROVISIONAL",
+          "provenance": {
+            "source": "AO-I18N-006B editorial pt-BR candidate",
+            "edition": "review only",
+            "revision": "006b",
+            "rights": "UNVERIFIED"
+          }
+        },
+        "previous": {
+          "text": "Anterior",
+          "status": "PROVISIONAL",
+          "provenance": {
+            "source": "AO-I18N-006B editorial pt-BR candidate",
+            "edition": "review only",
+            "revision": "006b",
+            "rights": "UNVERIFIED"
+          }
+        },
+        "next": {
+          "text": "Seguinte",
+          "status": "PROVISIONAL",
+          "provenance": {
+            "source": "AO-I18N-006B editorial pt-BR candidate",
+            "edition": "review only",
+            "revision": "006b",
+            "rights": "UNVERIFIED"
+          }
+        },
+        "pause": {
+          "text": "Pausar",
+          "status": "PROVISIONAL",
+          "provenance": {
+            "source": "AO-I18N-006B editorial pt-BR candidate",
+            "edition": "review only",
+            "revision": "006b",
+            "rights": "UNVERIFIED"
+          }
+        },
+        "resume": {
+          "text": "Retomar",
+          "status": "PROVISIONAL",
+          "provenance": {
+            "source": "AO-I18N-006B editorial pt-BR candidate",
+            "edition": "review only",
+            "revision": "006b",
+            "rights": "UNVERIFIED"
+          }
+        },
+        "restart": {
+          "text": "Recomeçar",
+          "status": "PROVISIONAL",
+          "provenance": {
+            "source": "AO-I18N-006B editorial pt-BR candidate",
+            "edition": "review only",
+            "revision": "006b",
+            "rights": "UNVERIFIED"
+          }
+        },
+        "settings": {
+          "text": "Configurações",
+          "status": "PROVISIONAL",
+          "provenance": {
+            "source": "AO-I18N-006B editorial pt-BR candidate",
+            "edition": "review only",
+            "revision": "006b",
+            "rights": "UNVERIFIED"
+          }
+        },
+        "preface": {
+          "text": "Prefácio",
+          "status": "PROVISIONAL",
+          "provenance": {
+            "source": "AO-I18N-006B editorial pt-BR candidate",
+            "edition": "review only",
+            "revision": "006b",
+            "rights": "UNVERIFIED"
+          }
+        },
+        "collect": {
+          "text": "Coleta",
+          "status": "PROVISIONAL",
+          "provenance": {
+            "source": "AO-I18N-006B editorial pt-BR candidate",
+            "edition": "review only",
+            "revision": "006b",
+            "rights": "UNVERIFIED"
+          }
+        },
+        "epistle": {
+          "text": "Epístola",
+          "status": "PROVISIONAL",
+          "provenance": {
+            "source": "AO-I18N-006B editorial pt-BR candidate",
+            "edition": "review only",
+            "revision": "006b",
+            "rights": "UNVERIFIED"
+          }
+        },
+        "gospel": {
+          "text": "Evangelho",
+          "status": "PROVISIONAL",
+          "provenance": {
+            "source": "AO-I18N-006B editorial pt-BR candidate",
+            "edition": "review only",
+            "revision": "006b",
+            "rights": "UNVERIFIED"
+          }
+        },
+        "offertory": {
+          "text": "Ofertório",
+          "status": "PROVISIONAL",
+          "provenance": {
+            "source": "AO-I18N-006B editorial pt-BR candidate",
+            "edition": "review only",
+            "revision": "006b",
+            "rights": "UNVERIFIED"
+          }
+        },
+        "secret": {
+          "text": "Secreta",
+          "status": "PROVISIONAL",
+          "provenance": {
+            "source": "AO-I18N-006B editorial pt-BR candidate",
+            "edition": "review only",
+            "revision": "006b",
+            "rights": "UNVERIFIED"
+          }
+        },
+        "communion": {
+          "text": "Comunhão",
+          "status": "PROVISIONAL",
+          "provenance": {
+            "source": "AO-I18N-006B editorial pt-BR candidate",
+            "edition": "review only",
+            "revision": "006b",
+            "rights": "UNVERIFIED"
+          }
+        },
+        "postcommunion": {
+          "text": "Pós-comunhão",
+          "status": "PROVISIONAL",
+          "provenance": {
+            "source": "AO-I18N-006B editorial pt-BR candidate",
+            "edition": "review only",
+            "revision": "006b",
+            "rights": "UNVERIFIED"
+          }
+        },
+        "lastgospel": {
+          "text": "Último Evangelho",
+          "status": "PROVISIONAL",
+          "provenance": {
+            "source": "AO-I18N-006B editorial pt-BR candidate",
+            "edition": "review only",
+            "revision": "006b",
+            "rights": "UNVERIFIED"
+          }
+        },
+        "blessing": {
+          "text": "Bênção final",
+          "status": "PROVISIONAL",
+          "provenance": {
+            "source": "AO-I18N-006B editorial pt-BR candidate",
+            "edition": "review only",
+            "revision": "006b",
+            "rights": "UNVERIFIED"
+          }
+        },
+        "missing": {
+          "text": "Texto português ainda indisponível",
+          "status": "PROVISIONAL",
+          "provenance": {
+            "source": "AO-I18N-006B editorial pt-BR candidate",
+            "edition": "review only",
+            "revision": "006b",
+            "rights": "UNVERIFIED"
+          }
+        },
+        "unverified": {
+          "text": "Aguardando revisão litúrgica",
+          "status": "PROVISIONAL",
+          "provenance": {
+            "source": "AO-I18N-006B editorial pt-BR candidate",
+            "edition": "review only",
+            "revision": "006b",
+            "rights": "UNVERIFIED"
+          }
+        }
+      }
+    },
+    {
+      "schema": "AO_LOCALE_PACKAGE_V1",
+      "module": "prayer-draft",
+      "kind": "ui",
+      "language": "pt",
+      "version": "006b",
+      "entries": {
+        "prayer": {
+          "text": "Oração",
+          "status": "PROVISIONAL",
+          "provenance": {
+            "source": "AO-I18N-006B editorial pt-BR candidate",
+            "edition": "review only",
+            "revision": "006b",
+            "rights": "UNVERIFIED"
+          }
+        },
+        "prayers": {
+          "text": "Orações",
+          "status": "PROVISIONAL",
+          "provenance": {
+            "source": "AO-I18N-006B editorial pt-BR candidate",
+            "edition": "review only",
+            "revision": "006b",
+            "rights": "UNVERIFIED"
+          }
+        },
+        "morning": {
+          "text": "Orações da manhã",
+          "status": "PROVISIONAL",
+          "provenance": {
+            "source": "AO-I18N-006B editorial pt-BR candidate",
+            "edition": "review only",
+            "revision": "006b",
+            "rights": "UNVERIFIED"
+          }
+        },
+        "evening": {
+          "text": "Orações da noite",
+          "status": "PROVISIONAL",
+          "provenance": {
+            "source": "AO-I18N-006B editorial pt-BR candidate",
+            "edition": "review only",
+            "revision": "006b",
+            "rights": "UNVERIFIED"
+          }
+        },
+        "angelus": {
+          "text": "Ângelus",
+          "status": "PROVISIONAL",
+          "provenance": {
+            "source": "AO-I18N-006B editorial pt-BR candidate",
+            "edition": "review only",
+            "revision": "006b",
+            "rights": "UNVERIFIED"
+          }
+        },
+        "reginacaeli": {
+          "text": "Regina Caeli",
+          "status": "PROVISIONAL",
+          "provenance": {
+            "source": "AO-I18N-006B editorial pt-BR candidate",
+            "edition": "review only",
+            "revision": "006b",
+            "rights": "UNVERIFIED"
+          }
+        },
+        "rosary": {
+          "text": "Santo Rosário",
+          "status": "PROVISIONAL",
+          "provenance": {
+            "source": "AO-I18N-006B editorial pt-BR candidate",
+            "edition": "review only",
+            "revision": "006b",
+            "rights": "UNVERIFIED"
+          }
+        },
+        "joyful": {
+          "text": "Mistérios gozosos",
+          "status": "PROVISIONAL",
+          "provenance": {
+            "source": "AO-I18N-006B editorial pt-BR candidate",
+            "edition": "review only",
+            "revision": "006b",
+            "rights": "UNVERIFIED"
+          }
+        },
+        "sorrowful": {
+          "text": "Mistérios dolorosos",
+          "status": "PROVISIONAL",
+          "provenance": {
+            "source": "AO-I18N-006B editorial pt-BR candidate",
+            "edition": "review only",
+            "revision": "006b",
+            "rights": "UNVERIFIED"
+          }
+        },
+        "glorious": {
+          "text": "Mistérios gloriosos",
+          "status": "PROVISIONAL",
+          "provenance": {
+            "source": "AO-I18N-006B editorial pt-BR candidate",
+            "edition": "review only",
+            "revision": "006b",
+            "rights": "UNVERIFIED"
+          }
+        },
+        "bead": {
+          "text": "Conta",
+          "status": "PROVISIONAL",
+          "provenance": {
+            "source": "AO-I18N-006B editorial pt-BR candidate",
+            "edition": "review only",
+            "revision": "006b",
+            "rights": "UNVERIFIED"
+          }
+        },
+        "decade": {
+          "text": "Dezena",
+          "status": "PROVISIONAL",
+          "provenance": {
+            "source": "AO-I18N-006B editorial pt-BR candidate",
+            "edition": "review only",
+            "revision": "006b",
+            "rights": "UNVERIFIED"
+          }
+        },
+        "intentions": {
+          "text": "Intenções",
+          "status": "PROVISIONAL",
+          "provenance": {
+            "source": "AO-I18N-006B editorial pt-BR candidate",
+            "edition": "review only",
+            "revision": "006b",
+            "rights": "UNVERIFIED"
+          }
+        },
+        "scriptural": {
+          "text": "Rosário bíblico",
+          "status": "PROVISIONAL",
+          "provenance": {
+            "source": "AO-I18N-006B editorial pt-BR candidate",
+            "edition": "review only",
+            "revision": "006b",
+            "rights": "UNVERIFIED"
+          }
+        },
+        "litany": {
+          "text": "Ladainha",
+          "status": "PROVISIONAL",
+          "provenance": {
+            "source": "AO-I18N-006B editorial pt-BR candidate",
+            "edition": "review only",
+            "revision": "006b",
+            "rights": "UNVERIFIED"
+          }
+        },
+        "novena": {
+          "text": "Novena",
+          "status": "PROVISIONAL",
+          "provenance": {
+            "source": "AO-I18N-006B editorial pt-BR candidate",
+            "edition": "review only",
+            "revision": "006b",
+            "rights": "UNVERIFIED"
+          }
+        },
+        "devotions": {
+          "text": "Devoções",
+          "status": "PROVISIONAL",
+          "provenance": {
+            "source": "AO-I18N-006B editorial pt-BR candidate",
+            "edition": "review only",
+            "revision": "006b",
+            "rights": "UNVERIFIED"
+          }
+        },
+        "firstfriday": {
+          "text": "Primeira sexta-feira",
+          "status": "PROVISIONAL",
+          "provenance": {
+            "source": "AO-I18N-006B editorial pt-BR candidate",
+            "edition": "review only",
+            "revision": "006b",
+            "rights": "UNVERIFIED"
+          }
+        },
+        "firstsaturday": {
+          "text": "Primeiro sábado",
+          "status": "PROVISIONAL",
+          "provenance": {
+            "source": "AO-I18N-006B editorial pt-BR candidate",
+            "edition": "review only",
+            "revision": "006b",
+            "rights": "UNVERIFIED"
+          }
+        },
+        "adoration": {
+          "text": "Adoração",
+          "status": "PROVISIONAL",
+          "provenance": {
+            "source": "AO-I18N-006B editorial pt-BR candidate",
+            "edition": "review only",
+            "revision": "006b",
+            "rights": "UNVERIFIED"
+          }
+        },
+        "thanksgiving": {
+          "text": "Ação de graças",
+          "status": "PROVISIONAL",
+          "provenance": {
+            "source": "AO-I18N-006B editorial pt-BR candidate",
+            "edition": "review only",
+            "revision": "006b",
+            "rights": "UNVERIFIED"
+          }
+        },
+        "examination": {
+          "text": "Exame de consciência",
+          "status": "PROVISIONAL",
+          "provenance": {
+            "source": "AO-I18N-006B editorial pt-BR candidate",
+            "edition": "review only",
+            "revision": "006b",
+            "rights": "UNVERIFIED"
+          }
+        },
+        "confession": {
+          "text": "Confissão",
+          "status": "PROVISIONAL",
+          "provenance": {
+            "source": "AO-I18N-006B editorial pt-BR candidate",
+            "edition": "review only",
+            "revision": "006b",
+            "rights": "UNVERIFIED"
+          }
+        },
+        "contrition": {
+          "text": "Contrição",
+          "status": "PROVISIONAL",
+          "provenance": {
+            "source": "AO-I18N-006B editorial pt-BR candidate",
+            "edition": "review only",
+            "revision": "006b",
+            "rights": "UNVERIFIED"
+          }
+        },
+        "spiritualcommunion": {
+          "text": "Comunhão espiritual",
+          "status": "PROVISIONAL",
+          "provenance": {
+            "source": "AO-I18N-006B editorial pt-BR candidate",
+            "edition": "review only",
+            "revision": "006b",
+            "rights": "UNVERIFIED"
+          }
+        }
+      }
+    },
+    {
+      "schema": "AO_LOCALE_PACKAGE_V1",
+      "module": "formation-draft",
+      "kind": "ui",
+      "language": "pt",
+      "version": "006b",
+      "entries": {
+        "bible": {
+          "text": "Bíblia",
+          "status": "PROVISIONAL",
+          "provenance": {
+            "source": "AO-I18N-006B editorial pt-BR candidate",
+            "edition": "review only",
+            "revision": "006b",
+            "rights": "UNVERIFIED"
+          }
+        },
+        "scripture": {
+          "text": "Sagrada Escritura",
+          "status": "PROVISIONAL",
+          "provenance": {
+            "source": "AO-I18N-006B editorial pt-BR candidate",
+            "edition": "review only",
+            "revision": "006b",
+            "rights": "UNVERIFIED"
+          }
+        },
+        "history": {
+          "text": "História da Salvação",
+          "status": "PROVISIONAL",
+          "provenance": {
+            "source": "AO-I18N-006B editorial pt-BR candidate",
+            "edition": "review only",
+            "revision": "006b",
+            "rights": "UNVERIFIED"
+          }
+        },
+        "covenants": {
+          "text": "Alianças",
+          "status": "PROVISIONAL",
+          "provenance": {
+            "source": "AO-I18N-006B editorial pt-BR candidate",
+            "edition": "review only",
+            "revision": "006b",
+            "rights": "UNVERIFIED"
+          }
+        },
+        "genealogy": {
+          "text": "Genealogia",
+          "status": "PROVISIONAL",
+          "provenance": {
+            "source": "AO-I18N-006B editorial pt-BR candidate",
+            "edition": "review only",
+            "revision": "006b",
+            "rights": "UNVERIFIED"
+          }
+        },
+        "typology": {
+          "text": "Tipologia",
+          "status": "PROVISIONAL",
+          "provenance": {
+            "source": "AO-I18N-006B editorial pt-BR candidate",
+            "edition": "review only",
+            "revision": "006b",
+            "rights": "UNVERIFIED"
+          }
+        },
+        "parallel": {
+          "text": "Passagens paralelas",
+          "status": "PROVISIONAL",
+          "provenance": {
+            "source": "AO-I18N-006B editorial pt-BR candidate",
+            "edition": "review only",
+            "revision": "006b",
+            "rights": "UNVERIFIED"
+          }
+        },
+        "book": {
+          "text": "Livro",
+          "status": "PROVISIONAL",
+          "provenance": {
+            "source": "AO-I18N-006B editorial pt-BR candidate",
+            "edition": "review only",
+            "revision": "006b",
+            "rights": "UNVERIFIED"
+          }
+        },
+        "chapter": {
+          "text": "Capítulo",
+          "status": "PROVISIONAL",
+          "provenance": {
+            "source": "AO-I18N-006B editorial pt-BR candidate",
+            "edition": "review only",
+            "revision": "006b",
+            "rights": "UNVERIFIED"
+          }
+        },
+        "verse": {
+          "text": "Versículo",
+          "status": "PROVISIONAL",
+          "provenance": {
+            "source": "AO-I18N-006B editorial pt-BR candidate",
+            "edition": "review only",
+            "revision": "006b",
+            "rights": "UNVERIFIED"
+          }
+        },
+        "oldtestament": {
+          "text": "Antigo Testamento",
+          "status": "PROVISIONAL",
+          "provenance": {
+            "source": "AO-I18N-006B editorial pt-BR candidate",
+            "edition": "review only",
+            "revision": "006b",
+            "rights": "UNVERIFIED"
+          }
+        },
+        "newtestament": {
+          "text": "Novo Testamento",
+          "status": "PROVISIONAL",
+          "provenance": {
+            "source": "AO-I18N-006B editorial pt-BR candidate",
+            "edition": "review only",
+            "revision": "006b",
+            "rights": "UNVERIFIED"
+          }
+        },
+        "catechism": {
+          "text": "Catecismo",
+          "status": "PROVISIONAL",
+          "provenance": {
+            "source": "AO-I18N-006B editorial pt-BR candidate",
+            "edition": "review only",
+            "revision": "006b",
+            "rights": "UNVERIFIED"
+          }
+        },
+        "saints": {
+          "text": "Santos",
+          "status": "PROVISIONAL",
+          "provenance": {
+            "source": "AO-I18N-006B editorial pt-BR candidate",
+            "edition": "review only",
+            "revision": "006b",
+            "rights": "UNVERIFIED"
+          }
+        },
+        "saintlives": {
+          "text": "Vida dos Santos",
+          "status": "PROVISIONAL",
+          "provenance": {
+            "source": "AO-I18N-006B editorial pt-BR candidate",
+            "edition": "review only",
+            "revision": "006b",
+            "rights": "UNVERIFIED"
+          }
+        },
+        "fathers": {
+          "text": "Padres da Igreja",
+          "status": "PROVISIONAL",
+          "provenance": {
+            "source": "AO-I18N-006B editorial pt-BR candidate",
+            "edition": "review only",
+            "revision": "006b",
+            "rights": "UNVERIFIED"
+          }
+        },
+        "catena": {
+          "text": "Catena viva",
+          "status": "PROVISIONAL",
+          "provenance": {
+            "source": "AO-I18N-006B editorial pt-BR candidate",
+            "edition": "review only",
+            "revision": "006b",
+            "rights": "UNVERIFIED"
+          }
+        },
+        "ask": {
+          "text": "Pergunte à Igreja",
+          "status": "PROVISIONAL",
+          "provenance": {
+            "source": "AO-I18N-006B editorial pt-BR candidate",
+            "edition": "review only",
+            "revision": "006b",
+            "rights": "UNVERIFIED"
+          }
+        },
+        "doctrine": {
+          "text": "Doutrina",
+          "status": "PROVISIONAL",
+          "provenance": {
+            "source": "AO-I18N-006B editorial pt-BR candidate",
+            "edition": "review only",
+            "revision": "006b",
+            "rights": "UNVERIFIED"
+          }
+        },
+        "sacraments": {
+          "text": "Sacramentos",
+          "status": "PROVISIONAL",
+          "provenance": {
+            "source": "AO-I18N-006B editorial pt-BR candidate",
+            "edition": "review only",
+            "revision": "006b",
+            "rights": "UNVERIFIED"
+          }
+        },
+        "commandments": {
+          "text": "Mandamentos",
+          "status": "PROVISIONAL",
+          "provenance": {
+            "source": "AO-I18N-006B editorial pt-BR candidate",
+            "edition": "review only",
+            "revision": "006b",
+            "rights": "UNVERIFIED"
+          }
+        },
+        "virtues": {
+          "text": "Virtudes",
+          "status": "PROVISIONAL",
+          "provenance": {
+            "source": "AO-I18N-006B editorial pt-BR candidate",
+            "edition": "review only",
+            "revision": "006b",
+            "rights": "UNVERIFIED"
+          }
+        },
+        "spirituallife": {
+          "text": "Vida espiritual",
+          "status": "PROVISIONAL",
+          "provenance": {
+            "source": "AO-I18N-006B editorial pt-BR candidate",
+            "edition": "review only",
+            "revision": "006b",
+            "rights": "UNVERIFIED"
+          }
+        },
+        "apostolate": {
+          "text": "Apostolado",
+          "status": "PROVISIONAL",
+          "provenance": {
+            "source": "AO-I18N-006B editorial pt-BR candidate",
+            "edition": "review only",
+            "revision": "006b",
+            "rights": "UNVERIFIED"
+          }
+        },
+        "library": {
+          "text": "Biblioteca",
+          "status": "PROVISIONAL",
+          "provenance": {
+            "source": "AO-I18N-006B editorial pt-BR candidate",
+            "edition": "review only",
+            "revision": "006b",
+            "rights": "UNVERIFIED"
+          }
+        }
+      }
+    },
+    {
+      "schema": "AO_LOCALE_PACKAGE_V1",
+      "module": "explore-draft",
+      "kind": "ui",
+      "language": "pt",
+      "version": "006b",
+      "entries": {
+        "map": {
+          "text": "Mapa",
+          "status": "PROVISIONAL",
+          "provenance": {
+            "source": "AO-I18N-006B editorial pt-BR candidate",
+            "edition": "review only",
+            "revision": "006b",
+            "rights": "UNVERIFIED"
+          }
+        },
+        "churches": {
+          "text": "Igrejas",
+          "status": "PROVISIONAL",
+          "provenance": {
+            "source": "AO-I18N-006B editorial pt-BR candidate",
+            "edition": "review only",
+            "revision": "006b",
+            "rights": "UNVERIFIED"
+          }
+        },
+        "chapels": {
+          "text": "Capelas",
+          "status": "PROVISIONAL",
+          "provenance": {
+            "source": "AO-I18N-006B editorial pt-BR candidate",
+            "edition": "review only",
+            "revision": "006b",
+            "rights": "UNVERIFIED"
+          }
+        },
+        "masslocations": {
+          "text": "Locais de Missa",
+          "status": "PROVISIONAL",
+          "provenance": {
+            "source": "AO-I18N-006B editorial pt-BR candidate",
+            "edition": "review only",
+            "revision": "006b",
+            "rights": "UNVERIFIED"
+          }
+        },
+        "nearby": {
+          "text": "Nas proximidades",
+          "status": "PROVISIONAL",
+          "provenance": {
+            "source": "AO-I18N-006B editorial pt-BR candidate",
+            "edition": "review only",
+            "revision": "006b",
+            "rights": "UNVERIFIED"
+          }
+        },
+        "search": {
+          "text": "Pesquisar",
+          "status": "PROVISIONAL",
+          "provenance": {
+            "source": "AO-I18N-006B editorial pt-BR candidate",
+            "edition": "review only",
+            "revision": "006b",
+            "rights": "UNVERIFIED"
+          }
+        },
+        "filter": {
+          "text": "Filtrar",
+          "status": "PROVISIONAL",
+          "provenance": {
+            "source": "AO-I18N-006B editorial pt-BR candidate",
+            "edition": "review only",
+            "revision": "006b",
+            "rights": "UNVERIFIED"
+          }
+        },
+        "institute": {
+          "text": "Instituto",
+          "status": "PROVISIONAL",
+          "provenance": {
+            "source": "AO-I18N-006B editorial pt-BR candidate",
+            "edition": "review only",
+            "revision": "006b",
+            "rights": "UNVERIFIED"
+          }
+        },
+        "diocese": {
+          "text": "Diocese",
+          "status": "PROVISIONAL",
+          "provenance": {
+            "source": "AO-I18N-006B editorial pt-BR candidate",
+            "edition": "review only",
+            "revision": "006b",
+            "rights": "UNVERIFIED"
+          }
+        },
+        "source": {
+          "text": "Fonte",
+          "status": "PROVISIONAL",
+          "provenance": {
+            "source": "AO-I18N-006B editorial pt-BR candidate",
+            "edition": "review only",
+            "revision": "006b",
+            "rights": "UNVERIFIED"
+          }
+        },
+        "directions": {
+          "text": "Como chegar",
+          "status": "PROVISIONAL",
+          "provenance": {
+            "source": "AO-I18N-006B editorial pt-BR candidate",
+            "edition": "review only",
+            "revision": "006b",
+            "rights": "UNVERIFIED"
+          }
+        },
+        "country": {
+          "text": "País",
+          "status": "PROVISIONAL",
+          "provenance": {
+            "source": "AO-I18N-006B editorial pt-BR candidate",
+            "edition": "review only",
+            "revision": "006b",
+            "rights": "UNVERIFIED"
+          }
+        },
+        "region": {
+          "text": "Região",
+          "status": "PROVISIONAL",
+          "provenance": {
+            "source": "AO-I18N-006B editorial pt-BR candidate",
+            "edition": "review only",
+            "revision": "006b",
+            "rights": "UNVERIFIED"
+          }
+        },
+        "city": {
+          "text": "Cidade",
+          "status": "PROVISIONAL",
+          "provenance": {
+            "source": "AO-I18N-006B editorial pt-BR candidate",
+            "edition": "review only",
+            "revision": "006b",
+            "rights": "UNVERIFIED"
+          }
+        },
+        "verified": {
+          "text": "Verificado",
+          "status": "PROVISIONAL",
+          "provenance": {
+            "source": "AO-I18N-006B editorial pt-BR candidate",
+            "edition": "review only",
+            "revision": "006b",
+            "rights": "UNVERIFIED"
+          }
+        },
+        "unverified": {
+          "text": "Não verificado",
+          "status": "PROVISIONAL",
+          "provenance": {
+            "source": "AO-I18N-006B editorial pt-BR candidate",
+            "edition": "review only",
+            "revision": "006b",
+            "rights": "UNVERIFIED"
+          }
+        },
+        "lastchecked": {
+          "text": "Última verificação",
+          "status": "PROVISIONAL",
+          "provenance": {
+            "source": "AO-I18N-006B editorial pt-BR candidate",
+            "edition": "review only",
+            "revision": "006b",
+            "rights": "UNVERIFIED"
+          }
+        }
+      }
+    }
+  ]
+}
