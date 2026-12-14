@@ -1,0 +1,28 @@
+{
+  "schema": "AO_006T_REVIEW_SUMMARY",
+  "base": "91034a6002fc485f1756373f01fd976daddaf8d7",
+  "cardCount": {
+    "ordinaryCurated": 65,
+    "ordinaryDefaultVisible": 64,
+    "easterOctaveCurated": 66,
+    "easterOctaveDefaultVisible": 65,
+    "assertions": 108,
+    "scenarios": 18,
+    "decision": "SOURCE_OWNED_SEQUENCE_ADDITION_NOT_ORDINARY_CONTRACT_REGRESSION"
+  },
+  "initialVigilReplay": {
+    "checks": 13984,
+    "failures": 16,
+    "scenarios": 16
+  },
+  "correctedVigilReplay": {
+    "checks": 20368,
+    "failures": 0,
+    "scenarios": 16
+  },
+  "verifiedAssets": 5,
+  "finalPassingAssertions": 20481,
+  "reviewOnly": true,
+  "publishable": false,
+  "readerLaunchAllowed": false
+}
