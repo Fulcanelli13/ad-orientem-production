@@ -1,0 +1,646 @@
+{
+  "schema": "AO_IT_DATE_OWNER_REVIEW_V1",
+  "locale": "it",
+  "productionApproved": false,
+  "readerLaunchAllowed": false,
+  "canonicalBlob": "51df3b3005004f22b3c37a127d065d1bafdedb00",
+  "properPackageBlob": "5e0ab8e171c4d2bee21b68a9305a81a179f02662",
+  "scope": "Date-specific review of unresolved ownership, not a day resolver",
+  "evidence": [
+    {
+      "id": "tempora:Adv3-1:3:v",
+      "path": "Tempora/Adv3-1.txt",
+      "blob": "2475b14f019b61f777062af2c9dd40bfc66850d4",
+      "rule": [
+        "Oratio Dominica",
+        "no Gloria",
+        "no Credo",
+        "Suffr=Maria1;Ecclesiæ,Papa;;"
+      ],
+      "expectedSundayCandidate": "tempora:Adv3-0:1:pv",
+      "scope": "ORATIO_DOMINICA_WITNESS_ONLY",
+      "dates": [
+        "2026-12-14"
+      ],
+      "hold": "Exact resolved Mass/commemoration slot owner and selected chant/Preface must be supplied by canonical resolver."
+    },
+    {
+      "id": "tempora:Adv3-2:3:v",
+      "path": "Tempora/Adv3-2.txt",
+      "blob": "e52a996bd54505ee03e3a7a6e4fa62d45b4eba49",
+      "rule": [
+        "Oratio Dominica",
+        "no Gloria",
+        "no Credo",
+        "Suffr=Maria1;Ecclesiæ,Papa;;"
+      ],
+      "expectedSundayCandidate": "tempora:Adv3-0:1:pv",
+      "scope": "ORATIO_DOMINICA_WITNESS_ONLY",
+      "dates": [
+        "2026-12-15"
+      ],
+      "hold": "Exact resolved Mass/commemoration slot owner and selected chant/Preface must be supplied by canonical resolver."
+    },
+    {
+      "id": "tempora:Adv3-4:2:v",
+      "path": "Tempora/Adv3-4.txt",
+      "blob": "1bb3c2b1eae2b313519edf387e3daa2bff361ddb",
+      "rule": [
+        "Oratio Dominica",
+        "no Gloria",
+        "no Credo",
+        "Suffr=Maria1;Ecclesiæ,Papa;;"
+      ],
+      "expectedSundayCandidate": "tempora:Adv3-0:1:pv",
+      "scope": "ORATIO_DOMINICA_WITNESS_ONLY",
+      "dates": [
+        "2026-12-17"
+      ],
+      "hold": "Exact resolved Mass/commemoration slot owner and selected chant/Preface must be supplied by canonical resolver."
+    },
+    {
+      "id": "tempora:Adv4-1:2:v",
+      "path": "Tempora/Adv4-1.txt",
+      "blob": "e176f05b730784e18856f64522b7295794a94c57",
+      "rule": [
+        "Oratio Dominica",
+        "no Gloria",
+        "no Credo",
+        "Suffr=Maria1;Ecclesiæ,Papa;;"
+      ],
+      "expectedSundayCandidate": "tempora:Adv4-0:1:v",
+      "scope": "ORATIO_DOMINICA_WITNESS_ONLY",
+      "dates": [
+        "2026-12-21"
+      ],
+      "hold": "Exact resolved Mass/commemoration slot owner and selected chant/Preface must be supplied by canonical resolver."
+    },
+    {
+      "id": "tempora:Adv4-2:2:v",
+      "path": "Tempora/Adv4-2.txt",
+      "blob": "13cfc9b5ff825ad540727cf6c408e05e34382ab1",
+      "rule": [
+        "Oratio Dominica",
+        "no Gloria",
+        "no Credo",
+        "Suffr=Maria1;Ecclesiæ,Papa;;"
+      ],
+      "expectedSundayCandidate": "tempora:Adv4-0:1:v",
+      "scope": "ORATIO_DOMINICA_WITNESS_ONLY",
+      "dates": [
+        "2026-12-22"
+      ],
+      "hold": "Exact resolved Mass/commemoration slot owner and selected chant/Preface must be supplied by canonical resolver."
+    },
+    {
+      "id": "tempora:Adv4-3:2:v",
+      "path": "Tempora/Adv4-3.txt",
+      "blob": "12a97219b383ebde9593c3fd4b7517760970fecf",
+      "rule": [
+        "Oratio Dominica",
+        "no Gloria",
+        "no Credo",
+        "Suffr=Maria1;Ecclesiæ,Papa;;"
+      ],
+      "expectedSundayCandidate": "tempora:Adv4-0:1:v",
+      "scope": "ORATIO_DOMINICA_WITNESS_ONLY",
+      "dates": [
+        "2026-12-23"
+      ],
+      "hold": "Exact resolved Mass/commemoration slot owner and selected chant/Preface must be supplied by canonical resolver."
+    }
+  ],
+  "records": [
+    {
+      "date": "2026-12-13",
+      "primary": [
+        "tempora:Adv3-0:1:pv"
+      ],
+      "secondary": [],
+      "primaryDraftStatus": "NINE_SECTION_DRAFT",
+      "secondaryDraftStatus": "THREE_PRAYER_DRAFT_OR_NONE",
+      "primaryHolds": [],
+      "secondaryHolds": [],
+      "readerLaunchAllowed": false
+    },
+    {
+      "date": "2026-12-14",
+      "primary": [
+        "tempora:Adv3-1:3:v"
+      ],
+      "secondary": [],
+      "primaryDraftStatus": "MISSING_OR_INHERITED",
+      "secondaryDraftStatus": "THREE_PRAYER_DRAFT_OR_NONE",
+      "primaryHolds": [
+        {
+          "id": "tempora:Adv3-1:3:v",
+          "reason": "METADATA_ONLY_SUNDAY_WITNESS"
+        }
+      ],
+      "secondaryHolds": [],
+      "readerLaunchAllowed": false
+    },
+    {
+      "date": "2026-12-15",
+      "primary": [
+        "tempora:Adv3-2:3:v"
+      ],
+      "secondary": [],
+      "primaryDraftStatus": "MISSING_OR_INHERITED",
+      "secondaryDraftStatus": "THREE_PRAYER_DRAFT_OR_NONE",
+      "primaryHolds": [
+        {
+          "id": "tempora:Adv3-2:3:v",
+          "reason": "METADATA_ONLY_SUNDAY_WITNESS"
+        }
+      ],
+      "secondaryHolds": [],
+      "readerLaunchAllowed": false
+    },
+    {
+      "date": "2026-12-16",
+      "primary": [
+        "tempora:Adv3-3:2:v"
+      ],
+      "secondary": [
+        "sancti:12-16:3:r"
+      ],
+      "primaryDraftStatus": "NINE_SECTION_DRAFT",
+      "secondaryDraftStatus": "MISSING_OR_INHERITED",
+      "primaryHolds": [],
+      "secondaryHolds": [
+        {
+          "id": "sancti:12-16:3:r",
+          "reason": "EXACT_COMMEMORATION_OWNER_UNRESOLVED"
+        }
+      ],
+      "readerLaunchAllowed": false
+    },
+    {
+      "date": "2026-12-17",
+      "primary": [
+        "tempora:Adv3-4:2:v"
+      ],
+      "secondary": [],
+      "primaryDraftStatus": "MISSING_OR_INHERITED",
+      "secondaryDraftStatus": "THREE_PRAYER_DRAFT_OR_NONE",
+      "primaryHolds": [
+        {
+          "id": "tempora:Adv3-4:2:v",
+          "reason": "METADATA_ONLY_SUNDAY_WITNESS"
+        }
+      ],
+      "secondaryHolds": [],
+      "readerLaunchAllowed": false
+    },
+    {
+      "date": "2026-12-18",
+      "primary": [
+        "tempora:Adv3-5:2:v"
+      ],
+      "secondary": [],
+      "primaryDraftStatus": "NINE_SECTION_DRAFT",
+      "secondaryDraftStatus": "THREE_PRAYER_DRAFT_OR_NONE",
+      "primaryHolds": [],
+      "secondaryHolds": [],
+      "readerLaunchAllowed": false
+    },
+    {
+      "date": "2026-12-19",
+      "primary": [
+        "tempora:Adv3-6:2:v"
+      ],
+      "secondary": [],
+      "primaryDraftStatus": "NINE_SECTION_DRAFT",
+      "secondaryDraftStatus": "THREE_PRAYER_DRAFT_OR_NONE",
+      "primaryHolds": [],
+      "secondaryHolds": [],
+      "readerLaunchAllowed": false
+    },
+    {
+      "date": "2026-12-20",
+      "primary": [
+        "tempora:Adv4-0:1:v"
+      ],
+      "secondary": [],
+      "primaryDraftStatus": "NINE_SECTION_DRAFT",
+      "secondaryDraftStatus": "THREE_PRAYER_DRAFT_OR_NONE",
+      "primaryHolds": [],
+      "secondaryHolds": [],
+      "readerLaunchAllowed": false
+    },
+    {
+      "date": "2026-12-21",
+      "primary": [
+        "sancti:12-21:2:r"
+      ],
+      "secondary": [
+        "tempora:Adv4-1:2:v"
+      ],
+      "primaryDraftStatus": "NINE_SECTION_DRAFT",
+      "secondaryDraftStatus": "MISSING_OR_INHERITED",
+      "primaryHolds": [],
+      "secondaryHolds": [
+        {
+          "id": "tempora:Adv4-1:2:v",
+          "reason": "METADATA_ONLY_SUNDAY_WITNESS"
+        }
+      ],
+      "readerLaunchAllowed": false
+    },
+    {
+      "date": "2026-12-22",
+      "primary": [
+        "tempora:Adv4-2:2:v"
+      ],
+      "secondary": [],
+      "primaryDraftStatus": "MISSING_OR_INHERITED",
+      "secondaryDraftStatus": "THREE_PRAYER_DRAFT_OR_NONE",
+      "primaryHolds": [
+        {
+          "id": "tempora:Adv4-2:2:v",
+          "reason": "METADATA_ONLY_SUNDAY_WITNESS"
+        }
+      ],
+      "secondaryHolds": [],
+      "readerLaunchAllowed": false
+    },
+    {
+      "date": "2026-12-23",
+      "primary": [
+        "tempora:Adv4-3:2:v"
+      ],
+      "secondary": [],
+      "primaryDraftStatus": "MISSING_OR_INHERITED",
+      "secondaryDraftStatus": "THREE_PRAYER_DRAFT_OR_NONE",
+      "primaryHolds": [
+        {
+          "id": "tempora:Adv4-3:2:v",
+          "reason": "METADATA_ONLY_SUNDAY_WITNESS"
+        }
+      ],
+      "secondaryHolds": [],
+      "readerLaunchAllowed": false
+    },
+    {
+      "date": "2026-12-24",
+      "primary": [
+        "sancti:12-24:1:v"
+      ],
+      "secondary": [],
+      "primaryDraftStatus": "NINE_SECTION_DRAFT",
+      "secondaryDraftStatus": "THREE_PRAYER_DRAFT_OR_NONE",
+      "primaryHolds": [],
+      "secondaryHolds": [],
+      "readerLaunchAllowed": false
+    },
+    {
+      "date": "2026-12-25",
+      "primary": [
+        "sancti:12-25m1:1:w",
+        "sancti:12-25m2:1:w",
+        "sancti:12-25m3:1:w"
+      ],
+      "secondary": [],
+      "primaryDraftStatus": "NINE_SECTION_DRAFT",
+      "secondaryDraftStatus": "THREE_PRAYER_DRAFT_OR_NONE",
+      "primaryHolds": [],
+      "secondaryHolds": [],
+      "readerLaunchAllowed": false
+    },
+    {
+      "date": "2026-12-26",
+      "primary": [
+        "sancti:12-26:2:r"
+      ],
+      "secondary": [
+        "sancti:12-26c:4:w"
+      ],
+      "primaryDraftStatus": "NINE_SECTION_DRAFT",
+      "secondaryDraftStatus": "MISSING_OR_INHERITED",
+      "primaryHolds": [],
+      "secondaryHolds": [
+        {
+          "id": "sancti:12-26c:4:w",
+          "reason": "EXACT_COMMEMORATION_OWNER_UNRESOLVED"
+        }
+      ],
+      "readerLaunchAllowed": false
+    },
+    {
+      "date": "2026-12-27",
+      "primary": [
+        "tempora:Nat1-0:2:w"
+      ],
+      "secondary": [
+        "sancti:12-27:2:w"
+      ],
+      "primaryDraftStatus": "NINE_SECTION_DRAFT",
+      "secondaryDraftStatus": "THREE_PRAYER_DRAFT_OR_NONE",
+      "primaryHolds": [],
+      "secondaryHolds": [],
+      "readerLaunchAllowed": false
+    },
+    {
+      "date": "2026-12-28",
+      "primary": [
+        "sancti:12-28:2:r"
+      ],
+      "secondary": [
+        "sancti:12-28c:4:w"
+      ],
+      "primaryDraftStatus": "NINE_SECTION_DRAFT",
+      "secondaryDraftStatus": "MISSING_OR_INHERITED",
+      "primaryHolds": [],
+      "secondaryHolds": [
+        {
+          "id": "sancti:12-28c:4:w",
+          "reason": "EXACT_COMMEMORATION_OWNER_UNRESOLVED"
+        }
+      ],
+      "readerLaunchAllowed": false
+    },
+    {
+      "date": "2026-12-29",
+      "primary": [
+        "tempora:Nat1-1:2:w"
+      ],
+      "secondary": [
+        "sancti:12-29:4:r"
+      ],
+      "primaryDraftStatus": "MISSING_OR_INHERITED",
+      "secondaryDraftStatus": "MISSING_OR_INHERITED",
+      "primaryHolds": [
+        {
+          "id": "tempora:Nat1-1:2:w",
+          "reason": "EXACT_PATH_ABSENT"
+        }
+      ],
+      "secondaryHolds": [
+        {
+          "id": "sancti:12-29:4:r",
+          "reason": "EXACT_COMMEMORATION_OWNER_UNRESOLVED"
+        }
+      ],
+      "readerLaunchAllowed": false
+    },
+    {
+      "date": "2026-12-30",
+      "primary": [
+        "tempora:Nat1-1:2:w"
+      ],
+      "secondary": [],
+      "primaryDraftStatus": "MISSING_OR_INHERITED",
+      "secondaryDraftStatus": "THREE_PRAYER_DRAFT_OR_NONE",
+      "primaryHolds": [
+        {
+          "id": "tempora:Nat1-1:2:w",
+          "reason": "EXACT_PATH_ABSENT"
+        }
+      ],
+      "secondaryHolds": [],
+      "readerLaunchAllowed": false
+    },
+    {
+      "date": "2026-12-31",
+      "primary": [
+        "tempora:Nat1-1:2:w"
+      ],
+      "secondary": [
+        "sancti:12-31:4:w"
+      ],
+      "primaryDraftStatus": "MISSING_OR_INHERITED",
+      "secondaryDraftStatus": "MISSING_OR_INHERITED",
+      "primaryHolds": [
+        {
+          "id": "tempora:Nat1-1:2:w",
+          "reason": "EXACT_PATH_ABSENT"
+        }
+      ],
+      "secondaryHolds": [
+        {
+          "id": "sancti:12-31:4:w",
+          "reason": "ARCHIVAL_COMMON_ONLY"
+        }
+      ],
+      "readerLaunchAllowed": false
+    },
+    {
+      "date": "2027-01-01",
+      "primary": [
+        "sancti:01-01:1:w"
+      ],
+      "secondary": [],
+      "primaryDraftStatus": "NINE_SECTION_DRAFT",
+      "secondaryDraftStatus": "THREE_PRAYER_DRAFT_OR_NONE",
+      "primaryHolds": [],
+      "secondaryHolds": [],
+      "readerLaunchAllowed": false
+    },
+    {
+      "date": "2027-01-02",
+      "primary": [
+        "commune:C10b:4:w"
+      ],
+      "secondary": [],
+      "primaryDraftStatus": "MISSING_OR_INHERITED",
+      "secondaryDraftStatus": "THREE_PRAYER_DRAFT_OR_NONE",
+      "primaryHolds": [
+        {
+          "id": "commune:C10b:4:w",
+          "reason": "ARCHIVAL_COMMON_ONLY"
+        }
+      ],
+      "secondaryHolds": [],
+      "readerLaunchAllowed": false
+    },
+    {
+      "date": "2027-01-03",
+      "primary": [
+        "tempora:Nat2-0:2:w"
+      ],
+      "secondary": [],
+      "primaryDraftStatus": "NINE_SECTION_DRAFT",
+      "secondaryDraftStatus": "THREE_PRAYER_DRAFT_OR_NONE",
+      "primaryHolds": [],
+      "secondaryHolds": [],
+      "readerLaunchAllowed": false
+    },
+    {
+      "date": "2027-01-04",
+      "primary": [
+        ":feria:4:w"
+      ],
+      "secondary": [],
+      "primaryDraftStatus": "MISSING_OR_INHERITED",
+      "secondaryDraftStatus": "THREE_PRAYER_DRAFT_OR_NONE",
+      "primaryHolds": [
+        {
+          "id": ":feria:4:w",
+          "reason": "CONTEXTUAL_OWNER_UNRESOLVED"
+        }
+      ],
+      "secondaryHolds": [],
+      "readerLaunchAllowed": false
+    },
+    {
+      "date": "2027-01-05",
+      "primary": [
+        ":feria:4:w"
+      ],
+      "secondary": [
+        "sancti:01-05:4:r"
+      ],
+      "primaryDraftStatus": "MISSING_OR_INHERITED",
+      "secondaryDraftStatus": "MISSING_OR_INHERITED",
+      "primaryHolds": [
+        {
+          "id": ":feria:4:w",
+          "reason": "CONTEXTUAL_OWNER_UNRESOLVED"
+        }
+      ],
+      "secondaryHolds": [
+        {
+          "id": "sancti:01-05:4:r",
+          "reason": "UPSTREAM_PATH_IS_LEGACY_EPIPHANY_VIGIL_NOT_TELESPHORUS"
+        }
+      ],
+      "readerLaunchAllowed": false
+    },
+    {
+      "date": "2027-01-06",
+      "primary": [
+        "sancti:01-06:1:w"
+      ],
+      "secondary": [],
+      "primaryDraftStatus": "NINE_SECTION_DRAFT",
+      "secondaryDraftStatus": "THREE_PRAYER_DRAFT_OR_NONE",
+      "primaryHolds": [],
+      "secondaryHolds": [],
+      "readerLaunchAllowed": false
+    },
+    {
+      "date": "2027-01-07",
+      "primary": [
+        ":feria:4:w"
+      ],
+      "secondary": [],
+      "primaryDraftStatus": "MISSING_OR_INHERITED",
+      "secondaryDraftStatus": "THREE_PRAYER_DRAFT_OR_NONE",
+      "primaryHolds": [
+        {
+          "id": ":feria:4:w",
+          "reason": "CONTEXTUAL_OWNER_UNRESOLVED"
+        }
+      ],
+      "secondaryHolds": [],
+      "readerLaunchAllowed": false
+    },
+    {
+      "date": "2027-01-08",
+      "primary": [
+        ":feria:4:w"
+      ],
+      "secondary": [],
+      "primaryDraftStatus": "MISSING_OR_INHERITED",
+      "secondaryDraftStatus": "THREE_PRAYER_DRAFT_OR_NONE",
+      "primaryHolds": [
+        {
+          "id": ":feria:4:w",
+          "reason": "CONTEXTUAL_OWNER_UNRESOLVED"
+        }
+      ],
+      "secondaryHolds": [],
+      "readerLaunchAllowed": false
+    },
+    {
+      "date": "2027-01-09",
+      "primary": [
+        "commune:C10b:4:w"
+      ],
+      "secondary": [],
+      "primaryDraftStatus": "MISSING_OR_INHERITED",
+      "secondaryDraftStatus": "THREE_PRAYER_DRAFT_OR_NONE",
+      "primaryHolds": [
+        {
+          "id": "commune:C10b:4:w",
+          "reason": "ARCHIVAL_COMMON_ONLY"
+        }
+      ],
+      "secondaryHolds": [],
+      "readerLaunchAllowed": false
+    },
+    {
+      "date": "2027-01-10",
+      "primary": [
+        "tempora:Epi1-0:2:w"
+      ],
+      "secondary": [],
+      "primaryDraftStatus": "NINE_SECTION_DRAFT",
+      "secondaryDraftStatus": "THREE_PRAYER_DRAFT_OR_NONE",
+      "primaryHolds": [],
+      "secondaryHolds": [],
+      "readerLaunchAllowed": false
+    },
+    {
+      "date": "2027-01-11",
+      "primary": [
+        ":feria:4:w"
+      ],
+      "secondary": [
+        "sancti:01-11cc:4:r"
+      ],
+      "primaryDraftStatus": "MISSING_OR_INHERITED",
+      "secondaryDraftStatus": "MISSING_OR_INHERITED",
+      "primaryHolds": [
+        {
+          "id": ":feria:4:w",
+          "reason": "CONTEXTUAL_OWNER_UNRESOLVED"
+        }
+      ],
+      "secondaryHolds": [
+        {
+          "id": "sancti:01-11cc:4:r",
+          "reason": "ARCHIVAL_COMMON_ONLY"
+        }
+      ],
+      "readerLaunchAllowed": false
+    },
+    {
+      "date": "2027-01-12",
+      "primary": [
+        ":feria:4:w"
+      ],
+      "secondary": [],
+      "primaryDraftStatus": "MISSING_OR_INHERITED",
+      "secondaryDraftStatus": "THREE_PRAYER_DRAFT_OR_NONE",
+      "primaryHolds": [
+        {
+          "id": ":feria:4:w",
+          "reason": "CONTEXTUAL_OWNER_UNRESOLVED"
+        }
+      ],
+      "secondaryHolds": [],
+      "readerLaunchAllowed": false
+    },
+    {
+      "date": "2027-01-13",
+      "primary": [
+        "sancti:01-13:2:w"
+      ],
+      "secondary": [],
+      "primaryDraftStatus": "NINE_SECTION_DRAFT",
+      "secondaryDraftStatus": "THREE_PRAYER_DRAFT_OR_NONE",
+      "primaryHolds": [],
+      "secondaryHolds": [],
+      "readerLaunchAllowed": false
+    }
+  ],
+  "summary": {
+    "dates": 32,
+    "metadataOnlyIdentities": 6,
+    "datesWithPrincipalDraftHolds": 16,
+    "datesWithSecondaryDraftHolds": 8,
+    "unresolvedGenericFeriaDates": 6
+  }
+}
