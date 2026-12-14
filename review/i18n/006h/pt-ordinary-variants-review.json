@@ -1,0 +1,433 @@
+{
+  "schema": "AO_PT_ORDINARY_VARIANTS_REVIEW_V1",
+  "productionApproved": false,
+  "status": "REVIEW_ONLY",
+  "canonicalAuthority": {
+    "repo": "Fulcanelli13/ad-orientem",
+    "blobs": {
+      "src/mass/reader-requiem-conditions.js": "5070fd33e8324e74aa9f88f3a056cc19617b02cb",
+      "src/mass/reader-holy-thursday-canon.js": "7700b12e80f86e7a4238822f21172fb27048a944"
+    }
+  },
+  "upstream": {
+    "repo": "DivinumOfficium/divinum-officium",
+    "ref": "1766e470e44d124eca3079e84709862ee8dfc7e0",
+    "sources": {
+      "ordinary": {
+        "path": "web/www/missa/Portugues/Ordo/Ordo.txt",
+        "blob": "4c8d1fc3a12f6f97d71b58a7f90e863652890be1"
+      },
+      "prayers": {
+        "path": "web/www/missa/Portugues/Ordo/Prayers.txt",
+        "blob": "a776bd4f401ef9173a46c99c7cd46b0cc1b45d99"
+      },
+      "prefaces": {
+        "path": "web/www/missa/Portugues/Ordo/Prefationes.txt",
+        "blob": "5d731dc866e407b7361dd8f109eb26bffce46932"
+      },
+      "ht": {
+        "path": "web/www/missa/Portugues/Tempora/Quad6-4r.txt",
+        "blob": "e2366e525d7eef3916280fa078f72d9f94d8e6cb"
+      },
+      "htOlder": {
+        "path": "web/www/missa/Portugues/Tempora/Quad6-4.txt",
+        "blob": "8d1bc12c9d669ab59f294c1aa056bbdbc1ff7195"
+      }
+    }
+  },
+  "records": [
+    {
+      "key": "COMMUNICANTES_COMMON",
+      "cueIds": [
+        "AO.SM.C0157",
+        "AO.SM.C0158",
+        "AO.SM.C0159",
+        "AO.SM.C0160"
+      ],
+      "source": "prefaces",
+      "lines": [
+        {
+          "line": 108,
+          "raw": "v. Unidos na mesma comunhão, honramos a memória, em primeiro lugar, da gloriosa sempre Virgem Maria, Mãe de Deus e Senhor nosso Jesus Cristo, e também de S. José, o Esposo da mesma Virgem,"
+        }
+      ],
+      "status": "PARTIAL_VARIANT_WITNESS",
+      "note": "Combine with Ordinary 295–299 only after alignment; terminal Amen unresolved; canonical selector owns applicability.",
+      "runtimeAllowed": false
+    },
+    {
+      "key": "COMMUNICANTES_NATIVITY",
+      "cueIds": [
+        "AO.SM.C0157",
+        "AO.SM.C0158",
+        "AO.SM.C0159",
+        "AO.SM.C0160"
+      ],
+      "source": "prefaces",
+      "lines": [
+        {
+          "line": 111,
+          "raw": "v. Unidos na mesma comunhão, e celebrando o dia sacratíssimo em que a intemerata virgindade da bem-aventurada Maria deu à luz deste mundo o Salvador, veneramos a memória, em primeiro lugar, da mesma gloriosa sempre Virgem, Mãe de Deus e Senhor nosso Jesus Cristo, e também de S. José, o Esposo da mesma Virgem,"
+        }
+      ],
+      "status": "PARTIAL_VARIANT_WITNESS",
+      "note": "Combine with Ordinary 295–299 only after alignment; terminal Amen unresolved; canonical selector owns applicability.",
+      "runtimeAllowed": false
+    },
+    {
+      "key": "COMMUNICANTES_EPIPHANY",
+      "cueIds": [
+        "AO.SM.C0157",
+        "AO.SM.C0158",
+        "AO.SM.C0159",
+        "AO.SM.C0160"
+      ],
+      "source": "prefaces",
+      "lines": [
+        {
+          "line": 115,
+          "raw": "v. Unidos na mesma comunhão e celebando o dia sacratíssimo em que o vosso Filho Unigénito, co-eterno convosco na vossa glória, apareceu de modo visível na realidade do nosso corpo de carne, veneramos a memória, em primeiro lugar, da gloriosa sempre Virgem Maria, Mãe de Deus e Senhor nosso Jesus Cristo, e também de S. José, o Esposo da mesma Virgem,"
+        }
+      ],
+      "status": "PARTIAL_VARIANT_WITNESS",
+      "note": "Combine with Ordinary 295–299 only after alignment; terminal Amen unresolved; canonical selector owns applicability.",
+      "runtimeAllowed": false
+    },
+    {
+      "key": "COMMUNICANTES_EASTER",
+      "cueIds": [
+        "AO.SM.C0157",
+        "AO.SM.C0158",
+        "AO.SM.C0159",
+        "AO.SM.C0160"
+      ],
+      "source": "prefaces",
+      "lines": [
+        {
+          "line": 118,
+          "raw": "v. Unidos na mesma comunhão e celebrando o dia sacratíssimo da ressurreição de Nosso Senhor Jesus Cristo segundo a carne, veneramos a memória, em primeiro lugar, da gloriosa sempre Virgem Maria, Mãe de Deus e Senhor nosso Jesus Cristo, e também de S. José, o Esposo da mesma Virgem,"
+        }
+      ],
+      "status": "PARTIAL_VARIANT_WITNESS",
+      "note": "Combine with Ordinary 295–299 only after alignment; terminal Amen unresolved; canonical selector owns applicability.",
+      "runtimeAllowed": false
+    },
+    {
+      "key": "COMMUNICANTES_ASCENSION",
+      "cueIds": [
+        "AO.SM.C0157",
+        "AO.SM.C0158",
+        "AO.SM.C0159",
+        "AO.SM.C0160"
+      ],
+      "source": "prefaces",
+      "lines": [
+        {
+          "line": 122,
+          "raw": "v. Unidos na mesma comunhão e celebrando o dia sacratíssimo em que o vosso Filho Unigénito colocou à vossa direita, na glória, a nossa frágil natureza humana unida à sua Divindade, veneramos a memória, em primeiro lugar, da gloriosa sempre Virgem Maria, Mãe de Deus e Senhor nosso Jesus Cristo, e também de S. José, o Esposo da mesma Virgem,"
+        }
+      ],
+      "status": "PARTIAL_VARIANT_WITNESS",
+      "note": "Combine with Ordinary 295–299 only after alignment; terminal Amen unresolved; canonical selector owns applicability.",
+      "runtimeAllowed": false
+    },
+    {
+      "key": "COMMUNICANTES_PENTECOST",
+      "cueIds": [
+        "AO.SM.C0157",
+        "AO.SM.C0158",
+        "AO.SM.C0159",
+        "AO.SM.C0160"
+      ],
+      "source": "prefaces",
+      "lines": [
+        {
+          "line": 125,
+          "raw": "v. Unidos na mesma comunhão e celebrando o dia sacratíssimo em que o Espírito Santo apareceu aos Apóstolos em inumeráveis línguas de fogo, veneramos a memória, em primeiro lugar, da gloriosa sempre Virgem Maria, Mãe de Deus e Senhor nosso Jesus Cristo, e também de S. José, o Esposo da mesma Virgem,"
+        }
+      ],
+      "status": "PARTIAL_VARIANT_WITNESS",
+      "note": "Combine with Ordinary 295–299 only after alignment; terminal Amen unresolved; canonical selector owns applicability.",
+      "runtimeAllowed": false
+    },
+    {
+      "key": "HANC_IGITUR_REGENERATED",
+      "cueIds": [
+        "AO.SM.C0161"
+      ],
+      "source": "prefaces",
+      "lines": [
+        {
+          "line": 105,
+          "raw": "também por aqueles que Vos dignastes regenerar pela água e pelo Espírito Santo, concedendo-lhes a remissão de todos os pecados,"
+        }
+      ],
+      "status": "INSERTION_WITNESS",
+      "note": "Selection from existing resolved Mass; never infer dates from source rubrics.",
+      "runtimeAllowed": false
+    },
+    {
+      "key": "REQUIEM_AGNUS_1",
+      "cueIds": [
+        "AO.SM.C0222"
+      ],
+      "source": "ordinary",
+      "lines": [
+        {
+          "line": 422,
+          "raw": "v. Cordeiro de Deus, que tirais o pecado do mundo, dai-lhes o descanso."
+        }
+      ],
+      "status": "PORTUGUESE_VARIANT_CANDIDATE",
+      "note": "No chest strike rule is imported.",
+      "runtimeAllowed": false
+    },
+    {
+      "key": "REQUIEM_AGNUS_2",
+      "cueIds": [
+        "AO.SM.C0223"
+      ],
+      "source": "ordinary",
+      "lines": [
+        {
+          "line": 423,
+          "raw": "v. Cordeiro de Deus, que tirais o pecado do mundo, dai-lhes o descanso."
+        }
+      ],
+      "status": "PORTUGUESE_VARIANT_CANDIDATE",
+      "note": "No chest strike rule is imported.",
+      "runtimeAllowed": false
+    },
+    {
+      "key": "REQUIEM_AGNUS_3",
+      "cueIds": [
+        "AO.SM.C0224"
+      ],
+      "source": "ordinary",
+      "lines": [
+        {
+          "line": 424,
+          "raw": "v. Cordeiro de Deus, que tirais o pecado do mundo, dai-lhes o descanso eterno."
+        }
+      ],
+      "status": "PORTUGUESE_VARIANT_CANDIDATE",
+      "note": "Eternal rest invocation.",
+      "runtimeAllowed": false
+    },
+    {
+      "key": "DISMISSAL_ORDINARY",
+      "cueIds": [
+        "AO.SM.C0259",
+        "AO.SM.C0260"
+      ],
+      "source": "prayers",
+      "lines": [
+        {
+          "line": 69,
+          "raw": "V. Ide, a Missa terminou."
+        },
+        {
+          "line": 70,
+          "raw": "R. Graças a Deus."
+        }
+      ],
+      "status": "PORTUGUESE_VARIANT_CANDIDATE",
+      "note": "Canonical dismissal selection required.",
+      "runtimeAllowed": false
+    },
+    {
+      "key": "DISMISSAL_PASCHAL",
+      "cueIds": [
+        "AO.SM.C0259",
+        "AO.SM.C0260"
+      ],
+      "source": "prayers",
+      "lines": [
+        {
+          "line": 71,
+          "raw": "V. Ide, a Missa terminou. Aleluia, aleluia."
+        },
+        {
+          "line": 72,
+          "raw": "R. Graças a Deus. Aleluia, aleluia."
+        }
+      ],
+      "status": "PORTUGUESE_VARIANT_CANDIDATE",
+      "note": "Canonical dismissal selection required.",
+      "runtimeAllowed": false
+    },
+    {
+      "key": "DISMISSAL_BENEDICAMUS",
+      "cueIds": [
+        "AO.SM.C0259",
+        "AO.SM.C0260"
+      ],
+      "source": "prayers",
+      "lines": [
+        {
+          "line": 73,
+          "raw": "V. Bendigamos o Senhor."
+        },
+        {
+          "line": 74,
+          "raw": "R. Graças a Deus."
+        }
+      ],
+      "status": "PORTUGUESE_VARIANT_CANDIDATE",
+      "note": "Canonical dismissal selection required.",
+      "runtimeAllowed": false
+    },
+    {
+      "key": "DISMISSAL_REQUIEM",
+      "cueIds": [
+        "AO.SM.C0259",
+        "AO.SM.C0260"
+      ],
+      "source": "prayers",
+      "lines": [
+        {
+          "line": 75,
+          "raw": "V. Que descansem em paz."
+        },
+        {
+          "line": 76,
+          "raw": "R. Amen."
+        }
+      ],
+      "status": "PORTUGUESE_VARIANT_CANDIDATE",
+      "note": "Canonical dismissal selection required.",
+      "runtimeAllowed": false
+    },
+    {
+      "key": "HOLY_THURSDAY_COMMUNICANTES",
+      "cueIds": [
+        "AO.SM.C0157",
+        "AO.SM.C0158",
+        "AO.SM.C0159",
+        "AO.SM.C0160"
+      ],
+      "source": "ht",
+      "lines": [
+        {
+          "line": 166,
+          "raw": "Communicating and celebrating the most sacred day in which our Lord Jesus Christ was betrayed for us: and also honoring in the first place the memory of the glorious and ever Virgin Mary, mother of our God and Lord Jesus Christ:"
+        },
+        {
+          "line": 168,
+          "raw": "as also of the blessed Joseph, her Spouse,"
+        },
+        {
+          "line": 169,
+          "raw": "and of the blessed Apostles and Martyrs Peter and Paul, Andrew, James, John, Thomas, James, Philip, Bartholomew, Matthew, Simon, and Thaddeus; Linus, Cletus, Clement, Xystus, Cornelius, Cyprian, Lawrence, Chrysogonus, John and Paul, Cosmas and Damian, and of all Thy Saints, through whose merits and prayers, grant that we may in all things be defended by the help of Thy protection. (He joins his hands.) Through the same Christ our Lord. Amen."
+        }
+      ],
+      "status": "BLOCKED_WRONG_LANGUAGE",
+      "note": "English in Portuguese source path. Older Portuguese witness lacks St Joseph.",
+      "runtimeAllowed": false
+    },
+    {
+      "key": "HOLY_THURSDAY_HANC_IGITUR",
+      "cueIds": [
+        "AO.SM.C0161",
+        "AO.SM.C0162"
+      ],
+      "source": "ht",
+      "lines": [
+        {
+          "line": 173,
+          "raw": " We therefore beseech Thee, O Lord, graciously to accept this offering of our service, and that of Thy whole family, which we make to Thee in memory of the day on which our Lord Jesus Christ gave to His disciples the Mysteries of His Body and Blood to be celebrated; and to dispose our day in Thy peace preserve us from eternal damnation, and rank us in the number of Thine Elect. (He joins his hands.) Through the same Christ our Lord. Amen."
+        }
+      ],
+      "status": "BLOCKED_WRONG_LANGUAGE",
+      "note": "Older Portuguese form omits the special institution-day clause.",
+      "runtimeAllowed": false
+    },
+    {
+      "key": "HOLY_THURSDAY_QUI_PRIDIE",
+      "cueIds": [
+        "AO.SM.C0168",
+        "AO.SM.C0169",
+        "AO.SM.C0170",
+        "AO.SM.C0171",
+        "AO.SM.C0172"
+      ],
+      "source": "ht",
+      "lines": [
+        {
+          "line": 179,
+          "raw": "Who, the day before He suffered for our salvation and that of all men, that is, on this day, took bread into His most sacred and venerable hands (He raises his eyes to heaven.) and with His eyes lifted up towards heaven unto Thee, God, His almighty Father, giving thanks to Thee, (He signs the host with the Sign of the Cross) He blessed + it, broke it and gave it to His disciples saying: Take and eat ye all of this,"
+        }
+      ],
+      "status": "BLOCKED_WRONG_LANGUAGE",
+      "note": "Older Portuguese form omits today / for our salvation clause.",
+      "runtimeAllowed": false
+    },
+    {
+      "key": "HOLY_THURSDAY_OLDER_COMMUNICANTES",
+      "cueIds": [
+        "AO.SM.C0157",
+        "AO.SM.C0158",
+        "AO.SM.C0159",
+        "AO.SM.C0160"
+      ],
+      "source": "htOlder",
+      "lines": [
+        {
+          "line": 206,
+          "raw": "Unidos numa mesma comunhão, e celebrando o sacratíssimo dia em que Nosso Senhor Jesus Cristo foi entregue por nós: e venerando a memória, primeiramente da gloriosa sempre Virgem Maria, Mãe do mesmo Jesus Cristo, Deus e Senhor nosso, e depois também a dos vossos bem-aventurados Apóstolos e Mártires: Pedro e Paulo, André, Tiago, João, Tomé, Tiago, Filipe, Bartolomeu, Mateus, Simão e Tadeu: Lino, Cleto, Clemente, Xisto, Cornélio, Cipriano, Lourenço, Crisógono, João e Paulo, Cosme e Damião: e de todos vossos Santos. Dignai-Vos permitir que por seus méritos e preces gozemos o poderoso auxílio da vossa protecção. Pelo mesmo Cristo, Nosso Senhor. Amen."
+        }
+      ],
+      "status": "HISTORICAL_WITNESS_NOT_EQUIVALENT",
+      "note": "St Joseph absent; do not use for 1962.",
+      "runtimeAllowed": false
+    },
+    {
+      "key": "HOLY_THURSDAY_OLDER_HANC_IGITUR",
+      "cueIds": [
+        "AO.SM.C0161",
+        "AO.SM.C0162"
+      ],
+      "source": "htOlder",
+      "lines": [
+        {
+          "line": 210,
+          "raw": "Por este motivo, Senhor, Vos rogamos que Vos dignais receber favoravelmente esta oferta que eu, vosso indigno servo, e toda a vossa família Vos fazemos; concedei-nos o gozo da vossa paz nos nossos dias, livrai-nos da condenação eterna e admiti-nos ao número dos vossos escolhidos. Por Cristo, Nosso Senhor. Amen."
+        }
+      ],
+      "status": "HISTORICAL_WITNESS_NOT_EQUIVALENT",
+      "note": "Special clause absent.",
+      "runtimeAllowed": false
+    },
+    {
+      "key": "HOLY_THURSDAY_OLDER_QUI_PRIDIE",
+      "cueIds": [
+        "AO.SM.C0168",
+        "AO.SM.C0169",
+        "AO.SM.C0170",
+        "AO.SM.C0171",
+        "AO.SM.C0172"
+      ],
+      "source": "htOlder",
+      "lines": [
+        {
+          "line": 216,
+          "raw": "O qual, na véspera da sua paixão tomou o pão em suas santas e veneráveis mãos: e, erguendo os olhos ao céu, a Vós, Deus seu Pai omnipotente, e dando-Vos graças, abençoou-o +, partiu-o e deu-o aos seus discípulos, dizendo: Tomai todos e comei:"
+        }
+      ],
+      "status": "HISTORICAL_WITNESS_NOT_EQUIVALENT",
+      "note": "Special clause absent.",
+      "runtimeAllowed": false
+    }
+  ],
+  "summary": {
+    "records": 20,
+    "byStatus": {
+      "PARTIAL_VARIANT_WITNESS": 6,
+      "INSERTION_WITNESS": 1,
+      "PORTUGUESE_VARIANT_CANDIDATE": 7,
+      "BLOCKED_WRONG_LANGUAGE": 3,
+      "HISTORICAL_WITNESS_NOT_EQUIVALENT": 3
+    }
+  },
+  "policy": "No date/rank/gesture inference. Wrong-language and older non-equivalent witnesses must never be presented as 1962 Portuguese. None of the variant candidates is approved."
+}
