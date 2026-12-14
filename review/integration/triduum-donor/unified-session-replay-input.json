@@ -1,0 +1,1101 @@
+{
+  "code": {
+    "v": "// AO-INTEGRATION-006M: review-only composition from pinned original reader modules.\n// No production launch permission. Source controls are removed at exact owned boundaries.\nconst freeze=Object.freeze;\nconst fail=m=>{throw Error(m)};\nconst requireThat=(p,m)=>{if(!p)fail(m)};\nconst uniq=(s,anchor)=>{const i=s.indexOf(anchor);requireThat(i>=0&&s.indexOf(anchor,i+anchor.length)<0,\"Unverified source anchor: \"+anchor);return i};\nconst before=(s,a)=>s.slice(0,uniq(s,a)).trimEnd();\nconst after=(s,a)=>s.slice(uniq(s,a)+a.length).trimStart();\nconst tail=s=>s.replace(/(?:\\n_)+\\s*$/u,\"\").trim();\nconst prefix=(s,a)=>{requireThat(s.startsWith(a),\"Unexpected source prefix: \"+a);return s.slice(a.length)};\nconst cleanVerse=s=>s.replace(/^(?:v\\. |V\\. |℣\\. )/u,\"\");\nconst key=(p)=>\"AO.SM.\"+p;\nconst exactOwner=\"tempora:Quad6-6r:1:vw\", exactPath=\"Tempora/Quad6-6r\";\nexport function prepareVigilReview(raw,ledger,french,canon,ceremonial,batch,payload){\n requireThat(raw?.date===\"2027-03-27\"&&raw.status===\"ready\"&&raw.day?.main?.id===exactOwner&&raw.proper?.data?.sourcePath===exactPath&&!raw.proper.data.inheritedProper,\"Exact recovered Vigil required\");\n requireThat(ledger?.date===raw.date&&ledger.principalId===exactOwner&&ledger.path===exactPath&&ledger.after?.profile===\"easter_vigil_1962\"&&ledger.after.gloria===true&&ledger.after.credo===false,\"Corrected 006K identity required\");\n requireThat(french?.date===raw.date&&french.principalId===exactOwner&&french.sourcePath===exactPath,\"French source owner mismatch\");\n const p=structuredClone(raw.proper.data);\n const slots=new Map(french.slots.map(x=>[x.slot,x]));\n requireThat(slots.size===6&&french.slots.length===6,\"Six unique French witnesses required\");\n const witness=slot=>{const w=slots.get(slot);requireThat(w?.candidate&&w.normalizedTargetPreviouslyMissing===true,\"Missing French witness \"+slot);return w.candidate};\n for(const [plural,singular,slot] of [[\"collects\",\"collect\",\"COLLECT_SET\"],[\"secrets\",\"secret\",\"SECRET_SET\"],[\"postcommunions\",\"postcommunion\",\"POSTCOMMUNION_SET\"]]){\n   requireThat(p[plural]?.length===1&&!p[plural][0].fr,\"Unexpected oration source change \"+slot);\n   let x={...p[plural][0],fr:witness(slot)};\n   x.lat=tail(x.lat);x.en=tail(x.en);x.fr=tail(x.fr);\n   if(slot!==\"SECRET_SET\"){\n     x.lat=prefix(x.lat,\"&DominusVobiscum\\n℣. Orémus.\\n\");\n     x.en=prefix(x.en,\"℣. The Lord be with you.\\n℟. And with thy spirit.\\n℣. Let us pray\\n\");\n   }else{x.lat=cleanVerse(x.lat);x.fr=cleanVerse(x.fr);}\n   p[plural]=[x];p[singular]=x;\n }\n const oldEpistle={...p.epistle};\n requireThat(!p.epistle.fr&&!p.gradual.fr&&!p.gospel.fr,\"Unexpected recovered reading source change\");\n p.epistle={lat:before(oldEpistle.lat,\"\\n℟. Deo gratias.\"),en:before(oldEpistle.en,\"\\n℟. Deo gratias.\"),fr:witness(\"EPISTLE_OR_LESSON\")};\n p.gradual={lat:tail(p.gradual.lat),en:tail(p.gradual.en),fr:witness(\"GRADUAL\")};\n // Remove source headings and directions that are already owned by canonical Gospel cues.\n const refBody=(s,ref)=>{const i=uniq(s,ref);return tail(s.slice(i).split(\"\\n_\\n\")[0])};\n p.gospel={lat:refBody(p.gospel.lat,\"Matt. 28. 1-7\"),en:refBody(p.gospel.en,\"Matt 28:1-7\"),fr:refBody(witness(\"GOSPEL\"),\"Matt, 28. 1-7\")};\n requireThat(p.preGospelChants?.length===1&&p.preGospelChants[0].kind===\"tractus\",\"Vigil tract owner mismatch\");\n p.preGospelChants=[{...p.preGospelChants[0],text:p.gradual}];\n p.preface={...ledger.after.preface};\n p.riteProfile=ledger.after.profile;p.showGloria=p.hasGloria=true;p.showCredo=p.hasCredo=false;\n const section=(language,id)=>{const a=ceremonial.ceremonialSegments.filter(x=>x.date===raw.date&&x.language===language);requireThat(a.length===1,\"Ceremony witness missing\");const b=a[0].sections.filter(x=>x.id===id);requireThat(b.length===1,\"Ceremony section missing\");return b[0].text.split(\"\\n\")};\n const frMass=section(\"fr\",\"VIGIL_MASS\"),frLauds=section(\"fr\",\"LAUDS\");\n const alleluiaPairs=(s,role,answer)=>{const calls=s.split(\"\\n\").filter(x=>x===role),responses=s.split(\"\\n\").filter(x=>x===answer);requireThat(calls.length===3&&responses.length===3,\"Expected exactly three Alleluia calls/responses\");return [role.slice(3),answer.slice(3)]};\n const laPair=alleluiaPairs(oldEpistle.lat,\"S. Allelúia.\",\"C. Allelúia.\"),enPair=alleluiaPairs(oldEpistle.en,\"S. Alleluia!\",\"C. Alleluia!\"),frPair=alleluiaPairs(frMass.join(\"\\n\"),\"S. Alléluia.\",\"C. Alléluia.\");\n const alleluia={lat:laPair,en:enPair,fr:frPair};\n const psalm=(s,a)=>after(s,a);\n const frVerse=frMass.find(x=>x.startsWith(\"℣. Célébrez le Seigneur, parce qu’il est bon\"));\n requireThat(frVerse&&frMass.filter(x=>x===frVerse).length===1,\"French Psalm 117 verse unverified\");\n const verse={lat:psalm(oldEpistle.lat,\"Ps. 117, 1\\n\"),en:psalm(oldEpistle.en,\"Ps 117, 1\\n\"),fr:frVerse};\n requireThat(frLauds[2].startsWith(\"Ant. Alléluia\")&&frLauds[3]===\"Psalmus 150.\"&&frLauds[15].startsWith(\"Ant. De grand matin\")&&frLauds[17]===\"Benedictus\"&&frLauds[32]===frLauds[15]&&frLauds[36]===\"Postcommunio seu oratio\",\"French Lauds witness boundaries changed\");\n const splitDonor=lang=>{const l=payload.donor.lauds[lang].split(\"\\n\");requireThat(l[0].startsWith(\"Ant.\")&&l[10]===l[0]&&l[13].startsWith(\"Ant.\")&&l[15]===\"BENEDICTUS\"&&l[31]===l[13],\"Lauds donor boundary changed \"+lang);return [l.slice(0,11).join(\"\\n\"),l.slice(13,32).join(\"\\n\")]};\n const la=splitDonor(\"lat\"),en=splitDonor(\"en\");\n const lauds=[{lat:la[0],en:en[0],fr:frLauds.slice(2,12).join(\"\\n\")},{lat:la[1],en:en[1],fr:[frLauds[15],...frLauds.slice(17,33)].join(\"\\n\")}];\n const cw=(lang,slot)=>{const a=canon.canon.filter(x=>x.language===lang&&x.slot===slot);requireThat(a.length===1&&a[0].candidate,\"Canon witness missing \"+lang+\" \"+slot);return a[0].candidate.trim()};\n const latC=before(cleanVerse(cw(\"la\",\"COMMUNICANTES\")),\" Iesu Christi: sed et\");\n const enC=before(cleanVerse(cw(\"en\",\"COMMUNICANTES\")),\" Jesus Christ: as also\");\n // French witness has a duplicated 'Jésus' in the common tail. Retain the exact seasonal\n // clause; use the already recovered HT translation's same-God tail (editorial stitching).\n const frC=before(cleanVerse(cw(\"fr\",\"COMMUNICANTES\")),\", et vénérant la mémoire\");\n const latH=before(cleanVerse(cw(\"la\",\"HANC_IGITUR\")),\" Per Christum Dóminum nostrum. Amen.\");\n const enH=before(cw(\"en\",\"HANC_IGITUR\"),\" Through Christ our Lord. Amen.\");\n const frH=before(cleanVerse(cw(\"fr\",\"HANC_IGITUR\")),\" Par le Christ notre Seigneur. Ainsi soit-il.\");\n const engSources=Object.entries(batch.sources).filter(([u,x])=>x&&u.includes(\"DivinumOfficium/\")&&u.endsWith(\"/English/Tempora/Quad6-6r.txt\"));\n requireThat(engSources.length===1&&engSources[0][1].sha===\"bcaac0dc5a406003896501a23c4e13f5c707061e\",\"English dismissal source drift\");\n const eng=engSources[0][1].content.split(/\\r?\\n/);\n requireThat(eng[676]===\"!!DISMISSAL\"&&eng[677].endsWith(\"alleluia, alleluia.\")&&eng[678].endsWith(\"alleluia, alleluia.\"),\"English dismissal anchors changed\");\n const ld=section(\"lat\",\"DISMISSAL\"),fd=section(\"fr\",\"DISMISSAL\");\n const variants={\n  [key(\"C0157\")]:{lat:latC,en:enC,fr:frC+\", nous vénérons aussi la mémoire, d’abord de la glorieuse Marie toujours Vierge, Mère de ce même Dieu et de notre Seigneur\"},\n  [key(\"C0161\")]:{lat:latH,en:enH,fr:frH},\n  [key(\"C0259\")]:{lat:ld[1],en:eng[677].replace(/^V\\. /,\"℣. \"),fr:fd[1]},\n  [key(\"C0260\")]:{lat:ld[2],en:eng[678].replace(/^R\\. /,\"℟. \"),fr:fd[2]}\n };\n requireThat(latC.includes(\"noctem sacratíssimam\")&&enC.includes(\"most holy night\")&&frC.includes(\"nuit très sainte\"),\"Vigil night Canon not selected\");\n return freeze({proper:p,variants:freeze(variants),alleluia,verse,lauds,reviewOnly:true,publishable:false,readerLaunchAllowed:false,sourceDate:raw.date,sourcePrincipalId:exactOwner,sourcePath:exactPath,frenchSlotsRecovered:[...slots.keys()],notApplicableSlots:[\"INTROIT\",\"OFFERTORY\",\"COMMUNION\"],limitations:[\"French Communicantes common tail editorially stitched from recovered Holy Thursday donor; independent printed collation required.\",\"No source rights or actual-form approval.\"]});\n}\n// Exact original model anchor, limited to the isolated review module.\n// No original corpus file is modified and original Cue IDs remain stable.\nexport function patchReviewReaderModel(source){\n const a=\"  sourceMacrosOnly=false,\\n\",b=\"  const ordinaryVariants=Object.freeze({\\n\";\n requireThat(source.split(a).length===2&&source.split(b).length===2,\"Pinned reader-model anchor drift\");\n return source.replace(a,a+\"  reviewOrdinaryVariants=null,\\n\").replace(b,b+\"    ...(reviewOrdinaryVariants??{}),\\n\");\n}\nfunction blockProjection(card,ids){\n const paragraphs=[],blocks=[];\n for(const b of card.blocks??[]){\n  if(!ids.includes(b.blockId))continue;\n  const rows=b.firstParagraphIndex==null?[]:card.paragraphs.slice(b.firstParagraphIndex,b.firstParagraphIndex+b.paragraphCount);\n  blocks.push({...b,firstParagraphIndex:rows.length?paragraphs.length:null,paragraphCount:rows.length});\n  paragraphs.push(...rows);\n }\n return {...card,paragraphs,blocks};\n}\nfunction sourceId(c){return c.sourceSectionId??c.sectionId}\nconst wholeOmissions=new Set([\"AO.CARD.001\",\"AO.CARD.009\",\"AO.CARD.021\",\"AO.CARD.030\"]);\nconst blockOmissions=new Set([\"AO.SM.B030\",\"AO.SM.B069\",\"AO.SM.B085\"]);\nconst confiteorBlocks=new Set([\"AO.SM.B077\",\"AO.SM.B078\",\"AO.SM.B079\"]);\nexport function composeVigilReview({controller,prepared,base,language,mode,curatedCuts,granularMissal,projectText,includeSecondConfiteor=false}){\n requireThat(controller?.built?.schema===\"ao-r33-easter-vigil-reader-v1\"&&controller.project()?.step?.recordId===\"EV-MASS-700\"&&controller.project().handoffToMass===true,\"Native Vigil Kyrie handoff required\");\n requireThat(prepared?.sourcePath===exactPath&&prepared.sourcePrincipalId===exactOwner&&base?.properSource===exactPath,\"Mismatched Vigil Proper/model\");\n requireThat([\"en\",\"fr\"].includes(language)&&[\"LIVE\",\"MISSAL\"].includes(mode)&&base.presentationMode===mode&&typeof includeSecondConfiteor===\"boolean\",\"Invalid presentation settings\");\n requireThat(mode===\"LIVE\"?base.structureOwner.includes(\"SOURCE_FIRST\"):base.structureOwner===\"BASE_30_MACROS\",\"Original native reader model required\");\n const source=mode===\"MISSAL\"?granularMissal(base,{language}):base;\n const result=[],suppressed=[];\n requireThat(typeof projectText===\"function\",\"Original reader text projection required\");\n const display=rows=>projectText({status:\"READY\",paragraphs:rows});\n const added=(id,title,text,speakerRole)=>({schema:\"ao-reader-section-card-v1\",sectionId:id,sourceSectionId:id,title,part:\"Easter Vigil\",paragraphs:display([{id:id+\".1\",kind:\"TEXT\",latin:text.lat,vernacular:text[language],sourceCueIds:[],speakerRole,displayLanguage:\"LATIN\",speakerEvidence:\"PINNED_VIGIL_SOURCE\"}]),blocks:[],reviewOnly:true,stateOnly:false,provenance:{sourceOwner:\"PINNED_1962_VIGIL_WITNESS\"}});\n const alleluiaCards=()=>{\n  for(let i=1;i<=3;i++){\n   const id=\"EV.MASS.ALLELUIA.\"+i;\n   const row=(j,role)=>({id:id+\".\"+j,kind:j===1?\"VERSICLE\":\"RESPONSE\",latin:prepared.alleluia.lat[j-1],vernacular:prepared.alleluia[language][j-1],speakerRole:role,sourceCueIds:[],displayLanguage:\"LATIN_CUE\"});\n   result.push({schema:\"ao-reader-section-card-v1\",sectionId:id,sourceSectionId:id,title:(language===\"fr\"?\"Alléluia\":\"Alleluia\")+\" · \"+i,part:\"Easter Vigil\",paragraphs:display([row(1,\"PRIEST\"),row(2,\"ALL\")]),blocks:[],reviewOnly:true,posture:\"STAND\",pitchDirection:i===1?\"INITIAL\":\"HIGHER\",expectedNotObserved:true,provenance:{sourceOwner:\"PINNED_1962_VIGIL_WITNESS\"}});\n  }\n  result.push(added(\"EV.MASS.PS117\",language===\"fr\"?\"Alléluia · Psaume 117\":\"Alleluia · Psalm 117\",prepared.verse,\"SCHOLA\"));\n };\n let chantInserted=false,laudsInserted=false;\n for(const c of source.cards){\n  const sid=sourceId(c);\n  if(wholeOmissions.has(sid)){suppressed.push(...c.paragraphs.map(p=>p.id));continue}\n  if(sid===\"AO.CARD.006\"&&!chantInserted){alleluiaCards();chantInserted=true}\n  let chunks;\n  if(mode===\"MISSAL\")chunks=[c];\n  else if(sid===\"AO.CARD.010\"){\n    // B030 has no text at the Vigil; use the original curated Offertory\n    // boundaries, with the suppressed antiphon removed from the first group.\n    const groups=[[\"B028\",\"B029\"],[\"B031\"],[\"B032\",\"B033\"],[\"B034\",\"B035\"],[\"B036\"],[\"B037\",\"B038\"]];\n    const titles=[\"Offertory · Invitation\",\"Offertory · Offering of the Bread\",\"Offertory · Preparing and Offering the Chalice\",\"Offertory · Humility and Invocation\",\"Offertory · Incensation\",\"Offertory · Lavabo and Offering to the Trinity\"];\n    chunks=groups.map((g,i)=>({...blockProjection(c,g.map(key)),title:titles[i],sectionId:\"AO.LIVECURATED.\"+sid+\".\"+(i+1),sourceSectionId:sid}));\n  }else if(sid===\"AO.CARD.026\"){\n    chunks=[{...blockProjection(c,[\"B083\",\"B084\"].map(key)),sectionId:\"AO.LIVECURATED.\"+sid+\".1\",sourceSectionId:sid,title:\"Ablutions\"}];\n  }else chunks=(c.paragraphs.length?curatedCuts(c,base.corpusFamily):[{title:c.title,paragraphs:c.paragraphs,blocks:c.blocks,ordinal:1}]).map(k=>({...c,...k,sectionId:\"AO.LIVECURATED.\"+c.sectionId.replace(/[^A-Za-z0-9.-]/g,\"-\")+\".\"+k.ordinal,sourceSectionId:sid}));\n  for(const chunk of chunks){\n   const ids=(chunk.blocks??[]).map(b=>b.blockId);\n   const kept=ids.filter(id=>!blockOmissions.has(id)&&(includeSecondConfiteor||!confiteorBlocks.has(id)));\n   const projected=ids.length?blockProjection(chunk,kept):chunk;\n   suppressed.push(...chunk.paragraphs.filter(p=>!projected.paragraphs.includes(p)).map(p=>p.id));\n   if(!projected.paragraphs.length&&ids.length&&sid!==\"AO.CARD.008\")continue;\n   const title=sid===\"AO.CARD.006\"?language===\"fr\"?\"Trait · Psaume 116\":\"Tract · Psalm 116\":projected.title;\n   result.push({...projected,title,sourceSectionId:sid,reviewOnly:true,...(sid===\"AO.CARD.008\"?{stateOnly:true,optionalHomily:true}:{} )});\n  }\n  const next=source.cards[source.cards.indexOf(c)+1];\n  if(sid===\"AO.CARD.026\"&&sourceId(next??{})!==sid&&!laudsInserted){\n   result.push(added(\"EV.MASS.LAUDS.PS150\",language===\"fr\"?\"Laudes · Psaume 150\":\"Lauds · Psalm 150\",prepared.lauds[0],\"SCHOLA\"));\n   result.push(added(\"EV.MASS.LAUDS.BENEDICTUS\",language===\"fr\"?\"Laudes · Benedictus\":\"Lauds · Benedictus\",prepared.lauds[1],\"SCHOLA\"));\n   laudsInserted=true;\n  }\n }\n requireThat(chantInserted&&laudsInserted&&sourceId(result[0])===\"AO.CARD.002\",\"Vigil Mass entry/chant/Lauds boundary missing\");\n const cards=freeze(result.map((c,i)=>freeze({...c,sequence:i+1,paragraphs:freeze(c.paragraphs),blocks:freeze(c.blocks??[])})));\n const byId=new Map(cards.map(c=>[c.sectionId,c]));requireThat(byId.size===cards.length,\"Duplicate Vigil card identity\");\n requireThat(cards.every(c=>c.paragraphs.every(p=>typeof p.primary===\"string\"&&p.primary.trim())),\"Native reader paragraph projection incomplete\");\n const bySequence=n=>Number.isInteger(n)?cards[n-1]??null:null;\n const neighbor=(id,delta)=>bySequence((byId.get(id)?.sequence??NaN)+delta);\n return freeze({...base,structureOwner:\"006M_REVIEW_VIGIL_\"+mode,cards,totalCards:cards.length,sourceModelTotalCards:base.totalCards,cardBySequence:bySequence,previousCard:id=>neighbor(id,-1),nextCard:id=>neighbor(id,1),cardForEvent:undefined,sourceAuthorityModel:base,reviewOnly:true,publishable:false,readerLaunchAllowed:false,suppressedParagraphIds:freeze(suppressed),massEntry:\"KYRIE\",laudsSectionIds:[\"EV.MASS.LAUDS.PS150\",\"EV.MASS.LAUDS.BENEDICTUS\"]});\n}\n\n// A review navigation session crosses the donor EV-MASS-700 boundary once.\n// The handoff record is a navigation signal, never a duplicate Kyrie card.\nexport function createVigilReviewSession({controller,buildMass}){\n requireThat(controller?.built?.schema===\"ao-r33-easter-vigil-reader-v1\"&&controller.project().atStart&&typeof buildMass===\"function\",\"Fresh native Vigil controller required\");\n let mass=null,index=0;\n const project=()=>mass?freeze({stage:\"MASS\",card:mass.cards[index],index,total:mass.cards.length,atStart:false,atEnd:index===mass.cards.length-1,reviewOnly:true,readerLaunchAllowed:false}):freeze({stage:\"VIGIL\",...controller.project(),reviewOnly:true,readerLaunchAllowed:false});\n const next=()=>{\n   if(mass){index=Math.min(index+1,mass.cards.length-1);return project()}\n   const step=controller.next();\n   if(step.handoffToMass){mass=buildMass();requireThat(mass?.massEntry===\"KYRIE\"&&mass.readerLaunchAllowed===false,\"Unqualified review handoff\");index=0;}\n   return project();\n };\n const previous=()=>{\n   if(mass&&index>0){index--;return project()}\n   if(mass){mass=null;index=0;controller.previous();return project()}\n   controller.previous();return project();\n };\n return freeze({project,next,previous});\n}\n",
+    "g": "// R28 Good Friday distinct-rite reader.\n// The 56-record GF graph is the choreography authority.\n// Text is source-pinned separately; display grouping never mutates GF state identity.\n\nconst REQUIRED_COUNT=56;\nconst JEWISH_VARIANTS=new Set([\"PRINTED_1962\",\"HOLY_SEE_2008\"]);\nconst VENERATION_MODES=new Set([\"PERSONAL\",\"CORPORATE_SILENT\"]);\n\nfunction freeze(v){return Object.freeze(v)}\nfunction textRow(id,latin,kind=\"TEXT\",sourceIds=[],speaker=null,repetitions=1){\n  const value=String(latin??\"\").trim();\n  if(!value)throw new Error(\"Good Friday text missing for \"+id);\n  return freeze({id,kind,latin:value,sourceIds:freeze([...sourceIds]),...(speaker?{speaker}:{}),...(repetitions>1?{repetitions}:{})});\n}\nfunction rows(prefix,values,sourceIds=[]){\n  return freeze((values??[]).map((v,i)=>textRow(prefix+String(i+1),v,\"TEXT\",sourceIds)));\n}\n\n// The 1962 Good Friday Passio uses distinct voices within a SINGLE\n// source paragraph: C. Chronista, + Christus, S. Synagoga (other speakers).\n// Source-reviewed literal anchors identify each change; the intervening\n// narrative is Chronista. We split only display rows: the canonical Latin\n// source, 24/4 source blocks and GF death boundary remain byte-for-byte.\n// A named vocal part is never assumed to be a priest/deacon/schola in every\n// local Mass form. All speech boundaries fail closed on source drift.\nfunction passionRoleRows(prefix,blocks,turnSets,sourceIds=[]){\n  if(!Array.isArray(blocks)||!Array.isArray(turnSets)||blocks.length!==turnSets.length)\n    throw new Error(\"1962 Good Friday Passion voice source parity required\");\n  const result=[];\n  for(const [blockIndex,source] of blocks.entries()){\n    const original=String(source??\"\");\n    if(!original.trim())throw new Error(\"Missing 1962 Passion block \"+(blockIndex+1));\n    const spans=turnSets[blockIndex];\n    if(!Array.isArray(spans))throw new Error(\"Unverified Passion voice block \"+(blockIndex+1));\n    let cursor=0;\n    const parts=[];\n    function add(latin,speaker){\n      if(!latin)return;\n      if(!latin.trim()){\n        if(parts.length)parts[parts.length-1].latin+=latin;\n        else parts.push({latin,speaker:\"CHRONISTA\"});\n        return;\n      }\n      if(parts.length&&parts.at(-1).speaker===speaker)parts.at(-1).latin+=latin;\n      else parts.push({latin,speaker});\n    }\n    for(const [turnIndex,span] of spans.entries()){\n      if(![\"CHRISTUS\",\"SYNAGOGA\"].includes(span?.role)||!span.start||!span.end)\n        throw new Error(\"Unverified Passion speaker \"+(blockIndex+1)+\":\"+(turnIndex+1));\n      const start=original.indexOf(span.start,cursor);\n      if(start<cursor)throw new Error(\"Passion voice onset changed \"+prefix+(blockIndex+1));\n      const endStart=original.indexOf(span.end,start);\n      if(endStart<start)throw new Error(\"Passion voice end changed \"+prefix+(blockIndex+1));\n      const end=endStart+span.end.length;\n      if(end<=start)throw new Error(\"Empty Passion voice phrase \"+prefix+(blockIndex+1));\n      add(original.slice(cursor,start),\"CHRONISTA\");\n      add(original.slice(start,end),span.role);\n      cursor=end;\n    }\n    add(original.slice(cursor),\"CHRONISTA\");\n    if(parts.map(p=>p.latin).join(\"\")!==original||parts.some(p=>!p.latin.trim()))\n      throw new Error(\"Good Friday Passion voice alignment lost original Latin \"+prefix+(blockIndex+1));\n    for(const [partIndex,part] of parts.entries()){\n      result.push(freeze({\n        id:prefix+(blockIndex+1)+(partIndex?\"-V\"+String(partIndex+1).padStart(2,\"0\"):\"\"),\n        kind:\"TEXT\",latin:part.latin,speaker:part.speaker,\n        sourceBlockIndex:blockIndex+1,voiceSegmentIndex:partIndex+1,\n        sourceIds:freeze([...sourceIds]),\n      }));\n    }\n  }\n  return freeze(result);\n}\nfunction prayerRows(prefix,intention,prayer){\n  // 1962 Vatican Missale Romanum printed p. 167, rubric 14: \"Celebrans\n  // dicit Oremus, Flectamus genua ... dicit Levate ... dicit orationem\".\n  // Spoken liturgical rows are celebrant-owned, not congregational replies.\n  // The shared K/R graph alone owns the faithful's kneel/rise posture.\n  // Preserve the original prayer wording and exact source event IDs.\n  return freeze([\n    textRow(prefix+\"-I\",intention,\"TEXT\",[],\"CELEBRANT\"),\n    textRow(prefix+\"-O\",\"Oremus.\",\"VERSICLE\",[],\"CELEBRANT\"),\n    textRow(prefix+\"-K\",\"Flectamus genua.\",\"VERSICLE\",[prefix+\"-K\"],\"CELEBRANT\"),\n    textRow(prefix+\"-R\",\"Levate.\",\"VERSICLE\",[prefix+\"-R\"],\"CELEBRANT\"),\n    textRow(prefix+\"-P\",prayer,\"TEXT\",[],\"CELEBRANT\"),\n  ]);\n}\nfunction recordMap(graph){return new Map(graph.map(x=>[x.id,x]))}\n\nfunction validateGraph(graph){\n  if(!Array.isArray(graph)||graph.length!==REQUIRED_COUNT)throw new Error(\"Certified 56-record Good Friday graph required\");\n  const seen=new Set();\n  for(const row of graph){\n    if(!/^GF-/.test(String(row?.id??\"\")))throw new Error(\"Invalid Good Friday record\");\n    if(seen.has(row.id))throw new Error(\"Duplicate Good Friday record \"+row.id);\n    seen.add(row.id);\n  }\n  for(const id of [\"GF-PASS-320\",\"GF-SOP-01-K\",\"GF-SOP-09-R\",\"GF-X-523\",\"GF-VEN-620\",\"GF-COM-830\",\"GF-END-910\"]){\n    if(!seen.has(id))throw new Error(\"Good Friday graph missing \"+id);\n  }\n}\n\nfunction validatePayload(payload){\n  if(payload?.schema!==\"ao-r28-good-friday-payload-v1\")throw new Error(\"Pinned Good Friday payload required\");\n  if((payload.passion?.preDeath??[]).length!==24||(payload.passion?.postDeath??[]).length!==4||\n     payload.passion?.voiceTurns?.schema!==\"AO_MR1962_GOOD_FRIDAY_PASSION_B13_VOICES_V1\"||\n     payload.passion.voiceTurns.preDeath?.length!==24||payload.passion.voiceTurns.postDeath?.length!==4)\n    throw new Error(\"Source-owned 1962 Passion 24/4 blocks and exact voice crosswalk required\");\n  if((payload.solemnPrayers??[]).length!==9)throw new Error(\"Good Friday requires nine Solemn Prayers\");\n  if((payload.cross?.unveiling?.repetitions??0)!==3)throw new Error(\"Good Friday requires three Ecce lignum unveilings\");\n  if(!(payload.passion?.preDeath??[]).length || !(payload.passion?.postDeath??[]).length)throw new Error(\"Good Friday Passion split required\");\n  if(payload.passion?.deathCue!==\"tradidit spiritum\")throw new Error(\"Good Friday Passion death cue changed\");\n  if((payload.conclusion??[]).length!==3)throw new Error(\"Good Friday requires three concluding prayers\");\n  if(!payload.solemnPrayers?.find(x=>x.key===\"CONVERSION_OF_JEWS\")?.variants?.PRINTED_1962)throw new Error(\"Printed 1962 Jewish prayer variant missing\");\n  const deacon=payload.communion?.deaconConfiteor;\n  if(deacon?.sourcePath!==\"data/presentation/reader-text-sung.v1.json#AO.SM.B007\"||\n     deacon.speaker!==\"DEACON\"||!Array.isArray(deacon.parts)||\n     deacon.parts.length!==3||\n     deacon.parts.some((x,i)=>x.cueId!==\"AO.SM.C\"+String(21+i).padStart(4,\"0\")||\n       !String(x.latin??\"\").trim()||!String(x.english??\"\").trim())||\n     !deacon.parts[0].latin.includes(\"et tibi, pater\")||\n     !deacon.parts[2].latin.includes(\"et te, pater\")){\n    throw new Error(\"Source-owned 1962 deacon Confiteor incomplete or wrong addressee\");\n  }\n}\n\nfunction solemnPrayer(payload,key,jewishPrayerVariant){\n  const item=payload.solemnPrayers.find(x=>x.key===key);\n  if(!item)throw new Error(\"Unknown Good Friday solemn-prayer key \"+key);\n  if(key!==\"CONVERSION_OF_JEWS\")return item;\n  const variant=item.variants?.[jewishPrayerVariant];\n  if(!variant)throw new Error(\"Good Friday Jewish prayer variant unavailable: \"+jewishPrayerVariant);\n  return freeze({...item,...variant,variants:undefined});\n}\n\nfunction surfaceFor(record,payload,jewishPrayerVariant){\n  const id=record.id;\n  if(id.startsWith(\"GF-OPEN-\"))return freeze({\n    key:\"OPENING\",title:\"Opening · Prostration and Prayer\",\n    paragraphs:rows(\"GF-OPEN-\",[payload.opening.collect],[\"GF-OPEN-040\"])\n  });\n  if(id===\"GF-LESS-110\")return freeze({\n    key:\"FIRST_LESSON\",title:\"First Lesson · Osee\",\n    paragraphs:freeze([\n      textRow(\"GF-L1-T\",payload.firstLesson.text,\"TEXT\",[\"GF-LESS-110\"]),\n      ...rows(\"GF-L1-R\",payload.firstLesson.responsory,[\"GF-LESS-110\"])\n    ])\n  });\n  if([\"GF-LESS-120\",\"GF-LESS-130\",\"GF-LESS-140\"].includes(id))return freeze({\n    key:\"FIRST_ORATION\",title:\"Prayer after the First Lesson\",\n    paragraphs:freeze([\n      textRow(\"GF-L1-O\",\"Oremus.\",\"VERSICLE\",[\"GF-LESS-120\"]),\n      textRow(\"GF-L1-K\",\"Flectamus genua.\",\"VERSICLE\",[\"GF-LESS-130\"]),\n      textRow(\"GF-L1-L\",\"Levate.\",\"RESPONSE\",[\"GF-LESS-140\"]),\n      textRow(\"GF-L1-C\",payload.firstLesson.collect,\"TEXT\",[\"GF-LESS-140\"]),\n    ])\n  });\n  if(id===\"GF-LESS-210\")return freeze({\n    key:\"SECOND_LESSON\",title:\"Second Lesson · Exodus\",\n    paragraphs:freeze([\n      textRow(\"GF-L2-T\",payload.secondLesson.text,\"TEXT\",[\"GF-LESS-210\"]),\n      ...rows(\"GF-L2-R\",payload.secondLesson.responsory,[\"GF-LESS-210\"])\n    ])\n  });\n  if(id===\"GF-PASS-310\"||id===\"GF-PASS-320\")return freeze({\n    key:\"PASSION_BEFORE_DEATH\",title:\"Passion according to St John\",\n    paragraphs:passionRoleRows(\"GF-PASS-A\",payload.passion.preDeath,\n      payload.passion.voiceTurns.preDeath,[\"GF-PASS-310\",\"GF-PASS-320\"])\n  });\n  if(id===\"GF-PASS-330\")return freeze({\n    key:\"PASSION_AFTER_DEATH\",title:\"Passion according to St John · Continued\",\n    paragraphs:passionRoleRows(\"GF-PASS-B\",payload.passion.postDeath,\n      payload.passion.voiceTurns.postDeath,[\"GF-PASS-330\"])\n  });\n  if(id===\"GF-SOP-400\")return freeze({\n    key:\"SOLEMN_PRAYERS_PREP\",title:\"The Solemn Prayers\",\n    // Printed 1962 p. 167 is a section heading, not a spoken text.\n    paragraphs:freeze([textRow(\"GF-SOP-PREP\",\"Orationes solemnes.\",\"RUBRIC\",[\"GF-SOP-400\"])])\n  });\n  if(id===\"GF-SOP-410\"){\n    // The first printed prayer begins \"Oremus, dilectissimi nobis ...\".\n    // The standalone section transition shows that *same* first prayer,\n    // not an invented earlier Oremus nor an empty card. K/R subsequently\n    // retain this same source-owned surface while posture advances.\n    const first=solemnPrayer(payload,payload.solemnPrayers[0].key,jewishPrayerVariant);\n    return freeze({\n      key:\"SOLEMN_PRAYER_01\",title:\"1. \"+first.title,\n      paragraphs:prayerRows(\"GF-SOP-01\",first.intention,first.prayer)\n    });\n  }\n  const sop=id.match(/^GF-SOP-(\\d\\d)-[KR]$/);\n  if(sop){\n    const n=Number(sop[1]);\n    const base=payload.solemnPrayers[n-1];\n    if(!base)throw new Error(\"Good Friday solemn prayer index missing \"+n);\n    const item=solemnPrayer(payload,base.key,jewishPrayerVariant);\n    return freeze({\n      key:\"SOLEMN_PRAYER_\"+sop[1],title:(n+\". \"+item.title),\n      paragraphs:prayerRows(\"GF-SOP-\"+sop[1],item.intention,item.prayer)\n    });\n  }\n  if(id===\"GF-XPREP-500\")return freeze({\n    key:\"CROSS_PREP\",title:\"Adoration of the Cross\",\n    paragraphs:freeze([textRow(\"GF-XPREP\",\"The Cross is prepared for the solemn unveiling.\",\"RUBRIC\",[\"GF-XPREP-500\"])])\n  });\n  if(id===\"GF-X-510\")return freeze({\n    key:\"UNVEILING_PREP\",title:\"Unveiling of the Cross\",\n    paragraphs:freeze([\n      textRow(\"GF-X-V\",payload.cross.unveiling.versicle,\"VERSICLE\",[\"GF-X-510\"]),\n      textRow(\"GF-X-R\",payload.cross.unveiling.response,\"RESPONSE\",[\"GF-X-510\"])\n    ])\n  });\n  const unveiling=id.match(/^GF-X-5([23])([123])$/);\n  if(unveiling){\n    const isKneel=unveiling[1]===\"2\";\n    const count=Number(unveiling[2]);\n    return freeze({\n      key:\"UNVEILING_\"+count,title:\"Unveiling of the Cross · \"+count+\" / 3\",\n      paragraphs:freeze([\n        textRow(\"GF-X-\"+count+\"-V\",payload.cross.unveiling.versicle,\"VERSICLE\"),\n        textRow(\"GF-X-\"+count+\"-R\",payload.cross.unveiling.response,\"RESPONSE\",[\"GF-X-52\"+count]),\n        ...(isKneel?[textRow(\"GF-X-\"+count+\"-S\",\"Adoratio in silentio.\",\"RUBRIC\")]:[])\n      ])\n    });\n  }\n  if(id.startsWith(\"GF-VEN-\"))return freeze({\n    key:\"CROSS_VENERATION\",title:\"Veneration of the Cross\",\n    paragraphs:freeze([\n      ...rows(\"GF-IMP-\",payload.cross.improperia,[\"GF-VEN-600\"]),\n      ...rows(\"GF-CRUCEM-\",payload.cross.crucemTuam,[\"GF-VEN-600\"]),\n      ...rows(\"GF-CRUX-\",payload.cross.cruxFidelis,[\"GF-VEN-600\"])\n    ])\n  });\n  if(id===\"GF-X-700\")return freeze({\n    key:\"CROSS_REPLACED\",title:\"The Cross is Replaced on the Altar\",\n    paragraphs:freeze([textRow(\"GF-X-700-T\",\"Crux super altare collocatur.\",\"RUBRIC\",[\"GF-X-700\"])])\n  });\n  if(id===\"GF-COM-800\")return freeze({\n    key:\"COMMUNION_PREP\",title:\"Communion of the Presanctified\",\n    paragraphs:freeze([textRow(\"GF-COM-800-T\",\"Praeparatio ad Communionem.\",\"RUBRIC\",[\"GF-COM-800\"])])\n  });\n  if(id===\"GF-COM-810\")return freeze({\n    key:\"SACRAMENT_RETURN\",title:\"Return of the Blessed Sacrament\",\n    paragraphs:rows(\"GF-COM-810-\",payload.cross.returnAntiphons,[\"GF-COM-810\"])\n  });\n  // Speaker ownership is display-only: the Good Friday Pater is recited by all,\n  // unlike the celebrant's introduction and Libera nos. No liturgical text changes.\n  if(id===\"GF-COM-820\"||id===\"GF-COM-830\")return freeze({\n    key:\"PATER_LIBERA\",title:\"Pater noster · Libera nos\",\n    paragraphs:freeze([\n      textRow(\"GF-COM-P-I\",payload.communion.paterIntro,\"TEXT\",[\"GF-COM-830\"],\"CELEBRANT\"),\n      textRow(\"GF-COM-P\",payload.communion.pater,\"TEXT\",[\"GF-COM-830\"],\"ALL\"),\n      textRow(\"GF-COM-L\",payload.communion.libera,\"TEXT\",[\"GF-COM-830\"],\"CELEBRANT\"),\n      textRow(\"GF-COM-A\",payload.communion.amen,\"RESPONSE\",[\"GF-COM-830\"],\"ALL\")\n    ])\n  });\n  if(id===\"GF-COM-840\")return freeze({\n    key:\"IMMEDIATE_COMMUNION_PREP\",title:\"Preparation for Holy Communion\",\n    paragraphs:freeze([\n      textRow(\"GF-COM-PER\",payload.communion.perceptio,\"TEXT\",[\"GF-COM-840\"],\"CELEBRANT\"),\n      textRow(\"GF-COM-DNSD\",payload.communion.priestDomineNonSumDignus,\"TEXT\",[\"GF-COM-840\"],\"CELEBRANT\",3),\n      textRow(\"GF-COM-CORP\",payload.communion.priestCommunion,\"TEXT\",[\"GF-COM-840\"],\"CELEBRANT\"),\n      // The printed Good Friday rubric calls for the deacon's confession.\n      // The full words are reused verbatim from canonical 1962 ministers'\n      // Confiteor AO.SM.B007, using 'tibi, pater' (not the priest's 'vobis').\n      textRow(\"GF-COM-CONF\",\"Et continuo diaconus facit confessionem.\",\"RUBRIC\",[\"GF-COM-840\"]),\n      ...payload.communion.deaconConfiteor.parts.map((part,i)=>textRow(\n        \"GF-COM-CONF-\"+(i+1),part.latin,\"TEXT\",[\"GF-COM-840\"],\"DEACON\")),\n      textRow(\"GF-COM-MIS\",payload.communion.misereatur,\"TEXT\",[\"GF-COM-840\"],\"CELEBRANT\"),\n      textRow(\"GF-COM-MIS-R\",\"Amen.\",\"RESPONSE\",[\"GF-COM-840\"],\"ALL\"),\n      textRow(\"GF-COM-IND\",payload.communion.indulgentiam,\"TEXT\",[\"GF-COM-840\"],\"CELEBRANT\"),\n      textRow(\"GF-COM-IND-R\",\"Amen.\",\"RESPONSE\",[\"GF-COM-840\"],\"ALL\"),\n      textRow(\"GF-COM-ECCE\",payload.communion.ecce,\"TEXT\",[\"GF-COM-840\"],\"CELEBRANT\"),\n      // 'Mox subdit ... quod iterum ac tertio repetit': the celebrant\n      // recites this three times, not a distinct communicants' response.\n      textRow(\"GF-COM-FDNSD\",payload.communion.faithfulDomineNonSumDignus,\"TEXT\",[\"GF-COM-840\"],\"CELEBRANT\",3)\n    ])\n  });\n  if(id===\"GF-COM-850\")return freeze({\n    key:\"PERSONAL_COMMUNION\",title:\"Holy Communion\",\n    // Distribution is a personal interaction, not another performance of\n    // the shared Ecce Agnus Dei / Domine non sum dignus from GF-COM-840.\n    paragraphs:freeze([\n      textRow(\"GF-COM-850-T\",\"Et procedit ad distributionem Communionis.\",\"RUBRIC\",[\"GF-COM-850\"])\n    ])\n  });\n  if(id===\"GF-COM-860\")return freeze({\n    key:\"COMMUNION_COMPLETE\",title:\"After Holy Communion\",\n    paragraphs:freeze([textRow(\"GF-COM-860-T\",\"Communio expleta.\",\"RUBRIC\",[\"GF-COM-860\"])])\n  });\n  if(id===\"GF-END-900\")return freeze({\n    key:\"CONCLUSION\",title:\"Concluding Prayers\",\n    paragraphs:rows(\"GF-END-\",payload.conclusion,[\"GF-END-900\"])\n  });\n  if(id===\"GF-END-910\")return freeze({\n    key:\"DEPARTURE\",title:\"Good Friday Rites Complete\",\n    paragraphs:freeze([textRow(\"GF-END-910-T\",\"Ministri discedunt in silentio.\",\"RUBRIC\",[\"GF-END-910\"])])\n  });\n  throw new Error(\"No Good Friday reader surface for \"+id);\n}\n\nfunction activeGraph(graph,{venerationMode,willReceiveCommunion}){\n  return freeze(graph.filter(row=>{\n    if(row.id===\"GF-VEN-650\")return venerationMode===\"CORPORATE_SILENT\";\n    if(/^GF-VEN-6[1-4]0$/.test(row.id)||row.id===\"GF-VEN-600\")return venerationMode===\"PERSONAL\";\n    if(row.id===\"GF-COM-850\")return willReceiveCommunion;\n    return true;\n  }));\n}\n\nexport function buildGoodFridayReader({\n  graph,payload,\n  jewishPrayerVariant=\"PRINTED_1962\",\n  venerationMode=\"PERSONAL\",\n  willReceiveCommunion=false,\n}={}){\n  validateGraph(graph);\n  validatePayload(payload);\n  if(!JEWISH_VARIANTS.has(jewishPrayerVariant))throw new Error(\"Unsupported Jewish-prayer variant\");\n  if(!VENERATION_MODES.has(venerationMode))throw new Error(\"Unsupported Cross-veneration mode\");\n  const active=activeGraph(graph,{venerationMode,willReceiveCommunion});\n  const steps=freeze(active.map((record,index)=>{\n    const surface=surfaceFor(record,payload,jewishPrayerVariant);\n    const previous=index?surfaceFor(active[index-1],payload,jewishPrayerVariant):null;\n    const personal=record.actor_scope===\"ORDINARY_FAITHFUL\"||record.actor_scope===\"COMMUNICANT\";\n    return freeze({\n      index,total:active.length,\n      recordId:record.id,phase:record.phase,triggerKey:record.trigger_key,\n      actorScope:record.actor_scope,personalState:record.personal_state??null,\n      branchCondition:record.branch_condition??null,objectState:record.object_state??null,\n      posture:record.posture_state??null,\n      action:record.action_state??null,\n      personalOnly:personal,\n      surfaceKey:surface.key,title:surface.title,paragraphs:surface.paragraphs,\n      cardUpdate:!previous||previous.key!==surface.key,\n    });\n  }));\n  return freeze({\n    schema:\"ao-r28-good-friday-reader-v1\",\n    ordinaryMassGraphActive:false,\n    sourceRecordCount:graph.length,\n    activeStepCount:steps.length,\n    jewishPrayerVariant,venerationMode,willReceiveCommunion,\n    steps,\n  });\n}\n\nexport function createGoodFridayReaderController(args={}){\n  const initial=buildGoodFridayReader(args);\n  let built=initial,index=0;\n  function project(){\n    const step=built.steps[index]??null;\n    return freeze({\n      schema:\"ao-r28-good-friday-reader-state-v1\",\n      supported:true,ordinaryMassGraphActive:false,\n      index,total:built.steps.length,\n      atStart:index===0,atEnd:index===built.steps.length-1,\n      step,\n      card:step?freeze({\n        id:step.surfaceKey,title:step.title,paragraphs:step.paragraphs,\n        cardUpdate:step.cardUpdate,\n      }):null,\n      posture:step?.posture??null,\n      action:step?.action??null,\n      personalOnly:Boolean(step?.personalOnly),\n      personalState:step?.personalState??null,\n      objectState:step?.objectState??null,\n      willReceiveCommunion:built.willReceiveCommunion,\n    });\n  }\n  function next(){index=Math.min(index+1,built.steps.length-1);return project()}\n  function previous(){index=Math.max(index-1,0);return project()}\n  function goToRecord(id){const hit=built.steps.findIndex(x=>x.recordId===id);if(hit>=0)index=hit;return project()}\n  function setWillReceiveCommunion(value){\n    // This is a personal choice, never inferred from the celebrant's\n    // Communion prayers or the appearance of Ecce Agnus Dei.\n    const nextChoice=value===true;\n    if(nextChoice===built.willReceiveCommunion)return project();\n    const previousId=built.steps[index]?.recordId??null;\n    const previousIndex=index;\n    built=buildGoodFridayReader({...args,willReceiveCommunion:nextChoice});\n    const same=built.steps.findIndex(step=>step.recordId===previousId);\n    // An opt-out while already on GF-COM-850 falls through to GF-COM-860.\n    const conclusion=built.steps.findIndex(step=>step.recordId===\"GF-COM-860\");\n    index=same>=0?same:previousId===\"GF-COM-850\"&&conclusion>=0?\n      conclusion:Math.min(previousIndex,built.steps.length-1);\n    return project();\n  }\n  return freeze({\n    schema:\"ao-r28-good-friday-reader-controller-v1\",\n    get built(){return built},\n    project,next,previous,goToRecord,setWillReceiveCommunion,\n  });\n}\n\nasync function readJson(fetchImpl,url,label){\n  const response=await fetchImpl(url);\n  if(!response?.ok)throw new Error(\"Unable to load \"+label+\" (\"+(response?.status??\"network\")+\")\");\n  const data=await response.json();\n  if(!data||typeof data!==\"object\")throw new Error(label+\" did not return JSON object\");\n  return data;\n}\n\nexport async function loadGoodFridayReaderData({fetchImpl=globalThis.fetch,baseUrl=import.meta.url}={}){\n  if(typeof fetchImpl!==\"function\")throw new TypeError(\"fetch implementation required\");\n  const payloadUrl=new URL(\"../../data/presentation/reader-good-friday.v1.json\",baseUrl);\n  const coreUrl=new URL(\"../../data/mass/special-days-core.v1.1.json\",baseUrl);\n  const [payload,core]=await Promise.all([\n    readJson(fetchImpl,payloadUrl,\"Good Friday payload\"),\n    readJson(fetchImpl,coreUrl,\"special-days core\"),\n  ]);\n  const graph=core?.graphs?.GF;\n  if(!Array.isArray(graph))throw new Error(\"Certified Good Friday graph unavailable\");\n  return freeze({payload,graph:freeze([...graph]),urls:freeze({payload:String(payloadUrl),core:String(coreUrl)})});\n}\n",
+    "h": "// R27 native Holy Thursday post-Mass reader.\n// Owns only the explicit HOLY_THURSDAY_POST following-action surface.\n// Mass ending deltas remain plan-owned and the recovered HT_POST graph owns state.\n\nfunction freeze(v){return Object.freeze(v)}\nfunction clean(v){const s=String(v??\"\").trim();return s||null}\nfunction row(id,kind,latin,sourceRecordId){\n  const text=clean(latin);\n  if(!text)throw new Error(\"Holy Thursday post-Mass reader text missing for \"+id);\n  return freeze({id,kind,latin:text,sourceRecordId});\n}\nconst REQUIRED=freeze([\"HT-TRN-010\",\"HT-TRN-020\",\"HT-TRN-030\",\"HT-TRN-040\",\"HT-STRIP-010\",\"HT-POST-900\"]);\n\nexport function buildHolyThursdayPostPayload({graph,payload}={}){\n  if(!Array.isArray(graph)||graph.length!==6)throw new Error(\"Certified six-record HT_POST graph required\");\n  if(payload?.schema!==\"ao-r27-holy-thursday-post-payload-v1\")throw new Error(\"Pinned Holy Thursday post-Mass payload required\");\n  const ids=new Set(graph.map(x=>x.id));\n  for(const id of REQUIRED)if(!ids.has(id))throw new Error(\"Holy Thursday post-Mass graph missing \"+id);\n  if((payload.pangeLingua??[]).length!==4)throw new Error(\"Holy Thursday requires four pre-Tantum Pange lingua stanzas\");\n  if((payload.tantumErgo??[]).length!==2)throw new Error(\"Holy Thursday requires Tantum ergo and Genitori\");\n  if((payload.stripping?.psalm21Pian??[]).length<10)throw new Error(\"Holy Thursday Pian Psalm 21 corpus is incomplete\");\n\n  const cards=freeze([\n    freeze({\n      id:\"HT-R01\",title:\"Translation of the Blessed Sacrament\",\n      sourceRecordIds:freeze([\"HT-TRN-010\"]),\n      actorScope:\"ALL_FAITHFUL\",posture:\"KNEEL\",\n      paragraphs:freeze(payload.pangeLingua.map((x,i)=>row(\"HT-R01-\"+String(i+1),\"TEXT\",x,\"HT-TRN-010\"))),\n      guide:\"Kneel as the Blessed Sacrament passes. Pange lingua accompanies the translation to the altar of repose.\"\n    }),\n    freeze({\n      id:\"HT-R02\",title:\"Follow to the Altar of Repose\",\n      sourceRecordIds:freeze([\"HT-TRN-020\"]),\n      actorScope:\"FAITHFUL_JOINING\",posture:\"LOCAL_OR_INHERIT\",paragraphs:freeze([]),\n      joiningState:freeze({\n        WAITING:freeze({posture:\"KNEEL\",action:\"WAIT_WHILE_BLESSED_SACRAMENT_PASSES\"}),\n        JOINING:freeze({posture:\"STAND_WALK\",action:\"FOLLOW_BEHIND\"}),\n        NOT_JOINING:freeze({posture:\"LOCAL_OR_INHERIT\",action:\"REMAIN_LOCAL\"}),\n      }),\n      guide:\"If joining the procession, stand only after the Blessed Sacrament has passed and follow behind. Otherwise retain the local posture.\"\n    }),\n    freeze({\n      id:\"HT-R03\",title:\"At the Altar of Repose\",\n      sourceRecordIds:freeze([\"HT-TRN-030\"]),\n      actorScope:\"ALL_FAITHFUL\",posture:\"KNEEL\",\n      paragraphs:freeze(payload.tantumErgo.map((x,i)=>row(\"HT-R03-\"+String(i+1),\"TEXT\",x,\"HT-TRN-030\"))),\n      guide:\"At the altar of repose, kneel while Tantum ergo and Genitori are sung.\"\n    }),\n    freeze({\n      id:\"HT-R04\",title:\"After the Reservation\",\n      sourceRecordIds:freeze([\"HT-TRN-040\"]),\n      actorScope:\"FAITHFUL_JOINING\",posture:\"LOCAL_OR_INHERIT\",paragraphs:freeze([]),\n      joiningState:freeze({\n        WAITING:freeze({posture:\"LOCAL_OR_INHERIT\",action:null}),\n        JOINING:freeze({posture:\"STAND_DOUBLE_KNEE_GENUFLECTION_STAND\",action:\"STAND_DOUBLE_KNEE_GENUFLECTION_STAND_RETURN\"}),\n        NOT_JOINING:freeze({posture:\"LOCAL_OR_INHERIT\",action:null}),\n      }),\n      guide:\"If you followed the procession, stand, make the appointed double-knee genuflection, and return. This is not imposed on those who did not join.\"\n    }),\n    freeze({\n      id:\"HT-R05\",title:\"Stripping of the Altars\",\n      sourceRecordIds:freeze([\"HT-STRIP-010\"]),\n      actorScope:\"ALL_FAITHFUL\",posture:\"LOCAL_OR_INHERIT\",\n      paragraphs:freeze([\n        row(\"HT-R05-A1\",\"TEXT\",payload.stripping?.antiphon,\"HT-STRIP-010\"),\n        ...(payload.stripping?.psalm21Pian??[]).map((x,i)=>row(\"HT-R05-P\"+String(i+1),\"TEXT\",x,\"HT-STRIP-010\")),\n        row(\"HT-R05-A2\",\"TEXT\",payload.stripping?.repeatAntiphon,\"HT-STRIP-010\"),\n      ]),\n      guide:\"Observe and pray during the stripping of the altars. No universal faithful posture is imposed by the recovered 1962 source.\"\n    }),\n    freeze({\n      id:\"HT-R06\",title:\"Holy Thursday Rites Complete\",\n      sourceRecordIds:freeze([\"HT-POST-900\"]),\n      actorScope:\"ALL\",posture:\"LOCAL_OR_INHERIT\",paragraphs:freeze([]),\n      handoff:\"POST_MASS_LIFECYCLE\",\n      guide:\"The post-Mass rite is complete. Continue to the post-Mass lifecycle.\"\n    }),\n  ]);\n  return freeze({schema:\"ao-r27-holy-thursday-post-reader-payload-v1\",readerPayloadComplete:true,cards});\n}\n\nexport function createHolyThursdayPostReaderController(args={}){\n  const built=buildHolyThursdayPostPayload(args);\n  let index=0;\n  let joiningState=\"WAITING\";\n  function state(){\n    const card=built.cards[index]??null;\n    const personal=card?.joiningState?.[joiningState]??null;\n    return freeze({\n      schema:\"ao-r27-holy-thursday-post-reader-state-v1\",\n      supported:true,index,total:built.cards.length,\n      atStart:index===0,atEnd:index===built.cards.length-1,\n      card,joiningState,\n      posture:personal?.posture??card?.posture??null,\n      action:personal?.action??null,\n      handoff:card?.handoff??null,\n    });\n  }\n  function next(){index=Math.min(index+1,built.cards.length-1);return state()}\n  function previous(){index=Math.max(0,index-1);return state()}\n  function goTo(cardId){const hit=built.cards.findIndex(x=>x.id===String(cardId));if(hit>=0)index=hit;return state()}\n  function setJoiningState(value){\n    const next=String(value??\"\").toUpperCase();\n    if(![\"WAITING\",\"JOINING\",\"NOT_JOINING\"].includes(next))throw new Error(\"Unsupported Holy Thursday joining state: \"+value);\n    joiningState=next;return state();\n  }\n  return freeze({\n    schema:\"ao-r27-holy-thursday-post-reader-controller-v1\",supported:true,cards:built.cards,\n    project:state,next,previous,goTo,setJoiningState\n  });\n}\n\nasync function readJson(fetchImpl,url,label){\n  const response=await fetchImpl(url);\n  if(!response?.ok)throw new Error(\"Unable to load \"+label+\" (\"+(response?.status??\"network\")+\")\");\n  const data=await response.json();\n  if(!data||typeof data!==\"object\")throw new Error(label+\" did not return JSON object\");\n  return data;\n}\nexport async function loadHolyThursdayPostReaderData({fetchImpl=globalThis.fetch,baseUrl=import.meta.url}={}){\n  if(typeof fetchImpl!==\"function\")throw new TypeError(\"fetch implementation required\");\n  const payloadUrl=new URL(\"../../data/presentation/reader-holy-thursday-post.v1.json\",baseUrl);\n  const extensionUrl=new URL(\"../../data/mass/special-days-extension.v1.3.json\",baseUrl);\n  const [payload,extension]=await Promise.all([\n    readJson(fetchImpl,payloadUrl,\"Holy Thursday post-Mass payload\"),\n    readJson(fetchImpl,extensionUrl,\"special-days extension\"),\n  ]);\n  const graph=extension?.graphs?.HT_POST;\n  if(!Array.isArray(graph))throw new Error(\"Certified HT_POST graph unavailable\");\n  return freeze({payload,graph:freeze([...graph]),urls:freeze({payload:String(payloadUrl),extension:String(extensionUrl)})});\n}\n",
+    "p": "// AO-INTEGRATION-006N — review-only Paschal octave and Holy Thursday composition.\nconst freeze=Object.freeze, K=x=>\"AO.SM.\"+x;\nconst req=(p,m)=>{if(!p)throw Error(m)};\nconst before=(s,a)=>{const i=s.indexOf(a);req(i>=0&&s.indexOf(a,i+1)<0,\"Source anchor drift: \"+a);return s.slice(0,i).trim()};\nconst owner=(raw,row,path,id,date)=>{req(raw?.date===date&&raw.status===\"ready\"&&raw.day?.main?.id===id&&raw.proper?.data?.sourcePath===path&&!raw.proper.data.inheritedProper,\"Exact source owner required\");req(row?.date===date&&row.principalId===id&&row.path===path,\"Corrected runtime owner mismatch\")};\nconst texts=(row)=>[row.primary,row.secondary,row.alternate].filter(Boolean).join(\"\\n\");\nexport function recoverPaschalVariants(batch,canon){\n const result={},witnesses=[];\n const witness=(lang,slot)=>{const a=canon.canon.filter(x=>x.language===lang&&x.slot===slot);req(a.length===1,\"Missing Canon witness\");return a[0].candidate.trim()};\n for(const [lang,name,sha,ci,hi,split,hEnd] of [\n [\"lat\",\"Latin\",\"607d4f170d72a889c1cdf329a6c501ff8b38b380\",142,127,\" Jesu Christi:\",\" Per Christum Dóminum nostrum. Amen.\"],\n [\"en\",\"English\",\"859cb9b6eb04bd15018e824ad8c5c941d63db9c8\",128,114,\" Jesus Christ:\",\" Through Christ our Lord. Amen.\"],\n [\"fr\",\"Francais\",\"57b1e0374bb42e877d5ac2f8853cf3fab875f8bd\",157,142,\" Jésus-Christ,\",\" Par le Christ notre Seigneur. Ainsi soit-il.\"]\n ]){\n  const a=Object.entries(batch.sources).filter(([u,x])=>x&&u.includes(\"DivinumOfficium/\")&&u.endsWith(\"/\"+name+\"/Ordo/Prefationes.txt\"));\n  req(a.length===1&&a[0][1].sha===sha,\"Pinned Paschal source mismatch \"+name);\n  const [url,file]=a[0],l=file.content.split(/\\r?\\n/);\n  req(l[ci-2]===\"[C-Pasc1962]\"&&l[hi-2]===\"[H-Pent]\",\"Named Canon sections changed\");\n  let commun=l[ci].replace(/^v\\. /,\"\").trim();\n  if(lang===\"fr\"){const alt=\" (la nuit de Pâques, on dit : la nuit très sainte)\";req(commun.includes(alt),\"French night/day marker missing\");commun=commun.replace(alt,\"\")}\n  const language=lang===\"lat\"?\"la\":lang;\n  const h=before(witness(language,\"HANC_IGITUR\").replace(/^v\\. /,\"\"),hEnd);\n  const c=before(commun,split);\n  req(lang===\"lat\"?c.includes(\"diem sacratíssimum\"):lang===\"en\"?c.includes(\"most holy day\"):c.includes(\"jour très saint\"),\"Paschal day marker missing\");\n  const hPart=l[hi].trim().replace(/[,:]\\s*$/,\"\");\n  const normalized=s=>s.normalize(\"NFD\").replace(/\\p{M}/gu,\"\").toLowerCase().replace(/[^\\p{L}\\p{N}]/gu,\"\");\n  req(normalized(h).includes(normalized(hPart)),\"Day Hanc supplement differs from Vigil witness: \"+lang);\n  result[lang]={communicantes:c,hanc:h};\n  witnesses.push({language:lang,url,blob:sha,communicantesLine0:ci,hancLine0:hi,sourceCommunicantes:l[ci],sourceHancSupplement:l[hi]});\n }\n const variants={};\n for(const [cue,field] of [[\"C0157\",\"communicantes\"],[\"C0161\",\"hanc\"]])variants[K(cue)]=freeze(Object.fromEntries(Object.entries(result).map(([k,v])=>[k,v[field]])));\n return freeze({variants:freeze(variants),witnesses:freeze(witnesses),reviewOnly:true});\n}\nexport function preparePaschalDay(raw,row,recovery,vigilVariants){\n const n=[\"2027-03-28\",\"2027-03-29\",\"2027-03-30\",\"2027-03-31\"].indexOf(raw?.date);\n req(n>=0,\"Date not recovered and qualified in 006K\");\n const path=\"Tempora/Pasc0-\"+n,id=\"tempora:Pasc0-\"+n+\":1:w\";\n owner(raw,row,path,id,raw.date);\n req(row.after?.profile===\"ordinary_mass\"&&row.after.gloria===true&&row.after.credo===true&&row.after.preface?.la?.includes(\"hac potíssimum die\"),\"Paschal day runtime variant missing\");\n req(vigilVariants?.[K(\"C0259\")]?.lat?.includes(\"allelúia, allelúia\")&&vigilVariants?.[K(\"C0260\")]?.lat?.includes(\"allelúia, allelúia\"),\"Verified Paschal dismissal required\");\n const proper=structuredClone(raw.proper.data);\n proper.preface={...row.after.preface};proper.showGloria=proper.hasGloria=true;proper.showCredo=proper.hasCredo=true;\n return freeze({proper,variants:freeze({...recovery.variants,[K(\"C0259\")]:vigilVariants[K(\"C0259\")],[K(\"C0260\")]:vigilVariants[K(\"C0260\")]}),sourcePath:path,sourceDate:raw.date,reviewOnly:true,publishable:false,readerLaunchAllowed:false});\n}\nexport function prepareHolyThursday(raw,row){\n owner(raw,row,\"Tempora/Quad6-4r\",\"tempora:Quad6-4r:1:w\",\"2027-03-25\");\n req(row.after?.profile===\"holy_thursday_1962\"&&row.after.gloria&&!row.after.credo,\"Holy Thursday profile mismatch\");\n const proper=structuredClone(raw.proper.data),rules=new Set(proper.sourceRules.split(\"\\n\"));\n for(const r of [\"Gloria\",\"Post Missam\",\"Maundi\",\"Ter miserere\",\"no Pax\",\"no Qui dixisti\",\"Benedicamus Domino\",\"no Benedictio\",\"no Ultima Evangelium\"])req(rules.has(r),\"Missing Holy Thursday rule \"+r);\n proper.preface={...row.after.preface};proper.riteProfile=row.after.profile;proper.showGloria=proper.hasGloria=true;proper.showCredo=proper.hasCredo=false;\n // Explicit editorial translation restoration, not claimed as a complete independent historical witness.\n const broken=\"et que celui qui triomphait sur un arbre par le Christ notre Seigneur.\";\n req(proper.preface.fr.includes(broken),\"French Holy Cross defect anchor drift\");\n proper.preface.fr=proper.preface.fr.replace(broken,\"et que celui qui triomphait sur un arbre fût lui aussi vaincu par le bois. Par le Christ notre Seigneur.\");\n const variants={\n [K(\"C0224\")]:{lat:\"Agnus Dei, qui tollis peccáta mundi: miserére nobis.\",en:\"Lamb of God, who takest away the sins of the world: have mercy on us.\",fr:\"Agneau de Dieu, qui enlevez les péchés du monde, ayez pitié de nous.\"},\n [K(\"C0259\")]:{lat:\"℣. Benedicámus Dómino.\",en:\"℣. Let us bless the Lord.\",fr:\"℣. Bénissons le Seigneur.\"}\n };\n return freeze({proper,variants:freeze(variants),reviewOnly:true,publishable:false,readerLaunchAllowed:false,sourcePath:proper.sourcePath,sourceDate:raw.date,editorialPrefaceRepair:true});\n}\nconst sid=c=>c.sourceSectionId??c.sectionId;\nfunction rebuild(model,cards,extra={}){\n const final=freeze(cards.map((c,i)=>freeze({...c,sequence:i+1,paragraphs:freeze(c.paragraphs??[]),blocks:freeze(c.blocks??[])})));\n const map=new Map(final.map(c=>[c.sectionId,c]));req(map.size===final.length,\"Duplicate reader card identity\");\n const at=n=>Number.isInteger(n)?final[n-1]??null:null;\n const neighbor=(id,d)=>at((map.get(id)?.sequence??NaN)+d);\n return freeze({...model,...extra,cards:final,totalCards:final.length,cardBySequence:at,previousCard:id=>neighbor(id,-1),nextCard:id=>neighbor(id,1),cardForEvent:undefined,reviewOnly:true,publishable:false,readerLaunchAllowed:false});\n}\nfunction filterBlocks(card,excluded,excludedCues=new Set()){\n if(!card.blocks?.length)return card;\n const paragraphs=[],blocks=[];\n for(const b of card.blocks){\n  if(excluded.has(b.blockId))continue;\n  const rows=(b.firstParagraphIndex==null?[]:card.paragraphs.slice(b.firstParagraphIndex,b.firstParagraphIndex+b.paragraphCount)).filter(p=>!(p.sourceCueIds??[]).some(c=>excludedCues.has(c)));\n  blocks.push({...b,firstParagraphIndex:rows.length?paragraphs.length:null,paragraphCount:rows.length});\n  paragraphs.push(...rows);\n }\n return {...card,paragraphs,blocks};\n}\nexport function composeHolyThursday({base,prepared,mode,language,curate,missal,includeSecondConfiteor=false}){\n req(base?.properSource===\"Tempora/Quad6-4r\"&&prepared?.sourcePath===base.properSource&&base.holyThursday&&base.credoOmitted,\"Original Holy Thursday model required\");\n req(base.presentationMode===mode&&[\"LIVE\",\"MISSAL\"].includes(mode)&&[\"en\",\"fr\"].includes(language)&&typeof includeSecondConfiteor===\"boolean\",\"Invalid presentation config\");\n const presentation=mode===\"LIVE\"?curate(base):missal(base,{language});\n const exclude=new Set([\"AO.SM.B003\",\"AO.SM.B069\",\"AO.SM.B092\",\"AO.SM.B093\",\"AO.SM.B094\",\"AO.SM.B095\"]);\n if(!includeSecondConfiteor)for(const b of [\"B077\",\"B078\",\"B079\"])exclude.add(K(b));\n const cues=new Set([\"AO.SM.C0126\",\"AO.SM.C0127\"]);\n const cards=[];\n for(const c of presentation.cards){\n  if(sid(c)===\"AO.CARD.030\"||sid(c)===\"AO.CARD.009\")continue;\n  let p=filterBlocks(c,exclude,cues);\n  if(!p.paragraphs.length&&c.blocks?.length&&sid(c)!==\"AO.CARD.008\")continue;\n  if(/Psalm 42/i.test(p.title))p={...p,title:\"At the Foot of the Altar · Introibo\"};\n  if(sid(c)===\"AO.CARD.028\"||p.blocks?.some(b=>b.blockId===K(\"B090\")))p={...p,title:language===\"fr\"?\"Benedicamus Domino · Conclusion\":\"Benedicamus Domino · Dismissal\"};\n  cards.push(p);\n }\n req(cards.some(c=>c.paragraphs.some(p=>p.sourceCueIds?.includes(K(\"C0261\")))),\"Placeat tibi must remain\");\n return rebuild(presentation,cards,{structureOwner:\"006N_REVIEW_HOLY_THURSDAY_\"+mode,sourceAuthorityModel:base,endingPolicy:freeze({blessingAllowed:false,lastGospelAllowed:false,followingRite:\"HOLY_THURSDAY_POST\"}),peaceExchangeAllowed:false,editorialPrefaceRepair:true});\n}\nexport function createHolyThursdayReviewSession({mass,post}){\n req(mass?.structureOwner?.startsWith(\"006N_REVIEW_HOLY_THURSDAY_\")&&post?.project()?.atStart,\"Exact review Mass and fresh native post controller required\");\n let stage=\"MASS\",index=0;\n const project=()=>stage===\"MASS\"?freeze({stage,card:mass.cards[index],index,total:mass.totalCards,atStart:index===0,atEnd:false,reviewOnly:true}):freeze({...post.project(),stage,reviewOnly:true});\n return freeze({project,next(){if(stage===\"POST\")post.next();else if(index===mass.totalCards-1)stage=\"POST\";else index++;return project()},previous(){if(stage===\"POST\"){if(post.project().atStart)stage=\"MASS\";else post.previous()}else index=Math.max(0,index-1);return project()},setJoiningState(value){req(stage===\"POST\",\"Procession preference only during following rite\");post.setJoiningState(value);return project()}});\n}\nexport function createGoodFridayPresentation({controller,language,mode,projectText}){\n req(controller?.built?.schema===\"ao-r28-good-friday-reader-v1\"&&[\"en\",\"fr\"].includes(language)&&[\"LIVE\",\"MISSAL\"].includes(mode),\"Native Good Friday controller required\");\n const project=()=>{\n  const state=controller.project(),s=state.step;\n  req(!state.ordinaryMassGraphActive&&s.recordId.startsWith(\"GF-\"),\"Non-Mass source identity required\");\n  const previous=controller.built.steps[s.index-1];\n  const boundary=!previous||previous.surfaceKey!==s.surfaceKey||previous.posture!==s.posture;\n  const rows=s.paragraphs.map(p=>{\n   const vernacular=language===\"fr\"?p.french??p.fr:p.english??p.en;\n   const role=p.speaker??null;\n   const projected=projectText({status:\"READY\",paragraphs:[{id:p.id,kind:p.kind,latin:p.latin,vernacular:vernacular??null,displayLanguage:vernacular&&[\"VERSICLE\",\"RESPONSE\"].includes(p.kind)?\"LATIN_CUE\":\"LATIN\",speakerRole:role,speakerEvidence:role?\"NATIVE_DISTINCT_RITE_SOURCE\":null,sourceCueIds:[]} ]})[0];\n   return freeze({...projected,sourceRecordIds:p.sourceIds??[],sourceVoiceRole:role,translationStatus:vernacular?\"SOURCE_TEXT_PRESENT\":\"LATIN_ONLY_REVIEW_GAP\",sourceBlockIndex:p.sourceBlockIndex??null,voiceSegmentIndex:p.voiceSegmentIndex??null});\n  });\n  return freeze({...state,mode,language,card:freeze({...state.card,id:s.recordId,surfaceId:s.surfaceKey,cardUpdate:boundary,paragraphs:freeze(rows),translationComplete:rows.every(r=>r.translationStatus===\"SOURCE_TEXT_PRESENT\")}),ordinaryMassGraphActive:false,massHandoffAllowed:false,expectedBell:null,reviewOnly:true,publishable:false,readerLaunchAllowed:false});\n };\n return freeze({project,next(){controller.next();return project()},previous(){controller.previous();return project()},goToRecord(id){controller.goToRecord(id);return project()},setWillReceiveCommunion(value){req(typeof value===\"boolean\",\"Explicit participation required\");controller.setWillReceiveCommunion(value);return project()}});\n}\n",
+    "a": "export function recoverCeremonialAuthority(vigilBatch,bilingualInput){\n const F=Object.freeze;\n const get=(sources,suffix,sha)=>{const a=Object.entries(sources).filter(([u,x])=>u.includes(\"DivinumOfficium/\")&&u.endsWith(suffix)&&x?.sha===sha);if(a.length!==1)throw Error(\"Pinned source required \"+suffix);return {url:a[0][0],blob:sha,lines:a[0][1].content.split(/\\r?\\n/)}};\n const ev=get(vigilBatch.sources,\"/Latin/Tempora/Quad6-6r.txt\",\"99bde667a9b0b2b70f5d7e50d5e7006f6483e73c\"),gf=get(bilingualInput.goodFriday.sources,\"/Latin/Tempora/Quad6-5r.txt\",\"42304b04375b189a573eba0dc0dd1cfc985864a0\");\n const anchor=(source,line,word)=>{if(!source.lines[line]?.includes(word))throw Error(\"Source drift \"+line+\" \"+word);return F({url:source.url,blob:source.blob,line0:line})};\n const E=(n,w)=>anchor(ev,n,w),G=(n,w)=>anchor(gf,n,w);\n const vest=(role,colour,garment,evidence,stage=\"EXPECTED_PHASE_NOT_OBSERVED\")=>F({role,colour,garment,evidence,stage});\n const act=(role,action,evidence,phase=\"EXPECTED_WITHIN_PHASE\")=>F({role,action,evidence,phase,iconStatus:\"SEMANTIC_ACTION_ONLY_NO_ASSET_CERTIFICATION\"});\n const vf=E(14,\"violacei coloris\"),vp=E(60,\"dalmatica albi coloris\"),vs=E(122,\"assumit violacea\"),vr=E(371,\"pluviale albi coloris\"),vm=E(406,\"paramentis albi coloris\");\n const g0=G(13,\"stolam nigram\"),g1=G(81,\"pluviale nigri coloris\"),g2=G(162,\"deponit pluviale\"),g3=G(370,\"paramenta violacea\");\n return F({\n  ev:{initial:[vest(\"CELEBRANT\",\"VIOLET\",\"COPE_AND_STOLE\",vf),vest(\"DEACON\",\"VIOLET\",\"DALMATIC_AND_STOLE\",vf),vest(\"SUBDEACON\",\"VIOLET\",\"TUNICLE\",vf)],\n   procession:[vest(\"CELEBRANT\",\"VIOLET\",\"COPE_AND_STOLE\",vf),vest(\"DEACON\",\"WHITE\",\"DALMATIC_AND_STOLE\",vp),vest(\"SUBDEACON\",\"VIOLET\",\"TUNICLE\",vf)],\n   prophecies:[vest(\"CELEBRANT\",\"VIOLET\",\"COPE_AND_STOLE\",vf),vest(\"DEACON\",\"VIOLET\",\"DALMATIC_AND_STOLE\",vs),vest(\"SUBDEACON\",\"VIOLET\",\"TUNICLE\",vf)],\n   renewal:[vest(\"CELEBRANT\",\"WHITE\",\"COPE_AND_STOLE\",vr),vest(\"DEACON\",null,null,vr,\"NOT_SPECIFIED_BY_TRANSITION_RUBRIC\"),vest(\"SUBDEACON\",null,null,vr,\"NOT_SPECIFIED_BY_TRANSITION_RUBRIC\")],\n   litanyII:[vest(\"SACRED_MINISTERS\",\"WHITE\",\"MASS_VESTMENTS\",vm,\"CHANGE_DURING_LITANY_NOT_INSTANTANEOUS\")],\n   mass:[vest(\"SACRED_MINISTERS\",\"WHITE\",\"MASS_VESTMENTS\",vm)],\n   actions:{\n    \"EV-FIRE-010\":[act(\"CELEBRANT\",\"BLESS_NEW_FIRE\",E(18,\"benedicit novum ignem\")),act(\"ACOLYTE\",\"PLACE_BLESSED_COALS_IN_THURIBLE\",E(26,\"ponit in thuribulo\")),act(\"CELEBRANT\",\"INCENSE_NEW_FIRE\",E(26,\"ter adolet incenso\"))],\n    \"EV-FIRE-020\":[act(\"CELEBRANT\",\"INSCRIBE_PASCHAL_CANDLE\",E(30,\"incidit crucem\")),act(\"DEACON\",\"PRESENT_INCENSE_GRAINS\",E(40,\"præbet celebranti grana\")),act(\"CELEBRANT\",\"INSERT_FIVE_INCENSE_GRAINS\",E(40,\"quinque grana\")),act(\"DEACON\",\"PRESENT_LIGHTED_CANDLE\",E(47,\"porrigit celebranti\")),act(\"CELEBRANT\",\"LIGHT_PASCHAL_CANDLE\",E(47,\"cereum accendit\"))],\n    \"EV-PROC-100\":[act(\"THURIFER\",\"LEAD_PROCESSION\",vp),act(\"SUBDEACON\",\"CARRY_PROCESSIONAL_CROSS\",vp),act(\"DEACON\",\"CARRY_PASCHAL_CANDLE\",vp)],\n    \"EV-EXS-200\":[act(\"DEACON\",\"REQUEST_BLESSING\",E(89,\"petit benedictionem\")),act(\"DEACON\",\"INCENSE_BOOK_AND_PASCHAL_CANDLE\",E(99,\"illum thurificat\")),act(\"DEACON\",\"CHANT_EXSULTET\",E(100,\"diaconus cantat\"))],\n    \"EV-FONT-420\":[act(\"CELEBRANT\",\"BLESS_BAPTISMAL_WATER\",E(265,\"In benedicenda aqua baptismali\"))],\n    \"EV-FONT-440\":[act(\"CELEBRANT_WITH_MINISTERS\",\"PROCEED_TO_SEPARATE_BAPTISTERY\",E(365,\"descenditur ad fontem\"))],\n    \"EV-FONT-450\":[act(\"THURIFER\",\"LEAD_WATER_PROCESSION\",E(347,\"præcedit thuriferarius\"),\"IN_CHURCH_FONT_ONLY\"),act(\"DEACON\",\"CARRY_BLESSED_WATER_UNLESS_ACOLYTES_CARRY\",E(347,\"diaconus cum vase\"),\"IN_CHURCH_FONT_ONLY\")],\n    \"EV-REN-500\":[act(\"CELEBRANT\",\"INCENSE_PASCHAL_CANDLE\",vr),act(\"CELEBRANT\",\"LEAD_BAPTISMAL_RENEWAL\",vr)],\n    \"EV-LIT2-600\":[act(\"SACRED_MINISTERS\",\"VEST_FOR_MASS_DURING_LITANY\",vm)],\n    \"EV-MASS-700\":[act(\"CELEBRANT\",\"REVERENCE_KISS_AND_INCENSE_ALTAR\",E(452,\"osculatur illud in medio\"))]\n   },chant:{lumen:E(64,\"cantat solus\"),exsultet:E(100,\"cantat præconium\"),canticles:E(135,\"cum suis canticis\"),litanyI:E(202,\"duobus cantoribus\"),font:E(347,\"interim cantatur\"),separate:E(365,\"prosequuntur cantum Litaniarum\"),litanyII:E(404,\"alteram partem Litaniarum\"),kyrie:E(452,\"cantores solemniter incipiunt Kyrie\"),gloria:E(471,\"pulsantur campanæ\"),alleluia:E(498,\"ter, elevando\"),verse:E(507,\"cantores prosequuntur\")}},\n  gf:{initial:[vest(\"CELEBRANT\",\"BLACK\",\"STOLE_OVER_ALB\",g0),vest(\"DEACON\",\"BLACK\",\"STOLE_OVER_ALB\",g0),vest(\"SUBDEACON\",null,\"ALB_NO_COLOURED_VESTMENT_SPECIFIED\",g0)],\n   prayers:[vest(\"CELEBRANT\",\"BLACK\",\"COPE\",g1),vest(\"DEACON\",\"BLACK\",\"DALMATIC\",g1),vest(\"SUBDEACON\",\"BLACK\",\"TUNICLE\",g1)],\n   adoration:[vest(\"CELEBRANT\",\"BLACK\",\"STOLE_OVER_ALB\",g2),vest(\"DEACON\",\"BLACK\",\"STOLE_OVER_ALB\",g2),vest(\"SUBDEACON\",null,\"ALB\",g2)],\n   communion:[vest(\"CELEBRANT\",\"VIOLET\",\"CHASUBLE_AND_STOLE\",g3),vest(\"DEACON\",\"VIOLET\",\"DALMATIC_AND_STOLE\",g3),vest(\"SUBDEACON\",\"VIOLET\",\"TUNICLE\",g3)],\n   actions:{\"GF-OPEN-020\":[act(\"CELEBRANT_AND_SACRED_MINISTERS\",\"PROSTRATE\",G(15,\"in faciem procumbunt\"))],\"GF-SOP-400\":[act(\"CELEBRANT\",\"ASSUME_BLACK_COPE\",g1),act(\"ACOLYTES\",\"PLACE_SINGLE_ALTAR_CLOTH\",g1)],\"GF-XPREP-500\":[act(\"SACRED_MINISTERS\",\"REMOVE_COPE_DALMATIC_TUNICLE\",g2)],\"GF-X-510\":[act(\"DEACON\",\"BRING_VEILED_CROSS\",G(163,\"diaconus cum Cruce\")),act(\"CELEBRANT\",\"RECEIVE_AND_PARTIALLY_UNVEIL_CROSS\",G(165,\"a summitate parum detegit\"))],\"GF-X-531\":[act(\"CELEBRANT\",\"UNVEIL_RIGHT_ARM_NEXT\",G(165,\"bracchium dextrum\"))],\"GF-X-532\":[act(\"CELEBRANT\",\"UNVEIL_ENTIRE_CROSS_NEXT\",G(165,\"detegit Crucem totaliter\"))],\"GF-X-533\":[act(\"CELEBRANT_THEN_SACRED_MINISTERS\",\"VENERATE_CROSS_WITH_THREE_GENUFLECTIONS\",G(173,\"ter repetita\"))],\"GF-X-700\":[act(\"ACOLYTES\",\"RETURN_CROSS_AND_CANDLES_TO_ALTAR\",G(369,\"reportatur ad altare\"))],\"GF-COM-800\":[act(\"SACRED_MINISTERS\",\"ASSUME_VIOLET_VESTMENTS\",g3),act(\"DEACON\",\"SPREAD_CORPORAL\",G(371,\"extendit corporale\"))],\"GF-COM-810\":[act(\"DEACON\",\"RETURN_BLESSED_SACRAMENT_WITH_WHITE_HUMERAL_VEIL\",G(373,\"velo humerali albi coloris\"))],\"GF-COM-820\":[act(\"DEACON\",\"PLACE_CIBORIUM_ON_CORPORAL\",G(382,\"super corporale\"))],\"GF-COM-840\":[act(\"CELEBRANT\",\"RECEIVE_COMMUNION\",G(403,\"sumit Corpus\")),act(\"DEACON\",\"RECITE_CONFITEOR\",G(404,\"diaconus facit confessionem\"))],\"GF-COM-860\":[act(\"CELEBRANT\",\"PURIFY_FINGERS_AND_RESERVE_CIBORIUM\",G(419,\"digitos abluit\"))]}},\n  reviewOnly:true,publishable:false,readerLaunchAllowed:false\n });\n}\n\nexport function decorateTriduumState({state,authority,form=\"SOLEMN\",fontMode=null}){\n const F=Object.freeze,step=state?.step,id=step?.recordId;\n if(!authority?.reviewOnly||authority.publishable!==false||!id||![\"SOLEMN\",\"SIMPLE_REVIEW\"].includes(form))throw Error(\"Native review state required\");\n let colour=[],actions=[],chant=[],status=\"NO_SPECIAL_CHANT_BOUND\",source=null;\n const rows=step.paragraphs??state.card?.paragraphs??[];\n const item=(row,role,kind,evidence)=>F({id:row.id,role,kind,latin:row.latin??row.primary,english:row.english??null,french:row.french??null,evidence,sourceRecordId:id,expectedNotObserved:true});\n const nativeRows=(filter,role,kind,evidence)=>rows.filter(filter).map(row=>item(row,typeof role===\"function\"?role(row):role,kind,evidence));\n if(id.startsWith(\"EV-\")){\n  const a=authority.ev;\n  colour=id===\"EV-MASS-700\"?a.mass:id===\"EV-LIT2-600\"?a.litanyII:id.startsWith(\"EV-REN-\")&&id!==\"EV-REN-490\"?a.renewal:id===\"EV-PROC-100\"||id.startsWith(\"EV-LUM-\")||id===\"EV-EXS-200\"?a.procession:id===\"EV-FIRE-010\"||id===\"EV-FIRE-020\"?a.initial:a.prophecies;\n  actions=a.actions[id]??[];\n  if(id.startsWith(\"EV-LUM-\")){source=a.chant.lumen;chant=nativeRows(()=>true,\"DEACON_AND_RESPONDERS\",\"DIALOGUE_GROUP\",source)}\n  if(id===\"EV-EXS-200\"){source=a.chant.exsultet;chant=nativeRows(()=>true,\"DEACON\",\"PROCLAMATION\",source)}\n  if(/^EV-LESS-0[234]-READ$/.test(id)){source=a.chant.canticles;chant=nativeRows(x=>x.kind===\"CANTICLE\",\"CANTICLE_PERFORMER_REVIEW\",\"CANTICLE\",source)}\n  if(id===\"EV-LIT1-400\"||id===\"EV-LIT2-600\"){source=id===\"EV-LIT1-400\"?a.chant.litanyI:a.chant.litanyII;chant=nativeRows(x=>[\"CANTORS\",\"ALL\"].includes(x.speaker),x=>x.speaker,\"LITANY\",source)}\n  if(id===\"EV-FONT-440\"){source=a.chant.separate;chant=nativeRows(x=>/-P[123]$/.test(x.id),\"PROCESSION_CHANT_PERFORMER_REVIEW\",\"SICUT_CERVUS\",source);status=\"PARALLEL_CHURCH_LITANY_CONTINUES_NOT_RETIMED\"}\n  if(id===\"EV-FONT-450\"&&fontMode===\"IN_CHURCH\"){source=a.chant.font;chant=nativeRows(x=>/-P[123]$/.test(x.id),\"PROCESSION_CHANT_PERFORMER_REVIEW\",\"SICUT_CERVUS\",source)}\n  if(id===\"EV-FONT-450\"&&fontMode===\"SEPARATE_BAPTISTERY\"){actions=[];status=\"SILENT_RETURN\"}\n  if(id===\"EV-MASS-700\"){source=a.chant.kyrie;chant=nativeRows(()=>true,\"CANTORS\",\"KYRIE_HANDOFF\",source)}\n }else if(id.startsWith(\"GF-\")){\n  const a=authority.gf;\n  colour=id.startsWith(\"GF-COM-\")||id.startsWith(\"GF-END-\")?a.communion:id.startsWith(\"GF-X\")||id.startsWith(\"GF-VEN-\")?a.adoration:id.startsWith(\"GF-SOP-\")?a.prayers:a.initial;\n  actions=a.actions[id]??[];\n }else throw Error(\"Unsupported native source event\");\n if(form!==\"SOLEMN\"){\n  // The simpler restored rite is not a mechanical transfer of every sacred-minister office.\n  colour=colour.filter(x=>x.role===\"CELEBRANT\"||x.role===\"SACRED_MINISTERS\").map(x=>F({...x,stage:\"SIMPLE_FORM_VESTMENT_REVIEW\"}));\n  actions=actions.filter(x=>x.role===\"CELEBRANT\").map(x=>F({...x,phase:\"SIMPLE_FORM_REVIEW\"}));\n  chant=chant.map(x=>F({...x,role:\"SIMPLE_FORM_PERFORMER_REVIEW\"}));\n }\n if(chant.length&&status===\"NO_SPECIAL_CHANT_BOUND\")status=\"EXPECTED_SEQUENCE_NOT_OBSERVED\";\n return F({...state,ceremonial:F({colour:F(colour),ministerActions:F(actions),schola:F(chant),scholaStatus:status,automaticAdvance:false,observed:false,formQualified:false,reviewOnly:true}),reviewOnly:true,publishable:false,readerLaunchAllowed:false});\n}\n\nexport function decorateHolyThursdayPost({state,language=\"en\"}){\n const F=Object.freeze,card=state?.card,id=card?.id;\n if(!/^HT-R0[1-6]$/.test(id)||![\"en\",\"fr\"].includes(language))throw Error(\"Native HT_POST required\");\n const source=card.sourceRecordIds?.[0];\n const row=(p,role,kind)=>F({id:p.id,latin:p.latin??p.primary,vernacular:p.secondary??null,role,kind,sourceRecordId:source,expectedNotObserved:true});\n const schola=id===\"HT-R01\"||id===\"HT-R03\"?card.paragraphs.map(p=>row(p,\"HYMN_PERFORMERS\",\"PROCESSION_HYMN\")):[];\n const psalm=id===\"HT-R05\"?card.paragraphs.map((p,i)=>row(p,i===0?\"CELEBRANT\":\"CLERICAL_RECITATION_REVIEW\",\"PSALM_21_PIAN\")):[];\n return F({...state,ceremonial:F({schola:F(schola),psalm:F(psalm),psalmTranslationHold:id===\"HT-R05\",scholaStatus:id===\"HT-R02\"?\"PROCESSION_CONTINUES_INDEPENDENT_OF_PERSONAL_JOINING\":id===\"HT-R04\"?\"RESERVATION_AND_SILENT_ADORATION\":id===\"HT-R05\"?\"STRIPPING_RECITATION_NOT_SCHOLA_ASSUMPTION\":schola.length?\"EXPECTED_SEQUENCE_NOT_OBSERVED\":\"NO_SPECIAL_CHANT_BOUND\",automaticAdvance:false,observed:false,reviewOnly:true}),reviewOnly:true,publishable:false,readerLaunchAllowed:false});\n}\n",
+    "b": "// 006O: source-aligned bilingual review surfaces. No translated voice segmentation is inferred.\nconst F=Object.freeze,req=(x,m)=>{if(!x)throw Error(m)};\nconst clean=s=>s.replace(/^(?:V|R|D|P|S|℣|℟)\\.\\s*/u,\"\").trim();\nconst slice=(l,a,b)=>l.slice(a,b+1).join(\"\\n\");\nconst languages=[\"lat\",\"en\",\"fr\"];\nexport function recoverBilingualRites(input,gfPayload,htPayload){\n req(input?.schema===\"AO_006O_RETAINED_SOURCE_INPUT_V1\"&&input.holyThursday?.principalId===\"tempora:Quad6-4r:1:w\"&&input.holyThursday.date===\"2027-03-25\"&&input.holyThursday.path===\"Tempora/Quad6-4r\"&&input.goodFriday?.principalId===\"tempora:Quad6-5r:1:bv\"&&input.goodFriday.date===\"2027-03-26\"&&input.goodFriday.path===\"Tempora/Quad6-5r\",\"Exact source owners required\");\n const lines={},provenance={};\n for(const [lang,name,sha] of [[\"lat\",\"Latin\",\"42304b04375b189a573eba0dc0dd1cfc985864a0\"],[\"en\",\"English\",\"fea19c65f7a3c322b7e3ffdd85d48cf96d83566c\"],[\"fr\",\"Francais\",\"62caff1a1ab3296210519280f9965dd59ccd9a38\"]]){\n  const matches=Object.entries(input.goodFriday.sources).filter(([u,x])=>u.endsWith(\"/\"+name+\"/Tempora/Quad6-5r.txt\")&&x.sha===sha);\n  req(matches.length===1,\"GF source identity mismatch \"+lang);\n  const [url,f]=matches[0];lines[lang]=f.content.split(/\\r?\\n/);provenance[lang]={url,blob:sha};\n }\n const e=lines.en,f=lines.fr,l=lines.lat;\n req(e[14]===\"!Osee 6:1-6\"&&f[21]===\"!Osee 6:1-6\"&&e[34]===\"!Exod 12:1-11\"&&f[45]===\"!Exodus 12:1-11\",\"GF reading anchors changed\");\n req(e[59].includes(\"all kneel\")&&f[73].includes(\"Hic genuflectitur\")&&l[76].includes(\"Hic genuflectitur\"),\"Passion death anchor changed\");\n const map={};\n function add(id,latin,en,fr,sourceRanges,status=\"ALIGNED_SOURCE_REVIEW\"){\n  req(!map[id]&&latin?.trim()&&en?.trim()&&fr?.trim(),\"Missing or repeated aligned row \"+id);\n  map[id]=F({id,latin,en,fr,sourceRanges,status});\n }\n const addLine=(id,latin,ei,fi,status)=>add(id,latin,clean(e[ei]),clean(f[fi]),{en:[ei,ei],fr:[fi,fi]},status);\n addLine(\"GF-OPEN-1\",gfPayload.opening.collect,8,14,\"SOURCE_CONCLUSION_DIFFERENCE_REVIEW\");\n addLine(\"GF-L1-T\",gfPayload.firstLesson.text,16,22);\n gfPayload.firstLesson.responsory.forEach((v,i)=>addLine(\"GF-L1-R\"+(i+1),v,19+i,26+i));\n for(const [id,latin,i,j] of [[\"GF-L1-O\",\"Oremus.\",26,35],[\"GF-L1-K\",\"Flectamus genua.\",27,36],[\"GF-L1-L\",\"Levate.\",28,37]])addLine(id,latin,i,j);\n add(\"GF-L1-C\",gfPayload.firstLesson.collect,clean(e[29]),clean(f[38]),{en:[29,30],fr:[38,39]},\"SOURCE_CONCLUSION_DIFFERENCE_REVIEW\");\n addLine(\"GF-L2-T\",gfPayload.secondLesson.text,36,46);\n gfPayload.secondLesson.responsory.forEach((v,i)=>addLine(\"GF-L2-R\"+(i+1),v,39+i,51+i));\n const startsE=[65,73,81,89,97,106,114,null,134],startsF=[81,89,97,105,113,121,129,null,150];\n for(let i=0;i<9;i++){\n  const n=String(i+1).padStart(2,\"0\"),p=gfPayload.solemnPrayers[i];\n  // Common invitation and actions are independently anchored to source.\n  for(const [suffix,latin,ei,fi] of [[\"O\",\"Oremus.\",66,82],[\"K\",\"Flectamus genua.\",67,83],[\"R\",\"Levate.\",68,84]])addLine(\"GF-SOP-\"+n+\"-\"+suffix,latin,ei,fi);\n  if(i===7)continue; // Historical and 2008 prayer texts must not be conflated.\n  const a=startsE[i],b=startsF[i];req(e[a].startsWith(\"V. Let us pray\")&&f[b].startsWith(\"V. Prions\"),\"Intercession anchor changed \"+n);\n  addLine(\"GF-SOP-\"+n+\"-I\",p.intention,a,b);\n  const end=a+(i===4?5:4);\n  add(\"GF-SOP-\"+n+\"-P\",p.prayer,clean(slice(e,a+4,end))+\"\\n\"+clean(e[end+1]),clean(f[b+4])+\"\\n\"+clean(f[b+5]),{en:[a+4,end+1],fr:[b+4,b+5]},\"SOURCE_CONCLUSION_DIFFERENCE_REVIEW\");\n }\n // The retained 2008 alternative has a different English conclusion from\n // the printed donor; preserve as a separate witness, not a row substitution.\n const variants={PRINTED_1962:{status:\"UNALIGNED_DISTINCT_VARIANT\"},HOLY_SEE_2008:{status:\"SOURCE_WITNESS_ONLY_CONCLUSION_REVIEW\",en:{intention:e[124],prayer:e[130]},fr:{intention:f[139],prayer:slice(f,145,146)},sourceRanges:{en:[[124,124],[130,130]],fr:[[139,139],[145,146]]}}};\n gfPayload.conclusion.forEach((p,i)=>add(\"GF-END-\"+(i+1),p,clean(e[320+4*i])+\"\\n\"+clean(e[321+4*i]),clean(f[369+4*i])+\"\\n\"+clean(f[370+4*i]),{en:[320+4*i,321+4*i],fr:[369+4*i,370+4*i]},\"SOURCE_CONCLUSION_DIFFERENCE_REVIEW\"));\n const passion={};\n for(const [key,ei,fi,li] of [[\"PASSION_BEFORE_DEATH\",58,72,75],[\"PASSION_AFTER_DEATH\",60,74,77]]){\n  req(e[ei].length>500&&f[fi].length>500&&l[li].length>500,\"Incomplete Passion witness\");\n  passion[key]=F({citation:gfPayload.passion.citation,lat:l[li],en:e[ei],fr:f[fi],sourceRanges:{lat:[li,li],en:[ei,ei],fr:[fi,fi]},alignment:\"PASSAGE_LEVEL_ONLY\",translatedVoiceAssignments:false});\n }\n const section=id=>{const a=input.holyThursday.sections.filter(x=>x.id===id);req(a.length===1,\"HT section missing \"+id);return Object.fromEntries(languages.map(lang=>[lang,a[0].text[lang].split(\"\\n\")]))};\n const m=section(\"Maundi\"),h=section(\"Post Missam\"),d=section(\"Denudatione altaris\");\n const mandatum=[];\n const ranges={lat:[[4,7],[11,14],[18,21],[25,29],[33,36],[40,42],[46,48],[52,66]],en:[[5,8],[13,16],[21,24],[29,32],[37,40],[45,47],[52,54],[58,72]],fr:[[10,14],[20,23],[28,31],[36,40],[45,48],[53,55],[60,62],[67,81]]};\n for(let i=0;i<8;i++){\n  const a=Object.fromEntries(languages.map(lang=>{const [start,end]=ranges[lang][i];return [lang,slice(m[lang],start,end)]}));\n  if(i===0){req(a.fr.includes(\"Et repetitur immediate\"),\"French antiphon rubric drift\");a.fr=a.fr.split(\"\\n\").filter(s=>!s.startsWith(\"Et repetitur immediate\")).join(\"\\n\")}\n  req(languages.every(lang=>a[lang].startsWith(i===7?\"℣.\":\"Ant.\")),\"Mandatum antiphon anchor mismatch \"+i);\n  mandatum.push(F({id:\"AO.HT.MANDATUM.A\"+(i+1),...a,sourceRanges:Object.fromEntries(languages.map(lang=>[lang,ranges[lang][i]])),mandatoryIfRiteCelebrated:i===7,alignment:\"ANTIPHON_GROUP\",sourceDifference:i===3?\"English repeat embedded in verse; preserve group-level alignment\":null}));\n }\n req(m.lat[70]===\"Pater noster…\"&&m.en[77]===\"$Pater noster\"&&m.fr[88]===\"$Pater noster\",\"Mandatum Pater boundary mismatch\");\n mandatum.push(F({id:\"AO.HT.MANDATUM.CONCLUSION\",lat:slice(m.lat,70,83),en:slice(m.en,77,88),fr:slice(m.fr,88,99),sourceRanges:{lat:[70,83],en:[77,88],fr:[88,99]},alignment:\"SOURCE_CONTROL_REVIEW\",sourceDifference:\"Pater reference and two missing translated final Pater responses; not expanded or certified\"}));\n const hymns=[];\n const starts={lat:[2,9,16,23,29,36],en:[1,8,15,22,28,35],fr:[4,11,18,25,32,39]};\n for(let i=0;i<6;i++){\n  const q=Object.fromEntries(languages.map(lang=>{const start=starts[lang][i],end=start+(i===5?6:5);req(h[lang][start].startsWith(\"℣.\"),\"Hymn stanza anchor drift\");return [lang,clean(slice(h[lang],start,end))]}));\n  const canonical=i<4?htPayload.pangeLingua[i]:htPayload.tantumErgo[i-4];\n  req(canonical,\"Native hymn missing\");hymns.push(F({id:i<4?\"HT-R01-\"+(i+1):\"HT-R03-\"+(i-3),latin:canonical,en:q.en,fr:q.fr,witnessLatin:q.lat,sourceRanges:Object.fromEntries(languages.map(lang=>[lang,[starts[lang][i],starts[lang][i]+(i===5?6:5)]]))}));\n }\n return F({map:F(map),passion:F(passion),variants:F(variants),mandatum:F(mandatum),hymns:F(hymns),provenance:F(provenance),psalm21:{status:\"PIAN_VULGATE_SOURCE_CONFLICT\",native:\"Pian\",alternate:\"Vulgate\",frenchWitnessAvailable:!!d.fr.join(\"\").trim(),displayTranslationAllowed:false},reviewOnly:true,publishable:false,readerLaunchAllowed:false});\n}\n// Preserve native Latin voice/event ownership. Nonaligned rows remain Latin-only;\n// parallel Passion text is displayed separately, never appended to each voice row.\nexport function bilingualGoodFriday({adapter,recovered,language}){\n req([\"en\",\"fr\"].includes(language)&&recovered.reviewOnly,\"Review-only locale required\");\n const project=()=>{\n  const s=adapter.project(),rows=s.card.paragraphs.map(p=>{\n   const a=recovered.map[p.id];if(!a||a.latin!==p.primary)return p;\n   return F({...p,secondary:a[language],translationStatus:a.status,sourceRanges:a.sourceRanges});\n  });\n  return F({...s,card:F({...s.card,paragraphs:F(rows),translationComplete:false,parallelPassion:recovered.passion[s.card.surfaceId]??null}),reviewOnly:true,publishable:false,readerLaunchAllowed:false});\n };\n return F({project,next(){adapter.next();return project()},previous(){adapter.previous();return project()},goToRecord(id){adapter.goToRecord(id);return project()},setWillReceiveCommunion(v){adapter.setWillReceiveCommunion(v);return project()}});\n}\nexport function bilingualHolyThursdayPost({controller,recovered,language}){\n req([\"en\",\"fr\"].includes(language)&&recovered.reviewOnly,\"Review-only locale required\");\n const map=new Map(recovered.hymns.map(x=>[x.id,x]));\n const project=()=>{const s=controller.project();return F({...s,card:F({...s.card,paragraphs:F(s.card.paragraphs.map(p=>{const a=map.get(p.id);return F({...p,primary:p.latin,secondary:a&&a.latin===p.latin?a[language]:null,translationStatus:a?\"ALIGNED_SOURCE_REVIEW\":\"LATIN_ONLY_REVIEW_GAP\"})}))}),reviewOnly:true,publishable:false,readerLaunchAllowed:false})};\n return F({project,next(){controller.next();return project()},previous(){controller.previous();return project()},setJoiningState(v){controller.setJoiningState(v);return project()}});\n}\n// Mandatum group panels remain attached to the original optional card.\nexport function attachMandatumWitnesses(model,recovered,language){\n req(model?.structureOwner?.startsWith(\"006N_REVIEW_HOLY_THURSDAY_\")&&[\"en\",\"fr\"].includes(language),\"Native Holy Thursday review required\");\n const cards=F(model.cards.map(c=>c.sectionId.includes(\"AO.HT.MANDATUM\")?F({...c,sourceTextPanels:F(recovered.mandatum.map(x=>F({id:x.id,latin:x.lat,vernacular:x[language],mandatoryIfRiteCelebrated:x.mandatoryIfRiteCelebrated??false,alignment:x.alignment,sourceDifference:x.sourceDifference??null}))),sourceTextComplete:false}):c));\n const byId=new Map(cards.map(c=>[c.sectionId,c])),at=n=>Number.isInteger(n)&&n>=1?cards[n-1]??null:null;\n return F({...model,cards,cardBySequence:at,previousCard:id=>byId.has(id)?at(byId.get(id).sequence-1):null,nextCard:id=>byId.has(id)?at(byId.get(id).sequence+1):null,reviewOnly:true,publishable:false,readerLaunchAllowed:false});\n}\n",
+    "u": "export function unifyGoodFriday({controller,language,mode,form,projectText,bilingual,chants,authority,registry,api}){\n const base=api.createGoodFridayPresentation({controller,language,mode,projectText});\n const texts=api.bilingualGoodFriday({adapter:base,recovered:bilingual,language});\n const adapter=api.ceremonialGoodFriday({adapter:texts,recovered:chants,language});\n const project=()=>{\n  const s=adapter.project();\n  const decorated=api.bindCeremonialIcons(api.decorateTriduumState({state:s,authority,form}),registry);\n  // Source chant rows already recovered by 006P, not the empty 006R GF chant lane.\n  const ceremonial=Object.freeze({...decorated.ceremonial,schola:s.card.scholaItinerary,scholaStatus:s.card.scholaActivity,bell:null,bellStatus:\"GOOD_FRIDAY_BELL_SILENCE\"});\n  return Object.freeze({...decorated,ceremonial,reviewOnly:true,publishable:false,readerLaunchAllowed:false});\n };\n return Object.freeze({project,next(){adapter.next();return project()},previous(){adapter.previous();return project()},goToRecord(id){adapter.goToRecord(id);return project()},setWillReceiveCommunion(v){adapter.setWillReceiveCommunion(v);return project()}});\n}\n\nexport function unifyHolyThursdayPost({controller,language,bilingual,api}){\n const adapter=api.bilingualHolyThursdayPost({controller,recovered:bilingual,language});\n const project=()=>{const s=adapter.project(),x=api.decorateHolyThursdayPost({state:s,language});\n return Object.freeze({...x,ceremonial:Object.freeze({...x.ceremonial,bell:null,bellStatus:\"HOLY_THURSDAY_POST_GLORIA_SILENCE\"}),reviewOnly:true,publishable:false,readerLaunchAllowed:false})};\n return Object.freeze({project,next(){adapter.next();return project()},previous(){adapter.previous();return project()},setJoiningState(v){adapter.setJoiningState(v);return project()}});\n}\n\nexport function unifyMandatum(model,bilingual,chants,language,api){\n return api.attachMandatumSequence(api.attachMandatumWitnesses(model,bilingual,language),chants,language);\n}\n",
+    "bb": "export function buildCeremonialBindings({inventory,canonical,lock}){\n const F=Object.freeze;\n if(inventory.schema!==\"ao-cross-rite-auditory-cues-review-v1\"||canonical.schema!==\"ao-mass-icon-canonical-set-v1\"||lock.schema!==\"ao-mass-final-icon-user-lock-v1\")throw Error(\"Pinned review registries required\");\n const denied=new Set([...lock.permanentlyRejectedExactArtwork.map(x=>x.id),...lock.previouslyExcludedExactArtwork]);\n const mapping={\n  \"CELEBRANT:RECEIVE_COMMUNION\":\"priest.action.receive_host\",\n  \"CELEBRANT:REVERENCE_KISS_AND_INCENSE_ALTAR\":null,\n  \"CELEBRANT:PURIFY_FINGERS_AND_RESERVE_CIBORIUM\":null,\n  \"CELEBRANT:BLESS_NEW_FIRE\":\"rite.new_fire\"\n };\n // Whole-phase scenes do not assert a particular gesture; composite actions are text-only.\n const bind=meaning=>{if(!meaning)return null;const x=canonical.meanings.find(x=>x.meaningId===meaning);if(!x||x.status!==\"locked\"||x.lockStatus!==\"approved\"||denied.has(x.assetId)||!x.path||!x.sha256)throw Error(\"Unapproved or excluded asset \"+meaning);return F({meaningId:meaning,assetId:x.assetId,path:x.path,sha256:x.sha256,userName:x.userName,lane:x.lane,reviewOnly:true})};\n const actions=Object.fromEntries(Object.entries(mapping).map(([k,v])=>[k,bind(v)]));\n const scenes={ \"EV-PROC-100\":bind(\"rite.procession\"),\"GF-X-510\":null,\"GF-VEN-600\":bind(\"rite.veneration_of_cross\") };\n const ordinary=inventory.ordinaryMass.map(x=>F({...x}));\n if(ordinary.length!==5||new Set(ordinary.map(x=>x.sourceCueId)).size!==5||!ordinary.every(x=>x.enableAfterHolyWeekTransition))throw Error(\"Ordinary inventory drift\");\n return F({actions:F(actions),scenes:F(scenes),altarBell:bind(\"bell.altar_bells\"),ordinary:F(ordinary),reviewOnly:true,publishable:false});\n}\n\nexport function bindCeremonialIcons(state,registry){\n const F=Object.freeze;\n if(!state?.ceremonial?.reviewOnly||!registry?.reviewOnly)throw Error(\"Review state required\");\n const c=state.ceremonial;\n const actions=c.ministerActions?.map(a=>F({...a,icon:registry.actions[a.role+\":\"+a.action]??null,iconStatus:registry.actions[a.role+\":\"+a.action]?\"USER_LOCKED_REFERENCE_REVIEW\":\"TEXT_ONLY_NO_EXACT_ASSET\"}))??[];\n const scene=registry.scenes[state.step?.recordId]??null;\n return F({...state,ceremonial:F({...c,ministerActions:F(actions),sceneIcon:scene}),reviewOnly:true,publishable:false,readerLaunchAllowed:false});\n}\n\nexport function projectVigilBellReview({session,model=null,activeCueId=null,form=null,communicantsPresent=null,registry,gloriaBellProjector}){\n const F=Object.freeze,empty=(reason)=>F({bell:null,cinematic:null,status:reason,observed:false,reviewOnly:true,publishable:false,readerLaunchAllowed:false});\n if(!registry?.reviewOnly||typeof gloriaBellProjector!==\"function\"||!session?.reviewOnly)throw Error(\"Review session required\");\n if(session.stage===\"VIGIL\")return empty(\"PRE_MASS_SILENCE\");\n if(session.stage!==\"MASS\"||model?.reviewOnly!==true||model.readerLaunchAllowed!==false||!model.structureOwner?.startsWith(\"006M_REVIEW_VIGIL_\")||model.massEntry!==\"KYRIE\"||!Array.isArray(model.cards))throw Error(\"Exact composed Vigil Mass required\");\n const card=model.cards[session.index];\n if(!card||card!==session.card)throw Error(\"Current card identity mismatch\");\n const cues=c=>new Set((c.paragraphs??[]).flatMap(r=>r.sourceCueIds??[]));\n if(!activeCueId||!cues(card).has(activeCueId))return empty(\"NO_EXACT_ACTIVE_CUE\");\n const gloria=\"AO.SM.C0053\",g=model.cards.findIndex(c=>cues(c).has(gloria));\n if(g<0||model.cards.filter(c=>cues(c).has(gloria)).length!==1)throw Error(\"Gloria ownership drift\");\n if(activeCueId===gloria){const p=gloriaBellProjector({distinctRite:\"EASTER_VIGIL\",massStarted:true,card});return F({...p,status:\"EXPECTED_GLORIA_RESTORATION\",icon:null,iconStatus:\"NO_CHURCH_BELL_ASSET_CERTIFIED\",observed:false,reviewOnly:true,publishable:false,readerLaunchAllowed:false})}\n const entry=registry.ordinary.find(x=>x.sourceCueId===activeCueId);\n if(!entry||session.index<=g)return empty(\"NO_POST_GLORIA_ORDINARY_BELL\");\n if(![\"SOLEMN\",\"MISSA_CANTATA_INCENSE\",\"MISSA_CANTATA_SIMPLE\"].includes(form))return empty(\"VIGIL_FORM_UNQUALIFIED\");\n if(entry.conditional===\"FAITHFUL_COMMUNICANTS_PRESENT\"&&communicantsPresent!==true)return empty(\"COMMUNICANTS_NOT_CONFIRMED\");\n return F({bell:F({cueId:entry.sourceCueId,label:entry.id,instrument:entry.instrument,canonicalEventIds:entry.canonicalEventIds,sourceTiming:F({rubricalWindow:entry.window,timingPrecision:entry.precision}),status:\"EXPECTED_NOT_OBSERVED\",actuallyHeard:\"UNKNOWN\",observedNow:false,notAnObservation:true,owner:\"REVIEW_ORDINARY_BELL_INVENTORY\",formEvidence:entry.forms[form]}),icon:registry.altarBell,cinematic:null,status:\"EXPECTED_POST_GLORIA_ORDINARY_BELL_REVIEW\",observed:false,reviewOnly:true,publishable:false,readerLaunchAllowed:false});\n}\n",
+    "ind": "export function projectVigilBellWithEvent({session,model=null,activeCueId=null,activeEventId=null,form=null,communicantsPresent=null,registry,gloriaBellProjector,authority,baseProjector}){\n const F=Object.freeze;\n if(typeof baseProjector!==\"function\")throw Error(\"Base bell projector required\");\n const base=baseProjector({session,model,activeCueId,form,communicantsPresent,registry,gloriaBellProjector});\n if(activeEventId==null)return base;\n const empty=status=>F({bell:null,cinematic:null,status,observed:false,reviewOnly:true,publishable:false,readerLaunchAllowed:false});\n if(activeEventId!==\"MC-COM-185\")return base;\n if(session.stage!==\"MASS\")return empty(\"PRE_MASS_SILENCE\");\n if(!authority?.reviewOnly||authority.event?.id!==\"MC-COM-185\"||authority.event.contentRef!==null||authority.event.conditions?.join(\"\")!==\"FAITHFUL_COMMUNICANTS_PRESENT\")throw Error(\"Exact non-text event authority required\");\n // C0225 is absent by rite. No replacement prayer cue, synthetic paragraph or card.\n const cards=model.cards,card=cards[session.index],has=(c,cue)=>c.paragraphs.some(p=>p.sourceCueIds?.includes(cue));\n if(cards.some(c=>has(c,\"AO.SM.C0225\")))throw Error(\"Suppressed Vigil peace prayer unexpectedly present\");\n const after=cards.findIndex(c=>has(c,\"AO.SM.C0227\")),before=cards.findIndex(c=>has(c,\"AO.SM.C0228\"));\n if(after<0||before<after)throw Error(\"Communion window source boundary absent\");\n if(session.index<after||session.index>before)return empty(\"OUTSIDE_COMMUNION_WARNING_WINDOW\");\n if(activeCueId!==null)return empty(\"INDEPENDENT_EVENT_NOT_PRAYER_CUE\");\n if(communicantsPresent!==true)return empty(\"COMMUNICANTS_NOT_CONFIRMED\");\n const supported=[\"SOLEMN\",\"MISSA_CANTATA_INCENSE\",\"MISSA_CANTATA_SIMPLE\"];\n if(!supported.includes(form))return empty(\"VIGIL_FORM_UNQUALIFIED\");\n const sound=authority.event.soundEvents[0];\n return F({bell:F({cueId:null,canonicalEventIds:F([authority.event.id]),label:\"BEFORE_FAITHFUL_COMMUNION\",instrument:sound.type,sourceTiming:F({rubricalWindow:sound.timing,timingPrecision:\"EXPLICIT_EVENT_WITHIN_RETAINED_PRAYER_CARD_WINDOW\",recommendedAnchor:sound.recommended_anchor.value}),owner:\"CANONICAL_COMMUNION_EVENT_REVIEW\",formEvidence:form===\"SOLEMN\"?authority.event.forms.SOLEMN:\"SUPPORTED_TRANSIENT_PROJECTION_REVIEW\",status:\"EXPECTED_NOT_OBSERVED\",observedNow:false,actuallyHeard:\"UNKNOWN\",notAnObservation:true}),icon:registry.altarBell,cinematic:null,status:\"EXPECTED_INDEPENDENT_COMMUNION_WARNING\",observed:false,reviewOnly:true,publishable:false,readerLaunchAllowed:false});\n}\n",
+    "vc": "export function recoverCeremonialChants(input,g,prior){\n const assert=(v,m)=>{if(!v)throw Error(m)},F=Object.freeze;\n assert(prior?.reviewOnly&&!prior.publishable,\"006O review required\");\n const lines={},sources={};\n for(const [lang,name,sha] of [[\"lat\",\"Latin\",\"42304b04375b189a573eba0dc0dd1cfc985864a0\"],[\"en\",\"English\",\"fea19c65f7a3c322b7e3ffdd85d48cf96d83566c\"],[\"fr\",\"Francais\",\"62caff1a1ab3296210519280f9965dd59ccd9a38\"]]){\n  const matches=Object.entries(input.goodFriday.sources).filter(([u,x])=>u.endsWith(\"/\"+name+\"/Tempora/Quad6-5r.txt\")&&x.sha===sha);\n  assert(matches.length===1,\"GF witness identity \"+lang);const [url,v]=matches[0];lines[lang]=v.content.split(/\\r?\\n/);sources[lang]={url,blob:sha};\n }\n const read=(lang,range)=>{if(range===null)return null;const [a,b]=Array.isArray(range)?range:[range,range];const q=lines[lang].slice(a,b+1);assert(q.length===b-a+1&&q.every(x=>x.trim()&&!/^\\s*[!_]/.test(x)),\"Invalid source text \"+lang+\":\"+a);return q.map(x=>x.replace(/^(?:V|R|Ant)\\.\\s*/u,\"\").trim()).join(\"\\n\")};\n const witness=(l,e,f)=>({lat:read(\"lat\",l),en:read(\"en\",e),fr:read(\"fr\",f),sourceRanges:{lat:l,en:e,fr:f}});\n const seq=[],map={};\n const add=(id,role,l,e,f,group,status=\"ALIGNED_SOURCE_REVIEW\",extra={})=>{assert(!seq.some(x=>x.id===id),\"Duplicate \"+id);seq.push(F({id,role,group,...witness(l,e,f),status,...extra}))};\n const native=(id,latin,l,e,f,status=\"ALIGNED_SOURCE_REVIEW\")=>{assert(!map[id]&&latin?.trim(),\"Native row missing \"+id);map[id]=F({id,latin,...witness(l,e,f),status})};\n assert(lines.lat[176]===\"!IMPROPERIA\"&&lines.en[207]===\"!CRUX FIDELIS\"&&lines.fr[260]===\"!CRUX FIDELIS\"&&lines.lat[356].includes(\"numquam omittenda\"),\"Ceremonial anchors drift\");\n for(let i=0;i<3;i++){\n  const l=167+2*i,e=144+3*i,f=165+2*i;\n  add(\"GF.SCHOLA.UNVEIL.\"+(i+1)+\".V\",\"CELEBRANT_WITH_MINISTERS\",l,e,f,\"UNVEILING\");\n  add(\"GF.SCHOLA.UNVEIL.\"+(i+1)+\".R\",\"SCHOLA_WITH_FAITHFUL\",l+1,e+1,f+1,\"UNVEILING\");\n  native(\"GF-X-\"+(i+1)+\"-V\",g.cross.unveiling.versicle,l,e,f,\"ALIGNED_SOURCE_REVIEW\");\n  native(\"GF-X-\"+(i+1)+\"-R\",g.cross.unveiling.response,l+1,e+1,f+1);\n }\n native(\"GF-X-V\",g.cross.unveiling.versicle,167,144,165);\n native(\"GF-X-R\",g.cross.unveiling.response,168,145,166);\n add(\"GF.SCHOLA.IMP.OPEN\",\"BOTH_CHOIRS\",179,155,177,\"IMPROPERIA\");\n native(\"GF-IMP-1\",g.cross.improperia[0],179,155,177);\n const major=[[180,156,178,[182,184,186,188,190,192],157,[180,182,184,186,188,190]],[194,164,192,[196,198,200,202,204,206],165,[194,196,198,200,202,204]],[208,172,206,[209,210,211,212,213,214],173,[207,208,209,210,211,212]]];\n for(let i=0;i<3;i++){\n  const [l,e,f,ls,es,fs]=major[i];\n  add(\"GF.SCHOLA.IMP.M\"+(i+1),\"BOTH_CHOIRS\",l,e,f,\"IMPROPERIA\");\n  native(\"GF-IMP-\"+[2,4,5][i],g.cross.improperia[[1,3,4][i]],l,e,f,i===0?\"ALIGNED_SOURCE_REVIEW\":\"ALIGNED_SOURCE_REVIEW\");\n  for(let j=0;j<6;j++)add(\"GF.SCHOLA.TRIS.\"+(i+1)+\".\"+(j+1),j%2?\"CHOIR_2\":\"CHOIR_1\",ls[j],es+j,fs[j],\"TRISAGION\",j===2||j===3?\"FRENCH_EXTRA_EPITHET_REVIEW\":\"ALIGNED_SOURCE_REVIEW\",{sungLanguage:j%2?\"lat\":\"grc\",roleEvidence:i===2?\"REPEATED_PATTERN_REVIEW\":\"EXPLICIT_CHOIR_MARKER\"});\n }\n // Combined native Trisagion has rubric lines between Latin/French turns.\n const tri=seq.filter(x=>x.group===\"TRISAGION\").slice(0,6);\n map[\"GF-IMP-3\"]=F({id:\"GF-IMP-3\",latin:g.cross.improperia[2],lat:tri.map(x=>x.lat).join(\"\\n\"),en:tri.map(x=>x.en).join(\"\\n\"),fr:tri.map(x=>x.fr).join(\"\\n\"),sourceRanges:tri.map(x=>x.sourceRanges),status:\"FRENCH_EXTRA_EPITHET_REVIEW\"});\n for(let i=0;i<9;i++){\n  const l=218+4*i,e=182+2*i,f=216+4*i;\n  add(\"GF.SCHOLA.IMP.MIN.\"+(i+1),\"CHOIR_1\",l,e,f,\"IMPROPERIA\");\n  native(\"GF-IMP-\"+(i+6),g.cross.improperia[i+5],l,e,f,i===3?\"FRENCH_WORDING_REVIEW\":\"ALIGNED_SOURCE_REVIEW\");\n  add(\"GF.SCHOLA.IMP.REP.\"+(i+1),\"CHOIR_2\",l+2,e+1,i===8?null:f+2,\"IMPROPERIA\",i===8?\"FRENCH_REFRAIN_MISSING\":\"ALIGNED_SOURCE_REVIEW\");\n }\n for(const [i,l,e,f,role] of [[1,254,201,251,\"BOTH_CHOIRS\"],[2,256,203,253,\"CHOIR_1\"],[3,258,203,255,\"CHOIR_2\"],[4,260,204,257,\"BOTH_CHOIRS\"]])add(\"GF.SCHOLA.CRUCEM.\"+i,role,l,e,f,\"CRUCEM_TUAM\",i===2||i===3?\"ENGLISH_COMBINED_VERSE_REVIEW\":\"ALIGNED_SOURCE_REVIEW\",i===2||i===3?{englishDisplayGroup:\"GF.CRUCEM.PS66\"}:{});\n native(\"GF-CRUCEM-1\",g.cross.crucemTuam[0],254,201,251);\n const ps=seq.filter(x=>x.group===\"CRUCEM_TUAM\").slice(1,3);\n map[\"GF-CRUCEM-2\"]=F({id:\"GF-CRUCEM-2\",latin:g.cross.crucemTuam[1],lat:ps.map(x=>x.lat).join(\"\\n\"),en:ps[0].en,fr:ps.map(x=>x.fr).join(\"\\n\"),sourceRanges:ps.map(x=>x.sourceRanges),status:\"ALIGNED_SOURCE_REVIEW\"});\n native(\"GF-CRUCEM-3\",g.cross.crucemTuam[2],260,204,257);\n add(\"GF.SCHOLA.CRUX.A0\",\"BOTH_CHOIRS\",265,209,262,\"CRUX_FIDELIS\");\n native(\"GF-CRUX-1\",g.cross.cruxFidelis[0],265,209,262);\n for(let i=0;i<10;i++){\n  const l=i===9?358:267+10*i,e=210+8*i,f=i===9?310:264+5*i;\n  const lr=[l,l+(i===9?6:5)],er=[e,e+(i===9?6:5)],fr=i===9?[f,f+1]:f;\n  add(\"GF.SCHOLA.CRUX.V\"+(i+1),\"CHOIR_1\",lr,er,fr,\"CRUX_FIDELIS\",i===9?\"DOXOLOGY_SOURCE_WORDING_REVIEW\":\"ALIGNED_SOURCE_REVIEW\",{mandatoryConclusion:i===9});\n  native(\"GF-CRUX-\"+(i+2),g.cross.cruxFidelis[i+1],lr,er,fr,i===9?\"DOXOLOGY_SOURCE_WORDING_REVIEW\":\"ALIGNED_SOURCE_REVIEW\");\n  add(\"GF.SCHOLA.CRUX.A\"+(i+1),\"CHOIR_2\",i===9?366:l+8,i===9?289:e+7,i===9?313:f+3,\"CRUX_FIDELIS\",\"ALIGNED_SOURCE_REVIEW\",{mandatoryConclusion:i===9});\n }\n for(let i=0;i<3;i++){add(\"GF.SCHOLA.RETURN.\"+(i+1),\"SCHOLA\",376+i,293+i,321+i,\"SACRAMENT_RETURN\");native(\"GF-COM-810-\"+(i+1),g.cross.returnAntiphons[i],376+i,293+i,321+i)}\n const c=g.communion;\n for(const [id,key,l,e,f,status] of [[\"P-I\",\"paterIntro\",385,301,330],[\"P\",\"pater\",387,303,332],[\"L\",\"libera\",390,305,335,\"NATIVE_LATIN_CONCLUSION_DIFFERENCE_REVIEW\"],[\"A\",\"amen\",392,307,337],[\"PER\",\"perceptio\",395,309,340],[\"DNSD\",\"priestDomineNonSumDignus\",398,311,343],[\"CORP\",\"priestCommunion\",402,314,347],[\"MIS\",\"misereatur\",405,null,350],[\"MIS-R\",\"amen\",407,null,352],[\"IND\",\"indulgentiam\",409,null,354,\"FRENCH_PRONOUN_DIFFERENCE_REVIEW\"],[\"IND-R\",\"amen\",411,null,356],[\"ECCE\",\"ecce\",413,null,358],[\"FDNSD\",\"faithfulDomineNonSumDignus\",415,null,360]])native(\"GF-COM-\"+id,c[key],l,e,f,status??(e===null?\"ENGLISH_WITNESS_MISSING\":\"ALIGNED_SOURCE_REVIEW\"));\n const mandatumSource=input.holyThursday.sections.find(x=>x.id===\"Maundi\");assert(mandatumSource,\"Mandatum witness missing\");\n const m=Object.fromEntries([\"lat\",\"en\",\"fr\"].map(k=>[k,mandatumSource.text[k].split(\"\\n\")]));\n const mandatum=[];\n const ranges=[[ [4,6,7],[5,7,8],[10,12,14] ],[[11,13,14],[13,15,16],[20,22,23]],[[18,20,21],[21,23,24],[28,30,31]],[[25,26,27,28,29],[29,30,null,31,32],[36,37,38,39,40]],[[33,35,36],[37,39,40],[45,47,48]],[[40,41,42],[45,46,47],[53,54,55]],[[46,47,48],[52,53,54],[60,61,62]], [Array.from({length:15},(_,i)=>52+i),Array.from({length:15},(_,i)=>58+i),Array.from({length:15},(_,i)=>67+i)]];\n for(let i=0;i<8;i++){\n  const [ls,es,fs]=ranges[i];\n  for(let j=0;j<ls.length;j++){\n   const row={id:\"AO.HT.MANDATUM.A\"+(i+1)+\".\"+(j+1),group:i+1,role:\"SCHOLA_OR_ASSISTING_CLERGY\",lat:m.lat[ls[j]],en:es[j]===null?null:m.en[es[j]],fr:m.fr[fs[j]],sourceRanges:{lat:ls[j],en:es[j],fr:fs[j]},mandatoryIfRiteCelebrated:i===7,status:i===3&&j===1?\"ENGLISH_EMBEDDED_REFRAIN_REVIEW\":i===3&&j===2?\"ENGLISH_REFRAIN_EMBEDDED_PREVIOUS_ROW\":\"ALIGNED_SOURCE_REVIEW\"};\n   assert(row.lat&&row.fr&&(row.en||row.status===\"ENGLISH_REFRAIN_EMBEDDED_PREVIOUS_ROW\"),\"Mandatum row missing\");mandatum.push(F(row));\n  }\n }\n const conclusion=Array.from({length:14},(_,i)=>F({id:\"AO.HT.MANDATUM.CONCLUSION.\"+(i+1),lat:m.lat[70+i],en:i<3?null:m.en[75+i],fr:i<3?null:m.fr[86+i],sourceRanges:{lat:70+i,en:i<3?null:75+i,fr:i<3?null:86+i},status:i<3?\"PATER_REFERENCE_OR_RESPONSE_UNRESOLVED\":\"ALIGNED_SOURCE_REVIEW\"}));\n return F({map:F(map),sequence:F(seq),mandatum:F(mandatum),mandatumConclusion:F(conclusion),provenance:F(sources),reviewOnly:true,publishable:false,readerLaunchAllowed:false});\n}\n\nexport function ceremonialGoodFriday({adapter,recovered,language}){\n const F=Object.freeze;if(![\"en\",\"fr\"].includes(language)||!recovered.reviewOnly||recovered.publishable)throw Error(\"Review only\");\n const project=()=>{const s=adapter.project();const id=s.step.recordId,group=id.startsWith(\"GF-VEN-\")?[\"IMPROPERIA\",\"TRISAGION\",\"CRUCEM_TUAM\",\"CRUX_FIDELIS\"]:id===\"GF-COM-810\"?[\"SACRAMENT_RETURN\"]:id===\"GF-X-510\"||/^GF-X-5[23][123]$/.test(id)?[\"UNVEILING\"]:[];\n const unveil=id===\"GF-X-510\"?1:/^GF-X-5[23][123]$/.test(id)?Number(id.at(-1)):null;\n const itinerary=recovered.sequence.filter(x=>group.includes(x.group)&& (x.group!==\"UNVEILING\"||x.id.startsWith(\"GF.SCHOLA.UNVEIL.\"+unveil+\".\"))).map(x=>x.id===\"GF.SCHOLA.CRUCEM.3\"?F({...x,en:null,englishContinuesPreviousDisplayGroup:true}):x);\n const rows=s.card.paragraphs.map(p=>{const a=recovered.map[p.id];return a&&a.latin===p.primary&&a[language]?F({...p,secondary:a[language],translationStatus:a.status,sourceRanges:a.sourceRanges}):p});\n return F({...s,card:F({...s.card,paragraphs:F(rows),translationComplete:false,scholaItinerary:F(itinerary),scholaTiming:\"SOURCE_ORDER_ONLY_NOT_OBSERVED\",scholaActivity:id===\"GF-VEN-650\"?\"SILENT_PERSONAL_ACTION_CHANT_HISTORY_ONLY\":\"EXPECTED_ITINERARY_NOT_OBSERVED\",scholaAutoAdvance:false}),reviewOnly:true,publishable:false,readerLaunchAllowed:false})};\n return F({project,next(){adapter.next();return project()},previous(){adapter.previous();return project()},goToRecord(id){adapter.goToRecord(id);return project()},setWillReceiveCommunion(v){adapter.setWillReceiveCommunion(v);return project()}})\n}\n\nexport function attachMandatumSequence(model,recovered,language){\n const F=Object.freeze;if(![\"en\",\"fr\"].includes(language)||!recovered.reviewOnly||!model?.structureOwner?.startsWith(\"006N_REVIEW_HOLY_THURSDAY_\"))throw Error(\"Review only\");\n const cards=F(model.cards.map(c=>c.sectionId.includes(\"AO.HT.MANDATUM\")?F({...c,scholaItinerary:recovered.mandatum,concludingPrayerWitnesses:recovered.mandatumConclusion,scholaTiming:\"SOURCE_ORDER_ONLY_NOT_OBSERVED\",scholaAutoAdvance:false,sourceTextComplete:false}):c));\n const byId=new Map(cards.map(c=>[c.sectionId,c])),at=n=>Number.isInteger(n)&&n>=1?cards[n-1]??null:null;\n return F({...model,cards,cardBySequence:at,previousCard:id=>byId.has(id)?at(byId.get(id).sequence-1):null,nextCard:id=>byId.has(id)?at(byId.get(id).sequence+1):null,reviewOnly:true,publishable:false,readerLaunchAllowed:false})\n}\n",
+    "canon": "// The Holy Week altar-bell silence is a distinct 1962 rite policy.\n// The canonical MC sound events remain the Ordinary Mass authority; this\n// overlay suppresses (rather than rewrites) them during Holy Thursday.\n// No source focus, card change, or chant clock proves a bell actually sounded.\nimport {holyThursdayCanonVariantsForProper} from \"./reader-holy-thursday-canon.js\";\n\nconst freeze=Object.freeze;\nconst REGULAR_BELL_CUES=new Set([\n \"AO.SM.C0145\",\"AO.SM.C0161\",\"AO.SM.C0174\",\"AO.SM.C0181\",\"AO.SM.C0225\"\n]);\nconst HT_GLORIA=\"AO.SM.C0053\";\nconst GLORIA_END=\"AO.SM.C0069\";\nconst SOURCE=freeze({\n holyThursday:\"Missale Romanum 1962, Feria V in Cena Domini, rubrica 7\",\n easterVigil:\"Missale Romanum 1962, Sabbato Sancto, Gloria rubric\",\n sourceGraph:\"data/mass/special-days-core.v1.1.json#mass_overlays.EASTER_VIGIL.modify_mc.MC-0013.insert_signal\",\n});\n\nfunction expectedGloriaBell(subject,cueId){\n return freeze({\n   cueId,label:\"CHURCH AND ALTAR BELLS\",detail:subject+\" · Gloria\",\n   soundClass:\"CHURCH_AND_ALTAR_BELLS\",instrument:\"CHURCH_AND_ALTAR_BELLS\",\n   status:\"EXPECTED_NOT_OBSERVED\",observedNow:false,actuallyHeard:\"UNKNOWN\",\n   notAnObservation:true,sourceOwner:\"1962_TRIDUUM_GLORIA_RUBRIC\",\n   owner:\"1962_TRIDUUM_GLORIA_RUBRIC\",canonicalEventIds:freeze([]),\n   sourceTiming:freeze({rubricalWindow:\"DURING_GLORIA\",\n     timingPrecision:\"EXPECTED_AT_GLORIA_OPENING_NOT_AUDIO_DETECTED\",\n     sourceClock:\"PRIEST_GLORIA_INTONATION\"}),\n   presentationHoldMs:2200,transient:true,authority:SOURCE,\n });\n}\nfunction bellCinema(subject,cueId){\n return freeze({\n  id:\"TRIDUUM:GLORIA:\"+cueId,kind:\"BELL\",\n  title:\"BELLS\",subtitle:subject+\" · GLORIA\",cueId,\n  transient:true,durationMs:2200,\n  owner:\"1962_TRIDUUM_GLORIA_RUBRIC\",canonicalAuthority:false,\n  observedNow:false,notAnObservation:true,\n });\n}\nexport function isCertifiedHolyThursdayMass(resolvedMass){\n return Boolean(holyThursdayCanonVariantsForProper(resolvedMass));\n}\n\n/**\n * Normal Mass-reader cue projection. Holy Thursday has a source-authenticated\n * Proper (Tempora/Quad6-4r); no Gregorian-date or title-only heuristics.\n * Before its Gloria, ordinary Mass bell cues cannot yet occur. At the exact\n * priest's Gloria opening we show an expected church+altar-bells indicator.\n * Once the Gloria ends, all ordinary altar-bell icons are suppressed:\n * wooden clapper is a *different* instrument, not bells.svg.\n *\n * Priest elevation cinematics and explicit rubric-stage observations remain\n * valid and independent: only their bell channel is suppressed.\n */\nexport function projectHolyThursdayBell({\n resolvedMass=null,cueId=null,expectedBell=null,expectedCinematic=null,\n}={}){\n const id=String(cueId??\"\");\n if(!isCertifiedHolyThursdayMass(resolvedMass))\n   return freeze({applies:false,bell:expectedBell,cinematic:expectedCinematic,\n    owner:\"ORDINARY_MASS_SOUND_EVENTS\",instrument:null,\n    suppressed:false});\n if(id===HT_GLORIA)\n   return freeze({applies:true,bell:expectedGloriaBell(\"HOLY THURSDAY\",id),\n     cinematic:bellCinema(\"HOLY THURSDAY\",id),\n     owner:\"1962_HOLY_THURSDAY_GLORIA\",instrument:\"CHURCH_AND_ALTAR_BELLS\",\n     suppressed:false});\n const afterGloria=/^AO\\.SM\\.C\\d{4}$/.test(id)&&\n   Number(id.slice(-4))>Number(GLORIA_END.slice(-4));\n if(afterGloria && REGULAR_BELL_CUES.has(id))\n   return freeze({applies:true,bell:null,cinematic:expectedCinematic,\n     owner:\"1962_HOLY_THURSDAY_POST_GLORIA_BELL_SILENCE\",\n     instrument:\"WOODEN_CLAPPER_CUSTOM_NOT_OBSERVED\",suppressed:true});\n return freeze({applies:true,bell:expectedBell,cinematic:expectedCinematic,\n   owner:\"1962_HOLY_THURSDAY_NO_SPECIAL_BELL_AT_THIS_CUE\",\n   instrument:null,suppressed:false});\n}\n\n/** The composite Vigil owns its Mass separately from the Ordinary LIVE cue\n * controller. This projection is an expected Gloria milestone on its existing\n * actual Mass card, never the preceding fire, Exsultet, prophecies, or Litany.\n * It intentionally does NOT invent an observed sound or other five Mass bells.\n */\nexport function projectEasterVigilGloriaBell({\n distinctRite=null,massStarted=false,card=null,\n}={}){\n if(distinctRite!==\"EASTER_VIGIL\"||massStarted!==true||!card)\n   return freeze({applies:false,bell:null,cinematic:null,\n     owner:\"NO_VIGIL_GLORIA_IN_CURRENT_RITE\"});\n const cues=new Set((card.paragraphs??[]).flatMap(row=>\n   row.sourceCueIds??(row.id?[row.id]:[])));\n if(!cues.has(HT_GLORIA))\n   return freeze({applies:true,bell:null,cinematic:null,\n     owner:\"1962_EASTER_VIGIL_MASS_NOT_GLORIA\"});\n return freeze({applies:true,bell:expectedGloriaBell(\"EASTER VIGIL\",HT_GLORIA),\n   cinematic:bellCinema(\"EASTER VIGIL\",HT_GLORIA),\n   owner:\"1962_EASTER_VIGIL_GLORIA_BELLS_RETURN\",\n   instrument:\"CHURCH_AND_ALTAR_BELLS\"});\n}\n\nexport const TRIDUUM_BELL_AUTHORITY=freeze({\n source:SOURCE,holyThursdayGloriaCue:HT_GLORIA,\n ordinaryBellCueIds:freeze([...REGULAR_BELL_CUES]),\n easterVigilGraphSignal:\"CHURCH_BELLS_AT_GLORIA\",\n expectedNotHeard:true,woodenClapperIsNotAltarBell:true,\n});\n"
+  },
+  "registry": {
+    "actions": {
+      "CELEBRANT:RECEIVE_COMMUNION": {
+        "meaningId": "priest.action.receive_host",
+        "assetId": "ea_priest_communion_host_original",
+        "path": "assets/active/mass-final/ea_priest_communion_host.svg",
+        "sha256": "bf3cd28d3aa565f7122d7b9c4dd0c74793c60ccdd2b1de086e6a9a86839f4b5e",
+        "userName": "Priest Communion Host",
+        "lane": "priest_action",
+        "reviewOnly": true
+      },
+      "CELEBRANT:REVERENCE_KISS_AND_INCENSE_ALTAR": null,
+      "CELEBRANT:PURIFY_FINGERS_AND_RESERVE_CIBORIUM": null,
+      "CELEBRANT:BLESS_NEW_FIRE": {
+        "meaningId": "rite.new_fire",
+        "assetId": "ref_124334",
+        "path": "assets/active/mass-final/ref_124334.png",
+        "sha256": "e29d263bace345933f0ba54e68f8b922bbb61c50b6e0d8817cf611298f0a26d7",
+        "userName": "Easter Vigil fire blessing",
+        "lane": "special_rite",
+        "reviewOnly": true
+      }
+    },
+    "scenes": {
+      "EV-PROC-100": {
+        "meaningId": "rite.procession",
+        "assetId": "v46_priest_procession_rich",
+        "path": "assets/active/mass-v46/priest_procession_rich.svg",
+        "sha256": "ebafa7d32487c33f89de852bf951b0669093f60b5a279fce2e377aaa6f7d209d",
+        "userName": "Procession (begining, end of mass)",
+        "lane": "special_rite",
+        "reviewOnly": true
+      },
+      "GF-X-510": null,
+      "GF-VEN-600": {
+        "meaningId": "rite.veneration_of_cross",
+        "assetId": "study_goodfriday_v3",
+        "path": "assets/active/mass-final/study_goodfriday_v3.png",
+        "sha256": "a1111ec7af65bd32dc64b04dc048f6f0c46ba4827f29e2366b5c33e4fc8ab565",
+        "userName": "Good Friday cross veneration",
+        "lane": "special_rite",
+        "reviewOnly": true
+      }
+    },
+    "altarBell": {
+      "meaningId": "bell.altar_bells",
+      "assetId": "bells",
+      "path": "assets/active/mass-v46/bells.svg",
+      "sha256": "d2df09c0aae8d7762450c9f4ef60d105b85db2a2cd8012914d6f85baad5cb699",
+      "userName": "Altar bells",
+      "lane": "bell",
+      "reviewOnly": true
+    },
+    "ordinary": [
+      {
+        "id": "SANCTUS",
+        "sourceCueId": "AO.SM.C0145",
+        "canonicalEventIds": [
+          "MC-SAN-020"
+        ],
+        "instrument": "ALTAR_BELL",
+        "window": "PRIEST_RECITES_SANCTUS",
+        "precision": "SUNG_SCHOLA_CLOCK_INDEPENDENT",
+        "law": "PRESCRIBED_WITH_LOCAL_PATTERN",
+        "soundStatus": "EXPECTED_NOT_HEARD",
+        "forms": {
+          "LOW": "CERTIFIED_MC_GRAPH",
+          "MISSA_CANTATA_SIMPLE": "SUPPORTED_TRANSIENT_PROJECTION",
+          "MISSA_CANTATA_INCENSE": "SUPPORTED_TRANSIENT_PROJECTION",
+          "SOLEMN": "CERTIFIED_MC_GRAPH"
+        },
+        "conditional": "NONE",
+        "enableAfterHolyWeekTransition": true,
+        "sources": [
+          "roman1962",
+          "toFari"
+        ]
+      },
+      {
+        "id": "BEFORE_CONSECRATION",
+        "sourceCueId": "AO.SM.C0161",
+        "canonicalEventIds": [
+          "MC-CAN-070"
+        ],
+        "instrument": "ALTAR_BELL",
+        "window": "SHORTLY_BEFORE_CONSECRATION",
+        "precision": "HANC_IGITUR_COMMON_ANCHOR_NOT_EXACT_WORD",
+        "law": "PRESCRIBED_WITH_FLEXIBLE_ANCHOR",
+        "soundStatus": "EXPECTED_NOT_HEARD",
+        "forms": {
+          "LOW": "CERTIFIED_MC_GRAPH",
+          "MISSA_CANTATA_SIMPLE": "SUPPORTED_TRANSIENT_PROJECTION",
+          "MISSA_CANTATA_INCENSE": "SUPPORTED_TRANSIENT_PROJECTION",
+          "SOLEMN": "CERTIFIED_MC_GRAPH"
+        },
+        "conditional": "NONE",
+        "enableAfterHolyWeekTransition": true,
+        "sources": [
+          "roman1962",
+          "toFari"
+        ]
+      },
+      {
+        "id": "HOST_ELEVATION",
+        "sourceCueId": "AO.SM.C0174",
+        "canonicalEventIds": [
+          "MC-CNS-030",
+          "MC-CNS-040"
+        ],
+        "instrument": "ALTAR_BELL",
+        "window": "GENUFLECTION_AND_ELEVATION_WINDOW",
+        "precision": "PRIEST_AND_SERVER_OBSERVATIONS_SEPARATE",
+        "law": "PRESCRIBED_ELEVATION_OPTIONAL_THREE_STROKE_DISTRIBUTION",
+        "soundStatus": "EXPECTED_NOT_HEARD",
+        "forms": {
+          "LOW": "CERTIFIED_MC_GRAPH",
+          "MISSA_CANTATA_SIMPLE": "SUPPORTED_TRANSIENT_PROJECTION",
+          "MISSA_CANTATA_INCENSE": "SUPPORTED_TRANSIENT_PROJECTION",
+          "SOLEMN": "CERTIFIED_MC_GRAPH"
+        },
+        "conditional": "NONE",
+        "enableAfterHolyWeekTransition": true,
+        "sources": [
+          "roman1962",
+          "toFari"
+        ]
+      },
+      {
+        "id": "CHALICE_ELEVATION",
+        "sourceCueId": "AO.SM.C0181",
+        "canonicalEventIds": [
+          "MC-CNS-100",
+          "MC-CNS-110"
+        ],
+        "instrument": "ALTAR_BELL",
+        "window": "GENUFLECTION_AND_ELEVATION_WINDOW",
+        "precision": "PRIEST_AND_SERVER_OBSERVATIONS_SEPARATE",
+        "law": "PRESCRIBED_ELEVATION_OPTIONAL_THREE_STROKE_DISTRIBUTION",
+        "soundStatus": "EXPECTED_NOT_HEARD",
+        "forms": {
+          "LOW": "CERTIFIED_MC_GRAPH",
+          "MISSA_CANTATA_SIMPLE": "SUPPORTED_TRANSIENT_PROJECTION",
+          "MISSA_CANTATA_INCENSE": "SUPPORTED_TRANSIENT_PROJECTION",
+          "SOLEMN": "CERTIFIED_MC_GRAPH"
+        },
+        "conditional": "NONE",
+        "enableAfterHolyWeekTransition": true,
+        "sources": [
+          "roman1962",
+          "toFari"
+        ]
+      },
+      {
+        "id": "BEFORE_FAITHFUL_COMMUNION",
+        "sourceCueId": "AO.SM.C0225",
+        "canonicalEventIds": [
+          "MC-COM-185"
+        ],
+        "instrument": "ALTAR_BELL",
+        "window": "SHORTLY_BEFORE_FAITHFUL_COMMUNION",
+        "precision": "CUSTOMARY_ONE_OR_THREE_STROKES_AT_DOMINE_NON_SUM_DIGNUS",
+        "law": "CONDITIONAL_ON_FAITHFUL_COMMUNION",
+        "soundStatus": "EXPECTED_NOT_HEARD",
+        "forms": {
+          "LOW": "SOURCE_NOT_CERTIFIED_IN_MC_GRAPH_REVIEW_REQUIRED",
+          "MISSA_CANTATA_SIMPLE": "SUPPORTED_TRANSIENT_PROJECTION",
+          "MISSA_CANTATA_INCENSE": "SUPPORTED_TRANSIENT_PROJECTION",
+          "SOLEMN": "CERTIFIED_MC_GRAPH"
+        },
+        "conditional": "FAITHFUL_COMMUNICANTS_PRESENT",
+        "enableAfterHolyWeekTransition": true,
+        "sources": [
+          "roman1962",
+          "toFari"
+        ]
+      }
+    ],
+    "reviewOnly": true,
+    "publishable": false
+  },
+  "authority": {
+    "ev": {
+      "initial": [
+        {
+          "role": "CELEBRANT",
+          "colour": "VIOLET",
+          "garment": "COPE_AND_STOLE",
+          "evidence": {
+            "url": "https://raw.githubusercontent.com/DivinumOfficium/divinum-officium/126a07f91ede04664108abb6fb20ace3f4de14b9/web/www/missa/Latin/Tempora/Quad6-6r.txt",
+            "blob": "99bde667a9b0b2b70f5d7e50d5e7006f6483e73c",
+            "line0": 14
+          },
+          "stage": "EXPECTED_PHASE_NOT_OBSERVED"
+        },
+        {
+          "role": "DEACON",
+          "colour": "VIOLET",
+          "garment": "DALMATIC_AND_STOLE",
+          "evidence": {
+            "url": "https://raw.githubusercontent.com/DivinumOfficium/divinum-officium/126a07f91ede04664108abb6fb20ace3f4de14b9/web/www/missa/Latin/Tempora/Quad6-6r.txt",
+            "blob": "99bde667a9b0b2b70f5d7e50d5e7006f6483e73c",
+            "line0": 14
+          },
+          "stage": "EXPECTED_PHASE_NOT_OBSERVED"
+        },
+        {
+          "role": "SUBDEACON",
+          "colour": "VIOLET",
+          "garment": "TUNICLE",
+          "evidence": {
+            "url": "https://raw.githubusercontent.com/DivinumOfficium/divinum-officium/126a07f91ede04664108abb6fb20ace3f4de14b9/web/www/missa/Latin/Tempora/Quad6-6r.txt",
+            "blob": "99bde667a9b0b2b70f5d7e50d5e7006f6483e73c",
+            "line0": 14
+          },
+          "stage": "EXPECTED_PHASE_NOT_OBSERVED"
+        }
+      ],
+      "procession": [
+        {
+          "role": "CELEBRANT",
+          "colour": "VIOLET",
+          "garment": "COPE_AND_STOLE",
+          "evidence": {
+            "url": "https://raw.githubusercontent.com/DivinumOfficium/divinum-officium/126a07f91ede04664108abb6fb20ace3f4de14b9/web/www/missa/Latin/Tempora/Quad6-6r.txt",
+            "blob": "99bde667a9b0b2b70f5d7e50d5e7006f6483e73c",
+            "line0": 14
+          },
+          "stage": "EXPECTED_PHASE_NOT_OBSERVED"
+        },
+        {
+          "role": "DEACON",
+          "colour": "WHITE",
+          "garment": "DALMATIC_AND_STOLE",
+          "evidence": {
+            "url": "https://raw.githubusercontent.com/DivinumOfficium/divinum-officium/126a07f91ede04664108abb6fb20ace3f4de14b9/web/www/missa/Latin/Tempora/Quad6-6r.txt",
+            "blob": "99bde667a9b0b2b70f5d7e50d5e7006f6483e73c",
+            "line0": 60
+          },
+          "stage": "EXPECTED_PHASE_NOT_OBSERVED"
+        },
+        {
+          "role": "SUBDEACON",
+          "colour": "VIOLET",
+          "garment": "TUNICLE",
+          "evidence": {
+            "url": "https://raw.githubusercontent.com/DivinumOfficium/divinum-officium/126a07f91ede04664108abb6fb20ace3f4de14b9/web/www/missa/Latin/Tempora/Quad6-6r.txt",
+            "blob": "99bde667a9b0b2b70f5d7e50d5e7006f6483e73c",
+            "line0": 14
+          },
+          "stage": "EXPECTED_PHASE_NOT_OBSERVED"
+        }
+      ],
+      "prophecies": [
+        {
+          "role": "CELEBRANT",
+          "colour": "VIOLET",
+          "garment": "COPE_AND_STOLE",
+          "evidence": {
+            "url": "https://raw.githubusercontent.com/DivinumOfficium/divinum-officium/126a07f91ede04664108abb6fb20ace3f4de14b9/web/www/missa/Latin/Tempora/Quad6-6r.txt",
+            "blob": "99bde667a9b0b2b70f5d7e50d5e7006f6483e73c",
+            "line0": 14
+          },
+          "stage": "EXPECTED_PHASE_NOT_OBSERVED"
+        },
+        {
+          "role": "DEACON",
+          "colour": "VIOLET",
+          "garment": "DALMATIC_AND_STOLE",
+          "evidence": {
+            "url": "https://raw.githubusercontent.com/DivinumOfficium/divinum-officium/126a07f91ede04664108abb6fb20ace3f4de14b9/web/www/missa/Latin/Tempora/Quad6-6r.txt",
+            "blob": "99bde667a9b0b2b70f5d7e50d5e7006f6483e73c",
+            "line0": 122
+          },
+          "stage": "EXPECTED_PHASE_NOT_OBSERVED"
+        },
+        {
+          "role": "SUBDEACON",
+          "colour": "VIOLET",
+          "garment": "TUNICLE",
+          "evidence": {
+            "url": "https://raw.githubusercontent.com/DivinumOfficium/divinum-officium/126a07f91ede04664108abb6fb20ace3f4de14b9/web/www/missa/Latin/Tempora/Quad6-6r.txt",
+            "blob": "99bde667a9b0b2b70f5d7e50d5e7006f6483e73c",
+            "line0": 14
+          },
+          "stage": "EXPECTED_PHASE_NOT_OBSERVED"
+        }
+      ],
+      "renewal": [
+        {
+          "role": "CELEBRANT",
+          "colour": "WHITE",
+          "garment": "COPE_AND_STOLE",
+          "evidence": {
+            "url": "https://raw.githubusercontent.com/DivinumOfficium/divinum-officium/126a07f91ede04664108abb6fb20ace3f4de14b9/web/www/missa/Latin/Tempora/Quad6-6r.txt",
+            "blob": "99bde667a9b0b2b70f5d7e50d5e7006f6483e73c",
+            "line0": 371
+          },
+          "stage": "EXPECTED_PHASE_NOT_OBSERVED"
+        },
+        {
+          "role": "DEACON",
+          "colour": null,
+          "garment": null,
+          "evidence": {
+            "url": "https://raw.githubusercontent.com/DivinumOfficium/divinum-officium/126a07f91ede04664108abb6fb20ace3f4de14b9/web/www/missa/Latin/Tempora/Quad6-6r.txt",
+            "blob": "99bde667a9b0b2b70f5d7e50d5e7006f6483e73c",
+            "line0": 371
+          },
+          "stage": "NOT_SPECIFIED_BY_TRANSITION_RUBRIC"
+        },
+        {
+          "role": "SUBDEACON",
+          "colour": null,
+          "garment": null,
+          "evidence": {
+            "url": "https://raw.githubusercontent.com/DivinumOfficium/divinum-officium/126a07f91ede04664108abb6fb20ace3f4de14b9/web/www/missa/Latin/Tempora/Quad6-6r.txt",
+            "blob": "99bde667a9b0b2b70f5d7e50d5e7006f6483e73c",
+            "line0": 371
+          },
+          "stage": "NOT_SPECIFIED_BY_TRANSITION_RUBRIC"
+        }
+      ],
+      "litanyII": [
+        {
+          "role": "SACRED_MINISTERS",
+          "colour": "WHITE",
+          "garment": "MASS_VESTMENTS",
+          "evidence": {
+            "url": "https://raw.githubusercontent.com/DivinumOfficium/divinum-officium/126a07f91ede04664108abb6fb20ace3f4de14b9/web/www/missa/Latin/Tempora/Quad6-6r.txt",
+            "blob": "99bde667a9b0b2b70f5d7e50d5e7006f6483e73c",
+            "line0": 406
+          },
+          "stage": "CHANGE_DURING_LITANY_NOT_INSTANTANEOUS"
+        }
+      ],
+      "mass": [
+        {
+          "role": "SACRED_MINISTERS",
+          "colour": "WHITE",
+          "garment": "MASS_VESTMENTS",
+          "evidence": {
+            "url": "https://raw.githubusercontent.com/DivinumOfficium/divinum-officium/126a07f91ede04664108abb6fb20ace3f4de14b9/web/www/missa/Latin/Tempora/Quad6-6r.txt",
+            "blob": "99bde667a9b0b2b70f5d7e50d5e7006f6483e73c",
+            "line0": 406
+          },
+          "stage": "EXPECTED_PHASE_NOT_OBSERVED"
+        }
+      ],
+      "actions": {
+        "EV-FIRE-010": [
+          {
+            "role": "CELEBRANT",
+            "action": "BLESS_NEW_FIRE",
+            "evidence": {
+              "url": "https://raw.githubusercontent.com/DivinumOfficium/divinum-officium/126a07f91ede04664108abb6fb20ace3f4de14b9/web/www/missa/Latin/Tempora/Quad6-6r.txt",
+              "blob": "99bde667a9b0b2b70f5d7e50d5e7006f6483e73c",
+              "line0": 18
+            },
+            "phase": "EXPECTED_WITHIN_PHASE",
+            "iconStatus": "SEMANTIC_ACTION_ONLY_NO_ASSET_CERTIFICATION"
+          },
+          {
+            "role": "ACOLYTE",
+            "action": "PLACE_BLESSED_COALS_IN_THURIBLE",
+            "evidence": {
+              "url": "https://raw.githubusercontent.com/DivinumOfficium/divinum-officium/126a07f91ede04664108abb6fb20ace3f4de14b9/web/www/missa/Latin/Tempora/Quad6-6r.txt",
+              "blob": "99bde667a9b0b2b70f5d7e50d5e7006f6483e73c",
+              "line0": 26
+            },
+            "phase": "EXPECTED_WITHIN_PHASE",
+            "iconStatus": "SEMANTIC_ACTION_ONLY_NO_ASSET_CERTIFICATION"
+          },
+          {
+            "role": "CELEBRANT",
+            "action": "INCENSE_NEW_FIRE",
+            "evidence": {
+              "url": "https://raw.githubusercontent.com/DivinumOfficium/divinum-officium/126a07f91ede04664108abb6fb20ace3f4de14b9/web/www/missa/Latin/Tempora/Quad6-6r.txt",
+              "blob": "99bde667a9b0b2b70f5d7e50d5e7006f6483e73c",
+              "line0": 26
+            },
+            "phase": "EXPECTED_WITHIN_PHASE",
+            "iconStatus": "SEMANTIC_ACTION_ONLY_NO_ASSET_CERTIFICATION"
+          }
+        ],
+        "EV-FIRE-020": [
+          {
+            "role": "CELEBRANT",
+            "action": "INSCRIBE_PASCHAL_CANDLE",
+            "evidence": {
+              "url": "https://raw.githubusercontent.com/DivinumOfficium/divinum-officium/126a07f91ede04664108abb6fb20ace3f4de14b9/web/www/missa/Latin/Tempora/Quad6-6r.txt",
+              "blob": "99bde667a9b0b2b70f5d7e50d5e7006f6483e73c",
+              "line0": 30
+            },
+            "phase": "EXPECTED_WITHIN_PHASE",
+            "iconStatus": "SEMANTIC_ACTION_ONLY_NO_ASSET_CERTIFICATION"
+          },
+          {
+            "role": "DEACON",
+            "action": "PRESENT_INCENSE_GRAINS",
+            "evidence": {
+              "url": "https://raw.githubusercontent.com/DivinumOfficium/divinum-officium/126a07f91ede04664108abb6fb20ace3f4de14b9/web/www/missa/Latin/Tempora/Quad6-6r.txt",
+              "blob": "99bde667a9b0b2b70f5d7e50d5e7006f6483e73c",
+              "line0": 40
+            },
+            "phase": "EXPECTED_WITHIN_PHASE",
+            "iconStatus": "SEMANTIC_ACTION_ONLY_NO_ASSET_CERTIFICATION"
+          },
+          {
+            "role": "CELEBRANT",
+            "action": "INSERT_FIVE_INCENSE_GRAINS",
+            "evidence": {
+              "url": "https://raw.githubusercontent.com/DivinumOfficium/divinum-officium/126a07f91ede04664108abb6fb20ace3f4de14b9/web/www/missa/Latin/Tempora/Quad6-6r.txt",
+              "blob": "99bde667a9b0b2b70f5d7e50d5e7006f6483e73c",
+              "line0": 40
+            },
+            "phase": "EXPECTED_WITHIN_PHASE",
+            "iconStatus": "SEMANTIC_ACTION_ONLY_NO_ASSET_CERTIFICATION"
+          },
+          {
+            "role": "DEACON",
+            "action": "PRESENT_LIGHTED_CANDLE",
+            "evidence": {
+              "url": "https://raw.githubusercontent.com/DivinumOfficium/divinum-officium/126a07f91ede04664108abb6fb20ace3f4de14b9/web/www/missa/Latin/Tempora/Quad6-6r.txt",
+              "blob": "99bde667a9b0b2b70f5d7e50d5e7006f6483e73c",
+              "line0": 47
+            },
+            "phase": "EXPECTED_WITHIN_PHASE",
+            "iconStatus": "SEMANTIC_ACTION_ONLY_NO_ASSET_CERTIFICATION"
+          },
+          {
+            "role": "CELEBRANT",
+            "action": "LIGHT_PASCHAL_CANDLE",
+            "evidence": {
+              "url": "https://raw.githubusercontent.com/DivinumOfficium/divinum-officium/126a07f91ede04664108abb6fb20ace3f4de14b9/web/www/missa/Latin/Tempora/Quad6-6r.txt",
+              "blob": "99bde667a9b0b2b70f5d7e50d5e7006f6483e73c",
+              "line0": 47
+            },
+            "phase": "EXPECTED_WITHIN_PHASE",
+            "iconStatus": "SEMANTIC_ACTION_ONLY_NO_ASSET_CERTIFICATION"
+          }
+        ],
+        "EV-PROC-100": [
+          {
+            "role": "THURIFER",
+            "action": "LEAD_PROCESSION",
+            "evidence": {
+              "url": "https://raw.githubusercontent.com/DivinumOfficium/divinum-officium/126a07f91ede04664108abb6fb20ace3f4de14b9/web/www/missa/Latin/Tempora/Quad6-6r.txt",
+              "blob": "99bde667a9b0b2b70f5d7e50d5e7006f6483e73c",
+              "line0": 60
+            },
+            "phase": "EXPECTED_WITHIN_PHASE",
+            "iconStatus": "SEMANTIC_ACTION_ONLY_NO_ASSET_CERTIFICATION"
+          },
+          {
+            "role": "SUBDEACON",
+            "action": "CARRY_PROCESSIONAL_CROSS",
+            "evidence": {
+              "url": "https://raw.githubusercontent.com/DivinumOfficium/divinum-officium/126a07f91ede04664108abb6fb20ace3f4de14b9/web/www/missa/Latin/Tempora/Quad6-6r.txt",
+              "blob": "99bde667a9b0b2b70f5d7e50d5e7006f6483e73c",
+              "line0": 60
+            },
+            "phase": "EXPECTED_WITHIN_PHASE",
+            "iconStatus": "SEMANTIC_ACTION_ONLY_NO_ASSET_CERTIFICATION"
+          },
+          {
+            "role": "DEACON",
+            "action": "CARRY_PASCHAL_CANDLE",
+            "evidence": {
+              "url": "https://raw.githubusercontent.com/DivinumOfficium/divinum-officium/126a07f91ede04664108abb6fb20ace3f4de14b9/web/www/missa/Latin/Tempora/Quad6-6r.txt",
+              "blob": "99bde667a9b0b2b70f5d7e50d5e7006f6483e73c",
+              "line0": 60
+            },
+            "phase": "EXPECTED_WITHIN_PHASE",
+            "iconStatus": "SEMANTIC_ACTION_ONLY_NO_ASSET_CERTIFICATION"
+          }
+        ],
+        "EV-EXS-200": [
+          {
+            "role": "DEACON",
+            "action": "REQUEST_BLESSING",
+            "evidence": {
+              "url": "https://raw.githubusercontent.com/DivinumOfficium/divinum-officium/126a07f91ede04664108abb6fb20ace3f4de14b9/web/www/missa/Latin/Tempora/Quad6-6r.txt",
+              "blob": "99bde667a9b0b2b70f5d7e50d5e7006f6483e73c",
+              "line0": 89
+            },
+            "phase": "EXPECTED_WITHIN_PHASE",
+            "iconStatus": "SEMANTIC_ACTION_ONLY_NO_ASSET_CERTIFICATION"
+          },
+          {
+            "role": "DEACON",
+            "action": "INCENSE_BOOK_AND_PASCHAL_CANDLE",
+            "evidence": {
+              "url": "https://raw.githubusercontent.com/DivinumOfficium/divinum-officium/126a07f91ede04664108abb6fb20ace3f4de14b9/web/www/missa/Latin/Tempora/Quad6-6r.txt",
+              "blob": "99bde667a9b0b2b70f5d7e50d5e7006f6483e73c",
+              "line0": 99
+            },
+            "phase": "EXPECTED_WITHIN_PHASE",
+            "iconStatus": "SEMANTIC_ACTION_ONLY_NO_ASSET_CERTIFICATION"
+          },
+          {
+            "role": "DEACON",
+            "action": "CHANT_EXSULTET",
+            "evidence": {
+              "url": "https://raw.githubusercontent.com/DivinumOfficium/divinum-officium/126a07f91ede04664108abb6fb20ace3f4de14b9/web/www/missa/Latin/Tempora/Quad6-6r.txt",
+              "blob": "99bde667a9b0b2b70f5d7e50d5e7006f6483e73c",
+              "line0": 100
+            },
+            "phase": "EXPECTED_WITHIN_PHASE",
+            "iconStatus": "SEMANTIC_ACTION_ONLY_NO_ASSET_CERTIFICATION"
+          }
+        ],
+        "EV-FONT-420": [
+          {
+            "role": "CELEBRANT",
+            "action": "BLESS_BAPTISMAL_WATER",
+            "evidence": {
+              "url": "https://raw.githubusercontent.com/DivinumOfficium/divinum-officium/126a07f91ede04664108abb6fb20ace3f4de14b9/web/www/missa/Latin/Tempora/Quad6-6r.txt",
+              "blob": "99bde667a9b0b2b70f5d7e50d5e7006f6483e73c",
+              "line0": 265
+            },
+            "phase": "EXPECTED_WITHIN_PHASE",
+            "iconStatus": "SEMANTIC_ACTION_ONLY_NO_ASSET_CERTIFICATION"
+          }
+        ],
+        "EV-FONT-440": [
+          {
+            "role": "CELEBRANT_WITH_MINISTERS",
+            "action": "PROCEED_TO_SEPARATE_BAPTISTERY",
+            "evidence": {
+              "url": "https://raw.githubusercontent.com/DivinumOfficium/divinum-officium/126a07f91ede04664108abb6fb20ace3f4de14b9/web/www/missa/Latin/Tempora/Quad6-6r.txt",
+              "blob": "99bde667a9b0b2b70f5d7e50d5e7006f6483e73c",
+              "line0": 365
+            },
+            "phase": "EXPECTED_WITHIN_PHASE",
+            "iconStatus": "SEMANTIC_ACTION_ONLY_NO_ASSET_CERTIFICATION"
+          }
+        ],
+        "EV-FONT-450": [
+          {
+            "role": "THURIFER",
+            "action": "LEAD_WATER_PROCESSION",
+            "evidence": {
+              "url": "https://raw.githubusercontent.com/DivinumOfficium/divinum-officium/126a07f91ede04664108abb6fb20ace3f4de14b9/web/www/missa/Latin/Tempora/Quad6-6r.txt",
+              "blob": "99bde667a9b0b2b70f5d7e50d5e7006f6483e73c",
+              "line0": 347
+            },
+            "phase": "IN_CHURCH_FONT_ONLY",
+            "iconStatus": "SEMANTIC_ACTION_ONLY_NO_ASSET_CERTIFICATION"
+          },
+          {
+            "role": "DEACON",
+            "action": "CARRY_BLESSED_WATER_UNLESS_ACOLYTES_CARRY",
+            "evidence": {
+              "url": "https://raw.githubusercontent.com/DivinumOfficium/divinum-officium/126a07f91ede04664108abb6fb20ace3f4de14b9/web/www/missa/Latin/Tempora/Quad6-6r.txt",
+              "blob": "99bde667a9b0b2b70f5d7e50d5e7006f6483e73c",
+              "line0": 347
+            },
+            "phase": "IN_CHURCH_FONT_ONLY",
+            "iconStatus": "SEMANTIC_ACTION_ONLY_NO_ASSET_CERTIFICATION"
+          }
+        ],
+        "EV-REN-500": [
+          {
+            "role": "CELEBRANT",
+            "action": "INCENSE_PASCHAL_CANDLE",
+            "evidence": {
+              "url": "https://raw.githubusercontent.com/DivinumOfficium/divinum-officium/126a07f91ede04664108abb6fb20ace3f4de14b9/web/www/missa/Latin/Tempora/Quad6-6r.txt",
+              "blob": "99bde667a9b0b2b70f5d7e50d5e7006f6483e73c",
+              "line0": 371
+            },
+            "phase": "EXPECTED_WITHIN_PHASE",
+            "iconStatus": "SEMANTIC_ACTION_ONLY_NO_ASSET_CERTIFICATION"
+          },
+          {
+            "role": "CELEBRANT",
+            "action": "LEAD_BAPTISMAL_RENEWAL",
+            "evidence": {
+              "url": "https://raw.githubusercontent.com/DivinumOfficium/divinum-officium/126a07f91ede04664108abb6fb20ace3f4de14b9/web/www/missa/Latin/Tempora/Quad6-6r.txt",
+              "blob": "99bde667a9b0b2b70f5d7e50d5e7006f6483e73c",
+              "line0": 371
+            },
+            "phase": "EXPECTED_WITHIN_PHASE",
+            "iconStatus": "SEMANTIC_ACTION_ONLY_NO_ASSET_CERTIFICATION"
+          }
+        ],
+        "EV-LIT2-600": [
+          {
+            "role": "SACRED_MINISTERS",
+            "action": "VEST_FOR_MASS_DURING_LITANY",
+            "evidence": {
+              "url": "https://raw.githubusercontent.com/DivinumOfficium/divinum-officium/126a07f91ede04664108abb6fb20ace3f4de14b9/web/www/missa/Latin/Tempora/Quad6-6r.txt",
+              "blob": "99bde667a9b0b2b70f5d7e50d5e7006f6483e73c",
+              "line0": 406
+            },
+            "phase": "EXPECTED_WITHIN_PHASE",
+            "iconStatus": "SEMANTIC_ACTION_ONLY_NO_ASSET_CERTIFICATION"
+          }
+        ],
+        "EV-MASS-700": [
+          {
+            "role": "CELEBRANT",
+            "action": "REVERENCE_KISS_AND_INCENSE_ALTAR",
+            "evidence": {
+              "url": "https://raw.githubusercontent.com/DivinumOfficium/divinum-officium/126a07f91ede04664108abb6fb20ace3f4de14b9/web/www/missa/Latin/Tempora/Quad6-6r.txt",
+              "blob": "99bde667a9b0b2b70f5d7e50d5e7006f6483e73c",
+              "line0": 452
+            },
+            "phase": "EXPECTED_WITHIN_PHASE",
+            "iconStatus": "SEMANTIC_ACTION_ONLY_NO_ASSET_CERTIFICATION"
+          }
+        ]
+      },
+      "chant": {
+        "lumen": {
+          "url": "https://raw.githubusercontent.com/DivinumOfficium/divinum-officium/126a07f91ede04664108abb6fb20ace3f4de14b9/web/www/missa/Latin/Tempora/Quad6-6r.txt",
+          "blob": "99bde667a9b0b2b70f5d7e50d5e7006f6483e73c",
+          "line0": 64
+        },
+        "exsultet": {
+          "url": "https://raw.githubusercontent.com/DivinumOfficium/divinum-officium/126a07f91ede04664108abb6fb20ace3f4de14b9/web/www/missa/Latin/Tempora/Quad6-6r.txt",
+          "blob": "99bde667a9b0b2b70f5d7e50d5e7006f6483e73c",
+          "line0": 100
+        },
+        "canticles": {
+          "url": "https://raw.githubusercontent.com/DivinumOfficium/divinum-officium/126a07f91ede04664108abb6fb20ace3f4de14b9/web/www/missa/Latin/Tempora/Quad6-6r.txt",
+          "blob": "99bde667a9b0b2b70f5d7e50d5e7006f6483e73c",
+          "line0": 135
+        },
+        "litanyI": {
+          "url": "https://raw.githubusercontent.com/DivinumOfficium/divinum-officium/126a07f91ede04664108abb6fb20ace3f4de14b9/web/www/missa/Latin/Tempora/Quad6-6r.txt",
+          "blob": "99bde667a9b0b2b70f5d7e50d5e7006f6483e73c",
+          "line0": 202
+        },
+        "font": {
+          "url": "https://raw.githubusercontent.com/DivinumOfficium/divinum-officium/126a07f91ede04664108abb6fb20ace3f4de14b9/web/www/missa/Latin/Tempora/Quad6-6r.txt",
+          "blob": "99bde667a9b0b2b70f5d7e50d5e7006f6483e73c",
+          "line0": 347
+        },
+        "separate": {
+          "url": "https://raw.githubusercontent.com/DivinumOfficium/divinum-officium/126a07f91ede04664108abb6fb20ace3f4de14b9/web/www/missa/Latin/Tempora/Quad6-6r.txt",
+          "blob": "99bde667a9b0b2b70f5d7e50d5e7006f6483e73c",
+          "line0": 365
+        },
+        "litanyII": {
+          "url": "https://raw.githubusercontent.com/DivinumOfficium/divinum-officium/126a07f91ede04664108abb6fb20ace3f4de14b9/web/www/missa/Latin/Tempora/Quad6-6r.txt",
+          "blob": "99bde667a9b0b2b70f5d7e50d5e7006f6483e73c",
+          "line0": 404
+        },
+        "kyrie": {
+          "url": "https://raw.githubusercontent.com/DivinumOfficium/divinum-officium/126a07f91ede04664108abb6fb20ace3f4de14b9/web/www/missa/Latin/Tempora/Quad6-6r.txt",
+          "blob": "99bde667a9b0b2b70f5d7e50d5e7006f6483e73c",
+          "line0": 452
+        },
+        "gloria": {
+          "url": "https://raw.githubusercontent.com/DivinumOfficium/divinum-officium/126a07f91ede04664108abb6fb20ace3f4de14b9/web/www/missa/Latin/Tempora/Quad6-6r.txt",
+          "blob": "99bde667a9b0b2b70f5d7e50d5e7006f6483e73c",
+          "line0": 471
+        },
+        "alleluia": {
+          "url": "https://raw.githubusercontent.com/DivinumOfficium/divinum-officium/126a07f91ede04664108abb6fb20ace3f4de14b9/web/www/missa/Latin/Tempora/Quad6-6r.txt",
+          "blob": "99bde667a9b0b2b70f5d7e50d5e7006f6483e73c",
+          "line0": 498
+        },
+        "verse": {
+          "url": "https://raw.githubusercontent.com/DivinumOfficium/divinum-officium/126a07f91ede04664108abb6fb20ace3f4de14b9/web/www/missa/Latin/Tempora/Quad6-6r.txt",
+          "blob": "99bde667a9b0b2b70f5d7e50d5e7006f6483e73c",
+          "line0": 507
+        }
+      }
+    },
+    "gf": {
+      "initial": [
+        {
+          "role": "CELEBRANT",
+          "colour": "BLACK",
+          "garment": "STOLE_OVER_ALB",
+          "evidence": {
+            "url": "https://raw.githubusercontent.com/DivinumOfficium/divinum-officium/126a07f91ede04664108abb6fb20ace3f4de14b9/web/www/missa/Latin/Tempora/Quad6-5r.txt",
+            "blob": "42304b04375b189a573eba0dc0dd1cfc985864a0",
+            "line0": 13
+          },
+          "stage": "EXPECTED_PHASE_NOT_OBSERVED"
+        },
+        {
+          "role": "DEACON",
+          "colour": "BLACK",
+          "garment": "STOLE_OVER_ALB",
+          "evidence": {
+            "url": "https://raw.githubusercontent.com/DivinumOfficium/divinum-officium/126a07f91ede04664108abb6fb20ace3f4de14b9/web/www/missa/Latin/Tempora/Quad6-5r.txt",
+            "blob": "42304b04375b189a573eba0dc0dd1cfc985864a0",
+            "line0": 13
+          },
+          "stage": "EXPECTED_PHASE_NOT_OBSERVED"
+        },
+        {
+          "role": "SUBDEACON",
+          "colour": null,
+          "garment": "ALB_NO_COLOURED_VESTMENT_SPECIFIED",
+          "evidence": {
+            "url": "https://raw.githubusercontent.com/DivinumOfficium/divinum-officium/126a07f91ede04664108abb6fb20ace3f4de14b9/web/www/missa/Latin/Tempora/Quad6-5r.txt",
+            "blob": "42304b04375b189a573eba0dc0dd1cfc985864a0",
+            "line0": 13
+          },
+          "stage": "EXPECTED_PHASE_NOT_OBSERVED"
+        }
+      ],
+      "prayers": [
+        {
+          "role": "CELEBRANT",
+          "colour": "BLACK",
+          "garment": "COPE",
+          "evidence": {
+            "url": "https://raw.githubusercontent.com/DivinumOfficium/divinum-officium/126a07f91ede04664108abb6fb20ace3f4de14b9/web/www/missa/Latin/Tempora/Quad6-5r.txt",
+            "blob": "42304b04375b189a573eba0dc0dd1cfc985864a0",
+            "line0": 81
+          },
+          "stage": "EXPECTED_PHASE_NOT_OBSERVED"
+        },
+        {
+          "role": "DEACON",
+          "colour": "BLACK",
+          "garment": "DALMATIC",
+          "evidence": {
+            "url": "https://raw.githubusercontent.com/DivinumOfficium/divinum-officium/126a07f91ede04664108abb6fb20ace3f4de14b9/web/www/missa/Latin/Tempora/Quad6-5r.txt",
+            "blob": "42304b04375b189a573eba0dc0dd1cfc985864a0",
+            "line0": 81
+          },
+          "stage": "EXPECTED_PHASE_NOT_OBSERVED"
+        },
+        {
+          "role": "SUBDEACON",
+          "colour": "BLACK",
+          "garment": "TUNICLE",
+          "evidence": {
+            "url": "https://raw.githubusercontent.com/DivinumOfficium/divinum-officium/126a07f91ede04664108abb6fb20ace3f4de14b9/web/www/missa/Latin/Tempora/Quad6-5r.txt",
+            "blob": "42304b04375b189a573eba0dc0dd1cfc985864a0",
+            "line0": 81
+          },
+          "stage": "EXPECTED_PHASE_NOT_OBSERVED"
+        }
+      ],
+      "adoration": [
+        {
+          "role": "CELEBRANT",
+          "colour": "BLACK",
+          "garment": "STOLE_OVER_ALB",
+          "evidence": {
+            "url": "https://raw.githubusercontent.com/DivinumOfficium/divinum-officium/126a07f91ede04664108abb6fb20ace3f4de14b9/web/www/missa/Latin/Tempora/Quad6-5r.txt",
+            "blob": "42304b04375b189a573eba0dc0dd1cfc985864a0",
+            "line0": 162
+          },
+          "stage": "EXPECTED_PHASE_NOT_OBSERVED"
+        },
+        {
+          "role": "DEACON",
+          "colour": "BLACK",
+          "garment": "STOLE_OVER_ALB",
+          "evidence": {
+            "url": "https://raw.githubusercontent.com/DivinumOfficium/divinum-officium/126a07f91ede04664108abb6fb20ace3f4de14b9/web/www/missa/Latin/Tempora/Quad6-5r.txt",
+            "blob": "42304b04375b189a573eba0dc0dd1cfc985864a0",
+            "line0": 162
+          },
+          "stage": "EXPECTED_PHASE_NOT_OBSERVED"
+        },
+        {
+          "role": "SUBDEACON",
+          "colour": null,
+          "garment": "ALB",
+          "evidence": {
+            "url": "https://raw.githubusercontent.com/DivinumOfficium/divinum-officium/126a07f91ede04664108abb6fb20ace3f4de14b9/web/www/missa/Latin/Tempora/Quad6-5r.txt",
+            "blob": "42304b04375b189a573eba0dc0dd1cfc985864a0",
+            "line0": 162
+          },
+          "stage": "EXPECTED_PHASE_NOT_OBSERVED"
+        }
+      ],
+      "communion": [
+        {
+          "role": "CELEBRANT",
+          "colour": "VIOLET",
+          "garment": "CHASUBLE_AND_STOLE",
+          "evidence": {
+            "url": "https://raw.githubusercontent.com/DivinumOfficium/divinum-officium/126a07f91ede04664108abb6fb20ace3f4de14b9/web/www/missa/Latin/Tempora/Quad6-5r.txt",
+            "blob": "42304b04375b189a573eba0dc0dd1cfc985864a0",
+            "line0": 370
+          },
+          "stage": "EXPECTED_PHASE_NOT_OBSERVED"
+        },
+        {
+          "role": "DEACON",
+          "colour": "VIOLET",
+          "garment": "DALMATIC_AND_STOLE",
+          "evidence": {
+            "url": "https://raw.githubusercontent.com/DivinumOfficium/divinum-officium/126a07f91ede04664108abb6fb20ace3f4de14b9/web/www/missa/Latin/Tempora/Quad6-5r.txt",
+            "blob": "42304b04375b189a573eba0dc0dd1cfc985864a0",
+            "line0": 370
+          },
+          "stage": "EXPECTED_PHASE_NOT_OBSERVED"
+        },
+        {
+          "role": "SUBDEACON",
+          "colour": "VIOLET",
+          "garment": "TUNICLE",
+          "evidence": {
+            "url": "https://raw.githubusercontent.com/DivinumOfficium/divinum-officium/126a07f91ede04664108abb6fb20ace3f4de14b9/web/www/missa/Latin/Tempora/Quad6-5r.txt",
+            "blob": "42304b04375b189a573eba0dc0dd1cfc985864a0",
+            "line0": 370
+          },
+          "stage": "EXPECTED_PHASE_NOT_OBSERVED"
+        }
+      ],
+      "actions": {
+        "GF-OPEN-020": [
+          {
+            "role": "CELEBRANT_AND_SACRED_MINISTERS",
+            "action": "PROSTRATE",
+            "evidence": {
+              "url": "https://raw.githubusercontent.com/DivinumOfficium/divinum-officium/126a07f91ede04664108abb6fb20ace3f4de14b9/web/www/missa/Latin/Tempora/Quad6-5r.txt",
+              "blob": "42304b04375b189a573eba0dc0dd1cfc985864a0",
+              "line0": 15
+            },
+            "phase": "EXPECTED_WITHIN_PHASE",
+            "iconStatus": "SEMANTIC_ACTION_ONLY_NO_ASSET_CERTIFICATION"
+          }
+        ],
+        "GF-SOP-400": [
+          {
+            "role": "CELEBRANT",
+            "action": "ASSUME_BLACK_COPE",
+            "evidence": {
+              "url": "https://raw.githubusercontent.com/DivinumOfficium/divinum-officium/126a07f91ede04664108abb6fb20ace3f4de14b9/web/www/missa/Latin/Tempora/Quad6-5r.txt",
+              "blob": "42304b04375b189a573eba0dc0dd1cfc985864a0",
+              "line0": 81
+            },
+            "phase": "EXPECTED_WITHIN_PHASE",
+            "iconStatus": "SEMANTIC_ACTION_ONLY_NO_ASSET_CERTIFICATION"
+          },
+          {
+            "role": "ACOLYTES",
+            "action": "PLACE_SINGLE_ALTAR_CLOTH",
+            "evidence": {
+              "url": "https://raw.githubusercontent.com/DivinumOfficium/divinum-officium/126a07f91ede04664108abb6fb20ace3f4de14b9/web/www/missa/Latin/Tempora/Quad6-5r.txt",
+              "blob": "42304b04375b189a573eba0dc0dd1cfc985864a0",
+              "line0": 81
+            },
+            "phase": "EXPECTED_WITHIN_PHASE",
+            "iconStatus": "SEMANTIC_ACTION_ONLY_NO_ASSET_CERTIFICATION"
+          }
+        ],
+        "GF-XPREP-500": [
+          {
+            "role": "SACRED_MINISTERS",
+            "action": "REMOVE_COPE_DALMATIC_TUNICLE",
+            "evidence": {
+              "url": "https://raw.githubusercontent.com/DivinumOfficium/divinum-officium/126a07f91ede04664108abb6fb20ace3f4de14b9/web/www/missa/Latin/Tempora/Quad6-5r.txt",
+              "blob": "42304b04375b189a573eba0dc0dd1cfc985864a0",
+              "line0": 162
+            },
+            "phase": "EXPECTED_WITHIN_PHASE",
+            "iconStatus": "SEMANTIC_ACTION_ONLY_NO_ASSET_CERTIFICATION"
+          }
+        ],
+        "GF-X-510": [
+          {
+            "role": "DEACON",
+            "action": "BRING_VEILED_CROSS",
+            "evidence": {
+              "url": "https://raw.githubusercontent.com/DivinumOfficium/divinum-officium/126a07f91ede04664108abb6fb20ace3f4de14b9/web/www/missa/Latin/Tempora/Quad6-5r.txt",
+              "blob": "42304b04375b189a573eba0dc0dd1cfc985864a0",
+              "line0": 163
+            },
+            "phase": "EXPECTED_WITHIN_PHASE",
+            "iconStatus": "SEMANTIC_ACTION_ONLY_NO_ASSET_CERTIFICATION"
+          },
+          {
+            "role": "CELEBRANT",
+            "action": "RECEIVE_AND_PARTIALLY_UNVEIL_CROSS",
+            "evidence": {
+              "url": "https://raw.githubusercontent.com/DivinumOfficium/divinum-officium/126a07f91ede04664108abb6fb20ace3f4de14b9/web/www/missa/Latin/Tempora/Quad6-5r.txt",
+              "blob": "42304b04375b189a573eba0dc0dd1cfc985864a0",
+              "line0": 165
+            },
+            "phase": "EXPECTED_WITHIN_PHASE",
+            "iconStatus": "SEMANTIC_ACTION_ONLY_NO_ASSET_CERTIFICATION"
+          }
+        ],
+        "GF-X-531": [
+          {
+            "role": "CELEBRANT",
+            "action": "UNVEIL_RIGHT_ARM_NEXT",
+            "evidence": {
+              "url": "https://raw.githubusercontent.com/DivinumOfficium/divinum-officium/126a07f91ede04664108abb6fb20ace3f4de14b9/web/www/missa/Latin/Tempora/Quad6-5r.txt",
+              "blob": "42304b04375b189a573eba0dc0dd1cfc985864a0",
+              "line0": 165
+            },
+            "phase": "EXPECTED_WITHIN_PHASE",
+            "iconStatus": "SEMANTIC_ACTION_ONLY_NO_ASSET_CERTIFICATION"
+          }
+        ],
+        "GF-X-532": [
+          {
+            "role": "CELEBRANT",
+            "action": "UNVEIL_ENTIRE_CROSS_NEXT",
+            "evidence": {
+              "url": "https://raw.githubusercontent.com/DivinumOfficium/divinum-officium/126a07f91ede04664108abb6fb20ace3f4de14b9/web/www/missa/Latin/Tempora/Quad6-5r.txt",
+              "blob": "42304b04375b189a573eba0dc0dd1cfc985864a0",
+              "line0": 165
+            },
+            "phase": "EXPECTED_WITHIN_PHASE",
+            "iconStatus": "SEMANTIC_ACTION_ONLY_NO_ASSET_CERTIFICATION"
+          }
+        ],
+        "GF-X-533": [
+          {
+            "role": "CELEBRANT_THEN_SACRED_MINISTERS",
+            "action": "VENERATE_CROSS_WITH_THREE_GENUFLECTIONS",
+            "evidence": {
+              "url": "https://raw.githubusercontent.com/DivinumOfficium/divinum-officium/126a07f91ede04664108abb6fb20ace3f4de14b9/web/www/missa/Latin/Tempora/Quad6-5r.txt",
+              "blob": "42304b04375b189a573eba0dc0dd1cfc985864a0",
+              "line0": 173
+            },
+            "phase": "EXPECTED_WITHIN_PHASE",
+            "iconStatus": "SEMANTIC_ACTION_ONLY_NO_ASSET_CERTIFICATION"
+          }
+        ],
+        "GF-X-700": [
+          {
+            "role": "ACOLYTES",
+            "action": "RETURN_CROSS_AND_CANDLES_TO_ALTAR",
+            "evidence": {
+              "url": "https://raw.githubusercontent.com/DivinumOfficium/divinum-officium/126a07f91ede04664108abb6fb20ace3f4de14b9/web/www/missa/Latin/Tempora/Quad6-5r.txt",
+              "blob": "42304b04375b189a573eba0dc0dd1cfc985864a0",
+              "line0": 369
+            },
+            "phase": "EXPECTED_WITHIN_PHASE",
+            "iconStatus": "SEMANTIC_ACTION_ONLY_NO_ASSET_CERTIFICATION"
+          }
+        ],
+        "GF-COM-800": [
+          {
+            "role": "SACRED_MINISTERS",
+            "action": "ASSUME_VIOLET_VESTMENTS",
+            "evidence": {
+              "url": "https://raw.githubusercontent.com/DivinumOfficium/divinum-officium/126a07f91ede04664108abb6fb20ace3f4de14b9/web/www/missa/Latin/Tempora/Quad6-5r.txt",
+              "blob": "42304b04375b189a573eba0dc0dd1cfc985864a0",
+              "line0": 370
+            },
+            "phase": "EXPECTED_WITHIN_PHASE",
+            "iconStatus": "SEMANTIC_ACTION_ONLY_NO_ASSET_CERTIFICATION"
+          },
+          {
+            "role": "DEACON",
+            "action": "SPREAD_CORPORAL",
+            "evidence": {
+              "url": "https://raw.githubusercontent.com/DivinumOfficium/divinum-officium/126a07f91ede04664108abb6fb20ace3f4de14b9/web/www/missa/Latin/Tempora/Quad6-5r.txt",
+              "blob": "42304b04375b189a573eba0dc0dd1cfc985864a0",
+              "line0": 371
+            },
+            "phase": "EXPECTED_WITHIN_PHASE",
+            "iconStatus": "SEMANTIC_ACTION_ONLY_NO_ASSET_CERTIFICATION"
+          }
+        ],
+        "GF-COM-810": [
+          {
+            "role": "DEACON",
+            "action": "RETURN_BLESSED_SACRAMENT_WITH_WHITE_HUMERAL_VEIL",
+            "evidence": {
+              "url": "https://raw.githubusercontent.com/DivinumOfficium/divinum-officium/126a07f91ede04664108abb6fb20ace3f4de14b9/web/www/missa/Latin/Tempora/Quad6-5r.txt",
+              "blob": "42304b04375b189a573eba0dc0dd1cfc985864a0",
+              "line0": 373
+            },
+            "phase": "EXPECTED_WITHIN_PHASE",
+            "iconStatus": "SEMANTIC_ACTION_ONLY_NO_ASSET_CERTIFICATION"
+          }
+        ],
+        "GF-COM-820": [
+          {
+            "role": "DEACON",
+            "action": "PLACE_CIBORIUM_ON_CORPORAL",
+            "evidence": {
+              "url": "https://raw.githubusercontent.com/DivinumOfficium/divinum-officium/126a07f91ede04664108abb6fb20ace3f4de14b9/web/www/missa/Latin/Tempora/Quad6-5r.txt",
+              "blob": "42304b04375b189a573eba0dc0dd1cfc985864a0",
+              "line0": 382
+            },
+            "phase": "EXPECTED_WITHIN_PHASE",
+            "iconStatus": "SEMANTIC_ACTION_ONLY_NO_ASSET_CERTIFICATION"
+          }
+        ],
+        "GF-COM-840": [
+          {
+            "role": "CELEBRANT",
+            "action": "RECEIVE_COMMUNION",
+            "evidence": {
+              "url": "https://raw.githubusercontent.com/DivinumOfficium/divinum-officium/126a07f91ede04664108abb6fb20ace3f4de14b9/web/www/missa/Latin/Tempora/Quad6-5r.txt",
+              "blob": "42304b04375b189a573eba0dc0dd1cfc985864a0",
+              "line0": 403
+            },
+            "phase": "EXPECTED_WITHIN_PHASE",
+            "iconStatus": "SEMANTIC_ACTION_ONLY_NO_ASSET_CERTIFICATION"
+          },
+          {
+            "role": "DEACON",
+            "action": "RECITE_CONFITEOR",
+            "evidence": {
+              "url": "https://raw.githubusercontent.com/DivinumOfficium/divinum-officium/126a07f91ede04664108abb6fb20ace3f4de14b9/web/www/missa/Latin/Tempora/Quad6-5r.txt",
+              "blob": "42304b04375b189a573eba0dc0dd1cfc985864a0",
+              "line0": 404
+            },
+            "phase": "EXPECTED_WITHIN_PHASE",
+            "iconStatus": "SEMANTIC_ACTION_ONLY_NO_ASSET_CERTIFICATION"
+          }
+        ],
+        "GF-COM-860": [
+          {
+            "role": "CELEBRANT",
+            "action": "PURIFY_FINGERS_AND_RESERVE_CIBORIUM",
+            "evidence": {
+              "url": "https://raw.githubusercontent.com/DivinumOfficium/divinum-officium/126a07f91ede04664108abb6fb20ace3f4de14b9/web/www/missa/Latin/Tempora/Quad6-5r.txt",
+              "blob": "42304b04375b189a573eba0dc0dd1cfc985864a0",
+              "line0": 419
+            },
+            "phase": "EXPECTED_WITHIN_PHASE",
+            "iconStatus": "SEMANTIC_ACTION_ONLY_NO_ASSET_CERTIFICATION"
+          }
+        ]
+      }
+    },
+    "reviewOnly": true,
+    "publishable": false,
+    "readerLaunchAllowed": false
+  },
+  "warningAuthority": {
+    "sourceRepo": "Fulcanelli13/ad-orientem",
+    "sourceRef": "14cd9d3ac11a6f27856f4740ae7c81e1b073bf1a",
+    "sourcePath": "data/mass/mc-events-05.v1.json",
+    "blob": "e01acec9bd15946d6022df08124df1c04a29f2c6",
+    "event": {
+      "id": "MC-COM-185",
+      "order": 133,
+      "phase": "COMMUNION_RITE",
+      "title": "Warning bell before Communion of faithful",
+      "sourceMomentRefs": [
+        "E60"
+      ],
+      "actor": "SERVERS",
+      "contentRef": null,
+      "conditions": [
+        "FAITHFUL_COMMUNICANTS_PRESENT"
+      ],
+      "voice": {
+        "audibility": "SILENT_ACTION",
+        "speechAudibility": "NONE"
+      },
+      "forms": {
+        "LOW": "UNAVAILABLE_UNCERTIFIED",
+        "SOLEMN": "CERTIFIED"
+      },
+      "concurrency": {
+        "lane": "SERVERS",
+        "groupIds": [
+          "CG-COMMUNION-WARNING"
+        ],
+        "traversalOnlyOrder": true
+      },
+      "soundEvents": [
+        {
+          "type": "ALTAR_BELL",
+          "audible": true,
+          "legal_status": "PRESCRIBED_CONDITIONALLY_IF_FAITHFUL_COMMUNICATE",
+          "authority": "A",
+          "timing": "SHORTLY_BEFORE_FAITHFUL_COMMUNION",
+          "recommended_anchor": {
+            "value": "SHORTLY_AFTER_AGNUS_DEI",
+            "authority": "B",
+            "source": "O'Connell 1964 p.315"
+          }
+        }
+      ],
+      "evidenceTier": "A"
+    },
+    "reviewOnly": true,
+    "publishable": false,
+    "readerLaunchAllowed": false
+  },
+  "reviewOnly": true,
+  "publishable": false
+}
