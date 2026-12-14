@@ -1,0 +1,1093 @@
+{
+  "schema": "AO_PRAYER_REVIEW_LEDGER_V1",
+  "language": "es",
+  "productionApproved": false,
+  "slots": [
+    {
+      "id": "rosary.sign",
+      "roles": [
+        "TEXT"
+      ],
+      "sourceType": "SUPPLEMENTAL",
+      "source": {
+        "work": "Vilariño 1923 as reproduced by Ediciones Católicas",
+        "printedPage": 9,
+        "url": "https://edicionescatolicas.org/devocionario/senal-de-la-cruz/"
+      },
+      "status": "HELD",
+      "runtimeAllowed": false,
+      "reason": "SOURCE_VERIFICATION_RIGHTS_TEXT_REVIEW"
+    },
+    {
+      "id": "rosary.credo",
+      "roles": [
+        "TEXT",
+        "TEXT",
+        "TEXT"
+      ],
+      "sourceType": "PINNED_OFFICE",
+      "source": {
+        "path": "web/www/horas/Espanol/Psalterium/Common/Prayers.txt",
+        "blobSha": "2e4df8dbcf2fdbd0938c8a5663aefa7e28a37ed4",
+        "key": "Credo",
+        "startLine": 12,
+        "endLine": 16,
+        "selection": "all"
+      },
+      "status": "HELD",
+      "runtimeAllowed": false,
+      "reason": "EDITION_RIGHTS_TEXT_REVIEW"
+    },
+    {
+      "id": "rosary.pater",
+      "roles": [
+        "TEXT"
+      ],
+      "sourceType": "PINNED_OFFICE",
+      "source": {
+        "path": "web/www/horas/Espanol/Psalterium/Common/Prayers.txt",
+        "blobSha": "2e4df8dbcf2fdbd0938c8a5663aefa7e28a37ed4",
+        "key": "Pater noster",
+        "startLine": 1,
+        "endLine": 3,
+        "selection": "all"
+      },
+      "status": "HELD",
+      "runtimeAllowed": false,
+      "reason": "EDITION_RIGHTS_TEXT_REVIEW"
+    },
+    {
+      "id": "rosary.ave",
+      "roles": [
+        "TEXT"
+      ],
+      "sourceType": "PINNED_OFFICE",
+      "source": {
+        "path": "web/www/horas/Espanol/Psalterium/Common/Prayers.txt",
+        "blobSha": "2e4df8dbcf2fdbd0938c8a5663aefa7e28a37ed4",
+        "key": "Ave Maria",
+        "startLine": 9,
+        "endLine": 11,
+        "selection": "all"
+      },
+      "status": "HELD",
+      "runtimeAllowed": false,
+      "reason": "EDITION_RIGHTS_TEXT_REVIEW"
+    },
+    {
+      "id": "rosary.gloria",
+      "roles": [
+        "V",
+        "R"
+      ],
+      "sourceType": "PINNED_OFFICE",
+      "source": {
+        "path": "web/www/horas/Espanol/Psalterium/Common/Prayers.txt",
+        "blobSha": "2e4df8dbcf2fdbd0938c8a5663aefa7e28a37ed4",
+        "key": "Gloria",
+        "startLine": 36,
+        "endLine": 39,
+        "selection": "all"
+      },
+      "status": "HELD",
+      "runtimeAllowed": false,
+      "reason": "EDITION_RIGHTS_TEXT_REVIEW"
+    },
+    {
+      "id": "rosary.fatima",
+      "roles": [
+        "TEXT"
+      ],
+      "sourceType": "SUPPLEMENTAL",
+      "source": {
+        "work": "Santuário de Fátima, Oraciones de Fatima",
+        "url": "https://www.fatima.pt/es/pages/oraciones-de-fatima"
+      },
+      "status": "HELD",
+      "runtimeAllowed": false,
+      "reason": "SOURCE_VERIFICATION_RIGHTS_TEXT_REVIEW"
+    },
+    {
+      "id": "rosary.salve",
+      "roles": [
+        "TEXT",
+        "TEXT",
+        "TEXT",
+        "TEXT",
+        "TEXT",
+        "TEXT",
+        "TEXT",
+        "TEXT",
+        "TEXT",
+        "TEXT"
+      ],
+      "sourceType": "PINNED_OFFICE",
+      "source": {
+        "path": "web/www/horas/Espanol/Psalterium/Mariaant.txt",
+        "blobSha": "45d2a6f03093fc629157fbd6db087c1bae9d837c",
+        "key": "Postpentecost",
+        "startLine": 56,
+        "endLine": 74,
+        "selection": "antiphon"
+      },
+      "status": "HELD",
+      "runtimeAllowed": false,
+      "reason": "EDITION_RIGHTS_TEXT_REVIEW"
+    },
+    {
+      "id": "rosary.salveVR",
+      "roles": [
+        "V",
+        "R"
+      ],
+      "sourceType": "PINNED_OFFICE",
+      "source": {
+        "path": "web/www/horas/Espanol/Psalterium/Mariaant.txt",
+        "blobSha": "45d2a6f03093fc629157fbd6db087c1bae9d837c",
+        "key": "Postpentecost",
+        "startLine": 56,
+        "endLine": 74,
+        "selection": "pair"
+      },
+      "status": "HELD",
+      "runtimeAllowed": false,
+      "reason": "EDITION_RIGHTS_TEXT_REVIEW"
+    },
+    {
+      "id": "angelus.announcement",
+      "roles": [
+        "V",
+        "R"
+      ],
+      "sourceType": "PINNED_OFFICE",
+      "source": {
+        "path": "web/www/horas/Espanol/Psalterium/Mariaant.txt",
+        "blobSha": "45d2a6f03093fc629157fbd6db087c1bae9d837c",
+        "key": "Advent",
+        "startLine": 1,
+        "endLine": 13,
+        "selection": "pair"
+      },
+      "status": "HELD",
+      "runtimeAllowed": false,
+      "reason": "EDITION_RIGHTS_TEXT_REVIEW"
+    },
+    {
+      "id": "angelus.ecce",
+      "roles": [
+        "V",
+        "R"
+      ],
+      "sourceType": "SUPPLEMENTAL",
+      "source": {
+        "work": "Remigio Vilariño, Devocionario completo",
+        "edition": "5th, Bilbao, 1923",
+        "printedPage": 10,
+        "url": "https://amadoresdecristo.org/LIBROS/DevocionarioVilarino.pdf",
+        "parsedLines": [
+          168,
+          169
+        ],
+        "parallel": "https://edicionescatolicas.org/devocionario/angelus/"
+      },
+      "status": "HELD",
+      "runtimeAllowed": false,
+      "reason": "SOURCE_VERIFICATION_RIGHTS_TEXT_REVIEW"
+    },
+    {
+      "id": "angelus.verbum",
+      "roles": [
+        "V",
+        "R"
+      ],
+      "sourceType": "SUPPLEMENTAL",
+      "source": {
+        "work": "Remigio Vilariño, Devocionario completo",
+        "edition": "5th, Bilbao, 1923",
+        "printedPage": 10,
+        "url": "https://amadoresdecristo.org/LIBROS/DevocionarioVilarino.pdf",
+        "parsedLines": [
+          171,
+          172
+        ],
+        "parallel": "https://edicionescatolicas.org/devocionario/angelus/"
+      },
+      "status": "HELD",
+      "runtimeAllowed": false,
+      "reason": "SOURCE_VERIFICATION_RIGHTS_TEXT_REVIEW"
+    },
+    {
+      "id": "angelus.ave",
+      "roles": [
+        "TEXT"
+      ],
+      "sourceType": "PINNED_OFFICE",
+      "source": {
+        "path": "web/www/horas/Espanol/Psalterium/Common/Prayers.txt",
+        "blobSha": "2e4df8dbcf2fdbd0938c8a5663aefa7e28a37ed4",
+        "key": "Ave Maria",
+        "startLine": 9,
+        "endLine": 11,
+        "selection": "all"
+      },
+      "status": "HELD",
+      "runtimeAllowed": false,
+      "reason": "EDITION_RIGHTS_TEXT_REVIEW"
+    },
+    {
+      "id": "angelus.intercession",
+      "roles": [
+        "V",
+        "R"
+      ],
+      "sourceType": "PINNED_OFFICE",
+      "source": {
+        "path": "web/www/horas/Espanol/Psalterium/Mariaant.txt",
+        "blobSha": "45d2a6f03093fc629157fbd6db087c1bae9d837c",
+        "key": "Postpentecost",
+        "startLine": 56,
+        "endLine": 74,
+        "selection": "pair"
+      },
+      "status": "HELD",
+      "runtimeAllowed": false,
+      "reason": "EDITION_RIGHTS_TEXT_REVIEW"
+    },
+    {
+      "id": "angelus.oremus",
+      "roles": [
+        "TEXT"
+      ],
+      "sourceType": "PINNED_OFFICE",
+      "source": {
+        "path": "web/www/horas/Espanol/Psalterium/Common/Prayers.txt",
+        "blobSha": "2e4df8dbcf2fdbd0938c8a5663aefa7e28a37ed4",
+        "key": "Oremus",
+        "startLine": 208,
+        "endLine": 210,
+        "selection": "all"
+      },
+      "status": "HELD",
+      "runtimeAllowed": false,
+      "reason": "EDITION_RIGHTS_TEXT_REVIEW"
+    },
+    {
+      "id": "angelus.collect",
+      "roles": [
+        "TEXT"
+      ],
+      "sourceType": "PINNED_OFFICE",
+      "source": {
+        "path": "web/www/horas/Espanol/Psalterium/Mariaant.txt",
+        "blobSha": "45d2a6f03093fc629157fbd6db087c1bae9d837c",
+        "key": "Advent",
+        "startLine": 1,
+        "endLine": 13,
+        "selection": "collect"
+      },
+      "status": "HELD",
+      "runtimeAllowed": false,
+      "reason": "EDITION_RIGHTS_TEXT_REVIEW"
+    },
+    {
+      "id": "angelus.gloria",
+      "roles": [
+        "V",
+        "R"
+      ],
+      "sourceType": "PINNED_OFFICE",
+      "source": {
+        "path": "web/www/horas/Espanol/Psalterium/Common/Prayers.txt",
+        "blobSha": "2e4df8dbcf2fdbd0938c8a5663aefa7e28a37ed4",
+        "key": "Gloria",
+        "startLine": 36,
+        "endLine": 39,
+        "selection": "all"
+      },
+      "status": "HELD",
+      "runtimeAllowed": false,
+      "reason": "EDITION_RIGHTS_TEXT_REVIEW"
+    },
+    {
+      "id": "angelus.fidelium",
+      "roles": [
+        "V",
+        "R"
+      ],
+      "sourceType": "PINNED_OFFICE",
+      "source": {
+        "path": "web/www/horas/Espanol/Psalterium/Common/Prayers.txt",
+        "blobSha": "2e4df8dbcf2fdbd0938c8a5663aefa7e28a37ed4",
+        "key": "Fidelium animae",
+        "startLine": 92,
+        "endLine": 95,
+        "selection": "all"
+      },
+      "status": "HELD",
+      "runtimeAllowed": false,
+      "reason": "EDITION_RIGHTS_TEXT_REVIEW"
+    },
+    {
+      "id": "angelus.divinum",
+      "roles": [
+        "V",
+        "R"
+      ],
+      "sourceType": "SUPPLEMENTAL",
+      "source": {
+        "work": "Breviario Romano, Dom A. M. Gubianas, vol. I, 1936",
+        "url": "https://unavocesevilla.com/wp-content/uploads/2019/11/Breviario-Romano-Dom-A.-M.-Gubianas-1936-Volumen-I.pdf",
+        "locator": "After the seasonal Marian antiphon, parsed lines 4494–4499; also in Matins blessings at 3049, 3081 and 3090",
+        "parallel": "https://app.itheca.org/biblioteca/Oraciones/DevocEuc.html",
+        "parallelLocator": "Pascua, lines 240–241; also Advent and other seasons"
+      },
+      "status": "HELD",
+      "runtimeAllowed": false,
+      "reason": "SOURCE_VERIFICATION_RIGHTS_TEXT_REVIEW"
+    },
+    {
+      "id": "regina.antiphon",
+      "roles": [
+        "TEXT",
+        "TEXT",
+        "TEXT",
+        "TEXT"
+      ],
+      "sourceType": "PINNED_OFFICE",
+      "source": {
+        "path": "web/www/horas/Espanol/Psalterium/Mariaant.txt",
+        "blobSha": "45d2a6f03093fc629157fbd6db087c1bae9d837c",
+        "key": "Paschalis",
+        "startLine": 44,
+        "endLine": 55,
+        "selection": "antiphon"
+      },
+      "status": "HELD",
+      "runtimeAllowed": false,
+      "reason": "EDITION_RIGHTS_TEXT_REVIEW"
+    },
+    {
+      "id": "regina.gaude",
+      "roles": [
+        "V",
+        "R"
+      ],
+      "sourceType": "PINNED_OFFICE",
+      "source": {
+        "path": "web/www/horas/Espanol/Psalterium/Mariaant.txt",
+        "blobSha": "45d2a6f03093fc629157fbd6db087c1bae9d837c",
+        "key": "Paschalis",
+        "startLine": 44,
+        "endLine": 55,
+        "selection": "pair"
+      },
+      "status": "HELD",
+      "runtimeAllowed": false,
+      "reason": "EDITION_RIGHTS_TEXT_REVIEW"
+    },
+    {
+      "id": "regina.oremus",
+      "roles": [
+        "TEXT"
+      ],
+      "sourceType": "PINNED_OFFICE",
+      "source": {
+        "path": "web/www/horas/Espanol/Psalterium/Common/Prayers.txt",
+        "blobSha": "2e4df8dbcf2fdbd0938c8a5663aefa7e28a37ed4",
+        "key": "Oremus",
+        "startLine": 208,
+        "endLine": 210,
+        "selection": "all"
+      },
+      "status": "HELD",
+      "runtimeAllowed": false,
+      "reason": "EDITION_RIGHTS_TEXT_REVIEW"
+    },
+    {
+      "id": "regina.collect",
+      "roles": [
+        "TEXT"
+      ],
+      "sourceType": "PINNED_OFFICE",
+      "source": {
+        "path": "web/www/horas/Espanol/Psalterium/Mariaant.txt",
+        "blobSha": "45d2a6f03093fc629157fbd6db087c1bae9d837c",
+        "key": "Paschalis",
+        "startLine": 44,
+        "endLine": 55,
+        "selection": "collect"
+      },
+      "status": "HELD",
+      "runtimeAllowed": false,
+      "reason": "EDITION_RIGHTS_TEXT_REVIEW"
+    }
+  ],
+  "summary": {
+    "total": 22,
+    "withWitness": 22,
+    "missing": 0,
+    "approved": 0
+  },
+  "inputBlobs": [
+    "a8f0998a1b64fc82896810dd17bfbaa3aad8368a",
+    "d60d43db8318b25e454b5562cae9f91857cdc4f7"
+  ],
+  "qualification": {
+    "passed": 163,
+    "total": 163,
+    "checks": [
+      {
+        "name": "22 total",
+        "pass": true
+      },
+      {
+        "name": "22 witnesses",
+        "pass": true
+      },
+      {
+        "name": "0 missing",
+        "pass": true
+      },
+      {
+        "name": "0 approved",
+        "pass": true
+      },
+      {
+        "name": "rosary.pater roles",
+        "pass": true
+      },
+      {
+        "name": "rosary.pater held",
+        "pass": true
+      },
+      {
+        "name": "rosary.pater no renderable lines",
+        "pass": true
+      },
+      {
+        "name": "rosary.pater reject role mutation",
+        "pass": true
+      },
+      {
+        "name": "rosary.pater reject markup",
+        "pass": true
+      },
+      {
+        "name": "rosary.pater reject empty",
+        "pass": true
+      },
+      {
+        "name": "rosary.pater reject truncation",
+        "pass": true
+      },
+      {
+        "name": "rosary.ave roles",
+        "pass": true
+      },
+      {
+        "name": "rosary.ave held",
+        "pass": true
+      },
+      {
+        "name": "rosary.ave no renderable lines",
+        "pass": true
+      },
+      {
+        "name": "rosary.ave reject role mutation",
+        "pass": true
+      },
+      {
+        "name": "rosary.ave reject markup",
+        "pass": true
+      },
+      {
+        "name": "rosary.ave reject empty",
+        "pass": true
+      },
+      {
+        "name": "rosary.ave reject truncation",
+        "pass": true
+      },
+      {
+        "name": "rosary.credo roles",
+        "pass": true
+      },
+      {
+        "name": "rosary.credo held",
+        "pass": true
+      },
+      {
+        "name": "rosary.credo no renderable lines",
+        "pass": true
+      },
+      {
+        "name": "rosary.credo reject role mutation",
+        "pass": true
+      },
+      {
+        "name": "rosary.credo reject markup",
+        "pass": true
+      },
+      {
+        "name": "rosary.credo reject empty",
+        "pass": true
+      },
+      {
+        "name": "rosary.credo reject truncation",
+        "pass": true
+      },
+      {
+        "name": "rosary.gloria roles",
+        "pass": true
+      },
+      {
+        "name": "rosary.gloria held",
+        "pass": true
+      },
+      {
+        "name": "rosary.gloria no renderable lines",
+        "pass": true
+      },
+      {
+        "name": "rosary.gloria reject role mutation",
+        "pass": true
+      },
+      {
+        "name": "rosary.gloria reject markup",
+        "pass": true
+      },
+      {
+        "name": "rosary.gloria reject empty",
+        "pass": true
+      },
+      {
+        "name": "rosary.gloria reject truncation",
+        "pass": true
+      },
+      {
+        "name": "rosary.salve roles",
+        "pass": true
+      },
+      {
+        "name": "rosary.salve held",
+        "pass": true
+      },
+      {
+        "name": "rosary.salve no renderable lines",
+        "pass": true
+      },
+      {
+        "name": "rosary.salve reject role mutation",
+        "pass": true
+      },
+      {
+        "name": "rosary.salve reject markup",
+        "pass": true
+      },
+      {
+        "name": "rosary.salve reject empty",
+        "pass": true
+      },
+      {
+        "name": "rosary.salve reject truncation",
+        "pass": true
+      },
+      {
+        "name": "rosary.salveVR roles",
+        "pass": true
+      },
+      {
+        "name": "rosary.salveVR held",
+        "pass": true
+      },
+      {
+        "name": "rosary.salveVR no renderable lines",
+        "pass": true
+      },
+      {
+        "name": "rosary.salveVR reject role mutation",
+        "pass": true
+      },
+      {
+        "name": "rosary.salveVR reject markup",
+        "pass": true
+      },
+      {
+        "name": "rosary.salveVR reject empty",
+        "pass": true
+      },
+      {
+        "name": "rosary.salveVR reject truncation",
+        "pass": true
+      },
+      {
+        "name": "angelus.announcement roles",
+        "pass": true
+      },
+      {
+        "name": "angelus.announcement held",
+        "pass": true
+      },
+      {
+        "name": "angelus.announcement no renderable lines",
+        "pass": true
+      },
+      {
+        "name": "angelus.announcement reject role mutation",
+        "pass": true
+      },
+      {
+        "name": "angelus.announcement reject markup",
+        "pass": true
+      },
+      {
+        "name": "angelus.announcement reject empty",
+        "pass": true
+      },
+      {
+        "name": "angelus.announcement reject truncation",
+        "pass": true
+      },
+      {
+        "name": "angelus.ave roles",
+        "pass": true
+      },
+      {
+        "name": "angelus.ave held",
+        "pass": true
+      },
+      {
+        "name": "angelus.ave no renderable lines",
+        "pass": true
+      },
+      {
+        "name": "angelus.ave reject role mutation",
+        "pass": true
+      },
+      {
+        "name": "angelus.ave reject markup",
+        "pass": true
+      },
+      {
+        "name": "angelus.ave reject empty",
+        "pass": true
+      },
+      {
+        "name": "angelus.ave reject truncation",
+        "pass": true
+      },
+      {
+        "name": "angelus.intercession roles",
+        "pass": true
+      },
+      {
+        "name": "angelus.intercession held",
+        "pass": true
+      },
+      {
+        "name": "angelus.intercession no renderable lines",
+        "pass": true
+      },
+      {
+        "name": "angelus.intercession reject role mutation",
+        "pass": true
+      },
+      {
+        "name": "angelus.intercession reject markup",
+        "pass": true
+      },
+      {
+        "name": "angelus.intercession reject empty",
+        "pass": true
+      },
+      {
+        "name": "angelus.intercession reject truncation",
+        "pass": true
+      },
+      {
+        "name": "angelus.oremus roles",
+        "pass": true
+      },
+      {
+        "name": "angelus.oremus held",
+        "pass": true
+      },
+      {
+        "name": "angelus.oremus no renderable lines",
+        "pass": true
+      },
+      {
+        "name": "angelus.oremus reject role mutation",
+        "pass": true
+      },
+      {
+        "name": "angelus.oremus reject markup",
+        "pass": true
+      },
+      {
+        "name": "angelus.oremus reject empty",
+        "pass": true
+      },
+      {
+        "name": "angelus.oremus reject truncation",
+        "pass": true
+      },
+      {
+        "name": "angelus.collect roles",
+        "pass": true
+      },
+      {
+        "name": "angelus.collect held",
+        "pass": true
+      },
+      {
+        "name": "angelus.collect no renderable lines",
+        "pass": true
+      },
+      {
+        "name": "angelus.collect reject role mutation",
+        "pass": true
+      },
+      {
+        "name": "angelus.collect reject markup",
+        "pass": true
+      },
+      {
+        "name": "angelus.collect reject empty",
+        "pass": true
+      },
+      {
+        "name": "angelus.collect reject truncation",
+        "pass": true
+      },
+      {
+        "name": "angelus.gloria roles",
+        "pass": true
+      },
+      {
+        "name": "angelus.gloria held",
+        "pass": true
+      },
+      {
+        "name": "angelus.gloria no renderable lines",
+        "pass": true
+      },
+      {
+        "name": "angelus.gloria reject role mutation",
+        "pass": true
+      },
+      {
+        "name": "angelus.gloria reject markup",
+        "pass": true
+      },
+      {
+        "name": "angelus.gloria reject empty",
+        "pass": true
+      },
+      {
+        "name": "angelus.gloria reject truncation",
+        "pass": true
+      },
+      {
+        "name": "angelus.fidelium roles",
+        "pass": true
+      },
+      {
+        "name": "angelus.fidelium held",
+        "pass": true
+      },
+      {
+        "name": "angelus.fidelium no renderable lines",
+        "pass": true
+      },
+      {
+        "name": "angelus.fidelium reject role mutation",
+        "pass": true
+      },
+      {
+        "name": "angelus.fidelium reject markup",
+        "pass": true
+      },
+      {
+        "name": "angelus.fidelium reject empty",
+        "pass": true
+      },
+      {
+        "name": "angelus.fidelium reject truncation",
+        "pass": true
+      },
+      {
+        "name": "regina.antiphon roles",
+        "pass": true
+      },
+      {
+        "name": "regina.antiphon held",
+        "pass": true
+      },
+      {
+        "name": "regina.antiphon no renderable lines",
+        "pass": true
+      },
+      {
+        "name": "regina.antiphon reject role mutation",
+        "pass": true
+      },
+      {
+        "name": "regina.antiphon reject markup",
+        "pass": true
+      },
+      {
+        "name": "regina.antiphon reject empty",
+        "pass": true
+      },
+      {
+        "name": "regina.antiphon reject truncation",
+        "pass": true
+      },
+      {
+        "name": "regina.gaude roles",
+        "pass": true
+      },
+      {
+        "name": "regina.gaude held",
+        "pass": true
+      },
+      {
+        "name": "regina.gaude no renderable lines",
+        "pass": true
+      },
+      {
+        "name": "regina.gaude reject role mutation",
+        "pass": true
+      },
+      {
+        "name": "regina.gaude reject markup",
+        "pass": true
+      },
+      {
+        "name": "regina.gaude reject empty",
+        "pass": true
+      },
+      {
+        "name": "regina.gaude reject truncation",
+        "pass": true
+      },
+      {
+        "name": "regina.oremus roles",
+        "pass": true
+      },
+      {
+        "name": "regina.oremus held",
+        "pass": true
+      },
+      {
+        "name": "regina.oremus no renderable lines",
+        "pass": true
+      },
+      {
+        "name": "regina.oremus reject role mutation",
+        "pass": true
+      },
+      {
+        "name": "regina.oremus reject markup",
+        "pass": true
+      },
+      {
+        "name": "regina.oremus reject empty",
+        "pass": true
+      },
+      {
+        "name": "regina.oremus reject truncation",
+        "pass": true
+      },
+      {
+        "name": "regina.collect roles",
+        "pass": true
+      },
+      {
+        "name": "regina.collect held",
+        "pass": true
+      },
+      {
+        "name": "regina.collect no renderable lines",
+        "pass": true
+      },
+      {
+        "name": "regina.collect reject role mutation",
+        "pass": true
+      },
+      {
+        "name": "regina.collect reject markup",
+        "pass": true
+      },
+      {
+        "name": "regina.collect reject empty",
+        "pass": true
+      },
+      {
+        "name": "regina.collect reject truncation",
+        "pass": true
+      },
+      {
+        "name": "angelus.ecce roles",
+        "pass": true
+      },
+      {
+        "name": "angelus.ecce held",
+        "pass": true
+      },
+      {
+        "name": "angelus.ecce no renderable lines",
+        "pass": true
+      },
+      {
+        "name": "angelus.ecce reject role mutation",
+        "pass": true
+      },
+      {
+        "name": "angelus.ecce reject markup",
+        "pass": true
+      },
+      {
+        "name": "angelus.ecce reject empty",
+        "pass": true
+      },
+      {
+        "name": "angelus.ecce reject truncation",
+        "pass": true
+      },
+      {
+        "name": "angelus.verbum roles",
+        "pass": true
+      },
+      {
+        "name": "angelus.verbum held",
+        "pass": true
+      },
+      {
+        "name": "angelus.verbum no renderable lines",
+        "pass": true
+      },
+      {
+        "name": "angelus.verbum reject role mutation",
+        "pass": true
+      },
+      {
+        "name": "angelus.verbum reject markup",
+        "pass": true
+      },
+      {
+        "name": "angelus.verbum reject empty",
+        "pass": true
+      },
+      {
+        "name": "angelus.verbum reject truncation",
+        "pass": true
+      },
+      {
+        "name": "rosary.sign roles",
+        "pass": true
+      },
+      {
+        "name": "rosary.sign held",
+        "pass": true
+      },
+      {
+        "name": "rosary.sign no renderable lines",
+        "pass": true
+      },
+      {
+        "name": "rosary.sign reject role mutation",
+        "pass": true
+      },
+      {
+        "name": "rosary.sign reject markup",
+        "pass": true
+      },
+      {
+        "name": "rosary.sign reject empty",
+        "pass": true
+      },
+      {
+        "name": "rosary.sign reject truncation",
+        "pass": true
+      },
+      {
+        "name": "rosary.fatima roles",
+        "pass": true
+      },
+      {
+        "name": "rosary.fatima held",
+        "pass": true
+      },
+      {
+        "name": "rosary.fatima no renderable lines",
+        "pass": true
+      },
+      {
+        "name": "rosary.fatima reject role mutation",
+        "pass": true
+      },
+      {
+        "name": "rosary.fatima reject markup",
+        "pass": true
+      },
+      {
+        "name": "rosary.fatima reject empty",
+        "pass": true
+      },
+      {
+        "name": "rosary.fatima reject truncation",
+        "pass": true
+      },
+      {
+        "name": "angelus.divinum roles",
+        "pass": true
+      },
+      {
+        "name": "angelus.divinum held",
+        "pass": true
+      },
+      {
+        "name": "angelus.divinum no renderable lines",
+        "pass": true
+      },
+      {
+        "name": "angelus.divinum reject role mutation",
+        "pass": true
+      },
+      {
+        "name": "angelus.divinum reject markup",
+        "pass": true
+      },
+      {
+        "name": "angelus.divinum reject empty",
+        "pass": true
+      },
+      {
+        "name": "angelus.divinum reject truncation",
+        "pass": true
+      },
+      {
+        "name": "rosaryfalse complete catalog",
+        "pass": true
+      },
+      {
+        "name": "angelusfalse complete catalog",
+        "pass": true
+      },
+      {
+        "name": "angelustrue complete catalog",
+        "pass": true
+      },
+      {
+        "name": "reginafalse complete catalog",
+        "pass": true
+      },
+      {
+        "name": "reginatrue complete catalog",
+        "pass": true
+      }
+    ]
+  }
+}
