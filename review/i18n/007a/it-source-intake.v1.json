@@ -1,0 +1,423 @@
+{
+  "schema": "AO_IT_SOURCE_INTAKE_V1",
+  "date": "2026-12-14",
+  "locale": "it",
+  "regionCandidate": "IT",
+  "status": "RESEARCH_ONLY",
+  "productionApproved": false,
+  "missal": {
+    "sourceRoot": "https://github.com/DivinumOfficium/divinum-officium/tree/master/web/www/missa/Italiano",
+    "treeSha": "dab70cb59f4ca9542cb7cdd138b5c4ec04ec9fa4",
+    "txtFiles": 943,
+    "latinPathMatches": 936,
+    "canonicalInventoryBlob": "51df3b3005004f22b3c37a127d065d1bafdedb00",
+    "canonicalInventory": {
+      "dates": 735,
+      "identities": 471,
+      "uniqueMatchedPaths": 451,
+      "uniqueWitnesses": 0,
+      "identityStatus": {
+        "PATH_PRESENT_NOT_READ": 451,
+        "PATH_ABSENT": 18,
+        "MAPPING_REVIEW": 2
+      },
+      "primaryPathsPresent": 583,
+      "allPathsPresent": 566,
+      "primaryHeadingsRead": 0,
+      "allHeadingsRead": 0
+    },
+    "inventoryCaveat": "Path presence only; no runtime coverage claim.",
+    "unmatchedIdentities": [
+      [
+        "commemoration:12-04-barbara:4:r|Sancti/12-04pl",
+        "Sancti/12-04pl.txt",
+        null,
+        "PATH_ABSENT"
+      ],
+      [
+        "sancti:12-26c:4:w",
+        "Sancti/12-26c.txt",
+        null,
+        "PATH_ABSENT"
+      ],
+      [
+        "sancti:12-27c:4:w",
+        "Sancti/12-27c.txt",
+        null,
+        "PATH_ABSENT"
+      ],
+      [
+        "tempora:Nat1-1:2:w",
+        "Tempora/Nat1-1.txt",
+        null,
+        "PATH_ABSENT"
+      ],
+      [
+        ":feria:4:w",
+        null,
+        null,
+        "MAPPING_REVIEW"
+      ],
+      [
+        "commune:C10b:4:w",
+        "Commune/C10b.txt",
+        null,
+        "PATH_ABSENT"
+      ],
+      [
+        "commune:C10c:4:w",
+        "Commune/C10c.txt",
+        null,
+        "PATH_ABSENT"
+      ],
+      [
+        "tempora:Quad5-5Feriac:4:w",
+        "Tempora/Quad5-5Feriac.txt",
+        null,
+        "PATH_ABSENT"
+      ],
+      [
+        "commune:C10Pasc:4:w",
+        "Commune/C10Pasc.txt",
+        null,
+        "PATH_ABSENT"
+      ],
+      [
+        "sancti:05-11r:2:r",
+        "Sancti/05-11r.txt",
+        null,
+        "PATH_ABSENT"
+      ],
+      [
+        "tempora:Pasc6-6:1:r",
+        "Tempora/Pasc6-6.txt",
+        null,
+        "PATH_ABSENT"
+      ],
+      [
+        "commune:C10t:4:w",
+        "Commune/C10t.txt",
+        null,
+        "PATH_ABSENT"
+      ],
+      [
+        "inseparable:sancti:06-29-petrus",
+        null,
+        null,
+        "MAPPING_REVIEW"
+      ],
+      [
+        "sancti:07-18cc:4:r",
+        "Sancti/07-18cc.txt",
+        null,
+        "PATH_ABSENT"
+      ],
+      [
+        "sancti:08-08c:4:r",
+        "Sancti/08-08c.txt",
+        null,
+        "PATH_ABSENT"
+      ],
+      [
+        "sancti:10-08c:4:r",
+        "Sancti/10-08c.txt",
+        null,
+        "PATH_ABSENT"
+      ],
+      [
+        "sancti:12-28c:4:w",
+        "Sancti/12-28c.txt",
+        null,
+        "PATH_ABSENT"
+      ],
+      [
+        "sancti:01-25c:4:w",
+        "Sancti/01-25c.txt",
+        null,
+        "PATH_ABSENT"
+      ],
+      [
+        "sancti:02-22c:4:r",
+        "Sancti/02-22c.txt",
+        null,
+        "PATH_ABSENT"
+      ],
+      [
+        "sancti:05-31c:4:w",
+        "Sancti/05-31c.txt",
+        null,
+        "PATH_ABSENT"
+      ]
+    ],
+    "rightsEvidence": "https://github.com/DivinumOfficium/divinum-officium/discussions/5071",
+    "probes": [
+      {
+        "path": "Tempora/Adv1-0.txt",
+        "sha": "c6b3d0739c79632e9e8c469cd975a21091ab7d19",
+        "characters": 3292,
+        "sectionCount": 11,
+        "inventoryMatch": true,
+        "approved": false
+      },
+      {
+        "path": "Tempora/Quad1-0.txt",
+        "sha": "aa0ef10989371a19fdc5bdbd4149af9142aaf33e",
+        "characters": 4879,
+        "sectionCount": 10,
+        "inventoryMatch": true,
+        "approved": false
+      },
+      {
+        "path": "Tempora/Quad6-0.txt",
+        "sha": "5cca7493c3b6c42afb5e600cbe4d4a15a0a2a1a4",
+        "characters": 37341,
+        "sectionCount": 16,
+        "inventoryMatch": null,
+        "approved": false
+      },
+      {
+        "path": "Tempora/Quad6-4.txt",
+        "sha": "ccbb81e55a6fc56a6d543f59ab87771951778c0b",
+        "characters": 19402,
+        "sectionCount": 12,
+        "inventoryMatch": null,
+        "approved": false
+      },
+      {
+        "path": "Tempora/Quad6-5.txt",
+        "sha": "70b30b1ba1867acd76c6aee790393aedeb5b9ba9",
+        "characters": 36943,
+        "sectionCount": 3,
+        "inventoryMatch": null,
+        "approved": false
+      },
+      {
+        "path": "Tempora/Quad6-6.txt",
+        "sha": "6e785c7fdea67274fa121556ec2ded1b85fdd1ab",
+        "characters": 88238,
+        "sectionCount": 10,
+        "inventoryMatch": null,
+        "approved": false
+      },
+      {
+        "path": "Tempora/Pasc0-0.txt",
+        "sha": "510d372647e6874a2d7f35dfff95abe1f2b968f3",
+        "characters": 3558,
+        "sectionCount": 13,
+        "inventoryMatch": true,
+        "approved": false
+      },
+      {
+        "path": "Sancti/08-15.txt",
+        "sha": "3415ed22b0810d12d728f12b25054bc87142b68f",
+        "characters": 3291,
+        "sectionCount": 10,
+        "inventoryMatch": true,
+        "approved": false
+      },
+      {
+        "path": "Sancti/12-25.txt",
+        "sha": "a48614fa9e3c7d9337688efcb848604b871cba0d",
+        "characters": 51,
+        "sectionCount": 1,
+        "inventoryMatch": null,
+        "approved": false
+      },
+      {
+        "path": "Sancti/12-25m1.txt",
+        "sha": "dbfc37452744eb0748cfebbbfcac67f0d5bfe98f",
+        "characters": 3649,
+        "sectionCount": 10,
+        "inventoryMatch": true,
+        "approved": false
+      },
+      {
+        "path": "Sancti/12-25m2.txt",
+        "sha": "b623c42c70bcf88dff57fd8a2a1c756d6b610701",
+        "characters": 3630,
+        "sectionCount": 14,
+        "inventoryMatch": true,
+        "approved": false
+      },
+      {
+        "path": "Sancti/12-25m3.txt",
+        "sha": "77cac20b337e1845bcc40fabdaceaae5d08fd1d4",
+        "characters": 3988,
+        "sectionCount": 11,
+        "inventoryMatch": true,
+        "approved": false
+      },
+      {
+        "path": "Sancti/11-02m1.txt",
+        "sha": "624139653cfc98ea195942b6bcfdf0beb607eb15",
+        "characters": 2317,
+        "sectionCount": 7,
+        "inventoryMatch": true,
+        "approved": false
+      },
+      {
+        "path": "Sancti/11-02m2.txt",
+        "sha": "a5105d4f6d3bae27de10e59ffeb9a4a70a3d518c",
+        "characters": 2139,
+        "sectionCount": 7,
+        "inventoryMatch": true,
+        "approved": false
+      },
+      {
+        "path": "Sancti/11-02m3.txt",
+        "sha": "3290caf0da571f6d47ad14d28ac50973aced1966",
+        "characters": 2118,
+        "sectionCount": 8,
+        "inventoryMatch": true,
+        "approved": false
+      },
+      {
+        "path": "Tempora/Pent01-0.txt",
+        "sha": "cd48eeb7d372043a2b0d8afe1fa9983c1ba1e2ab",
+        "characters": 3241,
+        "sectionCount": 14,
+        "inventoryMatch": null,
+        "approved": false
+      },
+      {
+        "path": "Tempora/Pent01-0r.txt",
+        "sha": "0947b05c39e4c8ce836782743b12f6c0dd598efb",
+        "characters": 3240,
+        "sectionCount": 14,
+        "inventoryMatch": true,
+        "approved": false
+      },
+      {
+        "path": "Tempora/Quad6-0r.txt",
+        "sha": "c05998de426164787bdcc219835b956013cd0ffe",
+        "characters": 19545,
+        "sections": [
+          "Officium",
+          "Rule",
+          "Prelude",
+          "Introitus",
+          "Oratio",
+          "Lectio",
+          "Graduale",
+          "Evangelium",
+          "Evangelium1",
+          "Offertorium",
+          "Secreta",
+          "Communio",
+          "Postcommunio",
+          "Munda Cor Passionis"
+        ],
+        "redirectCount": 3,
+        "inventoryMatch": true,
+        "approved": false
+      },
+      {
+        "path": "Tempora/Quad6-4r.txt",
+        "sha": "10546e93e6f90b296492f6d37edd1c68e7f85a9a",
+        "characters": 22358,
+        "sections": [
+          "Officium",
+          "Rule",
+          "Post Missam",
+          "Introitus",
+          "Oratio",
+          "Lectio",
+          "Graduale",
+          "Evangelium",
+          "Offertorium",
+          "Secreta",
+          "Communio",
+          "Postcommunio",
+          "Communicantes",
+          "Maundi"
+        ],
+        "redirectCount": 0,
+        "inventoryMatch": true,
+        "approved": false
+      },
+      {
+        "path": "Tempora/Quad6-5r.txt",
+        "sha": "0f17515b542471f1326db5049ed74cec1c19f601",
+        "characters": 34148,
+        "sections": [
+          "Officium",
+          "Rule",
+          "Prelude"
+        ],
+        "redirectCount": 0,
+        "inventoryMatch": true,
+        "approved": false
+      },
+      {
+        "path": "Tempora/Quad6-6r.txt",
+        "sha": "83c8790fdd25e467bf42382be9e32c00d6846554",
+        "characters": 61141,
+        "sections": [
+          "Officium",
+          "Rule",
+          "Prelude"
+        ],
+        "redirectCount": 0,
+        "inventoryMatch": true,
+        "approved": false
+      }
+    ],
+    "issues": [
+      "Holy Week non-r variants are not interchangeable with canonical r variants",
+      "Christmas container metadata only; III has cross-file redirects",
+      "All Souls I has Prefatioo typo; all three need common inheritance",
+      "Assumption source contains historical rank metadata; ignore imported rules"
+    ]
+  },
+  "bible": [
+    {
+      "id": "it-martini-mendrisio-1836-1839",
+      "url": "https://emendatio.reverdin.eu/en/martini/",
+      "downloadIndex": "https://emendatio.reverdin.eu/en/scarica/",
+      "rightsUrl": "https://emendatio.reverdin.eu/en/licenza/",
+      "scope": "New Testament and Lamentations collated; not a complete collated Bible",
+      "status": "METADATA_ONLY"
+    },
+    {
+      "id": "it-martini-dbs",
+      "url": "https://arc.dbs.org/data/scripture/ITAMRB/index.html",
+      "scope": "Provider lists full Bible with deuterocanon and public-domain licence",
+      "status": "METADATA_ONLY; payload, edition and versification not validated"
+    }
+  ],
+  "formation": [
+    {
+      "id": "it-pius-x-1905",
+      "url": "https://it.wikisource.org/wiki/Compendio_della_dottrina_cristiana/Catechismo_maggiore",
+      "status": "SCAN_LINKED_TRANSCRIPTION_LEAD",
+      "transcriptionRights": "CC BY-SA 3.0/GFDL; comply or independently transcribe historic source"
+    },
+    {
+      "id": "it-pius-x-1905-museum",
+      "url": "https://www.museosanpiox.it/documenti-scritti-da-pio-x/il-catechismo-maggiore-di-san-pio-x/lezione-preliminare/",
+      "status": "REFERENCE_ONLY"
+    },
+    {
+      "id": "it-pius-x-1912",
+      "url": "https://www.vatican.va/content/pius-x/it/letters/documents/hf_p-x_let_19121018_catechismo.html",
+      "status": "EDITION_DISTINCTION"
+    }
+  ],
+  "additional": [
+    {
+      "url": "https://ordo.fsspx.org/it/text-sources",
+      "status": "REFERENCE_ONLY; Mass and Office; not independent corpus"
+    },
+    {
+      "url": "https://www.straordinaria.net/MVC/View/HOME_Master_Page.php?page=ordinariomessa",
+      "status": "1962 ordinary reference; rights not cleared"
+    }
+  ],
+  "gates": [
+    "Canonical Latin and calendar authoritative",
+    "Resolve exact variants, references, edition and rights",
+    "No source rubric or rank changes",
+    "No implicit language fallback",
+    "No source text activated"
+  ]
+}
