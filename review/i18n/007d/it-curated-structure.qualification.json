@@ -1,0 +1,75 @@
+{
+  "schema": "AO_IT_CURATED_STRUCTURE_QUALIFICATION_V1",
+  "productionApproved": false,
+  "sourceCommit": "14cd9d3ac11a6f27856f4740ae7c81e1b073bf1a",
+  "pins": {
+    "src/mass/reader-canon-source.js": "d152334be650505742606166c2362fb087670ca0",
+    "src/mass/reader-live-source.js": "7dac55d9a3a65274c4fecf5b796e4870797bba74",
+    "src/mass/reader-source-only-cues.js": "cf0a3db2a59e1e3e88f92885b30e988e83de6339",
+    "src/mass/reader-live-curated-cards.js": "7d041ef260640030bbabf601e73893e185bc09a8",
+    "data/presentation/reader-section-map.v0.13.1.json": "a70699c28b60bd9292cdd7e4a2a825b5b88298dc",
+    "data/presentation/reader-canon-source-map.v1.json": "a63a56301cee7385a8db42d3745fd5a972f47fc0",
+    "data/presentation/reader-text-low.v1.json": "afabbd1679f88a45a19f6a24a7795692803d594a",
+    "data/presentation/reader-text-sung.v1.json": "29dd8a6da521cf1c16b2c3d13005bd1e3bb76f25"
+  },
+  "checks": 2160,
+  "results": [
+    {
+      "family": "LOW",
+      "shape": "BASELINE",
+      "sourceCards": 39,
+      "liveCards": 65,
+      "translatedTitles": 65
+    },
+    {
+      "family": "LOW",
+      "shape": "SEQUENCE",
+      "sourceCards": 39,
+      "liveCards": 66,
+      "translatedTitles": 66
+    },
+    {
+      "family": "LOW",
+      "shape": "ALLELUIA_SEQUENCE",
+      "sourceCards": 39,
+      "liveCards": 67,
+      "translatedTitles": 67
+    },
+    {
+      "family": "LOW",
+      "shape": "TRACT",
+      "sourceCards": 39,
+      "liveCards": 66,
+      "translatedTitles": 66
+    },
+    {
+      "family": "SUNG",
+      "shape": "BASELINE",
+      "sourceCards": 39,
+      "liveCards": 65,
+      "translatedTitles": 65
+    },
+    {
+      "family": "SUNG",
+      "shape": "SEQUENCE",
+      "sourceCards": 39,
+      "liveCards": 66,
+      "translatedTitles": 66
+    },
+    {
+      "family": "SUNG",
+      "shape": "ALLELUIA_SEQUENCE",
+      "sourceCards": 39,
+      "liveCards": 67,
+      "translatedTitles": 67
+    },
+    {
+      "family": "SUNG",
+      "shape": "TRACT",
+      "sourceCards": 39,
+      "liveCards": 66,
+      "translatedTitles": 66
+    }
+  ],
+  "execution": "Actual pinned source-first and curated LIVE projection functions executed in isolated V8 with structural fixture data; Proper placeholders have no liturgical text. Not a real Mass session or browser execution."
+}
