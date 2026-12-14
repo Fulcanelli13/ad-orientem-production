@@ -1,0 +1,125 @@
+{
+  "schema": "AO_PRAYER_SUPPLEMENTAL_WITNESSES_V1",
+  "status": "REVIEW_ONLY",
+  "productionApproved": false,
+  "runtimeAllowed": false,
+  "entries": [
+    {
+      "id": "angelus.ecce",
+      "lines": [
+        {
+          "role": "V",
+          "text": "He aquí la esclava del Señor."
+        },
+        {
+          "role": "R",
+          "text": "Hágase en mí según tu palabra."
+        }
+      ],
+      "source": {
+        "work": "Remigio Vilariño, Devocionario completo",
+        "edition": "5th, Bilbao, 1923",
+        "printedPage": 10,
+        "url": "https://amadoresdecristo.org/LIBROS/DevocionarioVilarino.pdf",
+        "parsedLines": [
+          168,
+          169
+        ],
+        "parallel": "https://edicionescatolicas.org/devocionario/angelus/"
+      },
+      "status": "PARSED_HISTORICAL_EXCERPT",
+      "pageImageVerified": false,
+      "rightsStatus": "REVIEW_REQUIRED",
+      "note": "Roles inferred from existing Latin stage contract. Ave Maria reference excluded from exchange."
+    },
+    {
+      "id": "angelus.verbum",
+      "lines": [
+        {
+          "role": "V",
+          "text": "Y el Verbo se hizo carne."
+        },
+        {
+          "role": "R",
+          "text": "Y habitó entre nosotros."
+        }
+      ],
+      "source": {
+        "work": "Remigio Vilariño, Devocionario completo",
+        "edition": "5th, Bilbao, 1923",
+        "printedPage": 10,
+        "url": "https://amadoresdecristo.org/LIBROS/DevocionarioVilarino.pdf",
+        "parsedLines": [
+          171,
+          172
+        ],
+        "parallel": "https://edicionescatolicas.org/devocionario/angelus/"
+      },
+      "status": "PARSED_HISTORICAL_EXCERPT",
+      "pageImageVerified": false,
+      "rightsStatus": "REVIEW_REQUIRED",
+      "note": "Existing posture/gesture and Ave stage remain independent."
+    },
+    {
+      "id": "rosary.sign",
+      "lines": [
+        {
+          "role": "TEXT",
+          "text": "En el nombre del Padre, y del Hijo, y del Espíritu Santo. Amén."
+        }
+      ],
+      "source": {
+        "work": "Vilariño 1923 as reproduced by Ediciones Católicas",
+        "printedPage": 9,
+        "url": "https://edicionescatolicas.org/devocionario/senal-de-la-cruz/"
+      },
+      "status": "SECONDARY_TRANSCRIPTION_EXCERPT",
+      "pageImageVerified": false,
+      "rightsStatus": "REVIEW_REQUIRED",
+      "note": "Only In nomine Patris, not the separate Per signum Crucis."
+    },
+    {
+      "id": "rosary.fatima",
+      "lines": [
+        {
+          "role": "TEXT",
+          "text": "¡Oh Jesús mío, perdónanos, líbranos del fuego del infierno, lleva al cielo a todas las almas especialmente a las más necesitadas!"
+        }
+      ],
+      "source": {
+        "work": "Santuário de Fátima, Oraciones de Fatima",
+        "url": "https://www.fatima.pt/es/pages/oraciones-de-fatima"
+      },
+      "status": "OFFICIAL_SANCTUARY_WEB_EXCERPT",
+      "pageImageVerified": false,
+      "rightsStatus": "REVIEW_REQUIRED",
+      "note": "Sanctuary's concise variant. No harmonization with expanded donor wording."
+    },
+    {
+      "id": "angelus.divinum",
+      "lines": [
+        {
+          "role": "V",
+          "text": "El auxilio divino permanezca siempre con nosotros."
+        },
+        {
+          "role": "R",
+          "text": "Amén."
+        }
+      ],
+      "source": {
+        "work": "Breviario Romano, Dom A. M. Gubianas, vol. I, 1936",
+        "url": "https://unavocesevilla.com/wp-content/uploads/2019/11/Breviario-Romano-Dom-A.-M.-Gubianas-1936-Volumen-I.pdf",
+        "locator": "After the seasonal Marian antiphon, parsed lines 4494–4499; also in Matins blessings at 3049, 3081 and 3090",
+        "parallel": "https://app.itheca.org/biblioteca/Oraciones/DevocEuc.html",
+        "parallelLocator": "Pascua, lines 240–241; also Advent and other seasons"
+      },
+      "status": "PARSED_HISTORICAL_PARALLEL_WITNESS",
+      "pageImageVerified": false,
+      "rightsStatus": "REVIEW_REQUIRED",
+      "note": "Matches existing two-row Latin conclusion with Amen-only response. This is an Office parallel, not proof of the Angelus historical conclusion's devotional authority. Screenshot attempts failed; no approval inferred."
+    }
+  ],
+  "remainingGaps": [],
+  "globalNote": "All excerpts retained as witnesses only. Vilariño PDF parsed text was accessible but screenshot calls failed; no independently verified page-image transcription. Sanctuary wording is a variant, not automatic replacement of donor. 005C3: added Gubianas 1936 parsed Office witness and independent HTML parallel for the remaining slot; page images unavailable."
+}
