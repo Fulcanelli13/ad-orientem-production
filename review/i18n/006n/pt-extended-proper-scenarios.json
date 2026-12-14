@@ -1,0 +1,3300 @@
+{
+  "schema": "AO_PT_EXTENDED_PROPER_SCENARIOS_V1",
+  "status": "REVIEW_ONLY",
+  "productionApproved": false,
+  "policy": "Engineering fixtures only; explicit, unverified preface choices and zero commemorations do not certify the full 1962 celebration. Existing reference ownership retained; special sections have independent holds.",
+  "pins": {
+    "006k/pt-proper-source-bundle.json": "5036e69d61baf344d2ad43a761bab0df17ee1262",
+    "006n/pt-advent-christmas-sources.json": "8e969e4526b4d963707a0d50923616b1651c3866",
+    "006n/pt-easter-pentecost-a-sources.json": "7c02d00615c8c90890bc43784cad2d4328c587e4",
+    "006n/pt-pentecost-feasts-sources.json": "55f91b559b7e4c4c7a75fbc1fddf6dae9e449ec7",
+    "006n/pt-proper-composer-v2.mjs": "b95dc41e39336a537e8fc22546a0436d7676fbee",
+    "006n/pt-proper-reference-extension.mjs": "059590e63b5cc6373ef08c7ba28f93fb73d7d722"
+  },
+  "summary": {
+    "sources": 40,
+    "newSources": 28,
+    "composedSlots": 414,
+    "heldSlots": 1,
+    "referencesResolved": 21,
+    "unresolvedReferenceSections": 0,
+    "specialSectionReview": 8,
+    "scenariosWithoutSlotHolds": 39
+  },
+  "scenarios": [
+    {
+      "id": "tempora:Quadp1-0:2:v",
+      "policy": {
+        "edition": "1962",
+        "commemorations": 0,
+        "prefaceKey": "Trinitate",
+        "gradualKey": "Graduale",
+        "introitDoxology": true,
+        "resolveConcordantConclusion": true
+      }
+    },
+    {
+      "id": "tempora:Quadp2-0:2:v",
+      "policy": {
+        "edition": "1962",
+        "commemorations": 0,
+        "prefaceKey": "Trinitate",
+        "gradualKey": "Graduale",
+        "introitDoxology": true,
+        "resolveConcordantConclusion": true
+      }
+    },
+    {
+      "id": "tempora:Quadp3-0:2:v",
+      "policy": {
+        "edition": "1962",
+        "commemorations": 0,
+        "prefaceKey": "Trinitate",
+        "gradualKey": "Graduale",
+        "introitDoxology": true,
+        "resolveConcordantConclusion": true
+      }
+    },
+    {
+      "id": "tempora:Quadp3-3:1:v",
+      "policy": {
+        "edition": "1962",
+        "commemorations": 0,
+        "prefaceKey": "Quad",
+        "gradualKey": "Graduale",
+        "introitDoxology": true,
+        "resolveConcordantConclusion": true
+      }
+    },
+    {
+      "id": "tempora:Quad1-0:1:v",
+      "policy": {
+        "edition": "1962",
+        "commemorations": 0,
+        "prefaceKey": "Quad",
+        "gradualKey": "Graduale",
+        "introitDoxology": true,
+        "resolveConcordantConclusion": true
+      }
+    },
+    {
+      "id": "tempora:Quad2-0:1:v",
+      "policy": {
+        "edition": "1962",
+        "commemorations": 0,
+        "prefaceKey": "Quad",
+        "gradualKey": "Graduale",
+        "introitDoxology": true,
+        "resolveConcordantConclusion": true
+      }
+    },
+    {
+      "id": "tempora:Quad3-0:1:v",
+      "policy": {
+        "edition": "1962",
+        "commemorations": 0,
+        "prefaceKey": "Quad",
+        "gradualKey": "Graduale",
+        "introitDoxology": true,
+        "resolveConcordantConclusion": true
+      }
+    },
+    {
+      "id": "tempora:Quad4-0:1:pv",
+      "policy": {
+        "edition": "1962",
+        "commemorations": 0,
+        "prefaceKey": "Quad",
+        "gradualKey": "Graduale",
+        "introitDoxology": true,
+        "resolveConcordantConclusion": true
+      }
+    },
+    {
+      "id": "tempora:Quad5-0:1:v",
+      "policy": {
+        "edition": "1962",
+        "commemorations": 0,
+        "prefaceKey": "Quad5",
+        "gradualKey": "Graduale",
+        "introitDoxology": false,
+        "resolveConcordantConclusion": true
+      }
+    },
+    {
+      "id": "tempora:Pasc0-0:1:w",
+      "policy": {
+        "edition": "1962",
+        "commemorations": 0,
+        "prefaceKey": "Pasch",
+        "gradualKey": "Graduale",
+        "introitDoxology": true,
+        "resolveConcordantConclusion": true,
+        "paschalVariant": "OCTAVE_DAY"
+      }
+    },
+    {
+      "id": "tempora:Pasc1-0:1:w",
+      "policy": {
+        "edition": "1962",
+        "commemorations": 0,
+        "prefaceKey": "Pasch",
+        "gradualKey": "Graduale",
+        "introitDoxology": true,
+        "resolveConcordantConclusion": true,
+        "paschalVariant": "EASTERTIDE"
+      }
+    },
+    {
+      "id": "tempora:Pasc5-4:1:w",
+      "policy": {
+        "edition": "1962",
+        "commemorations": 0,
+        "prefaceKey": "Asc",
+        "gradualKey": "Graduale",
+        "introitDoxology": true,
+        "resolveConcordantConclusion": true
+      }
+    },
+    {
+      "id": "tempora:Adv1-0:1:v",
+      "policy": {
+        "edition": "1962",
+        "commemorations": 0,
+        "prefaceKey": "Trinitate",
+        "gradualKey": "Graduale",
+        "introitDoxology": true,
+        "resolveConcordantConclusion": true
+      }
+    },
+    {
+      "id": "tempora:Adv2-0:1:v",
+      "policy": {
+        "edition": "1962",
+        "commemorations": 0,
+        "prefaceKey": "Trinitate",
+        "gradualKey": "Graduale",
+        "introitDoxology": true,
+        "resolveConcordantConclusion": true
+      }
+    },
+    {
+      "id": "sancti:12-08:1:w",
+      "policy": {
+        "edition": "1962",
+        "commemorations": 0,
+        "prefaceKey": "Maria",
+        "gradualKey": "Graduale",
+        "introitDoxology": true,
+        "resolveConcordantConclusion": true
+      }
+    },
+    {
+      "id": "tempora:Adv3-0:1:pv",
+      "policy": {
+        "edition": "1962",
+        "commemorations": 0,
+        "prefaceKey": "Trinitate",
+        "gradualKey": "Graduale",
+        "introitDoxology": true,
+        "resolveConcordantConclusion": true
+      }
+    },
+    {
+      "id": "tempora:Adv4-0:1:v",
+      "policy": {
+        "edition": "1962",
+        "commemorations": 0,
+        "prefaceKey": "Trinitate",
+        "gradualKey": "Graduale",
+        "introitDoxology": true,
+        "resolveConcordantConclusion": true
+      }
+    },
+    {
+      "id": "sancti:12-24:1:v",
+      "policy": {
+        "edition": "1962",
+        "commemorations": 0,
+        "prefaceKey": "Communis",
+        "gradualKey": "Graduale",
+        "introitDoxology": true,
+        "resolveConcordantConclusion": true
+      }
+    },
+    {
+      "id": "sancti:12-25m1:1:w",
+      "policy": {
+        "edition": "1962",
+        "commemorations": 0,
+        "prefaceKey": "Nat",
+        "gradualKey": "Graduale",
+        "introitDoxology": true,
+        "resolveConcordantConclusion": true
+      }
+    },
+    {
+      "id": "sancti:12-25m2:1:w",
+      "policy": {
+        "edition": "1962",
+        "commemorations": 0,
+        "prefaceKey": "Nat",
+        "gradualKey": "Graduale",
+        "introitDoxology": true,
+        "resolveConcordantConclusion": true
+      }
+    },
+    {
+      "id": "sancti:12-25m3:1:w",
+      "policy": {
+        "edition": "1962",
+        "commemorations": 0,
+        "prefaceKey": "Nat",
+        "gradualKey": "Graduale",
+        "introitDoxology": true,
+        "resolveConcordantConclusion": true
+      }
+    },
+    {
+      "id": "sancti:01-01:1:w",
+      "policy": {
+        "edition": "1962",
+        "commemorations": 0,
+        "prefaceKey": "Nat",
+        "gradualKey": "Graduale",
+        "introitDoxology": true,
+        "resolveConcordantConclusion": true
+      }
+    },
+    {
+      "id": "sancti:01-06:1:w",
+      "policy": {
+        "edition": "1962",
+        "commemorations": 0,
+        "prefaceKey": "Epi",
+        "gradualKey": "Graduale",
+        "introitDoxology": true,
+        "resolveConcordantConclusion": true
+      }
+    },
+    {
+      "id": "tempora:Epi1-0:2:w",
+      "policy": {
+        "edition": "1962",
+        "commemorations": 0,
+        "prefaceKey": "Nat",
+        "gradualKey": "Graduale",
+        "introitDoxology": true,
+        "resolveConcordantConclusion": true
+      }
+    },
+    {
+      "id": "tempora:Pasc0-1:1:w",
+      "policy": {
+        "edition": "1962",
+        "commemorations": 0,
+        "prefaceKey": "Pasch",
+        "gradualKey": "Graduale",
+        "introitDoxology": true,
+        "resolveConcordantConclusion": true,
+        "paschalVariant": "OCTAVE_DAY"
+      }
+    },
+    {
+      "id": "tempora:Pasc0-2:1:w",
+      "policy": {
+        "edition": "1962",
+        "commemorations": 0,
+        "prefaceKey": "Pasch",
+        "gradualKey": "Graduale",
+        "introitDoxology": true,
+        "resolveConcordantConclusion": true,
+        "paschalVariant": "OCTAVE_DAY"
+      }
+    },
+    {
+      "id": "tempora:Pasc0-3:1:w",
+      "policy": {
+        "edition": "1962",
+        "commemorations": 0,
+        "prefaceKey": "Pasch",
+        "gradualKey": "Graduale",
+        "introitDoxology": true,
+        "resolveConcordantConclusion": true,
+        "paschalVariant": "OCTAVE_DAY"
+      }
+    },
+    {
+      "id": "tempora:Pasc0-4:1:w",
+      "policy": {
+        "edition": "1962",
+        "commemorations": 0,
+        "prefaceKey": "Pasch",
+        "gradualKey": "Graduale",
+        "introitDoxology": true,
+        "resolveConcordantConclusion": true,
+        "paschalVariant": "OCTAVE_DAY"
+      }
+    },
+    {
+      "id": "tempora:Pasc0-5:1:w",
+      "policy": {
+        "edition": "1962",
+        "commemorations": 0,
+        "prefaceKey": "Pasch",
+        "gradualKey": "Graduale",
+        "introitDoxology": true,
+        "resolveConcordantConclusion": true,
+        "paschalVariant": "OCTAVE_DAY"
+      }
+    },
+    {
+      "id": "tempora:Pasc0-6:1:w",
+      "policy": {
+        "edition": "1962",
+        "commemorations": 0,
+        "prefaceKey": "Pasch",
+        "gradualKey": "Graduale",
+        "introitDoxology": true,
+        "resolveConcordantConclusion": true,
+        "paschalVariant": "OCTAVE_DAY"
+      }
+    },
+    {
+      "id": "tempora:Pasc7-0:1:r",
+      "policy": {
+        "edition": "1962",
+        "commemorations": 0,
+        "prefaceKey": "Spiritu",
+        "gradualKey": "Graduale",
+        "introitDoxology": true,
+        "resolveConcordantConclusion": true
+      }
+    },
+    {
+      "id": "tempora:Pasc7-1:1:r",
+      "policy": {
+        "edition": "1962",
+        "commemorations": 0,
+        "prefaceKey": "Spiritu",
+        "gradualKey": "Graduale",
+        "introitDoxology": true,
+        "resolveConcordantConclusion": true
+      }
+    },
+    {
+      "id": "tempora:Pasc7-2:1:r",
+      "policy": {
+        "edition": "1962",
+        "commemorations": 0,
+        "prefaceKey": "Spiritu",
+        "gradualKey": "Graduale",
+        "introitDoxology": true,
+        "resolveConcordantConclusion": true
+      }
+    },
+    {
+      "id": "tempora:Pasc7-3:1:r",
+      "policy": {
+        "edition": "1962",
+        "commemorations": 0,
+        "prefaceKey": "Spiritu",
+        "gradualKey": "Graduale",
+        "introitDoxology": true,
+        "resolveConcordantConclusion": true
+      }
+    },
+    {
+      "id": "tempora:Pasc7-4:1:r",
+      "policy": {
+        "edition": "1962",
+        "commemorations": 0,
+        "prefaceKey": "Spiritu",
+        "gradualKey": "Graduale",
+        "introitDoxology": true,
+        "resolveConcordantConclusion": true
+      }
+    },
+    {
+      "id": "tempora:Pasc7-5:1:r",
+      "policy": {
+        "edition": "1962",
+        "commemorations": 0,
+        "prefaceKey": "Spiritu",
+        "gradualKey": "Graduale",
+        "introitDoxology": true,
+        "resolveConcordantConclusion": true
+      }
+    },
+    {
+      "id": "tempora:Pasc7-6:1:r",
+      "policy": {
+        "edition": "1962",
+        "commemorations": 0,
+        "prefaceKey": "Spiritu",
+        "gradualKey": "Graduale",
+        "introitDoxology": true,
+        "resolveConcordantConclusion": true
+      }
+    },
+    {
+      "id": "tempora:Pent01-0r:1:w",
+      "policy": {
+        "edition": "1962",
+        "commemorations": 0,
+        "prefaceKey": "Trinitate",
+        "gradualKey": "Graduale",
+        "introitDoxology": true,
+        "resolveConcordantConclusion": true
+      }
+    },
+    {
+      "id": "tempora:Pent01-4:1:w",
+      "policy": {
+        "edition": "1962",
+        "commemorations": 0,
+        "prefaceKey": "Nat",
+        "gradualKey": "Graduale",
+        "introitDoxology": true,
+        "resolveConcordantConclusion": true
+      }
+    },
+    {
+      "id": "tempora:Pent02-5:1:w",
+      "policy": {
+        "edition": "1962",
+        "commemorations": 0,
+        "prefaceKey": "Cord",
+        "gradualKey": "Graduale",
+        "introitDoxology": true,
+        "resolveConcordantConclusion": true
+      }
+    }
+  ],
+  "records": [
+    {
+      "id": "tempora:Quadp1-0:2:v",
+      "sourceBlob": "4d14801a4b19dbaa61612d3d3255c12d89c262a4",
+      "slotStatuses": {
+        "INTROIT": {
+          "status": "COMPOSED_WITNESS",
+          "issues": []
+        },
+        "COLLECT_SET": {
+          "status": "COMPOSED_WITNESS",
+          "issues": []
+        },
+        "EPISTLE_OR_LESSON": {
+          "status": "COMPOSED_WITNESS",
+          "issues": []
+        },
+        "GRADUAL": {
+          "status": "COMPOSED_WITNESS",
+          "issues": []
+        },
+        "GOSPEL": {
+          "status": "COMPOSED_WITNESS",
+          "issues": []
+        },
+        "OFFERTORY": {
+          "status": "COMPOSED_WITNESS",
+          "issues": []
+        },
+        "SECRET_SET": {
+          "status": "COMPOSED_WITNESS",
+          "issues": []
+        },
+        "COMMUNION": {
+          "status": "COMPOSED_WITNESS",
+          "issues": []
+        },
+        "POSTCOMMUNION_SET": {
+          "status": "COMPOSED_WITNESS",
+          "issues": []
+        },
+        "PREFACE": {
+          "status": "COMPOSED_WITNESS",
+          "issues": []
+        },
+        "SEQUENCE": {
+          "status": "ABSENT_IN_SOURCE",
+          "issues": []
+        }
+      },
+      "referenceTrace": [],
+      "unresolved": [],
+      "specialSections": [],
+      "releaseHolds": [
+        "EDITORIAL_RIGHTS_UNVERIFIED",
+        "CANONICAL_SELECTION_UNVERIFIED",
+        "COMMEMORATION_COMPOSITION_UNQUALIFIED",
+        "CHANT_SEGMENTATION_UNQUALIFIED",
+        "READER_RESPONSE_BOUNDARIES_UNQUALIFIED"
+      ]
+    },
+    {
+      "id": "tempora:Quadp2-0:2:v",
+      "sourceBlob": "f8c36c99f9bfe1702d18e9e8ef17edcdfa050741",
+      "slotStatuses": {
+        "INTROIT": {
+          "status": "COMPOSED_WITNESS",
+          "issues": []
+        },
+        "COLLECT_SET": {
+          "status": "COMPOSED_WITNESS",
+          "issues": []
+        },
+        "EPISTLE_OR_LESSON": {
+          "status": "COMPOSED_WITNESS",
+          "issues": []
+        },
+        "GRADUAL": {
+          "status": "COMPOSED_WITNESS",
+          "issues": []
+        },
+        "GOSPEL": {
+          "status": "COMPOSED_WITNESS",
+          "issues": []
+        },
+        "OFFERTORY": {
+          "status": "COMPOSED_WITNESS",
+          "issues": []
+        },
+        "SECRET_SET": {
+          "status": "COMPOSED_WITNESS",
+          "issues": []
+        },
+        "COMMUNION": {
+          "status": "COMPOSED_WITNESS",
+          "issues": []
+        },
+        "POSTCOMMUNION_SET": {
+          "status": "COMPOSED_WITNESS",
+          "issues": []
+        },
+        "PREFACE": {
+          "status": "COMPOSED_WITNESS",
+          "issues": []
+        },
+        "SEQUENCE": {
+          "status": "ABSENT_IN_SOURCE",
+          "issues": []
+        }
+      },
+      "referenceTrace": [],
+      "unresolved": [],
+      "specialSections": [],
+      "releaseHolds": [
+        "EDITORIAL_RIGHTS_UNVERIFIED",
+        "CANONICAL_SELECTION_UNVERIFIED",
+        "COMMEMORATION_COMPOSITION_UNQUALIFIED",
+        "CHANT_SEGMENTATION_UNQUALIFIED",
+        "READER_RESPONSE_BOUNDARIES_UNQUALIFIED"
+      ]
+    },
+    {
+      "id": "tempora:Quadp3-0:2:v",
+      "sourceBlob": "8853c57828e9ead088dfd70279ca5f309a7cf964",
+      "slotStatuses": {
+        "INTROIT": {
+          "status": "COMPOSED_WITNESS",
+          "issues": []
+        },
+        "COLLECT_SET": {
+          "status": "COMPOSED_WITNESS",
+          "issues": []
+        },
+        "EPISTLE_OR_LESSON": {
+          "status": "COMPOSED_WITNESS",
+          "issues": []
+        },
+        "GRADUAL": {
+          "status": "COMPOSED_WITNESS",
+          "issues": []
+        },
+        "GOSPEL": {
+          "status": "COMPOSED_WITNESS",
+          "issues": []
+        },
+        "OFFERTORY": {
+          "status": "COMPOSED_WITNESS",
+          "issues": []
+        },
+        "SECRET_SET": {
+          "status": "COMPOSED_WITNESS",
+          "issues": []
+        },
+        "COMMUNION": {
+          "status": "COMPOSED_WITNESS",
+          "issues": []
+        },
+        "POSTCOMMUNION_SET": {
+          "status": "COMPOSED_WITNESS",
+          "issues": []
+        },
+        "PREFACE": {
+          "status": "COMPOSED_WITNESS",
+          "issues": []
+        },
+        "SEQUENCE": {
+          "status": "ABSENT_IN_SOURCE",
+          "issues": []
+        }
+      },
+      "referenceTrace": [],
+      "unresolved": [],
+      "specialSections": [],
+      "releaseHolds": [
+        "EDITORIAL_RIGHTS_UNVERIFIED",
+        "CANONICAL_SELECTION_UNVERIFIED",
+        "COMMEMORATION_COMPOSITION_UNQUALIFIED",
+        "CHANT_SEGMENTATION_UNQUALIFIED",
+        "READER_RESPONSE_BOUNDARIES_UNQUALIFIED"
+      ]
+    },
+    {
+      "id": "tempora:Quadp3-3:1:v",
+      "sourceBlob": "5b78bf3951592ddb5ccbe7474415977fc12a5109",
+      "slotStatuses": {
+        "INTROIT": {
+          "status": "COMPOSED_WITNESS",
+          "issues": []
+        },
+        "COLLECT_SET": {
+          "status": "COMPOSED_WITNESS",
+          "issues": []
+        },
+        "EPISTLE_OR_LESSON": {
+          "status": "COMPOSED_WITNESS",
+          "issues": []
+        },
+        "GRADUAL": {
+          "status": "COMPOSED_WITNESS",
+          "issues": []
+        },
+        "GOSPEL": {
+          "status": "COMPOSED_WITNESS",
+          "issues": []
+        },
+        "OFFERTORY": {
+          "status": "COMPOSED_WITNESS",
+          "issues": []
+        },
+        "SECRET_SET": {
+          "status": "COMPOSED_WITNESS",
+          "issues": []
+        },
+        "COMMUNION": {
+          "status": "COMPOSED_WITNESS",
+          "issues": []
+        },
+        "POSTCOMMUNION_SET": {
+          "status": "COMPOSED_WITNESS",
+          "issues": []
+        },
+        "PREFACE": {
+          "status": "COMPOSED_WITNESS",
+          "issues": []
+        },
+        "SEQUENCE": {
+          "status": "ABSENT_IN_SOURCE",
+          "issues": []
+        }
+      },
+      "referenceTrace": [],
+      "unresolved": [],
+      "specialSections": [
+        {
+          "key": "Prelude",
+          "condition": "",
+          "line": 4
+        },
+        {
+          "key": "Super populum",
+          "condition": "",
+          "line": 121
+        }
+      ],
+      "releaseHolds": [
+        "EDITORIAL_RIGHTS_UNVERIFIED",
+        "CANONICAL_SELECTION_UNVERIFIED",
+        "COMMEMORATION_COMPOSITION_UNQUALIFIED",
+        "CHANT_SEGMENTATION_UNQUALIFIED",
+        "READER_RESPONSE_BOUNDARIES_UNQUALIFIED",
+        "SPECIAL_SECTION_SELECTION_REQUIRED"
+      ]
+    },
+    {
+      "id": "tempora:Quad1-0:1:v",
+      "sourceBlob": "8bbcde985690ffe25f9ba4a331008fce46255d52",
+      "slotStatuses": {
+        "INTROIT": {
+          "status": "COMPOSED_WITNESS",
+          "issues": []
+        },
+        "COLLECT_SET": {
+          "status": "COMPOSED_WITNESS",
+          "issues": []
+        },
+        "EPISTLE_OR_LESSON": {
+          "status": "COMPOSED_WITNESS",
+          "issues": []
+        },
+        "GRADUAL": {
+          "status": "COMPOSED_WITNESS",
+          "issues": []
+        },
+        "GOSPEL": {
+          "status": "COMPOSED_WITNESS",
+          "issues": []
+        },
+        "OFFERTORY": {
+          "status": "COMPOSED_WITNESS",
+          "issues": []
+        },
+        "SECRET_SET": {
+          "status": "COMPOSED_WITNESS",
+          "issues": []
+        },
+        "COMMUNION": {
+          "status": "COMPOSED_WITNESS",
+          "issues": []
+        },
+        "POSTCOMMUNION_SET": {
+          "status": "COMPOSED_WITNESS",
+          "issues": []
+        },
+        "PREFACE": {
+          "status": "COMPOSED_WITNESS",
+          "issues": []
+        },
+        "SEQUENCE": {
+          "status": "ABSENT_IN_SOURCE",
+          "issues": []
+        }
+      },
+      "referenceTrace": [],
+      "unresolved": [],
+      "specialSections": [],
+      "releaseHolds": [
+        "EDITORIAL_RIGHTS_UNVERIFIED",
+        "CANONICAL_SELECTION_UNVERIFIED",
+        "COMMEMORATION_COMPOSITION_UNQUALIFIED",
+        "CHANT_SEGMENTATION_UNQUALIFIED",
+        "READER_RESPONSE_BOUNDARIES_UNQUALIFIED"
+      ]
+    },
+    {
+      "id": "tempora:Quad2-0:1:v",
+      "sourceBlob": "3e11274ee91a417e95979b9b1ff769263f0cbb04",
+      "slotStatuses": {
+        "INTROIT": {
+          "status": "COMPOSED_WITNESS",
+          "issues": []
+        },
+        "COLLECT_SET": {
+          "status": "COMPOSED_WITNESS",
+          "issues": []
+        },
+        "EPISTLE_OR_LESSON": {
+          "status": "COMPOSED_WITNESS",
+          "issues": []
+        },
+        "GRADUAL": {
+          "status": "COMPOSED_WITNESS",
+          "issues": []
+        },
+        "GOSPEL": {
+          "status": "COMPOSED_WITNESS",
+          "issues": []
+        },
+        "OFFERTORY": {
+          "status": "COMPOSED_WITNESS",
+          "issues": []
+        },
+        "SECRET_SET": {
+          "status": "COMPOSED_WITNESS",
+          "issues": []
+        },
+        "COMMUNION": {
+          "status": "COMPOSED_WITNESS",
+          "issues": []
+        },
+        "POSTCOMMUNION_SET": {
+          "status": "COMPOSED_WITNESS",
+          "issues": []
+        },
+        "PREFACE": {
+          "status": "COMPOSED_WITNESS",
+          "issues": []
+        },
+        "SEQUENCE": {
+          "status": "ABSENT_IN_SOURCE",
+          "issues": []
+        }
+      },
+      "referenceTrace": [],
+      "unresolved": [],
+      "specialSections": [],
+      "releaseHolds": [
+        "EDITORIAL_RIGHTS_UNVERIFIED",
+        "CANONICAL_SELECTION_UNVERIFIED",
+        "COMMEMORATION_COMPOSITION_UNQUALIFIED",
+        "CHANT_SEGMENTATION_UNQUALIFIED",
+        "READER_RESPONSE_BOUNDARIES_UNQUALIFIED"
+      ]
+    },
+    {
+      "id": "tempora:Quad3-0:1:v",
+      "sourceBlob": "767d19e10bbd0597eb9da13de80c86fb27b56326",
+      "slotStatuses": {
+        "INTROIT": {
+          "status": "COMPOSED_WITNESS",
+          "issues": []
+        },
+        "COLLECT_SET": {
+          "status": "COMPOSED_WITNESS",
+          "issues": []
+        },
+        "EPISTLE_OR_LESSON": {
+          "status": "COMPOSED_WITNESS",
+          "issues": []
+        },
+        "GRADUAL": {
+          "status": "COMPOSED_WITNESS",
+          "issues": []
+        },
+        "GOSPEL": {
+          "status": "COMPOSED_WITNESS",
+          "issues": []
+        },
+        "OFFERTORY": {
+          "status": "COMPOSED_WITNESS",
+          "issues": []
+        },
+        "SECRET_SET": {
+          "status": "COMPOSED_WITNESS",
+          "issues": []
+        },
+        "COMMUNION": {
+          "status": "COMPOSED_WITNESS",
+          "issues": []
+        },
+        "POSTCOMMUNION_SET": {
+          "status": "COMPOSED_WITNESS",
+          "issues": []
+        },
+        "PREFACE": {
+          "status": "COMPOSED_WITNESS",
+          "issues": []
+        },
+        "SEQUENCE": {
+          "status": "ABSENT_IN_SOURCE",
+          "issues": []
+        }
+      },
+      "referenceTrace": [],
+      "unresolved": [],
+      "specialSections": [],
+      "releaseHolds": [
+        "EDITORIAL_RIGHTS_UNVERIFIED",
+        "CANONICAL_SELECTION_UNVERIFIED",
+        "COMMEMORATION_COMPOSITION_UNQUALIFIED",
+        "CHANT_SEGMENTATION_UNQUALIFIED",
+        "READER_RESPONSE_BOUNDARIES_UNQUALIFIED"
+      ]
+    },
+    {
+      "id": "tempora:Quad4-0:1:pv",
+      "sourceBlob": "eeac00f9aa2883ab0fd28cd294b126ca94e99350",
+      "slotStatuses": {
+        "INTROIT": {
+          "status": "COMPOSED_WITNESS",
+          "issues": []
+        },
+        "COLLECT_SET": {
+          "status": "COMPOSED_WITNESS",
+          "issues": []
+        },
+        "EPISTLE_OR_LESSON": {
+          "status": "COMPOSED_WITNESS",
+          "issues": []
+        },
+        "GRADUAL": {
+          "status": "COMPOSED_WITNESS",
+          "issues": []
+        },
+        "GOSPEL": {
+          "status": "COMPOSED_WITNESS",
+          "issues": []
+        },
+        "OFFERTORY": {
+          "status": "COMPOSED_WITNESS",
+          "issues": []
+        },
+        "SECRET_SET": {
+          "status": "COMPOSED_WITNESS",
+          "issues": []
+        },
+        "COMMUNION": {
+          "status": "COMPOSED_WITNESS",
+          "issues": []
+        },
+        "POSTCOMMUNION_SET": {
+          "status": "COMPOSED_WITNESS",
+          "issues": []
+        },
+        "PREFACE": {
+          "status": "COMPOSED_WITNESS",
+          "issues": []
+        },
+        "SEQUENCE": {
+          "status": "ABSENT_IN_SOURCE",
+          "issues": []
+        }
+      },
+      "referenceTrace": [],
+      "unresolved": [],
+      "specialSections": [],
+      "releaseHolds": [
+        "EDITORIAL_RIGHTS_UNVERIFIED",
+        "CANONICAL_SELECTION_UNVERIFIED",
+        "COMMEMORATION_COMPOSITION_UNQUALIFIED",
+        "CHANT_SEGMENTATION_UNQUALIFIED",
+        "READER_RESPONSE_BOUNDARIES_UNQUALIFIED"
+      ]
+    },
+    {
+      "id": "tempora:Quad5-0:1:v",
+      "sourceBlob": "26b15fc06e9b44ebc2fe96b80480a98fa9fb4e27",
+      "slotStatuses": {
+        "INTROIT": {
+          "status": "COMPOSED_WITNESS",
+          "issues": []
+        },
+        "COLLECT_SET": {
+          "status": "COMPOSED_WITNESS",
+          "issues": []
+        },
+        "EPISTLE_OR_LESSON": {
+          "status": "COMPOSED_WITNESS",
+          "issues": []
+        },
+        "GRADUAL": {
+          "status": "COMPOSED_WITNESS",
+          "issues": []
+        },
+        "GOSPEL": {
+          "status": "COMPOSED_WITNESS",
+          "issues": []
+        },
+        "OFFERTORY": {
+          "status": "COMPOSED_WITNESS",
+          "issues": []
+        },
+        "SECRET_SET": {
+          "status": "COMPOSED_WITNESS",
+          "issues": []
+        },
+        "COMMUNION": {
+          "status": "COMPOSED_WITNESS",
+          "issues": []
+        },
+        "POSTCOMMUNION_SET": {
+          "status": "COMPOSED_WITNESS",
+          "issues": []
+        },
+        "PREFACE": {
+          "status": "COMPOSED_WITNESS",
+          "issues": []
+        },
+        "SEQUENCE": {
+          "status": "ABSENT_IN_SOURCE",
+          "issues": []
+        }
+      },
+      "referenceTrace": [],
+      "unresolved": [],
+      "specialSections": [],
+      "releaseHolds": [
+        "EDITORIAL_RIGHTS_UNVERIFIED",
+        "CANONICAL_SELECTION_UNVERIFIED",
+        "COMMEMORATION_COMPOSITION_UNQUALIFIED",
+        "CHANT_SEGMENTATION_UNQUALIFIED",
+        "READER_RESPONSE_BOUNDARIES_UNQUALIFIED"
+      ]
+    },
+    {
+      "id": "tempora:Pasc0-0:1:w",
+      "sourceBlob": "96a3d58c800de7c00cbfb1ddfb77ad3cb18c7238",
+      "slotStatuses": {
+        "INTROIT": {
+          "status": "COMPOSED_WITNESS",
+          "issues": []
+        },
+        "COLLECT_SET": {
+          "status": "COMPOSED_WITNESS",
+          "issues": []
+        },
+        "EPISTLE_OR_LESSON": {
+          "status": "COMPOSED_WITNESS",
+          "issues": []
+        },
+        "GRADUAL": {
+          "status": "COMPOSED_WITNESS",
+          "issues": []
+        },
+        "GOSPEL": {
+          "status": "COMPOSED_WITNESS",
+          "issues": []
+        },
+        "OFFERTORY": {
+          "status": "COMPOSED_WITNESS",
+          "issues": []
+        },
+        "SECRET_SET": {
+          "status": "COMPOSED_WITNESS",
+          "issues": []
+        },
+        "COMMUNION": {
+          "status": "COMPOSED_WITNESS",
+          "issues": []
+        },
+        "POSTCOMMUNION_SET": {
+          "status": "COMPOSED_WITNESS",
+          "issues": []
+        },
+        "PREFACE": {
+          "status": "COMPOSED_WITNESS",
+          "issues": []
+        },
+        "SEQUENCE": {
+          "status": "COMPOSED_WITNESS",
+          "issues": []
+        }
+      },
+      "referenceTrace": [],
+      "unresolved": [],
+      "specialSections": [],
+      "releaseHolds": [
+        "EDITORIAL_RIGHTS_UNVERIFIED",
+        "CANONICAL_SELECTION_UNVERIFIED",
+        "COMMEMORATION_COMPOSITION_UNQUALIFIED",
+        "CHANT_SEGMENTATION_UNQUALIFIED",
+        "READER_RESPONSE_BOUNDARIES_UNQUALIFIED"
+      ]
+    },
+    {
+      "id": "tempora:Pasc1-0:1:w",
+      "sourceBlob": "df5c4dbf505edf115e085e5dc209a588c1efb652",
+      "slotStatuses": {
+        "INTROIT": {
+          "status": "COMPOSED_WITNESS",
+          "issues": []
+        },
+        "COLLECT_SET": {
+          "status": "COMPOSED_WITNESS",
+          "issues": []
+        },
+        "EPISTLE_OR_LESSON": {
+          "status": "COMPOSED_WITNESS",
+          "issues": []
+        },
+        "GRADUAL": {
+          "status": "COMPOSED_WITNESS",
+          "issues": []
+        },
+        "GOSPEL": {
+          "status": "COMPOSED_WITNESS",
+          "issues": []
+        },
+        "OFFERTORY": {
+          "status": "COMPOSED_WITNESS",
+          "issues": []
+        },
+        "SECRET_SET": {
+          "status": "COMPOSED_WITNESS",
+          "issues": []
+        },
+        "COMMUNION": {
+          "status": "COMPOSED_WITNESS",
+          "issues": []
+        },
+        "POSTCOMMUNION_SET": {
+          "status": "COMPOSED_WITNESS",
+          "issues": []
+        },
+        "PREFACE": {
+          "status": "COMPOSED_WITNESS",
+          "issues": []
+        },
+        "SEQUENCE": {
+          "status": "ABSENT_IN_SOURCE",
+          "issues": []
+        }
+      },
+      "referenceTrace": [],
+      "unresolved": [],
+      "specialSections": [],
+      "releaseHolds": [
+        "EDITORIAL_RIGHTS_UNVERIFIED",
+        "CANONICAL_SELECTION_UNVERIFIED",
+        "COMMEMORATION_COMPOSITION_UNQUALIFIED",
+        "CHANT_SEGMENTATION_UNQUALIFIED",
+        "READER_RESPONSE_BOUNDARIES_UNQUALIFIED"
+      ]
+    },
+    {
+      "id": "tempora:Pasc5-4:1:w",
+      "sourceBlob": "a34fdde3be7eb951b98e23c28dc8da0f1fa4d31d",
+      "slotStatuses": {
+        "INTROIT": {
+          "status": "COMPOSED_WITNESS",
+          "issues": []
+        },
+        "COLLECT_SET": {
+          "status": "COMPOSED_WITNESS",
+          "issues": []
+        },
+        "EPISTLE_OR_LESSON": {
+          "status": "COMPOSED_WITNESS",
+          "issues": []
+        },
+        "GRADUAL": {
+          "status": "COMPOSED_WITNESS",
+          "issues": []
+        },
+        "GOSPEL": {
+          "status": "COMPOSED_WITNESS",
+          "issues": []
+        },
+        "OFFERTORY": {
+          "status": "COMPOSED_WITNESS",
+          "issues": []
+        },
+        "SECRET_SET": {
+          "status": "COMPOSED_WITNESS",
+          "issues": []
+        },
+        "COMMUNION": {
+          "status": "COMPOSED_WITNESS",
+          "issues": []
+        },
+        "POSTCOMMUNION_SET": {
+          "status": "COMPOSED_WITNESS",
+          "issues": []
+        },
+        "PREFACE": {
+          "status": "COMPOSED_WITNESS",
+          "issues": []
+        },
+        "SEQUENCE": {
+          "status": "ABSENT_IN_SOURCE",
+          "issues": []
+        }
+      },
+      "referenceTrace": [],
+      "unresolved": [],
+      "specialSections": [],
+      "releaseHolds": [
+        "EDITORIAL_RIGHTS_UNVERIFIED",
+        "CANONICAL_SELECTION_UNVERIFIED",
+        "COMMEMORATION_COMPOSITION_UNQUALIFIED",
+        "CHANT_SEGMENTATION_UNQUALIFIED",
+        "READER_RESPONSE_BOUNDARIES_UNQUALIFIED"
+      ]
+    },
+    {
+      "id": "tempora:Adv1-0:1:v",
+      "sourceBlob": "0785eac4211d18f46a0cd6226be08b7c0ef09720",
+      "slotStatuses": {
+        "INTROIT": {
+          "status": "COMPOSED_WITNESS",
+          "issues": []
+        },
+        "COLLECT_SET": {
+          "status": "COMPOSED_WITNESS",
+          "issues": []
+        },
+        "EPISTLE_OR_LESSON": {
+          "status": "COMPOSED_WITNESS",
+          "issues": []
+        },
+        "GRADUAL": {
+          "status": "COMPOSED_WITNESS",
+          "issues": []
+        },
+        "GOSPEL": {
+          "status": "COMPOSED_WITNESS",
+          "issues": []
+        },
+        "OFFERTORY": {
+          "status": "COMPOSED_WITNESS",
+          "issues": []
+        },
+        "SECRET_SET": {
+          "status": "COMPOSED_WITNESS",
+          "issues": []
+        },
+        "COMMUNION": {
+          "status": "COMPOSED_WITNESS",
+          "issues": []
+        },
+        "POSTCOMMUNION_SET": {
+          "status": "COMPOSED_WITNESS",
+          "issues": []
+        },
+        "PREFACE": {
+          "status": "COMPOSED_WITNESS",
+          "issues": []
+        },
+        "SEQUENCE": {
+          "status": "ABSENT_IN_SOURCE",
+          "issues": []
+        }
+      },
+      "referenceTrace": [],
+      "unresolved": [],
+      "specialSections": [],
+      "releaseHolds": [
+        "EDITORIAL_RIGHTS_UNVERIFIED",
+        "CANONICAL_SELECTION_UNVERIFIED",
+        "COMMEMORATION_COMPOSITION_UNQUALIFIED",
+        "CHANT_SEGMENTATION_UNQUALIFIED",
+        "READER_RESPONSE_BOUNDARIES_UNQUALIFIED"
+      ]
+    },
+    {
+      "id": "tempora:Adv2-0:1:v",
+      "sourceBlob": "8314b713d3d0babd2dc0e043c1d9f82f53075ff1",
+      "slotStatuses": {
+        "INTROIT": {
+          "status": "COMPOSED_WITNESS",
+          "issues": []
+        },
+        "COLLECT_SET": {
+          "status": "COMPOSED_WITNESS",
+          "issues": []
+        },
+        "EPISTLE_OR_LESSON": {
+          "status": "COMPOSED_WITNESS",
+          "issues": []
+        },
+        "GRADUAL": {
+          "status": "COMPOSED_WITNESS",
+          "issues": []
+        },
+        "GOSPEL": {
+          "status": "COMPOSED_WITNESS",
+          "issues": []
+        },
+        "OFFERTORY": {
+          "status": "COMPOSED_WITNESS",
+          "issues": []
+        },
+        "SECRET_SET": {
+          "status": "COMPOSED_WITNESS",
+          "issues": []
+        },
+        "COMMUNION": {
+          "status": "COMPOSED_WITNESS",
+          "issues": []
+        },
+        "POSTCOMMUNION_SET": {
+          "status": "COMPOSED_WITNESS",
+          "issues": []
+        },
+        "PREFACE": {
+          "status": "COMPOSED_WITNESS",
+          "issues": []
+        },
+        "SEQUENCE": {
+          "status": "ABSENT_IN_SOURCE",
+          "issues": []
+        }
+      },
+      "referenceTrace": [],
+      "unresolved": [],
+      "specialSections": [],
+      "releaseHolds": [
+        "EDITORIAL_RIGHTS_UNVERIFIED",
+        "CANONICAL_SELECTION_UNVERIFIED",
+        "COMMEMORATION_COMPOSITION_UNQUALIFIED",
+        "CHANT_SEGMENTATION_UNQUALIFIED",
+        "READER_RESPONSE_BOUNDARIES_UNQUALIFIED"
+      ]
+    },
+    {
+      "id": "sancti:12-08:1:w",
+      "sourceBlob": "47690ffa433b867fdadd8ada4db49fd6c7964375",
+      "slotStatuses": {
+        "INTROIT": {
+          "status": "COMPOSED_WITNESS",
+          "issues": []
+        },
+        "COLLECT_SET": {
+          "status": "COMPOSED_WITNESS",
+          "issues": []
+        },
+        "EPISTLE_OR_LESSON": {
+          "status": "COMPOSED_WITNESS",
+          "issues": []
+        },
+        "GRADUAL": {
+          "status": "COMPOSED_WITNESS",
+          "issues": []
+        },
+        "GOSPEL": {
+          "status": "COMPOSED_WITNESS",
+          "issues": []
+        },
+        "OFFERTORY": {
+          "status": "COMPOSED_WITNESS",
+          "issues": []
+        },
+        "SECRET_SET": {
+          "status": "COMPOSED_WITNESS",
+          "issues": []
+        },
+        "COMMUNION": {
+          "status": "COMPOSED_WITNESS",
+          "issues": []
+        },
+        "POSTCOMMUNION_SET": {
+          "status": "COMPOSED_WITNESS",
+          "issues": []
+        },
+        "PREFACE": {
+          "status": "COMPOSED_WITNESS",
+          "issues": []
+        },
+        "SEQUENCE": {
+          "status": "ABSENT_IN_SOURCE",
+          "issues": []
+        }
+      },
+      "referenceTrace": [],
+      "unresolved": [],
+      "specialSections": [],
+      "releaseHolds": [
+        "EDITORIAL_RIGHTS_UNVERIFIED",
+        "CANONICAL_SELECTION_UNVERIFIED",
+        "COMMEMORATION_COMPOSITION_UNQUALIFIED",
+        "CHANT_SEGMENTATION_UNQUALIFIED",
+        "READER_RESPONSE_BOUNDARIES_UNQUALIFIED",
+        "MARIAN_PREFACE_FEAST_INTERPOLATION_REQUIRED"
+      ]
+    },
+    {
+      "id": "tempora:Adv3-0:1:pv",
+      "sourceBlob": "f2d45da74be57832f7aa2a5b614c541de6f97786",
+      "slotStatuses": {
+        "INTROIT": {
+          "status": "COMPOSED_WITNESS",
+          "issues": []
+        },
+        "COLLECT_SET": {
+          "status": "COMPOSED_WITNESS",
+          "issues": []
+        },
+        "EPISTLE_OR_LESSON": {
+          "status": "COMPOSED_WITNESS",
+          "issues": []
+        },
+        "GRADUAL": {
+          "status": "COMPOSED_WITNESS",
+          "issues": []
+        },
+        "GOSPEL": {
+          "status": "COMPOSED_WITNESS",
+          "issues": []
+        },
+        "OFFERTORY": {
+          "status": "COMPOSED_WITNESS",
+          "issues": []
+        },
+        "SECRET_SET": {
+          "status": "COMPOSED_WITNESS",
+          "issues": []
+        },
+        "COMMUNION": {
+          "status": "COMPOSED_WITNESS",
+          "issues": []
+        },
+        "POSTCOMMUNION_SET": {
+          "status": "COMPOSED_WITNESS",
+          "issues": []
+        },
+        "PREFACE": {
+          "status": "COMPOSED_WITNESS",
+          "issues": []
+        },
+        "SEQUENCE": {
+          "status": "ABSENT_IN_SOURCE",
+          "issues": []
+        }
+      },
+      "referenceTrace": [],
+      "unresolved": [],
+      "specialSections": [],
+      "releaseHolds": [
+        "EDITORIAL_RIGHTS_UNVERIFIED",
+        "CANONICAL_SELECTION_UNVERIFIED",
+        "COMMEMORATION_COMPOSITION_UNQUALIFIED",
+        "CHANT_SEGMENTATION_UNQUALIFIED",
+        "READER_RESPONSE_BOUNDARIES_UNQUALIFIED"
+      ]
+    },
+    {
+      "id": "tempora:Adv4-0:1:v",
+      "sourceBlob": "a9b0112eec2ab1f1bf08454d07dba0623233cce5",
+      "slotStatuses": {
+        "INTROIT": {
+          "status": "COMPOSED_WITNESS",
+          "issues": []
+        },
+        "COLLECT_SET": {
+          "status": "COMPOSED_WITNESS",
+          "issues": []
+        },
+        "EPISTLE_OR_LESSON": {
+          "status": "COMPOSED_WITNESS",
+          "issues": []
+        },
+        "GRADUAL": {
+          "status": "COMPOSED_WITNESS",
+          "issues": []
+        },
+        "GOSPEL": {
+          "status": "COMPOSED_WITNESS",
+          "issues": []
+        },
+        "OFFERTORY": {
+          "status": "COMPOSED_WITNESS",
+          "issues": []
+        },
+        "SECRET_SET": {
+          "status": "COMPOSED_WITNESS",
+          "issues": []
+        },
+        "COMMUNION": {
+          "status": "COMPOSED_WITNESS",
+          "issues": []
+        },
+        "POSTCOMMUNION_SET": {
+          "status": "COMPOSED_WITNESS",
+          "issues": []
+        },
+        "PREFACE": {
+          "status": "COMPOSED_WITNESS",
+          "issues": []
+        },
+        "SEQUENCE": {
+          "status": "ABSENT_IN_SOURCE",
+          "issues": []
+        }
+      },
+      "referenceTrace": [],
+      "unresolved": [],
+      "specialSections": [],
+      "releaseHolds": [
+        "EDITORIAL_RIGHTS_UNVERIFIED",
+        "CANONICAL_SELECTION_UNVERIFIED",
+        "COMMEMORATION_COMPOSITION_UNQUALIFIED",
+        "CHANT_SEGMENTATION_UNQUALIFIED",
+        "READER_RESPONSE_BOUNDARIES_UNQUALIFIED"
+      ]
+    },
+    {
+      "id": "sancti:12-24:1:v",
+      "sourceBlob": "b5167f9760d9409d16fc46d8333a33e5acb68445",
+      "slotStatuses": {
+        "INTROIT": {
+          "status": "COMPOSED_WITNESS",
+          "issues": []
+        },
+        "COLLECT_SET": {
+          "status": "COMPOSED_WITNESS",
+          "issues": []
+        },
+        "EPISTLE_OR_LESSON": {
+          "status": "COMPOSED_WITNESS",
+          "issues": []
+        },
+        "GRADUAL": {
+          "status": "COMPOSED_WITNESS",
+          "issues": []
+        },
+        "GOSPEL": {
+          "status": "COMPOSED_WITNESS",
+          "issues": []
+        },
+        "OFFERTORY": {
+          "status": "COMPOSED_WITNESS",
+          "issues": []
+        },
+        "SECRET_SET": {
+          "status": "COMPOSED_WITNESS",
+          "issues": []
+        },
+        "COMMUNION": {
+          "status": "COMPOSED_WITNESS",
+          "issues": []
+        },
+        "POSTCOMMUNION_SET": {
+          "status": "COMPOSED_WITNESS",
+          "issues": []
+        },
+        "PREFACE": {
+          "status": "COMPOSED_WITNESS",
+          "issues": []
+        },
+        "SEQUENCE": {
+          "status": "ABSENT_IN_SOURCE",
+          "issues": []
+        }
+      },
+      "referenceTrace": [],
+      "unresolved": [],
+      "specialSections": [],
+      "releaseHolds": [
+        "EDITORIAL_RIGHTS_UNVERIFIED",
+        "CANONICAL_SELECTION_UNVERIFIED",
+        "COMMEMORATION_COMPOSITION_UNQUALIFIED",
+        "CHANT_SEGMENTATION_UNQUALIFIED",
+        "READER_RESPONSE_BOUNDARIES_UNQUALIFIED"
+      ]
+    },
+    {
+      "id": "sancti:12-25m1:1:w",
+      "sourceBlob": "cc5aff6df19edf26673c8a9d361b5323e5fa71e4",
+      "slotStatuses": {
+        "INTROIT": {
+          "status": "COMPOSED_WITNESS",
+          "issues": []
+        },
+        "COLLECT_SET": {
+          "status": "COMPOSED_WITNESS",
+          "issues": []
+        },
+        "EPISTLE_OR_LESSON": {
+          "status": "COMPOSED_WITNESS",
+          "issues": []
+        },
+        "GRADUAL": {
+          "status": "COMPOSED_WITNESS",
+          "issues": []
+        },
+        "GOSPEL": {
+          "status": "COMPOSED_WITNESS",
+          "issues": []
+        },
+        "OFFERTORY": {
+          "status": "COMPOSED_WITNESS",
+          "issues": []
+        },
+        "SECRET_SET": {
+          "status": "COMPOSED_WITNESS",
+          "issues": []
+        },
+        "COMMUNION": {
+          "status": "COMPOSED_WITNESS",
+          "issues": []
+        },
+        "POSTCOMMUNION_SET": {
+          "status": "COMPOSED_WITNESS",
+          "issues": []
+        },
+        "PREFACE": {
+          "status": "COMPOSED_WITNESS",
+          "issues": []
+        },
+        "SEQUENCE": {
+          "status": "ABSENT_IN_SOURCE",
+          "issues": []
+        }
+      },
+      "referenceTrace": [],
+      "unresolved": [],
+      "specialSections": [],
+      "releaseHolds": [
+        "EDITORIAL_RIGHTS_UNVERIFIED",
+        "CANONICAL_SELECTION_UNVERIFIED",
+        "COMMEMORATION_COMPOSITION_UNQUALIFIED",
+        "CHANT_SEGMENTATION_UNQUALIFIED",
+        "READER_RESPONSE_BOUNDARIES_UNQUALIFIED"
+      ]
+    },
+    {
+      "id": "sancti:12-25m2:1:w",
+      "sourceBlob": "e847dde7a69aa8186d4f26ec3eee23ac2d95c307",
+      "slotStatuses": {
+        "INTROIT": {
+          "status": "COMPOSED_WITNESS",
+          "issues": []
+        },
+        "COLLECT_SET": {
+          "status": "COMPOSED_WITNESS",
+          "issues": []
+        },
+        "EPISTLE_OR_LESSON": {
+          "status": "COMPOSED_WITNESS",
+          "issues": []
+        },
+        "GRADUAL": {
+          "status": "COMPOSED_WITNESS",
+          "issues": []
+        },
+        "GOSPEL": {
+          "status": "COMPOSED_WITNESS",
+          "issues": []
+        },
+        "OFFERTORY": {
+          "status": "COMPOSED_WITNESS",
+          "issues": []
+        },
+        "SECRET_SET": {
+          "status": "COMPOSED_WITNESS",
+          "issues": []
+        },
+        "COMMUNION": {
+          "status": "COMPOSED_WITNESS",
+          "issues": []
+        },
+        "POSTCOMMUNION_SET": {
+          "status": "COMPOSED_WITNESS",
+          "issues": []
+        },
+        "PREFACE": {
+          "status": "COMPOSED_WITNESS",
+          "issues": []
+        },
+        "SEQUENCE": {
+          "status": "ABSENT_IN_SOURCE",
+          "issues": []
+        }
+      },
+      "referenceTrace": [],
+      "unresolved": [],
+      "specialSections": [
+        {
+          "key": "Commemoratio Oratio",
+          "condition": "",
+          "line": 25
+        },
+        {
+          "key": "Commemoratio Secreta",
+          "condition": "",
+          "line": 54
+        },
+        {
+          "key": "Commemoratio Postcommunio",
+          "condition": "",
+          "line": 67
+        }
+      ],
+      "releaseHolds": [
+        "EDITORIAL_RIGHTS_UNVERIFIED",
+        "CANONICAL_SELECTION_UNVERIFIED",
+        "COMMEMORATION_COMPOSITION_UNQUALIFIED",
+        "CHANT_SEGMENTATION_UNQUALIFIED",
+        "READER_RESPONSE_BOUNDARIES_UNQUALIFIED",
+        "COMMEMORATION_APPLICABILITY_AND_COMPOSITION_REQUIRED"
+      ]
+    },
+    {
+      "id": "sancti:12-25m3:1:w",
+      "sourceBlob": "44c978487a3a82cab762b16aebecad287ebe2698",
+      "slotStatuses": {
+        "INTROIT": {
+          "status": "COMPOSED_WITNESS",
+          "issues": []
+        },
+        "COLLECT_SET": {
+          "status": "COMPOSED_WITNESS",
+          "issues": []
+        },
+        "EPISTLE_OR_LESSON": {
+          "status": "COMPOSED_WITNESS",
+          "issues": []
+        },
+        "GRADUAL": {
+          "status": "COMPOSED_WITNESS",
+          "issues": []
+        },
+        "GOSPEL": {
+          "status": "COMPOSED_WITNESS",
+          "issues": []
+        },
+        "OFFERTORY": {
+          "status": "COMPOSED_WITNESS",
+          "issues": []
+        },
+        "SECRET_SET": {
+          "status": "COMPOSED_WITNESS",
+          "issues": []
+        },
+        "COMMUNION": {
+          "status": "COMPOSED_WITNESS",
+          "issues": []
+        },
+        "POSTCOMMUNION_SET": {
+          "status": "COMPOSED_WITNESS",
+          "issues": []
+        },
+        "PREFACE": {
+          "status": "COMPOSED_WITNESS",
+          "issues": []
+        },
+        "SEQUENCE": {
+          "status": "ABSENT_IN_SOURCE",
+          "issues": []
+        }
+      },
+      "referenceTrace": [
+        {
+          "path": "Sancti/12-25m3.txt",
+          "blob": "44c978487a3a82cab762b16aebecad287ebe2698",
+          "line": 11,
+          "token": "@Sancti/01-01",
+          "section": "Introitus",
+          "targetPath": "Sancti/01-01.txt",
+          "targetKey": "Introitus",
+          "targetBlob": "cc5fda941af45c65f375de3e7bb7c426574a5f56"
+        },
+        {
+          "path": "Sancti/12-25m3.txt",
+          "blob": "44c978487a3a82cab762b16aebecad287ebe2698",
+          "line": 47,
+          "token": "@Sancti/01-01",
+          "section": "Communio",
+          "targetPath": "Sancti/01-01.txt",
+          "targetKey": "Communio",
+          "targetBlob": "cc5fda941af45c65f375de3e7bb7c426574a5f56"
+        }
+      ],
+      "unresolved": [],
+      "specialSections": [
+        {
+          "key": "Ultima Evangelium",
+          "condition": "",
+          "line": 33
+        }
+      ],
+      "releaseHolds": [
+        "EDITORIAL_RIGHTS_UNVERIFIED",
+        "CANONICAL_SELECTION_UNVERIFIED",
+        "COMMEMORATION_COMPOSITION_UNQUALIFIED",
+        "CHANT_SEGMENTATION_UNQUALIFIED",
+        "READER_RESPONSE_BOUNDARIES_UNQUALIFIED",
+        "SPECIAL_SECTION_SELECTION_REQUIRED"
+      ]
+    },
+    {
+      "id": "sancti:01-01:1:w",
+      "sourceBlob": "cc5fda941af45c65f375de3e7bb7c426574a5f56",
+      "slotStatuses": {
+        "INTROIT": {
+          "status": "COMPOSED_WITNESS",
+          "issues": []
+        },
+        "COLLECT_SET": {
+          "status": "COMPOSED_WITNESS",
+          "issues": []
+        },
+        "EPISTLE_OR_LESSON": {
+          "status": "COMPOSED_WITNESS",
+          "issues": []
+        },
+        "GRADUAL": {
+          "status": "COMPOSED_WITNESS",
+          "issues": []
+        },
+        "GOSPEL": {
+          "status": "COMPOSED_WITNESS",
+          "issues": []
+        },
+        "OFFERTORY": {
+          "status": "COMPOSED_WITNESS",
+          "issues": []
+        },
+        "SECRET_SET": {
+          "status": "COMPOSED_WITNESS",
+          "issues": []
+        },
+        "COMMUNION": {
+          "status": "COMPOSED_WITNESS",
+          "issues": []
+        },
+        "POSTCOMMUNION_SET": {
+          "status": "COMPOSED_WITNESS",
+          "issues": []
+        },
+        "PREFACE": {
+          "status": "COMPOSED_WITNESS",
+          "issues": []
+        },
+        "SEQUENCE": {
+          "status": "ABSENT_IN_SOURCE",
+          "issues": []
+        }
+      },
+      "referenceTrace": [],
+      "unresolved": [],
+      "specialSections": [],
+      "releaseHolds": [
+        "EDITORIAL_RIGHTS_UNVERIFIED",
+        "CANONICAL_SELECTION_UNVERIFIED",
+        "COMMEMORATION_COMPOSITION_UNQUALIFIED",
+        "CHANT_SEGMENTATION_UNQUALIFIED",
+        "READER_RESPONSE_BOUNDARIES_UNQUALIFIED"
+      ]
+    },
+    {
+      "id": "sancti:01-06:1:w",
+      "sourceBlob": "bc109d7d77596b9dc576476f486eb629db26a851",
+      "slotStatuses": {
+        "INTROIT": {
+          "status": "COMPOSED_WITNESS",
+          "issues": []
+        },
+        "COLLECT_SET": {
+          "status": "COMPOSED_WITNESS",
+          "issues": []
+        },
+        "EPISTLE_OR_LESSON": {
+          "status": "COMPOSED_WITNESS",
+          "issues": []
+        },
+        "GRADUAL": {
+          "status": "COMPOSED_WITNESS",
+          "issues": []
+        },
+        "GOSPEL": {
+          "status": "COMPOSED_WITNESS",
+          "issues": []
+        },
+        "OFFERTORY": {
+          "status": "COMPOSED_WITNESS",
+          "issues": []
+        },
+        "SECRET_SET": {
+          "status": "COMPOSED_WITNESS",
+          "issues": []
+        },
+        "COMMUNION": {
+          "status": "COMPOSED_WITNESS",
+          "issues": []
+        },
+        "POSTCOMMUNION_SET": {
+          "status": "COMPOSED_WITNESS",
+          "issues": []
+        },
+        "PREFACE": {
+          "status": "COMPOSED_WITNESS",
+          "issues": []
+        },
+        "SEQUENCE": {
+          "status": "ABSENT_IN_SOURCE",
+          "issues": []
+        }
+      },
+      "referenceTrace": [],
+      "unresolved": [],
+      "specialSections": [],
+      "releaseHolds": [
+        "EDITORIAL_RIGHTS_UNVERIFIED",
+        "CANONICAL_SELECTION_UNVERIFIED",
+        "COMMEMORATION_COMPOSITION_UNQUALIFIED",
+        "CHANT_SEGMENTATION_UNQUALIFIED",
+        "READER_RESPONSE_BOUNDARIES_UNQUALIFIED"
+      ]
+    },
+    {
+      "id": "tempora:Epi1-0:2:w",
+      "sourceBlob": "eae2e8fb75420eed033056e343b73694f591499a",
+      "slotStatuses": {
+        "INTROIT": {
+          "status": "COMPOSED_WITNESS",
+          "issues": []
+        },
+        "COLLECT_SET": {
+          "status": "COMPOSED_WITNESS",
+          "issues": []
+        },
+        "EPISTLE_OR_LESSON": {
+          "status": "COMPOSED_WITNESS",
+          "issues": []
+        },
+        "GRADUAL": {
+          "status": "COMPOSED_WITNESS",
+          "issues": []
+        },
+        "GOSPEL": {
+          "status": "COMPOSED_WITNESS",
+          "issues": []
+        },
+        "OFFERTORY": {
+          "status": "COMPOSED_WITNESS",
+          "issues": []
+        },
+        "SECRET_SET": {
+          "status": "COMPOSED_WITNESS",
+          "issues": []
+        },
+        "COMMUNION": {
+          "status": "COMPOSED_WITNESS",
+          "issues": []
+        },
+        "POSTCOMMUNION_SET": {
+          "status": "COMPOSED_WITNESS",
+          "issues": []
+        },
+        "PREFACE": {
+          "status": "COMPOSED_WITNESS",
+          "issues": []
+        },
+        "SEQUENCE": {
+          "status": "ABSENT_IN_SOURCE",
+          "issues": []
+        }
+      },
+      "referenceTrace": [],
+      "unresolved": [],
+      "specialSections": [
+        {
+          "key": "Commemoratio Oratio",
+          "condition": "",
+          "line": 22
+        },
+        {
+          "key": "Commemoratio Secreta",
+          "condition": "",
+          "line": 52
+        },
+        {
+          "key": "Commemoratio Postcommunio",
+          "condition": "",
+          "line": 65
+        }
+      ],
+      "releaseHolds": [
+        "EDITORIAL_RIGHTS_UNVERIFIED",
+        "CANONICAL_SELECTION_UNVERIFIED",
+        "COMMEMORATION_COMPOSITION_UNQUALIFIED",
+        "CHANT_SEGMENTATION_UNQUALIFIED",
+        "READER_RESPONSE_BOUNDARIES_UNQUALIFIED",
+        "COMMEMORATION_APPLICABILITY_AND_COMPOSITION_REQUIRED"
+      ]
+    },
+    {
+      "id": "tempora:Pasc0-1:1:w",
+      "sourceBlob": "1b58c8a925855b38655708e765f8062e9edf6c90",
+      "slotStatuses": {
+        "INTROIT": {
+          "status": "COMPOSED_WITNESS",
+          "issues": []
+        },
+        "COLLECT_SET": {
+          "status": "COMPOSED_WITNESS",
+          "issues": []
+        },
+        "EPISTLE_OR_LESSON": {
+          "status": "COMPOSED_WITNESS",
+          "issues": []
+        },
+        "GRADUAL": {
+          "status": "COMPOSED_WITNESS",
+          "issues": []
+        },
+        "GOSPEL": {
+          "status": "COMPOSED_WITNESS",
+          "issues": []
+        },
+        "OFFERTORY": {
+          "status": "COMPOSED_WITNESS",
+          "issues": []
+        },
+        "SECRET_SET": {
+          "status": "COMPOSED_WITNESS",
+          "issues": []
+        },
+        "COMMUNION": {
+          "status": "COMPOSED_WITNESS",
+          "issues": []
+        },
+        "POSTCOMMUNION_SET": {
+          "status": "COMPOSED_WITNESS",
+          "issues": []
+        },
+        "PREFACE": {
+          "status": "COMPOSED_WITNESS",
+          "issues": []
+        },
+        "SEQUENCE": {
+          "status": "COMPOSED_WITNESS",
+          "issues": []
+        }
+      },
+      "referenceTrace": [
+        {
+          "path": "Tempora/Pasc0-1.txt",
+          "blob": "1b58c8a925855b38655708e765f8062e9edf6c90",
+          "line": 42,
+          "token": "@Tempora/Pasc0-0:Sequentia",
+          "section": "Sequentia",
+          "targetPath": "Tempora/Pasc0-0.txt",
+          "targetKey": "Sequentia",
+          "targetBlob": "96a3d58c800de7c00cbfb1ddfb77ad3cb18c7238"
+        }
+      ],
+      "unresolved": [],
+      "specialSections": [],
+      "releaseHolds": [
+        "EDITORIAL_RIGHTS_UNVERIFIED",
+        "CANONICAL_SELECTION_UNVERIFIED",
+        "COMMEMORATION_COMPOSITION_UNQUALIFIED",
+        "CHANT_SEGMENTATION_UNQUALIFIED",
+        "READER_RESPONSE_BOUNDARIES_UNQUALIFIED"
+      ]
+    },
+    {
+      "id": "tempora:Pasc0-2:1:w",
+      "sourceBlob": "6c57fe322f8d0405c3aef7d2312941be6e5fb83e",
+      "slotStatuses": {
+        "INTROIT": {
+          "status": "COMPOSED_WITNESS",
+          "issues": []
+        },
+        "COLLECT_SET": {
+          "status": "COMPOSED_WITNESS",
+          "issues": []
+        },
+        "EPISTLE_OR_LESSON": {
+          "status": "COMPOSED_WITNESS",
+          "issues": []
+        },
+        "GRADUAL": {
+          "status": "COMPOSED_WITNESS",
+          "issues": []
+        },
+        "GOSPEL": {
+          "status": "COMPOSED_WITNESS",
+          "issues": []
+        },
+        "OFFERTORY": {
+          "status": "COMPOSED_WITNESS",
+          "issues": []
+        },
+        "SECRET_SET": {
+          "status": "COMPOSED_WITNESS",
+          "issues": []
+        },
+        "COMMUNION": {
+          "status": "COMPOSED_WITNESS",
+          "issues": []
+        },
+        "POSTCOMMUNION_SET": {
+          "status": "COMPOSED_WITNESS",
+          "issues": []
+        },
+        "PREFACE": {
+          "status": "COMPOSED_WITNESS",
+          "issues": []
+        },
+        "SEQUENCE": {
+          "status": "COMPOSED_WITNESS",
+          "issues": []
+        }
+      },
+      "referenceTrace": [
+        {
+          "path": "Tempora/Pasc0-2.txt",
+          "blob": "6c57fe322f8d0405c3aef7d2312941be6e5fb83e",
+          "line": 41,
+          "token": "@Tempora/Pasc0-0:Sequentia",
+          "section": "Sequentia",
+          "targetPath": "Tempora/Pasc0-0.txt",
+          "targetKey": "Sequentia",
+          "targetBlob": "96a3d58c800de7c00cbfb1ddfb77ad3cb18c7238"
+        }
+      ],
+      "unresolved": [],
+      "specialSections": [],
+      "releaseHolds": [
+        "EDITORIAL_RIGHTS_UNVERIFIED",
+        "CANONICAL_SELECTION_UNVERIFIED",
+        "COMMEMORATION_COMPOSITION_UNQUALIFIED",
+        "CHANT_SEGMENTATION_UNQUALIFIED",
+        "READER_RESPONSE_BOUNDARIES_UNQUALIFIED"
+      ]
+    },
+    {
+      "id": "tempora:Pasc0-3:1:w",
+      "sourceBlob": "121f074946c3c5354998a2ca547772426b80e0ee",
+      "slotStatuses": {
+        "INTROIT": {
+          "status": "COMPOSED_WITNESS",
+          "issues": []
+        },
+        "COLLECT_SET": {
+          "status": "COMPOSED_WITNESS",
+          "issues": []
+        },
+        "EPISTLE_OR_LESSON": {
+          "status": "COMPOSED_WITNESS",
+          "issues": []
+        },
+        "GRADUAL": {
+          "status": "COMPOSED_WITNESS",
+          "issues": []
+        },
+        "GOSPEL": {
+          "status": "COMPOSED_WITNESS",
+          "issues": []
+        },
+        "OFFERTORY": {
+          "status": "COMPOSED_WITNESS",
+          "issues": []
+        },
+        "SECRET_SET": {
+          "status": "COMPOSED_WITNESS",
+          "issues": []
+        },
+        "COMMUNION": {
+          "status": "COMPOSED_WITNESS",
+          "issues": []
+        },
+        "POSTCOMMUNION_SET": {
+          "status": "COMPOSED_WITNESS",
+          "issues": []
+        },
+        "PREFACE": {
+          "status": "COMPOSED_WITNESS",
+          "issues": []
+        },
+        "SEQUENCE": {
+          "status": "COMPOSED_WITNESS",
+          "issues": []
+        }
+      },
+      "referenceTrace": [
+        {
+          "path": "Tempora/Pasc0-3.txt",
+          "blob": "121f074946c3c5354998a2ca547772426b80e0ee",
+          "line": 36,
+          "token": "@Tempora/Pasc0-0:Sequentia",
+          "section": "Sequentia",
+          "targetPath": "Tempora/Pasc0-0.txt",
+          "targetKey": "Sequentia",
+          "targetBlob": "96a3d58c800de7c00cbfb1ddfb77ad3cb18c7238"
+        }
+      ],
+      "unresolved": [],
+      "specialSections": [],
+      "releaseHolds": [
+        "EDITORIAL_RIGHTS_UNVERIFIED",
+        "CANONICAL_SELECTION_UNVERIFIED",
+        "COMMEMORATION_COMPOSITION_UNQUALIFIED",
+        "CHANT_SEGMENTATION_UNQUALIFIED",
+        "READER_RESPONSE_BOUNDARIES_UNQUALIFIED"
+      ]
+    },
+    {
+      "id": "tempora:Pasc0-4:1:w",
+      "sourceBlob": "a743ce84b330f6833a410872b4d7743065c4ba46",
+      "slotStatuses": {
+        "INTROIT": {
+          "status": "COMPOSED_WITNESS",
+          "issues": []
+        },
+        "COLLECT_SET": {
+          "status": "COMPOSED_WITNESS",
+          "issues": []
+        },
+        "EPISTLE_OR_LESSON": {
+          "status": "COMPOSED_WITNESS",
+          "issues": []
+        },
+        "GRADUAL": {
+          "status": "COMPOSED_WITNESS",
+          "issues": []
+        },
+        "GOSPEL": {
+          "status": "COMPOSED_WITNESS",
+          "issues": []
+        },
+        "OFFERTORY": {
+          "status": "COMPOSED_WITNESS",
+          "issues": []
+        },
+        "SECRET_SET": {
+          "status": "COMPOSED_WITNESS",
+          "issues": []
+        },
+        "COMMUNION": {
+          "status": "COMPOSED_WITNESS",
+          "issues": []
+        },
+        "POSTCOMMUNION_SET": {
+          "status": "COMPOSED_WITNESS",
+          "issues": []
+        },
+        "PREFACE": {
+          "status": "COMPOSED_WITNESS",
+          "issues": []
+        },
+        "SEQUENCE": {
+          "status": "COMPOSED_WITNESS",
+          "issues": []
+        }
+      },
+      "referenceTrace": [
+        {
+          "path": "Tempora/Pasc0-4.txt",
+          "blob": "a743ce84b330f6833a410872b4d7743065c4ba46",
+          "line": 35,
+          "token": "@Tempora/Pasc0-0:Sequentia",
+          "section": "Sequentia",
+          "targetPath": "Tempora/Pasc0-0.txt",
+          "targetKey": "Sequentia",
+          "targetBlob": "96a3d58c800de7c00cbfb1ddfb77ad3cb18c7238"
+        }
+      ],
+      "unresolved": [],
+      "specialSections": [],
+      "releaseHolds": [
+        "EDITORIAL_RIGHTS_UNVERIFIED",
+        "CANONICAL_SELECTION_UNVERIFIED",
+        "COMMEMORATION_COMPOSITION_UNQUALIFIED",
+        "CHANT_SEGMENTATION_UNQUALIFIED",
+        "READER_RESPONSE_BOUNDARIES_UNQUALIFIED"
+      ]
+    },
+    {
+      "id": "tempora:Pasc0-5:1:w",
+      "sourceBlob": "cc2ac1595a8852a768894d0fa5b86299307f2ca2",
+      "slotStatuses": {
+        "INTROIT": {
+          "status": "COMPOSED_WITNESS",
+          "issues": []
+        },
+        "COLLECT_SET": {
+          "status": "COMPOSED_WITNESS",
+          "issues": []
+        },
+        "EPISTLE_OR_LESSON": {
+          "status": "COMPOSED_WITNESS",
+          "issues": []
+        },
+        "GRADUAL": {
+          "status": "COMPOSED_WITNESS",
+          "issues": []
+        },
+        "GOSPEL": {
+          "status": "COMPOSED_WITNESS",
+          "issues": []
+        },
+        "OFFERTORY": {
+          "status": "COMPOSED_WITNESS",
+          "issues": []
+        },
+        "SECRET_SET": {
+          "status": "COMPOSED_WITNESS",
+          "issues": []
+        },
+        "COMMUNION": {
+          "status": "COMPOSED_WITNESS",
+          "issues": []
+        },
+        "POSTCOMMUNION_SET": {
+          "status": "COMPOSED_WITNESS",
+          "issues": []
+        },
+        "PREFACE": {
+          "status": "COMPOSED_WITNESS",
+          "issues": []
+        },
+        "SEQUENCE": {
+          "status": "COMPOSED_WITNESS",
+          "issues": []
+        }
+      },
+      "referenceTrace": [
+        {
+          "path": "Tempora/Pasc0-5.txt",
+          "blob": "cc2ac1595a8852a768894d0fa5b86299307f2ca2",
+          "line": 35,
+          "token": "@Tempora/Pasc0-0:Sequentia",
+          "section": "Sequentia",
+          "targetPath": "Tempora/Pasc0-0.txt",
+          "targetKey": "Sequentia",
+          "targetBlob": "96a3d58c800de7c00cbfb1ddfb77ad3cb18c7238"
+        }
+      ],
+      "unresolved": [],
+      "specialSections": [],
+      "releaseHolds": [
+        "EDITORIAL_RIGHTS_UNVERIFIED",
+        "CANONICAL_SELECTION_UNVERIFIED",
+        "COMMEMORATION_COMPOSITION_UNQUALIFIED",
+        "CHANT_SEGMENTATION_UNQUALIFIED",
+        "READER_RESPONSE_BOUNDARIES_UNQUALIFIED"
+      ]
+    },
+    {
+      "id": "tempora:Pasc0-6:1:w",
+      "sourceBlob": "e60e49308bf909d40b911f0d0a75b5bc113d2f48",
+      "slotStatuses": {
+        "INTROIT": {
+          "status": "COMPOSED_WITNESS",
+          "issues": []
+        },
+        "COLLECT_SET": {
+          "status": "COMPOSED_WITNESS",
+          "issues": []
+        },
+        "EPISTLE_OR_LESSON": {
+          "status": "COMPOSED_WITNESS",
+          "issues": []
+        },
+        "GRADUAL": {
+          "status": "COMPOSED_WITNESS",
+          "issues": []
+        },
+        "GOSPEL": {
+          "status": "COMPOSED_WITNESS",
+          "issues": []
+        },
+        "OFFERTORY": {
+          "status": "COMPOSED_WITNESS",
+          "issues": []
+        },
+        "SECRET_SET": {
+          "status": "COMPOSED_WITNESS",
+          "issues": []
+        },
+        "COMMUNION": {
+          "status": "COMPOSED_WITNESS",
+          "issues": []
+        },
+        "POSTCOMMUNION_SET": {
+          "status": "COMPOSED_WITNESS",
+          "issues": []
+        },
+        "PREFACE": {
+          "status": "COMPOSED_WITNESS",
+          "issues": []
+        },
+        "SEQUENCE": {
+          "status": "COMPOSED_WITNESS",
+          "issues": []
+        }
+      },
+      "referenceTrace": [
+        {
+          "path": "Tempora/Pasc0-6.txt",
+          "blob": "e60e49308bf909d40b911f0d0a75b5bc113d2f48",
+          "line": 35,
+          "token": "@Tempora/Pasc0-0:Sequentia",
+          "section": "Sequentia",
+          "targetPath": "Tempora/Pasc0-0.txt",
+          "targetKey": "Sequentia",
+          "targetBlob": "96a3d58c800de7c00cbfb1ddfb77ad3cb18c7238"
+        }
+      ],
+      "unresolved": [],
+      "specialSections": [],
+      "releaseHolds": [
+        "EDITORIAL_RIGHTS_UNVERIFIED",
+        "CANONICAL_SELECTION_UNVERIFIED",
+        "COMMEMORATION_COMPOSITION_UNQUALIFIED",
+        "CHANT_SEGMENTATION_UNQUALIFIED",
+        "READER_RESPONSE_BOUNDARIES_UNQUALIFIED"
+      ]
+    },
+    {
+      "id": "tempora:Pasc7-0:1:r",
+      "sourceBlob": "52e71df901bcc92895aef92c2b7901986646dc4c",
+      "slotStatuses": {
+        "INTROIT": {
+          "status": "COMPOSED_WITNESS",
+          "issues": []
+        },
+        "COLLECT_SET": {
+          "status": "COMPOSED_WITNESS",
+          "issues": []
+        },
+        "EPISTLE_OR_LESSON": {
+          "status": "COMPOSED_WITNESS",
+          "issues": []
+        },
+        "GRADUAL": {
+          "status": "COMPOSED_WITNESS",
+          "issues": []
+        },
+        "GOSPEL": {
+          "status": "COMPOSED_WITNESS",
+          "issues": []
+        },
+        "OFFERTORY": {
+          "status": "COMPOSED_WITNESS",
+          "issues": []
+        },
+        "SECRET_SET": {
+          "status": "COMPOSED_WITNESS",
+          "issues": []
+        },
+        "COMMUNION": {
+          "status": "COMPOSED_WITNESS",
+          "issues": []
+        },
+        "POSTCOMMUNION_SET": {
+          "status": "COMPOSED_WITNESS",
+          "issues": []
+        },
+        "PREFACE": {
+          "status": "COMPOSED_WITNESS",
+          "issues": []
+        },
+        "SEQUENCE": {
+          "status": "COMPOSED_WITNESS",
+          "issues": []
+        }
+      },
+      "referenceTrace": [],
+      "unresolved": [],
+      "specialSections": [],
+      "releaseHolds": [
+        "EDITORIAL_RIGHTS_UNVERIFIED",
+        "CANONICAL_SELECTION_UNVERIFIED",
+        "COMMEMORATION_COMPOSITION_UNQUALIFIED",
+        "CHANT_SEGMENTATION_UNQUALIFIED",
+        "READER_RESPONSE_BOUNDARIES_UNQUALIFIED",
+        "PENTECOST_PREFACE_DAY_INSERTION_REVIEW"
+      ]
+    },
+    {
+      "id": "tempora:Pasc7-1:1:r",
+      "sourceBlob": "dad0054b91d7d72bc01151c9f3735e4223d59166",
+      "slotStatuses": {
+        "INTROIT": {
+          "status": "COMPOSED_WITNESS",
+          "issues": []
+        },
+        "COLLECT_SET": {
+          "status": "COMPOSED_WITNESS",
+          "issues": []
+        },
+        "EPISTLE_OR_LESSON": {
+          "status": "COMPOSED_WITNESS",
+          "issues": []
+        },
+        "GRADUAL": {
+          "status": "COMPOSED_WITNESS",
+          "issues": []
+        },
+        "GOSPEL": {
+          "status": "COMPOSED_WITNESS",
+          "issues": []
+        },
+        "OFFERTORY": {
+          "status": "COMPOSED_WITNESS",
+          "issues": []
+        },
+        "SECRET_SET": {
+          "status": "COMPOSED_WITNESS",
+          "issues": []
+        },
+        "COMMUNION": {
+          "status": "COMPOSED_WITNESS",
+          "issues": []
+        },
+        "POSTCOMMUNION_SET": {
+          "status": "COMPOSED_WITNESS",
+          "issues": []
+        },
+        "PREFACE": {
+          "status": "COMPOSED_WITNESS",
+          "issues": []
+        },
+        "SEQUENCE": {
+          "status": "COMPOSED_WITNESS",
+          "issues": []
+        }
+      },
+      "referenceTrace": [
+        {
+          "path": "Tempora/Pasc7-1.txt",
+          "blob": "dad0054b91d7d72bc01151c9f3735e4223d59166",
+          "line": 34,
+          "token": "@Tempora/Pasc7-0:Sequentia",
+          "section": "Sequentia",
+          "targetPath": "Tempora/Pasc7-0.txt",
+          "targetKey": "Sequentia",
+          "targetBlob": "52e71df901bcc92895aef92c2b7901986646dc4c"
+        }
+      ],
+      "unresolved": [],
+      "specialSections": [],
+      "releaseHolds": [
+        "EDITORIAL_RIGHTS_UNVERIFIED",
+        "CANONICAL_SELECTION_UNVERIFIED",
+        "COMMEMORATION_COMPOSITION_UNQUALIFIED",
+        "CHANT_SEGMENTATION_UNQUALIFIED",
+        "READER_RESPONSE_BOUNDARIES_UNQUALIFIED",
+        "PENTECOST_PREFACE_DAY_INSERTION_REVIEW"
+      ]
+    },
+    {
+      "id": "tempora:Pasc7-2:1:r",
+      "sourceBlob": "ef0fa2dd5e9cb57a240c08f093c3069120a99b24",
+      "slotStatuses": {
+        "INTROIT": {
+          "status": "COMPOSED_WITNESS",
+          "issues": []
+        },
+        "COLLECT_SET": {
+          "status": "COMPOSED_WITNESS",
+          "issues": []
+        },
+        "EPISTLE_OR_LESSON": {
+          "status": "COMPOSED_WITNESS",
+          "issues": []
+        },
+        "GRADUAL": {
+          "status": "COMPOSED_WITNESS",
+          "issues": []
+        },
+        "GOSPEL": {
+          "status": "COMPOSED_WITNESS",
+          "issues": []
+        },
+        "OFFERTORY": {
+          "status": "COMPOSED_WITNESS",
+          "issues": []
+        },
+        "SECRET_SET": {
+          "status": "COMPOSED_WITNESS",
+          "issues": []
+        },
+        "COMMUNION": {
+          "status": "COMPOSED_WITNESS",
+          "issues": []
+        },
+        "POSTCOMMUNION_SET": {
+          "status": "COMPOSED_WITNESS",
+          "issues": []
+        },
+        "PREFACE": {
+          "status": "COMPOSED_WITNESS",
+          "issues": []
+        },
+        "SEQUENCE": {
+          "status": "COMPOSED_WITNESS",
+          "issues": []
+        }
+      },
+      "referenceTrace": [
+        {
+          "path": "Tempora/Pasc7-2.txt",
+          "blob": "ef0fa2dd5e9cb57a240c08f093c3069120a99b24",
+          "line": 34,
+          "token": "@Tempora/Pasc7-0:Sequentia",
+          "section": "Sequentia",
+          "targetPath": "Tempora/Pasc7-0.txt",
+          "targetKey": "Sequentia",
+          "targetBlob": "52e71df901bcc92895aef92c2b7901986646dc4c"
+        }
+      ],
+      "unresolved": [],
+      "specialSections": [],
+      "releaseHolds": [
+        "EDITORIAL_RIGHTS_UNVERIFIED",
+        "CANONICAL_SELECTION_UNVERIFIED",
+        "COMMEMORATION_COMPOSITION_UNQUALIFIED",
+        "CHANT_SEGMENTATION_UNQUALIFIED",
+        "READER_RESPONSE_BOUNDARIES_UNQUALIFIED",
+        "PENTECOST_PREFACE_DAY_INSERTION_REVIEW"
+      ]
+    },
+    {
+      "id": "tempora:Pasc7-3:1:r",
+      "sourceBlob": "53eedf78ab8e3aa87846b5dedc9da94eac75e65b",
+      "slotStatuses": {
+        "INTROIT": {
+          "status": "COMPOSED_WITNESS",
+          "issues": []
+        },
+        "COLLECT_SET": {
+          "status": "COMPOSED_WITNESS",
+          "issues": []
+        },
+        "EPISTLE_OR_LESSON": {
+          "status": "COMPOSED_WITNESS",
+          "issues": []
+        },
+        "GRADUAL": {
+          "status": "COMPOSED_WITNESS",
+          "issues": []
+        },
+        "GOSPEL": {
+          "status": "COMPOSED_WITNESS",
+          "issues": []
+        },
+        "OFFERTORY": {
+          "status": "COMPOSED_WITNESS",
+          "issues": []
+        },
+        "SECRET_SET": {
+          "status": "COMPOSED_WITNESS",
+          "issues": []
+        },
+        "COMMUNION": {
+          "status": "COMPOSED_WITNESS",
+          "issues": []
+        },
+        "POSTCOMMUNION_SET": {
+          "status": "COMPOSED_WITNESS",
+          "issues": []
+        },
+        "PREFACE": {
+          "status": "COMPOSED_WITNESS",
+          "issues": []
+        },
+        "SEQUENCE": {
+          "status": "COMPOSED_WITNESS",
+          "issues": []
+        }
+      },
+      "referenceTrace": [
+        {
+          "path": "Tempora/Pasc7-3.txt",
+          "blob": "53eedf78ab8e3aa87846b5dedc9da94eac75e65b",
+          "line": 47,
+          "token": "@Tempora/Pasc7-0:Sequentia",
+          "section": "Sequentia",
+          "targetPath": "Tempora/Pasc7-0.txt",
+          "targetKey": "Sequentia",
+          "targetBlob": "52e71df901bcc92895aef92c2b7901986646dc4c"
+        }
+      ],
+      "unresolved": [],
+      "specialSections": [
+        {
+          "key": "LectioL1",
+          "condition": "",
+          "line": 18
+        },
+        {
+          "key": "GradualeL1",
+          "condition": "",
+          "line": 24
+        },
+        {
+          "key": "OratioL1",
+          "condition": "",
+          "line": 29
+        }
+      ],
+      "releaseHolds": [
+        "EDITORIAL_RIGHTS_UNVERIFIED",
+        "CANONICAL_SELECTION_UNVERIFIED",
+        "COMMEMORATION_COMPOSITION_UNQUALIFIED",
+        "CHANT_SEGMENTATION_UNQUALIFIED",
+        "READER_RESPONSE_BOUNDARIES_UNQUALIFIED",
+        "ADDITIONAL_LESSONS_AND_FORM_SELECTION_REQUIRED",
+        "PENTECOST_PREFACE_DAY_INSERTION_REVIEW"
+      ]
+    },
+    {
+      "id": "tempora:Pasc7-4:1:r",
+      "sourceBlob": "921efb34b9a4f5058c3e99924c4e75f54a687790",
+      "slotStatuses": {
+        "INTROIT": {
+          "status": "COMPOSED_WITNESS",
+          "issues": []
+        },
+        "COLLECT_SET": {
+          "status": "COMPOSED_WITNESS",
+          "issues": []
+        },
+        "EPISTLE_OR_LESSON": {
+          "status": "COMPOSED_WITNESS",
+          "issues": []
+        },
+        "GRADUAL": {
+          "status": "COMPOSED_WITNESS",
+          "issues": []
+        },
+        "GOSPEL": {
+          "status": "COMPOSED_WITNESS",
+          "issues": []
+        },
+        "OFFERTORY": {
+          "status": "COMPOSED_WITNESS",
+          "issues": []
+        },
+        "SECRET_SET": {
+          "status": "COMPOSED_WITNESS",
+          "issues": []
+        },
+        "COMMUNION": {
+          "status": "COMPOSED_WITNESS",
+          "issues": []
+        },
+        "POSTCOMMUNION_SET": {
+          "status": "COMPOSED_WITNESS",
+          "issues": []
+        },
+        "PREFACE": {
+          "status": "COMPOSED_WITNESS",
+          "issues": []
+        },
+        "SEQUENCE": {
+          "status": "COMPOSED_WITNESS",
+          "issues": []
+        }
+      },
+      "referenceTrace": [
+        {
+          "path": "Tempora/Pasc7-4.txt",
+          "blob": "921efb34b9a4f5058c3e99924c4e75f54a687790",
+          "line": 11,
+          "token": "@Tempora/Pasc7-0:Introitus",
+          "section": "Introitus",
+          "targetPath": "Tempora/Pasc7-0.txt",
+          "targetKey": "Introitus",
+          "targetBlob": "52e71df901bcc92895aef92c2b7901986646dc4c"
+        },
+        {
+          "path": "Tempora/Pasc7-4.txt",
+          "blob": "921efb34b9a4f5058c3e99924c4e75f54a687790",
+          "line": 14,
+          "token": "@Tempora/Pasc7-0:Oratio",
+          "section": "Oratio",
+          "targetPath": "Tempora/Pasc7-0.txt",
+          "targetKey": "Oratio",
+          "targetBlob": "52e71df901bcc92895aef92c2b7901986646dc4c"
+        },
+        {
+          "path": "Tempora/Pasc7-4.txt",
+          "blob": "921efb34b9a4f5058c3e99924c4e75f54a687790",
+          "line": 22,
+          "token": "@Tempora/Pasc7-0:Graduale",
+          "section": "Graduale",
+          "targetPath": "Tempora/Pasc7-0.txt",
+          "targetKey": "Graduale",
+          "targetBlob": "52e71df901bcc92895aef92c2b7901986646dc4c"
+        },
+        {
+          "path": "Tempora/Pasc7-4.txt",
+          "blob": "921efb34b9a4f5058c3e99924c4e75f54a687790",
+          "line": 25,
+          "token": "@Tempora/Pasc7-0:Sequentia",
+          "section": "Sequentia",
+          "targetPath": "Tempora/Pasc7-0.txt",
+          "targetKey": "Sequentia",
+          "targetBlob": "52e71df901bcc92895aef92c2b7901986646dc4c"
+        },
+        {
+          "path": "Tempora/Pasc7-4.txt",
+          "blob": "921efb34b9a4f5058c3e99924c4e75f54a687790",
+          "line": 33,
+          "token": "@Tempora/Pasc7-0:Offertorium",
+          "section": "Offertorium",
+          "targetPath": "Tempora/Pasc7-0.txt",
+          "targetKey": "Offertorium",
+          "targetBlob": "52e71df901bcc92895aef92c2b7901986646dc4c"
+        },
+        {
+          "path": "Tempora/Pasc7-4.txt",
+          "blob": "921efb34b9a4f5058c3e99924c4e75f54a687790",
+          "line": 36,
+          "token": "@Tempora/Pasc7-0:Secreta",
+          "section": "Secreta",
+          "targetPath": "Tempora/Pasc7-0.txt",
+          "targetKey": "Secreta",
+          "targetBlob": "52e71df901bcc92895aef92c2b7901986646dc4c"
+        },
+        {
+          "path": "Tempora/Pasc7-4.txt",
+          "blob": "921efb34b9a4f5058c3e99924c4e75f54a687790",
+          "line": 39,
+          "token": "@Tempora/Pasc7-0:Communio",
+          "section": "Communio",
+          "targetPath": "Tempora/Pasc7-0.txt",
+          "targetKey": "Communio",
+          "targetBlob": "52e71df901bcc92895aef92c2b7901986646dc4c"
+        },
+        {
+          "path": "Tempora/Pasc7-4.txt",
+          "blob": "921efb34b9a4f5058c3e99924c4e75f54a687790",
+          "line": 42,
+          "token": "@Tempora/Pasc7-0:Postcommunio",
+          "section": "Postcommunio",
+          "targetPath": "Tempora/Pasc7-0.txt",
+          "targetKey": "Postcommunio",
+          "targetBlob": "52e71df901bcc92895aef92c2b7901986646dc4c"
+        }
+      ],
+      "unresolved": [],
+      "specialSections": [],
+      "releaseHolds": [
+        "EDITORIAL_RIGHTS_UNVERIFIED",
+        "CANONICAL_SELECTION_UNVERIFIED",
+        "COMMEMORATION_COMPOSITION_UNQUALIFIED",
+        "CHANT_SEGMENTATION_UNQUALIFIED",
+        "READER_RESPONSE_BOUNDARIES_UNQUALIFIED",
+        "PENTECOST_PREFACE_DAY_INSERTION_REVIEW"
+      ]
+    },
+    {
+      "id": "tempora:Pasc7-5:1:r",
+      "sourceBlob": "7e023251c562620092ec6a444d5597345734f45e",
+      "slotStatuses": {
+        "INTROIT": {
+          "status": "COMPOSED_WITNESS",
+          "issues": []
+        },
+        "COLLECT_SET": {
+          "status": "COMPOSED_WITNESS",
+          "issues": []
+        },
+        "EPISTLE_OR_LESSON": {
+          "status": "COMPOSED_WITNESS",
+          "issues": []
+        },
+        "GRADUAL": {
+          "status": "COMPOSED_WITNESS",
+          "issues": []
+        },
+        "GOSPEL": {
+          "status": "COMPOSED_WITNESS",
+          "issues": []
+        },
+        "OFFERTORY": {
+          "status": "COMPOSED_WITNESS",
+          "issues": []
+        },
+        "SECRET_SET": {
+          "status": "COMPOSED_WITNESS",
+          "issues": []
+        },
+        "COMMUNION": {
+          "status": "COMPOSED_WITNESS",
+          "issues": []
+        },
+        "POSTCOMMUNION_SET": {
+          "status": "COMPOSED_WITNESS",
+          "issues": []
+        },
+        "PREFACE": {
+          "status": "COMPOSED_WITNESS",
+          "issues": []
+        },
+        "SEQUENCE": {
+          "status": "COMPOSED_WITNESS",
+          "issues": []
+        }
+      },
+      "referenceTrace": [
+        {
+          "path": "Tempora/Pasc7-5.txt",
+          "blob": "7e023251c562620092ec6a444d5597345734f45e",
+          "line": 34,
+          "token": "@Tempora/Pasc7-0:Sequentia",
+          "section": "Sequentia",
+          "targetPath": "Tempora/Pasc7-0.txt",
+          "targetKey": "Sequentia",
+          "targetBlob": "52e71df901bcc92895aef92c2b7901986646dc4c"
+        }
+      ],
+      "unresolved": [],
+      "specialSections": [],
+      "releaseHolds": [
+        "EDITORIAL_RIGHTS_UNVERIFIED",
+        "CANONICAL_SELECTION_UNVERIFIED",
+        "COMMEMORATION_COMPOSITION_UNQUALIFIED",
+        "CHANT_SEGMENTATION_UNQUALIFIED",
+        "READER_RESPONSE_BOUNDARIES_UNQUALIFIED",
+        "PENTECOST_PREFACE_DAY_INSERTION_REVIEW"
+      ]
+    },
+    {
+      "id": "tempora:Pasc7-6:1:r",
+      "sourceBlob": "bf3bde6fe1c6b503a2ab6027f03ee5f8a853f9c7",
+      "slotStatuses": {
+        "INTROIT": {
+          "status": "COMPOSED_WITNESS",
+          "issues": []
+        },
+        "COLLECT_SET": {
+          "status": "COMPOSED_WITNESS",
+          "issues": []
+        },
+        "EPISTLE_OR_LESSON": {
+          "status": "COMPOSED_WITNESS",
+          "issues": []
+        },
+        "GRADUAL": {
+          "status": "HELD_SECTION",
+          "issues": [
+            "MISSING_OR_AMBIGUOUS_SECTION"
+          ]
+        },
+        "GOSPEL": {
+          "status": "COMPOSED_WITNESS",
+          "issues": []
+        },
+        "OFFERTORY": {
+          "status": "COMPOSED_WITNESS",
+          "issues": []
+        },
+        "SECRET_SET": {
+          "status": "COMPOSED_WITNESS",
+          "issues": []
+        },
+        "COMMUNION": {
+          "status": "COMPOSED_WITNESS",
+          "issues": []
+        },
+        "POSTCOMMUNION_SET": {
+          "status": "COMPOSED_WITNESS",
+          "issues": []
+        },
+        "PREFACE": {
+          "status": "COMPOSED_WITNESS",
+          "issues": []
+        },
+        "SEQUENCE": {
+          "status": "COMPOSED_WITNESS",
+          "issues": []
+        }
+      },
+      "referenceTrace": [
+        {
+          "path": "Tempora/Pasc7-6.txt",
+          "blob": "bf3bde6fe1c6b503a2ab6027f03ee5f8a853f9c7",
+          "line": 121,
+          "token": "@Tempora/Pasc7-0:Sequentia",
+          "section": "Sequentia",
+          "targetPath": "Tempora/Pasc7-0.txt",
+          "targetKey": "Sequentia",
+          "targetBlob": "52e71df901bcc92895aef92c2b7901986646dc4c"
+        }
+      ],
+      "unresolved": [],
+      "specialSections": [
+        {
+          "key": "GradualeL1",
+          "condition": "(missa brevior)",
+          "line": 14
+        },
+        {
+          "key": "LectioL1",
+          "condition": "",
+          "line": 30
+        },
+        {
+          "key": "GradualeL1",
+          "condition": "",
+          "line": 36
+        },
+        {
+          "key": "OratioL1",
+          "condition": "",
+          "line": 41
+        },
+        {
+          "key": "LectioL2",
+          "condition": "",
+          "line": 45
+        },
+        {
+          "key": "GradualeL2",
+          "condition": "",
+          "line": 51
+        },
+        {
+          "key": "OratioL2",
+          "condition": "",
+          "line": 56
+        },
+        {
+          "key": "LectioL3",
+          "condition": "",
+          "line": 60
+        },
+        {
+          "key": "GradualeL3",
+          "condition": "",
+          "line": 66
+        },
+        {
+          "key": "OratioL3",
+          "condition": "",
+          "line": 71
+        },
+        {
+          "key": "LectioL4",
+          "condition": "",
+          "line": 75
+        },
+        {
+          "key": "GradualeL4",
+          "condition": "",
+          "line": 81
+        },
+        {
+          "key": "OratioL4",
+          "condition": "",
+          "line": 85
+        },
+        {
+          "key": "LectioL5",
+          "condition": "",
+          "line": 89
+        },
+        {
+          "key": "GradualeL5",
+          "condition": "",
+          "line": 94
+        },
+        {
+          "key": "OratioL5",
+          "condition": "",
+          "line": 102
+        }
+      ],
+      "releaseHolds": [
+        "EDITORIAL_RIGHTS_UNVERIFIED",
+        "CANONICAL_SELECTION_UNVERIFIED",
+        "COMMEMORATION_COMPOSITION_UNQUALIFIED",
+        "CHANT_SEGMENTATION_UNQUALIFIED",
+        "READER_RESPONSE_BOUNDARIES_UNQUALIFIED",
+        "ADDITIONAL_LESSONS_AND_FORM_SELECTION_REQUIRED",
+        "PENTECOST_PREFACE_DAY_INSERTION_REVIEW"
+      ]
+    },
+    {
+      "id": "tempora:Pent01-0r:1:w",
+      "sourceBlob": "cb3a5dc4e09284206243638df54a66404b73a3bd",
+      "slotStatuses": {
+        "INTROIT": {
+          "status": "COMPOSED_WITNESS",
+          "issues": []
+        },
+        "COLLECT_SET": {
+          "status": "COMPOSED_WITNESS",
+          "issues": []
+        },
+        "EPISTLE_OR_LESSON": {
+          "status": "COMPOSED_WITNESS",
+          "issues": []
+        },
+        "GRADUAL": {
+          "status": "COMPOSED_WITNESS",
+          "issues": []
+        },
+        "GOSPEL": {
+          "status": "COMPOSED_WITNESS",
+          "issues": []
+        },
+        "OFFERTORY": {
+          "status": "COMPOSED_WITNESS",
+          "issues": []
+        },
+        "SECRET_SET": {
+          "status": "COMPOSED_WITNESS",
+          "issues": []
+        },
+        "COMMUNION": {
+          "status": "COMPOSED_WITNESS",
+          "issues": []
+        },
+        "POSTCOMMUNION_SET": {
+          "status": "COMPOSED_WITNESS",
+          "issues": []
+        },
+        "PREFACE": {
+          "status": "COMPOSED_WITNESS",
+          "issues": []
+        },
+        "SEQUENCE": {
+          "status": "ABSENT_IN_SOURCE",
+          "issues": []
+        }
+      },
+      "referenceTrace": [],
+      "unresolved": [],
+      "specialSections": [
+        {
+          "key": "Commemoratio Oratio",
+          "condition": "",
+          "line": 26
+        },
+        {
+          "key": "Commemoratio Secreta",
+          "condition": "",
+          "line": 56
+        },
+        {
+          "key": "Commemoratio Postcommunio",
+          "condition": "",
+          "line": 69
+        }
+      ],
+      "releaseHolds": [
+        "EDITORIAL_RIGHTS_UNVERIFIED",
+        "CANONICAL_SELECTION_UNVERIFIED",
+        "COMMEMORATION_COMPOSITION_UNQUALIFIED",
+        "CHANT_SEGMENTATION_UNQUALIFIED",
+        "READER_RESPONSE_BOUNDARIES_UNQUALIFIED",
+        "COMMEMORATION_APPLICABILITY_AND_COMPOSITION_REQUIRED"
+      ]
+    },
+    {
+      "id": "tempora:Pent01-4:1:w",
+      "sourceBlob": "a820106438fdb511b6d5a25f6d584a7e643bcd11",
+      "slotStatuses": {
+        "INTROIT": {
+          "status": "COMPOSED_WITNESS",
+          "issues": []
+        },
+        "COLLECT_SET": {
+          "status": "COMPOSED_WITNESS",
+          "issues": []
+        },
+        "EPISTLE_OR_LESSON": {
+          "status": "COMPOSED_WITNESS",
+          "issues": []
+        },
+        "GRADUAL": {
+          "status": "COMPOSED_WITNESS",
+          "issues": []
+        },
+        "GOSPEL": {
+          "status": "COMPOSED_WITNESS",
+          "issues": []
+        },
+        "OFFERTORY": {
+          "status": "COMPOSED_WITNESS",
+          "issues": []
+        },
+        "SECRET_SET": {
+          "status": "COMPOSED_WITNESS",
+          "issues": []
+        },
+        "COMMUNION": {
+          "status": "COMPOSED_WITNESS",
+          "issues": []
+        },
+        "POSTCOMMUNION_SET": {
+          "status": "COMPOSED_WITNESS",
+          "issues": []
+        },
+        "PREFACE": {
+          "status": "COMPOSED_WITNESS",
+          "issues": []
+        },
+        "SEQUENCE": {
+          "status": "COMPOSED_WITNESS",
+          "issues": []
+        }
+      },
+      "referenceTrace": [],
+      "unresolved": [],
+      "specialSections": [],
+      "releaseHolds": [
+        "EDITORIAL_RIGHTS_UNVERIFIED",
+        "CANONICAL_SELECTION_UNVERIFIED",
+        "COMMEMORATION_COMPOSITION_UNQUALIFIED",
+        "CHANT_SEGMENTATION_UNQUALIFIED",
+        "READER_RESPONSE_BOUNDARIES_UNQUALIFIED"
+      ]
+    },
+    {
+      "id": "tempora:Pent02-5:1:w",
+      "sourceBlob": "a88122553006d377ade6876230a2b1b0f4c60d54",
+      "slotStatuses": {
+        "INTROIT": {
+          "status": "COMPOSED_WITNESS",
+          "issues": []
+        },
+        "COLLECT_SET": {
+          "status": "COMPOSED_WITNESS",
+          "issues": []
+        },
+        "EPISTLE_OR_LESSON": {
+          "status": "COMPOSED_WITNESS",
+          "issues": []
+        },
+        "GRADUAL": {
+          "status": "COMPOSED_WITNESS",
+          "issues": []
+        },
+        "GOSPEL": {
+          "status": "COMPOSED_WITNESS",
+          "issues": []
+        },
+        "OFFERTORY": {
+          "status": "COMPOSED_WITNESS",
+          "issues": []
+        },
+        "SECRET_SET": {
+          "status": "COMPOSED_WITNESS",
+          "issues": []
+        },
+        "COMMUNION": {
+          "status": "COMPOSED_WITNESS",
+          "issues": []
+        },
+        "POSTCOMMUNION_SET": {
+          "status": "COMPOSED_WITNESS",
+          "issues": []
+        },
+        "PREFACE": {
+          "status": "COMPOSED_WITNESS",
+          "issues": []
+        },
+        "SEQUENCE": {
+          "status": "ABSENT_IN_SOURCE",
+          "issues": []
+        }
+      },
+      "referenceTrace": [],
+      "unresolved": [],
+      "specialSections": [
+        {
+          "key": "GradualeP",
+          "condition": "",
+          "line": 39
+        },
+        {
+          "key": "Tractus",
+          "condition": "",
+          "line": 44
+        },
+        {
+          "key": "OffertoriumP",
+          "condition": "",
+          "line": 59
+        },
+        {
+          "key": "CommunioP",
+          "condition": "",
+          "line": 71
+        }
+      ],
+      "releaseHolds": [
+        "EDITORIAL_RIGHTS_UNVERIFIED",
+        "CANONICAL_SELECTION_UNVERIFIED",
+        "COMMEMORATION_COMPOSITION_UNQUALIFIED",
+        "CHANT_SEGMENTATION_UNQUALIFIED",
+        "READER_RESPONSE_BOUNDARIES_UNQUALIFIED",
+        "SPECIAL_SECTION_SELECTION_REQUIRED"
+      ]
+    }
+  ]
+}
