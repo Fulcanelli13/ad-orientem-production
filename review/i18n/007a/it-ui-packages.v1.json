@@ -1,0 +1,1693 @@
+{
+  "schema": "AO_IT_UI_DRAFT_V1",
+  "productionApproved": false,
+  "locale": "it",
+  "regionCandidate": "IT",
+  "mappedModules": [
+    "shell",
+    "home-calendar"
+  ],
+  "unmappedModules": [
+    "mass-reader-draft",
+    "prayer-draft",
+    "formation-draft",
+    "explore-draft"
+  ],
+  "note": "Mapped means shared adapter key parity only; no browser or donor wiring. No canonical text.",
+  "packages": [
+    {
+      "schema": "AO_LOCALE_PACKAGE_V1",
+      "module": "shell",
+      "kind": "ui",
+      "language": "it",
+      "version": "007a",
+      "entries": {
+        "today": {
+          "text": "Oggi",
+          "status": "PROVISIONAL",
+          "provenance": {
+            "source": "AO-I18N-007A original editorial Italian UI draft",
+            "edition": "review only",
+            "revision": "007a",
+            "rights": "UNVERIFIED"
+          }
+        },
+        "pray": {
+          "text": "Preghiera",
+          "status": "PROVISIONAL",
+          "provenance": {
+            "source": "AO-I18N-007A original editorial Italian UI draft",
+            "edition": "review only",
+            "revision": "007a",
+            "rights": "UNVERIFIED"
+          }
+        },
+        "formation": {
+          "text": "Formazione",
+          "status": "PROVISIONAL",
+          "provenance": {
+            "source": "AO-I18N-007A original editorial Italian UI draft",
+            "edition": "review only",
+            "revision": "007a",
+            "rights": "UNVERIFIED"
+          }
+        },
+        "explore": {
+          "text": "Esplora",
+          "status": "PROVISIONAL",
+          "provenance": {
+            "source": "AO-I18N-007A original editorial Italian UI draft",
+            "edition": "review only",
+            "revision": "007a",
+            "rights": "UNVERIFIED"
+          }
+        },
+        "outside": {
+          "text": "Fuori da questo prototipo",
+          "status": "PROVISIONAL",
+          "provenance": {
+            "source": "AO-I18N-007A original editorial Italian UI draft",
+            "edition": "review only",
+            "revision": "007a",
+            "rights": "UNVERIFIED"
+          }
+        },
+        "eyb": {
+          "text": "IMPOSTAZIONI",
+          "status": "PROVISIONAL",
+          "provenance": {
+            "source": "AO-I18N-007A original editorial Italian UI draft",
+            "edition": "review only",
+            "revision": "007a",
+            "rights": "UNVERIFIED"
+          }
+        },
+        "h": {
+          "text": "Impostazioni",
+          "status": "PROVISIONAL",
+          "provenance": {
+            "source": "AO-I18N-007A original editorial Italian UI draft",
+            "edition": "review only",
+            "revision": "007a",
+            "rights": "UNVERIFIED"
+          }
+        },
+        "lang": {
+          "text": "Lingua dei moduli",
+          "status": "PROVISIONAL",
+          "provenance": {
+            "source": "AO-I18N-007A original editorial Italian UI draft",
+            "edition": "review only",
+            "revision": "007a",
+            "rights": "UNVERIFIED"
+          }
+        },
+        "art": {
+          "text": "Arte sacra",
+          "status": "PROVISIONAL",
+          "provenance": {
+            "source": "AO-I18N-007A original editorial Italian UI draft",
+            "edition": "review only",
+            "revision": "007a",
+            "rights": "UNVERIFIED"
+          }
+        },
+        "artp": {
+          "text": "Dipinti in tutta l’app, un monogramma discreto oppure solo testo.",
+          "status": "PROVISIONAL",
+          "provenance": {
+            "source": "AO-I18N-007A original editorial Italian UI draft",
+            "edition": "review only",
+            "revision": "007a",
+            "rights": "UNVERIFIED"
+          }
+        },
+        "full": {
+          "text": "Completa",
+          "status": "PROVISIONAL",
+          "provenance": {
+            "source": "AO-I18N-007A original editorial Italian UI draft",
+            "edition": "review only",
+            "revision": "007a",
+            "rights": "UNVERIFIED"
+          }
+        },
+        "minimal": {
+          "text": "Discreta",
+          "status": "PROVISIONAL",
+          "provenance": {
+            "source": "AO-I18N-007A original editorial Italian UI draft",
+            "edition": "review only",
+            "revision": "007a",
+            "rights": "UNVERIFIED"
+          }
+        },
+        "text": {
+          "text": "Solo testo",
+          "status": "PROVISIONAL",
+          "provenance": {
+            "source": "AO-I18N-007A original editorial Italian UI draft",
+            "edition": "review only",
+            "revision": "007a",
+            "rights": "UNVERIFIED"
+          }
+        },
+        "motion": {
+          "text": "Movimento",
+          "status": "PROVISIONAL",
+          "provenance": {
+            "source": "AO-I18N-007A original editorial Italian UI draft",
+            "edition": "review only",
+            "revision": "007a",
+            "rights": "UNVERIFIED"
+          }
+        },
+        "motionp": {
+          "text": "Segui le preferenze del dispositivo oppure disattiva le transizioni.",
+          "status": "PROVISIONAL",
+          "provenance": {
+            "source": "AO-I18N-007A original editorial Italian UI draft",
+            "edition": "review only",
+            "revision": "007a",
+            "rights": "UNVERIFIED"
+          }
+        },
+        "sys": {
+          "text": "Dispositivo",
+          "status": "PROVISIONAL",
+          "provenance": {
+            "source": "AO-I18N-007A original editorial Italian UI draft",
+            "edition": "review only",
+            "revision": "007a",
+            "rights": "UNVERIFIED"
+          }
+        },
+        "still": {
+          "text": "Senza movimento",
+          "status": "PROVISIONAL",
+          "provenance": {
+            "source": "AO-I18N-007A original editorial Italian UI draft",
+            "edition": "review only",
+            "revision": "007a",
+            "rights": "UNVERIFIED"
+          }
+        },
+        "done": {
+          "text": "Fatto",
+          "status": "PROVISIONAL",
+          "provenance": {
+            "source": "AO-I18N-007A original editorial Italian UI draft",
+            "edition": "review only",
+            "revision": "007a",
+            "rights": "UNVERIFIED"
+          }
+        },
+        "allset": {
+          "text": "Tutte le impostazioni",
+          "status": "PROVISIONAL",
+          "provenance": {
+            "source": "AO-I18N-007A original editorial Italian UI draft",
+            "edition": "review only",
+            "revision": "007a",
+            "rights": "UNVERIFIED"
+          }
+        },
+        "banner": {
+          "text": "Anteprima IT · Lingua dei moduli:",
+          "status": "PROVISIONAL",
+          "provenance": {
+            "source": "AO-I18N-007A original editorial Italian UI draft",
+            "edition": "review only",
+            "revision": "007a",
+            "rights": "UNVERIFIED"
+          }
+        },
+        "scope": {
+          "text": "Anteprima provvisoria. Solo la navigazione e questo pannello sono in italiano. I moduli e i loro testi restano nella lingua selezionata qui sotto.",
+          "status": "PROVISIONAL",
+          "provenance": {
+            "source": "AO-I18N-007A original editorial Italian UI draft",
+            "edition": "review only",
+            "revision": "007a",
+            "rights": "UNVERIFIED"
+          }
+        }
+      }
+    },
+    {
+      "schema": "AO_LOCALE_PACKAGE_V1",
+      "module": "home-calendar",
+      "kind": "ui",
+      "language": "it",
+      "version": "007a",
+      "entries": {
+        "today": {
+          "text": "Oggi",
+          "status": "PROVISIONAL",
+          "provenance": {
+            "source": "AO-I18N-007A original editorial Italian UI draft",
+            "edition": "review only",
+            "revision": "007a",
+            "rights": "UNVERIFIED"
+          }
+        },
+        "pray": {
+          "text": "Preghiera",
+          "status": "PROVISIONAL",
+          "provenance": {
+            "source": "AO-I18N-007A original editorial Italian UI draft",
+            "edition": "review only",
+            "revision": "007a",
+            "rights": "UNVERIFIED"
+          }
+        },
+        "formation": {
+          "text": "Formazione",
+          "status": "PROVISIONAL",
+          "provenance": {
+            "source": "AO-I18N-007A original editorial Italian UI draft",
+            "edition": "review only",
+            "revision": "007a",
+            "rights": "UNVERIFIED"
+          }
+        },
+        "explore": {
+          "text": "Esplora",
+          "status": "PROVISIONAL",
+          "provenance": {
+            "source": "AO-I18N-007A original editorial Italian UI draft",
+            "edition": "review only",
+            "revision": "007a",
+            "rights": "UNVERIFIED"
+          }
+        },
+        "enter": {
+          "text": "Segui la Messa",
+          "status": "PROVISIONAL",
+          "provenance": {
+            "source": "AO-I18N-007A original editorial Italian UI draft",
+            "edition": "review only",
+            "revision": "007a",
+            "rights": "UNVERIFIED"
+          }
+        },
+        "comingup": {
+          "text": "Prossimamente",
+          "status": "PROVISIONAL",
+          "provenance": {
+            "source": "AO-I18N-007A original editorial Italian UI draft",
+            "edition": "review only",
+            "revision": "007a",
+            "rights": "UNVERIFIED"
+          }
+        },
+        "calendar": {
+          "text": "Calendario",
+          "status": "PROVISIONAL",
+          "provenance": {
+            "source": "AO-I18N-007A original editorial Italian UI draft",
+            "edition": "review only",
+            "revision": "007a",
+            "rights": "UNVERIFIED"
+          }
+        },
+        "custom": {
+          "text": "Tradizione del giorno",
+          "status": "PROVISIONAL",
+          "provenance": {
+            "source": "AO-I18N-007A original editorial Italian UI draft",
+            "edition": "review only",
+            "revision": "007a",
+            "rights": "UNVERIFIED"
+          }
+        },
+        "backtoday": {
+          "text": "Torna a oggi",
+          "status": "PROVISIONAL",
+          "provenance": {
+            "source": "AO-I18N-007A original editorial Italian UI draft",
+            "edition": "review only",
+            "revision": "007a",
+            "rights": "UNVERIFIED"
+          }
+        },
+        "allprayers": {
+          "text": "Tutte le preghiere",
+          "status": "PROVISIONAL",
+          "provenance": {
+            "source": "AO-I18N-007A original editorial Italian UI draft",
+            "edition": "review only",
+            "revision": "007a",
+            "rights": "UNVERIFIED"
+          }
+        },
+        "day": {
+          "text": "Giorno",
+          "status": "PROVISIONAL",
+          "provenance": {
+            "source": "AO-I18N-007A original editorial Italian UI draft",
+            "edition": "review only",
+            "revision": "007a",
+            "rights": "UNVERIFIED"
+          }
+        },
+        "month": {
+          "text": "Mese",
+          "status": "PROVISIONAL",
+          "provenance": {
+            "source": "AO-I18N-007A original editorial Italian UI draft",
+            "edition": "review only",
+            "revision": "007a",
+            "rights": "UNVERIFIED"
+          }
+        },
+        "year": {
+          "text": "Anno liturgico",
+          "status": "PROVISIONAL",
+          "provenance": {
+            "source": "AO-I18N-007A original editorial Italian UI draft",
+            "edition": "review only",
+            "revision": "007a",
+            "rights": "UNVERIFIED"
+          }
+        },
+        "openmass": {
+          "text": "Apri questa Messa",
+          "status": "PROVISIONAL",
+          "provenance": {
+            "source": "AO-I18N-007A original editorial Italian UI draft",
+            "edition": "review only",
+            "revision": "007a",
+            "rights": "UNVERIFIED"
+          }
+        },
+        "openday": {
+          "text": "Apri il giorno",
+          "status": "PROVISIONAL",
+          "provenance": {
+            "source": "AO-I18N-007A original editorial Italian UI draft",
+            "edition": "review only",
+            "revision": "007a",
+            "rights": "UNVERIFIED"
+          }
+        },
+        "mass": {
+          "text": "Messa",
+          "status": "PROVISIONAL",
+          "provenance": {
+            "source": "AO-I18N-007A original editorial Italian UI draft",
+            "edition": "review only",
+            "revision": "007a",
+            "rights": "UNVERIFIED"
+          }
+        },
+        "grid": {
+          "text": "Calendario mensile",
+          "status": "PROVISIONAL",
+          "provenance": {
+            "source": "AO-I18N-007A original editorial Italian UI draft",
+            "edition": "review only",
+            "revision": "007a",
+            "rights": "UNVERIFIED"
+          }
+        },
+        "ordo": {
+          "text": "Ordo",
+          "status": "PROVISIONAL",
+          "provenance": {
+            "source": "AO-I18N-007A original editorial Italian UI draft",
+            "edition": "review only",
+            "revision": "007a",
+            "rights": "UNVERIFIED"
+          }
+        },
+        "nextsunday": {
+          "text": "Prossima domenica",
+          "status": "PROVISIONAL",
+          "provenance": {
+            "source": "AO-I18N-007A original editorial Italian UI draft",
+            "edition": "review only",
+            "revision": "007a",
+            "rights": "UNVERIFIED"
+          }
+        },
+        "nextfeast": {
+          "text": "Prossima grande festa",
+          "status": "PROVISIONAL",
+          "provenance": {
+            "source": "AO-I18N-007A original editorial Italian UI draft",
+            "edition": "review only",
+            "revision": "007a",
+            "rights": "UNVERIFIED"
+          }
+        },
+        "seasons": {
+          "text": "Tempi dell’anno liturgico",
+          "status": "PROVISIONAL",
+          "provenance": {
+            "source": "AO-I18N-007A original editorial Italian UI draft",
+            "edition": "review only",
+            "revision": "007a",
+            "rights": "UNVERIFIED"
+          }
+        },
+        "greatfeasts": {
+          "text": "Prossime grandi feste",
+          "status": "PROVISIONAL",
+          "provenance": {
+            "source": "AO-I18N-007A original editorial Italian UI draft",
+            "edition": "review only",
+            "revision": "007a",
+            "rights": "UNVERIFIED"
+          }
+        },
+        "withheld": {
+          "text": "Non ancora verificato",
+          "status": "PROVISIONAL",
+          "provenance": {
+            "source": "AO-I18N-007A original editorial Italian UI draft",
+            "edition": "review only",
+            "revision": "007a",
+            "rights": "UNVERIFIED"
+          }
+        },
+        "noproper": {
+          "text": "Proprio non disponibile in questo prototipo",
+          "status": "PROVISIONAL",
+          "provenance": {
+            "source": "AO-I18N-007A original editorial Italian UI draft",
+            "edition": "review only",
+            "revision": "007a",
+            "rights": "UNVERIFIED"
+          }
+        }
+      }
+    },
+    {
+      "schema": "AO_LOCALE_PACKAGE_V1",
+      "module": "mass-reader-draft",
+      "kind": "ui",
+      "language": "it",
+      "version": "007a",
+      "entries": {
+        "simple": {
+          "text": "Semplice",
+          "status": "PROVISIONAL",
+          "provenance": {
+            "source": "AO-I18N-007A original editorial Italian UI draft",
+            "edition": "review only",
+            "revision": "007a",
+            "rights": "UNVERIFIED"
+          }
+        },
+        "live": {
+          "text": "Segui la Messa",
+          "status": "PROVISIONAL",
+          "provenance": {
+            "source": "AO-I18N-007A original editorial Italian UI draft",
+            "edition": "review only",
+            "revision": "007a",
+            "rights": "UNVERIFIED"
+          }
+        },
+        "missal": {
+          "text": "Messale",
+          "status": "PROVISIONAL",
+          "provenance": {
+            "source": "AO-I18N-007A original editorial Italian UI draft",
+            "edition": "review only",
+            "revision": "007a",
+            "rights": "UNVERIFIED"
+          }
+        },
+        "before": {
+          "text": "Prima della Messa",
+          "status": "PROVISIONAL",
+          "provenance": {
+            "source": "AO-I18N-007A original editorial Italian UI draft",
+            "edition": "review only",
+            "revision": "007a",
+            "rights": "UNVERIFIED"
+          }
+        },
+        "after": {
+          "text": "Dopo la Messa",
+          "status": "PROVISIONAL",
+          "provenance": {
+            "source": "AO-I18N-007A original editorial Italian UI draft",
+            "edition": "review only",
+            "revision": "007a",
+            "rights": "UNVERIFIED"
+          }
+        },
+        "rites": {
+          "text": "Riti",
+          "status": "PROVISIONAL",
+          "provenance": {
+            "source": "AO-I18N-007A original editorial Italian UI draft",
+            "edition": "review only",
+            "revision": "007a",
+            "rights": "UNVERIFIED"
+          }
+        },
+        "ordinary": {
+          "text": "Ordinario della Messa",
+          "status": "PROVISIONAL",
+          "provenance": {
+            "source": "AO-I18N-007A original editorial Italian UI draft",
+            "edition": "review only",
+            "revision": "007a",
+            "rights": "UNVERIFIED"
+          }
+        },
+        "proper": {
+          "text": "Proprio della Messa",
+          "status": "PROVISIONAL",
+          "provenance": {
+            "source": "AO-I18N-007A original editorial Italian UI draft",
+            "edition": "review only",
+            "revision": "007a",
+            "rights": "UNVERIFIED"
+          }
+        },
+        "lowmass": {
+          "text": "Messa letta",
+          "status": "PROVISIONAL",
+          "provenance": {
+            "source": "AO-I18N-007A original editorial Italian UI draft",
+            "edition": "review only",
+            "revision": "007a",
+            "rights": "UNVERIFIED"
+          }
+        },
+        "sungmass": {
+          "text": "Messa cantata",
+          "status": "PROVISIONAL",
+          "provenance": {
+            "source": "AO-I18N-007A original editorial Italian UI draft",
+            "edition": "review only",
+            "revision": "007a",
+            "rights": "UNVERIFIED"
+          }
+        },
+        "solemnmass": {
+          "text": "Messa solenne",
+          "status": "PROVISIONAL",
+          "provenance": {
+            "source": "AO-I18N-007A original editorial Italian UI draft",
+            "edition": "review only",
+            "revision": "007a",
+            "rights": "UNVERIFIED"
+          }
+        },
+        "priest": {
+          "text": "Sacerdote",
+          "status": "PROVISIONAL",
+          "provenance": {
+            "source": "AO-I18N-007A original editorial Italian UI draft",
+            "edition": "review only",
+            "revision": "007a",
+            "rights": "UNVERIFIED"
+          }
+        },
+        "celebrant": {
+          "text": "Celebrante",
+          "status": "PROVISIONAL",
+          "provenance": {
+            "source": "AO-I18N-007A original editorial Italian UI draft",
+            "edition": "review only",
+            "revision": "007a",
+            "rights": "UNVERIFIED"
+          }
+        },
+        "deacon": {
+          "text": "Diacono",
+          "status": "PROVISIONAL",
+          "provenance": {
+            "source": "AO-I18N-007A original editorial Italian UI draft",
+            "edition": "review only",
+            "revision": "007a",
+            "rights": "UNVERIFIED"
+          }
+        },
+        "subdeacon": {
+          "text": "Suddiacono",
+          "status": "PROVISIONAL",
+          "provenance": {
+            "source": "AO-I18N-007A original editorial Italian UI draft",
+            "edition": "review only",
+            "revision": "007a",
+            "rights": "UNVERIFIED"
+          }
+        },
+        "thurifer": {
+          "text": "Turiferario",
+          "status": "PROVISIONAL",
+          "provenance": {
+            "source": "AO-I18N-007A original editorial Italian UI draft",
+            "edition": "review only",
+            "revision": "007a",
+            "rights": "UNVERIFIED"
+          }
+        },
+        "faithful": {
+          "text": "Fedeli",
+          "status": "PROVISIONAL",
+          "provenance": {
+            "source": "AO-I18N-007A original editorial Italian UI draft",
+            "edition": "review only",
+            "revision": "007a",
+            "rights": "UNVERIFIED"
+          }
+        },
+        "schola": {
+          "text": "Schola cantorum",
+          "status": "PROVISIONAL",
+          "provenance": {
+            "source": "AO-I18N-007A original editorial Italian UI draft",
+            "edition": "review only",
+            "revision": "007a",
+            "rights": "UNVERIFIED"
+          }
+        },
+        "stand": {
+          "text": "In piedi",
+          "status": "PROVISIONAL",
+          "provenance": {
+            "source": "AO-I18N-007A original editorial Italian UI draft",
+            "edition": "review only",
+            "revision": "007a",
+            "rights": "UNVERIFIED"
+          }
+        },
+        "sit": {
+          "text": "Seduti",
+          "status": "PROVISIONAL",
+          "provenance": {
+            "source": "AO-I18N-007A original editorial Italian UI draft",
+            "edition": "review only",
+            "revision": "007a",
+            "rights": "UNVERIFIED"
+          }
+        },
+        "kneel": {
+          "text": "In ginocchio",
+          "status": "PROVISIONAL",
+          "provenance": {
+            "source": "AO-I18N-007A original editorial Italian UI draft",
+            "edition": "review only",
+            "revision": "007a",
+            "rights": "UNVERIFIED"
+          }
+        },
+        "bow": {
+          "text": "Inchino",
+          "status": "PROVISIONAL",
+          "provenance": {
+            "source": "AO-I18N-007A original editorial Italian UI draft",
+            "edition": "review only",
+            "revision": "007a",
+            "rights": "UNVERIFIED"
+          }
+        },
+        "genuflect": {
+          "text": "Genuflessione",
+          "status": "PROVISIONAL",
+          "provenance": {
+            "source": "AO-I18N-007A original editorial Italian UI draft",
+            "edition": "review only",
+            "revision": "007a",
+            "rights": "UNVERIFIED"
+          }
+        },
+        "silence": {
+          "text": "Silenzio",
+          "status": "PROVISIONAL",
+          "provenance": {
+            "source": "AO-I18N-007A original editorial Italian UI draft",
+            "edition": "review only",
+            "revision": "007a",
+            "rights": "UNVERIFIED"
+          }
+        },
+        "bells": {
+          "text": "Campanelli",
+          "status": "PROVISIONAL",
+          "provenance": {
+            "source": "AO-I18N-007A original editorial Italian UI draft",
+            "edition": "review only",
+            "revision": "007a",
+            "rights": "UNVERIFIED"
+          }
+        },
+        "chant": {
+          "text": "Canto",
+          "status": "PROVISIONAL",
+          "provenance": {
+            "source": "AO-I18N-007A original editorial Italian UI draft",
+            "edition": "review only",
+            "revision": "007a",
+            "rights": "UNVERIFIED"
+          }
+        },
+        "audible": {
+          "text": "A voce udibile",
+          "status": "PROVISIONAL",
+          "provenance": {
+            "source": "AO-I18N-007A original editorial Italian UI draft",
+            "edition": "review only",
+            "revision": "007a",
+            "rights": "UNVERIFIED"
+          }
+        },
+        "inaudible": {
+          "text": "A voce bassa",
+          "status": "PROVISIONAL",
+          "provenance": {
+            "source": "AO-I18N-007A original editorial Italian UI draft",
+            "edition": "review only",
+            "revision": "007a",
+            "rights": "UNVERIFIED"
+          }
+        },
+        "responses": {
+          "text": "Risposte",
+          "status": "PROVISIONAL",
+          "provenance": {
+            "source": "AO-I18N-007A original editorial Italian UI draft",
+            "edition": "review only",
+            "revision": "007a",
+            "rights": "UNVERIFIED"
+          }
+        },
+        "latin": {
+          "text": "Latino",
+          "status": "PROVISIONAL",
+          "provenance": {
+            "source": "AO-I18N-007A original editorial Italian UI draft",
+            "edition": "review only",
+            "revision": "007a",
+            "rights": "UNVERIFIED"
+          }
+        },
+        "vernacular": {
+          "text": "Italiano",
+          "status": "PROVISIONAL",
+          "provenance": {
+            "source": "AO-I18N-007A original editorial Italian UI draft",
+            "edition": "review only",
+            "revision": "007a",
+            "rights": "UNVERIFIED"
+          }
+        },
+        "bilingual": {
+          "text": "Bilingue",
+          "status": "PROVISIONAL",
+          "provenance": {
+            "source": "AO-I18N-007A original editorial Italian UI draft",
+            "edition": "review only",
+            "revision": "007a",
+            "rights": "UNVERIFIED"
+          }
+        },
+        "previous": {
+          "text": "Indietro",
+          "status": "PROVISIONAL",
+          "provenance": {
+            "source": "AO-I18N-007A original editorial Italian UI draft",
+            "edition": "review only",
+            "revision": "007a",
+            "rights": "UNVERIFIED"
+          }
+        },
+        "next": {
+          "text": "Avanti",
+          "status": "PROVISIONAL",
+          "provenance": {
+            "source": "AO-I18N-007A original editorial Italian UI draft",
+            "edition": "review only",
+            "revision": "007a",
+            "rights": "UNVERIFIED"
+          }
+        },
+        "pause": {
+          "text": "Pausa",
+          "status": "PROVISIONAL",
+          "provenance": {
+            "source": "AO-I18N-007A original editorial Italian UI draft",
+            "edition": "review only",
+            "revision": "007a",
+            "rights": "UNVERIFIED"
+          }
+        },
+        "resume": {
+          "text": "Riprendi",
+          "status": "PROVISIONAL",
+          "provenance": {
+            "source": "AO-I18N-007A original editorial Italian UI draft",
+            "edition": "review only",
+            "revision": "007a",
+            "rights": "UNVERIFIED"
+          }
+        },
+        "restart": {
+          "text": "Ricomincia",
+          "status": "PROVISIONAL",
+          "provenance": {
+            "source": "AO-I18N-007A original editorial Italian UI draft",
+            "edition": "review only",
+            "revision": "007a",
+            "rights": "UNVERIFIED"
+          }
+        },
+        "settings": {
+          "text": "Impostazioni",
+          "status": "PROVISIONAL",
+          "provenance": {
+            "source": "AO-I18N-007A original editorial Italian UI draft",
+            "edition": "review only",
+            "revision": "007a",
+            "rights": "UNVERIFIED"
+          }
+        },
+        "preface": {
+          "text": "Prefazio",
+          "status": "PROVISIONAL",
+          "provenance": {
+            "source": "AO-I18N-007A original editorial Italian UI draft",
+            "edition": "review only",
+            "revision": "007a",
+            "rights": "UNVERIFIED"
+          }
+        },
+        "collect": {
+          "text": "Colletta",
+          "status": "PROVISIONAL",
+          "provenance": {
+            "source": "AO-I18N-007A original editorial Italian UI draft",
+            "edition": "review only",
+            "revision": "007a",
+            "rights": "UNVERIFIED"
+          }
+        },
+        "epistle": {
+          "text": "Epistola",
+          "status": "PROVISIONAL",
+          "provenance": {
+            "source": "AO-I18N-007A original editorial Italian UI draft",
+            "edition": "review only",
+            "revision": "007a",
+            "rights": "UNVERIFIED"
+          }
+        },
+        "gospel": {
+          "text": "Vangelo",
+          "status": "PROVISIONAL",
+          "provenance": {
+            "source": "AO-I18N-007A original editorial Italian UI draft",
+            "edition": "review only",
+            "revision": "007a",
+            "rights": "UNVERIFIED"
+          }
+        },
+        "offertory": {
+          "text": "Offertorio",
+          "status": "PROVISIONAL",
+          "provenance": {
+            "source": "AO-I18N-007A original editorial Italian UI draft",
+            "edition": "review only",
+            "revision": "007a",
+            "rights": "UNVERIFIED"
+          }
+        },
+        "secret": {
+          "text": "Secreta",
+          "status": "PROVISIONAL",
+          "provenance": {
+            "source": "AO-I18N-007A original editorial Italian UI draft",
+            "edition": "review only",
+            "revision": "007a",
+            "rights": "UNVERIFIED"
+          }
+        },
+        "communion": {
+          "text": "Comunione",
+          "status": "PROVISIONAL",
+          "provenance": {
+            "source": "AO-I18N-007A original editorial Italian UI draft",
+            "edition": "review only",
+            "revision": "007a",
+            "rights": "UNVERIFIED"
+          }
+        },
+        "postcommunion": {
+          "text": "Postcomunione",
+          "status": "PROVISIONAL",
+          "provenance": {
+            "source": "AO-I18N-007A original editorial Italian UI draft",
+            "edition": "review only",
+            "revision": "007a",
+            "rights": "UNVERIFIED"
+          }
+        },
+        "lastgospel": {
+          "text": "Ultimo Vangelo",
+          "status": "PROVISIONAL",
+          "provenance": {
+            "source": "AO-I18N-007A original editorial Italian UI draft",
+            "edition": "review only",
+            "revision": "007a",
+            "rights": "UNVERIFIED"
+          }
+        },
+        "blessing": {
+          "text": "Benedizione",
+          "status": "PROVISIONAL",
+          "provenance": {
+            "source": "AO-I18N-007A original editorial Italian UI draft",
+            "edition": "review only",
+            "revision": "007a",
+            "rights": "UNVERIFIED"
+          }
+        },
+        "missing": {
+          "text": "Testo mancante",
+          "status": "PROVISIONAL",
+          "provenance": {
+            "source": "AO-I18N-007A original editorial Italian UI draft",
+            "edition": "review only",
+            "revision": "007a",
+            "rights": "UNVERIFIED"
+          }
+        },
+        "unverified": {
+          "text": "Non verificato",
+          "status": "PROVISIONAL",
+          "provenance": {
+            "source": "AO-I18N-007A original editorial Italian UI draft",
+            "edition": "review only",
+            "revision": "007a",
+            "rights": "UNVERIFIED"
+          }
+        }
+      }
+    },
+    {
+      "schema": "AO_LOCALE_PACKAGE_V1",
+      "module": "prayer-draft",
+      "kind": "ui",
+      "language": "it",
+      "version": "007a",
+      "entries": {
+        "prayer": {
+          "text": "Preghiera",
+          "status": "PROVISIONAL",
+          "provenance": {
+            "source": "AO-I18N-007A original editorial Italian UI draft",
+            "edition": "review only",
+            "revision": "007a",
+            "rights": "UNVERIFIED"
+          }
+        },
+        "prayers": {
+          "text": "Preghiere",
+          "status": "PROVISIONAL",
+          "provenance": {
+            "source": "AO-I18N-007A original editorial Italian UI draft",
+            "edition": "review only",
+            "revision": "007a",
+            "rights": "UNVERIFIED"
+          }
+        },
+        "morning": {
+          "text": "Preghiere del mattino",
+          "status": "PROVISIONAL",
+          "provenance": {
+            "source": "AO-I18N-007A original editorial Italian UI draft",
+            "edition": "review only",
+            "revision": "007a",
+            "rights": "UNVERIFIED"
+          }
+        },
+        "evening": {
+          "text": "Preghiere della sera",
+          "status": "PROVISIONAL",
+          "provenance": {
+            "source": "AO-I18N-007A original editorial Italian UI draft",
+            "edition": "review only",
+            "revision": "007a",
+            "rights": "UNVERIFIED"
+          }
+        },
+        "angelus": {
+          "text": "Angelus",
+          "status": "PROVISIONAL",
+          "provenance": {
+            "source": "AO-I18N-007A original editorial Italian UI draft",
+            "edition": "review only",
+            "revision": "007a",
+            "rights": "UNVERIFIED"
+          }
+        },
+        "reginacaeli": {
+          "text": "Regina caeli",
+          "status": "PROVISIONAL",
+          "provenance": {
+            "source": "AO-I18N-007A original editorial Italian UI draft",
+            "edition": "review only",
+            "revision": "007a",
+            "rights": "UNVERIFIED"
+          }
+        },
+        "rosary": {
+          "text": "Rosario",
+          "status": "PROVISIONAL",
+          "provenance": {
+            "source": "AO-I18N-007A original editorial Italian UI draft",
+            "edition": "review only",
+            "revision": "007a",
+            "rights": "UNVERIFIED"
+          }
+        },
+        "joyful": {
+          "text": "Misteri gaudiosi",
+          "status": "PROVISIONAL",
+          "provenance": {
+            "source": "AO-I18N-007A original editorial Italian UI draft",
+            "edition": "review only",
+            "revision": "007a",
+            "rights": "UNVERIFIED"
+          }
+        },
+        "sorrowful": {
+          "text": "Misteri dolorosi",
+          "status": "PROVISIONAL",
+          "provenance": {
+            "source": "AO-I18N-007A original editorial Italian UI draft",
+            "edition": "review only",
+            "revision": "007a",
+            "rights": "UNVERIFIED"
+          }
+        },
+        "glorious": {
+          "text": "Misteri gloriosi",
+          "status": "PROVISIONAL",
+          "provenance": {
+            "source": "AO-I18N-007A original editorial Italian UI draft",
+            "edition": "review only",
+            "revision": "007a",
+            "rights": "UNVERIFIED"
+          }
+        },
+        "bead": {
+          "text": "Grano",
+          "status": "PROVISIONAL",
+          "provenance": {
+            "source": "AO-I18N-007A original editorial Italian UI draft",
+            "edition": "review only",
+            "revision": "007a",
+            "rights": "UNVERIFIED"
+          }
+        },
+        "decade": {
+          "text": "Decina",
+          "status": "PROVISIONAL",
+          "provenance": {
+            "source": "AO-I18N-007A original editorial Italian UI draft",
+            "edition": "review only",
+            "revision": "007a",
+            "rights": "UNVERIFIED"
+          }
+        },
+        "intentions": {
+          "text": "Intenzioni",
+          "status": "PROVISIONAL",
+          "provenance": {
+            "source": "AO-I18N-007A original editorial Italian UI draft",
+            "edition": "review only",
+            "revision": "007a",
+            "rights": "UNVERIFIED"
+          }
+        },
+        "scriptural": {
+          "text": "Scritturistico",
+          "status": "PROVISIONAL",
+          "provenance": {
+            "source": "AO-I18N-007A original editorial Italian UI draft",
+            "edition": "review only",
+            "revision": "007a",
+            "rights": "UNVERIFIED"
+          }
+        },
+        "litany": {
+          "text": "Litania",
+          "status": "PROVISIONAL",
+          "provenance": {
+            "source": "AO-I18N-007A original editorial Italian UI draft",
+            "edition": "review only",
+            "revision": "007a",
+            "rights": "UNVERIFIED"
+          }
+        },
+        "novena": {
+          "text": "Novena",
+          "status": "PROVISIONAL",
+          "provenance": {
+            "source": "AO-I18N-007A original editorial Italian UI draft",
+            "edition": "review only",
+            "revision": "007a",
+            "rights": "UNVERIFIED"
+          }
+        },
+        "devotions": {
+          "text": "Devozioni",
+          "status": "PROVISIONAL",
+          "provenance": {
+            "source": "AO-I18N-007A original editorial Italian UI draft",
+            "edition": "review only",
+            "revision": "007a",
+            "rights": "UNVERIFIED"
+          }
+        },
+        "firstfriday": {
+          "text": "Primo venerdì",
+          "status": "PROVISIONAL",
+          "provenance": {
+            "source": "AO-I18N-007A original editorial Italian UI draft",
+            "edition": "review only",
+            "revision": "007a",
+            "rights": "UNVERIFIED"
+          }
+        },
+        "firstsaturday": {
+          "text": "Primo sabato",
+          "status": "PROVISIONAL",
+          "provenance": {
+            "source": "AO-I18N-007A original editorial Italian UI draft",
+            "edition": "review only",
+            "revision": "007a",
+            "rights": "UNVERIFIED"
+          }
+        },
+        "adoration": {
+          "text": "Adorazione",
+          "status": "PROVISIONAL",
+          "provenance": {
+            "source": "AO-I18N-007A original editorial Italian UI draft",
+            "edition": "review only",
+            "revision": "007a",
+            "rights": "UNVERIFIED"
+          }
+        },
+        "thanksgiving": {
+          "text": "Ringraziamento",
+          "status": "PROVISIONAL",
+          "provenance": {
+            "source": "AO-I18N-007A original editorial Italian UI draft",
+            "edition": "review only",
+            "revision": "007a",
+            "rights": "UNVERIFIED"
+          }
+        },
+        "examination": {
+          "text": "Esame di coscienza",
+          "status": "PROVISIONAL",
+          "provenance": {
+            "source": "AO-I18N-007A original editorial Italian UI draft",
+            "edition": "review only",
+            "revision": "007a",
+            "rights": "UNVERIFIED"
+          }
+        },
+        "confession": {
+          "text": "Confessione",
+          "status": "PROVISIONAL",
+          "provenance": {
+            "source": "AO-I18N-007A original editorial Italian UI draft",
+            "edition": "review only",
+            "revision": "007a",
+            "rights": "UNVERIFIED"
+          }
+        },
+        "contrition": {
+          "text": "Contrizione",
+          "status": "PROVISIONAL",
+          "provenance": {
+            "source": "AO-I18N-007A original editorial Italian UI draft",
+            "edition": "review only",
+            "revision": "007a",
+            "rights": "UNVERIFIED"
+          }
+        },
+        "spiritualcommunion": {
+          "text": "Comunione spirituale",
+          "status": "PROVISIONAL",
+          "provenance": {
+            "source": "AO-I18N-007A original editorial Italian UI draft",
+            "edition": "review only",
+            "revision": "007a",
+            "rights": "UNVERIFIED"
+          }
+        }
+      }
+    },
+    {
+      "schema": "AO_LOCALE_PACKAGE_V1",
+      "module": "formation-draft",
+      "kind": "ui",
+      "language": "it",
+      "version": "007a",
+      "entries": {
+        "bible": {
+          "text": "Bibbia",
+          "status": "PROVISIONAL",
+          "provenance": {
+            "source": "AO-I18N-007A original editorial Italian UI draft",
+            "edition": "review only",
+            "revision": "007a",
+            "rights": "UNVERIFIED"
+          }
+        },
+        "scripture": {
+          "text": "Sacra Scrittura",
+          "status": "PROVISIONAL",
+          "provenance": {
+            "source": "AO-I18N-007A original editorial Italian UI draft",
+            "edition": "review only",
+            "revision": "007a",
+            "rights": "UNVERIFIED"
+          }
+        },
+        "history": {
+          "text": "Storia della salvezza",
+          "status": "PROVISIONAL",
+          "provenance": {
+            "source": "AO-I18N-007A original editorial Italian UI draft",
+            "edition": "review only",
+            "revision": "007a",
+            "rights": "UNVERIFIED"
+          }
+        },
+        "covenants": {
+          "text": "Alleanze",
+          "status": "PROVISIONAL",
+          "provenance": {
+            "source": "AO-I18N-007A original editorial Italian UI draft",
+            "edition": "review only",
+            "revision": "007a",
+            "rights": "UNVERIFIED"
+          }
+        },
+        "genealogy": {
+          "text": "Genealogia",
+          "status": "PROVISIONAL",
+          "provenance": {
+            "source": "AO-I18N-007A original editorial Italian UI draft",
+            "edition": "review only",
+            "revision": "007a",
+            "rights": "UNVERIFIED"
+          }
+        },
+        "typology": {
+          "text": "Tipologia",
+          "status": "PROVISIONAL",
+          "provenance": {
+            "source": "AO-I18N-007A original editorial Italian UI draft",
+            "edition": "review only",
+            "revision": "007a",
+            "rights": "UNVERIFIED"
+          }
+        },
+        "parallel": {
+          "text": "Passi paralleli",
+          "status": "PROVISIONAL",
+          "provenance": {
+            "source": "AO-I18N-007A original editorial Italian UI draft",
+            "edition": "review only",
+            "revision": "007a",
+            "rights": "UNVERIFIED"
+          }
+        },
+        "book": {
+          "text": "Libro",
+          "status": "PROVISIONAL",
+          "provenance": {
+            "source": "AO-I18N-007A original editorial Italian UI draft",
+            "edition": "review only",
+            "revision": "007a",
+            "rights": "UNVERIFIED"
+          }
+        },
+        "chapter": {
+          "text": "Capitolo",
+          "status": "PROVISIONAL",
+          "provenance": {
+            "source": "AO-I18N-007A original editorial Italian UI draft",
+            "edition": "review only",
+            "revision": "007a",
+            "rights": "UNVERIFIED"
+          }
+        },
+        "verse": {
+          "text": "Versetto",
+          "status": "PROVISIONAL",
+          "provenance": {
+            "source": "AO-I18N-007A original editorial Italian UI draft",
+            "edition": "review only",
+            "revision": "007a",
+            "rights": "UNVERIFIED"
+          }
+        },
+        "oldtestament": {
+          "text": "Antico Testamento",
+          "status": "PROVISIONAL",
+          "provenance": {
+            "source": "AO-I18N-007A original editorial Italian UI draft",
+            "edition": "review only",
+            "revision": "007a",
+            "rights": "UNVERIFIED"
+          }
+        },
+        "newtestament": {
+          "text": "Nuovo Testamento",
+          "status": "PROVISIONAL",
+          "provenance": {
+            "source": "AO-I18N-007A original editorial Italian UI draft",
+            "edition": "review only",
+            "revision": "007a",
+            "rights": "UNVERIFIED"
+          }
+        },
+        "catechism": {
+          "text": "Catechismo",
+          "status": "PROVISIONAL",
+          "provenance": {
+            "source": "AO-I18N-007A original editorial Italian UI draft",
+            "edition": "review only",
+            "revision": "007a",
+            "rights": "UNVERIFIED"
+          }
+        },
+        "saints": {
+          "text": "Santi",
+          "status": "PROVISIONAL",
+          "provenance": {
+            "source": "AO-I18N-007A original editorial Italian UI draft",
+            "edition": "review only",
+            "revision": "007a",
+            "rights": "UNVERIFIED"
+          }
+        },
+        "saintlives": {
+          "text": "Vite dei santi",
+          "status": "PROVISIONAL",
+          "provenance": {
+            "source": "AO-I18N-007A original editorial Italian UI draft",
+            "edition": "review only",
+            "revision": "007a",
+            "rights": "UNVERIFIED"
+          }
+        },
+        "fathers": {
+          "text": "Padri della Chiesa",
+          "status": "PROVISIONAL",
+          "provenance": {
+            "source": "AO-I18N-007A original editorial Italian UI draft",
+            "edition": "review only",
+            "revision": "007a",
+            "rights": "UNVERIFIED"
+          }
+        },
+        "catena": {
+          "text": "Catena",
+          "status": "PROVISIONAL",
+          "provenance": {
+            "source": "AO-I18N-007A original editorial Italian UI draft",
+            "edition": "review only",
+            "revision": "007a",
+            "rights": "UNVERIFIED"
+          }
+        },
+        "ask": {
+          "text": "Chiedi alla Chiesa",
+          "status": "PROVISIONAL",
+          "provenance": {
+            "source": "AO-I18N-007A original editorial Italian UI draft",
+            "edition": "review only",
+            "revision": "007a",
+            "rights": "UNVERIFIED"
+          }
+        },
+        "doctrine": {
+          "text": "Dottrina",
+          "status": "PROVISIONAL",
+          "provenance": {
+            "source": "AO-I18N-007A original editorial Italian UI draft",
+            "edition": "review only",
+            "revision": "007a",
+            "rights": "UNVERIFIED"
+          }
+        },
+        "sacraments": {
+          "text": "Sacramenti",
+          "status": "PROVISIONAL",
+          "provenance": {
+            "source": "AO-I18N-007A original editorial Italian UI draft",
+            "edition": "review only",
+            "revision": "007a",
+            "rights": "UNVERIFIED"
+          }
+        },
+        "commandments": {
+          "text": "Comandamenti",
+          "status": "PROVISIONAL",
+          "provenance": {
+            "source": "AO-I18N-007A original editorial Italian UI draft",
+            "edition": "review only",
+            "revision": "007a",
+            "rights": "UNVERIFIED"
+          }
+        },
+        "virtues": {
+          "text": "Virtù",
+          "status": "PROVISIONAL",
+          "provenance": {
+            "source": "AO-I18N-007A original editorial Italian UI draft",
+            "edition": "review only",
+            "revision": "007a",
+            "rights": "UNVERIFIED"
+          }
+        },
+        "spirituallife": {
+          "text": "Vita spirituale",
+          "status": "PROVISIONAL",
+          "provenance": {
+            "source": "AO-I18N-007A original editorial Italian UI draft",
+            "edition": "review only",
+            "revision": "007a",
+            "rights": "UNVERIFIED"
+          }
+        },
+        "apostolate": {
+          "text": "Apostolato",
+          "status": "PROVISIONAL",
+          "provenance": {
+            "source": "AO-I18N-007A original editorial Italian UI draft",
+            "edition": "review only",
+            "revision": "007a",
+            "rights": "UNVERIFIED"
+          }
+        },
+        "library": {
+          "text": "Biblioteca",
+          "status": "PROVISIONAL",
+          "provenance": {
+            "source": "AO-I18N-007A original editorial Italian UI draft",
+            "edition": "review only",
+            "revision": "007a",
+            "rights": "UNVERIFIED"
+          }
+        }
+      }
+    },
+    {
+      "schema": "AO_LOCALE_PACKAGE_V1",
+      "module": "explore-draft",
+      "kind": "ui",
+      "language": "it",
+      "version": "007a",
+      "entries": {
+        "map": {
+          "text": "Mappa",
+          "status": "PROVISIONAL",
+          "provenance": {
+            "source": "AO-I18N-007A original editorial Italian UI draft",
+            "edition": "review only",
+            "revision": "007a",
+            "rights": "UNVERIFIED"
+          }
+        },
+        "churches": {
+          "text": "Chiese",
+          "status": "PROVISIONAL",
+          "provenance": {
+            "source": "AO-I18N-007A original editorial Italian UI draft",
+            "edition": "review only",
+            "revision": "007a",
+            "rights": "UNVERIFIED"
+          }
+        },
+        "chapels": {
+          "text": "Cappelle",
+          "status": "PROVISIONAL",
+          "provenance": {
+            "source": "AO-I18N-007A original editorial Italian UI draft",
+            "edition": "review only",
+            "revision": "007a",
+            "rights": "UNVERIFIED"
+          }
+        },
+        "masslocations": {
+          "text": "Luoghi di celebrazione della Messa",
+          "status": "PROVISIONAL",
+          "provenance": {
+            "source": "AO-I18N-007A original editorial Italian UI draft",
+            "edition": "review only",
+            "revision": "007a",
+            "rights": "UNVERIFIED"
+          }
+        },
+        "nearby": {
+          "text": "Nelle vicinanze",
+          "status": "PROVISIONAL",
+          "provenance": {
+            "source": "AO-I18N-007A original editorial Italian UI draft",
+            "edition": "review only",
+            "revision": "007a",
+            "rights": "UNVERIFIED"
+          }
+        },
+        "search": {
+          "text": "Cerca",
+          "status": "PROVISIONAL",
+          "provenance": {
+            "source": "AO-I18N-007A original editorial Italian UI draft",
+            "edition": "review only",
+            "revision": "007a",
+            "rights": "UNVERIFIED"
+          }
+        },
+        "filter": {
+          "text": "Filtra",
+          "status": "PROVISIONAL",
+          "provenance": {
+            "source": "AO-I18N-007A original editorial Italian UI draft",
+            "edition": "review only",
+            "revision": "007a",
+            "rights": "UNVERIFIED"
+          }
+        },
+        "institute": {
+          "text": "Istituto",
+          "status": "PROVISIONAL",
+          "provenance": {
+            "source": "AO-I18N-007A original editorial Italian UI draft",
+            "edition": "review only",
+            "revision": "007a",
+            "rights": "UNVERIFIED"
+          }
+        },
+        "diocese": {
+          "text": "Diocesi",
+          "status": "PROVISIONAL",
+          "provenance": {
+            "source": "AO-I18N-007A original editorial Italian UI draft",
+            "edition": "review only",
+            "revision": "007a",
+            "rights": "UNVERIFIED"
+          }
+        },
+        "source": {
+          "text": "Fonte",
+          "status": "PROVISIONAL",
+          "provenance": {
+            "source": "AO-I18N-007A original editorial Italian UI draft",
+            "edition": "review only",
+            "revision": "007a",
+            "rights": "UNVERIFIED"
+          }
+        },
+        "directions": {
+          "text": "Indicazioni stradali",
+          "status": "PROVISIONAL",
+          "provenance": {
+            "source": "AO-I18N-007A original editorial Italian UI draft",
+            "edition": "review only",
+            "revision": "007a",
+            "rights": "UNVERIFIED"
+          }
+        },
+        "country": {
+          "text": "Paese",
+          "status": "PROVISIONAL",
+          "provenance": {
+            "source": "AO-I18N-007A original editorial Italian UI draft",
+            "edition": "review only",
+            "revision": "007a",
+            "rights": "UNVERIFIED"
+          }
+        },
+        "region": {
+          "text": "Regione",
+          "status": "PROVISIONAL",
+          "provenance": {
+            "source": "AO-I18N-007A original editorial Italian UI draft",
+            "edition": "review only",
+            "revision": "007a",
+            "rights": "UNVERIFIED"
+          }
+        },
+        "city": {
+          "text": "Città",
+          "status": "PROVISIONAL",
+          "provenance": {
+            "source": "AO-I18N-007A original editorial Italian UI draft",
+            "edition": "review only",
+            "revision": "007a",
+            "rights": "UNVERIFIED"
+          }
+        },
+        "verified": {
+          "text": "Verificato",
+          "status": "PROVISIONAL",
+          "provenance": {
+            "source": "AO-I18N-007A original editorial Italian UI draft",
+            "edition": "review only",
+            "revision": "007a",
+            "rights": "UNVERIFIED"
+          }
+        },
+        "unverified": {
+          "text": "Non verificato",
+          "status": "PROVISIONAL",
+          "provenance": {
+            "source": "AO-I18N-007A original editorial Italian UI draft",
+            "edition": "review only",
+            "revision": "007a",
+            "rights": "UNVERIFIED"
+          }
+        },
+        "lastchecked": {
+          "text": "Ultima verifica",
+          "status": "PROVISIONAL",
+          "provenance": {
+            "source": "AO-I18N-007A original editorial Italian UI draft",
+            "edition": "review only",
+            "revision": "007a",
+            "rights": "UNVERIFIED"
+          }
+        }
+      }
+    }
+  ]
+}
