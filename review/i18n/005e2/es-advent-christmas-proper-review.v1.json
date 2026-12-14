@@ -1,0 +1,2378 @@
+{
+  "schema": "AO_PROPER_SECTION_REVIEW_V1",
+  "productionApproved": false,
+  "formularies": [
+    {
+      "date": "2026-12-16",
+      "id": "tempora:Adv3-3:2:v",
+      "path": "Tempora/Adv3-3.txt",
+      "blobSha": "e7f134953048b9a9ebe01624d8a26729d032f1d0",
+      "formularyIndex": 0,
+      "riteProfile": "extended_readings_mass_1962",
+      "donorSha256": "a8337c9cb9c88cfae1ab7aa6b57bb34ef03b38c4a1a9fddd0e9addd3176bc6b1",
+      "donorCommemorations": [
+        "St. Eusebius"
+      ],
+      "primary": [
+        {
+          "key": "Introitus",
+          "slot": "INTROIT",
+          "count": 1
+        },
+        {
+          "key": "Oratio",
+          "slot": "COLLECT_SET",
+          "count": 1
+        },
+        {
+          "key": "Lectio",
+          "slot": "EPISTLE_OR_LESSON",
+          "count": 1
+        },
+        {
+          "key": "Graduale",
+          "slot": "GRADUAL",
+          "count": 1
+        },
+        {
+          "key": "Evangelium",
+          "slot": "GOSPEL",
+          "count": 1
+        },
+        {
+          "key": "Offertorium",
+          "slot": "OFFERTORY",
+          "count": 1
+        },
+        {
+          "key": "Secreta",
+          "slot": "SECRET_SET",
+          "count": 1
+        },
+        {
+          "key": "Communio",
+          "slot": "COMMUNION",
+          "count": 1
+        },
+        {
+          "key": "Postcommunio",
+          "slot": "POSTCOMMUNION_SET",
+          "count": 1
+        }
+      ],
+      "sections": [
+        {
+          "key": "Officium",
+          "qualifier": "",
+          "group": "METADATA",
+          "slot": null,
+          "startLine": 1,
+          "endLine": 3,
+          "nonempty": true,
+          "directives": [],
+          "status": "METADATA_ONLY",
+          "runtimeAllowed": false
+        },
+        {
+          "key": "Introitus",
+          "qualifier": "",
+          "group": "PRIMARY_SLOT",
+          "slot": "INTROIT",
+          "startLine": 4,
+          "endLine": 11,
+          "nonempty": true,
+          "directives": [
+            {
+              "line": 5,
+              "raw": "!Isa 45:8"
+            },
+            {
+              "line": 7,
+              "raw": "!Ps 18:2"
+            },
+            {
+              "line": 9,
+              "raw": "&Gloria"
+            }
+          ],
+          "status": "UNRESOLVED_DIRECTIVES",
+          "runtimeAllowed": false
+        },
+        {
+          "key": "LectioL1",
+          "qualifier": "",
+          "group": "EXTENDED_READING",
+          "slot": null,
+          "startLine": 12,
+          "endLine": 17,
+          "nonempty": true,
+          "directives": [
+            {
+              "line": 14,
+              "raw": "!Isa 2:2-5"
+            },
+            {
+              "line": 16,
+              "raw": "$Deo Gratias"
+            }
+          ],
+          "status": "UNRESOLVED_DIRECTIVES",
+          "runtimeAllowed": false
+        },
+        {
+          "key": "GradualeL1",
+          "qualifier": "",
+          "group": "EXTENDED_READING",
+          "slot": null,
+          "startLine": 18,
+          "endLine": 22,
+          "nonempty": true,
+          "directives": [
+            {
+              "line": 19,
+              "raw": "!Ps 23:7; 23:3-4"
+            }
+          ],
+          "status": "UNRESOLVED_DIRECTIVES",
+          "runtimeAllowed": false
+        },
+        {
+          "key": "OratioL1",
+          "qualifier": "",
+          "group": "EXTENDED_READING",
+          "slot": null,
+          "startLine": 23,
+          "endLine": 26,
+          "nonempty": true,
+          "directives": [
+            {
+              "line": 25,
+              "raw": "$Qui vivis"
+            }
+          ],
+          "status": "UNRESOLVED_DIRECTIVES",
+          "runtimeAllowed": false
+        },
+        {
+          "key": "Oratio",
+          "qualifier": "",
+          "group": "PRIMARY_SLOT",
+          "slot": "COLLECT_SET",
+          "startLine": 27,
+          "endLine": 30,
+          "nonempty": true,
+          "directives": [
+            {
+              "line": 29,
+              "raw": "$Per Dominum"
+            }
+          ],
+          "status": "UNRESOLVED_DIRECTIVES",
+          "runtimeAllowed": false
+        },
+        {
+          "key": "Lectio",
+          "qualifier": "",
+          "group": "PRIMARY_SLOT",
+          "slot": "EPISTLE_OR_LESSON",
+          "startLine": 31,
+          "endLine": 35,
+          "nonempty": true,
+          "directives": [
+            {
+              "line": 33,
+              "raw": "!Isa 7:10-15"
+            }
+          ],
+          "status": "UNRESOLVED_DIRECTIVES",
+          "runtimeAllowed": false
+        },
+        {
+          "key": "Graduale",
+          "qualifier": "",
+          "group": "PRIMARY_SLOT",
+          "slot": "GRADUAL",
+          "startLine": 36,
+          "endLine": 40,
+          "nonempty": true,
+          "directives": [
+            {
+              "line": 37,
+              "raw": "!Ps 144:18, 21"
+            }
+          ],
+          "status": "UNRESOLVED_DIRECTIVES",
+          "runtimeAllowed": false
+        },
+        {
+          "key": "Evangelium",
+          "qualifier": "",
+          "group": "PRIMARY_SLOT",
+          "slot": "GOSPEL",
+          "startLine": 41,
+          "endLine": 45,
+          "nonempty": true,
+          "directives": [
+            {
+              "line": 43,
+              "raw": "!Lc 1:26-38"
+            }
+          ],
+          "status": "UNRESOLVED_DIRECTIVES",
+          "runtimeAllowed": false
+        },
+        {
+          "key": "Offertorium",
+          "qualifier": "",
+          "group": "PRIMARY_SLOT",
+          "slot": "OFFERTORY",
+          "startLine": 46,
+          "endLine": 49,
+          "nonempty": true,
+          "directives": [
+            {
+              "line": 47,
+              "raw": "!Isa 35:4"
+            }
+          ],
+          "status": "UNRESOLVED_DIRECTIVES",
+          "runtimeAllowed": false
+        },
+        {
+          "key": "Secreta",
+          "qualifier": "",
+          "group": "PRIMARY_SLOT",
+          "slot": "SECRET_SET",
+          "startLine": 50,
+          "endLine": 53,
+          "nonempty": true,
+          "directives": [
+            {
+              "line": 52,
+              "raw": "$Per Dominum"
+            }
+          ],
+          "status": "UNRESOLVED_DIRECTIVES",
+          "runtimeAllowed": false
+        },
+        {
+          "key": "Communio",
+          "qualifier": "",
+          "group": "PRIMARY_SLOT",
+          "slot": "COMMUNION",
+          "startLine": 54,
+          "endLine": 57,
+          "nonempty": true,
+          "directives": [
+            {
+              "line": 55,
+              "raw": "!Isa 7:14"
+            }
+          ],
+          "status": "UNRESOLVED_DIRECTIVES",
+          "runtimeAllowed": false
+        },
+        {
+          "key": "Postcommunio",
+          "qualifier": "",
+          "group": "PRIMARY_SLOT",
+          "slot": "POSTCOMMUNION_SET",
+          "startLine": 58,
+          "endLine": 61,
+          "nonempty": true,
+          "directives": [
+            {
+              "line": 60,
+              "raw": "$Per Dominum"
+            }
+          ],
+          "status": "UNRESOLVED_DIRECTIVES",
+          "runtimeAllowed": false
+        }
+      ],
+      "completePrimaryKeys": true,
+      "runtimeAllowed": false
+    },
+    {
+      "date": "2026-12-18",
+      "id": "tempora:Adv3-5:2:v",
+      "path": "Tempora/Adv3-5.txt",
+      "blobSha": "622d4717127fabd677e960f5eab1895b44238873",
+      "formularyIndex": 0,
+      "riteProfile": "ordinary_mass",
+      "donorSha256": "23b2de7290fc0c2453e18e4ec444a754cd08a021e6d378b367f85314eab1d927",
+      "donorCommemorations": [],
+      "primary": [
+        {
+          "key": "Introitus",
+          "slot": "INTROIT",
+          "count": 1
+        },
+        {
+          "key": "Oratio",
+          "slot": "COLLECT_SET",
+          "count": 1
+        },
+        {
+          "key": "Lectio",
+          "slot": "EPISTLE_OR_LESSON",
+          "count": 1
+        },
+        {
+          "key": "Graduale",
+          "slot": "GRADUAL",
+          "count": 1
+        },
+        {
+          "key": "Evangelium",
+          "slot": "GOSPEL",
+          "count": 1
+        },
+        {
+          "key": "Offertorium",
+          "slot": "OFFERTORY",
+          "count": 1
+        },
+        {
+          "key": "Secreta",
+          "slot": "SECRET_SET",
+          "count": 1
+        },
+        {
+          "key": "Communio",
+          "slot": "COMMUNION",
+          "count": 1
+        },
+        {
+          "key": "Postcommunio",
+          "slot": "POSTCOMMUNION_SET",
+          "count": 1
+        }
+      ],
+      "sections": [
+        {
+          "key": "Officium",
+          "qualifier": "",
+          "group": "METADATA",
+          "slot": null,
+          "startLine": 1,
+          "endLine": 3,
+          "nonempty": true,
+          "directives": [],
+          "status": "METADATA_ONLY",
+          "runtimeAllowed": false
+        },
+        {
+          "key": "Introitus",
+          "qualifier": "",
+          "group": "PRIMARY_SLOT",
+          "slot": "INTROIT",
+          "startLine": 4,
+          "endLine": 11,
+          "nonempty": true,
+          "directives": [
+            {
+              "line": 5,
+              "raw": "!Ps 118:151-152"
+            },
+            {
+              "line": 7,
+              "raw": "!Ps 118:1"
+            },
+            {
+              "line": 9,
+              "raw": "&Gloria"
+            }
+          ],
+          "status": "UNRESOLVED_DIRECTIVES",
+          "runtimeAllowed": false
+        },
+        {
+          "key": "Oratio",
+          "qualifier": "",
+          "group": "PRIMARY_SLOT",
+          "slot": "COLLECT_SET",
+          "startLine": 12,
+          "endLine": 15,
+          "nonempty": true,
+          "directives": [
+            {
+              "line": 14,
+              "raw": "$Qui vivis"
+            }
+          ],
+          "status": "UNRESOLVED_DIRECTIVES",
+          "runtimeAllowed": false
+        },
+        {
+          "key": "Lectio",
+          "qualifier": "",
+          "group": "PRIMARY_SLOT",
+          "slot": "EPISTLE_OR_LESSON",
+          "startLine": 16,
+          "endLine": 20,
+          "nonempty": true,
+          "directives": [
+            {
+              "line": 18,
+              "raw": "!Isa 11:1-5"
+            }
+          ],
+          "status": "UNRESOLVED_DIRECTIVES",
+          "runtimeAllowed": false
+        },
+        {
+          "key": "Graduale",
+          "qualifier": "",
+          "group": "PRIMARY_SLOT",
+          "slot": "GRADUAL",
+          "startLine": 21,
+          "endLine": 25,
+          "nonempty": true,
+          "directives": [
+            {
+              "line": 22,
+              "raw": "!Ps 84:8, 2"
+            }
+          ],
+          "status": "UNRESOLVED_DIRECTIVES",
+          "runtimeAllowed": false
+        },
+        {
+          "key": "Evangelium",
+          "qualifier": "",
+          "group": "PRIMARY_SLOT",
+          "slot": "GOSPEL",
+          "startLine": 26,
+          "endLine": 30,
+          "nonempty": true,
+          "directives": [
+            {
+              "line": 28,
+              "raw": "!Lc 1:39-47"
+            }
+          ],
+          "status": "UNRESOLVED_DIRECTIVES",
+          "runtimeAllowed": false
+        },
+        {
+          "key": "Offertorium",
+          "qualifier": "",
+          "group": "PRIMARY_SLOT",
+          "slot": "OFFERTORY",
+          "startLine": 31,
+          "endLine": 34,
+          "nonempty": true,
+          "directives": [
+            {
+              "line": 32,
+              "raw": "!Ps 84:7-8"
+            }
+          ],
+          "status": "UNRESOLVED_DIRECTIVES",
+          "runtimeAllowed": false
+        },
+        {
+          "key": "Secreta",
+          "qualifier": "",
+          "group": "PRIMARY_SLOT",
+          "slot": "SECRET_SET",
+          "startLine": 35,
+          "endLine": 38,
+          "nonempty": true,
+          "directives": [
+            {
+              "line": 37,
+              "raw": "$Per Dominum"
+            }
+          ],
+          "status": "UNRESOLVED_DIRECTIVES",
+          "runtimeAllowed": false
+        },
+        {
+          "key": "Communio",
+          "qualifier": "",
+          "group": "PRIMARY_SLOT",
+          "slot": "COMMUNION",
+          "startLine": 39,
+          "endLine": 42,
+          "nonempty": true,
+          "directives": [
+            {
+              "line": 40,
+              "raw": "!Zac 14:5-6"
+            }
+          ],
+          "status": "UNRESOLVED_DIRECTIVES",
+          "runtimeAllowed": false
+        },
+        {
+          "key": "Postcommunio",
+          "qualifier": "",
+          "group": "PRIMARY_SLOT",
+          "slot": "POSTCOMMUNION_SET",
+          "startLine": 43,
+          "endLine": 46,
+          "nonempty": true,
+          "directives": [
+            {
+              "line": 45,
+              "raw": "$Per Dominum"
+            }
+          ],
+          "status": "UNRESOLVED_DIRECTIVES",
+          "runtimeAllowed": false
+        }
+      ],
+      "completePrimaryKeys": true,
+      "runtimeAllowed": false
+    },
+    {
+      "date": "2026-12-19",
+      "id": "tempora:Adv3-6:2:v",
+      "path": "Tempora/Adv3-6.txt",
+      "blobSha": "2a73cbd0279dfde0eaad75e2e6c5a690c6495c56",
+      "formularyIndex": 0,
+      "riteProfile": "ember_saturday_1962",
+      "donorSha256": "bbb410128ff2ed9de75745f5eb151c6cf9bf0a7574a7f4863a1758d58e326349",
+      "donorCommemorations": [],
+      "primary": [
+        {
+          "key": "Introitus",
+          "slot": "INTROIT",
+          "count": 1
+        },
+        {
+          "key": "Oratio",
+          "slot": "COLLECT_SET",
+          "count": 1
+        },
+        {
+          "key": "Lectio",
+          "slot": "EPISTLE_OR_LESSON",
+          "count": 1
+        },
+        {
+          "key": "Graduale",
+          "slot": "GRADUAL",
+          "count": 1
+        },
+        {
+          "key": "Evangelium",
+          "slot": "GOSPEL",
+          "count": 1
+        },
+        {
+          "key": "Offertorium",
+          "slot": "OFFERTORY",
+          "count": 1
+        },
+        {
+          "key": "Secreta",
+          "slot": "SECRET_SET",
+          "count": 1
+        },
+        {
+          "key": "Communio",
+          "slot": "COMMUNION",
+          "count": 1
+        },
+        {
+          "key": "Postcommunio",
+          "slot": "POSTCOMMUNION_SET",
+          "count": 1
+        }
+      ],
+      "sections": [
+        {
+          "key": "Officium",
+          "qualifier": "",
+          "group": "METADATA",
+          "slot": null,
+          "startLine": 1,
+          "endLine": 3,
+          "nonempty": true,
+          "directives": [],
+          "status": "METADATA_ONLY",
+          "runtimeAllowed": false
+        },
+        {
+          "key": "Introitus",
+          "qualifier": "",
+          "group": "PRIMARY_SLOT",
+          "slot": "INTROIT",
+          "startLine": 4,
+          "endLine": 11,
+          "nonempty": true,
+          "directives": [
+            {
+              "line": 5,
+              "raw": "!Ps 79:4, 2"
+            },
+            {
+              "line": 7,
+              "raw": "!Ps 79:2"
+            },
+            {
+              "line": 9,
+              "raw": "&Gloria"
+            }
+          ],
+          "status": "UNRESOLVED_DIRECTIVES",
+          "runtimeAllowed": false
+        },
+        {
+          "key": "LectioL1",
+          "qualifier": "",
+          "group": "EXTENDED_READING",
+          "slot": null,
+          "startLine": 12,
+          "endLine": 17,
+          "nonempty": true,
+          "directives": [
+            {
+              "line": 14,
+              "raw": "!Isa 19:20-22"
+            },
+            {
+              "line": 16,
+              "raw": "$Deo Gratias"
+            }
+          ],
+          "status": "UNRESOLVED_DIRECTIVES",
+          "runtimeAllowed": false
+        },
+        {
+          "key": "GradualeL1",
+          "qualifier": "",
+          "group": "EXTENDED_READING",
+          "slot": null,
+          "startLine": 18,
+          "endLine": 22,
+          "nonempty": true,
+          "directives": [
+            {
+              "line": 19,
+              "raw": "!Ps 18:7, 2"
+            }
+          ],
+          "status": "UNRESOLVED_DIRECTIVES",
+          "runtimeAllowed": false
+        },
+        {
+          "key": "OratioL1",
+          "qualifier": "",
+          "group": "EXTENDED_READING",
+          "slot": null,
+          "startLine": 23,
+          "endLine": 26,
+          "nonempty": true,
+          "directives": [
+            {
+              "line": 25,
+              "raw": "$Qui tecum"
+            }
+          ],
+          "status": "UNRESOLVED_DIRECTIVES",
+          "runtimeAllowed": false
+        },
+        {
+          "key": "LectioL2",
+          "qualifier": "",
+          "group": "EXTENDED_READING",
+          "slot": null,
+          "startLine": 27,
+          "endLine": 32,
+          "nonempty": true,
+          "directives": [
+            {
+              "line": 29,
+              "raw": "!Isa 35:1-7"
+            },
+            {
+              "line": 31,
+              "raw": "$Deo Gratias"
+            }
+          ],
+          "status": "UNRESOLVED_DIRECTIVES",
+          "runtimeAllowed": false
+        },
+        {
+          "key": "GradualeL2",
+          "qualifier": "",
+          "group": "EXTENDED_READING",
+          "slot": null,
+          "startLine": 33,
+          "endLine": 37,
+          "nonempty": true,
+          "directives": [
+            {
+              "line": 34,
+              "raw": "!Ps 18:6-7"
+            }
+          ],
+          "status": "UNRESOLVED_DIRECTIVES",
+          "runtimeAllowed": false
+        },
+        {
+          "key": "OratioL2",
+          "qualifier": "",
+          "group": "EXTENDED_READING",
+          "slot": null,
+          "startLine": 38,
+          "endLine": 41,
+          "nonempty": true,
+          "directives": [
+            {
+              "line": 40,
+              "raw": "$Qui tecum"
+            }
+          ],
+          "status": "UNRESOLVED_DIRECTIVES",
+          "runtimeAllowed": false
+        },
+        {
+          "key": "LectioL3",
+          "qualifier": "",
+          "group": "EXTENDED_READING",
+          "slot": null,
+          "startLine": 42,
+          "endLine": 47,
+          "nonempty": true,
+          "directives": [
+            {
+              "line": 44,
+              "raw": "!Isa 40:9-11"
+            },
+            {
+              "line": 46,
+              "raw": "$Deo Gratias"
+            }
+          ],
+          "status": "UNRESOLVED_DIRECTIVES",
+          "runtimeAllowed": false
+        },
+        {
+          "key": "GradualeL3",
+          "qualifier": "",
+          "group": "EXTENDED_READING",
+          "slot": null,
+          "startLine": 48,
+          "endLine": 52,
+          "nonempty": true,
+          "directives": [
+            {
+              "line": 49,
+              "raw": "!Ps 79:20; 79:3"
+            }
+          ],
+          "status": "UNRESOLVED_DIRECTIVES",
+          "runtimeAllowed": false
+        },
+        {
+          "key": "OratioL3",
+          "qualifier": "",
+          "group": "EXTENDED_READING",
+          "slot": null,
+          "startLine": 53,
+          "endLine": 56,
+          "nonempty": true,
+          "directives": [
+            {
+              "line": 55,
+              "raw": "$Per eumdem"
+            }
+          ],
+          "status": "UNRESOLVED_DIRECTIVES",
+          "runtimeAllowed": false
+        },
+        {
+          "key": "LectioL4",
+          "qualifier": "",
+          "group": "EXTENDED_READING",
+          "slot": null,
+          "startLine": 57,
+          "endLine": 62,
+          "nonempty": true,
+          "directives": [
+            {
+              "line": 59,
+              "raw": "!Isa 45:1-8"
+            },
+            {
+              "line": 61,
+              "raw": "$Deo Gratias"
+            }
+          ],
+          "status": "UNRESOLVED_DIRECTIVES",
+          "runtimeAllowed": false
+        },
+        {
+          "key": "GradualeL4",
+          "qualifier": "",
+          "group": "EXTENDED_READING",
+          "slot": null,
+          "startLine": 63,
+          "endLine": 67,
+          "nonempty": true,
+          "directives": [
+            {
+              "line": 64,
+              "raw": "!Ps 79:3, 2, 3"
+            }
+          ],
+          "status": "UNRESOLVED_DIRECTIVES",
+          "runtimeAllowed": false
+        },
+        {
+          "key": "OratioL4",
+          "qualifier": "",
+          "group": "EXTENDED_READING",
+          "slot": null,
+          "startLine": 68,
+          "endLine": 71,
+          "nonempty": true,
+          "directives": [
+            {
+              "line": 70,
+              "raw": "$Qui vivis"
+            }
+          ],
+          "status": "UNRESOLVED_DIRECTIVES",
+          "runtimeAllowed": false
+        },
+        {
+          "key": "LectioL5",
+          "qualifier": "",
+          "group": "EXTENDED_READING",
+          "slot": null,
+          "startLine": 72,
+          "endLine": 79,
+          "nonempty": true,
+          "directives": [
+            {
+              "line": 74,
+              "raw": "!Dan 3:47-51"
+            },
+            {
+              "line": 76,
+              "raw": "!Himno"
+            },
+            {
+              "line": 77,
+              "raw": "!Dan 3:52-56"
+            }
+          ],
+          "status": "UNRESOLVED_DIRECTIVES",
+          "runtimeAllowed": false
+        },
+        {
+          "key": "OratioL5",
+          "qualifier": "",
+          "group": "EXTENDED_READING",
+          "slot": null,
+          "startLine": 80,
+          "endLine": 83,
+          "nonempty": true,
+          "directives": [
+            {
+              "line": 82,
+              "raw": "$Per Dominum"
+            }
+          ],
+          "status": "UNRESOLVED_DIRECTIVES",
+          "runtimeAllowed": false
+        },
+        {
+          "key": "Oratio",
+          "qualifier": "",
+          "group": "PRIMARY_SLOT",
+          "slot": "COLLECT_SET",
+          "startLine": 84,
+          "endLine": 87,
+          "nonempty": true,
+          "directives": [
+            {
+              "line": 86,
+              "raw": "$Qui vivis"
+            }
+          ],
+          "status": "UNRESOLVED_DIRECTIVES",
+          "runtimeAllowed": false
+        },
+        {
+          "key": "Lectio",
+          "qualifier": "",
+          "group": "PRIMARY_SLOT",
+          "slot": "EPISTLE_OR_LESSON",
+          "startLine": 88,
+          "endLine": 92,
+          "nonempty": true,
+          "directives": [
+            {
+              "line": 90,
+              "raw": "!2 Tes 2:1-8"
+            }
+          ],
+          "status": "UNRESOLVED_DIRECTIVES",
+          "runtimeAllowed": false
+        },
+        {
+          "key": "Graduale",
+          "qualifier": "",
+          "group": "PRIMARY_SLOT",
+          "slot": "GRADUAL",
+          "startLine": 93,
+          "endLine": 98,
+          "nonempty": true,
+          "directives": [
+            {
+              "line": 94,
+              "raw": "!Ps 79:2-3"
+            }
+          ],
+          "status": "UNRESOLVED_DIRECTIVES",
+          "runtimeAllowed": false
+        },
+        {
+          "key": "Evangelium",
+          "qualifier": "",
+          "group": "PRIMARY_SLOT",
+          "slot": "GOSPEL",
+          "startLine": 99,
+          "endLine": 103,
+          "nonempty": true,
+          "directives": [
+            {
+              "line": 101,
+              "raw": "!Lc 3:1-6"
+            }
+          ],
+          "status": "UNRESOLVED_DIRECTIVES",
+          "runtimeAllowed": false
+        },
+        {
+          "key": "Offertorium",
+          "qualifier": "",
+          "group": "PRIMARY_SLOT",
+          "slot": "OFFERTORY",
+          "startLine": 104,
+          "endLine": 107,
+          "nonempty": true,
+          "directives": [
+            {
+              "line": 105,
+              "raw": "!Zach 9:9"
+            }
+          ],
+          "status": "UNRESOLVED_DIRECTIVES",
+          "runtimeAllowed": false
+        },
+        {
+          "key": "Secreta",
+          "qualifier": "",
+          "group": "PRIMARY_SLOT",
+          "slot": "SECRET_SET",
+          "startLine": 108,
+          "endLine": 111,
+          "nonempty": true,
+          "directives": [
+            {
+              "line": 110,
+              "raw": "$Per Dominum"
+            }
+          ],
+          "status": "UNRESOLVED_DIRECTIVES",
+          "runtimeAllowed": false
+        },
+        {
+          "key": "Communio",
+          "qualifier": "",
+          "group": "PRIMARY_SLOT",
+          "slot": "COMMUNION",
+          "startLine": 112,
+          "endLine": 115,
+          "nonempty": true,
+          "directives": [
+            {
+              "line": 113,
+              "raw": "!Ps 18:6-7"
+            }
+          ],
+          "status": "UNRESOLVED_DIRECTIVES",
+          "runtimeAllowed": false
+        },
+        {
+          "key": "Postcommunio",
+          "qualifier": "",
+          "group": "PRIMARY_SLOT",
+          "slot": "POSTCOMMUNION_SET",
+          "startLine": 116,
+          "endLine": 119,
+          "nonempty": true,
+          "directives": [
+            {
+              "line": 118,
+              "raw": "$Per Dominum"
+            }
+          ],
+          "status": "UNRESOLVED_DIRECTIVES",
+          "runtimeAllowed": false
+        }
+      ],
+      "completePrimaryKeys": true,
+      "runtimeAllowed": false
+    },
+    {
+      "date": "2026-12-20",
+      "id": "tempora:Adv4-0:1:v",
+      "path": "Tempora/Adv4-0.txt",
+      "blobSha": "41430f8ae02ce7b275e793005ff62a1c02c7e2ff",
+      "formularyIndex": 0,
+      "riteProfile": "ordinary_mass",
+      "donorSha256": "450d888098bfc0dd72ec83df3884e47886c9316d926f118c2f5e25b73cf3cf70",
+      "donorCommemorations": [],
+      "primary": [
+        {
+          "key": "Introitus",
+          "slot": "INTROIT",
+          "count": 1
+        },
+        {
+          "key": "Oratio",
+          "slot": "COLLECT_SET",
+          "count": 1
+        },
+        {
+          "key": "Lectio",
+          "slot": "EPISTLE_OR_LESSON",
+          "count": 1
+        },
+        {
+          "key": "Graduale",
+          "slot": "GRADUAL",
+          "count": 1
+        },
+        {
+          "key": "Evangelium",
+          "slot": "GOSPEL",
+          "count": 1
+        },
+        {
+          "key": "Offertorium",
+          "slot": "OFFERTORY",
+          "count": 1
+        },
+        {
+          "key": "Secreta",
+          "slot": "SECRET_SET",
+          "count": 1
+        },
+        {
+          "key": "Communio",
+          "slot": "COMMUNION",
+          "count": 1
+        },
+        {
+          "key": "Postcommunio",
+          "slot": "POSTCOMMUNION_SET",
+          "count": 1
+        }
+      ],
+      "sections": [
+        {
+          "key": "Officium",
+          "qualifier": "",
+          "group": "METADATA",
+          "slot": null,
+          "startLine": 1,
+          "endLine": 3,
+          "nonempty": true,
+          "directives": [],
+          "status": "METADATA_ONLY",
+          "runtimeAllowed": false
+        },
+        {
+          "key": "Introitus",
+          "qualifier": "",
+          "group": "PRIMARY_SLOT",
+          "slot": "INTROIT",
+          "startLine": 4,
+          "endLine": 11,
+          "nonempty": true,
+          "directives": [
+            {
+              "line": 5,
+              "raw": "!Isa 45:8"
+            },
+            {
+              "line": 7,
+              "raw": "!Ps 18:2"
+            },
+            {
+              "line": 9,
+              "raw": "&Gloria"
+            }
+          ],
+          "status": "UNRESOLVED_DIRECTIVES",
+          "runtimeAllowed": false
+        },
+        {
+          "key": "Oratio",
+          "qualifier": "",
+          "group": "PRIMARY_SLOT",
+          "slot": "COLLECT_SET",
+          "startLine": 12,
+          "endLine": 15,
+          "nonempty": true,
+          "directives": [
+            {
+              "line": 14,
+              "raw": "$Qui vivis"
+            }
+          ],
+          "status": "UNRESOLVED_DIRECTIVES",
+          "runtimeAllowed": false
+        },
+        {
+          "key": "Lectio",
+          "qualifier": "",
+          "group": "PRIMARY_SLOT",
+          "slot": "EPISTLE_OR_LESSON",
+          "startLine": 16,
+          "endLine": 20,
+          "nonempty": true,
+          "directives": [
+            {
+              "line": 18,
+              "raw": "!1 Cor 4:1-5"
+            }
+          ],
+          "status": "UNRESOLVED_DIRECTIVES",
+          "runtimeAllowed": false
+        },
+        {
+          "key": "Graduale",
+          "qualifier": "",
+          "group": "PRIMARY_SLOT",
+          "slot": "GRADUAL",
+          "startLine": 21,
+          "endLine": 26,
+          "nonempty": true,
+          "directives": [
+            {
+              "line": 22,
+              "raw": "!Ps 144:18, 21"
+            }
+          ],
+          "status": "UNRESOLVED_DIRECTIVES",
+          "runtimeAllowed": false
+        },
+        {
+          "key": "GradualeF",
+          "qualifier": "",
+          "group": "VARIANT",
+          "slot": null,
+          "startLine": 27,
+          "endLine": 31,
+          "nonempty": true,
+          "directives": [
+            {
+              "line": 28,
+              "raw": "!Ps 144:18, 20"
+            }
+          ],
+          "status": "HELD_VARIANT",
+          "runtimeAllowed": false
+        },
+        {
+          "key": "Evangelium",
+          "qualifier": "",
+          "group": "PRIMARY_SLOT",
+          "slot": "GOSPEL",
+          "startLine": 32,
+          "endLine": 36,
+          "nonempty": true,
+          "directives": [
+            {
+              "line": 34,
+              "raw": "!Lc 3:1-6"
+            }
+          ],
+          "status": "UNRESOLVED_DIRECTIVES",
+          "runtimeAllowed": false
+        },
+        {
+          "key": "Offertorium",
+          "qualifier": "",
+          "group": "PRIMARY_SLOT",
+          "slot": "OFFERTORY",
+          "startLine": 37,
+          "endLine": 40,
+          "nonempty": true,
+          "directives": [
+            {
+              "line": 38,
+              "raw": "!Lc 1:28"
+            }
+          ],
+          "status": "UNRESOLVED_DIRECTIVES",
+          "runtimeAllowed": false
+        },
+        {
+          "key": "Secreta",
+          "qualifier": "",
+          "group": "PRIMARY_SLOT",
+          "slot": "SECRET_SET",
+          "startLine": 41,
+          "endLine": 44,
+          "nonempty": true,
+          "directives": [
+            {
+              "line": 43,
+              "raw": "$Per Dominum"
+            }
+          ],
+          "status": "UNRESOLVED_DIRECTIVES",
+          "runtimeAllowed": false
+        },
+        {
+          "key": "Communio",
+          "qualifier": "",
+          "group": "PRIMARY_SLOT",
+          "slot": "COMMUNION",
+          "startLine": 45,
+          "endLine": 48,
+          "nonempty": true,
+          "directives": [
+            {
+              "line": 46,
+              "raw": "!Isa 7:14"
+            }
+          ],
+          "status": "UNRESOLVED_DIRECTIVES",
+          "runtimeAllowed": false
+        },
+        {
+          "key": "Postcommunio",
+          "qualifier": "",
+          "group": "PRIMARY_SLOT",
+          "slot": "POSTCOMMUNION_SET",
+          "startLine": 49,
+          "endLine": 52,
+          "nonempty": true,
+          "directives": [
+            {
+              "line": 51,
+              "raw": "$Per Dominum"
+            }
+          ],
+          "status": "UNRESOLVED_DIRECTIVES",
+          "runtimeAllowed": false
+        }
+      ],
+      "completePrimaryKeys": true,
+      "runtimeAllowed": false
+    },
+    {
+      "date": "2026-12-24",
+      "id": "sancti:12-24:1:v",
+      "path": "Sancti/12-24.txt",
+      "blobSha": "3516f02759ea23444986fef81c89e6a631ffcf55",
+      "formularyIndex": 0,
+      "riteProfile": "ordinary_mass",
+      "donorSha256": "1b840f37da6d107b9d0440527316b05e9f310327f2a0024132b687e827f662cd",
+      "donorCommemorations": [],
+      "primary": [
+        {
+          "key": "Introitus",
+          "slot": "INTROIT",
+          "count": 1
+        },
+        {
+          "key": "Oratio",
+          "slot": "COLLECT_SET",
+          "count": 1
+        },
+        {
+          "key": "Lectio",
+          "slot": "EPISTLE_OR_LESSON",
+          "count": 1
+        },
+        {
+          "key": "Graduale",
+          "slot": "GRADUAL",
+          "count": 1
+        },
+        {
+          "key": "Evangelium",
+          "slot": "GOSPEL",
+          "count": 1
+        },
+        {
+          "key": "Offertorium",
+          "slot": "OFFERTORY",
+          "count": 1
+        },
+        {
+          "key": "Secreta",
+          "slot": "SECRET_SET",
+          "count": 1
+        },
+        {
+          "key": "Communio",
+          "slot": "COMMUNION",
+          "count": 1
+        },
+        {
+          "key": "Postcommunio",
+          "slot": "POSTCOMMUNION_SET",
+          "count": 1
+        }
+      ],
+      "sections": [
+        {
+          "key": "Officium",
+          "qualifier": "",
+          "group": "METADATA",
+          "slot": null,
+          "startLine": 1,
+          "endLine": 3,
+          "nonempty": true,
+          "directives": [],
+          "status": "METADATA_ONLY",
+          "runtimeAllowed": false
+        },
+        {
+          "key": "Rank",
+          "qualifier": "",
+          "group": "METADATA",
+          "slot": null,
+          "startLine": 4,
+          "endLine": 6,
+          "nonempty": true,
+          "directives": [],
+          "status": "METADATA_ONLY",
+          "runtimeAllowed": false
+        },
+        {
+          "key": "Rule",
+          "qualifier": "",
+          "group": "METADATA",
+          "slot": null,
+          "startLine": 7,
+          "endLine": 9,
+          "nonempty": true,
+          "directives": [],
+          "status": "METADATA_ONLY",
+          "runtimeAllowed": false
+        },
+        {
+          "key": "Introitus",
+          "qualifier": "",
+          "group": "PRIMARY_SLOT",
+          "slot": "INTROIT",
+          "startLine": 10,
+          "endLine": 17,
+          "nonempty": true,
+          "directives": [
+            {
+              "line": 11,
+              "raw": "!Ex 16:6-7"
+            },
+            {
+              "line": 13,
+              "raw": "!Ps 23:1"
+            },
+            {
+              "line": 15,
+              "raw": "&Gloria"
+            }
+          ],
+          "status": "UNRESOLVED_DIRECTIVES",
+          "runtimeAllowed": false
+        },
+        {
+          "key": "Oratio",
+          "qualifier": "",
+          "group": "PRIMARY_SLOT",
+          "slot": "COLLECT_SET",
+          "startLine": 18,
+          "endLine": 21,
+          "nonempty": true,
+          "directives": [
+            {
+              "line": 20,
+              "raw": "$Qui tecum"
+            }
+          ],
+          "status": "UNRESOLVED_DIRECTIVES",
+          "runtimeAllowed": false
+        },
+        {
+          "key": "Lectio",
+          "qualifier": "",
+          "group": "PRIMARY_SLOT",
+          "slot": "EPISTLE_OR_LESSON",
+          "startLine": 22,
+          "endLine": 26,
+          "nonempty": true,
+          "directives": [
+            {
+              "line": 24,
+              "raw": "!Rom 1:1-6"
+            }
+          ],
+          "status": "UNRESOLVED_DIRECTIVES",
+          "runtimeAllowed": false
+        },
+        {
+          "key": "Graduale",
+          "qualifier": "",
+          "group": "PRIMARY_SLOT",
+          "slot": "GRADUAL",
+          "startLine": 27,
+          "endLine": 32,
+          "nonempty": true,
+          "directives": [
+            {
+              "line": 28,
+              "raw": "!Exod 16:6-7"
+            },
+            {
+              "line": 30,
+              "raw": "!Ps 79:2-3"
+            }
+          ],
+          "status": "UNRESOLVED_DIRECTIVES",
+          "runtimeAllowed": false
+        },
+        {
+          "key": "Evangelium",
+          "qualifier": "",
+          "group": "PRIMARY_SLOT",
+          "slot": "GOSPEL",
+          "startLine": 33,
+          "endLine": 37,
+          "nonempty": true,
+          "directives": [
+            {
+              "line": 35,
+              "raw": "!Mt 1:18-21"
+            }
+          ],
+          "status": "UNRESOLVED_DIRECTIVES",
+          "runtimeAllowed": false
+        },
+        {
+          "key": "Offertorium",
+          "qualifier": "",
+          "group": "PRIMARY_SLOT",
+          "slot": "OFFERTORY",
+          "startLine": 38,
+          "endLine": 41,
+          "nonempty": true,
+          "directives": [
+            {
+              "line": 39,
+              "raw": "!Ps 23:7"
+            }
+          ],
+          "status": "UNRESOLVED_DIRECTIVES",
+          "runtimeAllowed": false
+        },
+        {
+          "key": "Secreta",
+          "qualifier": "",
+          "group": "PRIMARY_SLOT",
+          "slot": "SECRET_SET",
+          "startLine": 42,
+          "endLine": 45,
+          "nonempty": true,
+          "directives": [
+            {
+              "line": 44,
+              "raw": "$Qui tecum"
+            }
+          ],
+          "status": "UNRESOLVED_DIRECTIVES",
+          "runtimeAllowed": false
+        },
+        {
+          "key": "Communio",
+          "qualifier": "",
+          "group": "PRIMARY_SLOT",
+          "slot": "COMMUNION",
+          "startLine": 46,
+          "endLine": 49,
+          "nonempty": true,
+          "directives": [
+            {
+              "line": 47,
+              "raw": "!Isa 40:5"
+            }
+          ],
+          "status": "UNRESOLVED_DIRECTIVES",
+          "runtimeAllowed": false
+        },
+        {
+          "key": "Postcommunio",
+          "qualifier": "",
+          "group": "PRIMARY_SLOT",
+          "slot": "POSTCOMMUNION_SET",
+          "startLine": 50,
+          "endLine": 53,
+          "nonempty": true,
+          "directives": [
+            {
+              "line": 52,
+              "raw": "$Per eumdem"
+            }
+          ],
+          "status": "UNRESOLVED_DIRECTIVES",
+          "runtimeAllowed": false
+        }
+      ],
+      "completePrimaryKeys": true,
+      "runtimeAllowed": false
+    },
+    {
+      "date": "2026-12-25",
+      "id": "sancti:12-25m1:1:w",
+      "path": "Sancti/12-25m1.txt",
+      "blobSha": "03e104efeed48d134e92d21d5f95b671e6ddabc4",
+      "formularyIndex": 0,
+      "riteProfile": "ordinary_mass",
+      "donorSha256": "286bb6f32391a32f6021a4bcb913d42b73aa2090e15c8adee04c3605f2fb6744",
+      "donorCommemorations": [],
+      "primary": [
+        {
+          "key": "Introitus",
+          "slot": "INTROIT",
+          "count": 1
+        },
+        {
+          "key": "Oratio",
+          "slot": "COLLECT_SET",
+          "count": 1
+        },
+        {
+          "key": "Lectio",
+          "slot": "EPISTLE_OR_LESSON",
+          "count": 1
+        },
+        {
+          "key": "Graduale",
+          "slot": "GRADUAL",
+          "count": 1
+        },
+        {
+          "key": "Evangelium",
+          "slot": "GOSPEL",
+          "count": 1
+        },
+        {
+          "key": "Offertorium",
+          "slot": "OFFERTORY",
+          "count": 1
+        },
+        {
+          "key": "Secreta",
+          "slot": "SECRET_SET",
+          "count": 1
+        },
+        {
+          "key": "Communio",
+          "slot": "COMMUNION",
+          "count": 1
+        },
+        {
+          "key": "Postcommunio",
+          "slot": "POSTCOMMUNION_SET",
+          "count": 1
+        }
+      ],
+      "sections": [
+        {
+          "key": "Officium",
+          "qualifier": "",
+          "group": "METADATA",
+          "slot": null,
+          "startLine": 1,
+          "endLine": 3,
+          "nonempty": true,
+          "directives": [],
+          "status": "METADATA_ONLY",
+          "runtimeAllowed": false
+        },
+        {
+          "key": "Rank",
+          "qualifier": "",
+          "group": "METADATA",
+          "slot": null,
+          "startLine": 4,
+          "endLine": 6,
+          "nonempty": true,
+          "directives": [],
+          "status": "METADATA_ONLY",
+          "runtimeAllowed": false
+        },
+        {
+          "key": "Introitus",
+          "qualifier": "",
+          "group": "PRIMARY_SLOT",
+          "slot": "INTROIT",
+          "startLine": 7,
+          "endLine": 14,
+          "nonempty": true,
+          "directives": [
+            {
+              "line": 8,
+              "raw": "!Ps 2:7"
+            },
+            {
+              "line": 10,
+              "raw": "!Ps 2:1"
+            },
+            {
+              "line": 12,
+              "raw": "&Gloria"
+            }
+          ],
+          "status": "UNRESOLVED_DIRECTIVES",
+          "runtimeAllowed": false
+        },
+        {
+          "key": "Oratio",
+          "qualifier": "",
+          "group": "PRIMARY_SLOT",
+          "slot": "COLLECT_SET",
+          "startLine": 15,
+          "endLine": 18,
+          "nonempty": true,
+          "directives": [
+            {
+              "line": 17,
+              "raw": "$Qui tecum"
+            }
+          ],
+          "status": "UNRESOLVED_DIRECTIVES",
+          "runtimeAllowed": false
+        },
+        {
+          "key": "Lectio",
+          "qualifier": "",
+          "group": "PRIMARY_SLOT",
+          "slot": "EPISTLE_OR_LESSON",
+          "startLine": 19,
+          "endLine": 23,
+          "nonempty": true,
+          "directives": [
+            {
+              "line": 21,
+              "raw": "!Tito 2:11-15"
+            }
+          ],
+          "status": "UNRESOLVED_DIRECTIVES",
+          "runtimeAllowed": false
+        },
+        {
+          "key": "Graduale",
+          "qualifier": "",
+          "group": "PRIMARY_SLOT",
+          "slot": "GRADUAL",
+          "startLine": 24,
+          "endLine": 30,
+          "nonempty": true,
+          "directives": [
+            {
+              "line": 25,
+              "raw": "!Ps 109:3; 109:1"
+            },
+            {
+              "line": 28,
+              "raw": "!Ps 2:7"
+            }
+          ],
+          "status": "UNRESOLVED_DIRECTIVES",
+          "runtimeAllowed": false
+        },
+        {
+          "key": "Evangelium",
+          "qualifier": "",
+          "group": "PRIMARY_SLOT",
+          "slot": "GOSPEL",
+          "startLine": 31,
+          "endLine": 35,
+          "nonempty": true,
+          "directives": [
+            {
+              "line": 33,
+              "raw": "!Lc 2:1-14"
+            }
+          ],
+          "status": "UNRESOLVED_DIRECTIVES",
+          "runtimeAllowed": false
+        },
+        {
+          "key": "Offertorium",
+          "qualifier": "",
+          "group": "PRIMARY_SLOT",
+          "slot": "OFFERTORY",
+          "startLine": 36,
+          "endLine": 39,
+          "nonempty": true,
+          "directives": [
+            {
+              "line": 37,
+              "raw": "!Ps 95:11, 13"
+            }
+          ],
+          "status": "UNRESOLVED_DIRECTIVES",
+          "runtimeAllowed": false
+        },
+        {
+          "key": "Secreta",
+          "qualifier": "",
+          "group": "PRIMARY_SLOT",
+          "slot": "SECRET_SET",
+          "startLine": 40,
+          "endLine": 43,
+          "nonempty": true,
+          "directives": [
+            {
+              "line": 42,
+              "raw": "$Qui tecum"
+            }
+          ],
+          "status": "UNRESOLVED_DIRECTIVES",
+          "runtimeAllowed": false
+        },
+        {
+          "key": "Communio",
+          "qualifier": "",
+          "group": "PRIMARY_SLOT",
+          "slot": "COMMUNION",
+          "startLine": 44,
+          "endLine": 47,
+          "nonempty": true,
+          "directives": [
+            {
+              "line": 45,
+              "raw": "!Ps 109:3"
+            }
+          ],
+          "status": "UNRESOLVED_DIRECTIVES",
+          "runtimeAllowed": false
+        },
+        {
+          "key": "Postcommunio",
+          "qualifier": "",
+          "group": "PRIMARY_SLOT",
+          "slot": "POSTCOMMUNION_SET",
+          "startLine": 48,
+          "endLine": 51,
+          "nonempty": true,
+          "directives": [
+            {
+              "line": 50,
+              "raw": "$Qui tecum"
+            }
+          ],
+          "status": "UNRESOLVED_DIRECTIVES",
+          "runtimeAllowed": false
+        }
+      ],
+      "completePrimaryKeys": true,
+      "runtimeAllowed": false
+    },
+    {
+      "date": "2026-12-25",
+      "id": "sancti:12-25m2:1:w",
+      "path": "Sancti/12-25m2.txt",
+      "blobSha": "f05f88888c04c0b4b73536898ef4e88bdbc3ff21",
+      "formularyIndex": 1,
+      "riteProfile": "ordinary_mass",
+      "donorSha256": "d563ebd3df6ac4cf8928cbee810c9e6cccd528acd18536bbc1558b8ea00a5d54",
+      "donorCommemorations": [],
+      "primary": [
+        {
+          "key": "Introitus",
+          "slot": "INTROIT",
+          "count": 1
+        },
+        {
+          "key": "Oratio",
+          "slot": "COLLECT_SET",
+          "count": 1
+        },
+        {
+          "key": "Lectio",
+          "slot": "EPISTLE_OR_LESSON",
+          "count": 1
+        },
+        {
+          "key": "Graduale",
+          "slot": "GRADUAL",
+          "count": 1
+        },
+        {
+          "key": "Evangelium",
+          "slot": "GOSPEL",
+          "count": 1
+        },
+        {
+          "key": "Offertorium",
+          "slot": "OFFERTORY",
+          "count": 1
+        },
+        {
+          "key": "Secreta",
+          "slot": "SECRET_SET",
+          "count": 1
+        },
+        {
+          "key": "Communio",
+          "slot": "COMMUNION",
+          "count": 1
+        },
+        {
+          "key": "Postcommunio",
+          "slot": "POSTCOMMUNION_SET",
+          "count": 1
+        }
+      ],
+      "sections": [
+        {
+          "key": "Officium",
+          "qualifier": "",
+          "group": "METADATA",
+          "slot": null,
+          "startLine": 1,
+          "endLine": 3,
+          "nonempty": true,
+          "directives": [],
+          "status": "METADATA_ONLY",
+          "runtimeAllowed": false
+        },
+        {
+          "key": "Rank",
+          "qualifier": "",
+          "group": "METADATA",
+          "slot": null,
+          "startLine": 4,
+          "endLine": 6,
+          "nonempty": true,
+          "directives": [],
+          "status": "METADATA_ONLY",
+          "runtimeAllowed": false
+        },
+        {
+          "key": "Introitus",
+          "qualifier": "",
+          "group": "PRIMARY_SLOT",
+          "slot": "INTROIT",
+          "startLine": 7,
+          "endLine": 14,
+          "nonempty": true,
+          "directives": [
+            {
+              "line": 8,
+              "raw": "!Isa 9:2; 9:6"
+            },
+            {
+              "line": 10,
+              "raw": "!Ps 92:1"
+            },
+            {
+              "line": 12,
+              "raw": "&Gloria"
+            }
+          ],
+          "status": "UNRESOLVED_DIRECTIVES",
+          "runtimeAllowed": false
+        },
+        {
+          "key": "Oratio",
+          "qualifier": "",
+          "group": "PRIMARY_SLOT",
+          "slot": "COLLECT_SET",
+          "startLine": 15,
+          "endLine": 18,
+          "nonempty": true,
+          "directives": [
+            {
+              "line": 17,
+              "raw": "$Per eumdem"
+            }
+          ],
+          "status": "UNRESOLVED_DIRECTIVES",
+          "runtimeAllowed": false
+        },
+        {
+          "key": "Commemoratio Oratio",
+          "qualifier": "",
+          "group": "COMMEMORATION",
+          "slot": null,
+          "startLine": 19,
+          "endLine": 23,
+          "nonempty": true,
+          "directives": [
+            {
+              "line": 20,
+              "raw": "!De Sta. Anastasia"
+            },
+            {
+              "line": 22,
+              "raw": "$Per Dominum"
+            }
+          ],
+          "status": "HELD_VARIANT",
+          "runtimeAllowed": false
+        },
+        {
+          "key": "Lectio",
+          "qualifier": "",
+          "group": "PRIMARY_SLOT",
+          "slot": "EPISTLE_OR_LESSON",
+          "startLine": 24,
+          "endLine": 28,
+          "nonempty": true,
+          "directives": [
+            {
+              "line": 26,
+              "raw": "!Tito 3:4-7"
+            }
+          ],
+          "status": "UNRESOLVED_DIRECTIVES",
+          "runtimeAllowed": false
+        },
+        {
+          "key": "Graduale",
+          "qualifier": "",
+          "group": "PRIMARY_SLOT",
+          "slot": "GRADUAL",
+          "startLine": 29,
+          "endLine": 35,
+          "nonempty": true,
+          "directives": [
+            {
+              "line": 30,
+              "raw": "!Ps 117:26-27, 23"
+            },
+            {
+              "line": 33,
+              "raw": "!Ps 92:1"
+            }
+          ],
+          "status": "UNRESOLVED_DIRECTIVES",
+          "runtimeAllowed": false
+        },
+        {
+          "key": "Evangelium",
+          "qualifier": "",
+          "group": "PRIMARY_SLOT",
+          "slot": "GOSPEL",
+          "startLine": 36,
+          "endLine": 40,
+          "nonempty": true,
+          "directives": [
+            {
+              "line": 38,
+              "raw": "!Lc 2:15-20"
+            }
+          ],
+          "status": "UNRESOLVED_DIRECTIVES",
+          "runtimeAllowed": false
+        },
+        {
+          "key": "Offertorium",
+          "qualifier": "",
+          "group": "PRIMARY_SLOT",
+          "slot": "OFFERTORY",
+          "startLine": 41,
+          "endLine": 44,
+          "nonempty": true,
+          "directives": [
+            {
+              "line": 42,
+              "raw": "!Ps 92:1-2"
+            }
+          ],
+          "status": "UNRESOLVED_DIRECTIVES",
+          "runtimeAllowed": false
+        },
+        {
+          "key": "Secreta",
+          "qualifier": "",
+          "group": "PRIMARY_SLOT",
+          "slot": "SECRET_SET",
+          "startLine": 45,
+          "endLine": 48,
+          "nonempty": true,
+          "directives": [
+            {
+              "line": 47,
+              "raw": "$Per eumdem"
+            }
+          ],
+          "status": "UNRESOLVED_DIRECTIVES",
+          "runtimeAllowed": false
+        },
+        {
+          "key": "Commemoratio Secreta",
+          "qualifier": "",
+          "group": "COMMEMORATION",
+          "slot": null,
+          "startLine": 49,
+          "endLine": 53,
+          "nonempty": true,
+          "directives": [
+            {
+              "line": 50,
+              "raw": "!De Sta. Anastasia"
+            },
+            {
+              "line": 52,
+              "raw": "$Per Dominum"
+            }
+          ],
+          "status": "HELD_VARIANT",
+          "runtimeAllowed": false
+        },
+        {
+          "key": "Communio",
+          "qualifier": "",
+          "group": "PRIMARY_SLOT",
+          "slot": "COMMUNION",
+          "startLine": 54,
+          "endLine": 57,
+          "nonempty": true,
+          "directives": [
+            {
+              "line": 55,
+              "raw": "!Zac 9:9"
+            }
+          ],
+          "status": "UNRESOLVED_DIRECTIVES",
+          "runtimeAllowed": false
+        },
+        {
+          "key": "Postcommunio",
+          "qualifier": "",
+          "group": "PRIMARY_SLOT",
+          "slot": "POSTCOMMUNION_SET",
+          "startLine": 58,
+          "endLine": 61,
+          "nonempty": true,
+          "directives": [
+            {
+              "line": 60,
+              "raw": "$Per eumdem"
+            }
+          ],
+          "status": "UNRESOLVED_DIRECTIVES",
+          "runtimeAllowed": false
+        },
+        {
+          "key": "Commemoratio Postcommunio",
+          "qualifier": "",
+          "group": "COMMEMORATION",
+          "slot": null,
+          "startLine": 62,
+          "endLine": 66,
+          "nonempty": true,
+          "directives": [
+            {
+              "line": 63,
+              "raw": "!De Sta. Anastasia"
+            },
+            {
+              "line": 65,
+              "raw": "$Per Dominum"
+            }
+          ],
+          "status": "HELD_VARIANT",
+          "runtimeAllowed": false
+        }
+      ],
+      "completePrimaryKeys": true,
+      "runtimeAllowed": false
+    },
+    {
+      "date": "2026-12-25",
+      "id": "sancti:12-25m3:1:w",
+      "path": "Sancti/12-25m3.txt",
+      "blobSha": "6e127f64f4ea6fd45c87925b27a40c2ebce3a355",
+      "formularyIndex": 2,
+      "riteProfile": "ordinary_mass",
+      "donorSha256": "e09fa593af842ee0c6392488bed2ada21e6e2423c3390ff37b9ee4fc964cbff0",
+      "donorCommemorations": [],
+      "primary": [
+        {
+          "key": "Introitus",
+          "slot": "INTROIT",
+          "count": 1
+        },
+        {
+          "key": "Oratio",
+          "slot": "COLLECT_SET",
+          "count": 1
+        },
+        {
+          "key": "Lectio",
+          "slot": "EPISTLE_OR_LESSON",
+          "count": 1
+        },
+        {
+          "key": "Graduale",
+          "slot": "GRADUAL",
+          "count": 1
+        },
+        {
+          "key": "Evangelium",
+          "slot": "GOSPEL",
+          "count": 1
+        },
+        {
+          "key": "Offertorium",
+          "slot": "OFFERTORY",
+          "count": 1
+        },
+        {
+          "key": "Secreta",
+          "slot": "SECRET_SET",
+          "count": 1
+        },
+        {
+          "key": "Communio",
+          "slot": "COMMUNION",
+          "count": 1
+        },
+        {
+          "key": "Postcommunio",
+          "slot": "POSTCOMMUNION_SET",
+          "count": 1
+        }
+      ],
+      "sections": [
+        {
+          "key": "Officium",
+          "qualifier": "",
+          "group": "METADATA",
+          "slot": null,
+          "startLine": 1,
+          "endLine": 3,
+          "nonempty": true,
+          "directives": [],
+          "status": "METADATA_ONLY",
+          "runtimeAllowed": false
+        },
+        {
+          "key": "Rank",
+          "qualifier": "",
+          "group": "METADATA",
+          "slot": null,
+          "startLine": 4,
+          "endLine": 6,
+          "nonempty": true,
+          "directives": [],
+          "status": "METADATA_ONLY",
+          "runtimeAllowed": false
+        },
+        {
+          "key": "Introitus",
+          "qualifier": "",
+          "group": "PRIMARY_SLOT",
+          "slot": "INTROIT",
+          "startLine": 7,
+          "endLine": 9,
+          "nonempty": true,
+          "directives": [
+            {
+              "line": 8,
+              "raw": "@Sancti/01-01"
+            }
+          ],
+          "status": "UNRESOLVED_DIRECTIVES",
+          "runtimeAllowed": false
+        },
+        {
+          "key": "Oratio",
+          "qualifier": "",
+          "group": "PRIMARY_SLOT",
+          "slot": "COLLECT_SET",
+          "startLine": 10,
+          "endLine": 13,
+          "nonempty": true,
+          "directives": [
+            {
+              "line": 12,
+              "raw": "$Per eumdem"
+            }
+          ],
+          "status": "UNRESOLVED_DIRECTIVES",
+          "runtimeAllowed": false
+        },
+        {
+          "key": "Lectio",
+          "qualifier": "",
+          "group": "PRIMARY_SLOT",
+          "slot": "EPISTLE_OR_LESSON",
+          "startLine": 14,
+          "endLine": 18,
+          "nonempty": true,
+          "directives": [
+            {
+              "line": 16,
+              "raw": "!Heb 1:1-12"
+            }
+          ],
+          "status": "UNRESOLVED_DIRECTIVES",
+          "runtimeAllowed": false
+        },
+        {
+          "key": "Graduale",
+          "qualifier": "",
+          "group": "PRIMARY_SLOT",
+          "slot": "GRADUAL",
+          "startLine": 19,
+          "endLine": 24,
+          "nonempty": true,
+          "directives": [
+            {
+              "line": 20,
+              "raw": "!Ps 97: 3, 4, 2"
+            }
+          ],
+          "status": "UNRESOLVED_DIRECTIVES",
+          "runtimeAllowed": false
+        },
+        {
+          "key": "Evangelium",
+          "qualifier": "",
+          "group": "PRIMARY_SLOT",
+          "slot": "GOSPEL",
+          "startLine": 25,
+          "endLine": 29,
+          "nonempty": true,
+          "directives": [
+            {
+              "line": 27,
+              "raw": "!Jn 1:1-14"
+            }
+          ],
+          "status": "UNRESOLVED_DIRECTIVES",
+          "runtimeAllowed": false
+        },
+        {
+          "key": "Ultima Evangelium",
+          "qualifier": "",
+          "group": "VARIANT",
+          "slot": null,
+          "startLine": 30,
+          "endLine": 32,
+          "nonempty": true,
+          "directives": [
+            {
+              "line": 31,
+              "raw": "@:Evangelium"
+            }
+          ],
+          "status": "HELD_VARIANT",
+          "runtimeAllowed": false
+        },
+        {
+          "key": "Offertorium",
+          "qualifier": "",
+          "group": "PRIMARY_SLOT",
+          "slot": "OFFERTORY",
+          "startLine": 33,
+          "endLine": 36,
+          "nonempty": true,
+          "directives": [
+            {
+              "line": 34,
+              "raw": "!Ps 88:12, 15"
+            }
+          ],
+          "status": "UNRESOLVED_DIRECTIVES",
+          "runtimeAllowed": false
+        },
+        {
+          "key": "Secreta",
+          "qualifier": "",
+          "group": "PRIMARY_SLOT",
+          "slot": "SECRET_SET",
+          "startLine": 37,
+          "endLine": 40,
+          "nonempty": true,
+          "directives": [
+            {
+              "line": 39,
+              "raw": "$Per eumdem"
+            }
+          ],
+          "status": "UNRESOLVED_DIRECTIVES",
+          "runtimeAllowed": false
+        },
+        {
+          "key": "Communio",
+          "qualifier": "",
+          "group": "PRIMARY_SLOT",
+          "slot": "COMMUNION",
+          "startLine": 41,
+          "endLine": 43,
+          "nonempty": true,
+          "directives": [
+            {
+              "line": 42,
+              "raw": "@Sancti/01-01"
+            }
+          ],
+          "status": "UNRESOLVED_DIRECTIVES",
+          "runtimeAllowed": false
+        },
+        {
+          "key": "Postcommunio",
+          "qualifier": "",
+          "group": "PRIMARY_SLOT",
+          "slot": "POSTCOMMUNION_SET",
+          "startLine": 44,
+          "endLine": 47,
+          "nonempty": true,
+          "directives": [
+            {
+              "line": 46,
+              "raw": "$Qui tecum"
+            }
+          ],
+          "status": "UNRESOLVED_DIRECTIVES",
+          "runtimeAllowed": false
+        }
+      ],
+      "completePrimaryKeys": true,
+      "runtimeAllowed": false
+    }
+  ],
+  "summary": {
+    "formularies": 8,
+    "completePrimaryKeys": 8,
+    "sections": 107,
+    "extended": 17,
+    "commemorations": 3,
+    "variants": 2,
+    "statusCount": {
+      "METADATA_ONLY": 13,
+      "UNRESOLVED_DIRECTIVES": 89,
+      "HELD_VARIANT": 5
+    },
+    "approved": 0
+  },
+  "inputBlob": "26301680a6779d9ebd5a4da34f2e1c591cffaf4c",
+  "qualification": {
+    "passed": 586,
+    "total": 586,
+    "failed": []
+  }
+}
