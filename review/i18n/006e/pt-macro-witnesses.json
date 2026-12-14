@@ -1,0 +1,226 @@
+{
+  "schema": "AO_PT_MACRO_WITNESSES_V1",
+  "status": "REVIEW_ONLY",
+  "productionApproved": false,
+  "upstream": {
+    "repo": "DivinumOfficium/divinum-officium",
+    "ref": "1766e470e44d124eca3079e84709862ee8dfc7e0"
+  },
+  "sources": {
+    "communion": {
+      "path": "web/www/missa/Portugues/Ordo/Communio.txt",
+      "blob": "ac98e79be3f917221f6461f0ac3d4561d247cbd6"
+    },
+    "prayers": {
+      "path": "web/www/missa/Portugues/Ordo/Prayers.txt",
+      "blob": "a776bd4f401ef9173a46c99c7cd46b0cc1b45d99"
+    },
+    "prefaces": {
+      "path": "web/www/missa/Portugues/Ordo/Prefationes.txt",
+      "blob": "5d731dc866e407b7361dd8f109eb26bffce46932"
+    },
+    "office": {
+      "path": "web/www/horas/Portugues/Psalterium/Common/Prayers.txt",
+      "blob": "3562f6608d509b851198f8496318026cd6eb7791"
+    }
+  },
+  "entries": [
+    {
+      "id": "AO.LIVECURATED.AO.CARD.024.1",
+      "source": "communion",
+      "startLine": 1,
+      "endLine": 22,
+      "anchor": "!Se a Comunhão",
+      "condition": "OPTIONAL_LOCAL_CUSTOM_ONLY",
+      "note": "Confiteor and both absolutions remain linked; default omitted per canonical 1962 structure.",
+      "runtimeAllowed": false
+    },
+    {
+      "id": "AO.LIVECURATED.AO.CARD.024.2",
+      "source": "communion",
+      "startLine": 23,
+      "endLine": 28,
+      "anchor": "!Elevando a Hóstia",
+      "condition": "FAITHFUL_COMMUNION",
+      "runtimeAllowed": false
+    },
+    {
+      "id": "AO.LIVECURATED.AO.CARD.025.1",
+      "source": "communion",
+      "startLine": 29,
+      "endLine": 30,
+      "anchor": "!Administra a Comunhão",
+      "condition": "FAITHFUL_COMMUNION",
+      "runtimeAllowed": false
+    },
+    {
+      "id": "AO.LIVECURATED.AO.CARD.028.1",
+      "source": "prayers",
+      "startLine": 69,
+      "endLine": 70,
+      "anchor": "V. Ide",
+      "condition": "ORDINARY_DISMISSAL",
+      "runtimeAllowed": false
+    },
+    {
+      "id": "AO.LIVECURATED.AO.CARD.028.1",
+      "source": "prayers",
+      "startLine": 71,
+      "endLine": 72,
+      "anchor": "V. Ide",
+      "condition": "PASCHAL_DISMISSAL",
+      "runtimeAllowed": false
+    },
+    {
+      "id": "AO.LIVECURATED.AO.CARD.028.1",
+      "source": "prayers",
+      "startLine": 73,
+      "endLine": 74,
+      "anchor": "V. Bendigamos",
+      "condition": "BENEDICAMUS_DOMINO",
+      "runtimeAllowed": false
+    },
+    {
+      "id": "AO.LIVECURATED.AO.CARD.028.1",
+      "source": "prayers",
+      "startLine": 75,
+      "endLine": 76,
+      "anchor": "V. Que descansem",
+      "condition": "REQUIEM_DISMISSAL",
+      "runtimeAllowed": false
+    },
+    {
+      "id": "AO.LIVECURATED.AO.CARD.030.1",
+      "source": "prayers",
+      "startLine": 301,
+      "endLine": 318,
+      "anchor": "[Ultima Evangelium]",
+      "condition": "JOHN_PROLOGUE",
+      "note": "Reading heading and vv.1–13; dialogue at Ordinary lines 509–513. Do not assume this includes the final response.",
+      "runtimeAllowed": false
+    },
+    {
+      "id": "AO.LIVECURATED.AO.CARD.030.2",
+      "source": "prayers",
+      "startLine": 319,
+      "endLine": 320,
+      "anchor": "E o Verbo",
+      "condition": "JOHN_1_14",
+      "note": "Inline rubric to be separated; no final response established in this file.",
+      "runtimeAllowed": false
+    },
+    {
+      "id": "AO.LIVECURATED.AO.CANON.03.1",
+      "source": "prefaces",
+      "startLine": 107,
+      "endLine": 109,
+      "anchor": "[C-common1962]",
+      "condition": "C-common1962",
+      "note": "Resolve with canonical selection; combine with Ordinary lines 295–299 after source and cue verification.",
+      "runtimeAllowed": false
+    },
+    {
+      "id": "AO.LIVECURATED.AO.CANON.03.1",
+      "source": "prefaces",
+      "startLine": 110,
+      "endLine": 112,
+      "anchor": "[C-Nat1962]",
+      "condition": "C-Nat1962",
+      "note": "Resolve with canonical selection; combine with Ordinary lines 295–299 after source and cue verification.",
+      "runtimeAllowed": false
+    },
+    {
+      "id": "AO.LIVECURATED.AO.CANON.03.1",
+      "source": "prefaces",
+      "startLine": 113,
+      "endLine": 116,
+      "anchor": "[C-Epi1962]",
+      "condition": "C-Epi1962",
+      "note": "Resolve with canonical selection; combine with Ordinary lines 295–299 after source and cue verification.",
+      "runtimeAllowed": false
+    },
+    {
+      "id": "AO.LIVECURATED.AO.CANON.03.1",
+      "source": "prefaces",
+      "startLine": 117,
+      "endLine": 119,
+      "anchor": "[C-Pasc1962]",
+      "condition": "C-Pasc1962",
+      "note": "Resolve with canonical selection; combine with Ordinary lines 295–299 after source and cue verification.",
+      "runtimeAllowed": false
+    },
+    {
+      "id": "AO.LIVECURATED.AO.CANON.03.1",
+      "source": "prefaces",
+      "startLine": 120,
+      "endLine": 123,
+      "anchor": "[C-Asc1962]",
+      "condition": "C-Asc1962",
+      "note": "Resolve with canonical selection; combine with Ordinary lines 295–299 after source and cue verification.",
+      "runtimeAllowed": false
+    },
+    {
+      "id": "AO.LIVECURATED.AO.CANON.03.1",
+      "source": "prefaces",
+      "startLine": 124,
+      "endLine": 126,
+      "anchor": "[C-Pent1962]",
+      "condition": "C-Pent1962",
+      "note": "Resolve with canonical selection; combine with Ordinary lines 295–299 after source and cue verification.",
+      "runtimeAllowed": false
+    },
+    {
+      "id": "AO.LIVECURATED.AO.CANON.04.1",
+      "source": "prefaces",
+      "startLine": 103,
+      "endLine": 106,
+      "anchor": "[H-Pent]",
+      "condition": "PASCHAL_OR_PENTECOST_INSERTION",
+      "note": "Applicability to be determined by canonical engine, not upstream date rule.",
+      "runtimeAllowed": false
+    },
+    {
+      "id": "rosary.pater",
+      "source": "office",
+      "startLine": 1,
+      "endLine": 3,
+      "anchor": "[Pater noster]",
+      "condition": "DEVOTIONAL_CANDIDATE",
+      "runtimeAllowed": false
+    },
+    {
+      "id": "rosary.ave",
+      "source": "office",
+      "startLine": 9,
+      "endLine": 11,
+      "anchor": "[Ave Maria]",
+      "condition": "DEVOTIONAL_CANDIDATE",
+      "runtimeAllowed": false
+    },
+    {
+      "id": "rosary.credo",
+      "source": "office",
+      "startLine": 12,
+      "endLine": 14,
+      "anchor": "[Credo]",
+      "condition": "DEVOTIONAL_CANDIDATE",
+      "note": "Apostles' Creed, distinct from Nicene Creed; descent wording needs native theological review.",
+      "runtimeAllowed": false
+    },
+    {
+      "id": "rosary.gloria",
+      "source": "office",
+      "startLine": 32,
+      "endLine": 35,
+      "anchor": "[Gloria]",
+      "condition": "DEVOTIONAL_CANDIDATE",
+      "runtimeAllowed": false
+    }
+  ],
+  "holds": [
+    "No upstream procedural rubrics imported; source-specific macros are witness pointers only.",
+    "Angelus, Fatima prayer, Salve Regina and Rosary closing collect are not recovered here.",
+    "Historical and modern spelling variants not silently normalized.",
+    "No canonical section-level rights or editorial approval."
+  ]
+}
