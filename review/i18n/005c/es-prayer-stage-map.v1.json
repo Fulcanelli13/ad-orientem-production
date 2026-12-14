@@ -1,0 +1,766 @@
+{
+  "schema": "AO_PRAYER_STAGE_WITNESS_MAP_V1",
+  "status": "REVIEW_ONLY",
+  "productionApproved": false,
+  "sourceBlob": "943ca0922e60f234bfcac645a62a5dd2154cf042",
+  "normalization": "Trim whitespace; remove source markup, chant pause markers, and explicit source role markers into separate fields; no paraphrases or translations generated. Each candidate is a whole or explicitly selected source segment. Not a licensed or approved prayer edition.",
+  "entries": [
+    {
+      "id": "rosary.pater",
+      "status": "PROVISIONAL_WITNESS",
+      "rightsStatus": "UNVERIFIED_AT_SECTION_LEVEL",
+      "runtimeAllowed": false,
+      "witness": {
+        "path": "web/www/horas/Espanol/Psalterium/Common/Prayers.txt",
+        "blobSha": "2e4df8dbcf2fdbd0938c8a5663aefa7e28a37ed4",
+        "key": "Pater noster",
+        "startLine": 1,
+        "endLine": 3,
+        "selection": "all"
+      },
+      "lines": [
+        {
+          "role": "TEXT",
+          "text": "Padre nuestro, que estás en los cielos, santificado sea tu nombre, venga a nosotros tu reino, hágase tu voluntad así en la tierra como en el cielo. El pan nuestro de cada día dánosle hoy; perdónanos nuestras deudas, así como nosotros perdonamos a nuestros deudores, y no nos dejes caer en la tentación, mas líbranos del mal. Amén."
+        }
+      ],
+      "notes": "Traditional debts wording; no silent harmonization."
+    },
+    {
+      "id": "rosary.ave",
+      "status": "PROVISIONAL_WITNESS",
+      "rightsStatus": "UNVERIFIED_AT_SECTION_LEVEL",
+      "runtimeAllowed": false,
+      "witness": {
+        "path": "web/www/horas/Espanol/Psalterium/Common/Prayers.txt",
+        "blobSha": "2e4df8dbcf2fdbd0938c8a5663aefa7e28a37ed4",
+        "key": "Ave Maria",
+        "startLine": 9,
+        "endLine": 11,
+        "selection": "all"
+      },
+      "lines": [
+        {
+          "role": "TEXT",
+          "text": "Ave, María, llena de gracia, el Señor es contigo, bendita Tú eres entre todas las mujeres, y bendito es el fruto de tu vientre, Jesús. Santa María, Madre de Dios, ruega por nosotros pecadores, ahora y en la hora de nuestra muerte. Amén."
+        }
+      ],
+      "notes": "Preserve Ave María wording."
+    },
+    {
+      "id": "rosary.credo",
+      "status": "PROVISIONAL_WITNESS",
+      "rightsStatus": "UNVERIFIED_AT_SECTION_LEVEL",
+      "runtimeAllowed": false,
+      "witness": {
+        "path": "web/www/horas/Espanol/Psalterium/Common/Prayers.txt",
+        "blobSha": "2e4df8dbcf2fdbd0938c8a5663aefa7e28a37ed4",
+        "key": "Credo",
+        "startLine": 12,
+        "endLine": 16,
+        "selection": "all"
+      },
+      "lines": [
+        {
+          "role": "TEXT",
+          "text": "Creo en Dios, Padre Todopoderoso, Creador del cielo y de la tierra."
+        },
+        {
+          "role": "TEXT",
+          "text": "Creo en Jesucristo, su único Hijo, Nuestro Señor: que fue concebido por obra y gracia del Espíritu Santo, nació de Santa María Virgen; padeció bajo el poder de Poncio Pilato, fue crucificado, muerto y sepultado: descendió a los infiernos, al tercer día resucitó de entre los muertos, subió a los cielos y está sentado a la derecha de Dios, Padre todopoderoso. Desde allí ha de venir a juzgar a los vivos y a los muertos."
+        },
+        {
+          "role": "TEXT",
+          "text": "Creo en el Espíritu Santo, la santa Iglesia católica, la comunión de los santos, el perdón de los pecados, la resurrección de la carne y la vida eterna. Amén."
+        }
+      ],
+      "notes": "Apostles' Creed, full version; not Nicene Creed."
+    },
+    {
+      "id": "rosary.gloria",
+      "status": "PROVISIONAL_WITNESS",
+      "rightsStatus": "UNVERIFIED_AT_SECTION_LEVEL",
+      "runtimeAllowed": false,
+      "witness": {
+        "path": "web/www/horas/Espanol/Psalterium/Common/Prayers.txt",
+        "blobSha": "2e4df8dbcf2fdbd0938c8a5663aefa7e28a37ed4",
+        "key": "Gloria",
+        "startLine": 36,
+        "endLine": 39,
+        "selection": "all"
+      },
+      "lines": [
+        {
+          "role": "V",
+          "text": "Gloria al Padre, al Hijo, y al Espíritu Santo."
+        },
+        {
+          "role": "R",
+          "text": "Como era en el principio, ahora y siempre, por los siglos de los siglos. Amén."
+        }
+      ],
+      "notes": "Office versicle and response; join only with approved presentation mapping."
+    },
+    {
+      "id": "rosary.salve",
+      "status": "PROVISIONAL_WITNESS",
+      "rightsStatus": "UNVERIFIED_AT_SECTION_LEVEL",
+      "runtimeAllowed": false,
+      "witness": {
+        "path": "web/www/horas/Espanol/Psalterium/Mariaant.txt",
+        "blobSha": "45d2a6f03093fc629157fbd6db087c1bae9d837c",
+        "key": "Postpentecost",
+        "startLine": 56,
+        "endLine": 74,
+        "selection": "antiphon"
+      },
+      "lines": [
+        {
+          "role": "TEXT",
+          "text": "Salve, Reina y Madre de misericordia,"
+        },
+        {
+          "role": "TEXT",
+          "text": "vida, dulzura y esperanza nuestra; Salve."
+        },
+        {
+          "role": "TEXT",
+          "text": "A ti llamamos los desterrados hijos de Eva;"
+        },
+        {
+          "role": "TEXT",
+          "text": "a ti suspiramos, gimiendo y llorando,"
+        },
+        {
+          "role": "TEXT",
+          "text": "en este valle de lágrimas."
+        },
+        {
+          "role": "TEXT",
+          "text": "Ea, pues, Señora, abogada nuestra,"
+        },
+        {
+          "role": "TEXT",
+          "text": "vuelve a nosotros esos tus ojos misericordiosos,"
+        },
+        {
+          "role": "TEXT",
+          "text": "y después de este destierro, muéstranos a Jesús,"
+        },
+        {
+          "role": "TEXT",
+          "text": "fruto bendito de tu vientre."
+        },
+        {
+          "role": "TEXT",
+          "text": "¡Oh clementísima, oh piadosa, oh dulce Virgen María!"
+        }
+      ],
+      "notes": "Antiphon only; excludes separate seasonal collect."
+    },
+    {
+      "id": "rosary.salveVR",
+      "status": "PROVISIONAL_WITNESS",
+      "rightsStatus": "UNVERIFIED_AT_SECTION_LEVEL",
+      "runtimeAllowed": false,
+      "witness": {
+        "path": "web/www/horas/Espanol/Psalterium/Mariaant.txt",
+        "blobSha": "45d2a6f03093fc629157fbd6db087c1bae9d837c",
+        "key": "Postpentecost",
+        "startLine": 56,
+        "endLine": 74,
+        "selection": "pair"
+      },
+      "lines": [
+        {
+          "role": "V",
+          "text": "Ruega por nosotros, santa Madre de Dios."
+        },
+        {
+          "role": "R",
+          "text": "Para que seamos dignos de alcanzar las promesas de Jesucristo."
+        }
+      ],
+      "notes": "Separate closing exchange."
+    },
+    {
+      "id": "angelus.announcement",
+      "status": "PROVISIONAL_WITNESS",
+      "rightsStatus": "UNVERIFIED_AT_SECTION_LEVEL",
+      "runtimeAllowed": false,
+      "witness": {
+        "path": "web/www/horas/Espanol/Psalterium/Mariaant.txt",
+        "blobSha": "45d2a6f03093fc629157fbd6db087c1bae9d837c",
+        "key": "Advent",
+        "startLine": 1,
+        "endLine": 13,
+        "selection": "pair"
+      },
+      "lines": [
+        {
+          "role": "V",
+          "text": "El ángel del Señor anunció a María."
+        },
+        {
+          "role": "R",
+          "text": "Y concibió del Espíritu Santo."
+        }
+      ],
+      "notes": "Office antiphon appendix; parallel witness, not a complete Angelus edition."
+    },
+    {
+      "id": "angelus.ave",
+      "status": "PROVISIONAL_WITNESS",
+      "rightsStatus": "UNVERIFIED_AT_SECTION_LEVEL",
+      "runtimeAllowed": false,
+      "witness": {
+        "path": "web/www/horas/Espanol/Psalterium/Common/Prayers.txt",
+        "blobSha": "2e4df8dbcf2fdbd0938c8a5663aefa7e28a37ed4",
+        "key": "Ave Maria",
+        "startLine": 9,
+        "endLine": 11,
+        "selection": "all"
+      },
+      "lines": [
+        {
+          "role": "TEXT",
+          "text": "Ave, María, llena de gracia, el Señor es contigo, bendita Tú eres entre todas las mujeres, y bendito es el fruto de tu vientre, Jesús. Santa María, Madre de Dios, ruega por nosotros pecadores, ahora y en la hora de nuestra muerte. Amén."
+        }
+      ],
+      "notes": "Reusable at all three Ave stages."
+    },
+    {
+      "id": "angelus.intercession",
+      "status": "PROVISIONAL_WITNESS",
+      "rightsStatus": "UNVERIFIED_AT_SECTION_LEVEL",
+      "runtimeAllowed": false,
+      "witness": {
+        "path": "web/www/horas/Espanol/Psalterium/Mariaant.txt",
+        "blobSha": "45d2a6f03093fc629157fbd6db087c1bae9d837c",
+        "key": "Postpentecost",
+        "startLine": 56,
+        "endLine": 74,
+        "selection": "pair"
+      },
+      "lines": [
+        {
+          "role": "V",
+          "text": "Ruega por nosotros, santa Madre de Dios."
+        },
+        {
+          "role": "R",
+          "text": "Para que seamos dignos de alcanzar las promesas de Jesucristo."
+        }
+      ],
+      "notes": "Parallel Office witness; intercession remains separate from collect."
+    },
+    {
+      "id": "angelus.oremus",
+      "status": "PROVISIONAL_WITNESS",
+      "rightsStatus": "UNVERIFIED_AT_SECTION_LEVEL",
+      "runtimeAllowed": false,
+      "witness": {
+        "path": "web/www/horas/Espanol/Psalterium/Common/Prayers.txt",
+        "blobSha": "2e4df8dbcf2fdbd0938c8a5663aefa7e28a37ed4",
+        "key": "Oremus",
+        "startLine": 208,
+        "endLine": 210,
+        "selection": "all"
+      },
+      "lines": [
+        {
+          "role": "TEXT",
+          "text": "Oremos."
+        }
+      ],
+      "notes": "Latin cue remains; vernacular beneath."
+    },
+    {
+      "id": "angelus.collect",
+      "status": "PROVISIONAL_WITNESS",
+      "rightsStatus": "UNVERIFIED_AT_SECTION_LEVEL",
+      "runtimeAllowed": false,
+      "witness": {
+        "path": "web/www/horas/Espanol/Psalterium/Mariaant.txt",
+        "blobSha": "45d2a6f03093fc629157fbd6db087c1bae9d837c",
+        "key": "Advent",
+        "startLine": 1,
+        "endLine": 13,
+        "selection": "collect"
+      },
+      "lines": [
+        {
+          "role": "TEXT",
+          "text": "Derrama, Señor, tu gracia sobre nuestros corazones; y al reconocer, por el anuncio del ángel, la Encarnación de tu Hijo Jesucristo, conducidos por su Pasión y Cruz, lleguemos a la gloria de su Resurrección. Por Jesucristo Nuestro Señor. Amén."
+        }
+      ],
+      "notes": "Parallel collect only; conclusion variant needs edition reconciliation."
+    },
+    {
+      "id": "angelus.gloria",
+      "status": "PROVISIONAL_WITNESS",
+      "rightsStatus": "UNVERIFIED_AT_SECTION_LEVEL",
+      "runtimeAllowed": false,
+      "witness": {
+        "path": "web/www/horas/Espanol/Psalterium/Common/Prayers.txt",
+        "blobSha": "2e4df8dbcf2fdbd0938c8a5663aefa7e28a37ed4",
+        "key": "Gloria",
+        "startLine": 36,
+        "endLine": 39,
+        "selection": "all"
+      },
+      "lines": [
+        {
+          "role": "V",
+          "text": "Gloria al Padre, al Hijo, y al Espíritu Santo."
+        },
+        {
+          "role": "R",
+          "text": "Como era en el principio, ahora y siempre, por los siglos de los siglos. Amén."
+        }
+      ],
+      "notes": "Retain existing repetition count."
+    },
+    {
+      "id": "angelus.fidelium",
+      "status": "PROVISIONAL_WITNESS",
+      "rightsStatus": "UNVERIFIED_AT_SECTION_LEVEL",
+      "runtimeAllowed": false,
+      "witness": {
+        "path": "web/www/horas/Espanol/Psalterium/Common/Prayers.txt",
+        "blobSha": "2e4df8dbcf2fdbd0938c8a5663aefa7e28a37ed4",
+        "key": "Fidelium animae",
+        "startLine": 92,
+        "endLine": 95,
+        "selection": "all"
+      },
+      "lines": [
+        {
+          "role": "V",
+          "text": "Las almas de los fieles, por la misericordia de Dios, descansen en paz."
+        },
+        {
+          "role": "R",
+          "text": "Amén."
+        }
+      ],
+      "notes": "Wording differs from explicit faithful departed formulation; needs review."
+    },
+    {
+      "id": "regina.antiphon",
+      "status": "PROVISIONAL_WITNESS",
+      "rightsStatus": "UNVERIFIED_AT_SECTION_LEVEL",
+      "runtimeAllowed": false,
+      "witness": {
+        "path": "web/www/horas/Espanol/Psalterium/Mariaant.txt",
+        "blobSha": "45d2a6f03093fc629157fbd6db087c1bae9d837c",
+        "key": "Paschalis",
+        "startLine": 44,
+        "endLine": 55,
+        "selection": "antiphon"
+      },
+      "lines": [
+        {
+          "role": "TEXT",
+          "text": "Reina del cielo, alégrate, aleluya,"
+        },
+        {
+          "role": "TEXT",
+          "text": "porque el Señor, a quien has merecido llevar, aleluya,"
+        },
+        {
+          "role": "TEXT",
+          "text": "ha resucitado, según su palabra, aleluya."
+        },
+        {
+          "role": "TEXT",
+          "text": "Ruega al Señor por nosotros, aleluya."
+        }
+      ],
+      "notes": "Four antiphon lines; map to existing two paired groups without changing stages."
+    },
+    {
+      "id": "regina.gaude",
+      "status": "PROVISIONAL_WITNESS",
+      "rightsStatus": "UNVERIFIED_AT_SECTION_LEVEL",
+      "runtimeAllowed": false,
+      "witness": {
+        "path": "web/www/horas/Espanol/Psalterium/Mariaant.txt",
+        "blobSha": "45d2a6f03093fc629157fbd6db087c1bae9d837c",
+        "key": "Paschalis",
+        "startLine": 44,
+        "endLine": 55,
+        "selection": "pair"
+      },
+      "lines": [
+        {
+          "role": "V",
+          "text": "Alégrate, Virgen María. Aleluya."
+        },
+        {
+          "role": "R",
+          "text": "Porque ha resucitado el Señor. Aleluya."
+        }
+      ],
+      "notes": "Separate versicle and response."
+    },
+    {
+      "id": "regina.oremus",
+      "status": "PROVISIONAL_WITNESS",
+      "rightsStatus": "UNVERIFIED_AT_SECTION_LEVEL",
+      "runtimeAllowed": false,
+      "witness": {
+        "path": "web/www/horas/Espanol/Psalterium/Common/Prayers.txt",
+        "blobSha": "2e4df8dbcf2fdbd0938c8a5663aefa7e28a37ed4",
+        "key": "Oremus",
+        "startLine": 208,
+        "endLine": 210,
+        "selection": "all"
+      },
+      "lines": [
+        {
+          "role": "TEXT",
+          "text": "Oremos."
+        }
+      ],
+      "notes": "Latin cue remains; vernacular beneath."
+    },
+    {
+      "id": "regina.collect",
+      "status": "PROVISIONAL_WITNESS",
+      "rightsStatus": "UNVERIFIED_AT_SECTION_LEVEL",
+      "runtimeAllowed": false,
+      "witness": {
+        "path": "web/www/horas/Espanol/Psalterium/Mariaant.txt",
+        "blobSha": "45d2a6f03093fc629157fbd6db087c1bae9d837c",
+        "key": "Paschalis",
+        "startLine": 44,
+        "endLine": 55,
+        "selection": "collect"
+      },
+      "lines": [
+        {
+          "role": "TEXT",
+          "text": "¡Oh Dios, que has alegrado al mundo por la resurrección de tu Hijo, nuestro Señor Jesucristo!, concédenos, por la intercesión de la Virgen María, su Madre, llegar a las alegrías de la eternidad. Por el mismo Jesucristo nuestro Señor. Amén."
+        }
+      ],
+      "notes": "Retain conclusion exactly; native editorial review pending."
+    }
+  ],
+  "gaps": [
+    {
+      "id": "rosary.sign",
+      "reason": "No full sign-of-cross witness in selected sections"
+    },
+    {
+      "id": "rosary.fatima",
+      "reason": "No Fatima prayer witness in selected sections"
+    },
+    {
+      "id": "angelus.ecce",
+      "reason": "Complete second versicle/response not recovered"
+    },
+    {
+      "id": "angelus.verbum",
+      "reason": "Complete third versicle/response not recovered"
+    },
+    {
+      "id": "angelus.divinum",
+      "reason": "Office witness adds absent brethren response; does not match donor Amen-only response"
+    }
+  ],
+  "qualification": {
+    "passed": 72,
+    "total": 72,
+    "checks": [
+      {
+        "name": "unique slot identifiers",
+        "pass": true
+      },
+      {
+        "name": "rosary.pater: pinned",
+        "pass": true
+      },
+      {
+        "name": "rosary.pater: held",
+        "pass": true
+      },
+      {
+        "name": "rosary.pater: exact technical extraction",
+        "pass": true
+      },
+      {
+        "name": "rosary.pater: no dangling directives",
+        "pass": true
+      },
+      {
+        "name": "rosary.ave: pinned",
+        "pass": true
+      },
+      {
+        "name": "rosary.ave: held",
+        "pass": true
+      },
+      {
+        "name": "rosary.ave: exact technical extraction",
+        "pass": true
+      },
+      {
+        "name": "rosary.ave: no dangling directives",
+        "pass": true
+      },
+      {
+        "name": "rosary.credo: pinned",
+        "pass": true
+      },
+      {
+        "name": "rosary.credo: held",
+        "pass": true
+      },
+      {
+        "name": "rosary.credo: exact technical extraction",
+        "pass": true
+      },
+      {
+        "name": "rosary.credo: no dangling directives",
+        "pass": true
+      },
+      {
+        "name": "rosary.gloria: pinned",
+        "pass": true
+      },
+      {
+        "name": "rosary.gloria: held",
+        "pass": true
+      },
+      {
+        "name": "rosary.gloria: exact technical extraction",
+        "pass": true
+      },
+      {
+        "name": "rosary.gloria: no dangling directives",
+        "pass": true
+      },
+      {
+        "name": "rosary.salve: pinned",
+        "pass": true
+      },
+      {
+        "name": "rosary.salve: held",
+        "pass": true
+      },
+      {
+        "name": "rosary.salve: exact technical extraction",
+        "pass": true
+      },
+      {
+        "name": "rosary.salve: no dangling directives",
+        "pass": true
+      },
+      {
+        "name": "rosary.salveVR: pinned",
+        "pass": true
+      },
+      {
+        "name": "rosary.salveVR: held",
+        "pass": true
+      },
+      {
+        "name": "rosary.salveVR: exact technical extraction",
+        "pass": true
+      },
+      {
+        "name": "rosary.salveVR: no dangling directives",
+        "pass": true
+      },
+      {
+        "name": "angelus.announcement: pinned",
+        "pass": true
+      },
+      {
+        "name": "angelus.announcement: held",
+        "pass": true
+      },
+      {
+        "name": "angelus.announcement: exact technical extraction",
+        "pass": true
+      },
+      {
+        "name": "angelus.announcement: no dangling directives",
+        "pass": true
+      },
+      {
+        "name": "angelus.ave: pinned",
+        "pass": true
+      },
+      {
+        "name": "angelus.ave: held",
+        "pass": true
+      },
+      {
+        "name": "angelus.ave: exact technical extraction",
+        "pass": true
+      },
+      {
+        "name": "angelus.ave: no dangling directives",
+        "pass": true
+      },
+      {
+        "name": "angelus.intercession: pinned",
+        "pass": true
+      },
+      {
+        "name": "angelus.intercession: held",
+        "pass": true
+      },
+      {
+        "name": "angelus.intercession: exact technical extraction",
+        "pass": true
+      },
+      {
+        "name": "angelus.intercession: no dangling directives",
+        "pass": true
+      },
+      {
+        "name": "angelus.oremus: pinned",
+        "pass": true
+      },
+      {
+        "name": "angelus.oremus: held",
+        "pass": true
+      },
+      {
+        "name": "angelus.oremus: exact technical extraction",
+        "pass": true
+      },
+      {
+        "name": "angelus.oremus: no dangling directives",
+        "pass": true
+      },
+      {
+        "name": "angelus.collect: pinned",
+        "pass": true
+      },
+      {
+        "name": "angelus.collect: held",
+        "pass": true
+      },
+      {
+        "name": "angelus.collect: exact technical extraction",
+        "pass": true
+      },
+      {
+        "name": "angelus.collect: no dangling directives",
+        "pass": true
+      },
+      {
+        "name": "angelus.gloria: pinned",
+        "pass": true
+      },
+      {
+        "name": "angelus.gloria: held",
+        "pass": true
+      },
+      {
+        "name": "angelus.gloria: exact technical extraction",
+        "pass": true
+      },
+      {
+        "name": "angelus.gloria: no dangling directives",
+        "pass": true
+      },
+      {
+        "name": "angelus.fidelium: pinned",
+        "pass": true
+      },
+      {
+        "name": "angelus.fidelium: held",
+        "pass": true
+      },
+      {
+        "name": "angelus.fidelium: exact technical extraction",
+        "pass": true
+      },
+      {
+        "name": "angelus.fidelium: no dangling directives",
+        "pass": true
+      },
+      {
+        "name": "regina.antiphon: pinned",
+        "pass": true
+      },
+      {
+        "name": "regina.antiphon: held",
+        "pass": true
+      },
+      {
+        "name": "regina.antiphon: exact technical extraction",
+        "pass": true
+      },
+      {
+        "name": "regina.antiphon: no dangling directives",
+        "pass": true
+      },
+      {
+        "name": "regina.gaude: pinned",
+        "pass": true
+      },
+      {
+        "name": "regina.gaude: held",
+        "pass": true
+      },
+      {
+        "name": "regina.gaude: exact technical extraction",
+        "pass": true
+      },
+      {
+        "name": "regina.gaude: no dangling directives",
+        "pass": true
+      },
+      {
+        "name": "regina.oremus: pinned",
+        "pass": true
+      },
+      {
+        "name": "regina.oremus: held",
+        "pass": true
+      },
+      {
+        "name": "regina.oremus: exact technical extraction",
+        "pass": true
+      },
+      {
+        "name": "regina.oremus: no dangling directives",
+        "pass": true
+      },
+      {
+        "name": "regina.collect: pinned",
+        "pass": true
+      },
+      {
+        "name": "regina.collect: held",
+        "pass": true
+      },
+      {
+        "name": "regina.collect: exact technical extraction",
+        "pass": true
+      },
+      {
+        "name": "regina.collect: no dangling directives",
+        "pass": true
+      },
+      {
+        "name": "Regina antiphon has four lines",
+        "pass": true
+      },
+      {
+        "name": "Salve excludes seasonal collect",
+        "pass": true
+      },
+      {
+        "name": "Divinum variant held",
+        "pass": true
+      }
+    ]
+  }
+}
