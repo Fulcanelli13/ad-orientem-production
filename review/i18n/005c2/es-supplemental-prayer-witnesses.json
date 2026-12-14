@@ -1,0 +1,106 @@
+{
+  "schema": "AO_PRAYER_SUPPLEMENTAL_WITNESSES_V1",
+  "status": "REVIEW_ONLY",
+  "productionApproved": false,
+  "runtimeAllowed": false,
+  "entries": [
+    {
+      "id": "angelus.ecce",
+      "lines": [
+        {
+          "role": "V",
+          "text": "He aquí la esclava del Señor."
+        },
+        {
+          "role": "R",
+          "text": "Hágase en mí según tu palabra."
+        }
+      ],
+      "source": {
+        "work": "Remigio Vilariño, Devocionario completo",
+        "edition": "5th, Bilbao, 1923",
+        "printedPage": 10,
+        "url": "https://amadoresdecristo.org/LIBROS/DevocionarioVilarino.pdf",
+        "parsedLines": [
+          168,
+          169
+        ],
+        "parallel": "https://edicionescatolicas.org/devocionario/angelus/"
+      },
+      "status": "PARSED_HISTORICAL_EXCERPT",
+      "pageImageVerified": false,
+      "rightsStatus": "REVIEW_REQUIRED",
+      "note": "Roles inferred from existing Latin stage contract. Ave Maria reference excluded from exchange."
+    },
+    {
+      "id": "angelus.verbum",
+      "lines": [
+        {
+          "role": "V",
+          "text": "Y el Verbo se hizo carne."
+        },
+        {
+          "role": "R",
+          "text": "Y habitó entre nosotros."
+        }
+      ],
+      "source": {
+        "work": "Remigio Vilariño, Devocionario completo",
+        "edition": "5th, Bilbao, 1923",
+        "printedPage": 10,
+        "url": "https://amadoresdecristo.org/LIBROS/DevocionarioVilarino.pdf",
+        "parsedLines": [
+          171,
+          172
+        ],
+        "parallel": "https://edicionescatolicas.org/devocionario/angelus/"
+      },
+      "status": "PARSED_HISTORICAL_EXCERPT",
+      "pageImageVerified": false,
+      "rightsStatus": "REVIEW_REQUIRED",
+      "note": "Existing posture/gesture and Ave stage remain independent."
+    },
+    {
+      "id": "rosary.sign",
+      "lines": [
+        {
+          "role": "TEXT",
+          "text": "En el nombre del Padre, y del Hijo, y del Espíritu Santo. Amén."
+        }
+      ],
+      "source": {
+        "work": "Vilariño 1923 as reproduced by Ediciones Católicas",
+        "printedPage": 9,
+        "url": "https://edicionescatolicas.org/devocionario/senal-de-la-cruz/"
+      },
+      "status": "SECONDARY_TRANSCRIPTION_EXCERPT",
+      "pageImageVerified": false,
+      "rightsStatus": "REVIEW_REQUIRED",
+      "note": "Only In nomine Patris, not the separate Per signum Crucis."
+    },
+    {
+      "id": "rosary.fatima",
+      "lines": [
+        {
+          "role": "TEXT",
+          "text": "¡Oh Jesús mío, perdónanos, líbranos del fuego del infierno, lleva al cielo a todas las almas especialmente a las más necesitadas!"
+        }
+      ],
+      "source": {
+        "work": "Santuário de Fátima, Oraciones de Fatima",
+        "url": "https://www.fatima.pt/es/pages/oraciones-de-fatima"
+      },
+      "status": "OFFICIAL_SANCTUARY_WEB_EXCERPT",
+      "pageImageVerified": false,
+      "rightsStatus": "REVIEW_REQUIRED",
+      "note": "Sanctuary's concise variant. No harmonization with expanded donor wording."
+    }
+  ],
+  "remainingGaps": [
+    {
+      "id": "angelus.divinum",
+      "reason": "Need matching Amen-only reply; existing Office witness adds absent brethren."
+    }
+  ],
+  "globalNote": "All excerpts retained as witnesses only. Vilariño PDF parsed text was accessible but screenshot calls failed; no independently verified page-image transcription. Sanctuary wording is a variant, not automatic replacement of donor."
+}
