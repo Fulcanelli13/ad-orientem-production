@@ -1,0 +1,5239 @@
+{
+  "schema": "AO_IT_PROPER_RECOVERY_LEDGER_V1",
+  "locale": "it",
+  "productionApproved": false,
+  "canonicalBlob": "51df3b3005004f22b3c37a127d065d1bafdedb00",
+  "baseLedgerBlob": "f410f3bc99ab8c94dda3ab1b8f873e4dae963bac",
+  "window": [
+    "2026-12-13",
+    "2027-01-13"
+  ],
+  "policy": "Exact source inspection, not canonical Mass resolution. Reference differences include formatting differences and require adjudication, not automatic error. Date rows retain exact calendar identities; no source rank metadata overrides the calendar.",
+  "summary": {
+    "dates": 32,
+    "identities": 35,
+    "matchedItalian": 30,
+    "nineSectionsPresent": 17,
+    "metadataOnly": 8,
+    "partialOrRedirect": 5,
+    "missingOrMapping": 5,
+    "editorialFormularies": 4,
+    "datesWithPrimaryDrafts": 2,
+    "readerReady": 0
+  },
+  "records": [
+    {
+      "index": 24,
+      "id": "tempora:Adv3-0:1:pv",
+      "path": "Tempora/Adv3-0.txt",
+      "italianBlob": "07af62baec424fd79beaa741bcedff214590dab0",
+      "latinBlob": "de744967d1d6e9ae6a3ccdff81360c8b5565e873",
+      "status": "NINE_SECTIONS_PRESENT_NOT_QUALIFIED",
+      "cells": [
+        {
+          "key": "Introitus",
+          "itState": "TEXT_PRESENT",
+          "latinState": "TEXT_PRESENT",
+          "itLines": [
+            4,
+            11
+          ],
+          "latinLines": [
+            18,
+            25
+          ],
+          "referenceDiff": false,
+          "directiveDiff": false,
+          "editorialDraft": true
+        },
+        {
+          "key": "Oratio",
+          "itState": "TEXT_PRESENT",
+          "latinState": "TEXT_PRESENT",
+          "itLines": [
+            12,
+            15
+          ],
+          "latinLines": [
+            26,
+            29
+          ],
+          "referenceDiff": false,
+          "directiveDiff": false,
+          "editorialDraft": true
+        },
+        {
+          "key": "Lectio",
+          "itState": "TEXT_PRESENT",
+          "latinState": "TEXT_PRESENT",
+          "itLines": [
+            16,
+            20
+          ],
+          "latinLines": [
+            30,
+            34
+          ],
+          "referenceDiff": false,
+          "directiveDiff": false,
+          "editorialDraft": true
+        },
+        {
+          "key": "Graduale",
+          "itState": "TEXT_PRESENT",
+          "latinState": "TEXT_PRESENT",
+          "itLines": [
+            21,
+            26
+          ],
+          "latinLines": [
+            35,
+            40
+          ],
+          "referenceDiff": false,
+          "directiveDiff": false,
+          "editorialDraft": true
+        },
+        {
+          "key": "Evangelium",
+          "itState": "TEXT_PRESENT",
+          "latinState": "TEXT_PRESENT",
+          "itLines": [
+            32,
+            36
+          ],
+          "latinLines": [
+            46,
+            50
+          ],
+          "referenceDiff": false,
+          "directiveDiff": false,
+          "editorialDraft": true
+        },
+        {
+          "key": "Offertorium",
+          "itState": "TEXT_PRESENT",
+          "latinState": "TEXT_PRESENT",
+          "itLines": [
+            37,
+            40
+          ],
+          "latinLines": [
+            51,
+            54
+          ],
+          "referenceDiff": false,
+          "directiveDiff": false,
+          "editorialDraft": true
+        },
+        {
+          "key": "Secreta",
+          "itState": "TEXT_PRESENT",
+          "latinState": "TEXT_PRESENT",
+          "itLines": [
+            41,
+            44
+          ],
+          "latinLines": [
+            55,
+            58
+          ],
+          "referenceDiff": false,
+          "directiveDiff": false,
+          "editorialDraft": true
+        },
+        {
+          "key": "Communio",
+          "itState": "TEXT_PRESENT",
+          "latinState": "TEXT_PRESENT",
+          "itLines": [
+            45,
+            48
+          ],
+          "latinLines": [
+            59,
+            62
+          ],
+          "referenceDiff": false,
+          "directiveDiff": false,
+          "editorialDraft": true
+        },
+        {
+          "key": "Postcommunio",
+          "itState": "TEXT_PRESENT",
+          "latinState": "TEXT_PRESENT",
+          "itLines": [
+            49,
+            52
+          ],
+          "latinLines": [
+            63,
+            66
+          ],
+          "referenceDiff": false,
+          "directiveDiff": false,
+          "editorialDraft": true
+        }
+      ],
+      "flags": [],
+      "editorialDraftSections": 9,
+      "held": [],
+      "readerLaunchAllowed": false
+    },
+    {
+      "index": 25,
+      "id": "tempora:Adv3-1:3:v",
+      "path": "Tempora/Adv3-1.txt",
+      "italianBlob": "858855d57df347c2c1586687696122ab85f69a94",
+      "latinBlob": "2475b14f019b61f777062af2c9dd40bfc66850d4",
+      "status": "METADATA_ONLY",
+      "cells": [
+        {
+          "key": "Introitus",
+          "itState": "ABSENT",
+          "latinState": "ABSENT",
+          "itLines": null,
+          "latinLines": null,
+          "referenceDiff": false,
+          "directiveDiff": false,
+          "editorialDraft": false
+        },
+        {
+          "key": "Oratio",
+          "itState": "ABSENT",
+          "latinState": "ABSENT",
+          "itLines": null,
+          "latinLines": null,
+          "referenceDiff": false,
+          "directiveDiff": false,
+          "editorialDraft": false
+        },
+        {
+          "key": "Lectio",
+          "itState": "ABSENT",
+          "latinState": "ABSENT",
+          "itLines": null,
+          "latinLines": null,
+          "referenceDiff": false,
+          "directiveDiff": false,
+          "editorialDraft": false
+        },
+        {
+          "key": "Graduale",
+          "itState": "ABSENT",
+          "latinState": "ABSENT",
+          "itLines": null,
+          "latinLines": null,
+          "referenceDiff": false,
+          "directiveDiff": false,
+          "editorialDraft": false
+        },
+        {
+          "key": "Evangelium",
+          "itState": "ABSENT",
+          "latinState": "ABSENT",
+          "itLines": null,
+          "latinLines": null,
+          "referenceDiff": false,
+          "directiveDiff": false,
+          "editorialDraft": false
+        },
+        {
+          "key": "Offertorium",
+          "itState": "ABSENT",
+          "latinState": "ABSENT",
+          "itLines": null,
+          "latinLines": null,
+          "referenceDiff": false,
+          "directiveDiff": false,
+          "editorialDraft": false
+        },
+        {
+          "key": "Secreta",
+          "itState": "ABSENT",
+          "latinState": "ABSENT",
+          "itLines": null,
+          "latinLines": null,
+          "referenceDiff": false,
+          "directiveDiff": false,
+          "editorialDraft": false
+        },
+        {
+          "key": "Communio",
+          "itState": "ABSENT",
+          "latinState": "ABSENT",
+          "itLines": null,
+          "latinLines": null,
+          "referenceDiff": false,
+          "directiveDiff": false,
+          "editorialDraft": false
+        },
+        {
+          "key": "Postcommunio",
+          "itState": "ABSENT",
+          "latinState": "ABSENT",
+          "itLines": null,
+          "latinLines": null,
+          "referenceDiff": false,
+          "directiveDiff": false,
+          "editorialDraft": false
+        }
+      ],
+      "flags": [
+        "LATIN_INHERITANCE_RULE_NOT_AUTHORIZED_BY_THIS_LEDGER"
+      ],
+      "editorialDraftSections": 0,
+      "held": [],
+      "readerLaunchAllowed": false
+    },
+    {
+      "index": 27,
+      "id": "tempora:Adv3-2:3:v",
+      "path": "Tempora/Adv3-2.txt",
+      "italianBlob": "ec80e34ded342ab2e24c9cf2dd871334f3d81a4e",
+      "latinBlob": "e52a996bd54505ee03e3a7a6e4fa62d45b4eba49",
+      "status": "METADATA_ONLY",
+      "cells": [
+        {
+          "key": "Introitus",
+          "itState": "ABSENT",
+          "latinState": "ABSENT",
+          "itLines": null,
+          "latinLines": null,
+          "referenceDiff": false,
+          "directiveDiff": false,
+          "editorialDraft": false
+        },
+        {
+          "key": "Oratio",
+          "itState": "ABSENT",
+          "latinState": "ABSENT",
+          "itLines": null,
+          "latinLines": null,
+          "referenceDiff": false,
+          "directiveDiff": false,
+          "editorialDraft": false
+        },
+        {
+          "key": "Lectio",
+          "itState": "ABSENT",
+          "latinState": "ABSENT",
+          "itLines": null,
+          "latinLines": null,
+          "referenceDiff": false,
+          "directiveDiff": false,
+          "editorialDraft": false
+        },
+        {
+          "key": "Graduale",
+          "itState": "ABSENT",
+          "latinState": "ABSENT",
+          "itLines": null,
+          "latinLines": null,
+          "referenceDiff": false,
+          "directiveDiff": false,
+          "editorialDraft": false
+        },
+        {
+          "key": "Evangelium",
+          "itState": "ABSENT",
+          "latinState": "ABSENT",
+          "itLines": null,
+          "latinLines": null,
+          "referenceDiff": false,
+          "directiveDiff": false,
+          "editorialDraft": false
+        },
+        {
+          "key": "Offertorium",
+          "itState": "ABSENT",
+          "latinState": "ABSENT",
+          "itLines": null,
+          "latinLines": null,
+          "referenceDiff": false,
+          "directiveDiff": false,
+          "editorialDraft": false
+        },
+        {
+          "key": "Secreta",
+          "itState": "ABSENT",
+          "latinState": "ABSENT",
+          "itLines": null,
+          "latinLines": null,
+          "referenceDiff": false,
+          "directiveDiff": false,
+          "editorialDraft": false
+        },
+        {
+          "key": "Communio",
+          "itState": "ABSENT",
+          "latinState": "ABSENT",
+          "itLines": null,
+          "latinLines": null,
+          "referenceDiff": false,
+          "directiveDiff": false,
+          "editorialDraft": false
+        },
+        {
+          "key": "Postcommunio",
+          "itState": "ABSENT",
+          "latinState": "ABSENT",
+          "itLines": null,
+          "latinLines": null,
+          "referenceDiff": false,
+          "directiveDiff": false,
+          "editorialDraft": false
+        }
+      ],
+      "flags": [
+        "LATIN_INHERITANCE_RULE_NOT_AUTHORIZED_BY_THIS_LEDGER"
+      ],
+      "editorialDraftSections": 0,
+      "held": [],
+      "readerLaunchAllowed": false
+    },
+    {
+      "index": 28,
+      "id": "tempora:Adv3-3:2:v",
+      "path": "Tempora/Adv3-3.txt",
+      "italianBlob": "c5d14dbfcb3c2084d65a9d6a14139165bc8f8e9d",
+      "latinBlob": "bf00640c4231aa6382e1fd18ea3fa2a650559e5b",
+      "status": "NINE_SECTIONS_PRESENT_NOT_QUALIFIED",
+      "cells": [
+        {
+          "key": "Introitus",
+          "itState": "TEXT_PRESENT",
+          "latinState": "TEXT_PRESENT",
+          "itLines": [
+            4,
+            11
+          ],
+          "latinLines": [
+            16,
+            23
+          ],
+          "referenceDiff": false,
+          "directiveDiff": false,
+          "editorialDraft": false
+        },
+        {
+          "key": "Oratio",
+          "itState": "TEXT_PRESENT",
+          "latinState": "TEXT_PRESENT",
+          "itLines": [
+            27,
+            30
+          ],
+          "latinLines": [
+            39,
+            42
+          ],
+          "referenceDiff": false,
+          "directiveDiff": false,
+          "editorialDraft": false
+        },
+        {
+          "key": "Lectio",
+          "itState": "TEXT_PRESENT",
+          "latinState": "TEXT_PRESENT",
+          "itLines": [
+            31,
+            35
+          ],
+          "latinLines": [
+            43,
+            47
+          ],
+          "referenceDiff": false,
+          "directiveDiff": false,
+          "editorialDraft": false
+        },
+        {
+          "key": "Graduale",
+          "itState": "TEXT_PRESENT",
+          "latinState": "TEXT_PRESENT",
+          "itLines": [
+            36,
+            40
+          ],
+          "latinLines": [
+            48,
+            52
+          ],
+          "referenceDiff": false,
+          "directiveDiff": false,
+          "editorialDraft": false
+        },
+        {
+          "key": "Evangelium",
+          "itState": "TEXT_PRESENT",
+          "latinState": "TEXT_PRESENT",
+          "itLines": [
+            41,
+            45
+          ],
+          "latinLines": [
+            53,
+            57
+          ],
+          "referenceDiff": false,
+          "directiveDiff": false,
+          "editorialDraft": false
+        },
+        {
+          "key": "Offertorium",
+          "itState": "TEXT_PRESENT",
+          "latinState": "TEXT_PRESENT",
+          "itLines": [
+            46,
+            49
+          ],
+          "latinLines": [
+            58,
+            61
+          ],
+          "referenceDiff": false,
+          "directiveDiff": false,
+          "editorialDraft": false
+        },
+        {
+          "key": "Secreta",
+          "itState": "TEXT_PRESENT",
+          "latinState": "TEXT_PRESENT",
+          "itLines": [
+            50,
+            53
+          ],
+          "latinLines": [
+            62,
+            65
+          ],
+          "referenceDiff": false,
+          "directiveDiff": false,
+          "editorialDraft": false
+        },
+        {
+          "key": "Communio",
+          "itState": "TEXT_PRESENT",
+          "latinState": "REDIRECT",
+          "itLines": [
+            54,
+            57
+          ],
+          "latinLines": [
+            66,
+            68
+          ],
+          "referenceDiff": true,
+          "directiveDiff": true,
+          "editorialDraft": false
+        },
+        {
+          "key": "Postcommunio",
+          "itState": "TEXT_PRESENT",
+          "latinState": "TEXT_PRESENT",
+          "itLines": [
+            58,
+            61
+          ],
+          "latinLines": [
+            69,
+            72
+          ],
+          "referenceDiff": false,
+          "directiveDiff": false,
+          "editorialDraft": false
+        }
+      ],
+      "flags": [
+        "REFERENCE_METADATA_DIFF",
+        "DIRECTIVE_DIFF",
+        "EMBER_SOURCE_ORDER_REVIEW"
+      ],
+      "editorialDraftSections": 0,
+      "held": [],
+      "readerLaunchAllowed": false
+    },
+    {
+      "index": 26,
+      "id": "sancti:12-16:3:r",
+      "path": "Sancti/12-16.txt",
+      "italianBlob": "87e4fd54e946c187f70e56d71b7e3616a6b3a143",
+      "latinBlob": "0ed3d86e04a470a7401cc1fc83c2f48d243b4270",
+      "status": "METADATA_ONLY",
+      "cells": [
+        {
+          "key": "Introitus",
+          "itState": "ABSENT",
+          "latinState": "ABSENT",
+          "itLines": null,
+          "latinLines": null,
+          "referenceDiff": false,
+          "directiveDiff": false,
+          "editorialDraft": false
+        },
+        {
+          "key": "Oratio",
+          "itState": "ABSENT",
+          "latinState": "ABSENT",
+          "itLines": null,
+          "latinLines": null,
+          "referenceDiff": false,
+          "directiveDiff": false,
+          "editorialDraft": false
+        },
+        {
+          "key": "Lectio",
+          "itState": "ABSENT",
+          "latinState": "ABSENT",
+          "itLines": null,
+          "latinLines": null,
+          "referenceDiff": false,
+          "directiveDiff": false,
+          "editorialDraft": false
+        },
+        {
+          "key": "Graduale",
+          "itState": "ABSENT",
+          "latinState": "ABSENT",
+          "itLines": null,
+          "latinLines": null,
+          "referenceDiff": false,
+          "directiveDiff": false,
+          "editorialDraft": false
+        },
+        {
+          "key": "Evangelium",
+          "itState": "ABSENT",
+          "latinState": "ABSENT",
+          "itLines": null,
+          "latinLines": null,
+          "referenceDiff": false,
+          "directiveDiff": false,
+          "editorialDraft": false
+        },
+        {
+          "key": "Offertorium",
+          "itState": "ABSENT",
+          "latinState": "ABSENT",
+          "itLines": null,
+          "latinLines": null,
+          "referenceDiff": false,
+          "directiveDiff": false,
+          "editorialDraft": false
+        },
+        {
+          "key": "Secreta",
+          "itState": "ABSENT",
+          "latinState": "ABSENT",
+          "itLines": null,
+          "latinLines": null,
+          "referenceDiff": false,
+          "directiveDiff": false,
+          "editorialDraft": false
+        },
+        {
+          "key": "Communio",
+          "itState": "ABSENT",
+          "latinState": "ABSENT",
+          "itLines": null,
+          "latinLines": null,
+          "referenceDiff": false,
+          "directiveDiff": false,
+          "editorialDraft": false
+        },
+        {
+          "key": "Postcommunio",
+          "itState": "ABSENT",
+          "latinState": "ABSENT",
+          "itLines": null,
+          "latinLines": null,
+          "referenceDiff": false,
+          "directiveDiff": false,
+          "editorialDraft": false
+        }
+      ],
+      "flags": [],
+      "editorialDraftSections": 0,
+      "held": [],
+      "readerLaunchAllowed": false
+    },
+    {
+      "index": 29,
+      "id": "tempora:Adv3-4:2:v",
+      "path": "Tempora/Adv3-4.txt",
+      "italianBlob": "b62a218b9de3855081755ce6f401681d7e34fc2d",
+      "latinBlob": "1bb3c2b1eae2b313519edf387e3daa2bff361ddb",
+      "status": "METADATA_ONLY",
+      "cells": [
+        {
+          "key": "Introitus",
+          "itState": "ABSENT",
+          "latinState": "ABSENT",
+          "itLines": null,
+          "latinLines": null,
+          "referenceDiff": false,
+          "directiveDiff": false,
+          "editorialDraft": false
+        },
+        {
+          "key": "Oratio",
+          "itState": "ABSENT",
+          "latinState": "ABSENT",
+          "itLines": null,
+          "latinLines": null,
+          "referenceDiff": false,
+          "directiveDiff": false,
+          "editorialDraft": false
+        },
+        {
+          "key": "Lectio",
+          "itState": "ABSENT",
+          "latinState": "ABSENT",
+          "itLines": null,
+          "latinLines": null,
+          "referenceDiff": false,
+          "directiveDiff": false,
+          "editorialDraft": false
+        },
+        {
+          "key": "Graduale",
+          "itState": "ABSENT",
+          "latinState": "ABSENT",
+          "itLines": null,
+          "latinLines": null,
+          "referenceDiff": false,
+          "directiveDiff": false,
+          "editorialDraft": false
+        },
+        {
+          "key": "Evangelium",
+          "itState": "ABSENT",
+          "latinState": "ABSENT",
+          "itLines": null,
+          "latinLines": null,
+          "referenceDiff": false,
+          "directiveDiff": false,
+          "editorialDraft": false
+        },
+        {
+          "key": "Offertorium",
+          "itState": "ABSENT",
+          "latinState": "ABSENT",
+          "itLines": null,
+          "latinLines": null,
+          "referenceDiff": false,
+          "directiveDiff": false,
+          "editorialDraft": false
+        },
+        {
+          "key": "Secreta",
+          "itState": "ABSENT",
+          "latinState": "ABSENT",
+          "itLines": null,
+          "latinLines": null,
+          "referenceDiff": false,
+          "directiveDiff": false,
+          "editorialDraft": false
+        },
+        {
+          "key": "Communio",
+          "itState": "ABSENT",
+          "latinState": "ABSENT",
+          "itLines": null,
+          "latinLines": null,
+          "referenceDiff": false,
+          "directiveDiff": false,
+          "editorialDraft": false
+        },
+        {
+          "key": "Postcommunio",
+          "itState": "ABSENT",
+          "latinState": "ABSENT",
+          "itLines": null,
+          "latinLines": null,
+          "referenceDiff": false,
+          "directiveDiff": false,
+          "editorialDraft": false
+        }
+      ],
+      "flags": [
+        "LATIN_INHERITANCE_RULE_NOT_AUTHORIZED_BY_THIS_LEDGER"
+      ],
+      "editorialDraftSections": 0,
+      "held": [],
+      "readerLaunchAllowed": false
+    },
+    {
+      "index": 30,
+      "id": "tempora:Adv3-5:2:v",
+      "path": "Tempora/Adv3-5.txt",
+      "italianBlob": "34374db51dca43dbf8737f72d511f1794e738d75",
+      "latinBlob": "4f4b48133ca37c704583f642a00a840d9f1be52f",
+      "status": "NINE_SECTIONS_PRESENT_NOT_QUALIFIED",
+      "cells": [
+        {
+          "key": "Introitus",
+          "itState": "TEXT_PRESENT",
+          "latinState": "TEXT_PRESENT",
+          "itLines": [
+            4,
+            11
+          ],
+          "latinLines": [
+            15,
+            22
+          ],
+          "referenceDiff": false,
+          "directiveDiff": false,
+          "editorialDraft": false
+        },
+        {
+          "key": "Oratio",
+          "itState": "TEXT_PRESENT",
+          "latinState": "TEXT_PRESENT",
+          "itLines": [
+            12,
+            15
+          ],
+          "latinLines": [
+            23,
+            26
+          ],
+          "referenceDiff": false,
+          "directiveDiff": false,
+          "editorialDraft": false
+        },
+        {
+          "key": "Lectio",
+          "itState": "TEXT_PRESENT",
+          "latinState": "TEXT_PRESENT",
+          "itLines": [
+            16,
+            20
+          ],
+          "latinLines": [
+            27,
+            31
+          ],
+          "referenceDiff": false,
+          "directiveDiff": false,
+          "editorialDraft": false
+        },
+        {
+          "key": "Graduale",
+          "itState": "TEXT_PRESENT",
+          "latinState": "TEXT_PRESENT",
+          "itLines": [
+            21,
+            25
+          ],
+          "latinLines": [
+            32,
+            36
+          ],
+          "referenceDiff": false,
+          "directiveDiff": false,
+          "editorialDraft": false
+        },
+        {
+          "key": "Evangelium",
+          "itState": "TEXT_PRESENT",
+          "latinState": "TEXT_PRESENT",
+          "itLines": [
+            26,
+            30
+          ],
+          "latinLines": [
+            37,
+            41
+          ],
+          "referenceDiff": false,
+          "directiveDiff": false,
+          "editorialDraft": false
+        },
+        {
+          "key": "Offertorium",
+          "itState": "TEXT_PRESENT",
+          "latinState": "REDIRECT",
+          "itLines": [
+            31,
+            34
+          ],
+          "latinLines": [
+            42,
+            44
+          ],
+          "referenceDiff": true,
+          "directiveDiff": true,
+          "editorialDraft": false
+        },
+        {
+          "key": "Secreta",
+          "itState": "TEXT_PRESENT",
+          "latinState": "TEXT_PRESENT",
+          "itLines": [
+            35,
+            38
+          ],
+          "latinLines": [
+            45,
+            48
+          ],
+          "referenceDiff": false,
+          "directiveDiff": false,
+          "editorialDraft": false
+        },
+        {
+          "key": "Communio",
+          "itState": "TEXT_PRESENT",
+          "latinState": "TEXT_PRESENT",
+          "itLines": [
+            39,
+            42
+          ],
+          "latinLines": [
+            49,
+            52
+          ],
+          "referenceDiff": true,
+          "directiveDiff": false,
+          "editorialDraft": false
+        },
+        {
+          "key": "Postcommunio",
+          "itState": "TEXT_PRESENT",
+          "latinState": "TEXT_PRESENT",
+          "itLines": [
+            43,
+            46
+          ],
+          "latinLines": [
+            53,
+            56
+          ],
+          "referenceDiff": false,
+          "directiveDiff": false,
+          "editorialDraft": false
+        }
+      ],
+      "flags": [
+        "REFERENCE_METADATA_DIFF",
+        "DIRECTIVE_DIFF"
+      ],
+      "editorialDraftSections": 0,
+      "held": [],
+      "readerLaunchAllowed": false
+    },
+    {
+      "index": 31,
+      "id": "tempora:Adv3-6:2:v",
+      "path": "Tempora/Adv3-6.txt",
+      "italianBlob": "e44686c4e4c635b182457881fdf2d5d570ed649e",
+      "latinBlob": "6abd2214a11f0ed3ec809ed586ee4f1005c80321",
+      "status": "NINE_SECTIONS_PRESENT_NOT_QUALIFIED",
+      "cells": [
+        {
+          "key": "Introitus",
+          "itState": "TEXT_PRESENT",
+          "latinState": "TEXT_PRESENT",
+          "itLines": [
+            4,
+            11
+          ],
+          "latinLines": [
+            16,
+            23
+          ],
+          "referenceDiff": false,
+          "directiveDiff": false,
+          "editorialDraft": false
+        },
+        {
+          "key": "Oratio",
+          "itState": "TEXT_PRESENT",
+          "latinState": "TEXT_PRESENT",
+          "itLines": [
+            86,
+            89
+          ],
+          "latinLines": [
+            90,
+            93
+          ],
+          "referenceDiff": false,
+          "directiveDiff": false,
+          "editorialDraft": false
+        },
+        {
+          "key": "Lectio",
+          "itState": "TEXT_PRESENT",
+          "latinState": "TEXT_PRESENT",
+          "itLines": [
+            90,
+            94
+          ],
+          "latinLines": [
+            94,
+            98
+          ],
+          "referenceDiff": false,
+          "directiveDiff": false,
+          "editorialDraft": false
+        },
+        {
+          "key": "Graduale",
+          "itState": "TEXT_PRESENT",
+          "latinState": "TEXT_PRESENT",
+          "itLines": [
+            95,
+            100
+          ],
+          "latinLines": [
+            99,
+            104
+          ],
+          "referenceDiff": false,
+          "directiveDiff": false,
+          "editorialDraft": false
+        },
+        {
+          "key": "Evangelium",
+          "itState": "TEXT_PRESENT",
+          "latinState": "TEXT_PRESENT",
+          "itLines": [
+            101,
+            105
+          ],
+          "latinLines": [
+            105,
+            109
+          ],
+          "referenceDiff": false,
+          "directiveDiff": false,
+          "editorialDraft": false
+        },
+        {
+          "key": "Offertorium",
+          "itState": "TEXT_PRESENT",
+          "latinState": "TEXT_PRESENT",
+          "itLines": [
+            106,
+            109
+          ],
+          "latinLines": [
+            110,
+            113
+          ],
+          "referenceDiff": false,
+          "directiveDiff": false,
+          "editorialDraft": false
+        },
+        {
+          "key": "Secreta",
+          "itState": "TEXT_PRESENT",
+          "latinState": "TEXT_PRESENT",
+          "itLines": [
+            110,
+            113
+          ],
+          "latinLines": [
+            114,
+            117
+          ],
+          "referenceDiff": false,
+          "directiveDiff": false,
+          "editorialDraft": false
+        },
+        {
+          "key": "Communio",
+          "itState": "TEXT_PRESENT",
+          "latinState": "TEXT_PRESENT",
+          "itLines": [
+            114,
+            117
+          ],
+          "latinLines": [
+            118,
+            121
+          ],
+          "referenceDiff": false,
+          "directiveDiff": false,
+          "editorialDraft": false
+        },
+        {
+          "key": "Postcommunio",
+          "itState": "TEXT_PRESENT",
+          "latinState": "TEXT_PRESENT",
+          "itLines": [
+            118,
+            121
+          ],
+          "latinLines": [
+            122,
+            125
+          ],
+          "referenceDiff": false,
+          "directiveDiff": false,
+          "editorialDraft": false
+        }
+      ],
+      "flags": [
+        "EMBER_SOURCE_ORDER_REVIEW"
+      ],
+      "editorialDraftSections": 0,
+      "held": [],
+      "readerLaunchAllowed": false
+    },
+    {
+      "index": 32,
+      "id": "tempora:Adv4-0:1:v",
+      "path": "Tempora/Adv4-0.txt",
+      "italianBlob": "51147cbf00b0962ebad786e56f4199e1027a1dcf",
+      "latinBlob": "2b9698e67af701d12e12609e64f1d68dc52b6700",
+      "status": "NINE_SECTIONS_PRESENT_NOT_QUALIFIED",
+      "cells": [
+        {
+          "key": "Introitus",
+          "itState": "TEXT_PRESENT",
+          "latinState": "TEXT_PRESENT",
+          "itLines": [
+            4,
+            11
+          ],
+          "latinLines": [
+            18,
+            25
+          ],
+          "referenceDiff": false,
+          "directiveDiff": false,
+          "editorialDraft": false
+        },
+        {
+          "key": "Oratio",
+          "itState": "TEXT_PRESENT",
+          "latinState": "TEXT_PRESENT",
+          "itLines": [
+            12,
+            15
+          ],
+          "latinLines": [
+            26,
+            29
+          ],
+          "referenceDiff": false,
+          "directiveDiff": false,
+          "editorialDraft": false
+        },
+        {
+          "key": "Lectio",
+          "itState": "TEXT_PRESENT",
+          "latinState": "TEXT_PRESENT",
+          "itLines": [
+            16,
+            20
+          ],
+          "latinLines": [
+            30,
+            34
+          ],
+          "referenceDiff": false,
+          "directiveDiff": false,
+          "editorialDraft": false
+        },
+        {
+          "key": "Graduale",
+          "itState": "TEXT_PRESENT",
+          "latinState": "TEXT_PRESENT",
+          "itLines": [
+            21,
+            26
+          ],
+          "latinLines": [
+            35,
+            40
+          ],
+          "referenceDiff": false,
+          "directiveDiff": false,
+          "editorialDraft": false
+        },
+        {
+          "key": "Evangelium",
+          "itState": "TEXT_PRESENT",
+          "latinState": "REDIRECT",
+          "itLines": [
+            32,
+            36
+          ],
+          "latinLines": [
+            46,
+            48
+          ],
+          "referenceDiff": true,
+          "directiveDiff": true,
+          "editorialDraft": false
+        },
+        {
+          "key": "Offertorium",
+          "itState": "TEXT_PRESENT",
+          "latinState": "TEXT_PRESENT",
+          "itLines": [
+            37,
+            40
+          ],
+          "latinLines": [
+            49,
+            52
+          ],
+          "referenceDiff": false,
+          "directiveDiff": false,
+          "editorialDraft": false
+        },
+        {
+          "key": "Secreta",
+          "itState": "TEXT_PRESENT",
+          "latinState": "REDIRECT",
+          "itLines": [
+            41,
+            44
+          ],
+          "latinLines": [
+            53,
+            55
+          ],
+          "referenceDiff": false,
+          "directiveDiff": true,
+          "editorialDraft": false
+        },
+        {
+          "key": "Communio",
+          "itState": "TEXT_PRESENT",
+          "latinState": "REDIRECT",
+          "itLines": [
+            45,
+            48
+          ],
+          "latinLines": [
+            56,
+            58
+          ],
+          "referenceDiff": true,
+          "directiveDiff": true,
+          "editorialDraft": false
+        },
+        {
+          "key": "Postcommunio",
+          "itState": "TEXT_PRESENT",
+          "latinState": "TEXT_PRESENT",
+          "itLines": [
+            49,
+            52
+          ],
+          "latinLines": [
+            59,
+            62
+          ],
+          "referenceDiff": false,
+          "directiveDiff": false,
+          "editorialDraft": false
+        }
+      ],
+      "flags": [
+        "REFERENCE_METADATA_DIFF",
+        "DIRECTIVE_DIFF"
+      ],
+      "editorialDraftSections": 0,
+      "held": [],
+      "readerLaunchAllowed": false
+    },
+    {
+      "index": 418,
+      "id": "sancti:12-21:2:r",
+      "path": "Sancti/12-21.txt",
+      "italianBlob": "6698bf2e45f9d37d674d1b3892d633517688d86d",
+      "latinBlob": "1ee6c3c713cceb48750864a6764aa7e355481ee9",
+      "status": "NINE_SECTIONS_PRESENT_NOT_QUALIFIED",
+      "cells": [
+        {
+          "key": "Introitus",
+          "itState": "TEXT_PRESENT",
+          "latinState": "REDIRECT",
+          "itLines": [
+            4,
+            11
+          ],
+          "latinLines": [
+            16,
+            18
+          ],
+          "referenceDiff": true,
+          "directiveDiff": true,
+          "editorialDraft": false
+        },
+        {
+          "key": "Oratio",
+          "itState": "TEXT_PRESENT",
+          "latinState": "TEXT_PRESENT",
+          "itLines": [
+            12,
+            15
+          ],
+          "latinLines": [
+            19,
+            22
+          ],
+          "referenceDiff": false,
+          "directiveDiff": false,
+          "editorialDraft": false
+        },
+        {
+          "key": "Lectio",
+          "itState": "TEXT_PRESENT",
+          "latinState": "TEXT_PRESENT",
+          "itLines": [
+            16,
+            20
+          ],
+          "latinLines": [
+            23,
+            27
+          ],
+          "referenceDiff": false,
+          "directiveDiff": false,
+          "editorialDraft": false
+        },
+        {
+          "key": "Graduale",
+          "itState": "TEXT_PRESENT",
+          "latinState": "TEXT_PRESENT",
+          "itLines": [
+            21,
+            27
+          ],
+          "latinLines": [
+            28,
+            34
+          ],
+          "referenceDiff": false,
+          "directiveDiff": false,
+          "editorialDraft": false
+        },
+        {
+          "key": "Evangelium",
+          "itState": "TEXT_PRESENT",
+          "latinState": "TEXT_PRESENT",
+          "itLines": [
+            41,
+            45
+          ],
+          "latinLines": [
+            48,
+            52
+          ],
+          "referenceDiff": false,
+          "directiveDiff": false,
+          "editorialDraft": false
+        },
+        {
+          "key": "Offertorium",
+          "itState": "TEXT_PRESENT",
+          "latinState": "REDIRECT",
+          "itLines": [
+            46,
+            49
+          ],
+          "latinLines": [
+            53,
+            55
+          ],
+          "referenceDiff": true,
+          "directiveDiff": true,
+          "editorialDraft": false
+        },
+        {
+          "key": "Secreta",
+          "itState": "TEXT_PRESENT",
+          "latinState": "TEXT_PRESENT",
+          "itLines": [
+            50,
+            53
+          ],
+          "latinLines": [
+            56,
+            59
+          ],
+          "referenceDiff": false,
+          "directiveDiff": false,
+          "editorialDraft": false
+        },
+        {
+          "key": "Communio",
+          "itState": "TEXT_PRESENT",
+          "latinState": "REDIRECT",
+          "itLines": [
+            54,
+            57
+          ],
+          "latinLines": [
+            60,
+            62
+          ],
+          "referenceDiff": true,
+          "directiveDiff": true,
+          "editorialDraft": false
+        },
+        {
+          "key": "Postcommunio",
+          "itState": "TEXT_PRESENT",
+          "latinState": "TEXT_PRESENT",
+          "itLines": [
+            58,
+            61
+          ],
+          "latinLines": [
+            63,
+            66
+          ],
+          "referenceDiff": false,
+          "directiveDiff": false,
+          "editorialDraft": false
+        }
+      ],
+      "flags": [
+        "REFERENCE_METADATA_DIFF",
+        "DIRECTIVE_DIFF"
+      ],
+      "editorialDraftSections": 0,
+      "held": [],
+      "readerLaunchAllowed": false
+    },
+    {
+      "index": 33,
+      "id": "tempora:Adv4-1:2:v",
+      "path": "Tempora/Adv4-1.txt",
+      "italianBlob": "52e71f2be7440b55991f2a6d41fcb33f4ed10364",
+      "latinBlob": "e176f05b730784e18856f64522b7295794a94c57",
+      "status": "METADATA_ONLY",
+      "cells": [
+        {
+          "key": "Introitus",
+          "itState": "ABSENT",
+          "latinState": "ABSENT",
+          "itLines": null,
+          "latinLines": null,
+          "referenceDiff": false,
+          "directiveDiff": false,
+          "editorialDraft": false
+        },
+        {
+          "key": "Oratio",
+          "itState": "ABSENT",
+          "latinState": "ABSENT",
+          "itLines": null,
+          "latinLines": null,
+          "referenceDiff": false,
+          "directiveDiff": false,
+          "editorialDraft": false
+        },
+        {
+          "key": "Lectio",
+          "itState": "ABSENT",
+          "latinState": "ABSENT",
+          "itLines": null,
+          "latinLines": null,
+          "referenceDiff": false,
+          "directiveDiff": false,
+          "editorialDraft": false
+        },
+        {
+          "key": "Graduale",
+          "itState": "ABSENT",
+          "latinState": "ABSENT",
+          "itLines": null,
+          "latinLines": null,
+          "referenceDiff": false,
+          "directiveDiff": false,
+          "editorialDraft": false
+        },
+        {
+          "key": "Evangelium",
+          "itState": "ABSENT",
+          "latinState": "ABSENT",
+          "itLines": null,
+          "latinLines": null,
+          "referenceDiff": false,
+          "directiveDiff": false,
+          "editorialDraft": false
+        },
+        {
+          "key": "Offertorium",
+          "itState": "ABSENT",
+          "latinState": "ABSENT",
+          "itLines": null,
+          "latinLines": null,
+          "referenceDiff": false,
+          "directiveDiff": false,
+          "editorialDraft": false
+        },
+        {
+          "key": "Secreta",
+          "itState": "ABSENT",
+          "latinState": "ABSENT",
+          "itLines": null,
+          "latinLines": null,
+          "referenceDiff": false,
+          "directiveDiff": false,
+          "editorialDraft": false
+        },
+        {
+          "key": "Communio",
+          "itState": "ABSENT",
+          "latinState": "ABSENT",
+          "itLines": null,
+          "latinLines": null,
+          "referenceDiff": false,
+          "directiveDiff": false,
+          "editorialDraft": false
+        },
+        {
+          "key": "Postcommunio",
+          "itState": "ABSENT",
+          "latinState": "ABSENT",
+          "itLines": null,
+          "latinLines": null,
+          "referenceDiff": false,
+          "directiveDiff": false,
+          "editorialDraft": false
+        }
+      ],
+      "flags": [
+        "LATIN_INHERITANCE_RULE_NOT_AUTHORIZED_BY_THIS_LEDGER"
+      ],
+      "editorialDraftSections": 0,
+      "held": [],
+      "readerLaunchAllowed": false
+    },
+    {
+      "index": 34,
+      "id": "tempora:Adv4-2:2:v",
+      "path": "Tempora/Adv4-2.txt",
+      "italianBlob": "2657c2af19005fdd217ad075866242c4c5fd0507",
+      "latinBlob": "13cfc9b5ff825ad540727cf6c408e05e34382ab1",
+      "status": "METADATA_ONLY",
+      "cells": [
+        {
+          "key": "Introitus",
+          "itState": "ABSENT",
+          "latinState": "ABSENT",
+          "itLines": null,
+          "latinLines": null,
+          "referenceDiff": false,
+          "directiveDiff": false,
+          "editorialDraft": false
+        },
+        {
+          "key": "Oratio",
+          "itState": "ABSENT",
+          "latinState": "ABSENT",
+          "itLines": null,
+          "latinLines": null,
+          "referenceDiff": false,
+          "directiveDiff": false,
+          "editorialDraft": false
+        },
+        {
+          "key": "Lectio",
+          "itState": "ABSENT",
+          "latinState": "ABSENT",
+          "itLines": null,
+          "latinLines": null,
+          "referenceDiff": false,
+          "directiveDiff": false,
+          "editorialDraft": false
+        },
+        {
+          "key": "Graduale",
+          "itState": "ABSENT",
+          "latinState": "ABSENT",
+          "itLines": null,
+          "latinLines": null,
+          "referenceDiff": false,
+          "directiveDiff": false,
+          "editorialDraft": false
+        },
+        {
+          "key": "Evangelium",
+          "itState": "ABSENT",
+          "latinState": "ABSENT",
+          "itLines": null,
+          "latinLines": null,
+          "referenceDiff": false,
+          "directiveDiff": false,
+          "editorialDraft": false
+        },
+        {
+          "key": "Offertorium",
+          "itState": "ABSENT",
+          "latinState": "ABSENT",
+          "itLines": null,
+          "latinLines": null,
+          "referenceDiff": false,
+          "directiveDiff": false,
+          "editorialDraft": false
+        },
+        {
+          "key": "Secreta",
+          "itState": "ABSENT",
+          "latinState": "ABSENT",
+          "itLines": null,
+          "latinLines": null,
+          "referenceDiff": false,
+          "directiveDiff": false,
+          "editorialDraft": false
+        },
+        {
+          "key": "Communio",
+          "itState": "ABSENT",
+          "latinState": "ABSENT",
+          "itLines": null,
+          "latinLines": null,
+          "referenceDiff": false,
+          "directiveDiff": false,
+          "editorialDraft": false
+        },
+        {
+          "key": "Postcommunio",
+          "itState": "ABSENT",
+          "latinState": "ABSENT",
+          "itLines": null,
+          "latinLines": null,
+          "referenceDiff": false,
+          "directiveDiff": false,
+          "editorialDraft": false
+        }
+      ],
+      "flags": [
+        "LATIN_INHERITANCE_RULE_NOT_AUTHORIZED_BY_THIS_LEDGER"
+      ],
+      "editorialDraftSections": 0,
+      "held": [],
+      "readerLaunchAllowed": false
+    },
+    {
+      "index": 419,
+      "id": "tempora:Adv4-3:2:v",
+      "path": "Tempora/Adv4-3.txt",
+      "italianBlob": "253419764725da14f2dd54433e8025507a759723",
+      "latinBlob": "12a97219b383ebde9593c3fd4b7517760970fecf",
+      "status": "METADATA_ONLY",
+      "cells": [
+        {
+          "key": "Introitus",
+          "itState": "ABSENT",
+          "latinState": "ABSENT",
+          "itLines": null,
+          "latinLines": null,
+          "referenceDiff": false,
+          "directiveDiff": false,
+          "editorialDraft": false
+        },
+        {
+          "key": "Oratio",
+          "itState": "ABSENT",
+          "latinState": "ABSENT",
+          "itLines": null,
+          "latinLines": null,
+          "referenceDiff": false,
+          "directiveDiff": false,
+          "editorialDraft": false
+        },
+        {
+          "key": "Lectio",
+          "itState": "ABSENT",
+          "latinState": "ABSENT",
+          "itLines": null,
+          "latinLines": null,
+          "referenceDiff": false,
+          "directiveDiff": false,
+          "editorialDraft": false
+        },
+        {
+          "key": "Graduale",
+          "itState": "ABSENT",
+          "latinState": "ABSENT",
+          "itLines": null,
+          "latinLines": null,
+          "referenceDiff": false,
+          "directiveDiff": false,
+          "editorialDraft": false
+        },
+        {
+          "key": "Evangelium",
+          "itState": "ABSENT",
+          "latinState": "ABSENT",
+          "itLines": null,
+          "latinLines": null,
+          "referenceDiff": false,
+          "directiveDiff": false,
+          "editorialDraft": false
+        },
+        {
+          "key": "Offertorium",
+          "itState": "ABSENT",
+          "latinState": "ABSENT",
+          "itLines": null,
+          "latinLines": null,
+          "referenceDiff": false,
+          "directiveDiff": false,
+          "editorialDraft": false
+        },
+        {
+          "key": "Secreta",
+          "itState": "ABSENT",
+          "latinState": "ABSENT",
+          "itLines": null,
+          "latinLines": null,
+          "referenceDiff": false,
+          "directiveDiff": false,
+          "editorialDraft": false
+        },
+        {
+          "key": "Communio",
+          "itState": "ABSENT",
+          "latinState": "ABSENT",
+          "itLines": null,
+          "latinLines": null,
+          "referenceDiff": false,
+          "directiveDiff": false,
+          "editorialDraft": false
+        },
+        {
+          "key": "Postcommunio",
+          "itState": "ABSENT",
+          "latinState": "ABSENT",
+          "itLines": null,
+          "latinLines": null,
+          "referenceDiff": false,
+          "directiveDiff": false,
+          "editorialDraft": false
+        }
+      ],
+      "flags": [
+        "LATIN_INHERITANCE_RULE_NOT_AUTHORIZED_BY_THIS_LEDGER"
+      ],
+      "editorialDraftSections": 0,
+      "held": [],
+      "readerLaunchAllowed": false
+    },
+    {
+      "index": 35,
+      "id": "sancti:12-24:1:v",
+      "path": "Sancti/12-24.txt",
+      "italianBlob": "810c5dacbeb8c4b262640d8721e6f7c07666d89d",
+      "latinBlob": "535676c278b543c9edf74b505dd175734aefd6b3",
+      "status": "NINE_SECTIONS_PRESENT_NOT_QUALIFIED",
+      "cells": [
+        {
+          "key": "Introitus",
+          "itState": "TEXT_PRESENT",
+          "latinState": "TEXT_PRESENT",
+          "itLines": [
+            7,
+            14
+          ],
+          "latinLines": [
+            8,
+            15
+          ],
+          "referenceDiff": false,
+          "directiveDiff": false,
+          "editorialDraft": false
+        },
+        {
+          "key": "Oratio",
+          "itState": "TEXT_PRESENT",
+          "latinState": "TEXT_PRESENT",
+          "itLines": [
+            15,
+            18
+          ],
+          "latinLines": [
+            16,
+            19
+          ],
+          "referenceDiff": false,
+          "directiveDiff": false,
+          "editorialDraft": false
+        },
+        {
+          "key": "Lectio",
+          "itState": "TEXT_PRESENT",
+          "latinState": "TEXT_PRESENT",
+          "itLines": [
+            19,
+            23
+          ],
+          "latinLines": [
+            20,
+            24
+          ],
+          "referenceDiff": false,
+          "directiveDiff": false,
+          "editorialDraft": false
+        },
+        {
+          "key": "Graduale",
+          "itState": "TEXT_PRESENT",
+          "latinState": "TEXT_PRESENT",
+          "itLines": [
+            24,
+            30
+          ],
+          "latinLines": [
+            25,
+            30
+          ],
+          "referenceDiff": false,
+          "directiveDiff": false,
+          "editorialDraft": false
+        },
+        {
+          "key": "Evangelium",
+          "itState": "TEXT_PRESENT",
+          "latinState": "REDIRECT",
+          "itLines": [
+            31,
+            35
+          ],
+          "latinLines": [
+            31,
+            33
+          ],
+          "referenceDiff": true,
+          "directiveDiff": true,
+          "editorialDraft": false
+        },
+        {
+          "key": "Offertorium",
+          "itState": "TEXT_PRESENT",
+          "latinState": "TEXT_PRESENT",
+          "itLines": [
+            36,
+            39
+          ],
+          "latinLines": [
+            34,
+            37
+          ],
+          "referenceDiff": false,
+          "directiveDiff": false,
+          "editorialDraft": false
+        },
+        {
+          "key": "Secreta",
+          "itState": "TEXT_PRESENT",
+          "latinState": "TEXT_PRESENT",
+          "itLines": [
+            40,
+            43
+          ],
+          "latinLines": [
+            38,
+            41
+          ],
+          "referenceDiff": false,
+          "directiveDiff": false,
+          "editorialDraft": false
+        },
+        {
+          "key": "Communio",
+          "itState": "TEXT_PRESENT",
+          "latinState": "TEXT_PRESENT",
+          "itLines": [
+            44,
+            47
+          ],
+          "latinLines": [
+            42,
+            45
+          ],
+          "referenceDiff": false,
+          "directiveDiff": false,
+          "editorialDraft": false
+        },
+        {
+          "key": "Postcommunio",
+          "itState": "TEXT_PRESENT",
+          "latinState": "TEXT_PRESENT",
+          "itLines": [
+            48,
+            51
+          ],
+          "latinLines": [
+            46,
+            49
+          ],
+          "referenceDiff": false,
+          "directiveDiff": false,
+          "editorialDraft": false
+        }
+      ],
+      "flags": [
+        "REFERENCE_METADATA_DIFF",
+        "DIRECTIVE_DIFF"
+      ],
+      "editorialDraftSections": 0,
+      "held": [],
+      "readerLaunchAllowed": false
+    },
+    {
+      "index": 36,
+      "id": "sancti:12-25m1:1:w",
+      "path": "Sancti/12-25m1.txt",
+      "italianBlob": "dbfc37452744eb0748cfebbbfcac67f0d5bfe98f",
+      "latinBlob": "7faa8eddd785f773d8776b1161b729b99811d74d",
+      "status": "NINE_SECTIONS_PRESENT_NOT_QUALIFIED",
+      "cells": [
+        {
+          "key": "Introitus",
+          "itState": "TEXT_PRESENT",
+          "latinState": "TEXT_PRESENT",
+          "itLines": [
+            4,
+            11
+          ],
+          "latinLines": [
+            10,
+            17
+          ],
+          "referenceDiff": false,
+          "directiveDiff": false,
+          "editorialDraft": true
+        },
+        {
+          "key": "Oratio",
+          "itState": "TEXT_PRESENT",
+          "latinState": "TEXT_PRESENT",
+          "itLines": [
+            12,
+            15
+          ],
+          "latinLines": [
+            18,
+            21
+          ],
+          "referenceDiff": false,
+          "directiveDiff": false,
+          "editorialDraft": true
+        },
+        {
+          "key": "Lectio",
+          "itState": "TEXT_PRESENT",
+          "latinState": "REDIRECT",
+          "itLines": [
+            16,
+            20
+          ],
+          "latinLines": [
+            22,
+            24
+          ],
+          "referenceDiff": true,
+          "directiveDiff": true,
+          "editorialDraft": true
+        },
+        {
+          "key": "Graduale",
+          "itState": "TEXT_PRESENT",
+          "latinState": "TEXT_PRESENT",
+          "itLines": [
+            21,
+            27
+          ],
+          "latinLines": [
+            25,
+            31
+          ],
+          "referenceDiff": false,
+          "directiveDiff": false,
+          "editorialDraft": true
+        },
+        {
+          "key": "Evangelium",
+          "itState": "TEXT_PRESENT",
+          "latinState": "TEXT_PRESENT",
+          "itLines": [
+            28,
+            32
+          ],
+          "latinLines": [
+            32,
+            36
+          ],
+          "referenceDiff": false,
+          "directiveDiff": false,
+          "editorialDraft": true
+        },
+        {
+          "key": "Offertorium",
+          "itState": "TEXT_PRESENT",
+          "latinState": "TEXT_PRESENT",
+          "itLines": [
+            33,
+            36
+          ],
+          "latinLines": [
+            37,
+            40
+          ],
+          "referenceDiff": false,
+          "directiveDiff": false,
+          "editorialDraft": true
+        },
+        {
+          "key": "Secreta",
+          "itState": "TEXT_PRESENT",
+          "latinState": "TEXT_PRESENT",
+          "itLines": [
+            37,
+            40
+          ],
+          "latinLines": [
+            41,
+            44
+          ],
+          "referenceDiff": false,
+          "directiveDiff": false,
+          "editorialDraft": true
+        },
+        {
+          "key": "Communio",
+          "itState": "TEXT_PRESENT",
+          "latinState": "TEXT_PRESENT",
+          "itLines": [
+            41,
+            44
+          ],
+          "latinLines": [
+            45,
+            48
+          ],
+          "referenceDiff": false,
+          "directiveDiff": false,
+          "editorialDraft": true
+        },
+        {
+          "key": "Postcommunio",
+          "itState": "TEXT_PRESENT",
+          "latinState": "TEXT_PRESENT",
+          "itLines": [
+            45,
+            48
+          ],
+          "latinLines": [
+            49,
+            52
+          ],
+          "referenceDiff": false,
+          "directiveDiff": false,
+          "editorialDraft": true
+        }
+      ],
+      "flags": [
+        "REFERENCE_METADATA_DIFF",
+        "DIRECTIVE_DIFF"
+      ],
+      "editorialDraftSections": 9,
+      "held": [],
+      "readerLaunchAllowed": false
+    },
+    {
+      "index": 37,
+      "id": "sancti:12-25m2:1:w",
+      "path": "Sancti/12-25m2.txt",
+      "italianBlob": "b623c42c70bcf88dff57fd8a2a1c756d6b610701",
+      "latinBlob": "e9c7579c692cee14c9f3e4d8e5b31b07eea52a43",
+      "status": "NINE_SECTIONS_PRESENT_NOT_QUALIFIED",
+      "cells": [
+        {
+          "key": "Introitus",
+          "itState": "TEXT_PRESENT",
+          "latinState": "TEXT_PRESENT",
+          "itLines": [
+            7,
+            14
+          ],
+          "latinLines": [
+            13,
+            20
+          ],
+          "referenceDiff": false,
+          "directiveDiff": false,
+          "editorialDraft": true
+        },
+        {
+          "key": "Oratio",
+          "itState": "TEXT_PRESENT",
+          "latinState": "TEXT_PRESENT",
+          "itLines": [
+            15,
+            18
+          ],
+          "latinLines": [
+            21,
+            24
+          ],
+          "referenceDiff": false,
+          "directiveDiff": false,
+          "editorialDraft": true
+        },
+        {
+          "key": "Lectio",
+          "itState": "TEXT_PRESENT",
+          "latinState": "TEXT_PRESENT",
+          "itLines": [
+            24,
+            28
+          ],
+          "latinLines": [
+            30,
+            34
+          ],
+          "referenceDiff": false,
+          "directiveDiff": false,
+          "editorialDraft": true
+        },
+        {
+          "key": "Graduale",
+          "itState": "TEXT_PRESENT",
+          "latinState": "TEXT_PRESENT",
+          "itLines": [
+            29,
+            35
+          ],
+          "latinLines": [
+            35,
+            42
+          ],
+          "referenceDiff": false,
+          "directiveDiff": false,
+          "editorialDraft": true
+        },
+        {
+          "key": "Evangelium",
+          "itState": "TEXT_PRESENT",
+          "latinState": "TEXT_PRESENT",
+          "itLines": [
+            36,
+            40
+          ],
+          "latinLines": [
+            43,
+            47
+          ],
+          "referenceDiff": false,
+          "directiveDiff": false,
+          "editorialDraft": true
+        },
+        {
+          "key": "Offertorium",
+          "itState": "TEXT_PRESENT",
+          "latinState": "REDIRECT",
+          "itLines": [
+            41,
+            44
+          ],
+          "latinLines": [
+            48,
+            50
+          ],
+          "referenceDiff": true,
+          "directiveDiff": true,
+          "editorialDraft": true
+        },
+        {
+          "key": "Secreta",
+          "itState": "TEXT_PRESENT",
+          "latinState": "TEXT_PRESENT",
+          "itLines": [
+            45,
+            48
+          ],
+          "latinLines": [
+            51,
+            54
+          ],
+          "referenceDiff": false,
+          "directiveDiff": false,
+          "editorialDraft": true
+        },
+        {
+          "key": "Communio",
+          "itState": "TEXT_PRESENT",
+          "latinState": "TEXT_PRESENT",
+          "itLines": [
+            54,
+            57
+          ],
+          "latinLines": [
+            60,
+            63
+          ],
+          "referenceDiff": false,
+          "directiveDiff": false,
+          "editorialDraft": true
+        },
+        {
+          "key": "Postcommunio",
+          "itState": "TEXT_PRESENT",
+          "latinState": "TEXT_PRESENT",
+          "itLines": [
+            58,
+            61
+          ],
+          "latinLines": [
+            64,
+            67
+          ],
+          "referenceDiff": false,
+          "directiveDiff": false,
+          "editorialDraft": true
+        }
+      ],
+      "flags": [
+        "REFERENCE_METADATA_DIFF",
+        "DIRECTIVE_DIFF",
+        "INTERNAL_COMMEMORATION_REVIEW"
+      ],
+      "editorialDraftSections": 11,
+      "held": [
+        {
+          "key": "Commemoratio Postcommunio",
+          "reason": "Exact Latin source redirect Commune/C6b unresolved in current upstream tree; no substitute."
+        }
+      ],
+      "readerLaunchAllowed": false
+    },
+    {
+      "index": 38,
+      "id": "sancti:12-25m3:1:w",
+      "path": "Sancti/12-25m3.txt",
+      "italianBlob": "77cac20b337e1845bcc40fabdaceaae5d08fd1d4",
+      "latinBlob": "0aa08651eac53b13abeee330d1de44ee09b69918",
+      "status": "PARTIAL_OR_REDIRECT",
+      "cells": [
+        {
+          "key": "Introitus",
+          "itState": "REDIRECT",
+          "latinState": "REDIRECT",
+          "itLines": [
+            4,
+            6
+          ],
+          "latinLines": [
+            11,
+            13
+          ],
+          "referenceDiff": false,
+          "directiveDiff": true,
+          "editorialDraft": true
+        },
+        {
+          "key": "Oratio",
+          "itState": "TEXT_PRESENT",
+          "latinState": "TEXT_PRESENT",
+          "itLines": [
+            7,
+            10
+          ],
+          "latinLines": [
+            14,
+            17
+          ],
+          "referenceDiff": false,
+          "directiveDiff": false,
+          "editorialDraft": true
+        },
+        {
+          "key": "Lectio",
+          "itState": "TEXT_PRESENT",
+          "latinState": "TEXT_PRESENT",
+          "itLines": [
+            11,
+            15
+          ],
+          "latinLines": [
+            18,
+            22
+          ],
+          "referenceDiff": false,
+          "directiveDiff": false,
+          "editorialDraft": true
+        },
+        {
+          "key": "Graduale",
+          "itState": "TEXT_PRESENT",
+          "latinState": "TEXT_PRESENT",
+          "itLines": [
+            16,
+            21
+          ],
+          "latinLines": [
+            23,
+            28
+          ],
+          "referenceDiff": false,
+          "directiveDiff": false,
+          "editorialDraft": true
+        },
+        {
+          "key": "Evangelium",
+          "itState": "TEXT_PRESENT",
+          "latinState": "TEXT_PRESENT",
+          "itLines": [
+            22,
+            26
+          ],
+          "latinLines": [
+            29,
+            33
+          ],
+          "referenceDiff": false,
+          "directiveDiff": false,
+          "editorialDraft": true
+        },
+        {
+          "key": "Offertorium",
+          "itState": "TEXT_PRESENT",
+          "latinState": "REDIRECT",
+          "itLines": [
+            30,
+            33
+          ],
+          "latinLines": [
+            37,
+            39
+          ],
+          "referenceDiff": true,
+          "directiveDiff": true,
+          "editorialDraft": true
+        },
+        {
+          "key": "Secreta",
+          "itState": "TEXT_PRESENT",
+          "latinState": "TEXT_PRESENT",
+          "itLines": [
+            34,
+            37
+          ],
+          "latinLines": [
+            40,
+            43
+          ],
+          "referenceDiff": false,
+          "directiveDiff": false,
+          "editorialDraft": true
+        },
+        {
+          "key": "Communio",
+          "itState": "REDIRECT",
+          "latinState": "REDIRECT",
+          "itLines": [
+            38,
+            40
+          ],
+          "latinLines": [
+            44,
+            46
+          ],
+          "referenceDiff": false,
+          "directiveDiff": true,
+          "editorialDraft": true
+        },
+        {
+          "key": "Postcommunio",
+          "itState": "TEXT_PRESENT",
+          "latinState": "TEXT_PRESENT",
+          "itLines": [
+            41,
+            44
+          ],
+          "latinLines": [
+            47,
+            50
+          ],
+          "referenceDiff": false,
+          "directiveDiff": false,
+          "editorialDraft": true
+        }
+      ],
+      "flags": [
+        "REFERENCE_METADATA_DIFF",
+        "DIRECTIVE_DIFF"
+      ],
+      "editorialDraftSections": 9,
+      "held": [],
+      "readerLaunchAllowed": false
+    },
+    {
+      "index": 39,
+      "id": "sancti:12-26:2:r",
+      "path": "Sancti/12-26.txt",
+      "italianBlob": "31bcf2894aaf342e3aa03b9e85a80d5f4a7d3031",
+      "latinBlob": "c8dceecb4a4fcb95c3bd6852788d11e250bf4810",
+      "status": "NINE_SECTIONS_PRESENT_NOT_QUALIFIED",
+      "cells": [
+        {
+          "key": "Introitus",
+          "itState": "TEXT_PRESENT",
+          "latinState": "REDIRECT",
+          "itLines": [
+            4,
+            11
+          ],
+          "latinLines": [
+            15,
+            17
+          ],
+          "referenceDiff": true,
+          "directiveDiff": true,
+          "editorialDraft": false
+        },
+        {
+          "key": "Oratio",
+          "itState": "TEXT_PRESENT",
+          "latinState": "TEXT_PRESENT",
+          "itLines": [
+            12,
+            15
+          ],
+          "latinLines": [
+            18,
+            21
+          ],
+          "referenceDiff": false,
+          "directiveDiff": false,
+          "editorialDraft": false
+        },
+        {
+          "key": "Lectio",
+          "itState": "TEXT_PRESENT",
+          "latinState": "REDIRECT",
+          "itLines": [
+            24,
+            28
+          ],
+          "latinLines": [
+            30,
+            32
+          ],
+          "referenceDiff": true,
+          "directiveDiff": true,
+          "editorialDraft": false
+        },
+        {
+          "key": "Graduale",
+          "itState": "TEXT_PRESENT",
+          "latinState": "TEXT_PRESENT",
+          "itLines": [
+            29,
+            36
+          ],
+          "latinLines": [
+            33,
+            41
+          ],
+          "referenceDiff": true,
+          "directiveDiff": false,
+          "editorialDraft": false
+        },
+        {
+          "key": "Evangelium",
+          "itState": "TEXT_PRESENT",
+          "latinState": "REDIRECT",
+          "itLines": [
+            50,
+            54
+          ],
+          "latinLines": [
+            55,
+            57
+          ],
+          "referenceDiff": true,
+          "directiveDiff": true,
+          "editorialDraft": false
+        },
+        {
+          "key": "Offertorium",
+          "itState": "TEXT_PRESENT",
+          "latinState": "REDIRECT",
+          "itLines": [
+            55,
+            58
+          ],
+          "latinLines": [
+            58,
+            60
+          ],
+          "referenceDiff": true,
+          "directiveDiff": true,
+          "editorialDraft": false
+        },
+        {
+          "key": "Secreta",
+          "itState": "TEXT_PRESENT",
+          "latinState": "REDIRECT",
+          "itLines": [
+            59,
+            62
+          ],
+          "latinLines": [
+            61,
+            63
+          ],
+          "referenceDiff": false,
+          "directiveDiff": true,
+          "editorialDraft": false
+        },
+        {
+          "key": "Communio",
+          "itState": "TEXT_PRESENT",
+          "latinState": "REDIRECT",
+          "itLines": [
+            67,
+            70
+          ],
+          "latinLines": [
+            68,
+            70
+          ],
+          "referenceDiff": true,
+          "directiveDiff": true,
+          "editorialDraft": false
+        },
+        {
+          "key": "Postcommunio",
+          "itState": "TEXT_PRESENT",
+          "latinState": "REDIRECT",
+          "itLines": [
+            71,
+            74
+          ],
+          "latinLines": [
+            71,
+            73
+          ],
+          "referenceDiff": false,
+          "directiveDiff": true,
+          "editorialDraft": false
+        }
+      ],
+      "flags": [
+        "REFERENCE_METADATA_DIFF",
+        "DIRECTIVE_DIFF",
+        "INTERNAL_COMMEMORATION_REVIEW"
+      ],
+      "editorialDraftSections": 0,
+      "held": [],
+      "readerLaunchAllowed": false
+    },
+    {
+      "index": 40,
+      "id": "sancti:12-26c:4:w",
+      "path": "Sancti/12-26c.txt",
+      "italianBlob": null,
+      "latinBlob": null,
+      "status": "PATH_ABSENT",
+      "cells": [
+        {
+          "key": "Introitus",
+          "itState": "ABSENT",
+          "latinState": "ABSENT",
+          "itLines": null,
+          "latinLines": null,
+          "referenceDiff": false,
+          "directiveDiff": false,
+          "editorialDraft": false
+        },
+        {
+          "key": "Oratio",
+          "itState": "ABSENT",
+          "latinState": "ABSENT",
+          "itLines": null,
+          "latinLines": null,
+          "referenceDiff": false,
+          "directiveDiff": false,
+          "editorialDraft": false
+        },
+        {
+          "key": "Lectio",
+          "itState": "ABSENT",
+          "latinState": "ABSENT",
+          "itLines": null,
+          "latinLines": null,
+          "referenceDiff": false,
+          "directiveDiff": false,
+          "editorialDraft": false
+        },
+        {
+          "key": "Graduale",
+          "itState": "ABSENT",
+          "latinState": "ABSENT",
+          "itLines": null,
+          "latinLines": null,
+          "referenceDiff": false,
+          "directiveDiff": false,
+          "editorialDraft": false
+        },
+        {
+          "key": "Evangelium",
+          "itState": "ABSENT",
+          "latinState": "ABSENT",
+          "itLines": null,
+          "latinLines": null,
+          "referenceDiff": false,
+          "directiveDiff": false,
+          "editorialDraft": false
+        },
+        {
+          "key": "Offertorium",
+          "itState": "ABSENT",
+          "latinState": "ABSENT",
+          "itLines": null,
+          "latinLines": null,
+          "referenceDiff": false,
+          "directiveDiff": false,
+          "editorialDraft": false
+        },
+        {
+          "key": "Secreta",
+          "itState": "ABSENT",
+          "latinState": "ABSENT",
+          "itLines": null,
+          "latinLines": null,
+          "referenceDiff": false,
+          "directiveDiff": false,
+          "editorialDraft": false
+        },
+        {
+          "key": "Communio",
+          "itState": "ABSENT",
+          "latinState": "ABSENT",
+          "itLines": null,
+          "latinLines": null,
+          "referenceDiff": false,
+          "directiveDiff": false,
+          "editorialDraft": false
+        },
+        {
+          "key": "Postcommunio",
+          "itState": "ABSENT",
+          "latinState": "ABSENT",
+          "itLines": null,
+          "latinLines": null,
+          "referenceDiff": false,
+          "directiveDiff": false,
+          "editorialDraft": false
+        }
+      ],
+      "flags": [],
+      "editorialDraftSections": 0,
+      "held": [],
+      "readerLaunchAllowed": false
+    },
+    {
+      "index": 43,
+      "id": "tempora:Nat1-0:2:w",
+      "path": "Tempora/Nat1-0.txt",
+      "italianBlob": "8612fd4d630e74ccb86b3dee138a42ed775ae1d5",
+      "latinBlob": "328490f0e90763a0e8e816d3f41f002e75f7e593",
+      "status": "PARTIAL_OR_REDIRECT",
+      "cells": [
+        {
+          "key": "Introitus",
+          "itState": "TEXT_PRESENT",
+          "latinState": "TEXT_PRESENT",
+          "itLines": [
+            4,
+            11
+          ],
+          "latinLines": [
+            18,
+            25
+          ],
+          "referenceDiff": false,
+          "directiveDiff": false,
+          "editorialDraft": false
+        },
+        {
+          "key": "Oratio",
+          "itState": "REDIRECT",
+          "latinState": "REDIRECT",
+          "itLines": [
+            12,
+            19
+          ],
+          "latinLines": [
+            26,
+            33
+          ],
+          "referenceDiff": true,
+          "directiveDiff": false,
+          "editorialDraft": false
+        },
+        {
+          "key": "Lectio",
+          "itState": "TEXT_PRESENT",
+          "latinState": "TEXT_PRESENT",
+          "itLines": [
+            20,
+            24
+          ],
+          "latinLines": [
+            34,
+            38
+          ],
+          "referenceDiff": false,
+          "directiveDiff": false,
+          "editorialDraft": false
+        },
+        {
+          "key": "Graduale",
+          "itState": "TEXT_PRESENT",
+          "latinState": "TEXT_PRESENT",
+          "itLines": [
+            25,
+            31
+          ],
+          "latinLines": [
+            39,
+            45
+          ],
+          "referenceDiff": false,
+          "directiveDiff": false,
+          "editorialDraft": false
+        },
+        {
+          "key": "Evangelium",
+          "itState": "TEXT_PRESENT",
+          "latinState": "TEXT_PRESENT",
+          "itLines": [
+            32,
+            36
+          ],
+          "latinLines": [
+            46,
+            50
+          ],
+          "referenceDiff": false,
+          "directiveDiff": false,
+          "editorialDraft": false
+        },
+        {
+          "key": "Offertorium",
+          "itState": "TEXT_PRESENT",
+          "latinState": "TEXT_PRESENT",
+          "itLines": [
+            37,
+            40
+          ],
+          "latinLines": [
+            51,
+            54
+          ],
+          "referenceDiff": false,
+          "directiveDiff": false,
+          "editorialDraft": false
+        },
+        {
+          "key": "Secreta",
+          "itState": "REDIRECT",
+          "latinState": "REDIRECT",
+          "itLines": [
+            41,
+            48
+          ],
+          "latinLines": [
+            55,
+            62
+          ],
+          "referenceDiff": true,
+          "directiveDiff": false,
+          "editorialDraft": false
+        },
+        {
+          "key": "Communio",
+          "itState": "TEXT_PRESENT",
+          "latinState": "TEXT_PRESENT",
+          "itLines": [
+            49,
+            52
+          ],
+          "latinLines": [
+            63,
+            66
+          ],
+          "referenceDiff": false,
+          "directiveDiff": false,
+          "editorialDraft": false
+        },
+        {
+          "key": "Postcommunio",
+          "itState": "REDIRECT",
+          "latinState": "REDIRECT",
+          "itLines": [
+            53,
+            60
+          ],
+          "latinLines": [
+            67,
+            74
+          ],
+          "referenceDiff": true,
+          "directiveDiff": false,
+          "editorialDraft": false
+        }
+      ],
+      "flags": [
+        "REFERENCE_METADATA_DIFF"
+      ],
+      "editorialDraftSections": 0,
+      "held": [],
+      "readerLaunchAllowed": false
+    },
+    {
+      "index": 41,
+      "id": "sancti:12-27:2:w",
+      "path": "Sancti/12-27.txt",
+      "italianBlob": "d0ff428646c8f5541bfbb285b5738c58ec3a9e09",
+      "latinBlob": "29a267b3d3dbf60ff6eb2ff805091e32f28c3c1b",
+      "status": "NINE_SECTIONS_PRESENT_NOT_QUALIFIED",
+      "cells": [
+        {
+          "key": "Introitus",
+          "itState": "TEXT_PRESENT",
+          "latinState": "REDIRECT",
+          "itLines": [
+            4,
+            11
+          ],
+          "latinLines": [
+            14,
+            16
+          ],
+          "referenceDiff": true,
+          "directiveDiff": true,
+          "editorialDraft": false
+        },
+        {
+          "key": "Oratio",
+          "itState": "TEXT_PRESENT",
+          "latinState": "TEXT_PRESENT",
+          "itLines": [
+            12,
+            15
+          ],
+          "latinLines": [
+            17,
+            20
+          ],
+          "referenceDiff": false,
+          "directiveDiff": false,
+          "editorialDraft": false
+        },
+        {
+          "key": "Lectio",
+          "itState": "TEXT_PRESENT",
+          "latinState": "TEXT_PRESENT",
+          "itLines": [
+            16,
+            20
+          ],
+          "latinLines": [
+            24,
+            28
+          ],
+          "referenceDiff": false,
+          "directiveDiff": false,
+          "editorialDraft": false
+        },
+        {
+          "key": "Graduale",
+          "itState": "TEXT_PRESENT",
+          "latinState": "TEXT_PRESENT",
+          "itLines": [
+            21,
+            27
+          ],
+          "latinLines": [
+            29,
+            36
+          ],
+          "referenceDiff": false,
+          "directiveDiff": false,
+          "editorialDraft": false
+        },
+        {
+          "key": "Evangelium",
+          "itState": "TEXT_PRESENT",
+          "latinState": "TEXT_PRESENT",
+          "itLines": [
+            41,
+            45
+          ],
+          "latinLines": [
+            50,
+            54
+          ],
+          "referenceDiff": false,
+          "directiveDiff": false,
+          "editorialDraft": false
+        },
+        {
+          "key": "Offertorium",
+          "itState": "TEXT_PRESENT",
+          "latinState": "REDIRECT",
+          "itLines": [
+            46,
+            49
+          ],
+          "latinLines": [
+            55,
+            57
+          ],
+          "referenceDiff": true,
+          "directiveDiff": true,
+          "editorialDraft": false
+        },
+        {
+          "key": "Secreta",
+          "itState": "TEXT_PRESENT",
+          "latinState": "TEXT_PRESENT",
+          "itLines": [
+            50,
+            53
+          ],
+          "latinLines": [
+            58,
+            61
+          ],
+          "referenceDiff": false,
+          "directiveDiff": false,
+          "editorialDraft": false
+        },
+        {
+          "key": "Communio",
+          "itState": "TEXT_PRESENT",
+          "latinState": "TEXT_PRESENT",
+          "itLines": [
+            54,
+            57
+          ],
+          "latinLines": [
+            65,
+            68
+          ],
+          "referenceDiff": false,
+          "directiveDiff": false,
+          "editorialDraft": false
+        },
+        {
+          "key": "Postcommunio",
+          "itState": "TEXT_PRESENT",
+          "latinState": "REDIRECT",
+          "itLines": [
+            58,
+            61
+          ],
+          "latinLines": [
+            69,
+            71
+          ],
+          "referenceDiff": false,
+          "directiveDiff": true,
+          "editorialDraft": false
+        }
+      ],
+      "flags": [
+        "REFERENCE_METADATA_DIFF",
+        "DIRECTIVE_DIFF"
+      ],
+      "editorialDraftSections": 0,
+      "held": [],
+      "readerLaunchAllowed": false
+    },
+    {
+      "index": 44,
+      "id": "sancti:12-28:2:r",
+      "path": "Sancti/12-28.txt",
+      "italianBlob": "08295a01ae25a67bb796d07676d00f4e9ffa2967",
+      "latinBlob": "31602529ef3d4a6cf6f9f831307bd8810095536c",
+      "status": "PARTIAL_OR_REDIRECT",
+      "cells": [
+        {
+          "key": "Introitus",
+          "itState": "TEXT_PRESENT",
+          "latinState": "TEXT_PRESENT",
+          "itLines": [
+            4,
+            11
+          ],
+          "latinLines": [
+            16,
+            23
+          ],
+          "referenceDiff": false,
+          "directiveDiff": false,
+          "editorialDraft": false
+        },
+        {
+          "key": "Oratio",
+          "itState": "TEXT_PRESENT",
+          "latinState": "TEXT_PRESENT",
+          "itLines": [
+            12,
+            15
+          ],
+          "latinLines": [
+            24,
+            27
+          ],
+          "referenceDiff": false,
+          "directiveDiff": false,
+          "editorialDraft": false
+        },
+        {
+          "key": "Lectio",
+          "itState": "TEXT_PRESENT",
+          "latinState": "TEXT_PRESENT",
+          "itLines": [
+            16,
+            20
+          ],
+          "latinLines": [
+            31,
+            35
+          ],
+          "referenceDiff": false,
+          "directiveDiff": false,
+          "editorialDraft": false
+        },
+        {
+          "key": "Graduale",
+          "itState": "TEXT_PRESENT",
+          "latinState": "TEXT_PRESENT",
+          "itLines": [
+            21,
+            27
+          ],
+          "latinLines": [
+            36,
+            43
+          ],
+          "referenceDiff": false,
+          "directiveDiff": false,
+          "editorialDraft": false
+        },
+        {
+          "key": "Evangelium",
+          "itState": "TEXT_PRESENT",
+          "latinState": "TEXT_PRESENT",
+          "itLines": [
+            41,
+            45
+          ],
+          "latinLines": [
+            58,
+            62
+          ],
+          "referenceDiff": false,
+          "directiveDiff": false,
+          "editorialDraft": false
+        },
+        {
+          "key": "Offertorium",
+          "itState": "TEXT_PRESENT",
+          "latinState": "REDIRECT",
+          "itLines": [
+            46,
+            49
+          ],
+          "latinLines": [
+            63,
+            65
+          ],
+          "referenceDiff": true,
+          "directiveDiff": true,
+          "editorialDraft": false
+        },
+        {
+          "key": "Secreta",
+          "itState": "TEXT_PRESENT",
+          "latinState": "TEXT_PRESENT",
+          "itLines": [
+            50,
+            53
+          ],
+          "latinLines": [
+            66,
+            69
+          ],
+          "referenceDiff": false,
+          "directiveDiff": false,
+          "editorialDraft": false
+        },
+        {
+          "key": "Communio",
+          "itState": "EMPTY",
+          "latinState": "TEXT_PRESENT",
+          "itLines": [
+            54,
+            56
+          ],
+          "latinLines": [
+            73,
+            76
+          ],
+          "referenceDiff": true,
+          "directiveDiff": false,
+          "editorialDraft": false
+        },
+        {
+          "key": "Postcommunio",
+          "itState": "TEXT_PRESENT",
+          "latinState": "TEXT_PRESENT",
+          "itLines": [
+            57,
+            60
+          ],
+          "latinLines": [
+            77,
+            80
+          ],
+          "referenceDiff": false,
+          "directiveDiff": false,
+          "editorialDraft": false
+        }
+      ],
+      "flags": [
+        "REFERENCE_METADATA_DIFF",
+        "DIRECTIVE_DIFF"
+      ],
+      "editorialDraftSections": 0,
+      "held": [],
+      "readerLaunchAllowed": false
+    },
+    {
+      "index": 420,
+      "id": "sancti:12-28c:4:w",
+      "path": "Sancti/12-28c.txt",
+      "italianBlob": null,
+      "latinBlob": null,
+      "status": "PATH_ABSENT",
+      "cells": [
+        {
+          "key": "Introitus",
+          "itState": "ABSENT",
+          "latinState": "ABSENT",
+          "itLines": null,
+          "latinLines": null,
+          "referenceDiff": false,
+          "directiveDiff": false,
+          "editorialDraft": false
+        },
+        {
+          "key": "Oratio",
+          "itState": "ABSENT",
+          "latinState": "ABSENT",
+          "itLines": null,
+          "latinLines": null,
+          "referenceDiff": false,
+          "directiveDiff": false,
+          "editorialDraft": false
+        },
+        {
+          "key": "Lectio",
+          "itState": "ABSENT",
+          "latinState": "ABSENT",
+          "itLines": null,
+          "latinLines": null,
+          "referenceDiff": false,
+          "directiveDiff": false,
+          "editorialDraft": false
+        },
+        {
+          "key": "Graduale",
+          "itState": "ABSENT",
+          "latinState": "ABSENT",
+          "itLines": null,
+          "latinLines": null,
+          "referenceDiff": false,
+          "directiveDiff": false,
+          "editorialDraft": false
+        },
+        {
+          "key": "Evangelium",
+          "itState": "ABSENT",
+          "latinState": "ABSENT",
+          "itLines": null,
+          "latinLines": null,
+          "referenceDiff": false,
+          "directiveDiff": false,
+          "editorialDraft": false
+        },
+        {
+          "key": "Offertorium",
+          "itState": "ABSENT",
+          "latinState": "ABSENT",
+          "itLines": null,
+          "latinLines": null,
+          "referenceDiff": false,
+          "directiveDiff": false,
+          "editorialDraft": false
+        },
+        {
+          "key": "Secreta",
+          "itState": "ABSENT",
+          "latinState": "ABSENT",
+          "itLines": null,
+          "latinLines": null,
+          "referenceDiff": false,
+          "directiveDiff": false,
+          "editorialDraft": false
+        },
+        {
+          "key": "Communio",
+          "itState": "ABSENT",
+          "latinState": "ABSENT",
+          "itLines": null,
+          "latinLines": null,
+          "referenceDiff": false,
+          "directiveDiff": false,
+          "editorialDraft": false
+        },
+        {
+          "key": "Postcommunio",
+          "itState": "ABSENT",
+          "latinState": "ABSENT",
+          "itLines": null,
+          "latinLines": null,
+          "referenceDiff": false,
+          "directiveDiff": false,
+          "editorialDraft": false
+        }
+      ],
+      "flags": [],
+      "editorialDraftSections": 0,
+      "held": [],
+      "readerLaunchAllowed": false
+    },
+    {
+      "index": 45,
+      "id": "tempora:Nat1-1:2:w",
+      "path": "Tempora/Nat1-1.txt",
+      "italianBlob": null,
+      "latinBlob": null,
+      "status": "PATH_ABSENT",
+      "cells": [
+        {
+          "key": "Introitus",
+          "itState": "ABSENT",
+          "latinState": "ABSENT",
+          "itLines": null,
+          "latinLines": null,
+          "referenceDiff": false,
+          "directiveDiff": false,
+          "editorialDraft": false
+        },
+        {
+          "key": "Oratio",
+          "itState": "ABSENT",
+          "latinState": "ABSENT",
+          "itLines": null,
+          "latinLines": null,
+          "referenceDiff": false,
+          "directiveDiff": false,
+          "editorialDraft": false
+        },
+        {
+          "key": "Lectio",
+          "itState": "ABSENT",
+          "latinState": "ABSENT",
+          "itLines": null,
+          "latinLines": null,
+          "referenceDiff": false,
+          "directiveDiff": false,
+          "editorialDraft": false
+        },
+        {
+          "key": "Graduale",
+          "itState": "ABSENT",
+          "latinState": "ABSENT",
+          "itLines": null,
+          "latinLines": null,
+          "referenceDiff": false,
+          "directiveDiff": false,
+          "editorialDraft": false
+        },
+        {
+          "key": "Evangelium",
+          "itState": "ABSENT",
+          "latinState": "ABSENT",
+          "itLines": null,
+          "latinLines": null,
+          "referenceDiff": false,
+          "directiveDiff": false,
+          "editorialDraft": false
+        },
+        {
+          "key": "Offertorium",
+          "itState": "ABSENT",
+          "latinState": "ABSENT",
+          "itLines": null,
+          "latinLines": null,
+          "referenceDiff": false,
+          "directiveDiff": false,
+          "editorialDraft": false
+        },
+        {
+          "key": "Secreta",
+          "itState": "ABSENT",
+          "latinState": "ABSENT",
+          "itLines": null,
+          "latinLines": null,
+          "referenceDiff": false,
+          "directiveDiff": false,
+          "editorialDraft": false
+        },
+        {
+          "key": "Communio",
+          "itState": "ABSENT",
+          "latinState": "ABSENT",
+          "itLines": null,
+          "latinLines": null,
+          "referenceDiff": false,
+          "directiveDiff": false,
+          "editorialDraft": false
+        },
+        {
+          "key": "Postcommunio",
+          "itState": "ABSENT",
+          "latinState": "ABSENT",
+          "itLines": null,
+          "latinLines": null,
+          "referenceDiff": false,
+          "directiveDiff": false,
+          "editorialDraft": false
+        }
+      ],
+      "flags": [],
+      "editorialDraftSections": 0,
+      "held": [],
+      "readerLaunchAllowed": false
+    },
+    {
+      "index": 46,
+      "id": "sancti:12-29:4:r",
+      "path": "Sancti/12-29.txt",
+      "italianBlob": "e9476a80f20fe292524449ab824c2e6184c883ac",
+      "latinBlob": "f5203e82e3582f1f320942accb71d88a8ac907ad",
+      "status": "PARTIAL_OR_REDIRECT",
+      "cells": [
+        {
+          "key": "Introitus",
+          "itState": "TEXT_PRESENT",
+          "latinState": "TEXT_PRESENT",
+          "itLines": [
+            7,
+            14
+          ],
+          "latinLines": [
+            23,
+            29
+          ],
+          "referenceDiff": true,
+          "directiveDiff": false,
+          "editorialDraft": false
+        },
+        {
+          "key": "Oratio",
+          "itState": "TEXT_PRESENT",
+          "latinState": "TEXT_PRESENT",
+          "itLines": [
+            15,
+            18
+          ],
+          "latinLines": [
+            30,
+            33
+          ],
+          "referenceDiff": false,
+          "directiveDiff": false,
+          "editorialDraft": false
+        },
+        {
+          "key": "Lectio",
+          "itState": "TEXT_PRESENT",
+          "latinState": "REDIRECT",
+          "itLines": [
+            19,
+            23
+          ],
+          "latinLines": [
+            34,
+            36
+          ],
+          "referenceDiff": true,
+          "directiveDiff": true,
+          "editorialDraft": false
+        },
+        {
+          "key": "Graduale",
+          "itState": "TEXT_PRESENT",
+          "latinState": "TEXT_PRESENT",
+          "itLines": [
+            24,
+            31
+          ],
+          "latinLines": [
+            37,
+            44
+          ],
+          "referenceDiff": false,
+          "directiveDiff": false,
+          "editorialDraft": false
+        },
+        {
+          "key": "Evangelium",
+          "itState": "TEXT_PRESENT",
+          "latinState": "REDIRECT",
+          "itLines": [
+            32,
+            36
+          ],
+          "latinLines": [
+            45,
+            47
+          ],
+          "referenceDiff": true,
+          "directiveDiff": true,
+          "editorialDraft": false
+        },
+        {
+          "key": "Offertorium",
+          "itState": "TEXT_PRESENT",
+          "latinState": "REDIRECT",
+          "itLines": [
+            37,
+            40
+          ],
+          "latinLines": [
+            48,
+            50
+          ],
+          "referenceDiff": true,
+          "directiveDiff": true,
+          "editorialDraft": false
+        },
+        {
+          "key": "Secreta",
+          "itState": "ABSENT",
+          "latinState": "ABSENT",
+          "itLines": null,
+          "latinLines": null,
+          "referenceDiff": false,
+          "directiveDiff": false,
+          "editorialDraft": false
+        },
+        {
+          "key": "Communio",
+          "itState": "TEXT_PRESENT",
+          "latinState": "REDIRECT",
+          "itLines": [
+            41,
+            44
+          ],
+          "latinLines": [
+            51,
+            53
+          ],
+          "referenceDiff": true,
+          "directiveDiff": true,
+          "editorialDraft": false
+        },
+        {
+          "key": "Postcommunio",
+          "itState": "ABSENT",
+          "latinState": "ABSENT",
+          "itLines": null,
+          "latinLines": null,
+          "referenceDiff": false,
+          "directiveDiff": false,
+          "editorialDraft": false
+        }
+      ],
+      "flags": [
+        "REFERENCE_METADATA_DIFF",
+        "DIRECTIVE_DIFF"
+      ],
+      "editorialDraftSections": 0,
+      "held": [],
+      "readerLaunchAllowed": false
+    },
+    {
+      "index": 47,
+      "id": "sancti:12-31:4:w",
+      "path": "Sancti/12-31.txt",
+      "italianBlob": "4a6798f5735a4c95de3136bff1a841ef1c3e1f7c",
+      "latinBlob": "6190169888c1854d9d39080a11a8e34b3ff59207",
+      "status": "PARTIAL_OR_REDIRECT",
+      "cells": [
+        {
+          "key": "Introitus",
+          "itState": "ABSENT",
+          "latinState": "ABSENT",
+          "itLines": null,
+          "latinLines": null,
+          "referenceDiff": false,
+          "directiveDiff": false,
+          "editorialDraft": false
+        },
+        {
+          "key": "Oratio",
+          "itState": "ABSENT",
+          "latinState": "REDIRECT",
+          "itLines": null,
+          "latinLines": [
+            20,
+            22
+          ],
+          "referenceDiff": false,
+          "directiveDiff": false,
+          "editorialDraft": false
+        },
+        {
+          "key": "Lectio",
+          "itState": "REDIRECT",
+          "latinState": "REDIRECT",
+          "itLines": [
+            10,
+            12
+          ],
+          "latinLines": [
+            23,
+            25
+          ],
+          "referenceDiff": false,
+          "directiveDiff": true,
+          "editorialDraft": false
+        },
+        {
+          "key": "Graduale",
+          "itState": "TEXT_PRESENT",
+          "latinState": "TEXT_PRESENT",
+          "itLines": [
+            13,
+            20
+          ],
+          "latinLines": [
+            26,
+            33
+          ],
+          "referenceDiff": false,
+          "directiveDiff": false,
+          "editorialDraft": false
+        },
+        {
+          "key": "Evangelium",
+          "itState": "REDIRECT",
+          "latinState": "REDIRECT",
+          "itLines": [
+            24,
+            26
+          ],
+          "latinLines": [
+            37,
+            39
+          ],
+          "referenceDiff": false,
+          "directiveDiff": true,
+          "editorialDraft": false
+        },
+        {
+          "key": "Offertorium",
+          "itState": "ABSENT",
+          "latinState": "REDIRECT",
+          "itLines": null,
+          "latinLines": [
+            40,
+            42
+          ],
+          "referenceDiff": false,
+          "directiveDiff": false,
+          "editorialDraft": false
+        },
+        {
+          "key": "Secreta",
+          "itState": "ABSENT",
+          "latinState": "REDIRECT",
+          "itLines": null,
+          "latinLines": [
+            43,
+            45
+          ],
+          "referenceDiff": false,
+          "directiveDiff": false,
+          "editorialDraft": false
+        },
+        {
+          "key": "Communio",
+          "itState": "ABSENT",
+          "latinState": "ABSENT",
+          "itLines": null,
+          "latinLines": null,
+          "referenceDiff": false,
+          "directiveDiff": false,
+          "editorialDraft": false
+        },
+        {
+          "key": "Postcommunio",
+          "itState": "ABSENT",
+          "latinState": "REDIRECT",
+          "itLines": null,
+          "latinLines": [
+            46,
+            48
+          ],
+          "referenceDiff": false,
+          "directiveDiff": false,
+          "editorialDraft": false
+        }
+      ],
+      "flags": [
+        "DIRECTIVE_DIFF"
+      ],
+      "editorialDraftSections": 0,
+      "held": [],
+      "readerLaunchAllowed": false
+    },
+    {
+      "index": 48,
+      "id": "sancti:01-01:1:w",
+      "path": "Sancti/01-01.txt",
+      "italianBlob": "c8c3f55341fc6a3f887b337627136f820e0a56d2",
+      "latinBlob": "cdcd3ab171874ec90aad08064958815c4a1c4c66",
+      "status": "NINE_SECTIONS_PRESENT_NOT_QUALIFIED",
+      "cells": [
+        {
+          "key": "Introitus",
+          "itState": "TEXT_PRESENT",
+          "latinState": "REDIRECT",
+          "itLines": [
+            4,
+            11
+          ],
+          "latinLines": [
+            13,
+            15
+          ],
+          "referenceDiff": true,
+          "directiveDiff": true,
+          "editorialDraft": false
+        },
+        {
+          "key": "Oratio",
+          "itState": "TEXT_PRESENT",
+          "latinState": "REDIRECT",
+          "itLines": [
+            12,
+            15
+          ],
+          "latinLines": [
+            16,
+            27
+          ],
+          "referenceDiff": true,
+          "directiveDiff": true,
+          "editorialDraft": false
+        },
+        {
+          "key": "Lectio",
+          "itState": "TEXT_PRESENT",
+          "latinState": "TEXT_PRESENT",
+          "itLines": [
+            16,
+            20
+          ],
+          "latinLines": [
+            28,
+            32
+          ],
+          "referenceDiff": false,
+          "directiveDiff": false,
+          "editorialDraft": false
+        },
+        {
+          "key": "Graduale",
+          "itState": "TEXT_PRESENT",
+          "latinState": "TEXT_PRESENT",
+          "itLines": [
+            21,
+            27
+          ],
+          "latinLines": [
+            33,
+            40
+          ],
+          "referenceDiff": false,
+          "directiveDiff": false,
+          "editorialDraft": false
+        },
+        {
+          "key": "Evangelium",
+          "itState": "TEXT_PRESENT",
+          "latinState": "REDIRECT",
+          "itLines": [
+            28,
+            32
+          ],
+          "latinLines": [
+            41,
+            43
+          ],
+          "referenceDiff": true,
+          "directiveDiff": true,
+          "editorialDraft": false
+        },
+        {
+          "key": "Offertorium",
+          "itState": "TEXT_PRESENT",
+          "latinState": "REDIRECT",
+          "itLines": [
+            33,
+            36
+          ],
+          "latinLines": [
+            44,
+            46
+          ],
+          "referenceDiff": true,
+          "directiveDiff": true,
+          "editorialDraft": false
+        },
+        {
+          "key": "Secreta",
+          "itState": "TEXT_PRESENT",
+          "latinState": "REDIRECT",
+          "itLines": [
+            37,
+            40
+          ],
+          "latinLines": [
+            47,
+            57
+          ],
+          "referenceDiff": true,
+          "directiveDiff": true,
+          "editorialDraft": false
+        },
+        {
+          "key": "Communio",
+          "itState": "TEXT_PRESENT",
+          "latinState": "REDIRECT",
+          "itLines": [
+            41,
+            44
+          ],
+          "latinLines": [
+            58,
+            60
+          ],
+          "referenceDiff": true,
+          "directiveDiff": true,
+          "editorialDraft": false
+        },
+        {
+          "key": "Postcommunio",
+          "itState": "TEXT_PRESENT",
+          "latinState": "REDIRECT",
+          "itLines": [
+            45,
+            48
+          ],
+          "latinLines": [
+            61,
+            71
+          ],
+          "referenceDiff": true,
+          "directiveDiff": true,
+          "editorialDraft": false
+        }
+      ],
+      "flags": [
+        "REFERENCE_METADATA_DIFF",
+        "DIRECTIVE_DIFF"
+      ],
+      "editorialDraftSections": 0,
+      "held": [],
+      "readerLaunchAllowed": false
+    },
+    {
+      "index": 50,
+      "id": "commune:C10b:4:w",
+      "path": "Commune/C10b.txt",
+      "italianBlob": null,
+      "latinBlob": null,
+      "status": "PATH_ABSENT",
+      "cells": [
+        {
+          "key": "Introitus",
+          "itState": "ABSENT",
+          "latinState": "ABSENT",
+          "itLines": null,
+          "latinLines": null,
+          "referenceDiff": false,
+          "directiveDiff": false,
+          "editorialDraft": false
+        },
+        {
+          "key": "Oratio",
+          "itState": "ABSENT",
+          "latinState": "ABSENT",
+          "itLines": null,
+          "latinLines": null,
+          "referenceDiff": false,
+          "directiveDiff": false,
+          "editorialDraft": false
+        },
+        {
+          "key": "Lectio",
+          "itState": "ABSENT",
+          "latinState": "ABSENT",
+          "itLines": null,
+          "latinLines": null,
+          "referenceDiff": false,
+          "directiveDiff": false,
+          "editorialDraft": false
+        },
+        {
+          "key": "Graduale",
+          "itState": "ABSENT",
+          "latinState": "ABSENT",
+          "itLines": null,
+          "latinLines": null,
+          "referenceDiff": false,
+          "directiveDiff": false,
+          "editorialDraft": false
+        },
+        {
+          "key": "Evangelium",
+          "itState": "ABSENT",
+          "latinState": "ABSENT",
+          "itLines": null,
+          "latinLines": null,
+          "referenceDiff": false,
+          "directiveDiff": false,
+          "editorialDraft": false
+        },
+        {
+          "key": "Offertorium",
+          "itState": "ABSENT",
+          "latinState": "ABSENT",
+          "itLines": null,
+          "latinLines": null,
+          "referenceDiff": false,
+          "directiveDiff": false,
+          "editorialDraft": false
+        },
+        {
+          "key": "Secreta",
+          "itState": "ABSENT",
+          "latinState": "ABSENT",
+          "itLines": null,
+          "latinLines": null,
+          "referenceDiff": false,
+          "directiveDiff": false,
+          "editorialDraft": false
+        },
+        {
+          "key": "Communio",
+          "itState": "ABSENT",
+          "latinState": "ABSENT",
+          "itLines": null,
+          "latinLines": null,
+          "referenceDiff": false,
+          "directiveDiff": false,
+          "editorialDraft": false
+        },
+        {
+          "key": "Postcommunio",
+          "itState": "ABSENT",
+          "latinState": "ABSENT",
+          "itLines": null,
+          "latinLines": null,
+          "referenceDiff": false,
+          "directiveDiff": false,
+          "editorialDraft": false
+        }
+      ],
+      "flags": [],
+      "editorialDraftSections": 0,
+      "held": [],
+      "readerLaunchAllowed": false
+    },
+    {
+      "index": 51,
+      "id": "tempora:Nat2-0:2:w",
+      "path": "Tempora/Nat2-0.txt",
+      "italianBlob": "797599739fd326aaa8cfb64405d8eb05bbad0b4a",
+      "latinBlob": "6c9736678bb54cf38e5d9cb99da49930e815d25a",
+      "status": "NINE_SECTIONS_PRESENT_NOT_QUALIFIED",
+      "cells": [
+        {
+          "key": "Introitus",
+          "itState": "TEXT_PRESENT",
+          "latinState": "TEXT_PRESENT",
+          "itLines": [
+            9,
+            16
+          ],
+          "latinLines": [
+            12,
+            19
+          ],
+          "referenceDiff": false,
+          "directiveDiff": false,
+          "editorialDraft": false
+        },
+        {
+          "key": "Oratio",
+          "itState": "TEXT_PRESENT",
+          "latinState": "TEXT_PRESENT",
+          "itLines": [
+            17,
+            20
+          ],
+          "latinLines": [
+            20,
+            23
+          ],
+          "referenceDiff": false,
+          "directiveDiff": true,
+          "editorialDraft": false
+        },
+        {
+          "key": "Lectio",
+          "itState": "TEXT_PRESENT",
+          "latinState": "TEXT_PRESENT",
+          "itLines": [
+            21,
+            25
+          ],
+          "latinLines": [
+            24,
+            28
+          ],
+          "referenceDiff": false,
+          "directiveDiff": false,
+          "editorialDraft": false
+        },
+        {
+          "key": "Graduale",
+          "itState": "TEXT_PRESENT",
+          "latinState": "TEXT_PRESENT",
+          "itLines": [
+            26,
+            33
+          ],
+          "latinLines": [
+            29,
+            36
+          ],
+          "referenceDiff": false,
+          "directiveDiff": false,
+          "editorialDraft": false
+        },
+        {
+          "key": "Evangelium",
+          "itState": "TEXT_PRESENT",
+          "latinState": "TEXT_PRESENT",
+          "itLines": [
+            47,
+            51
+          ],
+          "latinLines": [
+            50,
+            54
+          ],
+          "referenceDiff": false,
+          "directiveDiff": false,
+          "editorialDraft": false
+        },
+        {
+          "key": "Offertorium",
+          "itState": "TEXT_PRESENT",
+          "latinState": "TEXT_PRESENT",
+          "itLines": [
+            52,
+            55
+          ],
+          "latinLines": [
+            55,
+            58
+          ],
+          "referenceDiff": true,
+          "directiveDiff": false,
+          "editorialDraft": false
+        },
+        {
+          "key": "Secreta",
+          "itState": "TEXT_PRESENT",
+          "latinState": "TEXT_PRESENT",
+          "itLines": [
+            56,
+            59
+          ],
+          "latinLines": [
+            59,
+            62
+          ],
+          "referenceDiff": false,
+          "directiveDiff": true,
+          "editorialDraft": false
+        },
+        {
+          "key": "Communio",
+          "itState": "TEXT_PRESENT",
+          "latinState": "TEXT_PRESENT",
+          "itLines": [
+            60,
+            63
+          ],
+          "latinLines": [
+            63,
+            66
+          ],
+          "referenceDiff": false,
+          "directiveDiff": false,
+          "editorialDraft": false
+        },
+        {
+          "key": "Postcommunio",
+          "itState": "TEXT_PRESENT",
+          "latinState": "TEXT_PRESENT",
+          "itLines": [
+            64,
+            67
+          ],
+          "latinLines": [
+            67,
+            70
+          ],
+          "referenceDiff": false,
+          "directiveDiff": true,
+          "editorialDraft": false
+        }
+      ],
+      "flags": [
+        "REFERENCE_METADATA_DIFF",
+        "DIRECTIVE_DIFF"
+      ],
+      "editorialDraftSections": 0,
+      "held": [],
+      "readerLaunchAllowed": false
+    },
+    {
+      "index": 49,
+      "id": ":feria:4:w",
+      "path": null,
+      "italianBlob": null,
+      "latinBlob": null,
+      "status": "MAPPING_REVIEW",
+      "cells": [
+        {
+          "key": "Introitus",
+          "itState": "ABSENT",
+          "latinState": "ABSENT",
+          "itLines": null,
+          "latinLines": null,
+          "referenceDiff": false,
+          "directiveDiff": false,
+          "editorialDraft": false
+        },
+        {
+          "key": "Oratio",
+          "itState": "ABSENT",
+          "latinState": "ABSENT",
+          "itLines": null,
+          "latinLines": null,
+          "referenceDiff": false,
+          "directiveDiff": false,
+          "editorialDraft": false
+        },
+        {
+          "key": "Lectio",
+          "itState": "ABSENT",
+          "latinState": "ABSENT",
+          "itLines": null,
+          "latinLines": null,
+          "referenceDiff": false,
+          "directiveDiff": false,
+          "editorialDraft": false
+        },
+        {
+          "key": "Graduale",
+          "itState": "ABSENT",
+          "latinState": "ABSENT",
+          "itLines": null,
+          "latinLines": null,
+          "referenceDiff": false,
+          "directiveDiff": false,
+          "editorialDraft": false
+        },
+        {
+          "key": "Evangelium",
+          "itState": "ABSENT",
+          "latinState": "ABSENT",
+          "itLines": null,
+          "latinLines": null,
+          "referenceDiff": false,
+          "directiveDiff": false,
+          "editorialDraft": false
+        },
+        {
+          "key": "Offertorium",
+          "itState": "ABSENT",
+          "latinState": "ABSENT",
+          "itLines": null,
+          "latinLines": null,
+          "referenceDiff": false,
+          "directiveDiff": false,
+          "editorialDraft": false
+        },
+        {
+          "key": "Secreta",
+          "itState": "ABSENT",
+          "latinState": "ABSENT",
+          "itLines": null,
+          "latinLines": null,
+          "referenceDiff": false,
+          "directiveDiff": false,
+          "editorialDraft": false
+        },
+        {
+          "key": "Communio",
+          "itState": "ABSENT",
+          "latinState": "ABSENT",
+          "itLines": null,
+          "latinLines": null,
+          "referenceDiff": false,
+          "directiveDiff": false,
+          "editorialDraft": false
+        },
+        {
+          "key": "Postcommunio",
+          "itState": "ABSENT",
+          "latinState": "ABSENT",
+          "itLines": null,
+          "latinLines": null,
+          "referenceDiff": false,
+          "directiveDiff": false,
+          "editorialDraft": false
+        }
+      ],
+      "flags": [],
+      "editorialDraftSections": 0,
+      "held": [],
+      "readerLaunchAllowed": false
+    },
+    {
+      "index": 52,
+      "id": "sancti:01-05:4:r",
+      "path": "Sancti/01-05.txt",
+      "italianBlob": "8442ca07877e4d53b2e54c4a4092459cf82000be",
+      "latinBlob": "a944c07385383914ba19d9f2cdd209a96b9b35be",
+      "status": "NINE_SECTIONS_PRESENT_NOT_QUALIFIED",
+      "cells": [
+        {
+          "key": "Introitus",
+          "itState": "TEXT_PRESENT",
+          "latinState": "REDIRECT",
+          "itLines": [
+            4,
+            11
+          ],
+          "latinLines": [
+            13,
+            15
+          ],
+          "referenceDiff": true,
+          "directiveDiff": true,
+          "editorialDraft": false
+        },
+        {
+          "key": "Oratio",
+          "itState": "TEXT_PRESENT",
+          "latinState": "REDIRECT",
+          "itLines": [
+            12,
+            15
+          ],
+          "latinLines": [
+            16,
+            18
+          ],
+          "referenceDiff": false,
+          "directiveDiff": true,
+          "editorialDraft": false
+        },
+        {
+          "key": "Lectio",
+          "itState": "TEXT_PRESENT",
+          "latinState": "REDIRECT",
+          "itLines": [
+            16,
+            20
+          ],
+          "latinLines": [
+            19,
+            21
+          ],
+          "referenceDiff": true,
+          "directiveDiff": true,
+          "editorialDraft": false
+        },
+        {
+          "key": "Graduale",
+          "itState": "TEXT_PRESENT",
+          "latinState": "REDIRECT",
+          "itLines": [
+            21,
+            27
+          ],
+          "latinLines": [
+            22,
+            24
+          ],
+          "referenceDiff": true,
+          "directiveDiff": true,
+          "editorialDraft": false
+        },
+        {
+          "key": "Evangelium",
+          "itState": "TEXT_PRESENT",
+          "latinState": "TEXT_PRESENT",
+          "itLines": [
+            28,
+            32
+          ],
+          "latinLines": [
+            25,
+            29
+          ],
+          "referenceDiff": false,
+          "directiveDiff": false,
+          "editorialDraft": false
+        },
+        {
+          "key": "Offertorium",
+          "itState": "TEXT_PRESENT",
+          "latinState": "REDIRECT",
+          "itLines": [
+            33,
+            36
+          ],
+          "latinLines": [
+            30,
+            32
+          ],
+          "referenceDiff": true,
+          "directiveDiff": true,
+          "editorialDraft": false
+        },
+        {
+          "key": "Secreta",
+          "itState": "TEXT_PRESENT",
+          "latinState": "TEXT_PRESENT",
+          "itLines": [
+            37,
+            40
+          ],
+          "latinLines": [
+            33,
+            36
+          ],
+          "referenceDiff": false,
+          "directiveDiff": false,
+          "editorialDraft": false
+        },
+        {
+          "key": "Communio",
+          "itState": "TEXT_PRESENT",
+          "latinState": "REDIRECT",
+          "itLines": [
+            41,
+            44
+          ],
+          "latinLines": [
+            37,
+            39
+          ],
+          "referenceDiff": true,
+          "directiveDiff": true,
+          "editorialDraft": false
+        },
+        {
+          "key": "Postcommunio",
+          "itState": "TEXT_PRESENT",
+          "latinState": "TEXT_PRESENT",
+          "itLines": [
+            45,
+            48
+          ],
+          "latinLines": [
+            40,
+            43
+          ],
+          "referenceDiff": false,
+          "directiveDiff": false,
+          "editorialDraft": false
+        }
+      ],
+      "flags": [
+        "REFERENCE_METADATA_DIFF",
+        "DIRECTIVE_DIFF"
+      ],
+      "editorialDraftSections": 0,
+      "held": [],
+      "readerLaunchAllowed": false
+    },
+    {
+      "index": 53,
+      "id": "sancti:01-06:1:w",
+      "path": "Sancti/01-06.txt",
+      "italianBlob": "4bca756455588704f7e5997bdc1be0f82da9b78d",
+      "latinBlob": "14ecd813980527a8e8180d51153b16e1c115d1d7",
+      "status": "NINE_SECTIONS_PRESENT_NOT_QUALIFIED",
+      "cells": [
+        {
+          "key": "Introitus",
+          "itState": "TEXT_PRESENT",
+          "latinState": "TEXT_PRESENT",
+          "itLines": [
+            9,
+            16
+          ],
+          "latinLines": [
+            9,
+            16
+          ],
+          "referenceDiff": false,
+          "directiveDiff": false,
+          "editorialDraft": false
+        },
+        {
+          "key": "Oratio",
+          "itState": "TEXT_PRESENT",
+          "latinState": "TEXT_PRESENT",
+          "itLines": [
+            17,
+            20
+          ],
+          "latinLines": [
+            17,
+            20
+          ],
+          "referenceDiff": false,
+          "directiveDiff": true,
+          "editorialDraft": false
+        },
+        {
+          "key": "Lectio",
+          "itState": "TEXT_PRESENT",
+          "latinState": "TEXT_PRESENT",
+          "itLines": [
+            21,
+            25
+          ],
+          "latinLines": [
+            21,
+            25
+          ],
+          "referenceDiff": false,
+          "directiveDiff": false,
+          "editorialDraft": false
+        },
+        {
+          "key": "Graduale",
+          "itState": "TEXT_PRESENT",
+          "latinState": "TEXT_PRESENT",
+          "itLines": [
+            26,
+            31
+          ],
+          "latinLines": [
+            26,
+            32
+          ],
+          "referenceDiff": false,
+          "directiveDiff": false,
+          "editorialDraft": false
+        },
+        {
+          "key": "Evangelium",
+          "itState": "TEXT_PRESENT",
+          "latinState": "TEXT_PRESENT",
+          "itLines": [
+            32,
+            36
+          ],
+          "latinLines": [
+            33,
+            37
+          ],
+          "referenceDiff": false,
+          "directiveDiff": false,
+          "editorialDraft": false
+        },
+        {
+          "key": "Offertorium",
+          "itState": "TEXT_PRESENT",
+          "latinState": "TEXT_PRESENT",
+          "itLines": [
+            37,
+            40
+          ],
+          "latinLines": [
+            38,
+            41
+          ],
+          "referenceDiff": false,
+          "directiveDiff": false,
+          "editorialDraft": false
+        },
+        {
+          "key": "Secreta",
+          "itState": "TEXT_PRESENT",
+          "latinState": "TEXT_PRESENT",
+          "itLines": [
+            41,
+            44
+          ],
+          "latinLines": [
+            42,
+            45
+          ],
+          "referenceDiff": false,
+          "directiveDiff": false,
+          "editorialDraft": false
+        },
+        {
+          "key": "Communio",
+          "itState": "TEXT_PRESENT",
+          "latinState": "TEXT_PRESENT",
+          "itLines": [
+            45,
+            48
+          ],
+          "latinLines": [
+            46,
+            49
+          ],
+          "referenceDiff": false,
+          "directiveDiff": false,
+          "editorialDraft": false
+        },
+        {
+          "key": "Postcommunio",
+          "itState": "TEXT_PRESENT",
+          "latinState": "TEXT_PRESENT",
+          "itLines": [
+            49,
+            52
+          ],
+          "latinLines": [
+            50,
+            53
+          ],
+          "referenceDiff": false,
+          "directiveDiff": false,
+          "editorialDraft": false
+        }
+      ],
+      "flags": [
+        "DIRECTIVE_DIFF"
+      ],
+      "editorialDraftSections": 0,
+      "held": [],
+      "readerLaunchAllowed": false
+    },
+    {
+      "index": 54,
+      "id": "tempora:Epi1-0:2:w",
+      "path": "Tempora/Epi1-0.txt",
+      "italianBlob": "90d7a439be03bf34e7b039138d7d65c8d0b1a757",
+      "latinBlob": "38101359b2599462e9644528d416adf0fff407c4",
+      "status": "NINE_SECTIONS_PRESENT_NOT_QUALIFIED",
+      "cells": [
+        {
+          "key": "Introitus",
+          "itState": "TEXT_PRESENT",
+          "latinState": "TEXT_PRESENT",
+          "itLines": [
+            10,
+            17
+          ],
+          "latinLines": [
+            15,
+            22
+          ],
+          "referenceDiff": false,
+          "directiveDiff": false,
+          "editorialDraft": false
+        },
+        {
+          "key": "Oratio",
+          "itState": "TEXT_PRESENT",
+          "latinState": "TEXT_PRESENT",
+          "itLines": [
+            18,
+            21
+          ],
+          "latinLines": [
+            23,
+            26
+          ],
+          "referenceDiff": false,
+          "directiveDiff": false,
+          "editorialDraft": false
+        },
+        {
+          "key": "Lectio",
+          "itState": "TEXT_PRESENT",
+          "latinState": "TEXT_PRESENT",
+          "itLines": [
+            27,
+            31
+          ],
+          "latinLines": [
+            32,
+            36
+          ],
+          "referenceDiff": false,
+          "directiveDiff": false,
+          "editorialDraft": false
+        },
+        {
+          "key": "Graduale",
+          "itState": "TEXT_PRESENT",
+          "latinState": "TEXT_PRESENT",
+          "itLines": [
+            32,
+            39
+          ],
+          "latinLines": [
+            37,
+            44
+          ],
+          "referenceDiff": false,
+          "directiveDiff": false,
+          "editorialDraft": false
+        },
+        {
+          "key": "Evangelium",
+          "itState": "TEXT_PRESENT",
+          "latinState": "TEXT_PRESENT",
+          "itLines": [
+            55,
+            59
+          ],
+          "latinLines": [
+            60,
+            64
+          ],
+          "referenceDiff": false,
+          "directiveDiff": false,
+          "editorialDraft": false
+        },
+        {
+          "key": "Offertorium",
+          "itState": "TEXT_PRESENT",
+          "latinState": "TEXT_PRESENT",
+          "itLines": [
+            60,
+            63
+          ],
+          "latinLines": [
+            65,
+            68
+          ],
+          "referenceDiff": false,
+          "directiveDiff": false,
+          "editorialDraft": false
+        },
+        {
+          "key": "Secreta",
+          "itState": "TEXT_PRESENT",
+          "latinState": "TEXT_PRESENT",
+          "itLines": [
+            64,
+            67
+          ],
+          "latinLines": [
+            69,
+            72
+          ],
+          "referenceDiff": false,
+          "directiveDiff": true,
+          "editorialDraft": false
+        },
+        {
+          "key": "Communio",
+          "itState": "TEXT_PRESENT",
+          "latinState": "TEXT_PRESENT",
+          "itLines": [
+            73,
+            76
+          ],
+          "latinLines": [
+            78,
+            81
+          ],
+          "referenceDiff": false,
+          "directiveDiff": false,
+          "editorialDraft": false
+        },
+        {
+          "key": "Postcommunio",
+          "itState": "TEXT_PRESENT",
+          "latinState": "TEXT_PRESENT",
+          "itLines": [
+            77,
+            80
+          ],
+          "latinLines": [
+            82,
+            85
+          ],
+          "referenceDiff": false,
+          "directiveDiff": false,
+          "editorialDraft": false
+        }
+      ],
+      "flags": [
+        "DIRECTIVE_DIFF",
+        "INTERNAL_COMMEMORATION_REVIEW"
+      ],
+      "editorialDraftSections": 0,
+      "held": [],
+      "readerLaunchAllowed": false
+    },
+    {
+      "index": 421,
+      "id": "sancti:01-11cc:4:r",
+      "path": "Sancti/01-11cc.txt",
+      "italianBlob": "f43f55f753c5cf3a05add5a2689d74cd400c19c1",
+      "latinBlob": "f0c0dc6561e735fc87d3143db986ae945ad0a928",
+      "status": "METADATA_ONLY",
+      "cells": [
+        {
+          "key": "Introitus",
+          "itState": "ABSENT",
+          "latinState": "ABSENT",
+          "itLines": null,
+          "latinLines": null,
+          "referenceDiff": false,
+          "directiveDiff": false,
+          "editorialDraft": false
+        },
+        {
+          "key": "Oratio",
+          "itState": "ABSENT",
+          "latinState": "ABSENT",
+          "itLines": null,
+          "latinLines": null,
+          "referenceDiff": false,
+          "directiveDiff": false,
+          "editorialDraft": false
+        },
+        {
+          "key": "Lectio",
+          "itState": "ABSENT",
+          "latinState": "ABSENT",
+          "itLines": null,
+          "latinLines": null,
+          "referenceDiff": false,
+          "directiveDiff": false,
+          "editorialDraft": false
+        },
+        {
+          "key": "Graduale",
+          "itState": "ABSENT",
+          "latinState": "ABSENT",
+          "itLines": null,
+          "latinLines": null,
+          "referenceDiff": false,
+          "directiveDiff": false,
+          "editorialDraft": false
+        },
+        {
+          "key": "Evangelium",
+          "itState": "ABSENT",
+          "latinState": "ABSENT",
+          "itLines": null,
+          "latinLines": null,
+          "referenceDiff": false,
+          "directiveDiff": false,
+          "editorialDraft": false
+        },
+        {
+          "key": "Offertorium",
+          "itState": "ABSENT",
+          "latinState": "ABSENT",
+          "itLines": null,
+          "latinLines": null,
+          "referenceDiff": false,
+          "directiveDiff": false,
+          "editorialDraft": false
+        },
+        {
+          "key": "Secreta",
+          "itState": "ABSENT",
+          "latinState": "ABSENT",
+          "itLines": null,
+          "latinLines": null,
+          "referenceDiff": false,
+          "directiveDiff": false,
+          "editorialDraft": false
+        },
+        {
+          "key": "Communio",
+          "itState": "ABSENT",
+          "latinState": "ABSENT",
+          "itLines": null,
+          "latinLines": null,
+          "referenceDiff": false,
+          "directiveDiff": false,
+          "editorialDraft": false
+        },
+        {
+          "key": "Postcommunio",
+          "itState": "ABSENT",
+          "latinState": "ABSENT",
+          "itLines": null,
+          "latinLines": null,
+          "referenceDiff": false,
+          "directiveDiff": false,
+          "editorialDraft": false
+        }
+      ],
+      "flags": [],
+      "editorialDraftSections": 0,
+      "held": [],
+      "readerLaunchAllowed": false
+    },
+    {
+      "index": 55,
+      "id": "sancti:01-13:2:w",
+      "path": "Sancti/01-13.txt",
+      "italianBlob": "adab0df361bc4bfc52065f0e910be4ee69d34fee",
+      "latinBlob": "2ececa235173d9de9a53e86fdfb4044ccf639003",
+      "status": "NINE_SECTIONS_PRESENT_NOT_QUALIFIED",
+      "cells": [
+        {
+          "key": "Introitus",
+          "itState": "TEXT_PRESENT",
+          "latinState": "REDIRECT",
+          "itLines": [
+            10,
+            17
+          ],
+          "latinLines": [
+            13,
+            15
+          ],
+          "referenceDiff": true,
+          "directiveDiff": true,
+          "editorialDraft": false
+        },
+        {
+          "key": "Oratio",
+          "itState": "TEXT_PRESENT",
+          "latinState": "TEXT_PRESENT",
+          "itLines": [
+            18,
+            21
+          ],
+          "latinLines": [
+            16,
+            19
+          ],
+          "referenceDiff": false,
+          "directiveDiff": false,
+          "editorialDraft": false
+        },
+        {
+          "key": "Lectio",
+          "itState": "TEXT_PRESENT",
+          "latinState": "REDIRECT",
+          "itLines": [
+            22,
+            26
+          ],
+          "latinLines": [
+            20,
+            22
+          ],
+          "referenceDiff": true,
+          "directiveDiff": true,
+          "editorialDraft": false
+        },
+        {
+          "key": "Graduale",
+          "itState": "TEXT_PRESENT",
+          "latinState": "REDIRECT",
+          "itLines": [
+            27,
+            33
+          ],
+          "latinLines": [
+            23,
+            25
+          ],
+          "referenceDiff": true,
+          "directiveDiff": true,
+          "editorialDraft": false
+        },
+        {
+          "key": "Evangelium",
+          "itState": "TEXT_PRESENT",
+          "latinState": "TEXT_PRESENT",
+          "itLines": [
+            34,
+            38
+          ],
+          "latinLines": [
+            26,
+            30
+          ],
+          "referenceDiff": false,
+          "directiveDiff": false,
+          "editorialDraft": false
+        },
+        {
+          "key": "Offertorium",
+          "itState": "TEXT_PRESENT",
+          "latinState": "REDIRECT",
+          "itLines": [
+            39,
+            42
+          ],
+          "latinLines": [
+            31,
+            33
+          ],
+          "referenceDiff": true,
+          "directiveDiff": true,
+          "editorialDraft": false
+        },
+        {
+          "key": "Secreta",
+          "itState": "TEXT_PRESENT",
+          "latinState": "TEXT_PRESENT",
+          "itLines": [
+            43,
+            46
+          ],
+          "latinLines": [
+            34,
+            37
+          ],
+          "referenceDiff": false,
+          "directiveDiff": false,
+          "editorialDraft": false
+        },
+        {
+          "key": "Communio",
+          "itState": "TEXT_PRESENT",
+          "latinState": "REDIRECT",
+          "itLines": [
+            47,
+            50
+          ],
+          "latinLines": [
+            38,
+            40
+          ],
+          "referenceDiff": true,
+          "directiveDiff": true,
+          "editorialDraft": false
+        },
+        {
+          "key": "Postcommunio",
+          "itState": "TEXT_PRESENT",
+          "latinState": "TEXT_PRESENT",
+          "itLines": [
+            51,
+            54
+          ],
+          "latinLines": [
+            41,
+            44
+          ],
+          "referenceDiff": false,
+          "directiveDiff": false,
+          "editorialDraft": false
+        }
+      ],
+      "flags": [
+        "REFERENCE_METADATA_DIFF",
+        "DIRECTIVE_DIFF"
+      ],
+      "editorialDraftSections": 0,
+      "held": [],
+      "readerLaunchAllowed": false
+    }
+  ],
+  "dates": [
+    {
+      "date": "2026-12-13",
+      "primary": [
+        "tempora:Adv3-0:1:pv"
+      ],
+      "secondary": [],
+      "allPrimaryNineSectionDrafts": true,
+      "allExactItalianPaths": true,
+      "readerLaunchAllowed": false
+    },
+    {
+      "date": "2026-12-14",
+      "primary": [
+        "tempora:Adv3-1:3:v"
+      ],
+      "secondary": [],
+      "allPrimaryNineSectionDrafts": false,
+      "allExactItalianPaths": true,
+      "readerLaunchAllowed": false
+    },
+    {
+      "date": "2026-12-15",
+      "primary": [
+        "tempora:Adv3-2:3:v"
+      ],
+      "secondary": [],
+      "allPrimaryNineSectionDrafts": false,
+      "allExactItalianPaths": true,
+      "readerLaunchAllowed": false
+    },
+    {
+      "date": "2026-12-16",
+      "primary": [
+        "tempora:Adv3-3:2:v"
+      ],
+      "secondary": [
+        "sancti:12-16:3:r"
+      ],
+      "allPrimaryNineSectionDrafts": false,
+      "allExactItalianPaths": true,
+      "readerLaunchAllowed": false
+    },
+    {
+      "date": "2026-12-17",
+      "primary": [
+        "tempora:Adv3-4:2:v"
+      ],
+      "secondary": [],
+      "allPrimaryNineSectionDrafts": false,
+      "allExactItalianPaths": true,
+      "readerLaunchAllowed": false
+    },
+    {
+      "date": "2026-12-18",
+      "primary": [
+        "tempora:Adv3-5:2:v"
+      ],
+      "secondary": [],
+      "allPrimaryNineSectionDrafts": false,
+      "allExactItalianPaths": true,
+      "readerLaunchAllowed": false
+    },
+    {
+      "date": "2026-12-19",
+      "primary": [
+        "tempora:Adv3-6:2:v"
+      ],
+      "secondary": [],
+      "allPrimaryNineSectionDrafts": false,
+      "allExactItalianPaths": true,
+      "readerLaunchAllowed": false
+    },
+    {
+      "date": "2026-12-20",
+      "primary": [
+        "tempora:Adv4-0:1:v"
+      ],
+      "secondary": [],
+      "allPrimaryNineSectionDrafts": false,
+      "allExactItalianPaths": true,
+      "readerLaunchAllowed": false
+    },
+    {
+      "date": "2026-12-21",
+      "primary": [
+        "sancti:12-21:2:r"
+      ],
+      "secondary": [
+        "tempora:Adv4-1:2:v"
+      ],
+      "allPrimaryNineSectionDrafts": false,
+      "allExactItalianPaths": true,
+      "readerLaunchAllowed": false
+    },
+    {
+      "date": "2026-12-22",
+      "primary": [
+        "tempora:Adv4-2:2:v"
+      ],
+      "secondary": [],
+      "allPrimaryNineSectionDrafts": false,
+      "allExactItalianPaths": true,
+      "readerLaunchAllowed": false
+    },
+    {
+      "date": "2026-12-23",
+      "primary": [
+        "tempora:Adv4-3:2:v"
+      ],
+      "secondary": [],
+      "allPrimaryNineSectionDrafts": false,
+      "allExactItalianPaths": true,
+      "readerLaunchAllowed": false
+    },
+    {
+      "date": "2026-12-24",
+      "primary": [
+        "sancti:12-24:1:v"
+      ],
+      "secondary": [],
+      "allPrimaryNineSectionDrafts": false,
+      "allExactItalianPaths": true,
+      "readerLaunchAllowed": false
+    },
+    {
+      "date": "2026-12-25",
+      "primary": [
+        "sancti:12-25m1:1:w",
+        "sancti:12-25m2:1:w",
+        "sancti:12-25m3:1:w"
+      ],
+      "secondary": [],
+      "allPrimaryNineSectionDrafts": true,
+      "allExactItalianPaths": true,
+      "readerLaunchAllowed": false
+    },
+    {
+      "date": "2026-12-26",
+      "primary": [
+        "sancti:12-26:2:r"
+      ],
+      "secondary": [
+        "sancti:12-26c:4:w"
+      ],
+      "allPrimaryNineSectionDrafts": false,
+      "allExactItalianPaths": true,
+      "readerLaunchAllowed": false
+    },
+    {
+      "date": "2026-12-27",
+      "primary": [
+        "tempora:Nat1-0:2:w"
+      ],
+      "secondary": [
+        "sancti:12-27:2:w"
+      ],
+      "allPrimaryNineSectionDrafts": false,
+      "allExactItalianPaths": true,
+      "readerLaunchAllowed": false
+    },
+    {
+      "date": "2026-12-28",
+      "primary": [
+        "sancti:12-28:2:r"
+      ],
+      "secondary": [
+        "sancti:12-28c:4:w"
+      ],
+      "allPrimaryNineSectionDrafts": false,
+      "allExactItalianPaths": true,
+      "readerLaunchAllowed": false
+    },
+    {
+      "date": "2026-12-29",
+      "primary": [
+        "tempora:Nat1-1:2:w"
+      ],
+      "secondary": [
+        "sancti:12-29:4:r"
+      ],
+      "allPrimaryNineSectionDrafts": false,
+      "allExactItalianPaths": false,
+      "readerLaunchAllowed": false
+    },
+    {
+      "date": "2026-12-30",
+      "primary": [
+        "tempora:Nat1-1:2:w"
+      ],
+      "secondary": [],
+      "allPrimaryNineSectionDrafts": false,
+      "allExactItalianPaths": false,
+      "readerLaunchAllowed": false
+    },
+    {
+      "date": "2026-12-31",
+      "primary": [
+        "tempora:Nat1-1:2:w"
+      ],
+      "secondary": [
+        "sancti:12-31:4:w"
+      ],
+      "allPrimaryNineSectionDrafts": false,
+      "allExactItalianPaths": false,
+      "readerLaunchAllowed": false
+    },
+    {
+      "date": "2027-01-01",
+      "primary": [
+        "sancti:01-01:1:w"
+      ],
+      "secondary": [],
+      "allPrimaryNineSectionDrafts": false,
+      "allExactItalianPaths": true,
+      "readerLaunchAllowed": false
+    },
+    {
+      "date": "2027-01-02",
+      "primary": [
+        "commune:C10b:4:w"
+      ],
+      "secondary": [],
+      "allPrimaryNineSectionDrafts": false,
+      "allExactItalianPaths": false,
+      "readerLaunchAllowed": false
+    },
+    {
+      "date": "2027-01-03",
+      "primary": [
+        "tempora:Nat2-0:2:w"
+      ],
+      "secondary": [],
+      "allPrimaryNineSectionDrafts": false,
+      "allExactItalianPaths": true,
+      "readerLaunchAllowed": false
+    },
+    {
+      "date": "2027-01-04",
+      "primary": [
+        ":feria:4:w"
+      ],
+      "secondary": [],
+      "allPrimaryNineSectionDrafts": false,
+      "allExactItalianPaths": false,
+      "readerLaunchAllowed": false
+    },
+    {
+      "date": "2027-01-05",
+      "primary": [
+        ":feria:4:w"
+      ],
+      "secondary": [
+        "sancti:01-05:4:r"
+      ],
+      "allPrimaryNineSectionDrafts": false,
+      "allExactItalianPaths": false,
+      "readerLaunchAllowed": false
+    },
+    {
+      "date": "2027-01-06",
+      "primary": [
+        "sancti:01-06:1:w"
+      ],
+      "secondary": [],
+      "allPrimaryNineSectionDrafts": false,
+      "allExactItalianPaths": true,
+      "readerLaunchAllowed": false
+    },
+    {
+      "date": "2027-01-07",
+      "primary": [
+        ":feria:4:w"
+      ],
+      "secondary": [],
+      "allPrimaryNineSectionDrafts": false,
+      "allExactItalianPaths": false,
+      "readerLaunchAllowed": false
+    },
+    {
+      "date": "2027-01-08",
+      "primary": [
+        ":feria:4:w"
+      ],
+      "secondary": [],
+      "allPrimaryNineSectionDrafts": false,
+      "allExactItalianPaths": false,
+      "readerLaunchAllowed": false
+    },
+    {
+      "date": "2027-01-09",
+      "primary": [
+        "commune:C10b:4:w"
+      ],
+      "secondary": [],
+      "allPrimaryNineSectionDrafts": false,
+      "allExactItalianPaths": false,
+      "readerLaunchAllowed": false
+    },
+    {
+      "date": "2027-01-10",
+      "primary": [
+        "tempora:Epi1-0:2:w"
+      ],
+      "secondary": [],
+      "allPrimaryNineSectionDrafts": false,
+      "allExactItalianPaths": true,
+      "readerLaunchAllowed": false
+    },
+    {
+      "date": "2027-01-11",
+      "primary": [
+        ":feria:4:w"
+      ],
+      "secondary": [
+        "sancti:01-11cc:4:r"
+      ],
+      "allPrimaryNineSectionDrafts": false,
+      "allExactItalianPaths": false,
+      "readerLaunchAllowed": false
+    },
+    {
+      "date": "2027-01-12",
+      "primary": [
+        ":feria:4:w"
+      ],
+      "secondary": [],
+      "allPrimaryNineSectionDrafts": false,
+      "allExactItalianPaths": false,
+      "readerLaunchAllowed": false
+    },
+    {
+      "date": "2027-01-13",
+      "primary": [
+        "sancti:01-13:2:w"
+      ],
+      "secondary": [],
+      "allPrimaryNineSectionDrafts": false,
+      "allExactItalianPaths": true,
+      "readerLaunchAllowed": false
+    }
+  ]
+}
