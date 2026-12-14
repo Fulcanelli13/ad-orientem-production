@@ -97,19 +97,21 @@ function sourceId(c){return c.sourceSectionId??c.sectionId}
 const wholeOmissions=new Set(["AO.CARD.001","AO.CARD.009","AO.CARD.021","AO.CARD.030"]);
 const blockOmissions=new Set(["AO.SM.B030","AO.SM.B069","AO.SM.B085"]);
 const confiteorBlocks=new Set(["AO.SM.B077","AO.SM.B078","AO.SM.B079"]);
-export function composeVigilReview({controller,prepared,base,language,mode,curatedCuts,granularMissal,includeSecondConfiteor=false}){
+export function composeVigilReview({controller,prepared,base,language,mode,curatedCuts,granularMissal,projectText,includeSecondConfiteor=false}){
  requireThat(controller?.built?.schema==="ao-r33-easter-vigil-reader-v1"&&controller.project()?.step?.recordId==="EV-MASS-700"&&controller.project().handoffToMass===true,"Native Vigil Kyrie handoff required");
  requireThat(prepared?.sourcePath===exactPath&&prepared.sourcePrincipalId===exactOwner&&base?.properSource===exactPath,"Mismatched Vigil Proper/model");
  requireThat(["en","fr"].includes(language)&&["LIVE","MISSAL"].includes(mode)&&base.presentationMode===mode&&typeof includeSecondConfiteor==="boolean","Invalid presentation settings");
  requireThat(mode==="LIVE"?base.structureOwner.includes("SOURCE_FIRST"):base.structureOwner==="BASE_30_MACROS","Original native reader model required");
  const source=mode==="MISSAL"?granularMissal(base,{language}):base;
  const result=[],suppressed=[];
- const added=(id,title,text,speakerRole)=>({sectionId:id,sourceSectionId:id,title,part:"Easter Vigil",paragraphs:[{id:id+".1",kind:"TEXT",latin:text.lat,vernacular:text[language],english:text.en,french:text.fr,sourceCueIds:[],speakerRole}],blocks:[],reviewOnly:true,provenance:{sourceOwner:"PINNED_1962_VIGIL_WITNESS"}});
+ requireThat(typeof projectText==="function","Original reader text projection required");
+ const display=rows=>projectText({status:"READY",paragraphs:rows});
+ const added=(id,title,text,speakerRole)=>({schema:"ao-reader-section-card-v1",sectionId:id,sourceSectionId:id,title,part:"Easter Vigil",paragraphs:display([{id:id+".1",kind:"TEXT",latin:text.lat,vernacular:text[language],sourceCueIds:[],speakerRole,displayLanguage:"LATIN",speakerEvidence:"PINNED_VIGIL_SOURCE"}]),blocks:[],reviewOnly:true,stateOnly:false,provenance:{sourceOwner:"PINNED_1962_VIGIL_WITNESS"}});
  const alleluiaCards=()=>{
   for(let i=1;i<=3;i++){
    const id="EV.MASS.ALLELUIA."+i;
    const row=(j,role)=>({id:id+"."+j,kind:j===1?"VERSICLE":"RESPONSE",latin:prepared.alleluia.lat[j-1],vernacular:prepared.alleluia[language][j-1],speakerRole:role,sourceCueIds:[],displayLanguage:"LATIN_CUE"});
-   result.push({...added(id,"Alleluia · "+i, {lat:"",en:"",fr:""},"PRIEST"),paragraphs:[row(1,"PRIEST"),row(2,"ALL")],posture:"STAND",pitchDirection:i===1?"INITIAL":"HIGHER",expectedNotObserved:true});
+   result.push({schema:"ao-reader-section-card-v1",sectionId:id,sourceSectionId:id,title:(language==="fr"?"Alléluia":"Alleluia")+" · "+i,part:"Easter Vigil",paragraphs:display([row(1,"PRIEST"),row(2,"ALL")]),blocks:[],reviewOnly:true,posture:"STAND",pitchDirection:i===1?"INITIAL":"HIGHER",expectedNotObserved:true,provenance:{sourceOwner:"PINNED_1962_VIGIL_WITNESS"}});
   }
   result.push(added("EV.MASS.PS117",language==="fr"?"Alléluia · Psaume 117":"Alleluia · Psalm 117",prepared.verse,"SCHOLA"));
  };
@@ -134,9 +136,9 @@ export function composeVigilReview({controller,prepared,base,language,mode,curat
    const kept=ids.filter(id=>!blockOmissions.has(id)&&(includeSecondConfiteor||!confiteorBlocks.has(id)));
    const projected=ids.length?blockProjection(chunk,kept):chunk;
    suppressed.push(...chunk.paragraphs.filter(p=>!projected.paragraphs.includes(p)).map(p=>p.id));
-   if(!projected.paragraphs.length&&ids.length)continue;
+   if(!projected.paragraphs.length&&ids.length&&sid!=="AO.CARD.008")continue;
    const title=sid==="AO.CARD.006"?language==="fr"?"Trait · Psaume 116":"Tract · Psalm 116":projected.title;
-   result.push({...projected,title,sourceSectionId:sid,reviewOnly:true});
+   result.push({...projected,title,sourceSectionId:sid,reviewOnly:true,...(sid==="AO.CARD.008"?{stateOnly:true,optionalHomily:true}:{} )});
   }
   const next=source.cards[source.cards.indexOf(c)+1];
   if(sid==="AO.CARD.026"&&sourceId(next??{})!==sid&&!laudsInserted){
@@ -148,7 +150,28 @@ export function composeVigilReview({controller,prepared,base,language,mode,curat
  requireThat(chantInserted&&laudsInserted&&sourceId(result[0])==="AO.CARD.002","Vigil Mass entry/chant/Lauds boundary missing");
  const cards=freeze(result.map((c,i)=>freeze({...c,sequence:i+1,paragraphs:freeze(c.paragraphs),blocks:freeze(c.blocks??[])})));
  const byId=new Map(cards.map(c=>[c.sectionId,c]));requireThat(byId.size===cards.length,"Duplicate Vigil card identity");
+ requireThat(cards.every(c=>c.paragraphs.every(p=>typeof p.primary==="string"&&p.primary.trim())),"Native reader paragraph projection incomplete");
  const bySequence=n=>Number.isInteger(n)?cards[n-1]??null:null;
  const neighbor=(id,delta)=>bySequence((byId.get(id)?.sequence??NaN)+delta);
  return freeze({...base,structureOwner:"006M_REVIEW_VIGIL_"+mode,cards,totalCards:cards.length,sourceModelTotalCards:base.totalCards,cardBySequence:bySequence,previousCard:id=>neighbor(id,-1),nextCard:id=>neighbor(id,1),cardForEvent:undefined,sourceAuthorityModel:base,reviewOnly:true,publishable:false,readerLaunchAllowed:false,suppressedParagraphIds:freeze(suppressed),massEntry:"KYRIE",laudsSectionIds:["EV.MASS.LAUDS.PS150","EV.MASS.LAUDS.BENEDICTUS"]});
+}
+
+// A review navigation session crosses the donor EV-MASS-700 boundary once.
+// The handoff record is a navigation signal, never a duplicate Kyrie card.
+export function createVigilReviewSession({controller,buildMass}){
+ requireThat(controller?.built?.schema==="ao-r33-easter-vigil-reader-v1"&&controller.project().atStart&&typeof buildMass==="function","Fresh native Vigil controller required");
+ let mass=null,index=0;
+ const project=()=>mass?freeze({stage:"MASS",card:mass.cards[index],index,total:mass.cards.length,atStart:false,atEnd:index===mass.cards.length-1,reviewOnly:true,readerLaunchAllowed:false}):freeze({stage:"VIGIL",...controller.project(),reviewOnly:true,readerLaunchAllowed:false});
+ const next=()=>{
+   if(mass){index=Math.min(index+1,mass.cards.length-1);return project()}
+   const step=controller.next();
+   if(step.handoffToMass){mass=buildMass();requireThat(mass?.massEntry==="KYRIE"&&mass.readerLaunchAllowed===false,"Unqualified review handoff");index=0;}
+   return project();
+ };
+ const previous=()=>{
+   if(mass&&index>0){index--;return project()}
+   if(mass){mass=null;index=0;controller.previous();return project()}
+   controller.previous();return project();
+ };
+ return freeze({project,next,previous});
 }
