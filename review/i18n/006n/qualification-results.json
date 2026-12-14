@@ -1,0 +1,18 @@
+{
+  "status": "REVIEW_ONLY",
+  "environment": "Isolated V8 replay against committed source bundles and pinned scenario manifest; no runtime application test",
+  "result": {
+    "passed": 4969,
+    "total": 4969,
+    "failures": []
+  },
+  "pins": {
+    "006k/pt-proper-source-bundle.json": "5036e69d61baf344d2ad43a761bab0df17ee1262",
+    "006n/pt-advent-christmas-sources.json": "8e969e4526b4d963707a0d50923616b1651c3866",
+    "006n/pt-easter-pentecost-a-sources.json": "7c02d00615c8c90890bc43784cad2d4328c587e4",
+    "006n/pt-pentecost-feasts-sources.json": "55f91b559b7e4c4c7a75fbc1fddf6dae9e449ec7",
+    "006n/pt-proper-composer-v2.mjs": "b95dc41e39336a537e8fc22546a0436d7676fbee",
+    "006n/pt-proper-reference-extension.mjs": "059590e63b5cc6373ef08c7ba28f93fb73d7d722",
+    "006n/pt-extended-proper-scenarios.json": "907d06b264b58ac48fff4713d22bbeb7531865b0"
+  }
+}
