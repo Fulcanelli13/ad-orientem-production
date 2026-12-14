@@ -1,0 +1,490 @@
+{
+  "schema": "AO_PT_DEVOTIONAL_STAGE_REVIEW_V1",
+  "status": "REVIEW_ONLY",
+  "productionApproved": false,
+  "sharedStageMapBlob": "a8f0998a1b64fc82896810dd17bfbaa3aad8368a",
+  "upstream": {
+    "repo": "DivinumOfficium/divinum-officium",
+    "ref": "1766e470e44d124eca3079e84709862ee8dfc7e0",
+    "sources": {
+      "office": {
+        "path": "web/www/horas/Portugues/Psalterium/Common/Prayers.txt",
+        "blob": "3562f6608d509b851198f8496318026cd6eb7791"
+      },
+      "marian": {
+        "path": "web/www/horas/Portugues/Psalterium/Mariaant.txt",
+        "blob": "b039297cf41d2b456a71590379a44e73e6217014"
+      },
+      "ordinary": {
+        "path": "web/www/missa/Portugues/Ordo/Ordo.txt",
+        "blob": "4c8d1fc3a12f6f97d71b58a7f90e863652890be1"
+      },
+      "massPrayers": {
+        "path": "web/www/missa/Portugues/Ordo/Prayers.txt",
+        "blob": "a776bd4f401ef9173a46c99c7cd46b0cc1b45d99"
+      },
+      "rosaryFeast": {
+        "path": "web/www/missa/Portugues/Sancti/10-07.txt",
+        "blob": "741bf04c238a860e3aa6e87744dd9c36f9e20b49"
+      },
+      "annunciation": {
+        "path": "web/www/missa/Portugues/Sancti/03-25.txt",
+        "blob": "d6c0827d9c3a203b7a89e2fa932890dbde13b8a7"
+      },
+      "latinRosaryFeast": {
+        "path": "web/www/missa/Latin/Sancti/10-07.txt",
+        "blob": "01b47e42d0ea9919592d693b02b92735dbd34be0"
+      },
+      "latinAnnunciation": {
+        "path": "web/www/missa/Latin/Sancti/03-25.txt",
+        "blob": "aa5bb26608fad812b08336d69d7e51bdf6e5af2d"
+      }
+    }
+  },
+  "summary": {
+    "entries": 23,
+    "sharedReviewStageIds": 22,
+    "additionalStageCandidate": "rosary.collect",
+    "byStatus": {
+      "PROVISIONAL_WITNESS": 18,
+      "REFERENCE_ONLY": 3,
+      "FORMULA_COMPOSITION_REVIEW": 1,
+      "CONFLICT_REVIEW": 1
+    }
+  },
+  "entries": [
+    {
+      "id": "rosary.sign",
+      "status": "PROVISIONAL_WITNESS",
+      "witnesses": [
+        {
+          "key": "ordinary",
+          "startLine": 5,
+          "endLine": 5,
+          "lines": [
+            "v. Em nome do Pai, + e do Filho, e do Espírito Santo. Amém."
+          ]
+        }
+      ],
+      "note": "Mass sign-of-cross witness; devotional role is independent.",
+      "reference": null,
+      "runtimeAllowed": false
+    },
+    {
+      "id": "rosary.pater",
+      "status": "PROVISIONAL_WITNESS",
+      "witnesses": [
+        {
+          "key": "office",
+          "startLine": 2,
+          "endLine": 2,
+          "lines": [
+            "v. Pai Nosso, que estais nos céus, santificado seja o vosso Nome, venha a nós o vosso Reino; seja feita a vossa vontade assim na terra como no Céu. O pão nosso de cada dia nos dai hoje; perdoai-nos as nossas dívidas, assim como nós perdoamos aos nossos devedores; e não nos deixeis cair em tentação; mas livrai-nos do mal. Amém."
+          ]
+        }
+      ],
+      "note": "Traditional debts wording; preserve.",
+      "reference": null,
+      "runtimeAllowed": false
+    },
+    {
+      "id": "rosary.ave",
+      "status": "PROVISIONAL_WITNESS",
+      "witnesses": [
+        {
+          "key": "office",
+          "startLine": 10,
+          "endLine": 10,
+          "lines": [
+            "v. Ave, Maria, Cheia de graça, o Senhor é convosco; bendita sois Vós entre as mulheres, e bendito é o fruto do vosso ventre, Jesus. Santa Maria, Mãe de Deus, rogai por nós, pecadores, agora e na hora da nossa morte. Amém."
+          ]
+        }
+      ],
+      "note": "Reusable stage.",
+      "reference": null,
+      "runtimeAllowed": false
+    },
+    {
+      "id": "rosary.credo",
+      "status": "PROVISIONAL_WITNESS",
+      "witnesses": [
+        {
+          "key": "office",
+          "startLine": 13,
+          "endLine": 13,
+          "lines": [
+            "v. Creio em Deus, Pai todo-poderoso, Criador do Céu e da Terra; e em Jesus Cristo, seu único Filho, Nosso Senhor, que foi concebido pelo poder do Espírito Santo; nasceu da Virgem Maria; padeceu sob Pôncio Pilatos, foi crucificado, morto e sepultado; desceu à mansão dos mortos; ressuscitou ao terceiro dia; subiu aos Céus, onde está sentado à direita de Deus Pai todo-poderoso, de onde há-de vir a julgar os vivos e os mortos. Creio no Espírito Santo, na santa Igreja Católica; na comunhão dos Santos; na remissão dos pecados; na ressurreição da carne; na vida eterna. Amém."
+          ]
+        }
+      ],
+      "note": "Apostles’ Creed; descent wording under editorial review.",
+      "reference": null,
+      "runtimeAllowed": false
+    },
+    {
+      "id": "rosary.gloria",
+      "status": "PROVISIONAL_WITNESS",
+      "witnesses": [
+        {
+          "key": "office",
+          "startLine": 33,
+          "endLine": 34,
+          "lines": [
+            "V. Glória ao Pai, e ao Filho, * e ao Espírito Santo.",
+            "R. Como era no princípio, agora e sempre, * e por todos os séculos dos séculos. Amém."
+          ]
+        }
+      ],
+      "note": "Keep versicle and response.",
+      "reference": null,
+      "runtimeAllowed": false
+    },
+    {
+      "id": "rosary.salve",
+      "status": "PROVISIONAL_WITNESS",
+      "witnesses": [
+        {
+          "key": "marian",
+          "startLine": 59,
+          "endLine": 68,
+          "lines": [
+            "v. Salve Rainha, Mãe de misericórdia,",
+            "vida, doçura, esperança nossa, salve!",
+            "A vós bradamos, os degredados filhos de Eva;",
+            "a vós suspiramos, gemendo e chorando",
+            "neste vale de lágrimas.",
+            "Eia, pois, advogada nossa,",
+            "esses vossos olhos misericordiosos a nós volvei;",
+            "e depois deste desterro nos mostrai Jesus,",
+            "bendito fruto do vosso ventre;",
+            "ó clemente, ó piedosa, ó doce sempre Virgem Maria."
+          ]
+        }
+      ],
+      "note": "Antiphon only; not the seasonal Office collect.",
+      "reference": null,
+      "runtimeAllowed": false
+    },
+    {
+      "id": "rosary.salveVR",
+      "status": "PROVISIONAL_WITNESS",
+      "witnesses": [
+        {
+          "key": "marian",
+          "startLine": 70,
+          "endLine": 71,
+          "lines": [
+            "V. Rogai por nós, santa Mãe de Deus.",
+            "R. Para que sejamos dignos das promessas de Cristo."
+          ]
+        }
+      ],
+      "note": "Distinct intercession pair.",
+      "reference": null,
+      "runtimeAllowed": false
+    },
+    {
+      "id": "rosary.fatima",
+      "status": "REFERENCE_ONLY",
+      "witnesses": [],
+      "note": "Official Sanctuary reference; wording and reuse approval pending.",
+      "reference": "https://www.fatima.pt/pt/pages/narrativa-das-aparicoes",
+      "runtimeAllowed": false
+    },
+    {
+      "id": "rosary.collect",
+      "status": "FORMULA_COMPOSITION_REVIEW",
+      "witnesses": [
+        {
+          "key": "rosaryFeast",
+          "startLine": 17,
+          "endLine": 18,
+          "lines": [
+            "Ó Deus, cujo Filho Unigénito, pela sua vida, morte e ressurreição, nos alcançou os prémios da salvação eterna, fazei, Vos rogamos, que, honrando nós estes mystérios pelo SS. Rosário da B. V. Maria, imitemos o que contêm e obtenhamos o que prometem.",
+            "$Per eundem"
+          ]
+        },
+        {
+          "key": "massPrayers",
+          "startLine": 155,
+          "endLine": 157,
+          "lines": [
+            "r. Pelo mesmo Jesus Cristo vosso Filho, Nosso Senhor que convosco vive e reina na unidade do Espírito Santo, ~",
+            "por todos os séculos dos séculos.",
+            "R. Amen."
+          ]
+        },
+        {
+          "key": "latinRosaryFeast",
+          "startLine": 24,
+          "endLine": 25,
+          "lines": [
+            "Deus, cujus Unigénitus per vitam, mortem et resurrectiónem suam nobis salútis ætérnæ præmia comparávit: concéde, quǽsumus; ut, hæc mystéria sacratíssimo beátæ Maríæ Vírginis Rosário recoléntes, et imitémur, quod cóntinent, et quod promíttunt, assequámur.",
+            "$Per eundem"
+          ]
+        }
+      ],
+      "note": "Traditional collect from Our Lady of the Rosary feast. Resolve $Per eundem by explicit concluding formula; review expansion of SS. and B. V. before devotional display. Latin body matches traditional closing prayer.",
+      "reference": null,
+      "runtimeAllowed": false
+    },
+    {
+      "id": "angelus.announcement",
+      "status": "PROVISIONAL_WITNESS",
+      "witnesses": [
+        {
+          "key": "marian",
+          "startLine": 9,
+          "endLine": 10,
+          "lines": [
+            "V. O anjo do Senhor anunciou a Maria.",
+            "R. E ela concebeu do Espírito Santo."
+          ]
+        }
+      ],
+      "note": "First versicle/response.",
+      "reference": null,
+      "runtimeAllowed": false
+    },
+    {
+      "id": "angelus.ave",
+      "status": "PROVISIONAL_WITNESS",
+      "witnesses": [
+        {
+          "key": "office",
+          "startLine": 10,
+          "endLine": 10,
+          "lines": [
+            "v. Ave, Maria, Cheia de graça, o Senhor é convosco; bendita sois Vós entre as mulheres, e bendito é o fruto do vosso ventre, Jesus. Santa Maria, Mãe de Deus, rogai por nós, pecadores, agora e na hora da nossa morte. Amém."
+          ]
+        }
+      ],
+      "note": "Reuse three times; canonical stage count unchanged.",
+      "reference": null,
+      "runtimeAllowed": false
+    },
+    {
+      "id": "angelus.ecce",
+      "status": "REFERENCE_ONLY",
+      "witnesses": [],
+      "note": "Complete second pair in official Compendium; independent historical wording/rights pending.",
+      "reference": "https://www.vatican.va/archive/compendium_ccc/documents/archive_2005_compendium-ccc_po.html#A)_ORAÇÕES_COMUNS",
+      "runtimeAllowed": false
+    },
+    {
+      "id": "angelus.verbum",
+      "status": "REFERENCE_ONLY",
+      "witnesses": [
+        {
+          "key": "massPrayers",
+          "startLine": 319,
+          "endLine": 320,
+          "lines": [
+            "E o Verbo fez-se carne (genuflecte-se) e habitou entre nós; ~",
+            "e nós vimos a sua glória, glória como a do Unigénito do Pai, cheio de graça e de verdade."
+          ]
+        }
+      ],
+      "note": "Parallel Johannine witness with inline genuflection instruction; complete devotional pair attested by official Compendium but not imported.",
+      "reference": "https://www.vatican.va/archive/compendium_ccc/documents/archive_2005_compendium-ccc_po.html",
+      "runtimeAllowed": false
+    },
+    {
+      "id": "angelus.intercession",
+      "status": "PROVISIONAL_WITNESS",
+      "witnesses": [
+        {
+          "key": "marian",
+          "startLine": 70,
+          "endLine": 71,
+          "lines": [
+            "V. Rogai por nós, santa Mãe de Deus.",
+            "R. Para que sejamos dignos das promessas de Cristo."
+          ]
+        }
+      ],
+      "note": "Separate from collect.",
+      "reference": null,
+      "runtimeAllowed": false
+    },
+    {
+      "id": "angelus.oremus",
+      "status": "PROVISIONAL_WITNESS",
+      "witnesses": [
+        {
+          "key": "office",
+          "startLine": 212,
+          "endLine": 212,
+          "lines": [
+            "v. Oremos."
+          ]
+        }
+      ],
+      "note": "Latin invitation remains primary.",
+      "reference": null,
+      "runtimeAllowed": false
+    },
+    {
+      "id": "angelus.collect",
+      "status": "PROVISIONAL_WITNESS",
+      "witnesses": [
+        {
+          "key": "marian",
+          "startLine": 13,
+          "endLine": 13,
+          "lines": [
+            "v. Infundi, Senhor, Vos pedimos, a vossa graça em nossas almas, para que nós, que pela anunciação do Anjo conhecemos a encarnação de Cristo, vosso Filho, pela sua paixão e cruz sejamos conduzidos à glória da ressurreição. Pelo mesmo Cristo Nosso Senhor. Amém."
+          ]
+        },
+        {
+          "key": "annunciation",
+          "startLine": 65,
+          "endLine": 66,
+          "lines": [
+            "Infundi, Senhor, Vos suplicamos, a vossa graça em nossas almas, para que nós, que pela anunciação do Anjo conhecemos a Incarnação do vosso Filho, sejamos conduzidos à glória da ressurreição pela sua Paixão e Cruz.",
+            "$Per eundem"
+          ]
+        },
+        {
+          "key": "latinAnnunciation",
+          "startLine": 54,
+          "endLine": 55,
+          "lines": [
+            "Grátiam tuam, quǽsumus, Dómine, méntibus nostris infúnde: ut qui, Angelo nuntiánte, Christi Fílii tui incarnatiónem cognóvimus; per passiónem ejus et crucem, ad resurrectiónis glóriam perducámur.",
+            "$Per eundem"
+          ]
+        }
+      ],
+      "note": "Complete Office witness cross-checked against the Annunciation Postcommunion. Do not duplicate ending.",
+      "reference": null,
+      "runtimeAllowed": false
+    },
+    {
+      "id": "angelus.gloria",
+      "status": "PROVISIONAL_WITNESS",
+      "witnesses": [
+        {
+          "key": "office",
+          "startLine": 33,
+          "endLine": 34,
+          "lines": [
+            "V. Glória ao Pai, e ao Filho, * e ao Espírito Santo.",
+            "R. Como era no princípio, agora e sempre, * e por todos os séculos dos séculos. Amém."
+          ]
+        }
+      ],
+      "note": "Canonical repetition count unchanged.",
+      "reference": null,
+      "runtimeAllowed": false
+    },
+    {
+      "id": "angelus.fidelium",
+      "status": "PROVISIONAL_WITNESS",
+      "witnesses": [
+        {
+          "key": "office",
+          "startLine": 115,
+          "endLine": 116,
+          "lines": [
+            "V. E que as almas dos fiéis, pela misericórdia de Deus, descansem em paz.",
+            "R. Amém."
+          ]
+        }
+      ],
+      "note": "Faithful departed formula; review exact wording.",
+      "reference": null,
+      "runtimeAllowed": false
+    },
+    {
+      "id": "angelus.divinum",
+      "status": "CONFLICT_REVIEW",
+      "witnesses": [
+        {
+          "key": "office",
+          "startLine": 222,
+          "endLine": 223,
+          "lines": [
+            "O auxílio divino + permaneça sempre connosco.",
+            "E com os nossos irmãos ausentes. Amém."
+          ]
+        }
+      ],
+      "note": "Office response adds absent brethren; does not match the product’s Amen-only response.",
+      "reference": null,
+      "runtimeAllowed": false
+    },
+    {
+      "id": "regina.antiphon",
+      "status": "PROVISIONAL_WITNESS",
+      "witnesses": [
+        {
+          "key": "marian",
+          "startLine": 47,
+          "endLine": 50,
+          "lines": [
+            "v. Rainha do céu, alegrai-vos, aleluia,",
+            "Porque Aquele que merecestes trazer em vosso seio, aleluia,",
+            "Ressuscitou, como disse, aleluia,",
+            "Rogai a Deus por nós, aleluia."
+          ]
+        }
+      ],
+      "note": "Four lines; existing paired groups retained.",
+      "reference": null,
+      "runtimeAllowed": false
+    },
+    {
+      "id": "regina.gaude",
+      "status": "PROVISIONAL_WITNESS",
+      "witnesses": [
+        {
+          "key": "marian",
+          "startLine": 52,
+          "endLine": 53,
+          "lines": [
+            "V. Alegrai-vos e exultai, ó Virgem Maria, aleluia.",
+            "R. Porque o Senhor ressuscitou verdadeiramente, aleluia."
+          ]
+        }
+      ],
+      "note": "Versicle and response.",
+      "reference": null,
+      "runtimeAllowed": false
+    },
+    {
+      "id": "regina.oremus",
+      "status": "PROVISIONAL_WITNESS",
+      "witnesses": [
+        {
+          "key": "office",
+          "startLine": 212,
+          "endLine": 212,
+          "lines": [
+            "v. Oremos."
+          ]
+        }
+      ],
+      "note": "Latin invitation remains primary.",
+      "reference": null,
+      "runtimeAllowed": false
+    },
+    {
+      "id": "regina.collect",
+      "status": "PROVISIONAL_WITNESS",
+      "witnesses": [
+        {
+          "key": "marian",
+          "startLine": 56,
+          "endLine": 56,
+          "lines": [
+            "v. Ó Deus, que Vos dignastes alegrar o mundo pela ressurreição do vosso Filho, Nosso Senhor Jesus Cristo, concedei-nos, Vos pedimos, que, por sua Mãe, a Virgem Maria, alcancemos as alegrias da vida eterna. Pelo mesmo Cristo Nosso Senhor. Amém."
+          ]
+        }
+      ],
+      "note": "Compare conclusion with exact Latin.",
+      "reference": null,
+      "runtimeAllowed": false
+    }
+  ],
+  "policy": "Exact source excerpts only. Shared review identifiers are not proof of production runtime mapping. Do not activate, normalize historical spelling, expand macros or copy procedural instructions without editorial/rights and application qualification."
+}
