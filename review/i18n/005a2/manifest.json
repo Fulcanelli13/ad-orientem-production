@@ -1,0 +1,35 @@
+{
+  "baseline": "Ad-Orientem-AO-I18N-005A-review.zip",
+  "baselineSha256": "08fa35445fbfd5ba762d79485f0d792f464c3ba741bb0e45d7ea84fe64b5acc7",
+  "candidate": "Ad-Orientem-AO-I18N-005A2-review.zip",
+  "candidateSha256": "b6f79835124ac8f75379203470713ea260757c4ba2a602f3bac0f39844f25154",
+  "oldFileCount": 523,
+  "newFileCount": 524,
+  "unchangedFiles": 521,
+  "changedFiles": {
+    "index.html": {
+      "oldSha256": "7a81a728514c7af5139ae53c7160e82a5bbccd1825d9346d66c22a61d5e11c44",
+      "newSha256": "576f618eba6526217ceac11a630f66174075cc5dc32dcdacf8d9f619d52dc7f8"
+    },
+    "offline-worker.js": {
+      "oldSha256": "f4854cfbcb8d47a4523821dcc80a5359c3eb41cc0eb38b4cc2b5fd7b42ab1058",
+      "newSha256": "de78eea8add685b9553752fa2fd8a6c62748c6ab5d33e97124e30a5fea1ccf77"
+    }
+  },
+  "addedFiles": {
+    "assets/ao-i18n-shell-review.js": "d27ef1f330711effc15419f02230d9dc572da4f4bcab97affac7e756f211ff31"
+  },
+  "qualification": {
+    "passed": 680,
+    "total": 680,
+    "offlineInventory": 467,
+    "routePairs": 58,
+    "homeDraftKeys": 24,
+    "replay": "fresh extraction, 680/680, three output hashes identical",
+    "browser": "not executed",
+    "serviceWorker": "not executed"
+  },
+  "productionApproved": false,
+  "engineGitBlob": "e7f12a8a19c3132bbfadf95841db662d8b6655c9",
+  "spanishScope": "shell preview only; Home/Calendar draft package not rendered"
+}
