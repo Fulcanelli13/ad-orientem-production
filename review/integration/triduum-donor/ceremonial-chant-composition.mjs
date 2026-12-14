@@ -74,9 +74,10 @@ export function recoverCeremonialChants(input,g,prior){
 export function ceremonialGoodFriday({adapter,recovered,language}){
  const F=Object.freeze;if(!["en","fr"].includes(language)||!recovered.reviewOnly||recovered.publishable)throw Error("Review only");
  const project=()=>{const s=adapter.project();const id=s.step.recordId,group=id.startsWith("GF-VEN-")?["IMPROPERIA","TRISAGION","CRUCEM_TUAM","CRUX_FIDELIS"]:id==="GF-COM-810"?["SACRAMENT_RETURN"]:id==="GF-X-510"||/^GF-X-5[23][123]$/.test(id)?["UNVEILING"]:[];
- const itinerary=recovered.sequence.filter(x=>group.includes(x.group));
+ const unveil=id==="GF-X-510"?1:/^GF-X-5[23][123]$/.test(id)?Number(id.at(-1)):null;
+ const itinerary=recovered.sequence.filter(x=>group.includes(x.group)&& (x.group!=="UNVEILING"||x.id.startsWith("GF.SCHOLA.UNVEIL."+unveil+"."))).map(x=>x.id==="GF.SCHOLA.CRUCEM.3"?F({...x,en:null,englishContinuesPreviousDisplayGroup:true}):x);
  const rows=s.card.paragraphs.map(p=>{const a=recovered.map[p.id];return a&&a.latin===p.primary&&a[language]?F({...p,secondary:a[language],translationStatus:a.status,sourceRanges:a.sourceRanges}):p});
- return F({...s,card:F({...s.card,paragraphs:F(rows),translationComplete:false,scholaItinerary:F(itinerary),scholaTiming:"SOURCE_ORDER_ONLY_NOT_OBSERVED",scholaAutoAdvance:false}),reviewOnly:true,publishable:false,readerLaunchAllowed:false})};
+ return F({...s,card:F({...s.card,paragraphs:F(rows),translationComplete:false,scholaItinerary:F(itinerary),scholaTiming:"SOURCE_ORDER_ONLY_NOT_OBSERVED",scholaActivity:id==="GF-VEN-650"?"SILENT_PERSONAL_ACTION_CHANT_HISTORY_ONLY":"EXPECTED_ITINERARY_NOT_OBSERVED",scholaAutoAdvance:false}),reviewOnly:true,publishable:false,readerLaunchAllowed:false})};
  return F({project,next(){adapter.next();return project()},previous(){adapter.previous();return project()},goToRecord(id){adapter.goToRecord(id);return project()},setWillReceiveCommunion(v){adapter.setWillReceiveCommunion(v);return project()}})
 }
 

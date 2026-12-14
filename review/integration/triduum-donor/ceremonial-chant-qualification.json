@@ -50736,6 +50736,333 @@
     "Source group review is not printed collation or translation rights clearance.",
     "Mandatum itinerary supplement only; no native chant replacement.",
     "English missing Good Friday faithful communion prayers; French final minor refrain missing; English combined psalm verse kept grouped.",
-    "Schola source order not an observed performance; no forced timing."
-  ]
+    "Schola source order not an observed performance; no forced timing.",
+    "Separate actual-adapter replay now performed; independent Node replay and device/renderer remain unqualified."
+  ],
+  "realAdapterReplay": {
+    "checks": 38544,
+    "scenarios": [
+      {
+        "language": "en",
+        "mode": "LIVE",
+        "jewishPrayerVariant": "PRINTED_1962",
+        "venerationMode": "PERSONAL",
+        "willReceiveCommunion": false,
+        "baseMapped": 128,
+        "additional": 168,
+        "finalMapped": 296
+      },
+      {
+        "language": "en",
+        "mode": "LIVE",
+        "jewishPrayerVariant": "PRINTED_1962",
+        "venerationMode": "PERSONAL",
+        "willReceiveCommunion": true,
+        "baseMapped": 128,
+        "additional": 168,
+        "finalMapped": 296
+      },
+      {
+        "language": "en",
+        "mode": "LIVE",
+        "jewishPrayerVariant": "PRINTED_1962",
+        "venerationMode": "CORPORATE_SILENT",
+        "willReceiveCommunion": false,
+        "baseMapped": 128,
+        "additional": 56,
+        "finalMapped": 184
+      },
+      {
+        "language": "en",
+        "mode": "LIVE",
+        "jewishPrayerVariant": "PRINTED_1962",
+        "venerationMode": "CORPORATE_SILENT",
+        "willReceiveCommunion": true,
+        "baseMapped": 128,
+        "additional": 56,
+        "finalMapped": 184
+      },
+      {
+        "language": "en",
+        "mode": "LIVE",
+        "jewishPrayerVariant": "HOLY_SEE_2008",
+        "venerationMode": "PERSONAL",
+        "willReceiveCommunion": false,
+        "baseMapped": 128,
+        "additional": 168,
+        "finalMapped": 296
+      },
+      {
+        "language": "en",
+        "mode": "LIVE",
+        "jewishPrayerVariant": "HOLY_SEE_2008",
+        "venerationMode": "PERSONAL",
+        "willReceiveCommunion": true,
+        "baseMapped": 128,
+        "additional": 168,
+        "finalMapped": 296
+      },
+      {
+        "language": "en",
+        "mode": "LIVE",
+        "jewishPrayerVariant": "HOLY_SEE_2008",
+        "venerationMode": "CORPORATE_SILENT",
+        "willReceiveCommunion": false,
+        "baseMapped": 128,
+        "additional": 56,
+        "finalMapped": 184
+      },
+      {
+        "language": "en",
+        "mode": "LIVE",
+        "jewishPrayerVariant": "HOLY_SEE_2008",
+        "venerationMode": "CORPORATE_SILENT",
+        "willReceiveCommunion": true,
+        "baseMapped": 128,
+        "additional": 56,
+        "finalMapped": 184
+      },
+      {
+        "language": "en",
+        "mode": "MISSAL",
+        "jewishPrayerVariant": "PRINTED_1962",
+        "venerationMode": "PERSONAL",
+        "willReceiveCommunion": false,
+        "baseMapped": 128,
+        "additional": 168,
+        "finalMapped": 296
+      },
+      {
+        "language": "en",
+        "mode": "MISSAL",
+        "jewishPrayerVariant": "PRINTED_1962",
+        "venerationMode": "PERSONAL",
+        "willReceiveCommunion": true,
+        "baseMapped": 128,
+        "additional": 168,
+        "finalMapped": 296
+      },
+      {
+        "language": "en",
+        "mode": "MISSAL",
+        "jewishPrayerVariant": "PRINTED_1962",
+        "venerationMode": "CORPORATE_SILENT",
+        "willReceiveCommunion": false,
+        "baseMapped": 128,
+        "additional": 56,
+        "finalMapped": 184
+      },
+      {
+        "language": "en",
+        "mode": "MISSAL",
+        "jewishPrayerVariant": "PRINTED_1962",
+        "venerationMode": "CORPORATE_SILENT",
+        "willReceiveCommunion": true,
+        "baseMapped": 128,
+        "additional": 56,
+        "finalMapped": 184
+      },
+      {
+        "language": "en",
+        "mode": "MISSAL",
+        "jewishPrayerVariant": "HOLY_SEE_2008",
+        "venerationMode": "PERSONAL",
+        "willReceiveCommunion": false,
+        "baseMapped": 128,
+        "additional": 168,
+        "finalMapped": 296
+      },
+      {
+        "language": "en",
+        "mode": "MISSAL",
+        "jewishPrayerVariant": "HOLY_SEE_2008",
+        "venerationMode": "PERSONAL",
+        "willReceiveCommunion": true,
+        "baseMapped": 128,
+        "additional": 168,
+        "finalMapped": 296
+      },
+      {
+        "language": "en",
+        "mode": "MISSAL",
+        "jewishPrayerVariant": "HOLY_SEE_2008",
+        "venerationMode": "CORPORATE_SILENT",
+        "willReceiveCommunion": false,
+        "baseMapped": 128,
+        "additional": 56,
+        "finalMapped": 184
+      },
+      {
+        "language": "en",
+        "mode": "MISSAL",
+        "jewishPrayerVariant": "HOLY_SEE_2008",
+        "venerationMode": "CORPORATE_SILENT",
+        "willReceiveCommunion": true,
+        "baseMapped": 128,
+        "additional": 56,
+        "finalMapped": 184
+      },
+      {
+        "language": "fr",
+        "mode": "LIVE",
+        "jewishPrayerVariant": "PRINTED_1962",
+        "venerationMode": "PERSONAL",
+        "willReceiveCommunion": false,
+        "baseMapped": 128,
+        "additional": 174,
+        "finalMapped": 302
+      },
+      {
+        "language": "fr",
+        "mode": "LIVE",
+        "jewishPrayerVariant": "PRINTED_1962",
+        "venerationMode": "PERSONAL",
+        "willReceiveCommunion": true,
+        "baseMapped": 128,
+        "additional": 174,
+        "finalMapped": 302
+      },
+      {
+        "language": "fr",
+        "mode": "LIVE",
+        "jewishPrayerVariant": "PRINTED_1962",
+        "venerationMode": "CORPORATE_SILENT",
+        "willReceiveCommunion": false,
+        "baseMapped": 128,
+        "additional": 62,
+        "finalMapped": 190
+      },
+      {
+        "language": "fr",
+        "mode": "LIVE",
+        "jewishPrayerVariant": "PRINTED_1962",
+        "venerationMode": "CORPORATE_SILENT",
+        "willReceiveCommunion": true,
+        "baseMapped": 128,
+        "additional": 62,
+        "finalMapped": 190
+      },
+      {
+        "language": "fr",
+        "mode": "LIVE",
+        "jewishPrayerVariant": "HOLY_SEE_2008",
+        "venerationMode": "PERSONAL",
+        "willReceiveCommunion": false,
+        "baseMapped": 128,
+        "additional": 174,
+        "finalMapped": 302
+      },
+      {
+        "language": "fr",
+        "mode": "LIVE",
+        "jewishPrayerVariant": "HOLY_SEE_2008",
+        "venerationMode": "PERSONAL",
+        "willReceiveCommunion": true,
+        "baseMapped": 128,
+        "additional": 174,
+        "finalMapped": 302
+      },
+      {
+        "language": "fr",
+        "mode": "LIVE",
+        "jewishPrayerVariant": "HOLY_SEE_2008",
+        "venerationMode": "CORPORATE_SILENT",
+        "willReceiveCommunion": false,
+        "baseMapped": 128,
+        "additional": 62,
+        "finalMapped": 190
+      },
+      {
+        "language": "fr",
+        "mode": "LIVE",
+        "jewishPrayerVariant": "HOLY_SEE_2008",
+        "venerationMode": "CORPORATE_SILENT",
+        "willReceiveCommunion": true,
+        "baseMapped": 128,
+        "additional": 62,
+        "finalMapped": 190
+      },
+      {
+        "language": "fr",
+        "mode": "MISSAL",
+        "jewishPrayerVariant": "PRINTED_1962",
+        "venerationMode": "PERSONAL",
+        "willReceiveCommunion": false,
+        "baseMapped": 128,
+        "additional": 174,
+        "finalMapped": 302
+      },
+      {
+        "language": "fr",
+        "mode": "MISSAL",
+        "jewishPrayerVariant": "PRINTED_1962",
+        "venerationMode": "PERSONAL",
+        "willReceiveCommunion": true,
+        "baseMapped": 128,
+        "additional": 174,
+        "finalMapped": 302
+      },
+      {
+        "language": "fr",
+        "mode": "MISSAL",
+        "jewishPrayerVariant": "PRINTED_1962",
+        "venerationMode": "CORPORATE_SILENT",
+        "willReceiveCommunion": false,
+        "baseMapped": 128,
+        "additional": 62,
+        "finalMapped": 190
+      },
+      {
+        "language": "fr",
+        "mode": "MISSAL",
+        "jewishPrayerVariant": "PRINTED_1962",
+        "venerationMode": "CORPORATE_SILENT",
+        "willReceiveCommunion": true,
+        "baseMapped": 128,
+        "additional": 62,
+        "finalMapped": 190
+      },
+      {
+        "language": "fr",
+        "mode": "MISSAL",
+        "jewishPrayerVariant": "HOLY_SEE_2008",
+        "venerationMode": "PERSONAL",
+        "willReceiveCommunion": false,
+        "baseMapped": 128,
+        "additional": 174,
+        "finalMapped": 302
+      },
+      {
+        "language": "fr",
+        "mode": "MISSAL",
+        "jewishPrayerVariant": "HOLY_SEE_2008",
+        "venerationMode": "PERSONAL",
+        "willReceiveCommunion": true,
+        "baseMapped": 128,
+        "additional": 174,
+        "finalMapped": 302
+      },
+      {
+        "language": "fr",
+        "mode": "MISSAL",
+        "jewishPrayerVariant": "HOLY_SEE_2008",
+        "venerationMode": "CORPORATE_SILENT",
+        "willReceiveCommunion": false,
+        "baseMapped": 128,
+        "additional": 62,
+        "finalMapped": 190
+      },
+      {
+        "language": "fr",
+        "mode": "MISSAL",
+        "jewishPrayerVariant": "HOLY_SEE_2008",
+        "venerationMode": "CORPORATE_SILENT",
+        "willReceiveCommunion": true,
+        "baseMapped": 128,
+        "additional": 62,
+        "finalMapped": 190
+      }
+    ],
+    "execution": "Isolated JS with actual retained reader-state, reader-projection, Good Friday controller, 006N presentation, 006O bilingual adapter and 006P decorator; module export/import declarations adapted for isolated evaluation."
+  }
 }
