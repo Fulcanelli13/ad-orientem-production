@@ -1,0 +1,45 @@
+{
+  "status": "REVIEW_ONLY",
+  "result": {
+    "passed": 121,
+    "total": 121,
+    "failures": []
+  },
+  "environment": "Isolated V8 source and stage replay, not application runtime",
+  "stageBlob": "a8f0998a1b64fc82896810dd17bfbaa3aad8368a",
+  "devotionalMapBlob": "9d8e9859555fa9a2250ec25b781dc94ec3102b33",
+  "sourcePins": {
+    "office": {
+      "path": "web/www/horas/Portugues/Psalterium/Common/Prayers.txt",
+      "blob": "3562f6608d509b851198f8496318026cd6eb7791"
+    },
+    "marian": {
+      "path": "web/www/horas/Portugues/Psalterium/Mariaant.txt",
+      "blob": "b039297cf41d2b456a71590379a44e73e6217014"
+    },
+    "ordinary": {
+      "path": "web/www/missa/Portugues/Ordo/Ordo.txt",
+      "blob": "4c8d1fc3a12f6f97d71b58a7f90e863652890be1"
+    },
+    "massPrayers": {
+      "path": "web/www/missa/Portugues/Ordo/Prayers.txt",
+      "blob": "a776bd4f401ef9173a46c99c7cd46b0cc1b45d99"
+    },
+    "rosaryFeast": {
+      "path": "web/www/missa/Portugues/Sancti/10-07.txt",
+      "blob": "741bf04c238a860e3aa6e87744dd9c36f9e20b49"
+    },
+    "annunciation": {
+      "path": "web/www/missa/Portugues/Sancti/03-25.txt",
+      "blob": "d6c0827d9c3a203b7a89e2fa932890dbde13b8a7"
+    },
+    "latinRosaryFeast": {
+      "path": "web/www/missa/Latin/Sancti/10-07.txt",
+      "blob": "01b47e42d0ea9919592d693b02b92735dbd34be0"
+    },
+    "latinAnnunciation": {
+      "path": "web/www/missa/Latin/Sancti/03-25.txt",
+      "blob": "aa5bb26608fad812b08336d69d7e51bdf6e5af2d"
+    }
+  }
+}
