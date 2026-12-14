@@ -1,0 +1,130 @@
+{
+  "schema": "AO_IT_ORDINARY_VARIANTS_V1",
+  "locale": "it",
+  "productionApproved": false,
+  "source": {
+    "repo": "Fulcanelli13/ad-orientem",
+    "commit": "14cd9d3ac11a6f27856f4740ae7c81e1b073bf1a",
+    "requiem": "5070fd33e8324e74aa9f88f3a056cc19617b02cb",
+    "holyThursday": "7700b12e80f86e7a4238822f21172fb27048a944",
+    "gospelHeading": "20758fc120b0fe461122bd3cf985ad98d52a7245"
+  },
+  "policy": "Italian display candidates only. The existing canonical resolver must supply the actual selected variant Latin and profile. Never select a Mass, infer a Gospel author or reintroduce omitted prayers. Unresolved Gospel variant remains neutral.",
+  "rows": [
+    {
+      "profile": "REQUIEM",
+      "id": "AO.SM.C0222",
+      "latin": "Agnus Dei, qui tollis peccáta mundi: dona eis réquiem.",
+      "it": "Agnello di Dio, che togli i peccati del mondo: dona loro il riposo.",
+      "kind": "PRAYER"
+    },
+    {
+      "profile": "REQUIEM",
+      "id": "AO.SM.C0223",
+      "latin": "Agnus Dei, qui tollis peccáta mundi: dona eis réquiem.",
+      "it": "Agnello di Dio, che togli i peccati del mondo: dona loro il riposo.",
+      "kind": "PRAYER"
+    },
+    {
+      "profile": "REQUIEM",
+      "id": "AO.SM.C0224",
+      "latin": "Agnus Dei, qui tollis peccáta mundi: dona eis réquiem sempitérnam.",
+      "it": "Agnello di Dio, che togli i peccati del mondo: dona loro il riposo eterno.",
+      "kind": "PRAYER"
+    },
+    {
+      "profile": "REQUIEM",
+      "id": "AO.SM.C0259",
+      "latin": "℣. Requiéscant in pace.",
+      "it": "℣. Riposino in pace.",
+      "kind": "PRAYER"
+    },
+    {
+      "profile": "REQUIEM",
+      "id": "AO.SM.C0260",
+      "latin": "℟. Amen.",
+      "it": "℟. Amen.",
+      "kind": "PRAYER"
+    },
+    {
+      "profile": "REQUIEM",
+      "id": "AO.SM.C0124",
+      "latin": "[Incensatur solus celebrans]",
+      "it": "[Si incensa soltanto il celebrante]",
+      "kind": "ACTION_LABEL"
+    },
+    {
+      "profile": "HOLY_THURSDAY",
+      "id": "AO.SM.C0157",
+      "latin": "Communicántes, et diem sacratíssimum celebrántes, quo Dóminus noster Iesus Christus pro nobis est tráditus: sed et memóriam venerántes, in primis gloriósæ semper Vírginis Maríæ, Genetrícis eiúsdem Dei et Dómini nostri",
+      "it": "In comunione con i santi e celebrando il giorno santissimo in cui nostro Signore Gesù Cristo fu consegnato per noi, veneriamo anzitutto la memoria della gloriosa Maria sempre Vergine, Madre del medesimo Dio e nostro Signore",
+      "kind": "PRAYER"
+    },
+    {
+      "profile": "HOLY_THURSDAY",
+      "id": "AO.SM.C0161",
+      "latin": "Hanc ígitur oblatiónem servitútis nostræ, sed et cunctæ famíliæ tuæ, quam tibi offérimus ob diem, in qua Dóminus noster Iesus Christus trádidit discípulis suis Córporis et Sánguinis sui mystéria celebránda: quǽsumus, Dómine, ut placátus accípias: diésque nostros in tua pace dispónas, atque ab ætérna damnatióne nos éripi, et in electórum tuórum iúbeas grege numerári.",
+      "it": "Ti preghiamo dunque, o Signore, di accogliere benigno questa offerta della nostra servitù e di tutta la tua famiglia, che ti presentiamo nel giorno in cui nostro Signore Gesù Cristo affidò ai suoi discepoli la celebrazione dei misteri del suo Corpo e del suo Sangue; disponi i nostri giorni nella tua pace, liberaci dall’eterna dannazione e fa’ che siamo annoverati nel gregge dei tuoi eletti.",
+      "kind": "PRAYER"
+    },
+    {
+      "profile": "HOLY_THURSDAY",
+      "id": "AO.SM.C0162",
+      "latin": "Per eúndem Christum Dóminum nostrum. Amen.",
+      "it": "Per il medesimo Cristo nostro Signore. Amen.",
+      "kind": "PRAYER"
+    },
+    {
+      "profile": "HOLY_THURSDAY",
+      "id": "AO.SM.C0168",
+      "latin": "Qui prídie, quam pro nostra omniúmque salúte paterétur, hoc est, hódie, accépit panem in sanctas ac venerábiles manus suas,",
+      "it": "Egli, il giorno prima di patire per la nostra salvezza e per quella di tutti, cioè oggi, prese il pane nelle sue sante e venerabili mani,",
+      "kind": "PRAYER"
+    },
+    {
+      "profile": "GOSPEL_HEADING",
+      "id": "AO.SM.C0084",
+      "latin": "Sequéntia ✠ sancti Evangélii secúndum Matthǽum",
+      "it": "Seguito ✠ del santo Vangelo secondo Matteo.",
+      "kind": "INVITATION",
+      "referenceState": "RESOLVED",
+      "book": "Matthew"
+    },
+    {
+      "profile": "GOSPEL_HEADING",
+      "id": "AO.SM.C0084",
+      "latin": "Sequéntia ✠ sancti Evangélii secúndum Marcum",
+      "it": "Seguito ✠ del santo Vangelo secondo Marco.",
+      "kind": "INVITATION",
+      "referenceState": "RESOLVED",
+      "book": "Mark"
+    },
+    {
+      "profile": "GOSPEL_HEADING",
+      "id": "AO.SM.C0084",
+      "latin": "Sequéntia ✠ sancti Evangélii secúndum Lucam",
+      "it": "Seguito ✠ del santo Vangelo secondo Luca.",
+      "kind": "INVITATION",
+      "referenceState": "RESOLVED",
+      "book": "Luke"
+    },
+    {
+      "profile": "GOSPEL_HEADING",
+      "id": "AO.SM.C0084",
+      "latin": "Sequéntia ✠ sancti Evangélii secúndum Ioánnem",
+      "it": "Seguito ✠ del santo Vangelo secondo Giovanni.",
+      "kind": "INVITATION",
+      "referenceState": "RESOLVED",
+      "book": "John"
+    },
+    {
+      "profile": "GOSPEL_HEADING",
+      "id": "AO.SM.C0084",
+      "latin": "Sequéntia ✠ sancti Evangélii",
+      "it": "Seguito ✠ del santo Vangelo.",
+      "kind": "INVITATION",
+      "referenceState": "UNRESOLVED",
+      "book": null
+    }
+  ]
+}
