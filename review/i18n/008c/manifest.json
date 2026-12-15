@@ -1,0 +1,33 @@
+{
+  "phase": "AO-I18N-008C",
+  "productionApproved": false,
+  "baselineSha256": "56f76e409c0528ef284557ed8d86e1ef3b39e965734d066af3abf2666f8f8298",
+  "candidate": "Ad-Orientem-AO-I18N-008C-review.zip",
+  "candidateSha256": "d824071dd42015d063f8f1299a97bf7c158fb68c176fe64034310f610ec1872b",
+  "changedFiles": {
+    "home.html": "6cd1911eb7c3df0702039e289e27a493fbee3bcec872b42a6b7350eca350f5eb",
+    "src/calendar/calendar-ordo-ui.js": "0ffa648576a94831cad6dc501509d2c36142cc3bb5c6567e79286c2d473a4d6b",
+    "index.html": "80d76c5406c8a25f0132f11137462928351f00c494247e5cabe6786fcbea0412",
+    "offline-worker.js": "be9f0849183b97a6fe06d8e54cdc956a2d1402456201823ef1339b3a2db3d8fd",
+    "assets/ao-i18n-shell-review.js": "92eeb5805f176f7858f850e2f80c894951f8123cb500b38e1fc1971c5e406ac4"
+  },
+  "unchangedFiles": 519,
+  "qualification": {
+    "previousShellAssertions": 1026,
+    "calendarAssertions": 1602,
+    "offlineInventory": 467,
+    "failures": 0,
+    "browser": "ERR_BLOCKED_BY_ADMINISTRATOR",
+    "serviceWorker": "not executed"
+  },
+  "scope": {
+    "homeCalendarUIKeys": 83,
+    "seasons": 11,
+    "titleCandidates": 16,
+    "matchedDates": 33,
+    "calendarDates": 735
+  },
+  "implementation": "Preview only; shell forwards aoHomePreview=pl solely to Today. Native Home/Calendar adapter provides provisional labels and guarded title matches by native English title, class and colour; no rules or prayers changed. EN/FR remain the authoritative reader languages; Spanish shell preserved. Partial fallback disclosed.",
+  "artifactLocation": "Chat output: full review archive and AO-I18N-008C-patch-kit.zip containing exact patch, JSON, tests and manifest. This GitHub record is the manifest, not the full build or patch.",
+  "next": "Expand identity-based title recovery; resolve 21 unresolved source identities; qualify browser and runtime offline operation."
+}
