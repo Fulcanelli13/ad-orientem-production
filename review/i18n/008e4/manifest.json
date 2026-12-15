@@ -1,0 +1,63 @@
+{
+  "phase": "008E4",
+  "productionApproved": false,
+  "baselineSha256": "3dd8078c4d3cc6a908da529929931486163186aedc8ade41358b63b8d0a28c1a",
+  "candidate": {
+    "name": "Ad-Orientem-AO-I18N-008E4-review.zip",
+    "sha256": "ec4ee5948e7f3dcb0d3e7471cfda58ac66426d2e34bd3629eec972603943fc0a"
+  },
+  "kit": {
+    "name": "AO-I18N-008E4-propers-kit.zip",
+    "sha256": "b4960f4b42296b4b8811b8c91ad67eebe6aedc964229ae33ca7bf8844f135c1e",
+    "ledgerSha256": "01fd975ff91ec4ea950fad403d9fc04eeaac8997d7202939ac29f60f2f6b8bbb",
+    "deltaSha256": "da63143d1b29a1f96eb6a21cece4ab5ed981715bfb1432b62834b62f42494215",
+    "resultsSha256": "1909a200e070209157d4f0230a3cf1768bf726f9efabf64c6823c7f992a4da95",
+    "draftsSha256": "cec0e956cc88ade0461f1b558ea4bc8432cf9a9d31552ab4cfc448f9adb22e6e",
+    "coverageSha256": "1ef469dc9e62c9a261428f2df46df4c4025e383eaaf42cb12b9b2e7362ab3bcd"
+  },
+  "coverage": {
+    "previous": 1594,
+    "newPrayerDrafts": 81,
+    "newRecurringCueDrafts": 2,
+    "newPrayerUnits": 232,
+    "newRecurringCueUnits": 288,
+    "newTotal": 520,
+    "exactReuse": 0,
+    "total": 2114,
+    "nativeNonPrefaceUnits": 3330,
+    "completeNonemptyFormularies": 14,
+    "formularyCount": 105,
+    "collectSet": [
+      502,
+      624
+    ],
+    "secretSet": [
+      176,
+      270
+    ],
+    "postcommunionSet": [
+      518,
+      620
+    ],
+    "withheldDistinctPayloads": 12
+  },
+  "qualification": {
+    "static": 18532,
+    "composition": 201598,
+    "total": 220130,
+    "failed": 0,
+    "polishScenarios": 420,
+    "ENFRRegressionScenarios": 210,
+    "offlineInventory": 470,
+    "runtime": "Node v22.16.0 minimal DOM shim",
+    "browser": "not executed",
+    "serviceWorker": "not executed"
+  },
+  "changedFiles": {
+    "app/src/mass/pl-propers-preview.mjs": "eddccb212319bbf6a586db1a29f3e36c686e774e98fc70ea68fed94e4db4894e",
+    "app/offline-worker.js": "ac5df856cee3386c440c024043388be1554163be0981dee444e3a6894235dab3"
+  },
+  "unchangedArchiveFiles": 525,
+  "scope": "Original provisional editorial prayer drafts; exact native identities and doxology boundaries preserved. Includes Christ the King, All Saints, all three All Souls formularies, November saints and selected Easter prayers. 12 distinct native payloads deliberately held for source review; other untranslated units pending. No canonical payload changes. Missing Ember sequences and Dawn commemoration remain uncorrected. Full implementation and executable tests in downloadable kit; GitHub retains this manifest.",
+  "next": "Continue remaining distinct orations and chants; 384 additional units needed for at least 75% of frozen 3330-unit dataset. Shared canonical repair remains necessary before release."
+}
