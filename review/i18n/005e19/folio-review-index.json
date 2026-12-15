@@ -1,0 +1,138 @@
+{
+  "schema": "AO_ES_MASS_FOLIO_REVIEW_INDEX_V1",
+  "productionApproved": false,
+  "releaseAuthorized": false,
+  "baselineArchiveSha256": "94cbb60584c24979f3f2b7e917911e217104fc48e58ff5760afb6dfb41158027",
+  "draftFileSha256": "4928bf1b2cefcad8099a6e1e88d68bef0147c98fb30cec5f5c1b8d3f5f7eeac9",
+  "ledgerSha256": "fcaba089a36d71797b9e384046f50f3df2e98221e39e9246557bfbcdc7e2c3b3",
+  "identities": [
+    {
+      "id": "sacrament_come_holy_spirit",
+      "title": "Ven, Espíritu Santo",
+      "sourceLang": "la",
+      "method": "EDITORIAL_TRANSLATION_FROM_NATIVE_DONOR",
+      "runtimeAllowed": false
+    },
+    {
+      "id": "foundations_act_of_faith",
+      "title": "Acto de fe",
+      "sourceLang": "la",
+      "method": "EDITORIAL_TRANSLATION_FROM_NATIVE_DONOR",
+      "runtimeAllowed": false
+    },
+    {
+      "id": "foundations_act_of_hope",
+      "title": "Acto de esperanza",
+      "sourceLang": "la",
+      "method": "EDITORIAL_TRANSLATION_FROM_NATIVE_DONOR",
+      "runtimeAllowed": false
+    },
+    {
+      "id": "foundations_act_of_love",
+      "title": "Acto de caridad",
+      "sourceLang": "la",
+      "method": "EDITORIAL_TRANSLATION_FROM_NATIVE_DONOR",
+      "runtimeAllowed": false
+    },
+    {
+      "id": "sacrament_act_of_contrition",
+      "title": "Acto de contrición",
+      "sourceLang": "la",
+      "method": "EDITORIAL_TRANSLATION_FROM_NATIVE_DONOR",
+      "runtimeAllowed": false
+    },
+    {
+      "id": "beforeThomas",
+      "title": "Santo Tomás de Aquino",
+      "sourceLang": "la",
+      "method": "EDITORIAL_TRANSLATION_FROM_NATIVE_DONOR",
+      "runtimeAllowed": false
+    },
+    {
+      "id": "beforeAmbrose",
+      "title": "San Ambrosio",
+      "sourceLang": "la",
+      "method": "EDITORIAL_TRANSLATION_FROM_NATIVE_DONOR",
+      "runtimeAllowed": false
+    },
+    {
+      "id": "massFourEndsDeclaration1904",
+      "title": "Los cuatro fines de la Misa",
+      "sourceLang": "en",
+      "method": "EDITORIAL_TRANSLATION_FROM_NATIVE_DONOR",
+      "runtimeAllowed": false
+    },
+    {
+      "id": "adoration_anima_christi",
+      "title": "Alma de Cristo",
+      "sourceLang": "la",
+      "method": "EDITORIAL_TRANSLATION_FROM_NATIVE_DONOR",
+      "runtimeAllowed": false
+    },
+    {
+      "id": "afterThomas",
+      "title": "Santo Tomás de Aquino",
+      "sourceLang": "la",
+      "method": "EDITORIAL_TRANSLATION_FROM_NATIVE_DONOR",
+      "runtimeAllowed": false
+    },
+    {
+      "id": "afterBonaventure",
+      "title": "San Buenaventura",
+      "sourceLang": "la",
+      "method": "EDITORIAL_TRANSLATION_FROM_NATIVE_DONOR",
+      "runtimeAllowed": false
+    },
+    {
+      "id": "enEgo",
+      "title": "Heme aquí",
+      "sourceLang": "la",
+      "method": "EDITORIAL_TRANSLATION_FROM_NATIVE_DONOR",
+      "runtimeAllowed": false
+    }
+  ],
+  "forms": {
+    "prepare/brief": [
+      "sacrament_come_holy_spirit",
+      "foundations_act_of_faith",
+      "sacrament_act_of_contrition"
+    ],
+    "prepare/full": [
+      "sacrament_come_holy_spirit",
+      "foundations_act_of_faith",
+      "foundations_act_of_hope",
+      "foundations_act_of_love",
+      "sacrament_act_of_contrition",
+      "beforeThomas",
+      "beforeAmbrose",
+      "massFourEndsDeclaration1904"
+    ],
+    "thanksgiving/brief": [
+      "adoration_anima_christi"
+    ],
+    "thanksgiving/full": [
+      "adoration_anima_christi",
+      "afterThomas",
+      "afterBonaventure",
+      "enEgo"
+    ]
+  },
+  "binding": "exact identity + source language/text + witness metadata + source URL; unknown or changed source withheld",
+  "dailyInventory": {
+    "sha256": "20af3f11e8a1cb7f56519c6f6e4079555b9f880effe3c2e07cbf5b11af6f0da4",
+    "journeys": [
+      [
+        "pray.morning_evening",
+        2,
+        24
+      ],
+      [
+        "pray.nightly_examen",
+        5,
+        6
+      ]
+    ],
+    "canonicalIds": 13,
+    "status": "INVENTORY_ONLY"
+  }
+}
