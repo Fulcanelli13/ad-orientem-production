@@ -5,7 +5,20 @@ const pins={la:["bf00640c4231aa6382e1fd18ea3fa2a650559e5b","519035c2a3ef0294bf0c
 const paths=["Tempora/Adv3-3.txt","Tempora/Adv3-5.txt","Tempora/Adv3-6.txt","Sancti/12-16.txt","Tempora/093-6.txt","Ordo/Prayers.txt","Ordo/Prefationes.txt"];
 function index(rows,l){const m=new Map();for(const w of rows){const i=paths.indexOf(w.path);if(i<0||pins[l][i]!==w.blobSha||typeof w.content!=="string"||m.has(w.path))throw Error("WRONG_SOURCE");m.set(w.path,w)}if(m.size!==paths.length)throw Error("MISSING_SOURCE");return m}
 function get(map,path,key){
- try{return {...resolve(map,path,key),blocker:null}}
+ try{
+ const s=section(map,path,key),last=s.lines.at(-1),token=last?.raw.trim(),known={"$Qui vivis":"Qui vivis","$Deo gratias":"Deo gratias","$Deo Gratias":"Deo gratias"};
+ if(!Object.hasOwn(known,token))return {...resolve(map,path,key),blocker:null};
+ const rows=[],aliases=[];
+ for(const l of s.lines.slice(0,-1)){
+  const raw=l.raw.trim(),source={path,blobSha:s.blobSha,line:l.line};
+  if(/^[@try{return {...resolve(map,path,key),blocker:null}}]/.test(raw)||/[<>]|\bwait\d+\b/.test(raw))throw Error("UNSUPPORTED_PREFIX");
+  if(raw.startsWith("!"))rows.push({kind:"REFERENCE",text:raw.slice(1).trim(),source,raw:l.raw});
+  else {const role=/^([vVrRsSmM])\.\s*/.exec(raw)?.[1]??null;rows.push({kind:role==="R"?"RESPONSE":"TEXT",text:raw.replace(/^[vVrRsSmM]\.\s*/,"").replace(/\u00ad/g,""),source,raw:l.raw,sourceRole:role});}
+ }
+ const targetKey=known[token],x=resolve(map,"Ordo/Prayers.txt",targetKey);
+ aliases.push({source:{path,blobSha:s.blobSha,line:last.line},raw:token,target:"Ordo/Prayers.txt",targetKey},...x.aliases);
+ return {rows:[...rows,...x.rows],aliases,blocker:null};
+ }
  catch(e){return {rows:[],aliases:[],blocker:String(e.message),rawSection:safeSection(map,path,key)}}
 }
 function safeSection(map,path,key){try{return section(map,path,key)}catch{return null}}
