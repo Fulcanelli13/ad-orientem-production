@@ -26,7 +26,7 @@ export const TEXT_RESERVATIONS=freeze({
  "AO.SM.C0226":"Source changes singular to plural and compresses the iniquities clause."
 });
 export function buildNativePTEditorialReader({model,capture,readerPackage,cardMap,corpus,variants,resolvedMass,selection}){
- if(model?.schema!=="ao-mass-reader-model-v1"||!["LIVE","MISSAL"].includes(model.presentationMode)||readerPackage?.productionApproved!==false||variants?.productionApproved!==false||cardMap?.productionApproved!==false||!Array.isArray(capture)||!resolvedMass||resolvedMass.form!==model.form||resolvedMass.presentationMode!==model.presentationMode)throw Error("INVALID_NATIVE_REVIEW_INPUT");
+ if(model?.schema!=="ao-mass-reader-presentation-model-v1"||!["LIVE","MISSAL"].includes(model.presentationMode)||readerPackage?.productionApproved!==false||variants?.productionApproved!==false||cardMap?.productionApproved!==false||!Array.isArray(capture)||!resolvedMass||resolvedMass.form!==model.form||resolvedMass.presentationMode!==model.presentationMode)throw Error("INVALID_NATIVE_REVIEW_INPUT");
  // Variant authority must originate in the actual resolved Mass/native selector,
  // never infer seasonal conditions from a date or Portuguese wording.
  if(selection?.sourcePath!==model.properSource||selection?.holyThursday!==(model.properSource==="Tempora/Quad6-4r")||typeof selection?.requiem!=="boolean")throw Error("INVALID_NATIVE_VARIANT_SELECTION");
