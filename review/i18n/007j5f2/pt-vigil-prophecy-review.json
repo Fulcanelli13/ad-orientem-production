@@ -1,0 +1,732 @@
+{
+  "schema": "AO_PT_VIGIL_PROPHECY_REVIEW_V1",
+  "status": "REVIEW_ONLY",
+  "productionApproved": false,
+  "canOpenLiveSession": false,
+  "date": "2027-03-27",
+  "pins": {
+    "native": {
+      "ref": "1b7fa9733e96169ae106d21fe1ba55da5a6b84c7",
+      "path": "review/integration/triduum-donor/src/mass/reader-easter-vigil-prophecy-index.js",
+      "blob": "3d694ba1ce45b8c145901e61e213538940e421de"
+    },
+    "graph": {
+      "ref": "1b7fa9733e96169ae106d21fe1ba55da5a6b84c7",
+      "path": "review/integration/triduum-donor/data/mass/special-days-core.v1.1.json",
+      "blob": "4089c08d5a443cc84869a7c512e7103b4f13ce07"
+    },
+    "reader": {
+      "ref": "1b7fa9733e96169ae106d21fe1ba55da5a6b84c7",
+      "path": "review/integration/triduum-donor/src/mass/reader-easter-vigil.js",
+      "blob": "38739104eb49ac9bdfd105da7472f951c29dfb28"
+    },
+    "witness": {
+      "ref": "1766e470e44d124eca3079e84709862ee8dfc7e0",
+      "path": "web/www/missa/Latin/Tempora/Quad6-6r.txt",
+      "blob": "99bde667a9b0b2b70f5d7e50d5e7006f6483e73c"
+    }
+  },
+  "lessons": [
+    {
+      "stateId": "EV-LESS-01-READ",
+      "reference": "Genesis 1:1–31; 2:1–2",
+      "segments": [
+        {
+          "book": "Genesis",
+          "chapter": 1,
+          "verseStart": 1,
+          "verseEnd": 31
+        },
+        {
+          "book": "Genesis",
+          "chapter": 2,
+          "verseStart": 1,
+          "verseEnd": 2
+        }
+      ],
+      "readings": [
+        {
+          "id": "EV-PROP-1-T1",
+          "latin": "In principio creavit Deus cælum et terram. Terra autem erat inanis et vacua, et tenebræ erant super faciem abyssi: et Spiritus Dei ferebatur super aquas.",
+          "pt": "No princípio criou Deus o céu e a terra. A terra, porém, era informe e vazia, e as trevas cobriam a face do abismo; e o Espírito de Deus pairava sobre as águas.",
+          "renderAllowed": false,
+          "status": "UNAPPROVED_LATIN_DERIVED_DRAFT"
+        },
+        {
+          "id": "EV-PROP-1-T2",
+          "latin": "Dixitque Deus: Fiat lux. Et facta est lux. Et vidit Deus lucem quod esset bona: et divisit lucem a tenebris. Appellavitque lucem Diem, et tenebras Noctem: factumque est vespere et mane, dies unus.",
+          "pt": "Disse Deus: Faça-se a luz. E fez-se a luz. E Deus viu que a luz era boa, e separou a luz das trevas. Chamou à luz Dia, e às trevas Noite. E fez-se tarde e manhã: um dia.",
+          "renderAllowed": false,
+          "status": "UNAPPROVED_LATIN_DERIVED_DRAFT"
+        },
+        {
+          "id": "EV-PROP-1-T3",
+          "latin": "Dixit quoque Deus: Fiat firmamentum in medio aquarum: et dividat aquas ab aquis. Et fecit Deus firmamentum, divisitque aquas quæ erant sub firmamento, ab his quæ erant super firmamentum. Et factum est ita. Vocavit Deus firmamentum Cælum: et factum est vespere et mane, dies secundus.",
+          "pt": "Disse também Deus: Faça-se um firmamento no meio das águas, e separe ele as águas das águas. E Deus fez o firmamento e separou as águas que estavam debaixo do firmamento das que estavam acima do firmamento. E assim se fez. Chamou Deus ao firmamento Céu. E fez-se tarde e manhã: segundo dia.",
+          "renderAllowed": false,
+          "status": "UNAPPROVED_LATIN_DERIVED_DRAFT"
+        },
+        {
+          "id": "EV-PROP-1-T4",
+          "latin": "Dixit vero Deus: Congregentur aquæ, quæ sub cælo sunt, in locum unum: et appareat arida. Et factum est ita. Et vocavit Deus aridam, Terram, congregationisque aquarum appellavit Maria. Et vidit Deus quod esset bonum. Et ait: Germinet terra herbam virentem, et facientem semen, et lignum pomiferum faciens fructum iuxta genus suum, cuius semen in semetipso sit super terram. Et factum est ita.",
+          "pt": "Disse Deus: Reúnam-se as águas que estão debaixo do céu num só lugar, e apareça a terra seca. E assim se fez. Chamou Deus à terra seca Terra, e à reunião das águas chamou Mares. E Deus viu que era bom. E disse: Produza a terra erva verde que dê semente, e árvores frutíferas que dêem fruto segundo a sua espécie e tenham em si mesmas a sua semente sobre a terra. E assim se fez.",
+          "renderAllowed": false,
+          "status": "UNAPPROVED_LATIN_DERIVED_DRAFT"
+        },
+        {
+          "id": "EV-PROP-1-T5",
+          "latin": "Et protulit terra herbam virentem, et facientem semen iuxta genus suum, lignumque faciens fructum, et habens unumquodque sementem secundum speciem suam. Et vidit Deus quod esset bonum. Et factum est vespere et mane, dies tertius.",
+          "pt": "E a terra produziu erva verde que dava semente segundo a sua espécie, e árvores que davam fruto, tendo cada uma a sua semente segundo a sua espécie. E Deus viu que era bom. E fez-se tarde e manhã: terceiro dia.",
+          "renderAllowed": false,
+          "status": "UNAPPROVED_LATIN_DERIVED_DRAFT"
+        },
+        {
+          "id": "EV-PROP-1-T6",
+          "latin": "Dixit autem Deus: Fiant luminaria in firmamento cæli, et dividant diem ac noctem, et sint in signa et tempora, et dies et annos: ut luminent terram. Et factum est ita. Fecitque Deus duo luminaria magna: luminare maius, ut præesset diei, et luminare minus, ut præesset nocti: et stellas. Et posuit eas in firmamento cæli, ut lucerent super terram, et præessent diei ac nocti, et dividerent lucem ac tenebras. Et vidit Deus quod esset bonum. Et factum est vespere et mane, dies quartus.",
+          "pt": "Disse Deus: Façam-se luminares no firmamento do céu e separem o dia da noite; sirvam de sinais para os tempos, os dias e os anos, e iluminem a terra. E assim se fez. Deus fez dois grandes luminares: o maior, para presidir ao dia, e o menor, para presidir à noite; e as estrelas. Colocou-os no firmamento do céu, para brilharem sobre a terra, presidirem ao dia e à noite e separarem a luz das trevas. E Deus viu que era bom. E fez-se tarde e manhã: quarto dia.",
+          "renderAllowed": false,
+          "status": "UNAPPROVED_LATIN_DERIVED_DRAFT"
+        },
+        {
+          "id": "EV-PROP-1-T7",
+          "latin": "Dixit etiam Deus: Producant aquæ reptile animæ viventis, et volatile super terram sub firmamento cæli. Creavitque Deus cete grandia, et omnem animam viventem atque motabilem, quam produxerant aquæ in species suas, et omne volatile secundum genus suum. Et vidit Deus quod esset bonum. Benedixitque eis, dicens: Crescite, et multiplicamini, et replete aquas maris: avesque multiplicentur super terram. Et factum est vespere et mane, dies quintus.",
+          "pt": "Disse também Deus: Produzam as águas seres vivos que nelas se movam, e aves que voem sobre a terra sob o firmamento do céu. E Deus criou os grandes animais marinhos e todos os seres vivos e móveis que as águas produziram segundo as suas espécies, e todas as aves segundo a sua espécie. E Deus viu que era bom. Abençoou-os, dizendo: Crescei e multiplicai-vos e enchei as águas do mar; e multipliquem-se as aves sobre a terra. E fez-se tarde e manhã: quinto dia.",
+          "renderAllowed": false,
+          "status": "UNAPPROVED_LATIN_DERIVED_DRAFT"
+        },
+        {
+          "id": "EV-PROP-1-T8",
+          "latin": "Dixit quoque Deus: Producat terra animam viventem in genere suo: iumenta, et reptilia, et bestias terræ secundum species suas. Factumque est ita. Et fecit Deus quod esset bonum, et ait:",
+          "pt": "Disse também Deus: Produza a terra seres vivos segundo a sua espécie: animais domésticos, répteis e feras da terra segundo as suas espécies. E assim se fez. E Deus fez o que era bom, e disse:",
+          "renderAllowed": false,
+          "status": "UNAPPROVED_LATIN_DERIVED_DRAFT"
+        },
+        {
+          "id": "EV-PROP-1-T9",
+          "latin": "Faciamus hominem ad imaginem et similitudinem nostram: et præsit piscibus maris, et volatilibus cæli, et bestiis, universæque terræ, omnique reptili quod movetur in terra.",
+          "pt": "Façamos o homem à nossa imagem e semelhança; presida ele aos peixes do mar, às aves do céu, às feras, a toda a terra e a todo o réptil que se move na terra.",
+          "renderAllowed": false,
+          "status": "UNAPPROVED_LATIN_DERIVED_DRAFT"
+        },
+        {
+          "id": "EV-PROP-1-T10",
+          "latin": "Et creavit Deus hominem ad imaginem suam: ad imaginem Dei creavit illum, masculum et feminam creavit eos.",
+          "pt": "E Deus criou o homem à sua imagem; à imagem de Deus o criou; homem e mulher os criou.",
+          "renderAllowed": false,
+          "status": "UNAPPROVED_LATIN_DERIVED_DRAFT"
+        },
+        {
+          "id": "EV-PROP-1-T11",
+          "latin": "Benedixitque illis Deus, et ait: Crescite et multiplicamini, et replete terram, et subiicite eam, et dominamini piscibus maris, et volatilibus cæli, et universis animantibus, quæ moventur super terram.",
+          "pt": "Deus abençoou-os e disse: Crescei e multiplicai-vos, enchei a terra e submetei-a, e dominai sobre os peixes do mar, as aves do céu e todos os animais que se movem sobre a terra.",
+          "renderAllowed": false,
+          "status": "UNAPPROVED_LATIN_DERIVED_DRAFT"
+        },
+        {
+          "id": "EV-PROP-1-T12",
+          "latin": "Dixitque Deus: Ecce dedi vobis omnem herbam afferentem semen super terram, et universa ligna quæ habent in semetipsis sementum generis sui, ut sint vobis in escam: et cunctis animantibus terræ, omnique volucri cæli, et universis, quæ moventur in terra, et in quibus est anima vivens, ut habeant ad vescendum. Et factum est ita. Viditque Deus cuncta quæ fecerat: et erant valde bona. Et factum est vespere et mane, dies sextus.",
+          "pt": "Disse Deus: Eis que vos dei toda a erva que produz semente sobre a terra, e todas as árvores que têm em si a semente da sua espécie, para vos servirem de alimento; e a todos os animais da terra, a todas as aves do céu e a todos os que se movem na terra e têm vida, para que tenham de comer. E assim se fez. Deus viu todas as coisas que tinha feito, e eram muito boas. E fez-se tarde e manhã: sexto dia.",
+          "renderAllowed": false,
+          "status": "UNAPPROVED_LATIN_DERIVED_DRAFT"
+        },
+        {
+          "id": "EV-PROP-1-T13",
+          "latin": "Igitur perfecti sunt cæli et terra, et omnis ornatus eorum.",
+          "pt": "Assim foram acabados os céus e a terra e todo o seu ornamento.",
+          "renderAllowed": false,
+          "status": "UNAPPROVED_LATIN_DERIVED_DRAFT"
+        },
+        {
+          "id": "EV-PROP-1-T14",
+          "latin": "Complevitque Deus die septimo opus suum quod fecerat: et requievit die septimo ab universo opere quod patrarat.",
+          "pt": "E Deus completou no sétimo dia a obra que tinha feito, e descansou no sétimo dia de toda a obra que tinha realizado.",
+          "renderAllowed": false,
+          "status": "UNAPPROVED_LATIN_DERIVED_DRAFT"
+        }
+      ],
+      "canticleReference": null,
+      "canticle": [],
+      "collect": {
+        "id": "EV-PROP-1-COLLECT",
+        "latin": "Deus, qui mirabiliter creasti hominem, et mirabilius redemisti: da nobis, quǽsumus, contra oblectamenta peccati, mentis ratione persistere; ut mereamur ad æterna gaudia pervenire. Per Dóminum nostrum Iesum Christum, Fílium tuum: Qui tecum vivit et regnat in unitáte Spíritus Sancti Deus, per ómnia sǽcula sæculórum. ℟. Amen.",
+        "bodyLatin": "Deus, qui mirabiliter creasti hominem, et mirabilius redemisti: da nobis, quǽsumus, contra oblectamenta peccati, mentis ratione persistere; ut mereamur ad æterna gaudia pervenire.",
+        "conclusionLatin": "Per Dóminum nostrum Iesum Christum, Fílium tuum: Qui tecum vivit et regnat in unitáte Spíritus Sancti Deus, per ómnia sǽcula sæculórum.",
+        "amenLatin": "℟. Amen.",
+        "bodyPt": "Ó Deus, que admiravelmente criastes o homem e mais admiravelmente o remistes, concedei-nos, Vos suplicamos, resistir aos atractivos do pecado pela razão do espírito, para que mereçamos chegar às alegrias eternas.",
+        "conclusionPt": "Por Nosso Senhor Jesus Cristo, vosso Filho, que convosco vive e reina na unidade do Espírito Santo, Deus, por todos os séculos dos séculos.",
+        "amenPt": "Ámen.",
+        "renderAllowed": false
+      },
+      "states": [
+        {
+          "id": "EV-LESS-01-READ",
+          "posture": "SIT",
+          "action": null
+        },
+        {
+          "id": "EV-LESS-01-OREM",
+          "posture": "STAND",
+          "action": null
+        },
+        {
+          "id": "EV-LESS-01-KNEEL",
+          "posture": "KNEEL",
+          "action": "SILENT_PRAYER"
+        },
+        {
+          "id": "EV-LESS-01-RISE",
+          "posture": "STAND",
+          "action": null
+        }
+      ],
+      "cues": [
+        {
+          "id": "EV-PROP-1-O",
+          "latin": "Oremus.",
+          "pt": "Oremos.",
+          "renderAllowed": false,
+          "status": "UNAPPROVED_LATIN_DERIVED_DRAFT",
+          "stateId": "EV-LESS-01-OREM",
+          "display": "LATIN_FIRST_REVIEW"
+        },
+        {
+          "id": "EV-PROP-1-K",
+          "latin": "Flectamus genua.",
+          "pt": "Ajoelhemos.",
+          "renderAllowed": false,
+          "status": "UNAPPROVED_LATIN_DERIVED_DRAFT",
+          "stateId": "EV-LESS-01-KNEEL",
+          "display": "LATIN_FIRST_REVIEW"
+        },
+        {
+          "id": "EV-PROP-1-R",
+          "latin": "Levate.",
+          "pt": "Levantai-vos.",
+          "renderAllowed": false,
+          "status": "UNAPPROVED_LATIN_DERIVED_DRAFT",
+          "stateId": "EV-LESS-01-RISE",
+          "display": "LATIN_FIRST_REVIEW"
+        }
+      ],
+      "noDeoGratias": true,
+      "noSpokenHeading": true,
+      "witness": {
+        "readingLine0": 139,
+        "reading": "In princípio creávit Deus cælum et terram. Terra áutem erat inánis et vácua, et ténebræ erant super fáciem abýssi: et Spíritus Dei ferebátur super aquas. Dixítque Deus: Fiat lux. Et facta est lux. Et vidit Deus lucem quod esset bona: et divísit lucem a ténebris. Appellavítque lucem Diem, et ténebras Noctem: factúmque est véspere et mane, dies unus. Dixit quoque Deus: Fiat firmaméntum in médio aquárum: et dívidat aquas ab aquis. Et fecit Deus firmaméntum, divisítque aquas quæ erant sub firmaménto, ab his quæ erant super firmaméntum. Et factum est ita. Vocávit Deus firmaméntum Cælum: et factum est véspere et mane, dies secúndus. Dixit vero Deus: Congregéntur aquæ, quæ sub cælo sunt, in locum unum: et appáreat árida. Et factum est ita. Et vocávit Deus aridam, Terram, congregationísque aquárum appellávit Mária. Et vidit Deus quod esset bonum. Et ait: Gérminet terra herbam viréntem, et faciéntem semen, et lignum pomíferum fáciens fructum iuxta genus suum, cuius semen in semetípso sit super terram. Et factum est ita. Et prótulit terra herbam viréntem, et faciéntem semen iuxta genus suum, lignúmque fáciens fructum, et habens unumquódque seméntem secúndum spéciem suam. Et vidit Deus quod esset bonum. Et factum est véspere et mane, dies tértius. Dixit áutem Deus: Fiant luminária in firmaménto cæli, et dívidant diem ac noctem, et sint in signa et témpora, et dies et annos: ut lúminent terram. Et factum est ita. Fecítque Deus duo luminária magna: luminária maius, ut præésset diéi, et lumináre minus, ut præésset nocti: et stellas. Et pósuit eas in firmaménto cæli, ut lucérent super terram, et præéssent diéi ac nocti, et divíderent lucem ac ténebras. Et vidit Deus quod esset bonum. Et factum est véspere et mane, dies quartus. Dixit étiam Deus: Prodúcant aquæ réptile ánimæ vivéntis, et volátile super terram sub firmaménto cæli. Creavítque Deus cete grándia, et omnem ánimam vivéntem atque motábilem, quam prodúxerant aquæ in spécies suas, et omne volátile secúndum genus suum. Et vidit Deus quod esset bonum. Benedixítque eis, dicens: Créscite, et multiplicámini, et repléte aquas maris: avésque multiplicéntur super terram. Et factum est véspere et mane, dies quintus. Dixit quoque Deus: Prodúcat terra ánimam vivéntem in génere suo: iuménta, et reptília, et béstias terræ secúndum spécies suas. Factúmque est ita. Et fecit Deus quod esset bonum, et ait: Faciámus hóminem ad imáginem et similitúdinem nostram: et præsit píscibus maris, et volatílibus cæli, et béstiis, universáeque terræ, omníque réptili quod movétur in terra. Et creávit Deus hóminem ad imáginem suam: ad imáginem Dei creávit illum, másculum et féminam creávit eos. Benedixítque illis Deus, et ait: Créscite et multiplicámini, et repléte terram, et subjícite eam, et dominámini píscibus maris, et volatílibus cæli, et univérsis animántibus, quæ movéntur super terram. Dixítque Deus: Ecce dedi vobis omnem herbam afferéntem semen super terram, et univérsa ligna quæ habent in semetípsis seméntum géneris sui, ut sint vobis in escam: et cunctis animántibus terræ, omníque vólucri cæli, et univérsis, quæ movéntur in terra, et in quibus est ánima vivens, ut hábeant ad vescéndum. Et factum est ita. Vidítque Deus cuncta quæ fécerat: et erant valde bona. Et factum est véspere et mane, dies sextus. Igitur perfécti sunt cæli et terra, et omnis ornátus eórum. Complevítque Deus die séptimo opus suum quod fécerat: et requiévit die séptimo ab univérso ópere quod patrárat.",
+        "readingDifferences": [
+          {
+            "index": 235,
+            "native": "luminare",
+            "witness": "luminaria"
+          },
+          {
+            "index": 430,
+            "native": "subiicite",
+            "witness": "subjicite"
+          }
+        ],
+        "canticleLines0": [],
+        "canticles": [],
+        "canticleDifferences": [],
+        "collectLine0": 144,
+        "collect": "Deus, qui mirabíliter creásti hóminem, et mirabílius redemísti: da nobis, quǽsumus, contra oblectaménta peccáti, mentis ratióne persístere; ut mereámur ad ætérna gáudia perveníre.",
+        "conclusionMacro": "$Per Dominum",
+        "collectDifferences": []
+      }
+    },
+    {
+      "stateId": "EV-LESS-02-READ",
+      "reference": "Exodus 14:24–31; 15:1",
+      "segments": [
+        {
+          "book": "Exodus",
+          "chapter": 14,
+          "verseStart": 24,
+          "verseEnd": 31
+        },
+        {
+          "book": "Exodus",
+          "chapter": 15,
+          "verseStart": 1,
+          "verseEnd": 1
+        }
+      ],
+      "readings": [
+        {
+          "id": "EV-PROP-2-T1",
+          "latin": "In diebus illis: Factum est in vigilia matutina, et ecce respiciens Dominus super castra Aegyptiorum per columnam ignis et nubis, interfecit exercitum eorum: et subvertit rotas curruum, ferebanturque in profundum. Dixerunt ergo Aegyptii: Fugiamus Israëlem: Dominus enim pugnat pro eis contra nos. Et ait Dominus ad Moysen: Extende manum tuam super mare, ut revertantur aquæ ad Aegyptios super currus et equites eorum.",
+          "pt": "Naqueles dias, aconteceu que, na vigília da manhã, o Senhor olhou para o acampamento dos egípcios através da coluna de fogo e de nuvem, e destruiu o seu exército; transtornou as rodas dos carros, que eram arrastados para o abismo. Disseram, pois, os egípcios: Fujamos de Israel, porque o Senhor combate por eles contra nós. E o Senhor disse a Moisés: Estende a tua mão sobre o mar, para que as águas voltem sobre os egípcios, sobre os seus carros e cavaleiros.",
+          "renderAllowed": false,
+          "status": "UNAPPROVED_LATIN_DERIVED_DRAFT"
+        },
+        {
+          "id": "EV-PROP-2-T2",
+          "latin": "Cumque extendisset Moyses manum contra mare, reversum est primo diluculo ad priorem locum: fugientibusque Aegyptiis occurrerunt aquæ, et involvit eos Dominus in mediis fluctibus. Reversæque sunt aquæ, et operuerunt currus et equites cuncti exercitus Pharaonis, qui sequentes ingressi fuerant mare: nec unus quidem superfuit ex eis. Filii autem Israël perrexerunt per medium sicci maris, et aquæ eis erant quasi pro muro a dextris et a sinistris: liberavitque Dominus in die illa Israël de manu Aegyptiorum.",
+          "pt": "Tendo Moisés estendido a mão sobre o mar, este voltou ao seu primeiro lugar ao romper da aurora. As águas vieram ao encontro dos egípcios que fugiam, e o Senhor envolveu-os no meio das ondas. Voltaram as águas e cobriram os carros e cavaleiros de todo o exército do Faraó, que, seguindo os israelitas, tinham entrado no mar; nem um só deles sobreviveu. Os filhos de Israel, porém, passaram pelo meio do mar enxuto, e as águas eram-lhes como uma muralha à direita e à esquerda. E naquele dia o Senhor libertou Israel da mão dos egípcios.",
+          "renderAllowed": false,
+          "status": "UNAPPROVED_LATIN_DERIVED_DRAFT"
+        },
+        {
+          "id": "EV-PROP-2-T3",
+          "latin": "Et viderunt Aegyptios mortuos super littus maris, et manum magnam, quam exercuerat Dominus contra eos: timuitque populus Dominum, et crediderunt Domino, et Moysi servo eius. Tunc cecinit Moyses, et filii Israël carmen hoc Domino, et dixerunt:",
+          "pt": "E viram os egípcios mortos sobre a praia do mar e a grande mão que o Senhor exercera contra eles; e o povo temeu o Senhor e acreditou no Senhor e em Moisés, seu servo. Então Moisés e os filhos de Israel cantaram este cântico ao Senhor e disseram:",
+          "renderAllowed": false,
+          "status": "UNAPPROVED_LATIN_DERIVED_DRAFT"
+        }
+      ],
+      "canticleReference": "Exodus 15:1–2",
+      "canticle": [
+        {
+          "id": "EV-PROP-2-CANT1",
+          "latin": "Cantemus Domino: gloriose enim honorificatus est: equum et ascensorem proiecit in mare: adiutor, et protector factus est mihi in salutem.",
+          "pt": "Cantemos ao Senhor, porque gloriosamente foi honrado; precipitou no mar o cavalo e o cavaleiro; tornou-Se meu auxílio e protector para minha salvação.",
+          "renderAllowed": false,
+          "status": "UNAPPROVED_LATIN_DERIVED_DRAFT"
+        },
+        {
+          "id": "EV-PROP-2-CANT2",
+          "latin": "℣. Hic Deus meus, et honorificabo eum: Deus patris mei, et exaltabo eum.",
+          "pt": "℣. Este é o meu Deus, e honrá-lO-ei; é o Deus de meu pai, e exaltá-lO-ei.",
+          "renderAllowed": false,
+          "status": "UNAPPROVED_LATIN_DERIVED_DRAFT"
+        },
+        {
+          "id": "EV-PROP-2-CANT3",
+          "latin": "℣. Dominus conterens bella: Dominus nomen est illi.",
+          "pt": "℣. O Senhor que destrói as guerras: Senhor é o seu nome.",
+          "renderAllowed": false,
+          "status": "UNAPPROVED_LATIN_DERIVED_DRAFT"
+        }
+      ],
+      "collect": {
+        "id": "EV-PROP-2-COLLECT",
+        "latin": "Deus, cuius antiqua miracula etiam nostris sæculis coruscare sentimus: dum quod uni populo, a persecutione Aegyptiaca liberando, dexteræ tuæ potentia contulisti, id in salutem gentium per aquam regenerationis operaris: præsta; ut in Abrahæ filios, et in Israëliticam dignitatem, totius mundi transeat plenitudo. Per Dóminum nostrum Iesum Christum, Fílium tuum: Qui tecum vivit et regnat in unitáte Spíritus Sancti Deus, per ómnia sǽcula sæculórum. ℟. Amen.",
+        "bodyLatin": "Deus, cuius antiqua miracula etiam nostris sæculis coruscare sentimus: dum quod uni populo, a persecutione Aegyptiaca liberando, dexteræ tuæ potentia contulisti, id in salutem gentium per aquam regenerationis operaris: præsta; ut in Abrahæ filios, et in Israëliticam dignitatem, totius mundi transeat plenitudo.",
+        "conclusionLatin": "Per Dóminum nostrum Iesum Christum, Fílium tuum: Qui tecum vivit et regnat in unitáte Spíritus Sancti Deus, per ómnia sǽcula sæculórum.",
+        "amenLatin": "℟. Amen.",
+        "bodyPt": "Ó Deus, cujos antigos milagres sentimos resplandecer ainda nos nossos tempos, pois aquilo que concedestes a um só povo, libertando-o da perseguição egípcia pelo poder da vossa destra, operais para a salvação das nações pela água da regeneração, concedei que a plenitude de todo o mundo passe a ser constituída em filhos de Abraão e na dignidade de Israel.",
+        "conclusionPt": "Por Nosso Senhor Jesus Cristo, vosso Filho, que convosco vive e reina na unidade do Espírito Santo, Deus, por todos os séculos dos séculos.",
+        "amenPt": "Ámen.",
+        "renderAllowed": false
+      },
+      "states": [
+        {
+          "id": "EV-LESS-02-READ",
+          "posture": "SIT",
+          "action": null
+        },
+        {
+          "id": "EV-LESS-02-OREM",
+          "posture": "STAND",
+          "action": null
+        },
+        {
+          "id": "EV-LESS-02-KNEEL",
+          "posture": "KNEEL",
+          "action": "SILENT_PRAYER"
+        },
+        {
+          "id": "EV-LESS-02-RISE",
+          "posture": "STAND",
+          "action": null
+        }
+      ],
+      "cues": [
+        {
+          "id": "EV-PROP-2-O",
+          "latin": "Oremus.",
+          "pt": "Oremos.",
+          "renderAllowed": false,
+          "status": "UNAPPROVED_LATIN_DERIVED_DRAFT",
+          "stateId": "EV-LESS-02-OREM",
+          "display": "LATIN_FIRST_REVIEW"
+        },
+        {
+          "id": "EV-PROP-2-K",
+          "latin": "Flectamus genua.",
+          "pt": "Ajoelhemos.",
+          "renderAllowed": false,
+          "status": "UNAPPROVED_LATIN_DERIVED_DRAFT",
+          "stateId": "EV-LESS-02-KNEEL",
+          "display": "LATIN_FIRST_REVIEW"
+        },
+        {
+          "id": "EV-PROP-2-R",
+          "latin": "Levate.",
+          "pt": "Levantai-vos.",
+          "renderAllowed": false,
+          "status": "UNAPPROVED_LATIN_DERIVED_DRAFT",
+          "stateId": "EV-LESS-02-RISE",
+          "display": "LATIN_FIRST_REVIEW"
+        }
+      ],
+      "noDeoGratias": true,
+      "noSpokenHeading": true,
+      "witness": {
+        "readingLine0": 150,
+        "reading": "In diébus illis: Factum est in vigília matutína, et ecce respíciens Dóminus super castra Ægyptiórum per colúmnam ignis et nubis, interfécit exércitum eórum: et subvértit rotas cúrruum, ferebantúrque in profúndum. Dixérunt ergo Ægýptii: Fugiámus Israëlem: Dóminus enim pugnat pro eis contra nos. Et ait Dóminus ad Móysen: Exténde manum tuam super mare, ut revertántur aquæ ad Ægýptios super currus et équites eórum. Cumque extendísset Móyses manum contra mare, revérsum est primo dilúculo ad priórem locum: fugientibúsque Ægýptiis occurrérunt aquæ, et invólvit eos Dóminus in médiis flúctibus. Reversáeque sunt aquæ, et operuérunt currus et équites cuncti exércitus Pharaónis, qui sequéntes ingréssi fúerant mare: nec unus quidem supérfuit ex eis. Fílii áutem Israël perrexérunt per médium sicci maris, et aquæ eis erant quasi pro muro a dextris et a sinístris: liberavítque Dóminus in die illa Israël de manu Ægyptiórum. Et vidérunt Ægýptios mórtuos super littus maris, et manum magnam. quam exercúerat Dóminus contra eos: timuítque pópulus Dóminum, et credidérunt Dómino, et Móysi servo eius. Tunc cécinit Móyses, et fílii Israël carmen hoc Dómino, et dixérunt:",
+        "readingDifferences": [],
+        "canticleLines0": [
+          154,
+          155,
+          156
+        ],
+        "canticles": [
+          "Cantémus Dómino: glorióse enim honorificátus est: equum et ascensórum proiécit in mare: adiútor, et protéctor factus est mihi in salútem.",
+          "V. Hic Deus meus, et honorificábo eum: Deus patris mei, et exaltábo eum.",
+          "V. Dóminus cónterens bella: Dóminus nomen est illi."
+        ],
+        "canticleDifferences": [
+          [
+            {
+              "index": 8,
+              "native": "ascensorem",
+              "witness": "ascensorum"
+            }
+          ],
+          [],
+          []
+        ],
+        "collectLine0": 161,
+        "collect": "Deus, cuius antíqua mirácula étiam nostris sǽculis coruscáre sentímus: dum quod uni pópulo, a persecutióne Ægyptíaca liberándo, déxteræ tuæ poténtia contulísti, id in salútem géntium per aquam regeneratiónis operáris: præsta; ut in Abrahæ fílios, et in Israelíticam dignitátem, totíus mundi tránseat plenitúdo.",
+        "conclusionMacro": "$Per Dominum",
+        "collectDifferences": []
+      }
+    },
+    {
+      "stateId": "EV-LESS-03-READ",
+      "reference": "Isaiah 4:2–6",
+      "segments": [
+        {
+          "book": "Isaiah",
+          "chapter": 4,
+          "verseStart": 2,
+          "verseEnd": 6
+        }
+      ],
+      "readings": [
+        {
+          "id": "EV-PROP-3-T1",
+          "latin": "In die illa erit germen Domini in magnificentia, et gloria, et fructus terræ sublimis, et exultatio his, qui salvati fuerint de Israël. Et erit: Omnis qui relictus fuerit in Sion, et residuus in Ierusalem, sanctus vocabitur, omnis qui scriptus est in vita in Ierusalem. Si abluerit Dominus sordes filiarum Sion, et sanguinem Ierusalem laverit de medio eius, in spiritu iudicii, et spiritu ardoris.",
+          "pt": "Naquele dia, o rebento do Senhor estará em magnificência e glória, e o fruto da terra será sublime e motivo de exultação para os que tiverem sido salvos de Israel. E acontecerá que todo aquele que ficar em Sião e permanecer em Jerusalém será chamado santo, todo aquele que estiver inscrito para a vida em Jerusalém, quando o Senhor tiver lavado as imundícies das filhas de Sião e purificado do seu meio o sangue de Jerusalém, com espírito de juízo e espírito de ardor.",
+          "renderAllowed": false,
+          "status": "UNAPPROVED_LATIN_DERIVED_DRAFT"
+        },
+        {
+          "id": "EV-PROP-3-T2",
+          "latin": "Et creabit Dominus super omnem locum montis Sion, et ubi invocatus est, nubem per diem, et fumum, et splendorem ignis flammantis in nocte: super omnem enim gloriam protectio. Et tabernaculum erit in umbraculum diei ab æstu, et in securitatem, et absconsionem a turbine, et a pluvia.",
+          "pt": "E o Senhor criará sobre todo o lugar do monte Sião, onde for invocado, uma nuvem de dia e fumo, e o resplendor de um fogo flamejante de noite; porque sobre toda a glória haverá protecção. E haverá um tabernáculo para dar sombra contra o calor do dia, e segurança e abrigo contra a tempestade e a chuva.",
+          "renderAllowed": false,
+          "status": "UNAPPROVED_LATIN_DERIVED_DRAFT"
+        }
+      ],
+      "canticleReference": "Isaiah 5:1–2",
+      "canticle": [
+        {
+          "id": "EV-PROP-3-CANT1",
+          "latin": "Vinea facta est dilecto in cornu, in loco uberi.",
+          "pt": "Foi feita uma vinha para o amado numa colina, em lugar fértil.",
+          "renderAllowed": false,
+          "status": "UNAPPROVED_LATIN_DERIVED_DRAFT"
+        },
+        {
+          "id": "EV-PROP-3-CANT2",
+          "latin": "℣. Et maceriam circumdedit, et circumfodit: et plantavit vineam Sorec: et ædificavit turrim in medio eius.",
+          "pt": "℣. Cercou-a de um muro e cavou-a; plantou a vinha de Sorec e edificou uma torre no meio dela.",
+          "renderAllowed": false,
+          "status": "UNAPPROVED_LATIN_DERIVED_DRAFT"
+        },
+        {
+          "id": "EV-PROP-3-CANT3",
+          "latin": "℣. Et torcular fodit in ea: vinea enim Domini Sabaoth, domus Israël est.",
+          "pt": "℣. E cavou nela um lagar; porque a vinha do Senhor dos exércitos é a casa de Israel.",
+          "renderAllowed": false,
+          "status": "UNAPPROVED_LATIN_DERIVED_DRAFT"
+        }
+      ],
+      "collect": {
+        "id": "EV-PROP-3-COLLECT",
+        "latin": "Deus, qui in omnibus Ecclesiæ tuæ filiis sanctorum prophetarum voce manifestasti, in omni loco dominationis tuæ, satorem te bonorum seminum, et electorum palmitum esse cultorem: tribue populis tuis, qui et vinearum apud te nomine censentur, et segetum; ut, spinarum et tribulorum squalore resecato, digna efficiantur fruge fecundi. Per Dóminum nostrum Iesum Christum, Fílium tuum: Qui tecum vivit et regnat in unitáte Spíritus Sancti Deus, per ómnia sǽcula sæculórum. ℟. Amen.",
+        "bodyLatin": "Deus, qui in omnibus Ecclesiæ tuæ filiis sanctorum prophetarum voce manifestasti, in omni loco dominationis tuæ, satorem te bonorum seminum, et electorum palmitum esse cultorem: tribue populis tuis, qui et vinearum apud te nomine censentur, et segetum; ut, spinarum et tribulorum squalore resecato, digna efficiantur fruge fecundi.",
+        "conclusionLatin": "Per Dóminum nostrum Iesum Christum, Fílium tuum: Qui tecum vivit et regnat in unitáte Spíritus Sancti Deus, per ómnia sǽcula sæculórum.",
+        "amenLatin": "℟. Amen.",
+        "bodyPt": "Ó Deus, que manifestastes a todos os filhos da vossa Igreja pela voz dos santos profetas que, em todo o lugar do vosso domínio, sois o semeador das boas sementes e o cultivador dos ramos eleitos, concedei aos vossos povos, que diante de Vós recebem o nome de vinhas e de searas, que, cortada a sordidez dos espinhos e abrolhos, se tornem fecundos em frutos dignos.",
+        "conclusionPt": "Por Nosso Senhor Jesus Cristo, vosso Filho, que convosco vive e reina na unidade do Espírito Santo, Deus, por todos os séculos dos séculos.",
+        "amenPt": "Ámen.",
+        "renderAllowed": false
+      },
+      "states": [
+        {
+          "id": "EV-LESS-03-READ",
+          "posture": "SIT",
+          "action": null
+        },
+        {
+          "id": "EV-LESS-03-OREM",
+          "posture": "STAND",
+          "action": null
+        },
+        {
+          "id": "EV-LESS-03-KNEEL",
+          "posture": "KNEEL",
+          "action": "SILENT_PRAYER"
+        },
+        {
+          "id": "EV-LESS-03-RISE",
+          "posture": "STAND",
+          "action": null
+        }
+      ],
+      "cues": [
+        {
+          "id": "EV-PROP-3-O",
+          "latin": "Oremus.",
+          "pt": "Oremos.",
+          "renderAllowed": false,
+          "status": "UNAPPROVED_LATIN_DERIVED_DRAFT",
+          "stateId": "EV-LESS-03-OREM",
+          "display": "LATIN_FIRST_REVIEW"
+        },
+        {
+          "id": "EV-PROP-3-K",
+          "latin": "Flectamus genua.",
+          "pt": "Ajoelhemos.",
+          "renderAllowed": false,
+          "status": "UNAPPROVED_LATIN_DERIVED_DRAFT",
+          "stateId": "EV-LESS-03-KNEEL",
+          "display": "LATIN_FIRST_REVIEW"
+        },
+        {
+          "id": "EV-PROP-3-R",
+          "latin": "Levate.",
+          "pt": "Levantai-vos.",
+          "renderAllowed": false,
+          "status": "UNAPPROVED_LATIN_DERIVED_DRAFT",
+          "stateId": "EV-LESS-03-RISE",
+          "display": "LATIN_FIRST_REVIEW"
+        }
+      ],
+      "noDeoGratias": true,
+      "noSpokenHeading": true,
+      "witness": {
+        "readingLine0": 167,
+        "reading": "In die illa erit germen Dómini in magnificéntia, et glória, et fructus terræ sublímis, et exultátio his, qui salváti fúerint de Israël. Et erit: Omnis qui relíctus fúerit in Sion, et resíduus in Ierúsalem, sanctus vocábitur, omnis qui scriptus est in vita in Ierúsalem. Si ablúerit Dóminus sordes filiárum Sion, et sánguinem Ierúsalem láverit de médio eius, in spíritu iudícii, et spíritu ardóris. Et creábit Dóminus super omnem locum montis Sion, et ubi invocátus est, nubem per diem, et fumum, et splendórem ignis flammántis in nocte: super omnem enim glóriam protéctio. Et tabernáculum erit in umbráculum diéi ab æstu, et in securitátem, et absconsiónem a túrbine, et a plúvia.",
+        "readingDifferences": [],
+        "canticleLines0": [
+          171,
+          172,
+          173
+        ],
+        "canticles": [
+          "Vínea facta est dilécto in cornu, in loco úberi.",
+          "V. Et macériam circúmdedit, et circumfodit: et plantávit víneam Sorec: et ædificávit turrim in médio eius.",
+          "V. Et tórcular fodit in ea: vínea enim Dómini Sábaoth, domus Israël est."
+        ],
+        "canticleDifferences": [
+          [],
+          [],
+          []
+        ],
+        "collectLine0": 178,
+        "collect": "Deus, qui in ómnibus Ecclésiæ tuæ fíliis sanctórum prophetárum voce manifestásti, in omni loco dominatiónis tuæ, satórem te bonórum séminum, et electórum pálmitum esse cultórem: tríbue pópulis tuis, qui et vineárum apud te nómine censéntur, et ségetum; ut, spinárum et tribulórum squalóre resecáto, digna efficiántur fruge fecúndi.",
+        "conclusionMacro": "$Per Dominum",
+        "collectDifferences": []
+      }
+    },
+    {
+      "stateId": "EV-LESS-04-READ",
+      "reference": "Deuteronomy 31:22–30",
+      "segments": [
+        {
+          "book": "Deuteronomy",
+          "chapter": 31,
+          "verseStart": 22,
+          "verseEnd": 30
+        }
+      ],
+      "readings": [
+        {
+          "id": "EV-PROP-4-T1",
+          "latin": "In diebus illis: Scripsit ergo Moyses canticum et docuit filios Israël. Præcepitque Dominus Iosue filio Nun et ait: Confortare, et esto robustus: tu enim introduces filios Israël in terram, quam pollicitus sum, et ego ero tecum. Postquam ergo scripsit Moyses verba legis huius in volumine, atque complevit: præcepit Levitis, qui portabant arcam fœderis Domini dicens: Tollite librum istum, et ponite eum in latere arcæ fœderis Domini Dei vestri: ut sit ibi contra te in testimonium.",
+          "pt": "Naqueles dias, Moisés escreveu, pois, o cântico e ensinou-o aos filhos de Israel. O Senhor ordenou a Josué, filho de Nun, e disse: Coragem e sê forte, porque tu introduzirás os filhos de Israel na terra que lhes prometi, e Eu estarei contigo. Depois de Moisés escrever num livro as palavras desta lei e as completar, ordenou aos levitas que levavam a arca da aliança do Senhor, dizendo: Tomai este livro e colocai-o ao lado da arca da aliança do Senhor, vosso Deus, para que ali fique como testemunho contra ti.",
+          "renderAllowed": false,
+          "status": "UNAPPROVED_LATIN_DERIVED_DRAFT"
+        },
+        {
+          "id": "EV-PROP-4-T2",
+          "latin": "Ego enim scio contentionem tuam, et cervicem tuam durissimam. Adhuc vivente me, et ingrediente vobiscum, semper contentiose egistis contra Dominum: quanto magis cum mortuus fuero? Congregate ad me omnes maiores natu per tribus vestras, atque doctores, et loquar audientibus eis sermones istos, et invocabo contra eos cælum et terram.",
+          "pt": "Porque conheço a tua contumácia e a tua cerviz duríssima. Ainda eu vivia e caminhava convosco, e sempre contendestes contra o Senhor; quanto mais depois da minha morte! Reuni junto de mim todos os anciãos das vossas tribos e os doutores, e pronunciarei aos seus ouvidos estas palavras e invocarei contra eles o céu e a terra.",
+          "renderAllowed": false,
+          "status": "UNAPPROVED_LATIN_DERIVED_DRAFT"
+        },
+        {
+          "id": "EV-PROP-4-T3",
+          "latin": "Novi enim quod post mortem meam inique agetis, et declinabitis cito de via, quam præcepi vobis: et occurrent vobis mala in extremo tempore, quando feceritis malum in conspectu Domini, ut irritetis eum per opera manuum vestrarum. Locutus est ergo Moyses, audiente universo cœtu Israël, verba carminis huius, et ad finem usque complevit:",
+          "pt": "Pois sei que, depois da minha morte, procedereis iniquamente e depressa vos desviareis do caminho que vos prescrevi; e sobrevir-vos-ão males no fim dos tempos, quando fizerdes o mal diante do Senhor, irritando-O pelas obras das vossas mãos. Moisés pronunciou, pois, perante toda a assembleia de Israel, as palavras deste cântico e levou-o até ao fim:",
+          "renderAllowed": false,
+          "status": "UNAPPROVED_LATIN_DERIVED_DRAFT"
+        }
+      ],
+      "canticleReference": "Deuteronomy 32:1–4",
+      "canticle": [
+        {
+          "id": "EV-PROP-4-CANT1",
+          "latin": "Attende, cælum, et loquar: et audiat terra verba ex ore meo.",
+          "pt": "Escuta, ó céu, e falarei; ouça a terra as palavras da minha boca.",
+          "renderAllowed": false,
+          "status": "UNAPPROVED_LATIN_DERIVED_DRAFT"
+        },
+        {
+          "id": "EV-PROP-4-CANT2",
+          "latin": "℣. Exspectetur sicut pluvia eloquium meum: et descendant sicut ros verba mea, sicut imber super gramina.",
+          "pt": "℣. Seja esperada como chuva a minha doutrina; desçam como orvalho as minhas palavras, como aguaceiro sobre as ervas.",
+          "renderAllowed": false,
+          "status": "UNAPPROVED_LATIN_DERIVED_DRAFT"
+        },
+        {
+          "id": "EV-PROP-4-CANT3",
+          "latin": "℣. Et sicut nix super fœnum: quia nomen Domini invocabo.",
+          "pt": "℣. E como neve sobre o feno; porque invocarei o nome do Senhor.",
+          "renderAllowed": false,
+          "status": "UNAPPROVED_LATIN_DERIVED_DRAFT"
+        },
+        {
+          "id": "EV-PROP-4-CANT4",
+          "latin": "℣. Date magnitudinem Deo nostro: Deus, vera opera eius, et omnes viæ eius iudicia.",
+          "pt": "℣. Dai grandeza ao nosso Deus: Deus, verdadeiras são as suas obras, e todos os seus caminhos são juízos.",
+          "renderAllowed": false,
+          "status": "UNAPPROVED_LATIN_DERIVED_DRAFT"
+        },
+        {
+          "id": "EV-PROP-4-CANT5",
+          "latin": "℣. Deus fidelis, in quo non est iniquitas: iustus et sanctus Dominus.",
+          "pt": "℣. Deus fiel, em quem não há iniquidade: justo e santo é o Senhor.",
+          "renderAllowed": false,
+          "status": "UNAPPROVED_LATIN_DERIVED_DRAFT"
+        }
+      ],
+      "collect": {
+        "id": "EV-PROP-4-COLLECT",
+        "latin": "Deus, celsitudo humilium et fortitudo rectorum, qui per sanctum Moysen puerum tuum, ita erudire populum tuum sacri carminis tui decantatione voluisti, ut illa legis iteratio fieret etiam nostra directio: excita in omnem iustificatarum gentium plenitudinem potentiam tuam, et da lætitiam, mitigando terrorem; ut, omnium peccatis tua remissione deletis, quod denuntiatum est in ultionem, transeat in salutem. Per Dóminum nostrum Iesum Christum, Fílium tuum: Qui tecum vivit et regnat in unitáte Spíritus Sancti Deus, per ómnia sǽcula sæculórum. ℟. Amen.",
+        "bodyLatin": "Deus, celsitudo humilium et fortitudo rectorum, qui per sanctum Moysen puerum tuum, ita erudire populum tuum sacri carminis tui decantatione voluisti, ut illa legis iteratio fieret etiam nostra directio: excita in omnem iustificatarum gentium plenitudinem potentiam tuam, et da lætitiam, mitigando terrorem; ut, omnium peccatis tua remissione deletis, quod denuntiatum est in ultionem, transeat in salutem.",
+        "conclusionLatin": "Per Dóminum nostrum Iesum Christum, Fílium tuum: Qui tecum vivit et regnat in unitáte Spíritus Sancti Deus, per ómnia sǽcula sæculórum.",
+        "amenLatin": "℟. Amen.",
+        "bodyPt": "Ó Deus, exaltação dos humildes e fortaleza dos rectos, que pelo vosso santo servo Moisés quisestes instruir o vosso povo pelo canto do vosso sagrado cântico, para que aquela repetição da lei se tornasse também a nossa orientação, suscitai o vosso poder sobre toda a plenitude das nações justificadas e dai alegria, mitigando o temor, para que, apagados pela vossa remissão os pecados de todos, aquilo que foi anunciado como vingança se converta em salvação.",
+        "conclusionPt": "Por Nosso Senhor Jesus Cristo, vosso Filho, que convosco vive e reina na unidade do Espírito Santo, Deus, por todos os séculos dos séculos.",
+        "amenPt": "Ámen.",
+        "renderAllowed": false
+      },
+      "states": [
+        {
+          "id": "EV-LESS-04-READ",
+          "posture": "SIT",
+          "action": null
+        },
+        {
+          "id": "EV-LESS-04-OREM",
+          "posture": "STAND",
+          "action": null
+        },
+        {
+          "id": "EV-LESS-04-KNEEL",
+          "posture": "KNEEL",
+          "action": "SILENT_PRAYER"
+        },
+        {
+          "id": "EV-LESS-04-RISE",
+          "posture": "STAND",
+          "action": null
+        }
+      ],
+      "cues": [
+        {
+          "id": "EV-PROP-4-O",
+          "latin": "Oremus.",
+          "pt": "Oremos.",
+          "renderAllowed": false,
+          "status": "UNAPPROVED_LATIN_DERIVED_DRAFT",
+          "stateId": "EV-LESS-04-OREM",
+          "display": "LATIN_FIRST_REVIEW"
+        },
+        {
+          "id": "EV-PROP-4-K",
+          "latin": "Flectamus genua.",
+          "pt": "Ajoelhemos.",
+          "renderAllowed": false,
+          "status": "UNAPPROVED_LATIN_DERIVED_DRAFT",
+          "stateId": "EV-LESS-04-KNEEL",
+          "display": "LATIN_FIRST_REVIEW"
+        },
+        {
+          "id": "EV-PROP-4-R",
+          "latin": "Levate.",
+          "pt": "Levantai-vos.",
+          "renderAllowed": false,
+          "status": "UNAPPROVED_LATIN_DERIVED_DRAFT",
+          "stateId": "EV-LESS-04-RISE",
+          "display": "LATIN_FIRST_REVIEW"
+        }
+      ],
+      "noDeoGratias": true,
+      "noSpokenHeading": true,
+      "witness": {
+        "readingLine0": 184,
+        "reading": "In diébus illis: Scripsit ergo Móyses cánticum et dócuit fílios Israël. Præcepítque Dóminus Iósue fílio Nun et ait: Confortáre, et esto robústus: tu enim introdúces fílios Israël in terram, quam pollícitus sum, et ego ero tecum. Postquam ergo scripsit Moses verba legis huius in volúmine, atque conplévit: præcépit Levítis, qui portábant arcam fœ́deris Dómini dicens: Tóllite librum istum, et pónite eum in látere arcæ fœ́deris Dómini Dei vestri: ut sit ibi contra te in testimónium. Ego enim scio contentiónem tuam, et cervícem tuam duríssimam. Adhuc vivénte me, et ingrediénte vobíscum, semper contentióse egístis contra Dóminum: quanto magis cum mórtuus fúero? Congregáte ad me omnes maióres natu per tribus vestras, atque doctóres, et loquar audiéntibus eis sermónes istos, et invocábo contra eos cælum et terram. Novi enim quod post mortem meam iníque agétis, et declinábitis cito de via, quam præcépi vobis: et occúrrent vobis mala in extrémo témpore, quando fecéritis malum in conspéctu Dómini, ut irritétis eum per ópera mánuum vestrárum. Locútus est ergo Móyses, audiénte univérso cœtu Israël, verba cárminis huius, et ad finem usque conplévit:",
+        "readingDifferences": [
+          {
+            "index": 39,
+            "native": "moyses",
+            "witness": "moses"
+          },
+          {
+            "index": 46,
+            "native": "complevit",
+            "witness": "conplevit"
+          },
+          {
+            "index": 175,
+            "native": "complevit",
+            "witness": "conplevit"
+          }
+        ],
+        "canticleLines0": [
+          188,
+          189,
+          190,
+          191,
+          192
+        ],
+        "canticles": [
+          "Atténde, cælum, et loquar: et áudiat terra verba ex ore meo.",
+          "V. Exspectétur sicut plúvia elóquium meum: et descéndant sicut ros verba mea, sicut imber super grámina.",
+          "V. Et sicut nix super fænum: quia nomen Dómini invocábo.",
+          "V. Date magnitúdinem Deo nostro: Deus, vera ópera eius, et omnes viæ eius iudícia.",
+          "V. Deus fidélis, in quo non est iníquitas: iustus et sanctus Dóminus."
+        ],
+        "canticleDifferences": [
+          [],
+          [],
+          [
+            {
+              "index": 4,
+              "native": "foenum",
+              "witness": "faenum"
+            }
+          ],
+          [],
+          []
+        ],
+        "collectLine0": 197,
+        "collect": "Deus, celsitúdo humílium et fortitúdo rectórum, qui per sanctum Móysen púerum tuum, ita erudíre pópulum tuum sacri cárminis tui decantatióne voluísti, ut illa legis iterátio fíeret étiam nostra diréctio: excíta in omnem iustificatárum géntium plenitúdinem poténtiam tuam, et da lætítiam, mitigándo terrórem; ut, ómnium peccátis tua remissióne delétis, quod denuntiátum est in ultiónem, tránseat in salútem.",
+        "conclusionMacro": "$Per Dominum",
+        "collectDifferences": []
+      }
+    }
+  ],
+  "holds": [
+    "Direct Latin-derived drafts, not Figueiredo or approved Portuguese Bible.",
+    "All normalized token differences retained as variants; no automatic Latin patch. Canticle references retained from native source and not independently adjudicated.",
+    "Source graph assigns SIT, STAND, KNEEL, STAND and silent prayer; canticle posture, ministerial ownership, actual timing and independent printed Missal collation remain outstanding.",
+    "Native collect contains embedded Amen; review separates body, conclusion and Amen without inventing native cue identity. No native reader replay or activation."
+  ]
+}
