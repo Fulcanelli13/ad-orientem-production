@@ -1,0 +1,49 @@
+{
+  "phase": "008D3",
+  "productionApproved": false,
+  "baselineSha256": "8f2e6579354e630364e6238d10a006dcb0b113ea77b5153a49e3fbf3438012a8",
+  "candidate": {
+    "name": "Ad-Orientem-AO-I18N-008D3-review.zip",
+    "sha256": "9bc9ab6ff30e8a5a7e4819d5450d1c77d8631bf048dc04feb8df1a62e60b52d0"
+  },
+  "kit": {
+    "name": "AO-I18N-008D3-integration-kit.zip",
+    "sha256": "b63000f18d58893320c8588f39ee584c7620d04ec2b88b79ab3759700fdeceaf"
+  },
+  "changedFiles": {
+    "app/index.html": "1023439b53527ded19df41b023ad2f1bd8ac05878c69ee65e17a87a21037c0c7",
+    "app/offline-worker.js": "abe30a695aa5b3c4f3457cad91446569cc60d62fb7b9a10e0779c7fe44ac94b2",
+    "app/src/mass/mass-reader.js": "98fb849c87454633d60bc8e0404f52a90ca492b0e26954f4f80467d76637e2c2"
+  },
+  "addedFiles": {
+    "app/src/mass/pl-ordinary-preview.mjs": "d34d7b30a1329b0fcbd2673646fd9845a403e0245e55b74ff6258e2ea657bda7"
+  },
+  "unchangedArchiveFiles": 521,
+  "qualification": {
+    "static": 4785,
+    "compositionAndRouting": 22501,
+    "total": 27286,
+    "failed": 0,
+    "inventory": 468,
+    "scenarios": 16,
+    "dates": [
+      "2026-12-13",
+      "2026-12-16",
+      "2026-12-25",
+      "2026-11-02"
+    ],
+    "forms": [
+      "LOW",
+      "SUNG"
+    ],
+    "modes": [
+      "LIVE",
+      "Missal"
+    ],
+    "runtime": "Node v22.16.0 with minimal DOM shim; actual native reader module executed, not browser DOM",
+    "browser": "ERR_BLOCKED_BY_ADMINISTRATOR before local navigation",
+    "serviceWorkerRuntime": "not executed"
+  },
+  "scope": "Explicit review-only Polish preview; exact form/block/cue/kind/runtime Latin matching; preserved native cards and dynamic propers. Existing EN/FR remain default, untranslated vernacular content explicitly labelled. Existing source and ceremonial limitations unchanged. Actual patch, ledger, tests and full scenario results are supplied in downloadable kit, not committed as source on this branch.",
+  "next": "Qualify and translate variable Prefaces and conditional Canon variants, Requiem substitutions, then daily Propers, with source rights and native editorial review."
+}
