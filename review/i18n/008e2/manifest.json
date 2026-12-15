@@ -1,0 +1,48 @@
+{
+  "phase": "008E2",
+  "productionApproved": false,
+  "baselineSha256": "67b1b910312e1ca6aa8cfc1cde554c059bc80be79650dc0af54218fdec1b726c",
+  "candidate": {
+    "name": "Ad-Orientem-AO-I18N-008E2-review.zip",
+    "sha256": "6c7ddec6614b72fc164a7e8548430b848659b5943af3ad8eade4cfdc35d563f5"
+  },
+  "kit": {
+    "name": "AO-I18N-008E2-propers-kit.zip",
+    "sha256": "3a09402222e6a59df43bedaff7a22a4d25da0fb85ff28d027d6bca571a184584",
+    "ledgerSha256": "222c44c69db08ff8fffbec26f6d1b54ffb193adc68a8295c8dee6ace6145af5e",
+    "deltaSha256": "286504f8104ef08e9e87e246ed581b33b8317fd850ee6a2ce98c20803b5268c5",
+    "resultsSha256": "60d8c3a8ec134ae5b2fa5e61119f7f09dfb45b5218c72c1e679b86a827385d1d"
+  },
+  "changedFiles": {
+    "app/src/mass/pl-propers-preview.mjs": "f2905b87669c6e174da0c59af5f48eb3606befc5cbdc23d43188663cb1784498",
+    "app/offline-worker.js": "ee057b088f69d2c0ef50ce85d9d040d6f0c146c1b7cb26de9de15259b17d6772"
+  },
+  "coverage": {
+    "previousFormSpecificUnits": 140,
+    "newOriginalDrafts": 42,
+    "newFormSpecificUnits": 84,
+    "exactMatchReuseUnits": 1174,
+    "reusedResponses": 746,
+    "reusedOtherTextUnits": 428,
+    "totalTranslated": 1398,
+    "totalNativeNonPrefaceUnits": 3330,
+    "nonemptyFormulariesFullyTranslated": 9,
+    "formularyCount": 105,
+    "formularyCountWithAnyTranslation": 102,
+    "emptyFormularies": 3
+  },
+  "qualification": {
+    "static": 11684,
+    "composition": 198174,
+    "total": 209858,
+    "failed": 0,
+    "polishScenarios": 420,
+    "ENFRRegressionScenarios": 210,
+    "offlineInventory": 470,
+    "runtime": "Node v22.16.0 minimal DOM shim",
+    "browser": "not executed",
+    "serviceWorker": "not executed"
+  },
+  "scope": "Original provisional Polish drafts for remaining Advent Sunday and Christmas chants/readings. Exact unambiguous reuse across frozen native payloads requires identical form, slot, cue, kind and Latin text; new output remains keyed by date/formulary/source. No canonical data changed. Source gaps located but not integrated. Nine nonempty complete native text formularies do not establish full rubrical completeness. GitHub retains manifest and source audit; full patch and tests supplied in chat.",
+  "next": "Correct shared canonical Ember lesson and Dawn commemoration representation with a separate integration review; extend distinct Christmastide/Epiphany prayers and readings. Native language and rights gates remain."
+}
