@@ -1,0 +1,114 @@
+{
+  "schema": "AO_ES_BENEDICTION_REVIEW_INDEX_V1",
+  "productionApproved": false,
+  "releaseAuthorized": false,
+  "baselineArchiveSha256": "0696d075a9e62995ff0557448eba6bce78eaa3cf6e2e5bd8bc5c3df1af64f89a",
+  "sourcePath": "src/pray/r4-stage.data.js",
+  "sourceSha256": "06a825790c5029147f5add7882fbf72081a85da350aa99f2cbaaef8675ee7862",
+  "ledgerSha256": "85e0781375664ca4c831fcca0bb310cfb475208b81eed9c4c169a875f58f7f65",
+  "rows": [
+    {
+      "stage": "expo",
+      "path": "prayers.benediction_o_salutaris",
+      "sourceLang": "la",
+      "title": "Oh Víctima salvadora",
+      "method": "EDITORIAL_TRANSLATION_FROM_NATIVE_DONOR",
+      "runtimeAllowed": false
+    },
+    {
+      "stage": "tant",
+      "path": "prayers.benediction_tantum_ergo",
+      "sourceLang": "la",
+      "title": "Tantum ergo",
+      "method": "EDITORIAL_TRANSLATION_FROM_NATIVE_DONOR",
+      "runtimeAllowed": false
+    },
+    {
+      "stage": "panem",
+      "path": "benedictionPanemVersicleResponse",
+      "sourceLang": "la",
+      "title": "Versículo y respuesta",
+      "method": "EDITORIAL_TRANSLATION_FROM_NATIVE_DONOR",
+      "runtimeAllowed": false
+    },
+    {
+      "stage": "orem",
+      "path": "benedictionCollect",
+      "sourceLang": "la",
+      "title": "Oración",
+      "method": "EDITORIAL_TRANSLATION_FROM_NATIVE_DONOR",
+      "runtimeAllowed": false
+    },
+    {
+      "stage": "praise",
+      "path": "divinePraises1962ICKSP",
+      "sourceLang": "en",
+      "title": "Alabanzas divinas — forma del Instituto",
+      "method": "EDITORIAL_TRANSLATION_FROM_NATIVE_DONOR",
+      "runtimeAllowed": false
+    },
+    {
+      "stage": "repo",
+      "path": "prayers.benediction_adoremus_ps116",
+      "sourceLang": "la",
+      "title": "Adorémus in aetérnum — Salmo 116",
+      "method": "EDITORIAL_TRANSLATION_FROM_NATIVE_DONOR",
+      "runtimeAllowed": false
+    },
+    {
+      "stage": "lit",
+      "path": "sacredHeartLitany",
+      "sourceLang": "la",
+      "title": "Letanía del Sagrado Corazón",
+      "method": "EDITORIAL_TRANSLATION_FROM_NATIVE_DONOR",
+      "runtimeAllowed": false
+    },
+    {
+      "stage": "cons",
+      "path": "christKingConsecration1959",
+      "sourceLang": "la",
+      "title": "Consagración al Sagrado Corazón — forma de 1959",
+      "method": "EDITORIAL_TRANSLATION_FROM_NATIVE_DONOR",
+      "runtimeAllowed": false
+    }
+  ],
+  "modes": {
+    "ord": {
+      "stages": 11,
+      "reviewable": 6
+    },
+    "ctk": {
+      "stages": 14,
+      "reviewable": 8
+    }
+  },
+  "binding": "Exact rite/mode, native stage identity, Latin title, posture and full source object; flag and source drift checked when dialog opens.",
+  "divinePraises": {
+    "nativeCount": 14,
+    "last": "O Lord, send us many holy priests!",
+    "genericLatinSubstitution": false
+  },
+  "sacredHeartInvocations": 33,
+  "nightAdorationInventory": {
+    "id": "pray.night_home_adoration",
+    "stages": 6,
+    "blocks": 23,
+    "notes": 12,
+    "canonicalOccurrences": 11,
+    "distinctCanonicalIds": 10,
+    "existingDraftIds": 7,
+    "newIds": [
+      "foundations_prayer_of_adoration",
+      "sacred_heart_short_prayer",
+      "adoration_spiritual_communion"
+    ],
+    "status": "INVENTORY_ONLY"
+  },
+  "remaining": [
+    "Christ the King royal praises",
+    "Private night adoration",
+    "Standalone litanies",
+    "Marian antiphons",
+    "Historical approval and rights"
+  ]
+}
