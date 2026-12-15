@@ -1,0 +1,7589 @@
+{
+  "schema": "AO_PL_SYNOPTIC_PASSION_BOUNDARIES_V1",
+  "productionApproved": false,
+  "rightsStatus": "UNQUALIFIED",
+  "sourceIndex": "../008f2/passion-source-index.json",
+  "status": "REVIEW_ONLY",
+  "notes": [
+    "Source marker corrections are metadata, not changes to pinned source.",
+    "Adjacent equal roles consolidated; source line continuations retained.",
+    "Offsets partition selected source lines; no claim of verified verse-by-verse translation or native edition resolver execution.",
+    "All non-pause turns await full content review; corrections must be independently approved. No source text redistributed in this ledger."
+  ],
+  "checks": 2009,
+  "records": [
+    {
+      "id": "MT",
+      "date": "2027-03-21",
+      "refs": "Mt 26:36–75; 27:1–60",
+      "death": "Mt 27:50",
+      "sources": {
+        "la": {
+          "sha": "9d0de35b80e978aa01d8b194ae7068a7ee14714b",
+          "lines": [
+            237,
+            239
+          ]
+        },
+        "pl": {
+          "sha": "84e1ff99259baf50e5e1ae739e52fa87ec522f27",
+          "lines": [
+            234,
+            236
+          ]
+        }
+      },
+      "correctionCandidates": [
+        {
+          "language": "pl",
+          "line": 234,
+          "offsetUtf16": 513,
+          "role": "C",
+          "skip": 0,
+          "replacesExplicitRole": false,
+          "reason": "Mt 26:40 narrator marker absent"
+        },
+        {
+          "language": "pl",
+          "line": 234,
+          "offsetUtf16": 2159,
+          "role": "C",
+          "skip": 0,
+          "replacesExplicitRole": false,
+          "reason": "Mt 26:55 narrator marker absent"
+        },
+        {
+          "language": "pl",
+          "line": 234,
+          "offsetUtf16": 2349,
+          "role": "C",
+          "skip": 0,
+          "replacesExplicitRole": false,
+          "reason": "Mt 26:56 narrator boundary follows Latin witness; printed Polish places sentence within J turn"
+        },
+        {
+          "language": "pl",
+          "line": 236,
+          "offsetUtf16": 449,
+          "role": "C",
+          "skip": 1,
+          "replacesExplicitRole": false,
+          "reason": "Mt 27:55 malformed C marker lacks period"
+        }
+      ],
+      "excludedSourceSpans": {
+        "la": [
+          {
+            "line": 237,
+            "start": 88,
+            "end": 90
+          },
+          {
+            "line": 237,
+            "start": 130,
+            "end": 132
+          },
+          {
+            "line": 237,
+            "start": 227,
+            "end": 229
+          },
+          {
+            "line": 237,
+            "start": 303,
+            "end": 305
+          },
+          {
+            "line": 237,
+            "start": 372,
+            "end": 374
+          },
+          {
+            "line": 237,
+            "start": 474,
+            "end": 476
+          },
+          {
+            "line": 237,
+            "start": 549,
+            "end": 551
+          },
+          {
+            "line": 237,
+            "start": 696,
+            "end": 698
+          },
+          {
+            "line": 237,
+            "start": 739,
+            "end": 741
+          },
+          {
+            "line": 237,
+            "start": 823,
+            "end": 825
+          },
+          {
+            "line": 237,
+            "start": 1023,
+            "end": 1025
+          },
+          {
+            "line": 237,
+            "start": 1182,
+            "end": 1184
+          },
+          {
+            "line": 237,
+            "start": 1394,
+            "end": 1396
+          },
+          {
+            "line": 237,
+            "start": 1447,
+            "end": 1449
+          },
+          {
+            "line": 237,
+            "start": 1489,
+            "end": 1491
+          },
+          {
+            "line": 237,
+            "start": 1504,
+            "end": 1506
+          },
+          {
+            "line": 237,
+            "start": 1550,
+            "end": 1552
+          },
+          {
+            "line": 237,
+            "start": 1577,
+            "end": 1579
+          },
+          {
+            "line": 237,
+            "start": 1815,
+            "end": 1817
+          },
+          {
+            "line": 237,
+            "start": 2076,
+            "end": 2078
+          },
+          {
+            "line": 237,
+            "start": 2112,
+            "end": 2114
+          },
+          {
+            "line": 237,
+            "start": 2249,
+            "end": 2251
+          },
+          {
+            "line": 237,
+            "start": 2826,
+            "end": 2828
+          },
+          {
+            "line": 237,
+            "start": 2905,
+            "end": 2907
+          },
+          {
+            "line": 237,
+            "start": 2950,
+            "end": 2952
+          },
+          {
+            "line": 237,
+            "start": 3012,
+            "end": 3014
+          },
+          {
+            "line": 237,
+            "start": 3069,
+            "end": 3071
+          },
+          {
+            "line": 237,
+            "start": 3145,
+            "end": 3147
+          },
+          {
+            "line": 237,
+            "start": 3166,
+            "end": 3168
+          },
+          {
+            "line": 237,
+            "start": 3298,
+            "end": 3300
+          },
+          {
+            "line": 237,
+            "start": 3357,
+            "end": 3359
+          },
+          {
+            "line": 237,
+            "start": 3455,
+            "end": 3457
+          },
+          {
+            "line": 237,
+            "start": 3489,
+            "end": 3491
+          },
+          {
+            "line": 237,
+            "start": 3509,
+            "end": 3511
+          },
+          {
+            "line": 237,
+            "start": 3625,
+            "end": 3627
+          },
+          {
+            "line": 237,
+            "start": 3683,
+            "end": 3685
+          },
+          {
+            "line": 237,
+            "start": 3762,
+            "end": 3764
+          },
+          {
+            "line": 237,
+            "start": 3794,
+            "end": 3796
+          },
+          {
+            "line": 237,
+            "start": 3836,
+            "end": 3838
+          },
+          {
+            "line": 237,
+            "start": 3859,
+            "end": 3861
+          },
+          {
+            "line": 237,
+            "start": 3940,
+            "end": 3942
+          },
+          {
+            "line": 237,
+            "start": 3974,
+            "end": 3976
+          },
+          {
+            "line": 237,
+            "start": 4095,
+            "end": 4097
+          },
+          {
+            "line": 237,
+            "start": 4162,
+            "end": 4164
+          },
+          {
+            "line": 237,
+            "start": 4717,
+            "end": 4719
+          },
+          {
+            "line": 237,
+            "start": 4755,
+            "end": 4757
+          },
+          {
+            "line": 237,
+            "start": 4776,
+            "end": 4778
+          },
+          {
+            "line": 237,
+            "start": 4804,
+            "end": 4806
+          },
+          {
+            "line": 237,
+            "start": 4941,
+            "end": 4943
+          },
+          {
+            "line": 237,
+            "start": 5007,
+            "end": 5009
+          },
+          {
+            "line": 237,
+            "start": 5480,
+            "end": 5482
+          },
+          {
+            "line": 237,
+            "start": 5503,
+            "end": 5505
+          },
+          {
+            "line": 237,
+            "start": 5524,
+            "end": 5526
+          },
+          {
+            "line": 237,
+            "start": 5537,
+            "end": 5539
+          },
+          {
+            "line": 237,
+            "start": 5641,
+            "end": 5643
+          },
+          {
+            "line": 237,
+            "start": 5693,
+            "end": 5695
+          },
+          {
+            "line": 237,
+            "start": 5961,
+            "end": 5963
+          },
+          {
+            "line": 237,
+            "start": 6034,
+            "end": 6036
+          },
+          {
+            "line": 237,
+            "start": 6153,
+            "end": 6155
+          },
+          {
+            "line": 237,
+            "start": 6232,
+            "end": 6234
+          },
+          {
+            "line": 237,
+            "start": 6376,
+            "end": 6378
+          },
+          {
+            "line": 237,
+            "start": 6416,
+            "end": 6418
+          },
+          {
+            "line": 237,
+            "start": 6437,
+            "end": 6439
+          },
+          {
+            "line": 237,
+            "start": 6450,
+            "end": 6452
+          },
+          {
+            "line": 237,
+            "start": 6474,
+            "end": 6476
+          },
+          {
+            "line": 237,
+            "start": 6527,
+            "end": 6529
+          },
+          {
+            "line": 237,
+            "start": 6544,
+            "end": 6546
+          },
+          {
+            "line": 237,
+            "start": 6561,
+            "end": 6563
+          },
+          {
+            "line": 237,
+            "start": 6582,
+            "end": 6584
+          },
+          {
+            "line": 237,
+            "start": 6607,
+            "end": 6609
+          },
+          {
+            "line": 237,
+            "start": 6645,
+            "end": 6647
+          },
+          {
+            "line": 237,
+            "start": 6662,
+            "end": 6664
+          },
+          {
+            "line": 237,
+            "start": 6785,
+            "end": 6787
+          },
+          {
+            "line": 237,
+            "start": 6844,
+            "end": 6846
+          },
+          {
+            "line": 237,
+            "start": 6887,
+            "end": 6889
+          },
+          {
+            "line": 237,
+            "start": 6938,
+            "end": 6940
+          },
+          {
+            "line": 237,
+            "start": 7320,
+            "end": 7322
+          },
+          {
+            "line": 237,
+            "start": 7342,
+            "end": 7344
+          },
+          {
+            "line": 237,
+            "start": 8256,
+            "end": 8258
+          },
+          {
+            "line": 237,
+            "start": 8375,
+            "end": 8377
+          },
+          {
+            "line": 237,
+            "start": 8460,
+            "end": 8462
+          },
+          {
+            "line": 237,
+            "start": 8654,
+            "end": 8656
+          },
+          {
+            "line": 237,
+            "start": 8869,
+            "end": 8871
+          },
+          {
+            "line": 237,
+            "start": 8900,
+            "end": 8902
+          },
+          {
+            "line": 237,
+            "start": 8912,
+            "end": 8914
+          },
+          {
+            "line": 237,
+            "start": 8962,
+            "end": 8964
+          },
+          {
+            "line": 237,
+            "start": 9015,
+            "end": 9017
+          },
+          {
+            "line": 237,
+            "start": 9036,
+            "end": 9038
+          },
+          {
+            "line": 237,
+            "start": 9169,
+            "end": 9171
+          },
+          {
+            "line": 237,
+            "start": 9218,
+            "end": 9220
+          },
+          {
+            "line": 239,
+            "start": 421,
+            "end": 423
+          },
+          {
+            "line": 239,
+            "start": 451,
+            "end": 453
+          }
+        ],
+        "pl": [
+          {
+            "line": 234,
+            "start": 106,
+            "end": 108
+          },
+          {
+            "line": 234,
+            "start": 156,
+            "end": 158
+          },
+          {
+            "line": 234,
+            "start": 262,
+            "end": 264
+          },
+          {
+            "line": 234,
+            "start": 336,
+            "end": 338
+          },
+          {
+            "line": 234,
+            "start": 402,
+            "end": 404
+          },
+          {
+            "line": 234,
+            "start": 589,
+            "end": 591
+          },
+          {
+            "line": 234,
+            "start": 751,
+            "end": 753
+          },
+          {
+            "line": 234,
+            "start": 799,
+            "end": 801
+          },
+          {
+            "line": 234,
+            "start": 905,
+            "end": 907
+          },
+          {
+            "line": 234,
+            "start": 1116,
+            "end": 1118
+          },
+          {
+            "line": 234,
+            "start": 1280,
+            "end": 1282
+          },
+          {
+            "line": 234,
+            "start": 1477,
+            "end": 1479
+          },
+          {
+            "line": 234,
+            "start": 1523,
+            "end": 1525
+          },
+          {
+            "line": 234,
+            "start": 1570,
+            "end": 1572
+          },
+          {
+            "line": 234,
+            "start": 1600,
+            "end": 1602
+          },
+          {
+            "line": 234,
+            "start": 1643,
+            "end": 1645
+          },
+          {
+            "line": 234,
+            "start": 1677,
+            "end": 1679
+          },
+          {
+            "line": 234,
+            "start": 1896,
+            "end": 1898
+          },
+          {
+            "line": 234,
+            "start": 2200,
+            "end": 2202
+          },
+          {
+            "line": 234,
+            "start": 2410,
+            "end": 2412
+          },
+          {
+            "line": 234,
+            "start": 2963,
+            "end": 2965
+          },
+          {
+            "line": 234,
+            "start": 3039,
+            "end": 3041
+          },
+          {
+            "line": 234,
+            "start": 3083,
+            "end": 3085
+          },
+          {
+            "line": 234,
+            "start": 3145,
+            "end": 3147
+          },
+          {
+            "line": 234,
+            "start": 3196,
+            "end": 3198
+          },
+          {
+            "line": 234,
+            "start": 3295,
+            "end": 3297
+          },
+          {
+            "line": 234,
+            "start": 3314,
+            "end": 3316
+          },
+          {
+            "line": 234,
+            "start": 3462,
+            "end": 3464
+          },
+          {
+            "line": 234,
+            "start": 3517,
+            "end": 3519
+          },
+          {
+            "line": 234,
+            "start": 3623,
+            "end": 3625
+          },
+          {
+            "line": 234,
+            "start": 3651,
+            "end": 3653
+          },
+          {
+            "line": 234,
+            "start": 3675,
+            "end": 3677
+          },
+          {
+            "line": 234,
+            "start": 3766,
+            "end": 3768
+          },
+          {
+            "line": 234,
+            "start": 3816,
+            "end": 3818
+          },
+          {
+            "line": 234,
+            "start": 3921,
+            "end": 3923
+          },
+          {
+            "line": 234,
+            "start": 3957,
+            "end": 3959
+          },
+          {
+            "line": 234,
+            "start": 4004,
+            "end": 4006
+          },
+          {
+            "line": 234,
+            "start": 4031,
+            "end": 4033
+          },
+          {
+            "line": 234,
+            "start": 4126,
+            "end": 4128
+          },
+          {
+            "line": 234,
+            "start": 4162,
+            "end": 4164
+          },
+          {
+            "line": 234,
+            "start": 4289,
+            "end": 4291
+          },
+          {
+            "line": 234,
+            "start": 4351,
+            "end": 4353
+          },
+          {
+            "line": 234,
+            "start": 4923,
+            "end": 4925
+          },
+          {
+            "line": 234,
+            "start": 4968,
+            "end": 4970
+          },
+          {
+            "line": 234,
+            "start": 4985,
+            "end": 4987
+          },
+          {
+            "line": 234,
+            "start": 5021,
+            "end": 5023
+          },
+          {
+            "line": 234,
+            "start": 5146,
+            "end": 5148
+          },
+          {
+            "line": 234,
+            "start": 5206,
+            "end": 5208
+          },
+          {
+            "line": 234,
+            "start": 5656,
+            "end": 5658
+          },
+          {
+            "line": 234,
+            "start": 5683,
+            "end": 5685
+          },
+          {
+            "line": 234,
+            "start": 5702,
+            "end": 5704
+          },
+          {
+            "line": 234,
+            "start": 5717,
+            "end": 5719
+          },
+          {
+            "line": 234,
+            "start": 5813,
+            "end": 5815
+          },
+          {
+            "line": 234,
+            "start": 5870,
+            "end": 5872
+          },
+          {
+            "line": 234,
+            "start": 6138,
+            "end": 6140
+          },
+          {
+            "line": 234,
+            "start": 6226,
+            "end": 6228
+          },
+          {
+            "line": 234,
+            "start": 6350,
+            "end": 6352
+          },
+          {
+            "line": 234,
+            "start": 6438,
+            "end": 6440
+          },
+          {
+            "line": 234,
+            "start": 6566,
+            "end": 6568
+          },
+          {
+            "line": 234,
+            "start": 6613,
+            "end": 6615
+          },
+          {
+            "line": 234,
+            "start": 6635,
+            "end": 6637
+          },
+          {
+            "line": 234,
+            "start": 6649,
+            "end": 6651
+          },
+          {
+            "line": 234,
+            "start": 6669,
+            "end": 6671
+          },
+          {
+            "line": 234,
+            "start": 6730,
+            "end": 6732
+          },
+          {
+            "line": 234,
+            "start": 6751,
+            "end": 6753
+          },
+          {
+            "line": 234,
+            "start": 6780,
+            "end": 6782
+          },
+          {
+            "line": 234,
+            "start": 6804,
+            "end": 6806
+          },
+          {
+            "line": 234,
+            "start": 6831,
+            "end": 6833
+          },
+          {
+            "line": 234,
+            "start": 6868,
+            "end": 6870
+          },
+          {
+            "line": 234,
+            "start": 6897,
+            "end": 6899
+          },
+          {
+            "line": 234,
+            "start": 7017,
+            "end": 7019
+          },
+          {
+            "line": 234,
+            "start": 7078,
+            "end": 7080
+          },
+          {
+            "line": 234,
+            "start": 7116,
+            "end": 7118
+          },
+          {
+            "line": 234,
+            "start": 7153,
+            "end": 7155
+          },
+          {
+            "line": 234,
+            "start": 7522,
+            "end": 7524
+          },
+          {
+            "line": 234,
+            "start": 7559,
+            "end": 7561
+          },
+          {
+            "line": 234,
+            "start": 8406,
+            "end": 8408
+          },
+          {
+            "line": 234,
+            "start": 8541,
+            "end": 8543
+          },
+          {
+            "line": 234,
+            "start": 8632,
+            "end": 8634
+          },
+          {
+            "line": 234,
+            "start": 8847,
+            "end": 8849
+          },
+          {
+            "line": 234,
+            "start": 9050,
+            "end": 9052
+          },
+          {
+            "line": 234,
+            "start": 9080,
+            "end": 9082
+          },
+          {
+            "line": 234,
+            "start": 9092,
+            "end": 9094
+          },
+          {
+            "line": 234,
+            "start": 9135,
+            "end": 9137
+          },
+          {
+            "line": 234,
+            "start": 9188,
+            "end": 9190
+          },
+          {
+            "line": 234,
+            "start": 9206,
+            "end": 9208
+          },
+          {
+            "line": 234,
+            "start": 9328,
+            "end": 9330
+          },
+          {
+            "line": 234,
+            "start": 9391,
+            "end": 9393
+          },
+          {
+            "line": 234,
+            "start": 9452,
+            "end": 9493
+          },
+          {
+            "line": 236,
+            "start": 418,
+            "end": 420
+          },
+          {
+            "line": 236,
+            "start": 449,
+            "end": 450
+          }
+        ]
+      },
+      "turns": [
+        {
+          "id": "MT-001",
+          "role": "C",
+          "la": [
+            {
+              "line": 237,
+              "start": 0,
+              "end": 88
+            }
+          ],
+          "pl": [
+            {
+              "line": 234,
+              "start": 0,
+              "end": 106
+            }
+          ],
+          "reviewStatus": "BOUNDARY_RECONCILED_CONTENT_REVIEW_PENDING",
+          "issues": []
+        },
+        {
+          "id": "MT-002",
+          "role": "J",
+          "la": [
+            {
+              "line": 237,
+              "start": 90,
+              "end": 130
+            }
+          ],
+          "pl": [
+            {
+              "line": 234,
+              "start": 108,
+              "end": 156
+            }
+          ],
+          "reviewStatus": "BOUNDARY_RECONCILED_CONTENT_REVIEW_PENDING",
+          "issues": []
+        },
+        {
+          "id": "MT-003",
+          "role": "C",
+          "la": [
+            {
+              "line": 237,
+              "start": 132,
+              "end": 227
+            }
+          ],
+          "pl": [
+            {
+              "line": 234,
+              "start": 158,
+              "end": 262
+            }
+          ],
+          "reviewStatus": "BOUNDARY_RECONCILED_CONTENT_REVIEW_PENDING",
+          "issues": []
+        },
+        {
+          "id": "MT-004",
+          "role": "J",
+          "la": [
+            {
+              "line": 237,
+              "start": 229,
+              "end": 303
+            }
+          ],
+          "pl": [
+            {
+              "line": 234,
+              "start": 264,
+              "end": 336
+            }
+          ],
+          "reviewStatus": "BOUNDARY_RECONCILED_CONTENT_REVIEW_PENDING",
+          "issues": []
+        },
+        {
+          "id": "MT-005",
+          "role": "C",
+          "la": [
+            {
+              "line": 237,
+              "start": 305,
+              "end": 372
+            }
+          ],
+          "pl": [
+            {
+              "line": 234,
+              "start": 338,
+              "end": 402
+            }
+          ],
+          "reviewStatus": "BOUNDARY_RECONCILED_CONTENT_REVIEW_PENDING",
+          "issues": []
+        },
+        {
+          "id": "MT-006",
+          "role": "J",
+          "la": [
+            {
+              "line": 237,
+              "start": 374,
+              "end": 474
+            }
+          ],
+          "pl": [
+            {
+              "line": 234,
+              "start": 404,
+              "end": 513
+            }
+          ],
+          "reviewStatus": "BOUNDARY_RECONCILED_CONTENT_REVIEW_PENDING",
+          "issues": [
+            "Mt 26:40 narrator marker absent"
+          ]
+        },
+        {
+          "id": "MT-007",
+          "role": "C",
+          "la": [
+            {
+              "line": 237,
+              "start": 476,
+              "end": 549
+            }
+          ],
+          "pl": [
+            {
+              "line": 234,
+              "start": 513,
+              "end": 589
+            }
+          ],
+          "reviewStatus": "BOUNDARY_RECONCILED_CONTENT_REVIEW_PENDING",
+          "issues": [
+            "Mt 26:40 narrator marker absent"
+          ]
+        },
+        {
+          "id": "MT-008",
+          "role": "J",
+          "la": [
+            {
+              "line": 237,
+              "start": 551,
+              "end": 696
+            }
+          ],
+          "pl": [
+            {
+              "line": 234,
+              "start": 591,
+              "end": 751
+            }
+          ],
+          "reviewStatus": "BOUNDARY_RECONCILED_CONTENT_REVIEW_PENDING",
+          "issues": []
+        },
+        {
+          "id": "MT-009",
+          "role": "C",
+          "la": [
+            {
+              "line": 237,
+              "start": 698,
+              "end": 739
+            }
+          ],
+          "pl": [
+            {
+              "line": 234,
+              "start": 753,
+              "end": 799
+            }
+          ],
+          "reviewStatus": "BOUNDARY_RECONCILED_CONTENT_REVIEW_PENDING",
+          "issues": []
+        },
+        {
+          "id": "MT-010",
+          "role": "J",
+          "la": [
+            {
+              "line": 237,
+              "start": 741,
+              "end": 823
+            }
+          ],
+          "pl": [
+            {
+              "line": 234,
+              "start": 801,
+              "end": 905
+            }
+          ],
+          "reviewStatus": "BOUNDARY_RECONCILED_CONTENT_REVIEW_PENDING",
+          "issues": []
+        },
+        {
+          "id": "MT-011",
+          "role": "C",
+          "la": [
+            {
+              "line": 237,
+              "start": 825,
+              "end": 1023
+            }
+          ],
+          "pl": [
+            {
+              "line": 234,
+              "start": 907,
+              "end": 1116
+            }
+          ],
+          "reviewStatus": "BOUNDARY_RECONCILED_CONTENT_REVIEW_PENDING",
+          "issues": []
+        },
+        {
+          "id": "MT-012",
+          "role": "J",
+          "la": [
+            {
+              "line": 237,
+              "start": 1025,
+              "end": 1182
+            }
+          ],
+          "pl": [
+            {
+              "line": 234,
+              "start": 1118,
+              "end": 1280
+            }
+          ],
+          "reviewStatus": "BOUNDARY_RECONCILED_CONTENT_REVIEW_PENDING",
+          "issues": []
+        },
+        {
+          "id": "MT-013",
+          "role": "C",
+          "la": [
+            {
+              "line": 237,
+              "start": 1184,
+              "end": 1394
+            }
+          ],
+          "pl": [
+            {
+              "line": 234,
+              "start": 1282,
+              "end": 1477
+            }
+          ],
+          "reviewStatus": "BOUNDARY_RECONCILED_CONTENT_REVIEW_PENDING",
+          "issues": []
+        },
+        {
+          "id": "MT-014",
+          "role": "S",
+          "la": [
+            {
+              "line": 237,
+              "start": 1396,
+              "end": 1447
+            }
+          ],
+          "pl": [
+            {
+              "line": 234,
+              "start": 1479,
+              "end": 1523
+            }
+          ],
+          "reviewStatus": "BOUNDARY_RECONCILED_CONTENT_REVIEW_PENDING",
+          "issues": []
+        },
+        {
+          "id": "MT-015",
+          "role": "C",
+          "la": [
+            {
+              "line": 237,
+              "start": 1449,
+              "end": 1489
+            }
+          ],
+          "pl": [
+            {
+              "line": 234,
+              "start": 1525,
+              "end": 1570
+            }
+          ],
+          "reviewStatus": "BOUNDARY_RECONCILED_CONTENT_REVIEW_PENDING",
+          "issues": []
+        },
+        {
+          "id": "MT-016",
+          "role": "S",
+          "la": [
+            {
+              "line": 237,
+              "start": 1491,
+              "end": 1504
+            }
+          ],
+          "pl": [
+            {
+              "line": 234,
+              "start": 1572,
+              "end": 1600
+            }
+          ],
+          "reviewStatus": "BOUNDARY_RECONCILED_CONTENT_REVIEW_PENDING",
+          "issues": []
+        },
+        {
+          "id": "MT-017",
+          "role": "C",
+          "la": [
+            {
+              "line": 237,
+              "start": 1506,
+              "end": 1550
+            }
+          ],
+          "pl": [
+            {
+              "line": 234,
+              "start": 1602,
+              "end": 1643
+            }
+          ],
+          "reviewStatus": "BOUNDARY_RECONCILED_CONTENT_REVIEW_PENDING",
+          "issues": []
+        },
+        {
+          "id": "MT-018",
+          "role": "J",
+          "la": [
+            {
+              "line": 237,
+              "start": 1552,
+              "end": 1577
+            }
+          ],
+          "pl": [
+            {
+              "line": 234,
+              "start": 1645,
+              "end": 1677
+            }
+          ],
+          "reviewStatus": "BOUNDARY_RECONCILED_CONTENT_REVIEW_PENDING",
+          "issues": []
+        },
+        {
+          "id": "MT-019",
+          "role": "C",
+          "la": [
+            {
+              "line": 237,
+              "start": 1579,
+              "end": 1815
+            }
+          ],
+          "pl": [
+            {
+              "line": 234,
+              "start": 1679,
+              "end": 1896
+            }
+          ],
+          "reviewStatus": "BOUNDARY_RECONCILED_CONTENT_REVIEW_PENDING",
+          "issues": []
+        },
+        {
+          "id": "MT-020",
+          "role": "J",
+          "la": [
+            {
+              "line": 237,
+              "start": 1817,
+              "end": 2076
+            }
+          ],
+          "pl": [
+            {
+              "line": 234,
+              "start": 1898,
+              "end": 2159
+            }
+          ],
+          "reviewStatus": "BOUNDARY_RECONCILED_CONTENT_REVIEW_PENDING",
+          "issues": [
+            "Mt 26:55 narrator marker absent"
+          ]
+        },
+        {
+          "id": "MT-021",
+          "role": "C",
+          "la": [
+            {
+              "line": 237,
+              "start": 2078,
+              "end": 2112
+            }
+          ],
+          "pl": [
+            {
+              "line": 234,
+              "start": 2159,
+              "end": 2200
+            }
+          ],
+          "reviewStatus": "BOUNDARY_RECONCILED_CONTENT_REVIEW_PENDING",
+          "issues": [
+            "Mt 26:55 narrator marker absent"
+          ]
+        },
+        {
+          "id": "MT-022",
+          "role": "J",
+          "la": [
+            {
+              "line": 237,
+              "start": 2114,
+              "end": 2249
+            }
+          ],
+          "pl": [
+            {
+              "line": 234,
+              "start": 2202,
+              "end": 2349
+            }
+          ],
+          "reviewStatus": "BOUNDARY_RECONCILED_CONTENT_REVIEW_PENDING",
+          "issues": [
+            "Mt 26:56 narrator boundary follows Latin witness; printed Polish places sentence within J turn"
+          ]
+        },
+        {
+          "id": "MT-023",
+          "role": "C",
+          "la": [
+            {
+              "line": 237,
+              "start": 2251,
+              "end": 2826
+            }
+          ],
+          "pl": [
+            {
+              "line": 234,
+              "start": 2349,
+              "end": 2410
+            },
+            {
+              "line": 234,
+              "start": 2412,
+              "end": 2963
+            }
+          ],
+          "reviewStatus": "BOUNDARY_RECONCILED_CONTENT_REVIEW_PENDING",
+          "issues": [
+            "Mt 26:56 narrator boundary follows Latin witness; printed Polish places sentence within J turn"
+          ]
+        },
+        {
+          "id": "MT-024",
+          "role": "S",
+          "la": [
+            {
+              "line": 237,
+              "start": 2828,
+              "end": 2905
+            }
+          ],
+          "pl": [
+            {
+              "line": 234,
+              "start": 2965,
+              "end": 3039
+            }
+          ],
+          "reviewStatus": "BOUNDARY_RECONCILED_CONTENT_REVIEW_PENDING",
+          "issues": []
+        },
+        {
+          "id": "MT-025",
+          "role": "C",
+          "la": [
+            {
+              "line": 237,
+              "start": 2907,
+              "end": 2950
+            }
+          ],
+          "pl": [
+            {
+              "line": 234,
+              "start": 3041,
+              "end": 3083
+            }
+          ],
+          "reviewStatus": "BOUNDARY_RECONCILED_CONTENT_REVIEW_PENDING",
+          "issues": []
+        },
+        {
+          "id": "MT-026",
+          "role": "S",
+          "la": [
+            {
+              "line": 237,
+              "start": 2952,
+              "end": 3012
+            }
+          ],
+          "pl": [
+            {
+              "line": 234,
+              "start": 3085,
+              "end": 3145
+            }
+          ],
+          "reviewStatus": "BOUNDARY_RECONCILED_CONTENT_REVIEW_PENDING",
+          "issues": []
+        },
+        {
+          "id": "MT-027",
+          "role": "C",
+          "la": [
+            {
+              "line": 237,
+              "start": 3014,
+              "end": 3069
+            }
+          ],
+          "pl": [
+            {
+              "line": 234,
+              "start": 3147,
+              "end": 3196
+            }
+          ],
+          "reviewStatus": "BOUNDARY_RECONCILED_CONTENT_REVIEW_PENDING",
+          "issues": []
+        },
+        {
+          "id": "MT-028",
+          "role": "S",
+          "la": [
+            {
+              "line": 237,
+              "start": 3071,
+              "end": 3145
+            }
+          ],
+          "pl": [
+            {
+              "line": 234,
+              "start": 3198,
+              "end": 3295
+            }
+          ],
+          "reviewStatus": "BOUNDARY_RECONCILED_CONTENT_REVIEW_PENDING",
+          "issues": []
+        },
+        {
+          "id": "MT-029",
+          "role": "C",
+          "la": [
+            {
+              "line": 237,
+              "start": 3147,
+              "end": 3166
+            }
+          ],
+          "pl": [
+            {
+              "line": 234,
+              "start": 3297,
+              "end": 3314
+            }
+          ],
+          "reviewStatus": "BOUNDARY_RECONCILED_CONTENT_REVIEW_PENDING",
+          "issues": []
+        },
+        {
+          "id": "MT-030",
+          "role": "J",
+          "la": [
+            {
+              "line": 237,
+              "start": 3168,
+              "end": 3298
+            }
+          ],
+          "pl": [
+            {
+              "line": 234,
+              "start": 3316,
+              "end": 3462
+            }
+          ],
+          "reviewStatus": "BOUNDARY_RECONCILED_CONTENT_REVIEW_PENDING",
+          "issues": []
+        },
+        {
+          "id": "MT-031",
+          "role": "C",
+          "la": [
+            {
+              "line": 237,
+              "start": 3300,
+              "end": 3357
+            }
+          ],
+          "pl": [
+            {
+              "line": 234,
+              "start": 3464,
+              "end": 3517
+            }
+          ],
+          "reviewStatus": "BOUNDARY_RECONCILED_CONTENT_REVIEW_PENDING",
+          "issues": []
+        },
+        {
+          "id": "MT-032",
+          "role": "S",
+          "la": [
+            {
+              "line": 237,
+              "start": 3359,
+              "end": 3455
+            }
+          ],
+          "pl": [
+            {
+              "line": 234,
+              "start": 3519,
+              "end": 3623
+            }
+          ],
+          "reviewStatus": "BOUNDARY_RECONCILED_CONTENT_REVIEW_PENDING",
+          "issues": []
+        },
+        {
+          "id": "MT-033",
+          "role": "C",
+          "la": [
+            {
+              "line": 237,
+              "start": 3457,
+              "end": 3489
+            }
+          ],
+          "pl": [
+            {
+              "line": 234,
+              "start": 3625,
+              "end": 3651
+            }
+          ],
+          "reviewStatus": "BOUNDARY_RECONCILED_CONTENT_REVIEW_PENDING",
+          "issues": []
+        },
+        {
+          "id": "MT-034",
+          "role": "S",
+          "la": [
+            {
+              "line": 237,
+              "start": 3491,
+              "end": 3509
+            }
+          ],
+          "pl": [
+            {
+              "line": 234,
+              "start": 3653,
+              "end": 3675
+            }
+          ],
+          "reviewStatus": "BOUNDARY_RECONCILED_CONTENT_REVIEW_PENDING",
+          "issues": []
+        },
+        {
+          "id": "MT-035",
+          "role": "C",
+          "la": [
+            {
+              "line": 237,
+              "start": 3511,
+              "end": 3625
+            }
+          ],
+          "pl": [
+            {
+              "line": 234,
+              "start": 3677,
+              "end": 3766
+            }
+          ],
+          "reviewStatus": "BOUNDARY_RECONCILED_CONTENT_REVIEW_PENDING",
+          "issues": []
+        },
+        {
+          "id": "MT-036",
+          "role": "S",
+          "la": [
+            {
+              "line": 237,
+              "start": 3627,
+              "end": 3683
+            }
+          ],
+          "pl": [
+            {
+              "line": 234,
+              "start": 3768,
+              "end": 3816
+            }
+          ],
+          "reviewStatus": "BOUNDARY_RECONCILED_CONTENT_REVIEW_PENDING",
+          "issues": []
+        },
+        {
+          "id": "MT-037",
+          "role": "C",
+          "la": [
+            {
+              "line": 237,
+              "start": 3685,
+              "end": 3762
+            }
+          ],
+          "pl": [
+            {
+              "line": 234,
+              "start": 3818,
+              "end": 3921
+            }
+          ],
+          "reviewStatus": "BOUNDARY_RECONCILED_CONTENT_REVIEW_PENDING",
+          "issues": []
+        },
+        {
+          "id": "MT-038",
+          "role": "S",
+          "la": [
+            {
+              "line": 237,
+              "start": 3764,
+              "end": 3794
+            }
+          ],
+          "pl": [
+            {
+              "line": 234,
+              "start": 3923,
+              "end": 3957
+            }
+          ],
+          "reviewStatus": "BOUNDARY_RECONCILED_CONTENT_REVIEW_PENDING",
+          "issues": []
+        },
+        {
+          "id": "MT-039",
+          "role": "C",
+          "la": [
+            {
+              "line": 237,
+              "start": 3796,
+              "end": 3836
+            }
+          ],
+          "pl": [
+            {
+              "line": 234,
+              "start": 3959,
+              "end": 4004
+            }
+          ],
+          "reviewStatus": "BOUNDARY_RECONCILED_CONTENT_REVIEW_PENDING",
+          "issues": []
+        },
+        {
+          "id": "MT-040",
+          "role": "S",
+          "la": [
+            {
+              "line": 237,
+              "start": 3838,
+              "end": 3859
+            }
+          ],
+          "pl": [
+            {
+              "line": 234,
+              "start": 4006,
+              "end": 4031
+            }
+          ],
+          "reviewStatus": "BOUNDARY_RECONCILED_CONTENT_REVIEW_PENDING",
+          "issues": []
+        },
+        {
+          "id": "MT-041",
+          "role": "C",
+          "la": [
+            {
+              "line": 237,
+              "start": 3861,
+              "end": 3940
+            }
+          ],
+          "pl": [
+            {
+              "line": 234,
+              "start": 4033,
+              "end": 4126
+            }
+          ],
+          "reviewStatus": "BOUNDARY_RECONCILED_CONTENT_REVIEW_PENDING",
+          "issues": []
+        },
+        {
+          "id": "MT-042",
+          "role": "S",
+          "la": [
+            {
+              "line": 237,
+              "start": 3942,
+              "end": 3974
+            }
+          ],
+          "pl": [
+            {
+              "line": 234,
+              "start": 4128,
+              "end": 4162
+            }
+          ],
+          "reviewStatus": "BOUNDARY_RECONCILED_CONTENT_REVIEW_PENDING",
+          "issues": []
+        },
+        {
+          "id": "MT-043",
+          "role": "C",
+          "la": [
+            {
+              "line": 237,
+              "start": 3976,
+              "end": 4095
+            }
+          ],
+          "pl": [
+            {
+              "line": 234,
+              "start": 4164,
+              "end": 4289
+            }
+          ],
+          "reviewStatus": "BOUNDARY_RECONCILED_CONTENT_REVIEW_PENDING",
+          "issues": []
+        },
+        {
+          "id": "MT-044",
+          "role": "S",
+          "la": [
+            {
+              "line": 237,
+              "start": 4097,
+              "end": 4162
+            }
+          ],
+          "pl": [
+            {
+              "line": 234,
+              "start": 4291,
+              "end": 4351
+            }
+          ],
+          "reviewStatus": "BOUNDARY_RECONCILED_CONTENT_REVIEW_PENDING",
+          "issues": []
+        },
+        {
+          "id": "MT-045",
+          "role": "C",
+          "la": [
+            {
+              "line": 237,
+              "start": 4164,
+              "end": 4717
+            }
+          ],
+          "pl": [
+            {
+              "line": 234,
+              "start": 4353,
+              "end": 4923
+            }
+          ],
+          "reviewStatus": "BOUNDARY_RECONCILED_CONTENT_REVIEW_PENDING",
+          "issues": []
+        },
+        {
+          "id": "MT-046",
+          "role": "S",
+          "la": [
+            {
+              "line": 237,
+              "start": 4719,
+              "end": 4755
+            }
+          ],
+          "pl": [
+            {
+              "line": 234,
+              "start": 4925,
+              "end": 4968
+            }
+          ],
+          "reviewStatus": "BOUNDARY_RECONCILED_CONTENT_REVIEW_PENDING",
+          "issues": []
+        },
+        {
+          "id": "MT-047",
+          "role": "C",
+          "la": [
+            {
+              "line": 237,
+              "start": 4757,
+              "end": 4776
+            }
+          ],
+          "pl": [
+            {
+              "line": 234,
+              "start": 4970,
+              "end": 4985
+            }
+          ],
+          "reviewStatus": "BOUNDARY_RECONCILED_CONTENT_REVIEW_PENDING",
+          "issues": []
+        },
+        {
+          "id": "MT-048",
+          "role": "S",
+          "la": [
+            {
+              "line": 237,
+              "start": 4778,
+              "end": 4804
+            }
+          ],
+          "pl": [
+            {
+              "line": 234,
+              "start": 4987,
+              "end": 5021
+            }
+          ],
+          "reviewStatus": "BOUNDARY_RECONCILED_CONTENT_REVIEW_PENDING",
+          "issues": []
+        },
+        {
+          "id": "MT-049",
+          "role": "C",
+          "la": [
+            {
+              "line": 237,
+              "start": 4806,
+              "end": 4941
+            }
+          ],
+          "pl": [
+            {
+              "line": 234,
+              "start": 5023,
+              "end": 5146
+            }
+          ],
+          "reviewStatus": "BOUNDARY_RECONCILED_CONTENT_REVIEW_PENDING",
+          "issues": []
+        },
+        {
+          "id": "MT-050",
+          "role": "S",
+          "la": [
+            {
+              "line": 237,
+              "start": 4943,
+              "end": 5007
+            }
+          ],
+          "pl": [
+            {
+              "line": 234,
+              "start": 5148,
+              "end": 5206
+            }
+          ],
+          "reviewStatus": "BOUNDARY_RECONCILED_CONTENT_REVIEW_PENDING",
+          "issues": []
+        },
+        {
+          "id": "MT-051",
+          "role": "C",
+          "la": [
+            {
+              "line": 237,
+              "start": 5009,
+              "end": 5480
+            }
+          ],
+          "pl": [
+            {
+              "line": 234,
+              "start": 5208,
+              "end": 5656
+            }
+          ],
+          "reviewStatus": "BOUNDARY_RECONCILED_CONTENT_REVIEW_PENDING",
+          "issues": []
+        },
+        {
+          "id": "MT-052",
+          "role": "S",
+          "la": [
+            {
+              "line": 237,
+              "start": 5482,
+              "end": 5503
+            }
+          ],
+          "pl": [
+            {
+              "line": 234,
+              "start": 5658,
+              "end": 5683
+            }
+          ],
+          "reviewStatus": "BOUNDARY_RECONCILED_CONTENT_REVIEW_PENDING",
+          "issues": []
+        },
+        {
+          "id": "MT-053",
+          "role": "C",
+          "la": [
+            {
+              "line": 237,
+              "start": 5505,
+              "end": 5524
+            }
+          ],
+          "pl": [
+            {
+              "line": 234,
+              "start": 5685,
+              "end": 5702
+            }
+          ],
+          "reviewStatus": "BOUNDARY_RECONCILED_CONTENT_REVIEW_PENDING",
+          "issues": []
+        },
+        {
+          "id": "MT-054",
+          "role": "J",
+          "la": [
+            {
+              "line": 237,
+              "start": 5526,
+              "end": 5537
+            }
+          ],
+          "pl": [
+            {
+              "line": 234,
+              "start": 5704,
+              "end": 5717
+            }
+          ],
+          "reviewStatus": "BOUNDARY_RECONCILED_CONTENT_REVIEW_PENDING",
+          "issues": []
+        },
+        {
+          "id": "MT-055",
+          "role": "C",
+          "la": [
+            {
+              "line": 237,
+              "start": 5539,
+              "end": 5641
+            }
+          ],
+          "pl": [
+            {
+              "line": 234,
+              "start": 5719,
+              "end": 5813
+            }
+          ],
+          "reviewStatus": "BOUNDARY_RECONCILED_CONTENT_REVIEW_PENDING",
+          "issues": []
+        },
+        {
+          "id": "MT-056",
+          "role": "S",
+          "la": [
+            {
+              "line": 237,
+              "start": 5643,
+              "end": 5693
+            }
+          ],
+          "pl": [
+            {
+              "line": 234,
+              "start": 5815,
+              "end": 5870
+            }
+          ],
+          "reviewStatus": "BOUNDARY_RECONCILED_CONTENT_REVIEW_PENDING",
+          "issues": []
+        },
+        {
+          "id": "MT-057",
+          "role": "C",
+          "la": [
+            {
+              "line": 237,
+              "start": 5695,
+              "end": 5961
+            }
+          ],
+          "pl": [
+            {
+              "line": 234,
+              "start": 5872,
+              "end": 6138
+            }
+          ],
+          "reviewStatus": "BOUNDARY_RECONCILED_CONTENT_REVIEW_PENDING",
+          "issues": []
+        },
+        {
+          "id": "MT-058",
+          "role": "S",
+          "la": [
+            {
+              "line": 237,
+              "start": 5963,
+              "end": 6034
+            }
+          ],
+          "pl": [
+            {
+              "line": 234,
+              "start": 6140,
+              "end": 6226
+            }
+          ],
+          "reviewStatus": "BOUNDARY_RECONCILED_CONTENT_REVIEW_PENDING",
+          "issues": []
+        },
+        {
+          "id": "MT-059",
+          "role": "C",
+          "la": [
+            {
+              "line": 237,
+              "start": 6036,
+              "end": 6153
+            }
+          ],
+          "pl": [
+            {
+              "line": 234,
+              "start": 6228,
+              "end": 6350
+            }
+          ],
+          "reviewStatus": "BOUNDARY_RECONCILED_CONTENT_REVIEW_PENDING",
+          "issues": []
+        },
+        {
+          "id": "MT-060",
+          "role": "S",
+          "la": [
+            {
+              "line": 237,
+              "start": 6155,
+              "end": 6232
+            }
+          ],
+          "pl": [
+            {
+              "line": 234,
+              "start": 6352,
+              "end": 6438
+            }
+          ],
+          "reviewStatus": "BOUNDARY_RECONCILED_CONTENT_REVIEW_PENDING",
+          "issues": []
+        },
+        {
+          "id": "MT-061",
+          "role": "C",
+          "la": [
+            {
+              "line": 237,
+              "start": 6234,
+              "end": 6376
+            }
+          ],
+          "pl": [
+            {
+              "line": 234,
+              "start": 6440,
+              "end": 6566
+            }
+          ],
+          "reviewStatus": "BOUNDARY_RECONCILED_CONTENT_REVIEW_PENDING",
+          "issues": []
+        },
+        {
+          "id": "MT-062",
+          "role": "S",
+          "la": [
+            {
+              "line": 237,
+              "start": 6378,
+              "end": 6416
+            }
+          ],
+          "pl": [
+            {
+              "line": 234,
+              "start": 6568,
+              "end": 6613
+            }
+          ],
+          "reviewStatus": "BOUNDARY_RECONCILED_CONTENT_REVIEW_PENDING",
+          "issues": []
+        },
+        {
+          "id": "MT-063",
+          "role": "C",
+          "la": [
+            {
+              "line": 237,
+              "start": 6418,
+              "end": 6437
+            }
+          ],
+          "pl": [
+            {
+              "line": 234,
+              "start": 6615,
+              "end": 6635
+            }
+          ],
+          "reviewStatus": "BOUNDARY_RECONCILED_CONTENT_REVIEW_PENDING",
+          "issues": []
+        },
+        {
+          "id": "MT-064",
+          "role": "S",
+          "la": [
+            {
+              "line": 237,
+              "start": 6439,
+              "end": 6450
+            }
+          ],
+          "pl": [
+            {
+              "line": 234,
+              "start": 6637,
+              "end": 6649
+            }
+          ],
+          "reviewStatus": "BOUNDARY_RECONCILED_CONTENT_REVIEW_PENDING",
+          "issues": []
+        },
+        {
+          "id": "MT-065",
+          "role": "C",
+          "la": [
+            {
+              "line": 237,
+              "start": 6452,
+              "end": 6474
+            }
+          ],
+          "pl": [
+            {
+              "line": 234,
+              "start": 6651,
+              "end": 6669
+            }
+          ],
+          "reviewStatus": "BOUNDARY_RECONCILED_CONTENT_REVIEW_PENDING",
+          "issues": []
+        },
+        {
+          "id": "MT-066",
+          "role": "S",
+          "la": [
+            {
+              "line": 237,
+              "start": 6476,
+              "end": 6527
+            }
+          ],
+          "pl": [
+            {
+              "line": 234,
+              "start": 6671,
+              "end": 6730
+            }
+          ],
+          "reviewStatus": "BOUNDARY_RECONCILED_CONTENT_REVIEW_PENDING",
+          "issues": []
+        },
+        {
+          "id": "MT-067",
+          "role": "C",
+          "la": [
+            {
+              "line": 237,
+              "start": 6529,
+              "end": 6544
+            }
+          ],
+          "pl": [
+            {
+              "line": 234,
+              "start": 6732,
+              "end": 6751
+            }
+          ],
+          "reviewStatus": "BOUNDARY_RECONCILED_CONTENT_REVIEW_PENDING",
+          "issues": []
+        },
+        {
+          "id": "MT-068",
+          "role": "S",
+          "la": [
+            {
+              "line": 237,
+              "start": 6546,
+              "end": 6561
+            }
+          ],
+          "pl": [
+            {
+              "line": 234,
+              "start": 6753,
+              "end": 6780
+            }
+          ],
+          "reviewStatus": "BOUNDARY_RECONCILED_CONTENT_REVIEW_PENDING",
+          "issues": []
+        },
+        {
+          "id": "MT-069",
+          "role": "C",
+          "la": [
+            {
+              "line": 237,
+              "start": 6563,
+              "end": 6582
+            }
+          ],
+          "pl": [
+            {
+              "line": 234,
+              "start": 6782,
+              "end": 6804
+            }
+          ],
+          "reviewStatus": "BOUNDARY_RECONCILED_CONTENT_REVIEW_PENDING",
+          "issues": []
+        },
+        {
+          "id": "MT-070",
+          "role": "S",
+          "la": [
+            {
+              "line": 237,
+              "start": 6584,
+              "end": 6607
+            }
+          ],
+          "pl": [
+            {
+              "line": 234,
+              "start": 6806,
+              "end": 6831
+            }
+          ],
+          "reviewStatus": "BOUNDARY_RECONCILED_CONTENT_REVIEW_PENDING",
+          "issues": []
+        },
+        {
+          "id": "MT-071",
+          "role": "C",
+          "la": [
+            {
+              "line": 237,
+              "start": 6609,
+              "end": 6645
+            }
+          ],
+          "pl": [
+            {
+              "line": 234,
+              "start": 6833,
+              "end": 6868
+            }
+          ],
+          "reviewStatus": "BOUNDARY_RECONCILED_CONTENT_REVIEW_PENDING",
+          "issues": []
+        },
+        {
+          "id": "MT-072",
+          "role": "S",
+          "la": [
+            {
+              "line": 237,
+              "start": 6647,
+              "end": 6662
+            }
+          ],
+          "pl": [
+            {
+              "line": 234,
+              "start": 6870,
+              "end": 6897
+            }
+          ],
+          "reviewStatus": "BOUNDARY_RECONCILED_CONTENT_REVIEW_PENDING",
+          "issues": []
+        },
+        {
+          "id": "MT-073",
+          "role": "C",
+          "la": [
+            {
+              "line": 237,
+              "start": 6664,
+              "end": 6785
+            }
+          ],
+          "pl": [
+            {
+              "line": 234,
+              "start": 6899,
+              "end": 7017
+            }
+          ],
+          "reviewStatus": "BOUNDARY_RECONCILED_CONTENT_REVIEW_PENDING",
+          "issues": []
+        },
+        {
+          "id": "MT-074",
+          "role": "S",
+          "la": [
+            {
+              "line": 237,
+              "start": 6787,
+              "end": 6844
+            }
+          ],
+          "pl": [
+            {
+              "line": 234,
+              "start": 7019,
+              "end": 7078
+            }
+          ],
+          "reviewStatus": "BOUNDARY_RECONCILED_CONTENT_REVIEW_PENDING",
+          "issues": []
+        },
+        {
+          "id": "MT-075",
+          "role": "C",
+          "la": [
+            {
+              "line": 237,
+              "start": 6846,
+              "end": 6887
+            }
+          ],
+          "pl": [
+            {
+              "line": 234,
+              "start": 7080,
+              "end": 7116
+            }
+          ],
+          "reviewStatus": "BOUNDARY_RECONCILED_CONTENT_REVIEW_PENDING",
+          "issues": []
+        },
+        {
+          "id": "MT-076",
+          "role": "S",
+          "la": [
+            {
+              "line": 237,
+              "start": 6889,
+              "end": 6938
+            }
+          ],
+          "pl": [
+            {
+              "line": 234,
+              "start": 7118,
+              "end": 7153
+            }
+          ],
+          "reviewStatus": "BOUNDARY_RECONCILED_CONTENT_REVIEW_PENDING",
+          "issues": []
+        },
+        {
+          "id": "MT-077",
+          "role": "C",
+          "la": [
+            {
+              "line": 237,
+              "start": 6940,
+              "end": 7320
+            }
+          ],
+          "pl": [
+            {
+              "line": 234,
+              "start": 7155,
+              "end": 7522
+            }
+          ],
+          "reviewStatus": "BOUNDARY_RECONCILED_CONTENT_REVIEW_PENDING",
+          "issues": []
+        },
+        {
+          "id": "MT-078",
+          "role": "S",
+          "la": [
+            {
+              "line": 237,
+              "start": 7322,
+              "end": 7342
+            }
+          ],
+          "pl": [
+            {
+              "line": 234,
+              "start": 7524,
+              "end": 7559
+            }
+          ],
+          "reviewStatus": "BOUNDARY_RECONCILED_CONTENT_REVIEW_PENDING",
+          "issues": []
+        },
+        {
+          "id": "MT-079",
+          "role": "C",
+          "la": [
+            {
+              "line": 237,
+              "start": 7344,
+              "end": 8256
+            }
+          ],
+          "pl": [
+            {
+              "line": 234,
+              "start": 7561,
+              "end": 8406
+            }
+          ],
+          "reviewStatus": "BOUNDARY_RECONCILED_CONTENT_REVIEW_PENDING",
+          "issues": []
+        },
+        {
+          "id": "MT-080",
+          "role": "S",
+          "la": [
+            {
+              "line": 237,
+              "start": 8258,
+              "end": 8375
+            }
+          ],
+          "pl": [
+            {
+              "line": 234,
+              "start": 8408,
+              "end": 8541
+            }
+          ],
+          "reviewStatus": "BOUNDARY_RECONCILED_CONTENT_REVIEW_PENDING",
+          "issues": []
+        },
+        {
+          "id": "MT-081",
+          "role": "C",
+          "la": [
+            {
+              "line": 237,
+              "start": 8377,
+              "end": 8460
+            }
+          ],
+          "pl": [
+            {
+              "line": 234,
+              "start": 8543,
+              "end": 8632
+            }
+          ],
+          "reviewStatus": "BOUNDARY_RECONCILED_CONTENT_REVIEW_PENDING",
+          "issues": []
+        },
+        {
+          "id": "MT-082",
+          "role": "S",
+          "la": [
+            {
+              "line": 237,
+              "start": 8462,
+              "end": 8654
+            }
+          ],
+          "pl": [
+            {
+              "line": 234,
+              "start": 8634,
+              "end": 8847
+            }
+          ],
+          "reviewStatus": "BOUNDARY_RECONCILED_CONTENT_REVIEW_PENDING",
+          "issues": []
+        },
+        {
+          "id": "MT-083",
+          "role": "C",
+          "la": [
+            {
+              "line": 237,
+              "start": 8656,
+              "end": 8869
+            }
+          ],
+          "pl": [
+            {
+              "line": 234,
+              "start": 8849,
+              "end": 9050
+            }
+          ],
+          "reviewStatus": "BOUNDARY_RECONCILED_CONTENT_REVIEW_PENDING",
+          "issues": []
+        },
+        {
+          "id": "MT-084",
+          "role": "J",
+          "la": [
+            {
+              "line": 237,
+              "start": 8871,
+              "end": 8900
+            }
+          ],
+          "pl": [
+            {
+              "line": 234,
+              "start": 9052,
+              "end": 9080
+            }
+          ],
+          "reviewStatus": "BOUNDARY_RECONCILED_CONTENT_REVIEW_PENDING",
+          "issues": []
+        },
+        {
+          "id": "MT-085",
+          "role": "C",
+          "la": [
+            {
+              "line": 237,
+              "start": 8902,
+              "end": 8912
+            }
+          ],
+          "pl": [
+            {
+              "line": 234,
+              "start": 9082,
+              "end": 9092
+            }
+          ],
+          "reviewStatus": "BOUNDARY_RECONCILED_CONTENT_REVIEW_PENDING",
+          "issues": []
+        },
+        {
+          "id": "MT-086",
+          "role": "J",
+          "la": [
+            {
+              "line": 237,
+              "start": 8914,
+              "end": 8962
+            }
+          ],
+          "pl": [
+            {
+              "line": 234,
+              "start": 9094,
+              "end": 9135
+            }
+          ],
+          "reviewStatus": "BOUNDARY_RECONCILED_CONTENT_REVIEW_PENDING",
+          "issues": []
+        },
+        {
+          "id": "MT-087",
+          "role": "C",
+          "la": [
+            {
+              "line": 237,
+              "start": 8964,
+              "end": 9015
+            }
+          ],
+          "pl": [
+            {
+              "line": 234,
+              "start": 9137,
+              "end": 9188
+            }
+          ],
+          "reviewStatus": "BOUNDARY_RECONCILED_CONTENT_REVIEW_PENDING",
+          "issues": []
+        },
+        {
+          "id": "MT-088",
+          "role": "S",
+          "la": [
+            {
+              "line": 237,
+              "start": 9017,
+              "end": 9036
+            }
+          ],
+          "pl": [
+            {
+              "line": 234,
+              "start": 9190,
+              "end": 9206
+            }
+          ],
+          "reviewStatus": "BOUNDARY_RECONCILED_CONTENT_REVIEW_PENDING",
+          "issues": []
+        },
+        {
+          "id": "MT-089",
+          "role": "C",
+          "la": [
+            {
+              "line": 237,
+              "start": 9038,
+              "end": 9169
+            }
+          ],
+          "pl": [
+            {
+              "line": 234,
+              "start": 9208,
+              "end": 9328
+            }
+          ],
+          "reviewStatus": "BOUNDARY_RECONCILED_CONTENT_REVIEW_PENDING",
+          "issues": []
+        },
+        {
+          "id": "MT-090",
+          "role": "S",
+          "la": [
+            {
+              "line": 237,
+              "start": 9171,
+              "end": 9218
+            }
+          ],
+          "pl": [
+            {
+              "line": 234,
+              "start": 9330,
+              "end": 9391
+            }
+          ],
+          "reviewStatus": "BOUNDARY_RECONCILED_CONTENT_REVIEW_PENDING",
+          "issues": []
+        },
+        {
+          "id": "MT-091",
+          "role": "C",
+          "la": [
+            {
+              "line": 237,
+              "start": 9220,
+              "end": 9276
+            }
+          ],
+          "pl": [
+            {
+              "line": 234,
+              "start": 9393,
+              "end": 9452
+            }
+          ],
+          "reviewStatus": "BOUNDARY_RECONCILED_CONTENT_REVIEW_PENDING",
+          "issues": []
+        },
+        {
+          "id": "MT-092",
+          "role": "PAUSE",
+          "la": [],
+          "pl": [],
+          "reviewStatus": "CUE_CANDIDATE",
+          "issues": [],
+          "verse": "Mt 27:50",
+          "posture": "KNEEL",
+          "resume": "MANUAL"
+        },
+        {
+          "id": "MT-093",
+          "role": "C",
+          "la": [
+            {
+              "line": 239,
+              "start": 0,
+              "end": 421
+            }
+          ],
+          "pl": [
+            {
+              "line": 236,
+              "start": 0,
+              "end": 418
+            }
+          ],
+          "reviewStatus": "BOUNDARY_RECONCILED_CONTENT_REVIEW_PENDING",
+          "issues": []
+        },
+        {
+          "id": "MT-094",
+          "role": "S",
+          "la": [
+            {
+              "line": 239,
+              "start": 423,
+              "end": 451
+            }
+          ],
+          "pl": [
+            {
+              "line": 236,
+              "start": 420,
+              "end": 449
+            }
+          ],
+          "reviewStatus": "BOUNDARY_RECONCILED_CONTENT_REVIEW_PENDING",
+          "issues": [
+            "Mt 27:55 malformed C marker lacks period"
+          ]
+        },
+        {
+          "id": "MT-095",
+          "role": "C",
+          "la": [
+            {
+              "line": 239,
+              "start": 453,
+              "end": 1016
+            }
+          ],
+          "pl": [
+            {
+              "line": 236,
+              "start": 450,
+              "end": 1017
+            }
+          ],
+          "reviewStatus": "BOUNDARY_RECONCILED_CONTENT_REVIEW_PENDING",
+          "issues": [
+            "Mt 27:55 malformed C marker lacks period"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "MK",
+      "date": "2027-03-23",
+      "refs": "Mk 14:32–72; 15:1–46",
+      "death": "Mk 15:37",
+      "sources": {
+        "la": {
+          "sha": "32f0f73817a3177bca5aedef628049584b818a3d",
+          "lines": [
+            55,
+            64
+          ]
+        },
+        "pl": {
+          "sha": "b388ea2851d926465272ffc22a5f042f4ec90536",
+          "lines": [
+            51,
+            52,
+            53,
+            54,
+            55,
+            56,
+            57,
+            58,
+            59,
+            60,
+            61,
+            70
+          ]
+        }
+      },
+      "correctionCandidates": [
+        {
+          "language": "la",
+          "line": 55,
+          "offsetUtf16": 3728,
+          "role": "S",
+          "skip": 0,
+          "replacesExplicitRole": false,
+          "reason": "Mk 14:69 direct speech marked S in Polish; Latin embedded in narration"
+        },
+        {
+          "language": "la",
+          "line": 55,
+          "offsetUtf16": 3751,
+          "role": "C",
+          "skip": 0,
+          "replacesExplicitRole": false,
+          "reason": "Mk 14:70 return to narrator"
+        },
+        {
+          "language": "la",
+          "line": 55,
+          "offsetUtf16": 5592,
+          "role": "S",
+          "skip": 0,
+          "replacesExplicitRole": false,
+          "reason": "Mk 15:18 salutation marked S in Polish; Latin embedded in narration"
+        },
+        {
+          "language": "la",
+          "line": 55,
+          "offsetUtf16": 5611,
+          "role": "C",
+          "skip": 0,
+          "replacesExplicitRole": false,
+          "reason": "Mk 15:19 return to narrator"
+        }
+      ],
+      "excludedSourceSpans": {
+        "la": [
+          {
+            "line": 55,
+            "start": 69,
+            "end": 71
+          },
+          {
+            "line": 55,
+            "start": 96,
+            "end": 98
+          },
+          {
+            "line": 55,
+            "start": 187,
+            "end": 189
+          },
+          {
+            "line": 55,
+            "start": 257,
+            "end": 259
+          },
+          {
+            "line": 55,
+            "start": 377,
+            "end": 379
+          },
+          {
+            "line": 55,
+            "start": 485,
+            "end": 487
+          },
+          {
+            "line": 55,
+            "start": 538,
+            "end": 540
+          },
+          {
+            "line": 55,
+            "start": 688,
+            "end": 690
+          },
+          {
+            "line": 55,
+            "start": 885,
+            "end": 887
+          },
+          {
+            "line": 55,
+            "start": 1037,
+            "end": 1039
+          },
+          {
+            "line": 55,
+            "start": 1246,
+            "end": 1248
+          },
+          {
+            "line": 55,
+            "start": 1315,
+            "end": 1317
+          },
+          {
+            "line": 55,
+            "start": 1364,
+            "end": 1366
+          },
+          {
+            "line": 55,
+            "start": 1379,
+            "end": 1381
+          },
+          {
+            "line": 55,
+            "start": 1606,
+            "end": 1608
+          },
+          {
+            "line": 55,
+            "start": 1767,
+            "end": 1769
+          },
+          {
+            "line": 55,
+            "start": 2470,
+            "end": 2472
+          },
+          {
+            "line": 55,
+            "start": 2594,
+            "end": 2596
+          },
+          {
+            "line": 55,
+            "start": 2709,
+            "end": 2711
+          },
+          {
+            "line": 55,
+            "start": 2771,
+            "end": 2773
+          },
+          {
+            "line": 55,
+            "start": 2867,
+            "end": 2869
+          },
+          {
+            "line": 55,
+            "start": 2908,
+            "end": 2910
+          },
+          {
+            "line": 55,
+            "start": 2935,
+            "end": 2937
+          },
+          {
+            "line": 55,
+            "start": 3039,
+            "end": 3041
+          },
+          {
+            "line": 55,
+            "start": 3094,
+            "end": 3096
+          },
+          {
+            "line": 55,
+            "start": 3170,
+            "end": 3172
+          },
+          {
+            "line": 55,
+            "start": 3315,
+            "end": 3317
+          },
+          {
+            "line": 55,
+            "start": 3330,
+            "end": 3332
+          },
+          {
+            "line": 55,
+            "start": 3507,
+            "end": 3509
+          },
+          {
+            "line": 55,
+            "start": 3540,
+            "end": 3542
+          },
+          {
+            "line": 55,
+            "start": 3568,
+            "end": 3570
+          },
+          {
+            "line": 55,
+            "start": 3606,
+            "end": 3608
+          },
+          {
+            "line": 55,
+            "start": 3830,
+            "end": 3832
+          },
+          {
+            "line": 55,
+            "start": 3871,
+            "end": 3873
+          },
+          {
+            "line": 55,
+            "start": 4292,
+            "end": 4294
+          },
+          {
+            "line": 55,
+            "start": 4315,
+            "end": 4317
+          },
+          {
+            "line": 55,
+            "start": 4348,
+            "end": 4350
+          },
+          {
+            "line": 55,
+            "start": 4361,
+            "end": 4363
+          },
+          {
+            "line": 55,
+            "start": 4457,
+            "end": 4459
+          },
+          {
+            "line": 55,
+            "start": 4514,
+            "end": 4516
+          },
+          {
+            "line": 55,
+            "start": 4880,
+            "end": 4882
+          },
+          {
+            "line": 55,
+            "start": 4921,
+            "end": 4923
+          },
+          {
+            "line": 55,
+            "start": 5108,
+            "end": 5110
+          },
+          {
+            "line": 55,
+            "start": 5150,
+            "end": 5152
+          },
+          {
+            "line": 55,
+            "start": 5181,
+            "end": 5183
+          },
+          {
+            "line": 55,
+            "start": 5199,
+            "end": 5201
+          },
+          {
+            "line": 55,
+            "start": 5230,
+            "end": 5232
+          },
+          {
+            "line": 55,
+            "start": 5255,
+            "end": 5257
+          },
+          {
+            "line": 55,
+            "start": 5283,
+            "end": 5285
+          },
+          {
+            "line": 55,
+            "start": 5301,
+            "end": 5303
+          },
+          {
+            "line": 55,
+            "start": 6498,
+            "end": 6500
+          },
+          {
+            "line": 55,
+            "start": 6608,
+            "end": 6610
+          },
+          {
+            "line": 55,
+            "start": 6689,
+            "end": 6691
+          },
+          {
+            "line": 55,
+            "start": 6816,
+            "end": 6818
+          },
+          {
+            "line": 55,
+            "start": 6999,
+            "end": 7001
+          },
+          {
+            "line": 55,
+            "start": 7032,
+            "end": 7034
+          },
+          {
+            "line": 55,
+            "start": 7059,
+            "end": 7061
+          },
+          {
+            "line": 55,
+            "start": 7109,
+            "end": 7111
+          },
+          {
+            "line": 55,
+            "start": 7162,
+            "end": 7164
+          },
+          {
+            "line": 55,
+            "start": 7184,
+            "end": 7186
+          },
+          {
+            "line": 55,
+            "start": 7282,
+            "end": 7284
+          },
+          {
+            "line": 55,
+            "start": 7338,
+            "end": 7340
+          },
+          {
+            "line": 55,
+            "start": 7383,
+            "end": 7428
+          },
+          {
+            "line": 55,
+            "start": 7569,
+            "end": 7571
+          },
+          {
+            "line": 55,
+            "start": 7603,
+            "end": 7605
+          }
+        ],
+        "pl": [
+          {
+            "line": 51,
+            "start": 109,
+            "end": 111
+          },
+          {
+            "line": 51,
+            "start": 142,
+            "end": 144
+          },
+          {
+            "line": 51,
+            "start": 239,
+            "end": 241
+          },
+          {
+            "line": 51,
+            "start": 306,
+            "end": 308
+          },
+          {
+            "line": 51,
+            "start": 415,
+            "end": 417
+          },
+          {
+            "line": 51,
+            "start": 527,
+            "end": 529
+          },
+          {
+            "line": 51,
+            "start": 585,
+            "end": 587
+          },
+          {
+            "line": 51,
+            "start": 746,
+            "end": 748
+          },
+          {
+            "line": 51,
+            "start": 947,
+            "end": 949
+          },
+          {
+            "line": 52,
+            "start": 0,
+            "end": 2
+          },
+          {
+            "line": 52,
+            "start": 215,
+            "end": 217
+          },
+          {
+            "line": 52,
+            "start": 285,
+            "end": 287
+          },
+          {
+            "line": 52,
+            "start": 343,
+            "end": 345
+          },
+          {
+            "line": 52,
+            "start": 373,
+            "end": 375
+          },
+          {
+            "line": 52,
+            "start": 573,
+            "end": 575
+          },
+          {
+            "line": 52,
+            "start": 750,
+            "end": 752
+          },
+          {
+            "line": 53,
+            "start": 500,
+            "end": 502
+          },
+          {
+            "line": 53,
+            "start": 648,
+            "end": 650
+          },
+          {
+            "line": 53,
+            "start": 748,
+            "end": 750
+          },
+          {
+            "line": 53,
+            "start": 796,
+            "end": 798
+          },
+          {
+            "line": 53,
+            "start": 887,
+            "end": 889
+          },
+          {
+            "line": 53,
+            "start": 939,
+            "end": 941
+          },
+          {
+            "line": 53,
+            "start": 964,
+            "end": 966
+          },
+          {
+            "line": 53,
+            "start": 1080,
+            "end": 1082
+          },
+          {
+            "line": 53,
+            "start": 1136,
+            "end": 1138
+          },
+          {
+            "line": 53,
+            "start": 1222,
+            "end": 1224
+          },
+          {
+            "line": 53,
+            "start": 1373,
+            "end": 1375
+          },
+          {
+            "line": 53,
+            "start": 1386,
+            "end": 1388
+          },
+          {
+            "line": 54,
+            "start": 154,
+            "end": 156
+          },
+          {
+            "line": 54,
+            "start": 190,
+            "end": 192
+          },
+          {
+            "line": 54,
+            "start": 221,
+            "end": 223
+          },
+          {
+            "line": 54,
+            "start": 267,
+            "end": 269
+          },
+          {
+            "line": 54,
+            "start": 387,
+            "end": 389
+          },
+          {
+            "line": 54,
+            "start": 413,
+            "end": 415
+          },
+          {
+            "line": 54,
+            "start": 506,
+            "end": 508
+          },
+          {
+            "line": 54,
+            "start": 564,
+            "end": 566
+          },
+          {
+            "line": 55,
+            "start": 167,
+            "end": 169
+          },
+          {
+            "line": 55,
+            "start": 198,
+            "end": 200
+          },
+          {
+            "line": 55,
+            "start": 229,
+            "end": 231
+          },
+          {
+            "line": 55,
+            "start": 244,
+            "end": 246
+          },
+          {
+            "line": 55,
+            "start": 337,
+            "end": 339
+          },
+          {
+            "line": 55,
+            "start": 402,
+            "end": 404
+          },
+          {
+            "line": 56,
+            "start": 275,
+            "end": 277
+          },
+          {
+            "line": 56,
+            "start": 320,
+            "end": 322
+          },
+          {
+            "line": 56,
+            "start": 505,
+            "end": 507
+          },
+          {
+            "line": 56,
+            "start": 560,
+            "end": 562
+          },
+          {
+            "line": 56,
+            "start": 585,
+            "end": 587
+          },
+          {
+            "line": 56,
+            "start": 601,
+            "end": 603
+          },
+          {
+            "line": 56,
+            "start": 627,
+            "end": 629
+          },
+          {
+            "line": 56,
+            "start": 654,
+            "end": 656
+          },
+          {
+            "line": 56,
+            "start": 688,
+            "end": 690
+          },
+          {
+            "line": 56,
+            "start": 704,
+            "end": 706
+          },
+          {
+            "line": 57,
+            "start": 170,
+            "end": 172
+          },
+          {
+            "line": 57,
+            "start": 196,
+            "end": 198
+          },
+          {
+            "line": 59,
+            "start": 69,
+            "end": 71
+          },
+          {
+            "line": 59,
+            "start": 185,
+            "end": 187
+          },
+          {
+            "line": 59,
+            "start": 271,
+            "end": 273
+          },
+          {
+            "line": 59,
+            "start": 404,
+            "end": 406
+          },
+          {
+            "line": 60,
+            "start": 149,
+            "end": 151
+          },
+          {
+            "line": 60,
+            "start": 182,
+            "end": 184
+          },
+          {
+            "line": 60,
+            "start": 201,
+            "end": 203
+          },
+          {
+            "line": 60,
+            "start": 245,
+            "end": 247
+          },
+          {
+            "line": 60,
+            "start": 297,
+            "end": 299
+          },
+          {
+            "line": 60,
+            "start": 319,
+            "end": 321
+          },
+          {
+            "line": 60,
+            "start": 413,
+            "end": 415
+          },
+          {
+            "line": 60,
+            "start": 476,
+            "end": 478
+          },
+          {
+            "line": 60,
+            "start": 530,
+            "end": 571
+          },
+          {
+            "line": 61,
+            "start": 132,
+            "end": 134
+          },
+          {
+            "line": 61,
+            "start": 177,
+            "end": 179
+          }
+        ]
+      },
+      "turns": [
+        {
+          "id": "MK-001",
+          "role": "C",
+          "la": [
+            {
+              "line": 55,
+              "start": 0,
+              "end": 69
+            }
+          ],
+          "pl": [
+            {
+              "line": 51,
+              "start": 0,
+              "end": 109
+            }
+          ],
+          "reviewStatus": "BOUNDARY_RECONCILED_CONTENT_REVIEW_PENDING",
+          "issues": []
+        },
+        {
+          "id": "MK-002",
+          "role": "J",
+          "la": [
+            {
+              "line": 55,
+              "start": 71,
+              "end": 96
+            }
+          ],
+          "pl": [
+            {
+              "line": 51,
+              "start": 111,
+              "end": 142
+            }
+          ],
+          "reviewStatus": "BOUNDARY_RECONCILED_CONTENT_REVIEW_PENDING",
+          "issues": []
+        },
+        {
+          "id": "MK-003",
+          "role": "C",
+          "la": [
+            {
+              "line": 55,
+              "start": 98,
+              "end": 187
+            }
+          ],
+          "pl": [
+            {
+              "line": 51,
+              "start": 144,
+              "end": 239
+            }
+          ],
+          "reviewStatus": "BOUNDARY_RECONCILED_CONTENT_REVIEW_PENDING",
+          "issues": []
+        },
+        {
+          "id": "MK-004",
+          "role": "J",
+          "la": [
+            {
+              "line": 55,
+              "start": 189,
+              "end": 257
+            }
+          ],
+          "pl": [
+            {
+              "line": 51,
+              "start": 241,
+              "end": 306
+            }
+          ],
+          "reviewStatus": "BOUNDARY_RECONCILED_CONTENT_REVIEW_PENDING",
+          "issues": []
+        },
+        {
+          "id": "MK-005",
+          "role": "C",
+          "la": [
+            {
+              "line": 55,
+              "start": 259,
+              "end": 377
+            }
+          ],
+          "pl": [
+            {
+              "line": 51,
+              "start": 308,
+              "end": 415
+            }
+          ],
+          "reviewStatus": "BOUNDARY_RECONCILED_CONTENT_REVIEW_PENDING",
+          "issues": []
+        },
+        {
+          "id": "MK-006",
+          "role": "J",
+          "la": [
+            {
+              "line": 55,
+              "start": 379,
+              "end": 485
+            }
+          ],
+          "pl": [
+            {
+              "line": 51,
+              "start": 417,
+              "end": 527
+            }
+          ],
+          "reviewStatus": "BOUNDARY_RECONCILED_CONTENT_REVIEW_PENDING",
+          "issues": []
+        },
+        {
+          "id": "MK-007",
+          "role": "C",
+          "la": [
+            {
+              "line": 55,
+              "start": 487,
+              "end": 538
+            }
+          ],
+          "pl": [
+            {
+              "line": 51,
+              "start": 529,
+              "end": 585
+            }
+          ],
+          "reviewStatus": "BOUNDARY_RECONCILED_CONTENT_REVIEW_PENDING",
+          "issues": []
+        },
+        {
+          "id": "MK-008",
+          "role": "J",
+          "la": [
+            {
+              "line": 55,
+              "start": 540,
+              "end": 688
+            }
+          ],
+          "pl": [
+            {
+              "line": 51,
+              "start": 587,
+              "end": 746
+            }
+          ],
+          "reviewStatus": "BOUNDARY_RECONCILED_CONTENT_REVIEW_PENDING",
+          "issues": []
+        },
+        {
+          "id": "MK-009",
+          "role": "C",
+          "la": [
+            {
+              "line": 55,
+              "start": 690,
+              "end": 885
+            }
+          ],
+          "pl": [
+            {
+              "line": 51,
+              "start": 748,
+              "end": 947
+            }
+          ],
+          "reviewStatus": "BOUNDARY_RECONCILED_CONTENT_REVIEW_PENDING",
+          "issues": []
+        },
+        {
+          "id": "MK-010",
+          "role": "J",
+          "la": [
+            {
+              "line": 55,
+              "start": 887,
+              "end": 1037
+            }
+          ],
+          "pl": [
+            {
+              "line": 51,
+              "start": 949,
+              "end": 1113
+            }
+          ],
+          "reviewStatus": "BOUNDARY_RECONCILED_CONTENT_REVIEW_PENDING",
+          "issues": []
+        },
+        {
+          "id": "MK-011",
+          "role": "C",
+          "la": [
+            {
+              "line": 55,
+              "start": 1039,
+              "end": 1246
+            }
+          ],
+          "pl": [
+            {
+              "line": 52,
+              "start": 2,
+              "end": 215
+            }
+          ],
+          "reviewStatus": "BOUNDARY_RECONCILED_CONTENT_REVIEW_PENDING",
+          "issues": []
+        },
+        {
+          "id": "MK-012",
+          "role": "S",
+          "la": [
+            {
+              "line": 55,
+              "start": 1248,
+              "end": 1315
+            }
+          ],
+          "pl": [
+            {
+              "line": 52,
+              "start": 217,
+              "end": 285
+            }
+          ],
+          "reviewStatus": "BOUNDARY_RECONCILED_CONTENT_REVIEW_PENDING",
+          "issues": []
+        },
+        {
+          "id": "MK-013",
+          "role": "C",
+          "la": [
+            {
+              "line": 55,
+              "start": 1317,
+              "end": 1364
+            }
+          ],
+          "pl": [
+            {
+              "line": 52,
+              "start": 287,
+              "end": 343
+            }
+          ],
+          "reviewStatus": "BOUNDARY_RECONCILED_CONTENT_REVIEW_PENDING",
+          "issues": []
+        },
+        {
+          "id": "MK-014",
+          "role": "S",
+          "la": [
+            {
+              "line": 55,
+              "start": 1366,
+              "end": 1379
+            }
+          ],
+          "pl": [
+            {
+              "line": 52,
+              "start": 345,
+              "end": 373
+            }
+          ],
+          "reviewStatus": "BOUNDARY_RECONCILED_CONTENT_REVIEW_PENDING",
+          "issues": []
+        },
+        {
+          "id": "MK-015",
+          "role": "C",
+          "la": [
+            {
+              "line": 55,
+              "start": 1381,
+              "end": 1606
+            }
+          ],
+          "pl": [
+            {
+              "line": 52,
+              "start": 375,
+              "end": 573
+            }
+          ],
+          "reviewStatus": "BOUNDARY_RECONCILED_CONTENT_REVIEW_PENDING",
+          "issues": []
+        },
+        {
+          "id": "MK-016",
+          "role": "J",
+          "la": [
+            {
+              "line": 55,
+              "start": 1608,
+              "end": 1767
+            }
+          ],
+          "pl": [
+            {
+              "line": 52,
+              "start": 575,
+              "end": 750
+            }
+          ],
+          "reviewStatus": "BOUNDARY_RECONCILED_CONTENT_REVIEW_PENDING",
+          "issues": []
+        },
+        {
+          "id": "MK-017",
+          "role": "C",
+          "la": [
+            {
+              "line": 55,
+              "start": 1769,
+              "end": 2470
+            }
+          ],
+          "pl": [
+            {
+              "line": 52,
+              "start": 752,
+              "end": 946
+            },
+            {
+              "line": 53,
+              "start": 0,
+              "end": 500
+            }
+          ],
+          "reviewStatus": "BOUNDARY_RECONCILED_CONTENT_REVIEW_PENDING",
+          "issues": []
+        },
+        {
+          "id": "MK-018",
+          "role": "S",
+          "la": [
+            {
+              "line": 55,
+              "start": 2472,
+              "end": 2594
+            }
+          ],
+          "pl": [
+            {
+              "line": 53,
+              "start": 502,
+              "end": 648
+            }
+          ],
+          "reviewStatus": "BOUNDARY_RECONCILED_CONTENT_REVIEW_PENDING",
+          "issues": []
+        },
+        {
+          "id": "MK-019",
+          "role": "C",
+          "la": [
+            {
+              "line": 55,
+              "start": 2596,
+              "end": 2709
+            }
+          ],
+          "pl": [
+            {
+              "line": 53,
+              "start": 650,
+              "end": 748
+            }
+          ],
+          "reviewStatus": "BOUNDARY_RECONCILED_CONTENT_REVIEW_PENDING",
+          "issues": []
+        },
+        {
+          "id": "MK-020",
+          "role": "S",
+          "la": [
+            {
+              "line": 55,
+              "start": 2711,
+              "end": 2771
+            }
+          ],
+          "pl": [
+            {
+              "line": 53,
+              "start": 750,
+              "end": 796
+            }
+          ],
+          "reviewStatus": "BOUNDARY_RECONCILED_CONTENT_REVIEW_PENDING",
+          "issues": []
+        },
+        {
+          "id": "MK-021",
+          "role": "C",
+          "la": [
+            {
+              "line": 55,
+              "start": 2773,
+              "end": 2867
+            }
+          ],
+          "pl": [
+            {
+              "line": 53,
+              "start": 798,
+              "end": 887
+            }
+          ],
+          "reviewStatus": "BOUNDARY_RECONCILED_CONTENT_REVIEW_PENDING",
+          "issues": []
+        },
+        {
+          "id": "MK-022",
+          "role": "S",
+          "la": [
+            {
+              "line": 55,
+              "start": 2869,
+              "end": 2908
+            }
+          ],
+          "pl": [
+            {
+              "line": 53,
+              "start": 889,
+              "end": 939
+            }
+          ],
+          "reviewStatus": "BOUNDARY_RECONCILED_CONTENT_REVIEW_PENDING",
+          "issues": []
+        },
+        {
+          "id": "MK-023",
+          "role": "C",
+          "la": [
+            {
+              "line": 55,
+              "start": 2910,
+              "end": 2935
+            }
+          ],
+          "pl": [
+            {
+              "line": 53,
+              "start": 941,
+              "end": 964
+            }
+          ],
+          "reviewStatus": "BOUNDARY_RECONCILED_CONTENT_REVIEW_PENDING",
+          "issues": []
+        },
+        {
+          "id": "MK-024",
+          "role": "J",
+          "la": [
+            {
+              "line": 55,
+              "start": 2937,
+              "end": 3039
+            }
+          ],
+          "pl": [
+            {
+              "line": 53,
+              "start": 966,
+              "end": 1080
+            }
+          ],
+          "reviewStatus": "BOUNDARY_RECONCILED_CONTENT_REVIEW_PENDING",
+          "issues": []
+        },
+        {
+          "id": "MK-025",
+          "role": "C",
+          "la": [
+            {
+              "line": 55,
+              "start": 3041,
+              "end": 3094
+            }
+          ],
+          "pl": [
+            {
+              "line": 53,
+              "start": 1082,
+              "end": 1136
+            }
+          ],
+          "reviewStatus": "BOUNDARY_RECONCILED_CONTENT_REVIEW_PENDING",
+          "issues": []
+        },
+        {
+          "id": "MK-026",
+          "role": "S",
+          "la": [
+            {
+              "line": 55,
+              "start": 3096,
+              "end": 3170
+            }
+          ],
+          "pl": [
+            {
+              "line": 53,
+              "start": 1138,
+              "end": 1222
+            }
+          ],
+          "reviewStatus": "BOUNDARY_RECONCILED_CONTENT_REVIEW_PENDING",
+          "issues": []
+        },
+        {
+          "id": "MK-027",
+          "role": "C",
+          "la": [
+            {
+              "line": 55,
+              "start": 3172,
+              "end": 3315
+            }
+          ],
+          "pl": [
+            {
+              "line": 53,
+              "start": 1224,
+              "end": 1373
+            }
+          ],
+          "reviewStatus": "BOUNDARY_RECONCILED_CONTENT_REVIEW_PENDING",
+          "issues": []
+        },
+        {
+          "id": "MK-028",
+          "role": "S",
+          "la": [
+            {
+              "line": 55,
+              "start": 3317,
+              "end": 3330
+            }
+          ],
+          "pl": [
+            {
+              "line": 53,
+              "start": 1375,
+              "end": 1386
+            }
+          ],
+          "reviewStatus": "BOUNDARY_RECONCILED_CONTENT_REVIEW_PENDING",
+          "issues": []
+        },
+        {
+          "id": "MK-029",
+          "role": "C",
+          "la": [
+            {
+              "line": 55,
+              "start": 3332,
+              "end": 3507
+            }
+          ],
+          "pl": [
+            {
+              "line": 53,
+              "start": 1388,
+              "end": 1414
+            },
+            {
+              "line": 54,
+              "start": 0,
+              "end": 154
+            }
+          ],
+          "reviewStatus": "BOUNDARY_RECONCILED_CONTENT_REVIEW_PENDING",
+          "issues": []
+        },
+        {
+          "id": "MK-030",
+          "role": "S",
+          "la": [
+            {
+              "line": 55,
+              "start": 3509,
+              "end": 3540
+            }
+          ],
+          "pl": [
+            {
+              "line": 54,
+              "start": 156,
+              "end": 190
+            }
+          ],
+          "reviewStatus": "BOUNDARY_RECONCILED_CONTENT_REVIEW_PENDING",
+          "issues": []
+        },
+        {
+          "id": "MK-031",
+          "role": "C",
+          "la": [
+            {
+              "line": 55,
+              "start": 3542,
+              "end": 3568
+            }
+          ],
+          "pl": [
+            {
+              "line": 54,
+              "start": 192,
+              "end": 221
+            }
+          ],
+          "reviewStatus": "BOUNDARY_RECONCILED_CONTENT_REVIEW_PENDING",
+          "issues": []
+        },
+        {
+          "id": "MK-032",
+          "role": "S",
+          "la": [
+            {
+              "line": 55,
+              "start": 3570,
+              "end": 3606
+            }
+          ],
+          "pl": [
+            {
+              "line": 54,
+              "start": 223,
+              "end": 267
+            }
+          ],
+          "reviewStatus": "BOUNDARY_RECONCILED_CONTENT_REVIEW_PENDING",
+          "issues": []
+        },
+        {
+          "id": "MK-033",
+          "role": "C",
+          "la": [
+            {
+              "line": 55,
+              "start": 3608,
+              "end": 3728
+            }
+          ],
+          "pl": [
+            {
+              "line": 54,
+              "start": 269,
+              "end": 387
+            }
+          ],
+          "reviewStatus": "BOUNDARY_RECONCILED_CONTENT_REVIEW_PENDING",
+          "issues": [
+            "Mk 14:69 direct speech marked S in Polish; Latin embedded in narration"
+          ]
+        },
+        {
+          "id": "MK-034",
+          "role": "S",
+          "la": [
+            {
+              "line": 55,
+              "start": 3728,
+              "end": 3751
+            }
+          ],
+          "pl": [
+            {
+              "line": 54,
+              "start": 389,
+              "end": 413
+            }
+          ],
+          "reviewStatus": "BOUNDARY_RECONCILED_CONTENT_REVIEW_PENDING",
+          "issues": [
+            "Mk 14:69 direct speech marked S in Polish; Latin embedded in narration",
+            "Mk 14:70 return to narrator"
+          ]
+        },
+        {
+          "id": "MK-035",
+          "role": "C",
+          "la": [
+            {
+              "line": 55,
+              "start": 3751,
+              "end": 3830
+            }
+          ],
+          "pl": [
+            {
+              "line": 54,
+              "start": 415,
+              "end": 506
+            }
+          ],
+          "reviewStatus": "BOUNDARY_RECONCILED_CONTENT_REVIEW_PENDING",
+          "issues": [
+            "Mk 14:70 return to narrator"
+          ]
+        },
+        {
+          "id": "MK-036",
+          "role": "S",
+          "la": [
+            {
+              "line": 55,
+              "start": 3832,
+              "end": 3871
+            }
+          ],
+          "pl": [
+            {
+              "line": 54,
+              "start": 508,
+              "end": 564
+            }
+          ],
+          "reviewStatus": "BOUNDARY_RECONCILED_CONTENT_REVIEW_PENDING",
+          "issues": []
+        },
+        {
+          "id": "MK-037",
+          "role": "C",
+          "la": [
+            {
+              "line": 55,
+              "start": 3873,
+              "end": 4292
+            }
+          ],
+          "pl": [
+            {
+              "line": 54,
+              "start": 566,
+              "end": 816
+            },
+            {
+              "line": 55,
+              "start": 0,
+              "end": 167
+            }
+          ],
+          "reviewStatus": "BOUNDARY_RECONCILED_CONTENT_REVIEW_PENDING",
+          "issues": []
+        },
+        {
+          "id": "MK-038",
+          "role": "S",
+          "la": [
+            {
+              "line": 55,
+              "start": 4294,
+              "end": 4315
+            }
+          ],
+          "pl": [
+            {
+              "line": 55,
+              "start": 169,
+              "end": 198
+            }
+          ],
+          "reviewStatus": "BOUNDARY_RECONCILED_CONTENT_REVIEW_PENDING",
+          "issues": []
+        },
+        {
+          "id": "MK-039",
+          "role": "C",
+          "la": [
+            {
+              "line": 55,
+              "start": 4317,
+              "end": 4348
+            }
+          ],
+          "pl": [
+            {
+              "line": 55,
+              "start": 200,
+              "end": 229
+            }
+          ],
+          "reviewStatus": "BOUNDARY_RECONCILED_CONTENT_REVIEW_PENDING",
+          "issues": []
+        },
+        {
+          "id": "MK-040",
+          "role": "J",
+          "la": [
+            {
+              "line": 55,
+              "start": 4350,
+              "end": 4361
+            }
+          ],
+          "pl": [
+            {
+              "line": 55,
+              "start": 231,
+              "end": 244
+            }
+          ],
+          "reviewStatus": "BOUNDARY_RECONCILED_CONTENT_REVIEW_PENDING",
+          "issues": []
+        },
+        {
+          "id": "MK-041",
+          "role": "C",
+          "la": [
+            {
+              "line": 55,
+              "start": 4363,
+              "end": 4457
+            }
+          ],
+          "pl": [
+            {
+              "line": 55,
+              "start": 246,
+              "end": 337
+            }
+          ],
+          "reviewStatus": "BOUNDARY_RECONCILED_CONTENT_REVIEW_PENDING",
+          "issues": []
+        },
+        {
+          "id": "MK-042",
+          "role": "S",
+          "la": [
+            {
+              "line": 55,
+              "start": 4459,
+              "end": 4514
+            }
+          ],
+          "pl": [
+            {
+              "line": 55,
+              "start": 339,
+              "end": 402
+            }
+          ],
+          "reviewStatus": "BOUNDARY_RECONCILED_CONTENT_REVIEW_PENDING",
+          "issues": []
+        },
+        {
+          "id": "MK-043",
+          "role": "C",
+          "la": [
+            {
+              "line": 55,
+              "start": 4516,
+              "end": 4880
+            }
+          ],
+          "pl": [
+            {
+              "line": 55,
+              "start": 404,
+              "end": 466
+            },
+            {
+              "line": 56,
+              "start": 0,
+              "end": 275
+            }
+          ],
+          "reviewStatus": "BOUNDARY_RECONCILED_CONTENT_REVIEW_PENDING",
+          "issues": []
+        },
+        {
+          "id": "MK-044",
+          "role": "S",
+          "la": [
+            {
+              "line": 55,
+              "start": 4882,
+              "end": 4921
+            }
+          ],
+          "pl": [
+            {
+              "line": 56,
+              "start": 277,
+              "end": 320
+            }
+          ],
+          "reviewStatus": "BOUNDARY_RECONCILED_CONTENT_REVIEW_PENDING",
+          "issues": []
+        },
+        {
+          "id": "MK-045",
+          "role": "C",
+          "la": [
+            {
+              "line": 55,
+              "start": 4923,
+              "end": 5108
+            }
+          ],
+          "pl": [
+            {
+              "line": 56,
+              "start": 322,
+              "end": 505
+            }
+          ],
+          "reviewStatus": "BOUNDARY_RECONCILED_CONTENT_REVIEW_PENDING",
+          "issues": []
+        },
+        {
+          "id": "MK-046",
+          "role": "S",
+          "la": [
+            {
+              "line": 55,
+              "start": 5110,
+              "end": 5150
+            }
+          ],
+          "pl": [
+            {
+              "line": 56,
+              "start": 507,
+              "end": 560
+            }
+          ],
+          "reviewStatus": "BOUNDARY_RECONCILED_CONTENT_REVIEW_PENDING",
+          "issues": []
+        },
+        {
+          "id": "MK-047",
+          "role": "C",
+          "la": [
+            {
+              "line": 55,
+              "start": 5152,
+              "end": 5181
+            }
+          ],
+          "pl": [
+            {
+              "line": 56,
+              "start": 562,
+              "end": 585
+            }
+          ],
+          "reviewStatus": "BOUNDARY_RECONCILED_CONTENT_REVIEW_PENDING",
+          "issues": []
+        },
+        {
+          "id": "MK-048",
+          "role": "S",
+          "la": [
+            {
+              "line": 55,
+              "start": 5183,
+              "end": 5199
+            }
+          ],
+          "pl": [
+            {
+              "line": 56,
+              "start": 587,
+              "end": 601
+            }
+          ],
+          "reviewStatus": "BOUNDARY_RECONCILED_CONTENT_REVIEW_PENDING",
+          "issues": []
+        },
+        {
+          "id": "MK-049",
+          "role": "C",
+          "la": [
+            {
+              "line": 55,
+              "start": 5201,
+              "end": 5230
+            }
+          ],
+          "pl": [
+            {
+              "line": 56,
+              "start": 603,
+              "end": 627
+            }
+          ],
+          "reviewStatus": "BOUNDARY_RECONCILED_CONTENT_REVIEW_PENDING",
+          "issues": []
+        },
+        {
+          "id": "MK-050",
+          "role": "S",
+          "la": [
+            {
+              "line": 55,
+              "start": 5232,
+              "end": 5255
+            }
+          ],
+          "pl": [
+            {
+              "line": 56,
+              "start": 629,
+              "end": 654
+            }
+          ],
+          "reviewStatus": "BOUNDARY_RECONCILED_CONTENT_REVIEW_PENDING",
+          "issues": []
+        },
+        {
+          "id": "MK-051",
+          "role": "C",
+          "la": [
+            {
+              "line": 55,
+              "start": 5257,
+              "end": 5283
+            }
+          ],
+          "pl": [
+            {
+              "line": 56,
+              "start": 656,
+              "end": 688
+            }
+          ],
+          "reviewStatus": "BOUNDARY_RECONCILED_CONTENT_REVIEW_PENDING",
+          "issues": []
+        },
+        {
+          "id": "MK-052",
+          "role": "S",
+          "la": [
+            {
+              "line": 55,
+              "start": 5285,
+              "end": 5301
+            }
+          ],
+          "pl": [
+            {
+              "line": 56,
+              "start": 690,
+              "end": 704
+            }
+          ],
+          "reviewStatus": "BOUNDARY_RECONCILED_CONTENT_REVIEW_PENDING",
+          "issues": []
+        },
+        {
+          "id": "MK-053",
+          "role": "C",
+          "la": [
+            {
+              "line": 55,
+              "start": 5303,
+              "end": 5592
+            }
+          ],
+          "pl": [
+            {
+              "line": 56,
+              "start": 706,
+              "end": 820
+            },
+            {
+              "line": 57,
+              "start": 0,
+              "end": 170
+            }
+          ],
+          "reviewStatus": "BOUNDARY_RECONCILED_CONTENT_REVIEW_PENDING",
+          "issues": [
+            "Mk 15:18 salutation marked S in Polish; Latin embedded in narration"
+          ]
+        },
+        {
+          "id": "MK-054",
+          "role": "S",
+          "la": [
+            {
+              "line": 55,
+              "start": 5592,
+              "end": 5611
+            }
+          ],
+          "pl": [
+            {
+              "line": 57,
+              "start": 172,
+              "end": 196
+            }
+          ],
+          "reviewStatus": "BOUNDARY_RECONCILED_CONTENT_REVIEW_PENDING",
+          "issues": [
+            "Mk 15:18 salutation marked S in Polish; Latin embedded in narration",
+            "Mk 15:19 return to narrator"
+          ]
+        },
+        {
+          "id": "MK-055",
+          "role": "C",
+          "la": [
+            {
+              "line": 55,
+              "start": 5611,
+              "end": 6498
+            }
+          ],
+          "pl": [
+            {
+              "line": 57,
+              "start": 198,
+              "end": 392
+            },
+            {
+              "line": 58,
+              "start": 0,
+              "end": 583
+            },
+            {
+              "line": 59,
+              "start": 0,
+              "end": 69
+            }
+          ],
+          "reviewStatus": "BOUNDARY_RECONCILED_CONTENT_REVIEW_PENDING",
+          "issues": [
+            "Mk 15:19 return to narrator"
+          ]
+        },
+        {
+          "id": "MK-056",
+          "role": "S",
+          "la": [
+            {
+              "line": 55,
+              "start": 6500,
+              "end": 6608
+            }
+          ],
+          "pl": [
+            {
+              "line": 59,
+              "start": 71,
+              "end": 185
+            }
+          ],
+          "reviewStatus": "BOUNDARY_RECONCILED_CONTENT_REVIEW_PENDING",
+          "issues": []
+        },
+        {
+          "id": "MK-057",
+          "role": "C",
+          "la": [
+            {
+              "line": 55,
+              "start": 6610,
+              "end": 6689
+            }
+          ],
+          "pl": [
+            {
+              "line": 59,
+              "start": 187,
+              "end": 271
+            }
+          ],
+          "reviewStatus": "BOUNDARY_RECONCILED_CONTENT_REVIEW_PENDING",
+          "issues": []
+        },
+        {
+          "id": "MK-058",
+          "role": "S",
+          "la": [
+            {
+              "line": 55,
+              "start": 6691,
+              "end": 6816
+            }
+          ],
+          "pl": [
+            {
+              "line": 59,
+              "start": 273,
+              "end": 404
+            }
+          ],
+          "reviewStatus": "BOUNDARY_RECONCILED_CONTENT_REVIEW_PENDING",
+          "issues": []
+        },
+        {
+          "id": "MK-059",
+          "role": "C",
+          "la": [
+            {
+              "line": 55,
+              "start": 6818,
+              "end": 6999
+            }
+          ],
+          "pl": [
+            {
+              "line": 59,
+              "start": 406,
+              "end": 455
+            },
+            {
+              "line": 60,
+              "start": 0,
+              "end": 149
+            }
+          ],
+          "reviewStatus": "BOUNDARY_RECONCILED_CONTENT_REVIEW_PENDING",
+          "issues": []
+        },
+        {
+          "id": "MK-060",
+          "role": "J",
+          "la": [
+            {
+              "line": 55,
+              "start": 7001,
+              "end": 7032
+            }
+          ],
+          "pl": [
+            {
+              "line": 60,
+              "start": 151,
+              "end": 182
+            }
+          ],
+          "reviewStatus": "BOUNDARY_RECONCILED_CONTENT_REVIEW_PENDING",
+          "issues": []
+        },
+        {
+          "id": "MK-061",
+          "role": "C",
+          "la": [
+            {
+              "line": 55,
+              "start": 7034,
+              "end": 7059
+            }
+          ],
+          "pl": [
+            {
+              "line": 60,
+              "start": 184,
+              "end": 201
+            }
+          ],
+          "reviewStatus": "BOUNDARY_RECONCILED_CONTENT_REVIEW_PENDING",
+          "issues": []
+        },
+        {
+          "id": "MK-062",
+          "role": "J",
+          "la": [
+            {
+              "line": 55,
+              "start": 7061,
+              "end": 7109
+            }
+          ],
+          "pl": [
+            {
+              "line": 60,
+              "start": 203,
+              "end": 245
+            }
+          ],
+          "reviewStatus": "BOUNDARY_RECONCILED_CONTENT_REVIEW_PENDING",
+          "issues": []
+        },
+        {
+          "id": "MK-063",
+          "role": "C",
+          "la": [
+            {
+              "line": 55,
+              "start": 7111,
+              "end": 7162
+            }
+          ],
+          "pl": [
+            {
+              "line": 60,
+              "start": 247,
+              "end": 297
+            }
+          ],
+          "reviewStatus": "BOUNDARY_RECONCILED_CONTENT_REVIEW_PENDING",
+          "issues": []
+        },
+        {
+          "id": "MK-064",
+          "role": "S",
+          "la": [
+            {
+              "line": 55,
+              "start": 7164,
+              "end": 7184
+            }
+          ],
+          "pl": [
+            {
+              "line": 60,
+              "start": 299,
+              "end": 319
+            }
+          ],
+          "reviewStatus": "BOUNDARY_RECONCILED_CONTENT_REVIEW_PENDING",
+          "issues": []
+        },
+        {
+          "id": "MK-065",
+          "role": "C",
+          "la": [
+            {
+              "line": 55,
+              "start": 7186,
+              "end": 7282
+            }
+          ],
+          "pl": [
+            {
+              "line": 60,
+              "start": 321,
+              "end": 413
+            }
+          ],
+          "reviewStatus": "BOUNDARY_RECONCILED_CONTENT_REVIEW_PENDING",
+          "issues": []
+        },
+        {
+          "id": "MK-066",
+          "role": "S",
+          "la": [
+            {
+              "line": 55,
+              "start": 7284,
+              "end": 7338
+            }
+          ],
+          "pl": [
+            {
+              "line": 60,
+              "start": 415,
+              "end": 476
+            }
+          ],
+          "reviewStatus": "BOUNDARY_RECONCILED_CONTENT_REVIEW_PENDING",
+          "issues": []
+        },
+        {
+          "id": "MK-067",
+          "role": "C",
+          "la": [
+            {
+              "line": 55,
+              "start": 7340,
+              "end": 7383
+            }
+          ],
+          "pl": [
+            {
+              "line": 60,
+              "start": 478,
+              "end": 530
+            }
+          ],
+          "reviewStatus": "BOUNDARY_RECONCILED_CONTENT_REVIEW_PENDING",
+          "issues": []
+        },
+        {
+          "id": "MK-068",
+          "role": "PAUSE",
+          "la": [],
+          "pl": [],
+          "reviewStatus": "CUE_CANDIDATE",
+          "issues": [],
+          "verse": "Mk 15:37",
+          "posture": "KNEEL",
+          "resume": "MANUAL"
+        },
+        {
+          "id": "MK-069",
+          "role": "C",
+          "la": [
+            {
+              "line": 55,
+              "start": 7428,
+              "end": 7569
+            }
+          ],
+          "pl": [
+            {
+              "line": 61,
+              "start": 0,
+              "end": 132
+            }
+          ],
+          "reviewStatus": "BOUNDARY_RECONCILED_CONTENT_REVIEW_PENDING",
+          "issues": []
+        },
+        {
+          "id": "MK-070",
+          "role": "S",
+          "la": [
+            {
+              "line": 55,
+              "start": 7571,
+              "end": 7603
+            }
+          ],
+          "pl": [
+            {
+              "line": 61,
+              "start": 134,
+              "end": 177
+            }
+          ],
+          "reviewStatus": "BOUNDARY_RECONCILED_CONTENT_REVIEW_PENDING",
+          "issues": []
+        },
+        {
+          "id": "MK-071",
+          "role": "C",
+          "la": [
+            {
+              "line": 55,
+              "start": 7605,
+              "end": 7856
+            },
+            {
+              "line": 64,
+              "start": 0,
+              "end": 543
+            }
+          ],
+          "pl": [
+            {
+              "line": 61,
+              "start": 179,
+              "end": 426
+            },
+            {
+              "line": 70,
+              "start": 0,
+              "end": 530
+            }
+          ],
+          "reviewStatus": "BOUNDARY_RECONCILED_CONTENT_REVIEW_PENDING",
+          "issues": []
+        }
+      ]
+    },
+    {
+      "id": "LK",
+      "date": "2027-03-24",
+      "refs": "Lk 22:39–71; 23:1–53",
+      "death": "Lk 23:46",
+      "sources": {
+        "la": {
+          "sha": "581e7517fed980c688b3e8aba5ccd6abe383df99",
+          "lines": [
+            74,
+            83
+          ]
+        },
+        "pl": {
+          "sha": "1c355650ca4f061850e2b097b9b7e9358dd5a4ce",
+          "lines": [
+            73,
+            74,
+            76,
+            77,
+            78,
+            79,
+            80,
+            81,
+            82,
+            83,
+            84,
+            85,
+            86,
+            87,
+            88,
+            89,
+            90,
+            99
+          ]
+        }
+      },
+      "correctionCandidates": [
+        {
+          "language": "la",
+          "line": 74,
+          "offsetUtf16": 705,
+          "role": "J",
+          "skip": 2,
+          "replacesExplicitRole": false,
+          "reason": "Lk 22:46 no space after J marker"
+        },
+        {
+          "language": "pl",
+          "line": 74,
+          "offsetUtf16": 423,
+          "role": "J",
+          "skip": 0,
+          "replacesExplicitRole": true,
+          "reason": "Lk 22:51 source S mislabels Christ"
+        }
+      ],
+      "excludedSourceSpans": {
+        "la": [
+          {
+            "line": 74,
+            "start": 201,
+            "end": 203
+          },
+          {
+            "line": 74,
+            "start": 239,
+            "end": 241
+          },
+          {
+            "line": 74,
+            "start": 333,
+            "end": 335
+          },
+          {
+            "line": 74,
+            "start": 423,
+            "end": 425
+          },
+          {
+            "line": 74,
+            "start": 705,
+            "end": 707
+          },
+          {
+            "line": 74,
+            "start": 766,
+            "end": 768
+          },
+          {
+            "line": 74,
+            "start": 927,
+            "end": 929
+          },
+          {
+            "line": 74,
+            "start": 966,
+            "end": 968
+          },
+          {
+            "line": 74,
+            "start": 1043,
+            "end": 1045
+          },
+          {
+            "line": 74,
+            "start": 1079,
+            "end": 1081
+          },
+          {
+            "line": 74,
+            "start": 1205,
+            "end": 1207
+          },
+          {
+            "line": 74,
+            "start": 1226,
+            "end": 1228
+          },
+          {
+            "line": 74,
+            "start": 1378,
+            "end": 1380
+          },
+          {
+            "line": 74,
+            "start": 1548,
+            "end": 1550
+          },
+          {
+            "line": 74,
+            "start": 1823,
+            "end": 1825
+          },
+          {
+            "line": 74,
+            "start": 1848,
+            "end": 1850
+          },
+          {
+            "line": 74,
+            "start": 1880,
+            "end": 1882
+          },
+          {
+            "line": 74,
+            "start": 1907,
+            "end": 1909
+          },
+          {
+            "line": 74,
+            "start": 1952,
+            "end": 1954
+          },
+          {
+            "line": 74,
+            "start": 1974,
+            "end": 1976
+          },
+          {
+            "line": 74,
+            "start": 1994,
+            "end": 1996
+          },
+          {
+            "line": 74,
+            "start": 2014,
+            "end": 2016
+          },
+          {
+            "line": 74,
+            "start": 2088,
+            "end": 2090
+          },
+          {
+            "line": 74,
+            "start": 2139,
+            "end": 2141
+          },
+          {
+            "line": 74,
+            "start": 2157,
+            "end": 2159
+          },
+          {
+            "line": 74,
+            "start": 2186,
+            "end": 2188
+          },
+          {
+            "line": 74,
+            "start": 2548,
+            "end": 2550
+          },
+          {
+            "line": 74,
+            "start": 2591,
+            "end": 2593
+          },
+          {
+            "line": 74,
+            "start": 2772,
+            "end": 2774
+          },
+          {
+            "line": 74,
+            "start": 2805,
+            "end": 2807
+          },
+          {
+            "line": 74,
+            "start": 2822,
+            "end": 2824
+          },
+          {
+            "line": 74,
+            "start": 2994,
+            "end": 2996
+          },
+          {
+            "line": 74,
+            "start": 3019,
+            "end": 3021
+          },
+          {
+            "line": 74,
+            "start": 3045,
+            "end": 3047
+          },
+          {
+            "line": 74,
+            "start": 3057,
+            "end": 3059
+          },
+          {
+            "line": 74,
+            "start": 3087,
+            "end": 3089
+          },
+          {
+            "line": 74,
+            "start": 3108,
+            "end": 3110
+          },
+          {
+            "line": 74,
+            "start": 3180,
+            "end": 3182
+          },
+          {
+            "line": 74,
+            "start": 3285,
+            "end": 3287
+          },
+          {
+            "line": 74,
+            "start": 3404,
+            "end": 3406
+          },
+          {
+            "line": 74,
+            "start": 3447,
+            "end": 3449
+          },
+          {
+            "line": 74,
+            "start": 3470,
+            "end": 3472
+          },
+          {
+            "line": 74,
+            "start": 3498,
+            "end": 3500
+          },
+          {
+            "line": 74,
+            "start": 3511,
+            "end": 3513
+          },
+          {
+            "line": 74,
+            "start": 3567,
+            "end": 3569
+          },
+          {
+            "line": 74,
+            "start": 3605,
+            "end": 3607
+          },
+          {
+            "line": 74,
+            "start": 3641,
+            "end": 3643
+          },
+          {
+            "line": 74,
+            "start": 3722,
+            "end": 3724
+          },
+          {
+            "line": 74,
+            "start": 4507,
+            "end": 4509
+          },
+          {
+            "line": 74,
+            "start": 4790,
+            "end": 4792
+          },
+          {
+            "line": 74,
+            "start": 4899,
+            "end": 4901
+          },
+          {
+            "line": 74,
+            "start": 4941,
+            "end": 4943
+          },
+          {
+            "line": 74,
+            "start": 5130,
+            "end": 5132
+          },
+          {
+            "line": 74,
+            "start": 5159,
+            "end": 5161
+          },
+          {
+            "line": 74,
+            "start": 5196,
+            "end": 5198
+          },
+          {
+            "line": 74,
+            "start": 5296,
+            "end": 5298
+          },
+          {
+            "line": 74,
+            "start": 5845,
+            "end": 5847
+          },
+          {
+            "line": 74,
+            "start": 6195,
+            "end": 6197
+          },
+          {
+            "line": 74,
+            "start": 6411,
+            "end": 6413
+          },
+          {
+            "line": 74,
+            "start": 6467,
+            "end": 6469
+          },
+          {
+            "line": 74,
+            "start": 6595,
+            "end": 6597
+          },
+          {
+            "line": 74,
+            "start": 6669,
+            "end": 6671
+          },
+          {
+            "line": 74,
+            "start": 6753,
+            "end": 6755
+          },
+          {
+            "line": 74,
+            "start": 6794,
+            "end": 6796
+          },
+          {
+            "line": 74,
+            "start": 6978,
+            "end": 6980
+          },
+          {
+            "line": 74,
+            "start": 7031,
+            "end": 7033
+          },
+          {
+            "line": 74,
+            "start": 7081,
+            "end": 7083
+          },
+          {
+            "line": 74,
+            "start": 7211,
+            "end": 7213
+          },
+          {
+            "line": 74,
+            "start": 7235,
+            "end": 7237
+          },
+          {
+            "line": 74,
+            "start": 7287,
+            "end": 7289
+          },
+          {
+            "line": 74,
+            "start": 7311,
+            "end": 7313
+          },
+          {
+            "line": 74,
+            "start": 7361,
+            "end": 7363
+          },
+          {
+            "line": 74,
+            "start": 7549,
+            "end": 7551
+          },
+          {
+            "line": 74,
+            "start": 7597,
+            "end": 7599
+          },
+          {
+            "line": 74,
+            "start": 7627,
+            "end": 7672
+          },
+          {
+            "line": 74,
+            "start": 7742,
+            "end": 7744
+          },
+          {
+            "line": 74,
+            "start": 7772,
+            "end": 7774
+          }
+        ],
+        "pl": [
+          {
+            "line": 73,
+            "start": 139,
+            "end": 141
+          },
+          {
+            "line": 73,
+            "start": 188,
+            "end": 190
+          },
+          {
+            "line": 73,
+            "start": 282,
+            "end": 284
+          },
+          {
+            "line": 73,
+            "start": 385,
+            "end": 387
+          },
+          {
+            "line": 73,
+            "start": 634,
+            "end": 636
+          },
+          {
+            "line": 74,
+            "start": 0,
+            "end": 2
+          },
+          {
+            "line": 74,
+            "start": 162,
+            "end": 164
+          },
+          {
+            "line": 74,
+            "start": 215,
+            "end": 217
+          },
+          {
+            "line": 74,
+            "start": 284,
+            "end": 286
+          },
+          {
+            "line": 74,
+            "start": 320,
+            "end": 322
+          },
+          {
+            "line": 74,
+            "start": 423,
+            "end": 425
+          },
+          {
+            "line": 74,
+            "start": 447,
+            "end": 449
+          },
+          {
+            "line": 74,
+            "start": 599,
+            "end": 601
+          },
+          {
+            "line": 76,
+            "start": 0,
+            "end": 2
+          },
+          {
+            "line": 76,
+            "start": 279,
+            "end": 281
+          },
+          {
+            "line": 76,
+            "start": 299,
+            "end": 301
+          },
+          {
+            "line": 76,
+            "start": 329,
+            "end": 331
+          },
+          {
+            "line": 76,
+            "start": 356,
+            "end": 358
+          },
+          {
+            "line": 76,
+            "start": 406,
+            "end": 408
+          },
+          {
+            "line": 76,
+            "start": 435,
+            "end": 437
+          },
+          {
+            "line": 76,
+            "start": 453,
+            "end": 455
+          },
+          {
+            "line": 76,
+            "start": 480,
+            "end": 482
+          },
+          {
+            "line": 76,
+            "start": 547,
+            "end": 549
+          },
+          {
+            "line": 76,
+            "start": 600,
+            "end": 602
+          },
+          {
+            "line": 76,
+            "start": 618,
+            "end": 620
+          },
+          {
+            "line": 76,
+            "start": 654,
+            "end": 656
+          },
+          {
+            "line": 77,
+            "start": 111,
+            "end": 113
+          },
+          {
+            "line": 77,
+            "start": 141,
+            "end": 143
+          },
+          {
+            "line": 78,
+            "start": 118,
+            "end": 120
+          },
+          {
+            "line": 78,
+            "start": 162,
+            "end": 164
+          },
+          {
+            "line": 78,
+            "start": 177,
+            "end": 179
+          },
+          {
+            "line": 78,
+            "start": 340,
+            "end": 342
+          },
+          {
+            "line": 78,
+            "start": 375,
+            "end": 377
+          },
+          {
+            "line": 78,
+            "start": 402,
+            "end": 404
+          },
+          {
+            "line": 78,
+            "start": 420,
+            "end": 422
+          },
+          {
+            "line": 78,
+            "start": 450,
+            "end": 452
+          },
+          {
+            "line": 78,
+            "start": 467,
+            "end": 469
+          },
+          {
+            "line": 79,
+            "start": 0,
+            "end": 2
+          },
+          {
+            "line": 79,
+            "start": 91,
+            "end": 93
+          },
+          {
+            "line": 79,
+            "start": 218,
+            "end": 220
+          },
+          {
+            "line": 79,
+            "start": 248,
+            "end": 250
+          },
+          {
+            "line": 79,
+            "start": 275,
+            "end": 277
+          },
+          {
+            "line": 79,
+            "start": 303,
+            "end": 305
+          },
+          {
+            "line": 79,
+            "start": 318,
+            "end": 320
+          },
+          {
+            "line": 79,
+            "start": 375,
+            "end": 377
+          },
+          {
+            "line": 79,
+            "start": 420,
+            "end": 422
+          },
+          {
+            "line": 79,
+            "start": 449,
+            "end": 451
+          },
+          {
+            "line": 80,
+            "start": 0,
+            "end": 2
+          },
+          {
+            "line": 81,
+            "start": 82,
+            "end": 84
+          },
+          {
+            "line": 82,
+            "start": 0,
+            "end": 2
+          },
+          {
+            "line": 82,
+            "start": 93,
+            "end": 95
+          },
+          {
+            "line": 82,
+            "start": 130,
+            "end": 132
+          },
+          {
+            "line": 83,
+            "start": 82,
+            "end": 84
+          },
+          {
+            "line": 83,
+            "start": 108,
+            "end": 110
+          },
+          {
+            "line": 83,
+            "start": 145,
+            "end": 147
+          },
+          {
+            "line": 83,
+            "start": 244,
+            "end": 246
+          },
+          {
+            "line": 84,
+            "start": 234,
+            "end": 236
+          },
+          {
+            "line": 85,
+            "start": 0,
+            "end": 2
+          },
+          {
+            "line": 85,
+            "start": 218,
+            "end": 220
+          },
+          {
+            "line": 85,
+            "start": 265,
+            "end": 267
+          },
+          {
+            "line": 85,
+            "start": 395,
+            "end": 397
+          },
+          {
+            "line": 85,
+            "start": 477,
+            "end": 479
+          },
+          {
+            "line": 85,
+            "start": 565,
+            "end": 567
+          },
+          {
+            "line": 86,
+            "start": 0,
+            "end": 2
+          },
+          {
+            "line": 86,
+            "start": 143,
+            "end": 145
+          },
+          {
+            "line": 86,
+            "start": 200,
+            "end": 202
+          },
+          {
+            "line": 86,
+            "start": 244,
+            "end": 246
+          },
+          {
+            "line": 86,
+            "start": 410,
+            "end": 412
+          },
+          {
+            "line": 86,
+            "start": 432,
+            "end": 434
+          },
+          {
+            "line": 87,
+            "start": 43,
+            "end": 45
+          },
+          {
+            "line": 87,
+            "start": 64,
+            "end": 66
+          },
+          {
+            "line": 88,
+            "start": 0,
+            "end": 2
+          },
+          {
+            "line": 88,
+            "start": 196,
+            "end": 198
+          },
+          {
+            "line": 88,
+            "start": 238,
+            "end": 240
+          },
+          {
+            "line": 88,
+            "start": 264,
+            "end": 305
+          },
+          {
+            "line": 89,
+            "start": 55,
+            "end": 57
+          },
+          {
+            "line": 90,
+            "start": 0,
+            "end": 2
+          }
+        ]
+      },
+      "turns": [
+        {
+          "id": "LK-001",
+          "role": "C",
+          "la": [
+            {
+              "line": 74,
+              "start": 0,
+              "end": 201
+            }
+          ],
+          "pl": [
+            {
+              "line": 73,
+              "start": 0,
+              "end": 139
+            }
+          ],
+          "reviewStatus": "BOUNDARY_RECONCILED_CONTENT_REVIEW_PENDING",
+          "issues": []
+        },
+        {
+          "id": "LK-002",
+          "role": "J",
+          "la": [
+            {
+              "line": 74,
+              "start": 203,
+              "end": 239
+            }
+          ],
+          "pl": [
+            {
+              "line": 73,
+              "start": 141,
+              "end": 188
+            }
+          ],
+          "reviewStatus": "BOUNDARY_RECONCILED_CONTENT_REVIEW_PENDING",
+          "issues": []
+        },
+        {
+          "id": "LK-003",
+          "role": "C",
+          "la": [
+            {
+              "line": 74,
+              "start": 241,
+              "end": 333
+            }
+          ],
+          "pl": [
+            {
+              "line": 73,
+              "start": 190,
+              "end": 282
+            }
+          ],
+          "reviewStatus": "BOUNDARY_RECONCILED_CONTENT_REVIEW_PENDING",
+          "issues": []
+        },
+        {
+          "id": "LK-004",
+          "role": "J",
+          "la": [
+            {
+              "line": 74,
+              "start": 335,
+              "end": 423
+            }
+          ],
+          "pl": [
+            {
+              "line": 73,
+              "start": 284,
+              "end": 385
+            }
+          ],
+          "reviewStatus": "BOUNDARY_RECONCILED_CONTENT_REVIEW_PENDING",
+          "issues": []
+        },
+        {
+          "id": "LK-005",
+          "role": "C",
+          "la": [
+            {
+              "line": 74,
+              "start": 425,
+              "end": 705
+            }
+          ],
+          "pl": [
+            {
+              "line": 73,
+              "start": 387,
+              "end": 634
+            }
+          ],
+          "reviewStatus": "BOUNDARY_RECONCILED_CONTENT_REVIEW_PENDING",
+          "issues": [
+            "Lk 22:46 no space after J marker"
+          ]
+        },
+        {
+          "id": "LK-006",
+          "role": "J",
+          "la": [
+            {
+              "line": 74,
+              "start": 707,
+              "end": 766
+            }
+          ],
+          "pl": [
+            {
+              "line": 73,
+              "start": 636,
+              "end": 707
+            }
+          ],
+          "reviewStatus": "BOUNDARY_RECONCILED_CONTENT_REVIEW_PENDING",
+          "issues": [
+            "Lk 22:46 no space after J marker"
+          ]
+        },
+        {
+          "id": "LK-007",
+          "role": "C",
+          "la": [
+            {
+              "line": 74,
+              "start": 768,
+              "end": 927
+            }
+          ],
+          "pl": [
+            {
+              "line": 74,
+              "start": 2,
+              "end": 162
+            }
+          ],
+          "reviewStatus": "BOUNDARY_RECONCILED_CONTENT_REVIEW_PENDING",
+          "issues": []
+        },
+        {
+          "id": "LK-008",
+          "role": "J",
+          "la": [
+            {
+              "line": 74,
+              "start": 929,
+              "end": 966
+            }
+          ],
+          "pl": [
+            {
+              "line": 74,
+              "start": 164,
+              "end": 215
+            }
+          ],
+          "reviewStatus": "BOUNDARY_RECONCILED_CONTENT_REVIEW_PENDING",
+          "issues": []
+        },
+        {
+          "id": "LK-009",
+          "role": "C",
+          "la": [
+            {
+              "line": 74,
+              "start": 968,
+              "end": 1043
+            }
+          ],
+          "pl": [
+            {
+              "line": 74,
+              "start": 217,
+              "end": 284
+            }
+          ],
+          "reviewStatus": "BOUNDARY_RECONCILED_CONTENT_REVIEW_PENDING",
+          "issues": []
+        },
+        {
+          "id": "LK-010",
+          "role": "S",
+          "la": [
+            {
+              "line": 74,
+              "start": 1045,
+              "end": 1079
+            }
+          ],
+          "pl": [
+            {
+              "line": 74,
+              "start": 286,
+              "end": 320
+            }
+          ],
+          "reviewStatus": "BOUNDARY_RECONCILED_CONTENT_REVIEW_PENDING",
+          "issues": []
+        },
+        {
+          "id": "LK-011",
+          "role": "C",
+          "la": [
+            {
+              "line": 74,
+              "start": 1081,
+              "end": 1205
+            }
+          ],
+          "pl": [
+            {
+              "line": 74,
+              "start": 322,
+              "end": 423
+            }
+          ],
+          "reviewStatus": "BOUNDARY_RECONCILED_CONTENT_REVIEW_PENDING",
+          "issues": [
+            "Lk 22:51 source S mislabels Christ"
+          ]
+        },
+        {
+          "id": "LK-012",
+          "role": "J",
+          "la": [
+            {
+              "line": 74,
+              "start": 1207,
+              "end": 1226
+            }
+          ],
+          "pl": [
+            {
+              "line": 74,
+              "start": 425,
+              "end": 447
+            }
+          ],
+          "reviewStatus": "BOUNDARY_RECONCILED_CONTENT_REVIEW_PENDING",
+          "issues": [
+            "Lk 22:51 source S mislabels Christ"
+          ]
+        },
+        {
+          "id": "LK-013",
+          "role": "C",
+          "la": [
+            {
+              "line": 74,
+              "start": 1228,
+              "end": 1378
+            }
+          ],
+          "pl": [
+            {
+              "line": 74,
+              "start": 449,
+              "end": 599
+            }
+          ],
+          "reviewStatus": "BOUNDARY_RECONCILED_CONTENT_REVIEW_PENDING",
+          "issues": []
+        },
+        {
+          "id": "LK-014",
+          "role": "J",
+          "la": [
+            {
+              "line": 74,
+              "start": 1380,
+              "end": 1548
+            }
+          ],
+          "pl": [
+            {
+              "line": 74,
+              "start": 601,
+              "end": 766
+            }
+          ],
+          "reviewStatus": "BOUNDARY_RECONCILED_CONTENT_REVIEW_PENDING",
+          "issues": []
+        },
+        {
+          "id": "LK-015",
+          "role": "C",
+          "la": [
+            {
+              "line": 74,
+              "start": 1550,
+              "end": 1823
+            }
+          ],
+          "pl": [
+            {
+              "line": 76,
+              "start": 2,
+              "end": 279
+            }
+          ],
+          "reviewStatus": "BOUNDARY_RECONCILED_CONTENT_REVIEW_PENDING",
+          "issues": []
+        },
+        {
+          "id": "LK-016",
+          "role": "S",
+          "la": [
+            {
+              "line": 74,
+              "start": 1825,
+              "end": 1848
+            }
+          ],
+          "pl": [
+            {
+              "line": 76,
+              "start": 281,
+              "end": 299
+            }
+          ],
+          "reviewStatus": "BOUNDARY_RECONCILED_CONTENT_REVIEW_PENDING",
+          "issues": []
+        },
+        {
+          "id": "LK-017",
+          "role": "C",
+          "la": [
+            {
+              "line": 74,
+              "start": 1850,
+              "end": 1880
+            }
+          ],
+          "pl": [
+            {
+              "line": 76,
+              "start": 301,
+              "end": 329
+            }
+          ],
+          "reviewStatus": "BOUNDARY_RECONCILED_CONTENT_REVIEW_PENDING",
+          "issues": []
+        },
+        {
+          "id": "LK-018",
+          "role": "S",
+          "la": [
+            {
+              "line": 74,
+              "start": 1882,
+              "end": 1907
+            }
+          ],
+          "pl": [
+            {
+              "line": 76,
+              "start": 331,
+              "end": 356
+            }
+          ],
+          "reviewStatus": "BOUNDARY_RECONCILED_CONTENT_REVIEW_PENDING",
+          "issues": []
+        },
+        {
+          "id": "LK-019",
+          "role": "C",
+          "la": [
+            {
+              "line": 74,
+              "start": 1909,
+              "end": 1952
+            }
+          ],
+          "pl": [
+            {
+              "line": 76,
+              "start": 358,
+              "end": 406
+            }
+          ],
+          "reviewStatus": "BOUNDARY_RECONCILED_CONTENT_REVIEW_PENDING",
+          "issues": []
+        },
+        {
+          "id": "LK-020",
+          "role": "S",
+          "la": [
+            {
+              "line": 74,
+              "start": 1954,
+              "end": 1974
+            }
+          ],
+          "pl": [
+            {
+              "line": 76,
+              "start": 408,
+              "end": 435
+            }
+          ],
+          "reviewStatus": "BOUNDARY_RECONCILED_CONTENT_REVIEW_PENDING",
+          "issues": []
+        },
+        {
+          "id": "LK-021",
+          "role": "C",
+          "la": [
+            {
+              "line": 74,
+              "start": 1976,
+              "end": 1994
+            }
+          ],
+          "pl": [
+            {
+              "line": 76,
+              "start": 437,
+              "end": 453
+            }
+          ],
+          "reviewStatus": "BOUNDARY_RECONCILED_CONTENT_REVIEW_PENDING",
+          "issues": []
+        },
+        {
+          "id": "LK-022",
+          "role": "S",
+          "la": [
+            {
+              "line": 74,
+              "start": 1996,
+              "end": 2014
+            }
+          ],
+          "pl": [
+            {
+              "line": 76,
+              "start": 455,
+              "end": 480
+            }
+          ],
+          "reviewStatus": "BOUNDARY_RECONCILED_CONTENT_REVIEW_PENDING",
+          "issues": []
+        },
+        {
+          "id": "LK-023",
+          "role": "C",
+          "la": [
+            {
+              "line": 74,
+              "start": 2016,
+              "end": 2088
+            }
+          ],
+          "pl": [
+            {
+              "line": 76,
+              "start": 482,
+              "end": 547
+            }
+          ],
+          "reviewStatus": "BOUNDARY_RECONCILED_CONTENT_REVIEW_PENDING",
+          "issues": []
+        },
+        {
+          "id": "LK-024",
+          "role": "S",
+          "la": [
+            {
+              "line": 74,
+              "start": 2090,
+              "end": 2139
+            }
+          ],
+          "pl": [
+            {
+              "line": 76,
+              "start": 549,
+              "end": 600
+            }
+          ],
+          "reviewStatus": "BOUNDARY_RECONCILED_CONTENT_REVIEW_PENDING",
+          "issues": []
+        },
+        {
+          "id": "LK-025",
+          "role": "C",
+          "la": [
+            {
+              "line": 74,
+              "start": 2141,
+              "end": 2157
+            }
+          ],
+          "pl": [
+            {
+              "line": 76,
+              "start": 602,
+              "end": 618
+            }
+          ],
+          "reviewStatus": "BOUNDARY_RECONCILED_CONTENT_REVIEW_PENDING",
+          "issues": []
+        },
+        {
+          "id": "LK-026",
+          "role": "S",
+          "la": [
+            {
+              "line": 74,
+              "start": 2159,
+              "end": 2186
+            }
+          ],
+          "pl": [
+            {
+              "line": 76,
+              "start": 620,
+              "end": 654
+            }
+          ],
+          "reviewStatus": "BOUNDARY_RECONCILED_CONTENT_REVIEW_PENDING",
+          "issues": []
+        },
+        {
+          "id": "LK-027",
+          "role": "C",
+          "la": [
+            {
+              "line": 74,
+              "start": 2188,
+              "end": 2548
+            }
+          ],
+          "pl": [
+            {
+              "line": 76,
+              "start": 656,
+              "end": 902
+            },
+            {
+              "line": 77,
+              "start": 0,
+              "end": 111
+            }
+          ],
+          "reviewStatus": "BOUNDARY_RECONCILED_CONTENT_REVIEW_PENDING",
+          "issues": []
+        },
+        {
+          "id": "LK-028",
+          "role": "S",
+          "la": [
+            {
+              "line": 74,
+              "start": 2550,
+              "end": 2591
+            }
+          ],
+          "pl": [
+            {
+              "line": 77,
+              "start": 113,
+              "end": 141
+            }
+          ],
+          "reviewStatus": "BOUNDARY_RECONCILED_CONTENT_REVIEW_PENDING",
+          "issues": []
+        },
+        {
+          "id": "LK-029",
+          "role": "C",
+          "la": [
+            {
+              "line": 74,
+              "start": 2593,
+              "end": 2772
+            }
+          ],
+          "pl": [
+            {
+              "line": 77,
+              "start": 143,
+              "end": 192
+            },
+            {
+              "line": 78,
+              "start": 0,
+              "end": 118
+            }
+          ],
+          "reviewStatus": "BOUNDARY_RECONCILED_CONTENT_REVIEW_PENDING",
+          "issues": []
+        },
+        {
+          "id": "LK-030",
+          "role": "S",
+          "la": [
+            {
+              "line": 74,
+              "start": 2774,
+              "end": 2805
+            }
+          ],
+          "pl": [
+            {
+              "line": 78,
+              "start": 120,
+              "end": 162
+            }
+          ],
+          "reviewStatus": "BOUNDARY_RECONCILED_CONTENT_REVIEW_PENDING",
+          "issues": []
+        },
+        {
+          "id": "LK-031",
+          "role": "C",
+          "la": [
+            {
+              "line": 74,
+              "start": 2807,
+              "end": 2822
+            }
+          ],
+          "pl": [
+            {
+              "line": 78,
+              "start": 164,
+              "end": 177
+            }
+          ],
+          "reviewStatus": "BOUNDARY_RECONCILED_CONTENT_REVIEW_PENDING",
+          "issues": []
+        },
+        {
+          "id": "LK-032",
+          "role": "J",
+          "la": [
+            {
+              "line": 74,
+              "start": 2824,
+              "end": 2994
+            }
+          ],
+          "pl": [
+            {
+              "line": 78,
+              "start": 179,
+              "end": 340
+            }
+          ],
+          "reviewStatus": "BOUNDARY_RECONCILED_CONTENT_REVIEW_PENDING",
+          "issues": []
+        },
+        {
+          "id": "LK-033",
+          "role": "C",
+          "la": [
+            {
+              "line": 74,
+              "start": 2996,
+              "end": 3019
+            }
+          ],
+          "pl": [
+            {
+              "line": 78,
+              "start": 342,
+              "end": 375
+            }
+          ],
+          "reviewStatus": "BOUNDARY_RECONCILED_CONTENT_REVIEW_PENDING",
+          "issues": []
+        },
+        {
+          "id": "LK-034",
+          "role": "S",
+          "la": [
+            {
+              "line": 74,
+              "start": 3021,
+              "end": 3045
+            }
+          ],
+          "pl": [
+            {
+              "line": 78,
+              "start": 377,
+              "end": 402
+            }
+          ],
+          "reviewStatus": "BOUNDARY_RECONCILED_CONTENT_REVIEW_PENDING",
+          "issues": []
+        },
+        {
+          "id": "LK-035",
+          "role": "C",
+          "la": [
+            {
+              "line": 74,
+              "start": 3047,
+              "end": 3057
+            }
+          ],
+          "pl": [
+            {
+              "line": 78,
+              "start": 404,
+              "end": 420
+            }
+          ],
+          "reviewStatus": "BOUNDARY_RECONCILED_CONTENT_REVIEW_PENDING",
+          "issues": []
+        },
+        {
+          "id": "LK-036",
+          "role": "J",
+          "la": [
+            {
+              "line": 74,
+              "start": 3059,
+              "end": 3087
+            }
+          ],
+          "pl": [
+            {
+              "line": 78,
+              "start": 422,
+              "end": 450
+            }
+          ],
+          "reviewStatus": "BOUNDARY_RECONCILED_CONTENT_REVIEW_PENDING",
+          "issues": []
+        },
+        {
+          "id": "LK-037",
+          "role": "C",
+          "la": [
+            {
+              "line": 74,
+              "start": 3089,
+              "end": 3108
+            }
+          ],
+          "pl": [
+            {
+              "line": 78,
+              "start": 452,
+              "end": 467
+            }
+          ],
+          "reviewStatus": "BOUNDARY_RECONCILED_CONTENT_REVIEW_PENDING",
+          "issues": []
+        },
+        {
+          "id": "LK-038",
+          "role": "S",
+          "la": [
+            {
+              "line": 74,
+              "start": 3110,
+              "end": 3180
+            }
+          ],
+          "pl": [
+            {
+              "line": 78,
+              "start": 469,
+              "end": 544
+            }
+          ],
+          "reviewStatus": "BOUNDARY_RECONCILED_CONTENT_REVIEW_PENDING",
+          "issues": []
+        },
+        {
+          "id": "LK-039",
+          "role": "C",
+          "la": [
+            {
+              "line": 74,
+              "start": 3182,
+              "end": 3285
+            }
+          ],
+          "pl": [
+            {
+              "line": 79,
+              "start": 2,
+              "end": 91
+            }
+          ],
+          "reviewStatus": "BOUNDARY_RECONCILED_CONTENT_REVIEW_PENDING",
+          "issues": []
+        },
+        {
+          "id": "LK-040",
+          "role": "S",
+          "la": [
+            {
+              "line": 74,
+              "start": 3287,
+              "end": 3404
+            }
+          ],
+          "pl": [
+            {
+              "line": 79,
+              "start": 93,
+              "end": 218
+            }
+          ],
+          "reviewStatus": "BOUNDARY_RECONCILED_CONTENT_REVIEW_PENDING",
+          "issues": []
+        },
+        {
+          "id": "LK-041",
+          "role": "C",
+          "la": [
+            {
+              "line": 74,
+              "start": 3406,
+              "end": 3447
+            }
+          ],
+          "pl": [
+            {
+              "line": 79,
+              "start": 220,
+              "end": 248
+            }
+          ],
+          "reviewStatus": "BOUNDARY_RECONCILED_CONTENT_REVIEW_PENDING",
+          "issues": []
+        },
+        {
+          "id": "LK-042",
+          "role": "S",
+          "la": [
+            {
+              "line": 74,
+              "start": 3449,
+              "end": 3470
+            }
+          ],
+          "pl": [
+            {
+              "line": 79,
+              "start": 250,
+              "end": 275
+            }
+          ],
+          "reviewStatus": "BOUNDARY_RECONCILED_CONTENT_REVIEW_PENDING",
+          "issues": []
+        },
+        {
+          "id": "LK-043",
+          "role": "C",
+          "la": [
+            {
+              "line": 74,
+              "start": 3472,
+              "end": 3498
+            }
+          ],
+          "pl": [
+            {
+              "line": 79,
+              "start": 277,
+              "end": 303
+            }
+          ],
+          "reviewStatus": "BOUNDARY_RECONCILED_CONTENT_REVIEW_PENDING",
+          "issues": []
+        },
+        {
+          "id": "LK-044",
+          "role": "J",
+          "la": [
+            {
+              "line": 74,
+              "start": 3500,
+              "end": 3511
+            }
+          ],
+          "pl": [
+            {
+              "line": 79,
+              "start": 305,
+              "end": 318
+            }
+          ],
+          "reviewStatus": "BOUNDARY_RECONCILED_CONTENT_REVIEW_PENDING",
+          "issues": []
+        },
+        {
+          "id": "LK-045",
+          "role": "C",
+          "la": [
+            {
+              "line": 74,
+              "start": 3513,
+              "end": 3567
+            }
+          ],
+          "pl": [
+            {
+              "line": 79,
+              "start": 320,
+              "end": 375
+            }
+          ],
+          "reviewStatus": "BOUNDARY_RECONCILED_CONTENT_REVIEW_PENDING",
+          "issues": []
+        },
+        {
+          "id": "LK-046",
+          "role": "S",
+          "la": [
+            {
+              "line": 74,
+              "start": 3569,
+              "end": 3605
+            }
+          ],
+          "pl": [
+            {
+              "line": 79,
+              "start": 377,
+              "end": 420
+            }
+          ],
+          "reviewStatus": "BOUNDARY_RECONCILED_CONTENT_REVIEW_PENDING",
+          "issues": []
+        },
+        {
+          "id": "LK-047",
+          "role": "C",
+          "la": [
+            {
+              "line": 74,
+              "start": 3607,
+              "end": 3641
+            }
+          ],
+          "pl": [
+            {
+              "line": 79,
+              "start": 422,
+              "end": 449
+            }
+          ],
+          "reviewStatus": "BOUNDARY_RECONCILED_CONTENT_REVIEW_PENDING",
+          "issues": []
+        },
+        {
+          "id": "LK-048",
+          "role": "S",
+          "la": [
+            {
+              "line": 74,
+              "start": 3643,
+              "end": 3722
+            }
+          ],
+          "pl": [
+            {
+              "line": 79,
+              "start": 451,
+              "end": 518
+            }
+          ],
+          "reviewStatus": "BOUNDARY_RECONCILED_CONTENT_REVIEW_PENDING",
+          "issues": []
+        },
+        {
+          "id": "LK-049",
+          "role": "C",
+          "la": [
+            {
+              "line": 74,
+              "start": 3724,
+              "end": 4507
+            }
+          ],
+          "pl": [
+            {
+              "line": 80,
+              "start": 2,
+              "end": 701
+            },
+            {
+              "line": 81,
+              "start": 0,
+              "end": 82
+            }
+          ],
+          "reviewStatus": "BOUNDARY_RECONCILED_CONTENT_REVIEW_PENDING",
+          "issues": []
+        },
+        {
+          "id": "LK-050",
+          "role": "S",
+          "la": [
+            {
+              "line": 74,
+              "start": 4509,
+              "end": 4790
+            }
+          ],
+          "pl": [
+            {
+              "line": 81,
+              "start": 84,
+              "end": 368
+            }
+          ],
+          "reviewStatus": "BOUNDARY_RECONCILED_CONTENT_REVIEW_PENDING",
+          "issues": []
+        },
+        {
+          "id": "LK-051",
+          "role": "C",
+          "la": [
+            {
+              "line": 74,
+              "start": 4792,
+              "end": 4899
+            }
+          ],
+          "pl": [
+            {
+              "line": 82,
+              "start": 2,
+              "end": 93
+            }
+          ],
+          "reviewStatus": "BOUNDARY_RECONCILED_CONTENT_REVIEW_PENDING",
+          "issues": []
+        },
+        {
+          "id": "LK-052",
+          "role": "S",
+          "la": [
+            {
+              "line": 74,
+              "start": 4901,
+              "end": 4941
+            }
+          ],
+          "pl": [
+            {
+              "line": 82,
+              "start": 95,
+              "end": 130
+            }
+          ],
+          "reviewStatus": "BOUNDARY_RECONCILED_CONTENT_REVIEW_PENDING",
+          "issues": []
+        },
+        {
+          "id": "LK-053",
+          "role": "C",
+          "la": [
+            {
+              "line": 74,
+              "start": 4943,
+              "end": 5130
+            }
+          ],
+          "pl": [
+            {
+              "line": 82,
+              "start": 132,
+              "end": 212
+            },
+            {
+              "line": 83,
+              "start": 0,
+              "end": 82
+            }
+          ],
+          "reviewStatus": "BOUNDARY_RECONCILED_CONTENT_REVIEW_PENDING",
+          "issues": []
+        },
+        {
+          "id": "LK-054",
+          "role": "S",
+          "la": [
+            {
+              "line": 74,
+              "start": 5132,
+              "end": 5159
+            }
+          ],
+          "pl": [
+            {
+              "line": 83,
+              "start": 84,
+              "end": 108
+            }
+          ],
+          "reviewStatus": "BOUNDARY_RECONCILED_CONTENT_REVIEW_PENDING",
+          "issues": []
+        },
+        {
+          "id": "LK-055",
+          "role": "C",
+          "la": [
+            {
+              "line": 74,
+              "start": 5161,
+              "end": 5196
+            }
+          ],
+          "pl": [
+            {
+              "line": 83,
+              "start": 110,
+              "end": 145
+            }
+          ],
+          "reviewStatus": "BOUNDARY_RECONCILED_CONTENT_REVIEW_PENDING",
+          "issues": []
+        },
+        {
+          "id": "LK-056",
+          "role": "S",
+          "la": [
+            {
+              "line": 74,
+              "start": 5198,
+              "end": 5296
+            }
+          ],
+          "pl": [
+            {
+              "line": 83,
+              "start": 147,
+              "end": 244
+            }
+          ],
+          "reviewStatus": "BOUNDARY_RECONCILED_CONTENT_REVIEW_PENDING",
+          "issues": []
+        },
+        {
+          "id": "LK-057",
+          "role": "C",
+          "la": [
+            {
+              "line": 74,
+              "start": 5298,
+              "end": 5845
+            }
+          ],
+          "pl": [
+            {
+              "line": 83,
+              "start": 246,
+              "end": 502
+            },
+            {
+              "line": 84,
+              "start": 0,
+              "end": 234
+            }
+          ],
+          "reviewStatus": "BOUNDARY_RECONCILED_CONTENT_REVIEW_PENDING",
+          "issues": []
+        },
+        {
+          "id": "LK-058",
+          "role": "J",
+          "la": [
+            {
+              "line": 74,
+              "start": 5847,
+              "end": 6195
+            }
+          ],
+          "pl": [
+            {
+              "line": 84,
+              "start": 236,
+              "end": 601
+            }
+          ],
+          "reviewStatus": "BOUNDARY_RECONCILED_CONTENT_REVIEW_PENDING",
+          "issues": []
+        },
+        {
+          "id": "LK-059",
+          "role": "C",
+          "la": [
+            {
+              "line": 74,
+              "start": 6197,
+              "end": 6411
+            }
+          ],
+          "pl": [
+            {
+              "line": 85,
+              "start": 2,
+              "end": 218
+            }
+          ],
+          "reviewStatus": "BOUNDARY_RECONCILED_CONTENT_REVIEW_PENDING",
+          "issues": []
+        },
+        {
+          "id": "LK-060",
+          "role": "J",
+          "la": [
+            {
+              "line": 74,
+              "start": 6413,
+              "end": 6467
+            }
+          ],
+          "pl": [
+            {
+              "line": 85,
+              "start": 220,
+              "end": 265
+            }
+          ],
+          "reviewStatus": "BOUNDARY_RECONCILED_CONTENT_REVIEW_PENDING",
+          "issues": []
+        },
+        {
+          "id": "LK-061",
+          "role": "C",
+          "la": [
+            {
+              "line": 74,
+              "start": 6469,
+              "end": 6595
+            }
+          ],
+          "pl": [
+            {
+              "line": 85,
+              "start": 267,
+              "end": 395
+            }
+          ],
+          "reviewStatus": "BOUNDARY_RECONCILED_CONTENT_REVIEW_PENDING",
+          "issues": []
+        },
+        {
+          "id": "LK-062",
+          "role": "S",
+          "la": [
+            {
+              "line": 74,
+              "start": 6597,
+              "end": 6669
+            }
+          ],
+          "pl": [
+            {
+              "line": 85,
+              "start": 397,
+              "end": 477
+            }
+          ],
+          "reviewStatus": "BOUNDARY_RECONCILED_CONTENT_REVIEW_PENDING",
+          "issues": []
+        },
+        {
+          "id": "LK-063",
+          "role": "C",
+          "la": [
+            {
+              "line": 74,
+              "start": 6671,
+              "end": 6753
+            }
+          ],
+          "pl": [
+            {
+              "line": 85,
+              "start": 479,
+              "end": 565
+            }
+          ],
+          "reviewStatus": "BOUNDARY_RECONCILED_CONTENT_REVIEW_PENDING",
+          "issues": []
+        },
+        {
+          "id": "LK-064",
+          "role": "S",
+          "la": [
+            {
+              "line": 74,
+              "start": 6755,
+              "end": 6794
+            }
+          ],
+          "pl": [
+            {
+              "line": 85,
+              "start": 567,
+              "end": 623
+            }
+          ],
+          "reviewStatus": "BOUNDARY_RECONCILED_CONTENT_REVIEW_PENDING",
+          "issues": []
+        },
+        {
+          "id": "LK-065",
+          "role": "C",
+          "la": [
+            {
+              "line": 74,
+              "start": 6796,
+              "end": 6978
+            }
+          ],
+          "pl": [
+            {
+              "line": 86,
+              "start": 2,
+              "end": 143
+            }
+          ],
+          "reviewStatus": "BOUNDARY_RECONCILED_CONTENT_REVIEW_PENDING",
+          "issues": []
+        },
+        {
+          "id": "LK-066",
+          "role": "S",
+          "la": [
+            {
+              "line": 74,
+              "start": 6980,
+              "end": 7031
+            }
+          ],
+          "pl": [
+            {
+              "line": 86,
+              "start": 145,
+              "end": 200
+            }
+          ],
+          "reviewStatus": "BOUNDARY_RECONCILED_CONTENT_REVIEW_PENDING",
+          "issues": []
+        },
+        {
+          "id": "LK-067",
+          "role": "C",
+          "la": [
+            {
+              "line": 74,
+              "start": 7033,
+              "end": 7081
+            }
+          ],
+          "pl": [
+            {
+              "line": 86,
+              "start": 202,
+              "end": 244
+            }
+          ],
+          "reviewStatus": "BOUNDARY_RECONCILED_CONTENT_REVIEW_PENDING",
+          "issues": []
+        },
+        {
+          "id": "LK-068",
+          "role": "S",
+          "la": [
+            {
+              "line": 74,
+              "start": 7083,
+              "end": 7211
+            }
+          ],
+          "pl": [
+            {
+              "line": 86,
+              "start": 246,
+              "end": 410
+            }
+          ],
+          "reviewStatus": "BOUNDARY_RECONCILED_CONTENT_REVIEW_PENDING",
+          "issues": []
+        },
+        {
+          "id": "LK-069",
+          "role": "C",
+          "la": [
+            {
+              "line": 74,
+              "start": 7213,
+              "end": 7235
+            }
+          ],
+          "pl": [
+            {
+              "line": 86,
+              "start": 412,
+              "end": 432
+            }
+          ],
+          "reviewStatus": "BOUNDARY_RECONCILED_CONTENT_REVIEW_PENDING",
+          "issues": []
+        },
+        {
+          "id": "LK-070",
+          "role": "S",
+          "la": [
+            {
+              "line": 74,
+              "start": 7237,
+              "end": 7287
+            }
+          ],
+          "pl": [
+            {
+              "line": 86,
+              "start": 434,
+              "end": 453
+            },
+            {
+              "line": 87,
+              "start": 0,
+              "end": 43
+            }
+          ],
+          "reviewStatus": "BOUNDARY_RECONCILED_CONTENT_REVIEW_PENDING",
+          "issues": []
+        },
+        {
+          "id": "LK-071",
+          "role": "C",
+          "la": [
+            {
+              "line": 74,
+              "start": 7289,
+              "end": 7311
+            }
+          ],
+          "pl": [
+            {
+              "line": 87,
+              "start": 45,
+              "end": 64
+            }
+          ],
+          "reviewStatus": "BOUNDARY_RECONCILED_CONTENT_REVIEW_PENDING",
+          "issues": []
+        },
+        {
+          "id": "LK-072",
+          "role": "J",
+          "la": [
+            {
+              "line": 74,
+              "start": 7313,
+              "end": 7361
+            }
+          ],
+          "pl": [
+            {
+              "line": 87,
+              "start": 66,
+              "end": 120
+            }
+          ],
+          "reviewStatus": "BOUNDARY_RECONCILED_CONTENT_REVIEW_PENDING",
+          "issues": []
+        },
+        {
+          "id": "LK-073",
+          "role": "C",
+          "la": [
+            {
+              "line": 74,
+              "start": 7363,
+              "end": 7549
+            }
+          ],
+          "pl": [
+            {
+              "line": 88,
+              "start": 2,
+              "end": 196
+            }
+          ],
+          "reviewStatus": "BOUNDARY_RECONCILED_CONTENT_REVIEW_PENDING",
+          "issues": []
+        },
+        {
+          "id": "LK-074",
+          "role": "J",
+          "la": [
+            {
+              "line": 74,
+              "start": 7551,
+              "end": 7597
+            }
+          ],
+          "pl": [
+            {
+              "line": 88,
+              "start": 198,
+              "end": 238
+            }
+          ],
+          "reviewStatus": "BOUNDARY_RECONCILED_CONTENT_REVIEW_PENDING",
+          "issues": []
+        },
+        {
+          "id": "LK-075",
+          "role": "C",
+          "la": [
+            {
+              "line": 74,
+              "start": 7599,
+              "end": 7627
+            }
+          ],
+          "pl": [
+            {
+              "line": 88,
+              "start": 240,
+              "end": 264
+            }
+          ],
+          "reviewStatus": "BOUNDARY_RECONCILED_CONTENT_REVIEW_PENDING",
+          "issues": []
+        },
+        {
+          "id": "LK-076",
+          "role": "PAUSE",
+          "la": [],
+          "pl": [],
+          "reviewStatus": "CUE_CANDIDATE",
+          "issues": [],
+          "verse": "Lk 23:46",
+          "posture": "KNEEL",
+          "resume": "MANUAL"
+        },
+        {
+          "id": "LK-077",
+          "role": "C",
+          "la": [
+            {
+              "line": 74,
+              "start": 7672,
+              "end": 7742
+            }
+          ],
+          "pl": [
+            {
+              "line": 89,
+              "start": 0,
+              "end": 55
+            }
+          ],
+          "reviewStatus": "BOUNDARY_RECONCILED_CONTENT_REVIEW_PENDING",
+          "issues": []
+        },
+        {
+          "id": "LK-078",
+          "role": "S",
+          "la": [
+            {
+              "line": 74,
+              "start": 7744,
+              "end": 7772
+            }
+          ],
+          "pl": [
+            {
+              "line": 89,
+              "start": 57,
+              "end": 95
+            }
+          ],
+          "reviewStatus": "BOUNDARY_RECONCILED_CONTENT_REVIEW_PENDING",
+          "issues": []
+        },
+        {
+          "id": "LK-079",
+          "role": "C",
+          "la": [
+            {
+              "line": 74,
+              "start": 7774,
+              "end": 7999
+            },
+            {
+              "line": 83,
+              "start": 0,
+              "end": 330
+            }
+          ],
+          "pl": [
+            {
+              "line": 90,
+              "start": 2,
+              "end": 232
+            },
+            {
+              "line": 99,
+              "start": 0,
+              "end": 326
+            }
+          ],
+          "reviewStatus": "BOUNDARY_RECONCILED_CONTENT_REVIEW_PENDING",
+          "issues": []
+        }
+      ]
+    }
+  ]
+}
