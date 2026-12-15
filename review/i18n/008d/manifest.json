@@ -1,0 +1,57 @@
+{
+  "phase": "008D",
+  "productionApproved": false,
+  "baseline": "Ad-Orientem-AO-I18N-008C2-review.zip",
+  "baselineSha256": "8f2e6579354e630364e6238d10a006dcb0b113ea77b5153a49e3fbf3438012a8",
+  "donor": "app/src/mass/mass-ordinary.data.js",
+  "donorSha256": "176b7e447e4a4643a303a2c8d0204f90ee141d43c7f00bf5cc975700011a0058",
+  "sourceTree": "aa9bba1c4f661ea27c0a003591f91d2b9773c655",
+  "witnesses": [
+    {
+      "path": "Ordo/Ordo.txt",
+      "sha": "19fb6fd79ad6a5e0635f01bd8d293386cccc72b4",
+      "note": "Continuous Ordinary; section markers not a bracket-key dictionary."
+    },
+    {
+      "path": "Ordo/Communio.txt",
+      "sha": "7d2ab8d7da08f84ddd3c9e54a871e9df539a8f06",
+      "note": "Contains explicit pre-1962 optional Confiteor distinction."
+    },
+    {
+      "path": "Ordo/Prayers.txt",
+      "sha": "7862608baf126dc991f2600d45c79c81f4f61578",
+      "note": "Duplicate Credo heading: distinguish Apostles' Creed and Mass Creed."
+    },
+    {
+      "path": "Ordo/Prefationes.txt",
+      "sha": "8140603560fb85096061095857a729b346e16ab3",
+      "note": "28 named sections including 1962 seasonal Canon variants."
+    }
+  ],
+  "qualification": {
+    "nativeBlocksPerForm": 96,
+    "lowUnits": 276,
+    "sungUnits": 280,
+    "uniqueDraftCueIds": 163,
+    "translatedFormSpecificUnits": 326,
+    "ordinaryTextPerForm": 241,
+    "remainingOrdinaryTextPerForm": 78,
+    "rubricTextPerForm": 15,
+    "dynamicProperPlaceholdersPerForm": 19,
+    "nonTextLow": 1,
+    "nonTextSung": 5,
+    "nodeAssertionsPassed": 1675,
+    "failed": 0
+  },
+  "artifact": {
+    "name": "AO-I18N-008D-ordinary-review-kit.zip",
+    "sha256": "c84503e857efbf6f8c4bab060d19c0fac883ed1050604e22917c8c3d68cb3874",
+    "files": {
+      "build-ledger.mjs": "eb86536b35c40566d9ba6acedb55aab18f53728f6b910ae3d59fd1dfdb533ecf",
+      "pl-draft.tsv": "6e7f1a64207187b981d39ae7b9898a805f673f88643769d6c12e48fc5b2ed94e",
+      "pl-native-ordinary-ledger.json": "b30c1b4abe4511c86c0e2ab4bdbaebb8db5eb763ba40eaa94bda825c511067c5"
+    }
+  },
+  "scope": "Original Polish editorial drafts mapped by native cue IDs and frozen Latin digests; source witnesses inspected only. Native reader untouched. No authoritatively approved Polish text, complete Canon, Requiem/seasonal variants, browser qualification or redistribution rights approval. 96 source blocks are not displayed LIVE cards.",
+  "next": "Complete remaining ordinary text cues and separate rubrics, then fail-closed native preview adapter and actual LIVE/Missal qualification."
+}
