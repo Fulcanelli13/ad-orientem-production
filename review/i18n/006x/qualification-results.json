@@ -1,0 +1,56 @@
+{
+  "schema": "AO_PT_006X_QUALIFICATION_V1",
+  "status": "REVIEW_ONLY",
+  "assertionsPassed": 245,
+  "assertionsFailed": 0,
+  "expectedRejections": 14,
+  "stanzas": 19,
+  "sequenceLines": 58,
+  "uniqueDraftSlots": 9,
+  "formularyDraftOccurrences": 21,
+  "scenarios": [
+    {
+      "mass": 1,
+      "draftSlots": [
+        "Introitus",
+        "Graduale",
+        "Offertorium",
+        "Communio",
+        "Defunctorum",
+        "Oratio",
+        "Sequentia"
+      ],
+      "sequenceStanzas": 19,
+      "sequenceLines": 58
+    },
+    {
+      "mass": 2,
+      "draftSlots": [
+        "Introitus",
+        "Graduale",
+        "Offertorium",
+        "Communio",
+        "Defunctorum",
+        "Postcommunio",
+        "Sequentia"
+      ],
+      "sequenceStanzas": 19,
+      "sequenceLines": 58
+    },
+    {
+      "mass": 3,
+      "draftSlots": [
+        "Introitus",
+        "Graduale",
+        "Offertorium",
+        "Communio",
+        "Defunctorum",
+        "Lectio",
+        "Sequentia"
+      ],
+      "sequenceStanzas": 19,
+      "sequenceLines": 58
+    }
+  ],
+  "scope": "Archival collation and nonactivation; no full native reader or independent translation validation."
+}
