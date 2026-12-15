@@ -1,0 +1,549 @@
+{
+  "schema": "AO_PT_VIGIL_MASS_REVIEW_V1",
+  "status": "REVIEW_ONLY",
+  "productionApproved": false,
+  "canOpenLiveSession": false,
+  "date": "2027-03-27",
+  "pins": [
+    {
+      "ref": "1766e470e44d124eca3079e84709862ee8dfc7e0",
+      "path": "web/www/missa/Latin/Tempora/Quad6-6r.txt",
+      "blob": "99bde667a9b0b2b70f5d7e50d5e7006f6483e73c"
+    },
+    {
+      "ref": "1b7fa9733e96169ae106d21fe1ba55da5a6b84c7",
+      "path": "review/integration/triduum-donor/data/presentation/reader-easter-vigil.v1.json",
+      "blob": "4dc87edc812fc62767c0bd0361969aabb9fe8603"
+    },
+    {
+      "ref": "1b7fa9733e96169ae106d21fe1ba55da5a6b84c7",
+      "path": "review/integration/triduum-donor/paschal-triduum-source-inputs.json",
+      "blob": "329d57b30eac6db306d820bca64d57ef6c87e65e"
+    },
+    {
+      "ref": "1b7fa9733e96169ae106d21fe1ba55da5a6b84c7",
+      "path": "review/integration/triduum-donor/src/mass/reader-easter-vigil.js",
+      "blob": "38739104eb49ac9bdfd105da7472f951c29dfb28"
+    },
+    {
+      "ref": "1b7fa9733e96169ae106d21fe1ba55da5a6b84c7",
+      "path": "review/integration/triduum-donor/src/mass/reader-easter-vigil-prophecy-index.js",
+      "blob": "3d694ba1ce45b8c145901e61e213538940e421de"
+    }
+  ],
+  "mass": [
+    {
+      "id": "COLLECT",
+      "latin": "Deus, qui hanc sacratíssimam noctem gloria domínicæ Resurrectiónis illústras: consérva in nova famíliæ tuæ progénie adoptiónis spíritum, quem dedísti; ut, córpore et mente renováti, puram tibi exhíbeant servitútem.",
+      "pt": "Ó Deus, que iluminais esta noite sacratíssima com a glória da Ressurreição do Senhor, conservai na nova descendência da vossa família o espírito de adopção que lhe destes, para que, renovados no corpo e no espírito, Vos prestem um serviço puro.",
+      "renderAllowed": false,
+      "status": "UNAPPROVED_LATIN_DERIVED_DRAFT",
+      "line0": 485,
+      "conclusion": {
+        "macro": "$Per eundem",
+        "pt": "Pelo mesmo Nosso Senhor Jesus Cristo, vosso Filho, que convosco vive e reina na unidade do Espírito Santo, Deus, por todos os séculos dos séculos.",
+        "amen": "Ámen.",
+        "audibleTailHeld": false
+      }
+    },
+    {
+      "id": "EPISTLE_HEADING",
+      "latin": "Lectio Epistolæ beati Pauli apostoli ad Colossenses.",
+      "pt": "Lição da Epístola do bem-aventurado Apóstolo São Paulo aos Colossenses.",
+      "renderAllowed": false,
+      "status": "UNAPPROVED_LATIN_DERIVED_DRAFT",
+      "line0": 490,
+      "conclusion": null
+    },
+    {
+      "id": "EPISTLE",
+      "latin": "Fratres: si consurrexístis cum Christo, quæ sursum sunt quǽrite, ubi Christus est in déxtera Dei sedens: quæ sursum sunt sápite, non quæ super terram. Mórtui enim estis, et vita vestra est abscóndita cum Christo in Deo. Cum Christus apparúerit, vita vestra: tunc et vos apparébitis cum ipso in glória.",
+      "pt": "Irmãos: Se ressuscitastes com Cristo, procurai as coisas do alto, onde Cristo está sentado à direita de Deus; saboreai as coisas do alto, não as da terra. Porque estais mortos, e a vossa vida está escondida com Cristo em Deus. Quando Cristo, vossa vida, aparecer, então também vós aparecereis com Ele na glória.",
+      "renderAllowed": false,
+      "status": "UNAPPROVED_LATIN_DERIVED_DRAFT",
+      "line0": 492,
+      "conclusion": null
+    },
+    {
+      "id": "ALLELUIA_VERSE",
+      "latin": "V. Confitémini Dómino, quóniam bonus: quóniam in sǽculum misericórdia eius.",
+      "pt": "Louvai o Senhor, porque é bom, porque eterna é a sua misericórdia.",
+      "renderAllowed": false,
+      "status": "UNAPPROVED_LATIN_DERIVED_DRAFT",
+      "line0": 509,
+      "conclusion": null
+    },
+    {
+      "id": "TRACT_1",
+      "latin": "V. Laudáte Dominum omnes gentes: et collaudáte eum, omnes pópuli.",
+      "pt": "Louvai o Senhor, todas as nações; louvai-O, todos os povos.",
+      "renderAllowed": false,
+      "status": "UNAPPROVED_LATIN_DERIVED_DRAFT",
+      "line0": 512,
+      "conclusion": null
+    },
+    {
+      "id": "TRACT_2",
+      "latin": "V. Quóniam confirmáta est super nos misericórdia eius: et véritas Dómini manet in ætérnum.",
+      "pt": "Porque se confirmou sobre nós a sua misericórdia, e a verdade do Senhor permanece eternamente.",
+      "renderAllowed": false,
+      "status": "UNAPPROVED_LATIN_DERIVED_DRAFT",
+      "line0": 513,
+      "conclusion": null
+    },
+    {
+      "id": "GOSPEL_HEADING",
+      "latin": "v. Sequéntia ++ sancti Evangélii secúndum Matthǽum.",
+      "pt": "Continuação ✠ do santo Evangelho segundo São Mateus.",
+      "renderAllowed": false,
+      "status": "UNAPPROVED_LATIN_DERIVED_DRAFT",
+      "line0": 528,
+      "conclusion": null
+    },
+    {
+      "id": "GOSPEL",
+      "latin": "Véspere autem sábbati, quæ lucéscit in prima sábbati, venit María Magdaléne, et áltera María vidére sepúlcrum. Et ecce terræmótus factus est magnus. Angelus enim Dómini descéndit de cælo: et accédens revólvit lápidem, et sedébat super eum: erat autem aspéctus eius sicut fulgur: et vestiméntum eius sicut nix. Præ timóre autem eius extérriti sunt custódes, et factu sunt velut mórtui. Respóndens autem Angelus, dixit muliéribus: «Nolíte timére vos: scio enim, quod Iesum, qui crucifíxus est, quǽritis: non est hic: surréxit enim, sicut dixit. Veníte, et vidéte locum, ubi pósitus erat Dóminus. Et cito eúntes dícite discípulis eius, quia surréxit et ecce præcédit vos in Galilǽam: ibi eum vidébitis. Ecce prædíxi vobis».",
+      "pt": "Ao anoitecer do sábado, quando começava a raiar o primeiro dia da semana, veio Maria Madalena e a outra Maria ver o sepulcro. E eis que houve um grande tremor de terra. Porque um Anjo do Senhor desceu do céu e, aproximando-se, removeu a pedra e sentou-se sobre ela. O seu aspecto era como o relâmpago, e a sua veste como a neve. Pelo temor dele, os guardas ficaram aterrados e tornaram-se como mortos. O Anjo, tomando a palavra, disse às mulheres: Não temais vós; sei que procurais Jesus, que foi crucificado. Não está aqui, porque ressuscitou, como disse. Vinde e vede o lugar onde estava posto o Senhor. E, indo depressa, dizei aos seus discípulos que ressuscitou; e eis que vos precede na Galileia: ali O vereis. Eis que vo-lo predisse.",
+      "renderAllowed": false,
+      "status": "UNAPPROVED_LATIN_DERIVED_DRAFT",
+      "line0": 531,
+      "conclusion": null
+    },
+    {
+      "id": "SECRET",
+      "latin": "v. Súscipe, quǽsumus, Dómine, preces pópuli tui, cum oblatiónibus hostiárum: ut paschálibus initiáta mystériis, ad æternitátis nobis medélam, te operánte, profíciant.",
+      "pt": "Recebei, Vos suplicamos, Senhor, as preces do vosso povo juntamente com as oblações das hóstias, para que, iniciadas pelos mistérios pascais, nos aproveitem, por vossa operação, para remédio da eternidade.",
+      "renderAllowed": false,
+      "status": "UNAPPROVED_LATIN_DERIVED_DRAFT",
+      "line0": 591,
+      "conclusion": {
+        "macro": "$Per Dominum",
+        "pt": "Por Nosso Senhor Jesus Cristo, vosso Filho, que convosco vive e reina na unidade do Espírito Santo, Deus, por todos os séculos dos séculos.",
+        "amen": "Ámen.",
+        "audibleTailHeld": true
+      }
+    },
+    {
+      "id": "POSTCOMMUNION",
+      "latin": "Spíritum nobis, Dómine, tuæ caritátis infúnde: ut, quos sacraméntis Paschálibus satiásti tua fácias pietáte concórdes.",
+      "pt": "Infundi em nós, Senhor, o espírito da vossa caridade, para que, pela vossa piedade, façais concordes aqueles que saciastes com os sacramentos pascais.",
+      "renderAllowed": false,
+      "status": "UNAPPROVED_LATIN_DERIVED_DRAFT",
+      "line0": 792,
+      "conclusion": {
+        "macro": "$Per Dominum eiusdem",
+        "pt": "Pelo mesmo Nosso Senhor Jesus Cristo, vosso Filho, que convosco vive e reina na unidade do Espírito Santo, Deus, por todos os séculos dos séculos.",
+        "amen": "Ámen.",
+        "audibleTailHeld": false
+      }
+    }
+  ],
+  "alleluia": [
+    {
+      "id": "ALLELUIA.1",
+      "latin": "S. Allelúia.",
+      "pt": "℣. Aleluia.",
+      "renderAllowed": false,
+      "status": "UNAPPROVED_LATIN_DERIVED_DRAFT",
+      "line0": 497,
+      "pair": 1,
+      "speaker": "CELEBRANT",
+      "pitchStep": 1
+    },
+    {
+      "id": "ALLELUIA.2",
+      "latin": "C. Allelúia.",
+      "pt": "℟. Aleluia.",
+      "renderAllowed": false,
+      "status": "UNAPPROVED_LATIN_DERIVED_DRAFT",
+      "line0": 499,
+      "pair": 1,
+      "speaker": "ALL",
+      "pitchStep": 1
+    },
+    {
+      "id": "ALLELUIA.3",
+      "latin": "S. Allelúia.",
+      "pt": "℣. Aleluia.",
+      "renderAllowed": false,
+      "status": "UNAPPROVED_LATIN_DERIVED_DRAFT",
+      "line0": 501,
+      "pair": 2,
+      "speaker": "CELEBRANT",
+      "pitchStep": 2
+    },
+    {
+      "id": "ALLELUIA.4",
+      "latin": "C. Allelúia.",
+      "pt": "℟. Aleluia.",
+      "renderAllowed": false,
+      "status": "UNAPPROVED_LATIN_DERIVED_DRAFT",
+      "line0": 502,
+      "pair": 2,
+      "speaker": "ALL",
+      "pitchStep": 2
+    },
+    {
+      "id": "ALLELUIA.5",
+      "latin": "S. Allelúia.",
+      "pt": "℣. Aleluia.",
+      "renderAllowed": false,
+      "status": "UNAPPROVED_LATIN_DERIVED_DRAFT",
+      "line0": 504,
+      "pair": 3,
+      "speaker": "CELEBRANT",
+      "pitchStep": 3
+    },
+    {
+      "id": "ALLELUIA.6",
+      "latin": "C. Allelúia.",
+      "pt": "℟. Aleluia.",
+      "renderAllowed": false,
+      "status": "UNAPPROVED_LATIN_DERIVED_DRAFT",
+      "line0": 505,
+      "pair": 3,
+      "speaker": "ALL",
+      "pitchStep": 3
+    }
+  ],
+  "preface": {
+    "id": "PREFACE_PASCHAL_NIGHT",
+    "latin": "Paschalis\n℣. Vere dignum et justum est, æquum et salutáre: Te quidem, Dómine, omni témpore, sed in hac potíssimum nocte gloriósius prædicáre, cum Pascha nostrum immolátus est Christus. Ipse enim verus est Agnus, qui ábstulit peccáta mundi. Qui mortem nostram moriéndo destrúxit et vitam resurgéndo reparávit. Et ídeo cum Angelis et Archángelis, cum Thronis et Dominatiónibus cumque omni milítia cœléstis exércitus hymnum glóriæ tuæ cánimus, sine fine dicéntes:",
+    "pt": "É verdadeiramente digno e justo, equitativo e salutar celebrar-Vos, Senhor, em todo o tempo, mas mais gloriosamente nesta noite sobretudo, em que Cristo, nossa Páscoa, foi imolado. Porque Ele é o verdadeiro Cordeiro, que tirou os pecados do mundo; que, morrendo, destruiu a nossa morte e, ressuscitando, restaurou a vida. Por isso, com os Anjos e Arcanjos, com os Tronos e Dominações e com toda a milícia do exército celeste, cantamos o hino da vossa glória, dizendo sem fim:",
+    "renderAllowed": false,
+    "status": "UNAPPROVED_LATIN_DERIVED_DRAFT",
+    "sourceDayLatin": "Paschalis\n℣. Vere dignum et justum est, æquum et salutáre: Te quidem, Dómine, omni témpore, sed in hac potíssimum die gloriósius prædicáre, cum Pascha nostrum immolátus est Christus. Ipse enim verus est Agnus, qui ábstulit peccáta mundi. Qui mortem nostram moriéndo destrúxit et vitam resurgéndo reparávit. Et ídeo cum Angelis et Archángelis, cum Thronis et Dominatiónibus cumque omni milítia cœléstis exércitus hymnum glóriæ tuæ cánimus, sine fine dicéntes:",
+    "rawNightWitness": "v. Vere dignum et iustum est, æquum et salutáre, te quidem Dómine omni témpore, sed in hoc potíssimum nocte gloriósis prædicáre, cum Pascha nostrum immolátus est Christus. Ipse enim verus est Angus qui ábstulit peccáta mundi. Qui mortem nostram moriéndo destrúxit, et vitam resurgéndo reparávit. Et ídeo cum Angelis et Archángelis, cum Thronis et Dominatiónibus, cumque ómnia mílita cœléstis exércitus, hymnum glóriæ tuæ cánimus, sine fine dicéntes:",
+    "sourceLine0": 605,
+    "hold": "NOCTURNAL_CLAUSE_PROPOSAL__RAW_WITNESS_CONTAINS_TYPOS"
+  },
+  "canon": [
+    {
+      "id": "COMMUNICANTES",
+      "latin": "v. Communicántes, et noctem sacratíssimam celebrántes Resurrectiónis Dómini nostri Iesu Christi secúndum carnem: sed et memóriam venerántes, in primis gloriósæ semper Vírginis Maríæ, Genitrícis eiúsdem Dei et Dómini nostri Iesu Christi: sed et beáti Ioseph, eiúsdem Vírginis Spónsi, et beatórum Apostolórum ac Mártyrum tuórum, Petri et Pauli, Andréæ, Jacóbi, Joánnis, Thomæ, Jacóbi, Philíppi, Bartholomǽi, Matthǽi, Simónis et Tháddæi: Lini, Cleti, Cleméntis, Xysti, Cornélii, Cypriáni, Lauréntii, Chrysógoni, Joánnis et Pauli, Cosmæ et Damiáni: et ómnium Sanctórum tuórum; quorum méritis precibúsque concédas, ut in ómnibus protectiónis tuæ muniámur auxílio. (Jungit manus) Per eúndem Christum, Dóminum nostrum. Amen.",
+      "pt": "Unidos na mesma comunhão e celebrando a noite sacratíssima da Ressurreição de Nosso Senhor Jesus Cristo segundo a carne, e venerando a memória, em primeiro lugar, da gloriosa sempre Virgem Maria, Mãe do mesmo Deus e Nosso Senhor Jesus Cristo; e também do bem-aventurado José, esposo da mesma Virgem, e dos vossos bem-aventurados Apóstolos e Mártires, Pedro e Paulo, André, Tiago, João, Tomé, Tiago, Filipe, Bartolomeu, Mateus, Simão e Tadeu, Lino, Cleto, Clemente, Xisto, Cornélio, Cipriano, Lourenço, Crisógono, João e Paulo, Cosme e Damião, e de todos os vossos Santos; concedei que, pelos seus méritos e preces, sejamos em tudo amparados pelo auxílio da vossa protecção. Pelo mesmo Cristo, Nosso Senhor. Ámen.",
+      "renderAllowed": false,
+      "status": "UNAPPROVED_LATIN_DERIVED_DRAFT",
+      "line0": 619,
+      "sourceBlob": "99bde667a9b0b2b70f5d7e50d5e7006f6483e73c",
+      "rubric": "(Jungit manus)",
+      "nativeBinding": "PENDING"
+    },
+    {
+      "id": "HANC_IGITUR",
+      "latin": "v. Hanc ígitur oblatiónem servitútis nostræ, sed et cunctæ famíliæ tuæ, quam tibi offérimus pro his quoque, quos regeneráre dignátus es ex aqua, et Spíritu Sancto, tríbuens eis remissiónem ómnium peccatórum, quǽsumus Dómine, ut placátus accípias: diésque nostros in tua pace dispónas, atque ab ætérna damnatióne nos éripi, et in electórum tuórum iúbeas grege numerári. Per Christum Dóminum nostrum. Amen.",
+      "pt": "Esta oblação do nosso serviço e de toda a vossa família, que Vos oferecemos também por aqueles que Vos dignastes regenerar pela água e pelo Espírito Santo, concedendo-lhes a remissão de todos os pecados, Vos suplicamos, Senhor, que a aceiteis propício; disponde os nossos dias na vossa paz, livrai-nos da condenação eterna e mandai que sejamos contados no número dos vossos eleitos. Por Cristo, Nosso Senhor. Ámen.",
+      "renderAllowed": false,
+      "status": "UNAPPROVED_LATIN_DERIVED_DRAFT",
+      "line0": 623,
+      "sourceBlob": "99bde667a9b0b2b70f5d7e50d5e7006f6483e73c",
+      "rubric": null,
+      "nativeBinding": "PENDING"
+    }
+  ],
+  "lauds": [
+    {
+      "id": "EV-LAUDS.01",
+      "latin": "Ant. Allelúia, allelúia, allelúia.",
+      "pt": "Ant. Aleluia, aleluia, aleluia.",
+      "renderAllowed": false,
+      "status": "UNAPPROVED_LATIN_DERIVED_DRAFT",
+      "kind": "TEXT",
+      "nativeParent": "EV-LAUDS"
+    },
+    {
+      "id": "EV-LAUDS.02",
+      "latin": "Psalmus 150",
+      "pt": "Salmo 150",
+      "renderAllowed": false,
+      "status": "UNAPPROVED_LATIN_DERIVED_DRAFT",
+      "kind": "HEADING",
+      "nativeParent": "EV-LAUDS"
+    },
+    {
+      "id": "EV-LAUDS.03",
+      "latin": "Laudáte Dóminum in sanctis eius: laudáte eum in firmaménto virtútis eius.",
+      "pt": "Louvai o Senhor no seu santuário; louvai-O no firmamento do seu poder.",
+      "renderAllowed": false,
+      "status": "UNAPPROVED_LATIN_DERIVED_DRAFT",
+      "kind": "TEXT",
+      "nativeParent": "EV-LAUDS"
+    },
+    {
+      "id": "EV-LAUDS.04",
+      "latin": "Laudáte eum in virtútibus eius: laudáte eum secúndum multitúdinem magnitúdinis eius.",
+      "pt": "Louvai-O pelas suas obras poderosas; louvai-O segundo a imensidão da sua grandeza.",
+      "renderAllowed": false,
+      "status": "UNAPPROVED_LATIN_DERIVED_DRAFT",
+      "kind": "TEXT",
+      "nativeParent": "EV-LAUDS"
+    },
+    {
+      "id": "EV-LAUDS.05",
+      "latin": "Laudáte eum in sono tubæ: laudáte eum in psaltério et cíthara.",
+      "pt": "Louvai-O ao som da trombeta; louvai-O com o saltério e a cítara.",
+      "renderAllowed": false,
+      "status": "UNAPPROVED_LATIN_DERIVED_DRAFT",
+      "kind": "TEXT",
+      "nativeParent": "EV-LAUDS"
+    },
+    {
+      "id": "EV-LAUDS.06",
+      "latin": "Laudáte eum in týmpano et choro: laudáte eum in chordis et órgano.",
+      "pt": "Louvai-O com o tímpano e a dança; louvai-O com as cordas e o órgão.",
+      "renderAllowed": false,
+      "status": "UNAPPROVED_LATIN_DERIVED_DRAFT",
+      "kind": "TEXT",
+      "nativeParent": "EV-LAUDS"
+    },
+    {
+      "id": "EV-LAUDS.07",
+      "latin": "Laudáte eum in cýmbalis benesonántibus: laudáte eum in cýmbalis iubilatiónis: omnis spíritus laudet Dóminum.",
+      "pt": "Louvai-O com címbalos sonoros; louvai-O com címbalos de júbilo: todo o espírito louve o Senhor.",
+      "renderAllowed": false,
+      "status": "UNAPPROVED_LATIN_DERIVED_DRAFT",
+      "kind": "TEXT",
+      "nativeParent": "EV-LAUDS"
+    },
+    {
+      "id": "EV-LAUDS.08",
+      "latin": "℣. Glória Patri, et Fílio, et Spirítui Sancto.",
+      "pt": "℣. Glória ao Pai, e ao Filho, e ao Espírito Santo.",
+      "renderAllowed": false,
+      "status": "UNAPPROVED_LATIN_DERIVED_DRAFT",
+      "kind": "TEXT",
+      "nativeParent": "EV-LAUDS"
+    },
+    {
+      "id": "EV-LAUDS.09",
+      "latin": "℟. Sicut erat in princípio, et nunc, et semper, et in sǽcula sæculórum. Amen.",
+      "pt": "℟. Como era no princípio, agora e sempre, e por todos os séculos dos séculos. Ámen.",
+      "renderAllowed": false,
+      "status": "UNAPPROVED_LATIN_DERIVED_DRAFT",
+      "kind": "TEXT",
+      "nativeParent": "EV-LAUDS"
+    },
+    {
+      "id": "EV-LAUDS.10",
+      "latin": "Ant. Allelúia, allelúia, allelúia.",
+      "pt": "Ant. Aleluia, aleluia, aleluia.",
+      "renderAllowed": false,
+      "status": "UNAPPROVED_LATIN_DERIVED_DRAFT",
+      "kind": "TEXT",
+      "nativeParent": "EV-LAUDS"
+    },
+    {
+      "id": "EV-LAUDS.11",
+      "latin": "Marc 16:2",
+      "pt": "Mc 16:2",
+      "renderAllowed": false,
+      "status": "UNAPPROVED_LATIN_DERIVED_DRAFT",
+      "kind": "HEADING",
+      "nativeParent": "EV-LAUDS"
+    },
+    {
+      "id": "EV-LAUDS.12",
+      "latin": "Ant. Et valde mane una sabbatórum, véniunt ad monuméntum, orto iam sole, allelúia.",
+      "pt": "Ant. E muito de manhã, no primeiro dia da semana, vieram ao sepulcro, tendo já nascido o sol, aleluia.",
+      "renderAllowed": false,
+      "status": "UNAPPROVED_LATIN_DERIVED_DRAFT",
+      "kind": "TEXT",
+      "nativeParent": "EV-LAUDS"
+    },
+    {
+      "id": "EV-LAUDS.13",
+      "latin": "BENEDICTUS",
+      "pt": "BENEDICTUS",
+      "renderAllowed": false,
+      "status": "UNAPPROVED_LATIN_DERIVED_DRAFT",
+      "kind": "HEADING",
+      "nativeParent": "EV-LAUDS"
+    },
+    {
+      "id": "EV-LAUDS.14",
+      "latin": "Luc 1:68-79",
+      "pt": "Lc 1:68–79",
+      "renderAllowed": false,
+      "status": "UNAPPROVED_LATIN_DERIVED_DRAFT",
+      "kind": "HEADING",
+      "nativeParent": "EV-LAUDS"
+    },
+    {
+      "id": "EV-LAUDS.15",
+      "latin": "Benedíctus ✠ Dóminus Deus Israël: quia visitávit et fecit redemptiónem plebis suæ.",
+      "pt": "Bendito ✠ o Senhor, Deus de Israel, porque visitou e realizou a redenção do seu povo.",
+      "renderAllowed": false,
+      "status": "UNAPPROVED_LATIN_DERIVED_DRAFT",
+      "kind": "TEXT",
+      "nativeParent": "EV-LAUDS"
+    },
+    {
+      "id": "EV-LAUDS.16",
+      "latin": "Et eréxit cornu salútis nobis: in domo David púeri sui.",
+      "pt": "E suscitou-nos uma força de salvação na casa de David, seu servo.",
+      "renderAllowed": false,
+      "status": "UNAPPROVED_LATIN_DERIVED_DRAFT",
+      "kind": "TEXT",
+      "nativeParent": "EV-LAUDS"
+    },
+    {
+      "id": "EV-LAUDS.17",
+      "latin": "Sicut locútus est per os sanctórum, qui a sǽculo sunt, prophetárum eius:",
+      "pt": "Como falou pela boca dos seus santos profetas, desde os tempos antigos:",
+      "renderAllowed": false,
+      "status": "UNAPPROVED_LATIN_DERIVED_DRAFT",
+      "kind": "TEXT",
+      "nativeParent": "EV-LAUDS"
+    },
+    {
+      "id": "EV-LAUDS.18",
+      "latin": "Salútem ex inimícis nostris: et de manu ómnium, qui odérunt nos.",
+      "pt": "Salvação dos nossos inimigos e da mão de todos os que nos odeiam.",
+      "renderAllowed": false,
+      "status": "UNAPPROVED_LATIN_DERIVED_DRAFT",
+      "kind": "TEXT",
+      "nativeParent": "EV-LAUDS"
+    },
+    {
+      "id": "EV-LAUDS.19",
+      "latin": "Ad faciéndam misericórdiam cum pátribus nostris: et memorári testaménti sui sancti.",
+      "pt": "Para exercer misericórdia com os nossos pais e recordar a sua santa aliança.",
+      "renderAllowed": false,
+      "status": "UNAPPROVED_LATIN_DERIVED_DRAFT",
+      "kind": "TEXT",
+      "nativeParent": "EV-LAUDS"
+    },
+    {
+      "id": "EV-LAUDS.20",
+      "latin": "Iusiurándum, quod iurávit ad Ábraham patrem nostrum: datúrum se nobis.",
+      "pt": "O juramento que fez a Abraão, nosso pai, de nos conceder",
+      "renderAllowed": false,
+      "status": "UNAPPROVED_LATIN_DERIVED_DRAFT",
+      "kind": "TEXT",
+      "nativeParent": "EV-LAUDS"
+    },
+    {
+      "id": "EV-LAUDS.21",
+      "latin": "Ut sine timóre, de manu inimicórum nostrórum liberáti, serviámus illi.",
+      "pt": "Que, libertos da mão dos nossos inimigos, O sirvamos sem temor,",
+      "renderAllowed": false,
+      "status": "UNAPPROVED_LATIN_DERIVED_DRAFT",
+      "kind": "TEXT",
+      "nativeParent": "EV-LAUDS"
+    },
+    {
+      "id": "EV-LAUDS.22",
+      "latin": "In sanctitáte et iustítia coram ipso: ómnibus diébus nostris.",
+      "pt": "Em santidade e justiça diante d'Ele, todos os nossos dias.",
+      "renderAllowed": false,
+      "status": "UNAPPROVED_LATIN_DERIVED_DRAFT",
+      "kind": "TEXT",
+      "nativeParent": "EV-LAUDS"
+    },
+    {
+      "id": "EV-LAUDS.23",
+      "latin": "Et tu, puer, Prophéta Altíssimi vocáberis: præíbis enim ante fáciem Dómini paráre vias eius.",
+      "pt": "E tu, menino, serás chamado Profeta do Altíssimo, porque irás diante da face do Senhor preparar os seus caminhos,",
+      "renderAllowed": false,
+      "status": "UNAPPROVED_LATIN_DERIVED_DRAFT",
+      "kind": "TEXT",
+      "nativeParent": "EV-LAUDS"
+    },
+    {
+      "id": "EV-LAUDS.24",
+      "latin": "Ad dandam sciéntiam salútis plebi eius: in remissiónem peccatórum eórum.",
+      "pt": "Para dar ao seu povo o conhecimento da salvação, na remissão dos seus pecados,",
+      "renderAllowed": false,
+      "status": "UNAPPROVED_LATIN_DERIVED_DRAFT",
+      "kind": "TEXT",
+      "nativeParent": "EV-LAUDS"
+    },
+    {
+      "id": "EV-LAUDS.25",
+      "latin": "Per víscera misericórdiæ Dei nostri: in quibus visitávit nos, óriens ex alto.",
+      "pt": "Pelas entranhas da misericórdia do nosso Deus, com que nos visitou o Oriente do alto,",
+      "renderAllowed": false,
+      "status": "UNAPPROVED_LATIN_DERIVED_DRAFT",
+      "kind": "TEXT",
+      "nativeParent": "EV-LAUDS"
+    },
+    {
+      "id": "EV-LAUDS.26",
+      "latin": "Illumináre his, qui in ténebris et in umbra mortis sedent: ad dirigéndos pedes nostros in viam pacis.",
+      "pt": "Para iluminar os que estão sentados nas trevas e na sombra da morte, para dirigir os nossos pés pelo caminho da paz.",
+      "renderAllowed": false,
+      "status": "UNAPPROVED_LATIN_DERIVED_DRAFT",
+      "kind": "TEXT",
+      "nativeParent": "EV-LAUDS"
+    },
+    {
+      "id": "EV-LAUDS.27",
+      "latin": "℣. Glória Patri, et Fílio, et Spirítui Sancto.",
+      "pt": "℣. Glória ao Pai, e ao Filho, e ao Espírito Santo.",
+      "renderAllowed": false,
+      "status": "UNAPPROVED_LATIN_DERIVED_DRAFT",
+      "kind": "TEXT",
+      "nativeParent": "EV-LAUDS"
+    },
+    {
+      "id": "EV-LAUDS.28",
+      "latin": "℟. Sicut erat in princípio, et nunc, et semper, et in sǽcula sæculórum. Amen.",
+      "pt": "℟. Como era no princípio, agora e sempre, e por todos os séculos dos séculos. Ámen.",
+      "renderAllowed": false,
+      "status": "UNAPPROVED_LATIN_DERIVED_DRAFT",
+      "kind": "TEXT",
+      "nativeParent": "EV-LAUDS"
+    },
+    {
+      "id": "EV-LAUDS.29",
+      "latin": "Ant. Et valde mane una sabbatórum, véniunt ad monuméntum, orto iam sole, allelúia.",
+      "pt": "Ant. E muito de manhã, no primeiro dia da semana, vieram ao sepulcro, tendo já nascido o sol, aleluia.",
+      "renderAllowed": false,
+      "status": "UNAPPROVED_LATIN_DERIVED_DRAFT",
+      "kind": "TEXT",
+      "nativeParent": "EV-LAUDS"
+    }
+  ],
+  "dismissal": [
+    {
+      "id": "AO.SM.C0259",
+      "latin": "℣. Ite, Missa est, allelúia, allelúia.",
+      "pt": "℣. Ide, a Missa terminou, aleluia, aleluia.",
+      "renderAllowed": false,
+      "status": "UNAPPROVED_LATIN_DERIVED_DRAFT",
+      "line0": 797,
+      "witness": "V. Ite, Missa est, allelúia, allelúia."
+    },
+    {
+      "id": "AO.SM.C0260",
+      "latin": "℟. Deo grátias, allelúia, allelúia.",
+      "pt": "℟. Graças a Deus, aleluia, aleluia.",
+      "renderAllowed": false,
+      "status": "UNAPPROVED_LATIN_DERIVED_DRAFT",
+      "line0": 798,
+      "witness": "R. Deo grátias, allelúia, allelúia."
+    }
+  ],
+  "policy": {
+    "entry": "KYRIE",
+    "gloria": true,
+    "bells": "AT_GLORIA",
+    "credo": false,
+    "introit": false,
+    "offertoryAntiphon": false,
+    "lavaboDoxology": true,
+    "agnusDei": false,
+    "pax": false,
+    "quiDixisti": false,
+    "communionAntiphon": false,
+    "laudsAfterAblutions": true,
+    "finalBlessing": true,
+    "lastGospel": false,
+    "gospelLights": false
+  },
+  "holds": [
+    "Latin Vigil Proper witness is a pinned secondary source, not a fresh native resolver result. Raw nocturnal Preface has obvious transcription issues (in hoc ... nocte, Angus, gloriósis); proposed clause uses retained corrected Paschal day Preface, pending printed Missal adjudication.",
+    "Native Mass projector exercised against an explicit synthetic 30-card fixture, not a real fully compiled Mass. Lauds Portuguese attached as review-only row subdivisions of its actual native donor parent. No production renderer integration.",
+    "Gospel source rubric on lights conflicts with generic copied processional rubric; no lights is a review candidate. Full ordinary, exact Canon cues, audible Secret tail, bell timing, Scripture authority and rights still outstanding."
+  ]
+}
