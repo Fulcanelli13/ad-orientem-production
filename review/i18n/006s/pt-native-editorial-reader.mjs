@@ -37,7 +37,7 @@ export function buildNativePTEditorialReader({model,capture,readerPackage,cardMa
  const groups=new Map(readerPackage.groups.map(g=>[idsKey(g.sourceCueIds),g.key]));
  const holds=new Map(readerPackage.held.flatMap(r=>r.sourceCueIds.map(id=>[id,r.kind])));
  const variantByKey=new Map(variants.records.map(r=>[r.key,r]));
- const titleById=new Map(cardMap.rows.map(r=>[r.cardId,r.ptTitle]));
+ const titleById=new Map(cardMap.rows.map(r=>[r.cardId,r]));
  const dismissalRows=capture.filter(x=>["AO.SM.C0259","AO.SM.C0260"].includes(x.raw.id));
  const pair=dismissalRows.length===2?dismissalRows.map(r=>normalize(r.raw.latin)):null;
  // Ordinary and Benedicamus responses share wording. Match both roles together.
@@ -57,6 +57,7 @@ export function buildNativePTEditorialReader({model,capture,readerPackage,cardMa
    if(ids.some(id=>OPTIONAL.has(id)))return hold("OPTIONAL_CUSTOM_REVIEW");
    const id=ids.length===1?ids[0]:null,latin=normalize(r.raw.latin);
    if(id&&["AO.SM.C0259","AO.SM.C0260"].includes(id)){
+      if(selection.holyThursday)return hold("HOLY_THURSDAY_DISMISSAL_REVIEW","Native source fixture lacks qualified following-rite selection; do not assume ordinary dismissal.");
       const v=variantByKey.get(dismissalKey),i=id==="AO.SM.C0259"?0:1;
       if(!dismissalValid||v?.status!=="PORTUGUESE_VARIANT_CANDIDATE"||v.cueIds[i]!==id||v.lines.length!==2)return hold("DISMISSAL_VARIANT_REVIEW");
       return {status:"PROVISIONAL_VARIANT_EVIDENCE",candidate:v.lines[i].raw.replace(/^[VR]\.\s*/,""),source:v.source+":"+v.lines[i].line,variant:dismissalKey};
@@ -80,7 +81,7 @@ export function buildNativePTEditorialReader({model,capture,readerPackage,cardMa
  }
  const cards=model.cards.map(card=>({
    sectionId:card.sectionId,sourceSectionId:card.sourceSectionId??card.sectionId,originalTitle:card.title,
-   titleCandidate:model.presentationMode==="LIVE"&&!card.stateOnly?titleById.get(card.sectionId)??null:null,
+   titleCandidate:model.presentationMode==="LIVE"&&!card.stateOnly&&titleById.get(card.sectionId)?.englishTitle===card.title?titleById.get(card.sectionId).ptTitle:null,
    stateOnly:card.stateOnly===true,
    paragraphs:card.paragraphs.map(p=>{
      const r=cap.get(shape(p)),e=evidence(p,r),latin=r?.raw.latin??null,
@@ -92,5 +93,5 @@ export function buildNativePTEditorialReader({model,capture,readerPackage,cardMa
        sourceBlockId:p.sourceBlockId??null,kind:p.kind,reviewStatus:e.status,latinEvidence:latin,portugueseEvidence:e.candidate,source:e.source,note:e.note??null,variant:e.variant??null,reviewLayout:policy,authoritative:false};
    })
  }));
- return freeze({schema:"AO_PT_NATIVE_EDITORIAL_READER_V1",status:"REVIEW_ONLY",productionApproved:false,form:model.form,presentationMode:model.presentationMode,sourcePath:model.properSource,sourceStructureOwner:model.structureOwner,selection:{...selection,dismissalKey:dismissalValid?dismissalKey:null},counts,capturedMatches:matches,cards,canOpenLiveSession:false});
+ return freeze({schema:"AO_PT_NATIVE_EDITORIAL_READER_V1",status:"REVIEW_ONLY",productionApproved:false,form:model.form,presentationMode:model.presentationMode,sourcePath:model.properSource,sourceStructureOwner:model.structureOwner,selection:{...selection,dismissalKey:dismissalValid&&!selection.holyThursday?dismissalKey:null},counts,capturedMatches:matches,cards,canOpenLiveSession:false});
 }
