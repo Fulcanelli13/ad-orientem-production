@@ -1,0 +1,1727 @@
+{
+  "schema": "AO_PT_VIGIL_LITANY_REVIEW_V1",
+  "status": "REVIEW_ONLY",
+  "productionApproved": false,
+  "canOpenLiveSession": false,
+  "pins": [
+    {
+      "ref": "1b7fa9733e96169ae106d21fe1ba55da5a6b84c7",
+      "path": "review/integration/triduum-donor/data/presentation/reader-easter-vigil.v1.json",
+      "blob": "4dc87edc812fc62767c0bd0361969aabb9fe8603"
+    },
+    {
+      "ref": "1b7fa9733e96169ae106d21fe1ba55da5a6b84c7",
+      "path": "review/integration/triduum-donor/data/mass/special-days-core.v1.1.json",
+      "blob": "4089c08d5a443cc84869a7c512e7103b4f13ce07"
+    },
+    {
+      "ref": "1b7fa9733e96169ae106d21fe1ba55da5a6b84c7",
+      "path": "review/integration/triduum-donor/src/mass/reader-easter-vigil.js",
+      "blob": "38739104eb49ac9bdfd105da7472f951c29dfb28"
+    },
+    {
+      "ref": "1b7fa9733e96169ae106d21fe1ba55da5a6b84c7",
+      "path": "review/integration/triduum-donor/src/mass/reader-easter-vigil-prophecy-index.js",
+      "blob": "3d694ba1ce45b8c145901e61e213538940e421de"
+    }
+  ],
+  "parts": [
+    {
+      "key": "litanyI",
+      "stateId": "EV-LIT1-400",
+      "rows": [
+        {
+          "id": "EV-LIT1-001",
+          "latin": "℣. Kýrie eléison",
+          "pt": "℣. Senhor, tende piedade de nós",
+          "speaker": "CANTORS",
+          "kind": "VERSICLE",
+          "sourceIds": [
+            "EV-LIT1-400"
+          ],
+          "renderAllowed": false
+        },
+        {
+          "id": "EV-LIT1-002",
+          "latin": "℟. Kýrie eléison",
+          "pt": "℟. Senhor, tende piedade de nós",
+          "speaker": "ALL",
+          "kind": "RESPONSE",
+          "sourceIds": [
+            "EV-LIT1-400"
+          ],
+          "renderAllowed": false
+        },
+        {
+          "id": "EV-LIT1-003",
+          "latin": "℣. Christe eléison",
+          "pt": "℣. Cristo, tende piedade de nós",
+          "speaker": "CANTORS",
+          "kind": "VERSICLE",
+          "sourceIds": [
+            "EV-LIT1-400"
+          ],
+          "renderAllowed": false
+        },
+        {
+          "id": "EV-LIT1-004",
+          "latin": "℟. Christe eléison",
+          "pt": "℟. Cristo, tende piedade de nós",
+          "speaker": "ALL",
+          "kind": "RESPONSE",
+          "sourceIds": [
+            "EV-LIT1-400"
+          ],
+          "renderAllowed": false
+        },
+        {
+          "id": "EV-LIT1-005",
+          "latin": "℣. Kýrie eléison",
+          "pt": "℣. Senhor, tende piedade de nós",
+          "speaker": "CANTORS",
+          "kind": "VERSICLE",
+          "sourceIds": [
+            "EV-LIT1-400"
+          ],
+          "renderAllowed": false
+        },
+        {
+          "id": "EV-LIT1-006",
+          "latin": "℟. Kýrie eléison",
+          "pt": "℟. Senhor, tende piedade de nós",
+          "speaker": "ALL",
+          "kind": "RESPONSE",
+          "sourceIds": [
+            "EV-LIT1-400"
+          ],
+          "renderAllowed": false
+        },
+        {
+          "id": "EV-LIT1-007",
+          "latin": "℣. Pater de cǽlis, Deus",
+          "pt": "℣. Deus Pai do céu",
+          "speaker": "CANTORS",
+          "kind": "VERSICLE",
+          "sourceIds": [
+            "EV-LIT1-400"
+          ],
+          "renderAllowed": false
+        },
+        {
+          "id": "EV-LIT1-008",
+          "latin": "℟. Miserére nobis",
+          "pt": "℟. Tende piedade de nós",
+          "speaker": "ALL",
+          "kind": "RESPONSE",
+          "sourceIds": [
+            "EV-LIT1-400"
+          ],
+          "renderAllowed": false
+        },
+        {
+          "id": "EV-LIT1-009",
+          "latin": "℣. Fili Redémptor mundi, Deus",
+          "pt": "℣. Deus Filho, Redentor do mundo",
+          "speaker": "CANTORS",
+          "kind": "VERSICLE",
+          "sourceIds": [
+            "EV-LIT1-400"
+          ],
+          "renderAllowed": false
+        },
+        {
+          "id": "EV-LIT1-010",
+          "latin": "℟. Miserére nobis",
+          "pt": "℟. Tende piedade de nós",
+          "speaker": "ALL",
+          "kind": "RESPONSE",
+          "sourceIds": [
+            "EV-LIT1-400"
+          ],
+          "renderAllowed": false
+        },
+        {
+          "id": "EV-LIT1-011",
+          "latin": "℣. Spíritus Sancte, Deus",
+          "pt": "℣. Deus Espírito Santo",
+          "speaker": "CANTORS",
+          "kind": "VERSICLE",
+          "sourceIds": [
+            "EV-LIT1-400"
+          ],
+          "renderAllowed": false
+        },
+        {
+          "id": "EV-LIT1-012",
+          "latin": "℟. Miserére nobis",
+          "pt": "℟. Tende piedade de nós",
+          "speaker": "ALL",
+          "kind": "RESPONSE",
+          "sourceIds": [
+            "EV-LIT1-400"
+          ],
+          "renderAllowed": false
+        },
+        {
+          "id": "EV-LIT1-013",
+          "latin": "℣. Sancta Trínitas, unus Deus",
+          "pt": "℣. Santíssima Trindade, um só Deus",
+          "speaker": "CANTORS",
+          "kind": "VERSICLE",
+          "sourceIds": [
+            "EV-LIT1-400"
+          ],
+          "renderAllowed": false
+        },
+        {
+          "id": "EV-LIT1-014",
+          "latin": "℟. Miserére nobis",
+          "pt": "℟. Tende piedade de nós",
+          "speaker": "ALL",
+          "kind": "RESPONSE",
+          "sourceIds": [
+            "EV-LIT1-400"
+          ],
+          "renderAllowed": false
+        },
+        {
+          "id": "EV-LIT1-015",
+          "latin": "℣. Sancta María",
+          "pt": "℣. Santa Maria",
+          "speaker": "CANTORS",
+          "kind": "VERSICLE",
+          "sourceIds": [
+            "EV-LIT1-400"
+          ],
+          "renderAllowed": false
+        },
+        {
+          "id": "EV-LIT1-016",
+          "latin": "℟. Ora pro nobis",
+          "pt": "℟. Rogai por nós",
+          "speaker": "ALL",
+          "kind": "RESPONSE",
+          "sourceIds": [
+            "EV-LIT1-400"
+          ],
+          "renderAllowed": false
+        },
+        {
+          "id": "EV-LIT1-017",
+          "latin": "℣. Sancta Dei Génetrix",
+          "pt": "℣. Santa Mãe de Deus",
+          "speaker": "CANTORS",
+          "kind": "VERSICLE",
+          "sourceIds": [
+            "EV-LIT1-400"
+          ],
+          "renderAllowed": false
+        },
+        {
+          "id": "EV-LIT1-018",
+          "latin": "℟. Ora pro nobis",
+          "pt": "℟. Rogai por nós",
+          "speaker": "ALL",
+          "kind": "RESPONSE",
+          "sourceIds": [
+            "EV-LIT1-400"
+          ],
+          "renderAllowed": false
+        },
+        {
+          "id": "EV-LIT1-019",
+          "latin": "℣. Sancta Virgo vírginum",
+          "pt": "℣. Santa Virgem das virgens",
+          "speaker": "CANTORS",
+          "kind": "VERSICLE",
+          "sourceIds": [
+            "EV-LIT1-400"
+          ],
+          "renderAllowed": false
+        },
+        {
+          "id": "EV-LIT1-020",
+          "latin": "℟. Ora pro nobis",
+          "pt": "℟. Rogai por nós",
+          "speaker": "ALL",
+          "kind": "RESPONSE",
+          "sourceIds": [
+            "EV-LIT1-400"
+          ],
+          "renderAllowed": false
+        },
+        {
+          "id": "EV-LIT1-021",
+          "latin": "℣. Sancte Míchaël",
+          "pt": "℣. São Miguel",
+          "speaker": "CANTORS",
+          "kind": "VERSICLE",
+          "sourceIds": [
+            "EV-LIT1-400"
+          ],
+          "renderAllowed": false
+        },
+        {
+          "id": "EV-LIT1-022",
+          "latin": "℟. Ora pro nobis",
+          "pt": "℟. Rogai por nós",
+          "speaker": "ALL",
+          "kind": "RESPONSE",
+          "sourceIds": [
+            "EV-LIT1-400"
+          ],
+          "renderAllowed": false
+        },
+        {
+          "id": "EV-LIT1-023",
+          "latin": "℣. Sancte Gábriel",
+          "pt": "℣. São Gabriel",
+          "speaker": "CANTORS",
+          "kind": "VERSICLE",
+          "sourceIds": [
+            "EV-LIT1-400"
+          ],
+          "renderAllowed": false
+        },
+        {
+          "id": "EV-LIT1-024",
+          "latin": "℟. Ora pro nobis",
+          "pt": "℟. Rogai por nós",
+          "speaker": "ALL",
+          "kind": "RESPONSE",
+          "sourceIds": [
+            "EV-LIT1-400"
+          ],
+          "renderAllowed": false
+        },
+        {
+          "id": "EV-LIT1-025",
+          "latin": "℣. Sancte Ráphaël",
+          "pt": "℣. São Rafael",
+          "speaker": "CANTORS",
+          "kind": "VERSICLE",
+          "sourceIds": [
+            "EV-LIT1-400"
+          ],
+          "renderAllowed": false
+        },
+        {
+          "id": "EV-LIT1-026",
+          "latin": "℟. Ora pro nobis",
+          "pt": "℟. Rogai por nós",
+          "speaker": "ALL",
+          "kind": "RESPONSE",
+          "sourceIds": [
+            "EV-LIT1-400"
+          ],
+          "renderAllowed": false
+        },
+        {
+          "id": "EV-LIT1-027",
+          "latin": "℣. Omnes sancti Angeli et Archángeli",
+          "pt": "℣. Todos os santos Anjos e Arcanjos",
+          "speaker": "CANTORS",
+          "kind": "VERSICLE",
+          "sourceIds": [
+            "EV-LIT1-400"
+          ],
+          "renderAllowed": false
+        },
+        {
+          "id": "EV-LIT1-028",
+          "latin": "℟. Oráte pro nobis",
+          "pt": "℟. Rogai por nós",
+          "speaker": "ALL",
+          "kind": "RESPONSE",
+          "sourceIds": [
+            "EV-LIT1-400"
+          ],
+          "renderAllowed": false
+        },
+        {
+          "id": "EV-LIT1-029",
+          "latin": "℣. Omnes sancti beatórum Spirítuum órdines",
+          "pt": "℣. Todas as santas ordens dos Espíritos bem-aventurados",
+          "speaker": "CANTORS",
+          "kind": "VERSICLE",
+          "sourceIds": [
+            "EV-LIT1-400"
+          ],
+          "renderAllowed": false
+        },
+        {
+          "id": "EV-LIT1-030",
+          "latin": "℟. Oráte pro nobis",
+          "pt": "℟. Rogai por nós",
+          "speaker": "ALL",
+          "kind": "RESPONSE",
+          "sourceIds": [
+            "EV-LIT1-400"
+          ],
+          "renderAllowed": false
+        },
+        {
+          "id": "EV-LIT1-031",
+          "latin": "℣. Sancte Ioánnes Baptísta",
+          "pt": "℣. São João Baptista",
+          "speaker": "CANTORS",
+          "kind": "VERSICLE",
+          "sourceIds": [
+            "EV-LIT1-400"
+          ],
+          "renderAllowed": false
+        },
+        {
+          "id": "EV-LIT1-032",
+          "latin": "℟. Ora pro nobis",
+          "pt": "℟. Rogai por nós",
+          "speaker": "ALL",
+          "kind": "RESPONSE",
+          "sourceIds": [
+            "EV-LIT1-400"
+          ],
+          "renderAllowed": false
+        },
+        {
+          "id": "EV-LIT1-033",
+          "latin": "℣. Sancte Ioseph",
+          "pt": "℣. São José",
+          "speaker": "CANTORS",
+          "kind": "VERSICLE",
+          "sourceIds": [
+            "EV-LIT1-400"
+          ],
+          "renderAllowed": false
+        },
+        {
+          "id": "EV-LIT1-034",
+          "latin": "℟. Ora pro nobis",
+          "pt": "℟. Rogai por nós",
+          "speaker": "ALL",
+          "kind": "RESPONSE",
+          "sourceIds": [
+            "EV-LIT1-400"
+          ],
+          "renderAllowed": false
+        },
+        {
+          "id": "EV-LIT1-035",
+          "latin": "℣. Omnes sancti Patriárchæ et Prophétæ",
+          "pt": "℣. Todos os santos Patriarcas e Profetas",
+          "speaker": "CANTORS",
+          "kind": "VERSICLE",
+          "sourceIds": [
+            "EV-LIT1-400"
+          ],
+          "renderAllowed": false
+        },
+        {
+          "id": "EV-LIT1-036",
+          "latin": "℟. Oráte pro nobis",
+          "pt": "℟. Rogai por nós",
+          "speaker": "ALL",
+          "kind": "RESPONSE",
+          "sourceIds": [
+            "EV-LIT1-400"
+          ],
+          "renderAllowed": false
+        },
+        {
+          "id": "EV-LIT1-037",
+          "latin": "℣. Sancte Petre",
+          "pt": "℣. São Pedro",
+          "speaker": "CANTORS",
+          "kind": "VERSICLE",
+          "sourceIds": [
+            "EV-LIT1-400"
+          ],
+          "renderAllowed": false
+        },
+        {
+          "id": "EV-LIT1-038",
+          "latin": "℟. Ora pro nobis",
+          "pt": "℟. Rogai por nós",
+          "speaker": "ALL",
+          "kind": "RESPONSE",
+          "sourceIds": [
+            "EV-LIT1-400"
+          ],
+          "renderAllowed": false
+        },
+        {
+          "id": "EV-LIT1-039",
+          "latin": "℣. Sancte Paule",
+          "pt": "℣. São Paulo",
+          "speaker": "CANTORS",
+          "kind": "VERSICLE",
+          "sourceIds": [
+            "EV-LIT1-400"
+          ],
+          "renderAllowed": false
+        },
+        {
+          "id": "EV-LIT1-040",
+          "latin": "℟. Ora pro nobis",
+          "pt": "℟. Rogai por nós",
+          "speaker": "ALL",
+          "kind": "RESPONSE",
+          "sourceIds": [
+            "EV-LIT1-400"
+          ],
+          "renderAllowed": false
+        },
+        {
+          "id": "EV-LIT1-041",
+          "latin": "℣. Sancte Andréa",
+          "pt": "℣. Santo André",
+          "speaker": "CANTORS",
+          "kind": "VERSICLE",
+          "sourceIds": [
+            "EV-LIT1-400"
+          ],
+          "renderAllowed": false
+        },
+        {
+          "id": "EV-LIT1-042",
+          "latin": "℟. Ora pro nobis",
+          "pt": "℟. Rogai por nós",
+          "speaker": "ALL",
+          "kind": "RESPONSE",
+          "sourceIds": [
+            "EV-LIT1-400"
+          ],
+          "renderAllowed": false
+        },
+        {
+          "id": "EV-LIT1-043",
+          "latin": "℣. Sancte Ioánnes",
+          "pt": "℣. São João",
+          "speaker": "CANTORS",
+          "kind": "VERSICLE",
+          "sourceIds": [
+            "EV-LIT1-400"
+          ],
+          "renderAllowed": false
+        },
+        {
+          "id": "EV-LIT1-044",
+          "latin": "℟. Ora pro nobis",
+          "pt": "℟. Rogai por nós",
+          "speaker": "ALL",
+          "kind": "RESPONSE",
+          "sourceIds": [
+            "EV-LIT1-400"
+          ],
+          "renderAllowed": false
+        },
+        {
+          "id": "EV-LIT1-045",
+          "latin": "℣. Omnes sancti Apóstoli et Evangelístæ",
+          "pt": "℣. Todos os santos Apóstolos e Evangelistas",
+          "speaker": "CANTORS",
+          "kind": "VERSICLE",
+          "sourceIds": [
+            "EV-LIT1-400"
+          ],
+          "renderAllowed": false
+        },
+        {
+          "id": "EV-LIT1-046",
+          "latin": "℟. Oráte pro nobis",
+          "pt": "℟. Rogai por nós",
+          "speaker": "ALL",
+          "kind": "RESPONSE",
+          "sourceIds": [
+            "EV-LIT1-400"
+          ],
+          "renderAllowed": false
+        },
+        {
+          "id": "EV-LIT1-047",
+          "latin": "℣. Omnes sancti Discípuli Dómini",
+          "pt": "℣. Todos os santos Discípulos do Senhor",
+          "speaker": "CANTORS",
+          "kind": "VERSICLE",
+          "sourceIds": [
+            "EV-LIT1-400"
+          ],
+          "renderAllowed": false
+        },
+        {
+          "id": "EV-LIT1-048",
+          "latin": "℟. Oráte pro nobis",
+          "pt": "℟. Rogai por nós",
+          "speaker": "ALL",
+          "kind": "RESPONSE",
+          "sourceIds": [
+            "EV-LIT1-400"
+          ],
+          "renderAllowed": false
+        },
+        {
+          "id": "EV-LIT1-049",
+          "latin": "℣. Sancte Stéphane",
+          "pt": "℣. Santo Estêvão",
+          "speaker": "CANTORS",
+          "kind": "VERSICLE",
+          "sourceIds": [
+            "EV-LIT1-400"
+          ],
+          "renderAllowed": false
+        },
+        {
+          "id": "EV-LIT1-050",
+          "latin": "℟. Ora pro nobis",
+          "pt": "℟. Rogai por nós",
+          "speaker": "ALL",
+          "kind": "RESPONSE",
+          "sourceIds": [
+            "EV-LIT1-400"
+          ],
+          "renderAllowed": false
+        },
+        {
+          "id": "EV-LIT1-051",
+          "latin": "℣. Sancte Laurénti",
+          "pt": "℣. São Lourenço",
+          "speaker": "CANTORS",
+          "kind": "VERSICLE",
+          "sourceIds": [
+            "EV-LIT1-400"
+          ],
+          "renderAllowed": false
+        },
+        {
+          "id": "EV-LIT1-052",
+          "latin": "℟. Ora pro nobis",
+          "pt": "℟. Rogai por nós",
+          "speaker": "ALL",
+          "kind": "RESPONSE",
+          "sourceIds": [
+            "EV-LIT1-400"
+          ],
+          "renderAllowed": false
+        },
+        {
+          "id": "EV-LIT1-053",
+          "latin": "℣. Sancte Vincénti",
+          "pt": "℣. São Vicente",
+          "speaker": "CANTORS",
+          "kind": "VERSICLE",
+          "sourceIds": [
+            "EV-LIT1-400"
+          ],
+          "renderAllowed": false
+        },
+        {
+          "id": "EV-LIT1-054",
+          "latin": "℟. Ora pro nobis",
+          "pt": "℟. Rogai por nós",
+          "speaker": "ALL",
+          "kind": "RESPONSE",
+          "sourceIds": [
+            "EV-LIT1-400"
+          ],
+          "renderAllowed": false
+        },
+        {
+          "id": "EV-LIT1-055",
+          "latin": "℣. Omnes sancti Mártyres",
+          "pt": "℣. Todos os santos Mártires",
+          "speaker": "CANTORS",
+          "kind": "VERSICLE",
+          "sourceIds": [
+            "EV-LIT1-400"
+          ],
+          "renderAllowed": false
+        },
+        {
+          "id": "EV-LIT1-056",
+          "latin": "℟. Oráte pro nobis",
+          "pt": "℟. Rogai por nós",
+          "speaker": "ALL",
+          "kind": "RESPONSE",
+          "sourceIds": [
+            "EV-LIT1-400"
+          ],
+          "renderAllowed": false
+        },
+        {
+          "id": "EV-LIT1-057",
+          "latin": "℣. Sancte Silvéster",
+          "pt": "℣. São Silvestre",
+          "speaker": "CANTORS",
+          "kind": "VERSICLE",
+          "sourceIds": [
+            "EV-LIT1-400"
+          ],
+          "renderAllowed": false
+        },
+        {
+          "id": "EV-LIT1-058",
+          "latin": "℟. Ora pro nobis",
+          "pt": "℟. Rogai por nós",
+          "speaker": "ALL",
+          "kind": "RESPONSE",
+          "sourceIds": [
+            "EV-LIT1-400"
+          ],
+          "renderAllowed": false
+        },
+        {
+          "id": "EV-LIT1-059",
+          "latin": "℣. Sancte Gregóri",
+          "pt": "℣. São Gregório",
+          "speaker": "CANTORS",
+          "kind": "VERSICLE",
+          "sourceIds": [
+            "EV-LIT1-400"
+          ],
+          "renderAllowed": false
+        },
+        {
+          "id": "EV-LIT1-060",
+          "latin": "℟. Ora pro nobis",
+          "pt": "℟. Rogai por nós",
+          "speaker": "ALL",
+          "kind": "RESPONSE",
+          "sourceIds": [
+            "EV-LIT1-400"
+          ],
+          "renderAllowed": false
+        },
+        {
+          "id": "EV-LIT1-061",
+          "latin": "℣. Sancte Augustíne",
+          "pt": "℣. Santo Agostinho",
+          "speaker": "CANTORS",
+          "kind": "VERSICLE",
+          "sourceIds": [
+            "EV-LIT1-400"
+          ],
+          "renderAllowed": false
+        },
+        {
+          "id": "EV-LIT1-062",
+          "latin": "℟. Ora pro nobis",
+          "pt": "℟. Rogai por nós",
+          "speaker": "ALL",
+          "kind": "RESPONSE",
+          "sourceIds": [
+            "EV-LIT1-400"
+          ],
+          "renderAllowed": false
+        },
+        {
+          "id": "EV-LIT1-063",
+          "latin": "℣. Omnes sancti Pontífices et Confessóres",
+          "pt": "℣. Todos os santos Pontífices e Confessores",
+          "speaker": "CANTORS",
+          "kind": "VERSICLE",
+          "sourceIds": [
+            "EV-LIT1-400"
+          ],
+          "renderAllowed": false
+        },
+        {
+          "id": "EV-LIT1-064",
+          "latin": "℟. Oráte pro nobis",
+          "pt": "℟. Rogai por nós",
+          "speaker": "ALL",
+          "kind": "RESPONSE",
+          "sourceIds": [
+            "EV-LIT1-400"
+          ],
+          "renderAllowed": false
+        },
+        {
+          "id": "EV-LIT1-065",
+          "latin": "℣. Omnes sancti Doctóres",
+          "pt": "℣. Todos os santos Doutores",
+          "speaker": "CANTORS",
+          "kind": "VERSICLE",
+          "sourceIds": [
+            "EV-LIT1-400"
+          ],
+          "renderAllowed": false
+        },
+        {
+          "id": "EV-LIT1-066",
+          "latin": "℟. Oráte pro nobis",
+          "pt": "℟. Rogai por nós",
+          "speaker": "ALL",
+          "kind": "RESPONSE",
+          "sourceIds": [
+            "EV-LIT1-400"
+          ],
+          "renderAllowed": false
+        },
+        {
+          "id": "EV-LIT1-067",
+          "latin": "℣. Sancte Antóni",
+          "pt": "℣. Santo Antão",
+          "speaker": "CANTORS",
+          "kind": "VERSICLE",
+          "sourceIds": [
+            "EV-LIT1-400"
+          ],
+          "renderAllowed": false
+        },
+        {
+          "id": "EV-LIT1-068",
+          "latin": "℟. Ora pro nobis",
+          "pt": "℟. Rogai por nós",
+          "speaker": "ALL",
+          "kind": "RESPONSE",
+          "sourceIds": [
+            "EV-LIT1-400"
+          ],
+          "renderAllowed": false
+        },
+        {
+          "id": "EV-LIT1-069",
+          "latin": "℣. Sancte Benedícte",
+          "pt": "℣. São Bento",
+          "speaker": "CANTORS",
+          "kind": "VERSICLE",
+          "sourceIds": [
+            "EV-LIT1-400"
+          ],
+          "renderAllowed": false
+        },
+        {
+          "id": "EV-LIT1-070",
+          "latin": "℟. Ora pro nobis",
+          "pt": "℟. Rogai por nós",
+          "speaker": "ALL",
+          "kind": "RESPONSE",
+          "sourceIds": [
+            "EV-LIT1-400"
+          ],
+          "renderAllowed": false
+        },
+        {
+          "id": "EV-LIT1-071",
+          "latin": "℣. Sancte Domínice",
+          "pt": "℣. São Domingos",
+          "speaker": "CANTORS",
+          "kind": "VERSICLE",
+          "sourceIds": [
+            "EV-LIT1-400"
+          ],
+          "renderAllowed": false
+        },
+        {
+          "id": "EV-LIT1-072",
+          "latin": "℟. Ora pro nobis",
+          "pt": "℟. Rogai por nós",
+          "speaker": "ALL",
+          "kind": "RESPONSE",
+          "sourceIds": [
+            "EV-LIT1-400"
+          ],
+          "renderAllowed": false
+        },
+        {
+          "id": "EV-LIT1-073",
+          "latin": "℣. Sancte Francísce",
+          "pt": "℣. São Francisco",
+          "speaker": "CANTORS",
+          "kind": "VERSICLE",
+          "sourceIds": [
+            "EV-LIT1-400"
+          ],
+          "renderAllowed": false
+        },
+        {
+          "id": "EV-LIT1-074",
+          "latin": "℟. Ora pro nobis",
+          "pt": "℟. Rogai por nós",
+          "speaker": "ALL",
+          "kind": "RESPONSE",
+          "sourceIds": [
+            "EV-LIT1-400"
+          ],
+          "renderAllowed": false
+        },
+        {
+          "id": "EV-LIT1-075",
+          "latin": "℣. Omnes sancti Sacerdótes et Levítæ",
+          "pt": "℣. Todos os santos Sacerdotes e Levitas",
+          "speaker": "CANTORS",
+          "kind": "VERSICLE",
+          "sourceIds": [
+            "EV-LIT1-400"
+          ],
+          "renderAllowed": false
+        },
+        {
+          "id": "EV-LIT1-076",
+          "latin": "℟. Oráte pro nobis",
+          "pt": "℟. Rogai por nós",
+          "speaker": "ALL",
+          "kind": "RESPONSE",
+          "sourceIds": [
+            "EV-LIT1-400"
+          ],
+          "renderAllowed": false
+        },
+        {
+          "id": "EV-LIT1-077",
+          "latin": "℣. Omnes sancti Mónachi et Eremítæ",
+          "pt": "℣. Todos os santos Monges e Eremitas",
+          "speaker": "CANTORS",
+          "kind": "VERSICLE",
+          "sourceIds": [
+            "EV-LIT1-400"
+          ],
+          "renderAllowed": false
+        },
+        {
+          "id": "EV-LIT1-078",
+          "latin": "℟. Oráte pro nobis",
+          "pt": "℟. Rogai por nós",
+          "speaker": "ALL",
+          "kind": "RESPONSE",
+          "sourceIds": [
+            "EV-LIT1-400"
+          ],
+          "renderAllowed": false
+        },
+        {
+          "id": "EV-LIT1-079",
+          "latin": "℣. Sancta María Magdaléna",
+          "pt": "℣. Santa Maria Madalena",
+          "speaker": "CANTORS",
+          "kind": "VERSICLE",
+          "sourceIds": [
+            "EV-LIT1-400"
+          ],
+          "renderAllowed": false
+        },
+        {
+          "id": "EV-LIT1-080",
+          "latin": "℟. Ora pro nobis",
+          "pt": "℟. Rogai por nós",
+          "speaker": "ALL",
+          "kind": "RESPONSE",
+          "sourceIds": [
+            "EV-LIT1-400"
+          ],
+          "renderAllowed": false
+        },
+        {
+          "id": "EV-LIT1-081",
+          "latin": "℣. Sancta Agnes",
+          "pt": "℣. Santa Inês",
+          "speaker": "CANTORS",
+          "kind": "VERSICLE",
+          "sourceIds": [
+            "EV-LIT1-400"
+          ],
+          "renderAllowed": false
+        },
+        {
+          "id": "EV-LIT1-082",
+          "latin": "℟. Ora pro nobis",
+          "pt": "℟. Rogai por nós",
+          "speaker": "ALL",
+          "kind": "RESPONSE",
+          "sourceIds": [
+            "EV-LIT1-400"
+          ],
+          "renderAllowed": false
+        },
+        {
+          "id": "EV-LIT1-083",
+          "latin": "℣. Sancta Cæcília",
+          "pt": "℣. Santa Cecília",
+          "speaker": "CANTORS",
+          "kind": "VERSICLE",
+          "sourceIds": [
+            "EV-LIT1-400"
+          ],
+          "renderAllowed": false
+        },
+        {
+          "id": "EV-LIT1-084",
+          "latin": "℟. Ora pro nobis",
+          "pt": "℟. Rogai por nós",
+          "speaker": "ALL",
+          "kind": "RESPONSE",
+          "sourceIds": [
+            "EV-LIT1-400"
+          ],
+          "renderAllowed": false
+        },
+        {
+          "id": "EV-LIT1-085",
+          "latin": "℣. Sancta Agatha",
+          "pt": "℣. Santa Águeda",
+          "speaker": "CANTORS",
+          "kind": "VERSICLE",
+          "sourceIds": [
+            "EV-LIT1-400"
+          ],
+          "renderAllowed": false
+        },
+        {
+          "id": "EV-LIT1-086",
+          "latin": "℟. Ora pro nobis",
+          "pt": "℟. Rogai por nós",
+          "speaker": "ALL",
+          "kind": "RESPONSE",
+          "sourceIds": [
+            "EV-LIT1-400"
+          ],
+          "renderAllowed": false
+        },
+        {
+          "id": "EV-LIT1-087",
+          "latin": "℣. Sancta Anastásia",
+          "pt": "℣. Santa Anastácia",
+          "speaker": "CANTORS",
+          "kind": "VERSICLE",
+          "sourceIds": [
+            "EV-LIT1-400"
+          ],
+          "renderAllowed": false
+        },
+        {
+          "id": "EV-LIT1-088",
+          "latin": "℟. Ora pro nobis",
+          "pt": "℟. Rogai por nós",
+          "speaker": "ALL",
+          "kind": "RESPONSE",
+          "sourceIds": [
+            "EV-LIT1-400"
+          ],
+          "renderAllowed": false
+        },
+        {
+          "id": "EV-LIT1-089",
+          "latin": "℣. Omnes sanctæ Vírgines et Víduæ",
+          "pt": "℣. Todas as santas Virgens e Viúvas",
+          "speaker": "CANTORS",
+          "kind": "VERSICLE",
+          "sourceIds": [
+            "EV-LIT1-400"
+          ],
+          "renderAllowed": false
+        },
+        {
+          "id": "EV-LIT1-090",
+          "latin": "℟. Oráte pro nobis",
+          "pt": "℟. Rogai por nós",
+          "speaker": "ALL",
+          "kind": "RESPONSE",
+          "sourceIds": [
+            "EV-LIT1-400"
+          ],
+          "renderAllowed": false
+        },
+        {
+          "id": "EV-LIT1-091",
+          "latin": "℣. Omnes Sancti et Sanctæ Dei",
+          "pt": "℣. Todos os Santos e Santas de Deus",
+          "speaker": "CANTORS",
+          "kind": "VERSICLE",
+          "sourceIds": [
+            "EV-LIT1-400"
+          ],
+          "renderAllowed": false
+        },
+        {
+          "id": "EV-LIT1-092",
+          "latin": "℟. Intercédite pro nobis",
+          "pt": "℟. Intercedei por nós",
+          "speaker": "ALL",
+          "kind": "RESPONSE",
+          "sourceIds": [
+            "EV-LIT1-400"
+          ],
+          "renderAllowed": false
+        }
+      ]
+    },
+    {
+      "key": "litanyII",
+      "stateId": "EV-LIT2-600",
+      "rows": [
+        {
+          "id": "EV-LIT2-001",
+          "latin": "℣. Propítius esto",
+          "pt": "℣. Sede-nos propício",
+          "speaker": "CANTORS",
+          "kind": "VERSICLE",
+          "sourceIds": [
+            "EV-LIT2-600"
+          ],
+          "renderAllowed": false
+        },
+        {
+          "id": "EV-LIT2-002",
+          "latin": "℟. Parce nobis, Dómine",
+          "pt": "℟. Perdoai-nos, Senhor",
+          "speaker": "ALL",
+          "kind": "RESPONSE",
+          "sourceIds": [
+            "EV-LIT2-600"
+          ],
+          "renderAllowed": false
+        },
+        {
+          "id": "EV-LIT2-003",
+          "latin": "℣. Propítius esto",
+          "pt": "℣. Sede-nos propício",
+          "speaker": "CANTORS",
+          "kind": "VERSICLE",
+          "sourceIds": [
+            "EV-LIT2-600"
+          ],
+          "renderAllowed": false
+        },
+        {
+          "id": "EV-LIT2-004",
+          "latin": "℟. Exáudi nos, Dómine",
+          "pt": "℟. Ouvi-nos, Senhor",
+          "speaker": "ALL",
+          "kind": "RESPONSE",
+          "sourceIds": [
+            "EV-LIT2-600"
+          ],
+          "renderAllowed": false
+        },
+        {
+          "id": "EV-LIT2-005",
+          "latin": "℣. Ab omni malo",
+          "pt": "℣. De todo o mal",
+          "speaker": "CANTORS",
+          "kind": "VERSICLE",
+          "sourceIds": [
+            "EV-LIT2-600"
+          ],
+          "renderAllowed": false
+        },
+        {
+          "id": "EV-LIT2-006",
+          "latin": "℟. Líbera nos, Dómine",
+          "pt": "℟. Livrai-nos, Senhor",
+          "speaker": "ALL",
+          "kind": "RESPONSE",
+          "sourceIds": [
+            "EV-LIT2-600"
+          ],
+          "renderAllowed": false
+        },
+        {
+          "id": "EV-LIT2-007",
+          "latin": "℣. Ab omni peccáto",
+          "pt": "℣. De todo o pecado",
+          "speaker": "CANTORS",
+          "kind": "VERSICLE",
+          "sourceIds": [
+            "EV-LIT2-600"
+          ],
+          "renderAllowed": false
+        },
+        {
+          "id": "EV-LIT2-008",
+          "latin": "℟. Líbera nos, Dómine",
+          "pt": "℟. Livrai-nos, Senhor",
+          "speaker": "ALL",
+          "kind": "RESPONSE",
+          "sourceIds": [
+            "EV-LIT2-600"
+          ],
+          "renderAllowed": false
+        },
+        {
+          "id": "EV-LIT2-009",
+          "latin": "℣. A morte perpétua",
+          "pt": "℣. Da morte perpétua",
+          "speaker": "CANTORS",
+          "kind": "VERSICLE",
+          "sourceIds": [
+            "EV-LIT2-600"
+          ],
+          "renderAllowed": false
+        },
+        {
+          "id": "EV-LIT2-010",
+          "latin": "℟. Líbera nos, Dómine",
+          "pt": "℟. Livrai-nos, Senhor",
+          "speaker": "ALL",
+          "kind": "RESPONSE",
+          "sourceIds": [
+            "EV-LIT2-600"
+          ],
+          "renderAllowed": false
+        },
+        {
+          "id": "EV-LIT2-011",
+          "latin": "℣. Per mystérium sanctæ Incarnatiónis tuæ",
+          "pt": "℣. Pelo mistério da vossa santa Encarnação",
+          "speaker": "CANTORS",
+          "kind": "VERSICLE",
+          "sourceIds": [
+            "EV-LIT2-600"
+          ],
+          "renderAllowed": false
+        },
+        {
+          "id": "EV-LIT2-012",
+          "latin": "℟. Líbera nos, Dómine",
+          "pt": "℟. Livrai-nos, Senhor",
+          "speaker": "ALL",
+          "kind": "RESPONSE",
+          "sourceIds": [
+            "EV-LIT2-600"
+          ],
+          "renderAllowed": false
+        },
+        {
+          "id": "EV-LIT2-013",
+          "latin": "℣. Per advéntum tuum",
+          "pt": "℣. Pela vossa vinda",
+          "speaker": "CANTORS",
+          "kind": "VERSICLE",
+          "sourceIds": [
+            "EV-LIT2-600"
+          ],
+          "renderAllowed": false
+        },
+        {
+          "id": "EV-LIT2-014",
+          "latin": "℟. Líbera nos, Dómine",
+          "pt": "℟. Livrai-nos, Senhor",
+          "speaker": "ALL",
+          "kind": "RESPONSE",
+          "sourceIds": [
+            "EV-LIT2-600"
+          ],
+          "renderAllowed": false
+        },
+        {
+          "id": "EV-LIT2-015",
+          "latin": "℣. Per nativitátem tuam",
+          "pt": "℣. Pelo vosso nascimento",
+          "speaker": "CANTORS",
+          "kind": "VERSICLE",
+          "sourceIds": [
+            "EV-LIT2-600"
+          ],
+          "renderAllowed": false
+        },
+        {
+          "id": "EV-LIT2-016",
+          "latin": "℟. Líbera nos, Dómine",
+          "pt": "℟. Livrai-nos, Senhor",
+          "speaker": "ALL",
+          "kind": "RESPONSE",
+          "sourceIds": [
+            "EV-LIT2-600"
+          ],
+          "renderAllowed": false
+        },
+        {
+          "id": "EV-LIT2-017",
+          "latin": "℣. Per baptísmum et sanctum ieiúnium tuum",
+          "pt": "℣. Pelo vosso baptismo e santo jejum",
+          "speaker": "CANTORS",
+          "kind": "VERSICLE",
+          "sourceIds": [
+            "EV-LIT2-600"
+          ],
+          "renderAllowed": false
+        },
+        {
+          "id": "EV-LIT2-018",
+          "latin": "℟. Líbera nos, Dómine",
+          "pt": "℟. Livrai-nos, Senhor",
+          "speaker": "ALL",
+          "kind": "RESPONSE",
+          "sourceIds": [
+            "EV-LIT2-600"
+          ],
+          "renderAllowed": false
+        },
+        {
+          "id": "EV-LIT2-019",
+          "latin": "℣. Per crucem et passiónem tuam",
+          "pt": "℣. Pela vossa Cruz e Paixão",
+          "speaker": "CANTORS",
+          "kind": "VERSICLE",
+          "sourceIds": [
+            "EV-LIT2-600"
+          ],
+          "renderAllowed": false
+        },
+        {
+          "id": "EV-LIT2-020",
+          "latin": "℟. Líbera nos, Dómine",
+          "pt": "℟. Livrai-nos, Senhor",
+          "speaker": "ALL",
+          "kind": "RESPONSE",
+          "sourceIds": [
+            "EV-LIT2-600"
+          ],
+          "renderAllowed": false
+        },
+        {
+          "id": "EV-LIT2-021",
+          "latin": "℣. Per mortem et sepultúram tuam",
+          "pt": "℣. Pela vossa morte e sepultura",
+          "speaker": "CANTORS",
+          "kind": "VERSICLE",
+          "sourceIds": [
+            "EV-LIT2-600"
+          ],
+          "renderAllowed": false
+        },
+        {
+          "id": "EV-LIT2-022",
+          "latin": "℟. Líbera nos, Dómine",
+          "pt": "℟. Livrai-nos, Senhor",
+          "speaker": "ALL",
+          "kind": "RESPONSE",
+          "sourceIds": [
+            "EV-LIT2-600"
+          ],
+          "renderAllowed": false
+        },
+        {
+          "id": "EV-LIT2-023",
+          "latin": "℣. Per sanctam resurrectiónem tuam",
+          "pt": "℣. Pela vossa santa ressurreição",
+          "speaker": "CANTORS",
+          "kind": "VERSICLE",
+          "sourceIds": [
+            "EV-LIT2-600"
+          ],
+          "renderAllowed": false
+        },
+        {
+          "id": "EV-LIT2-024",
+          "latin": "℟. Líbera nos, Dómine",
+          "pt": "℟. Livrai-nos, Senhor",
+          "speaker": "ALL",
+          "kind": "RESPONSE",
+          "sourceIds": [
+            "EV-LIT2-600"
+          ],
+          "renderAllowed": false
+        },
+        {
+          "id": "EV-LIT2-025",
+          "latin": "℣. Per admirábilem ascensiónem tuam",
+          "pt": "℣. Pela vossa admirável ascensão",
+          "speaker": "CANTORS",
+          "kind": "VERSICLE",
+          "sourceIds": [
+            "EV-LIT2-600"
+          ],
+          "renderAllowed": false
+        },
+        {
+          "id": "EV-LIT2-026",
+          "latin": "℟. Líbera nos, Dómine",
+          "pt": "℟. Livrai-nos, Senhor",
+          "speaker": "ALL",
+          "kind": "RESPONSE",
+          "sourceIds": [
+            "EV-LIT2-600"
+          ],
+          "renderAllowed": false
+        },
+        {
+          "id": "EV-LIT2-027",
+          "latin": "℣. Per advéntum Spíritus Sancti Parácliti",
+          "pt": "℣. Pela vinda do Espírito Santo Paráclito",
+          "speaker": "CANTORS",
+          "kind": "VERSICLE",
+          "sourceIds": [
+            "EV-LIT2-600"
+          ],
+          "renderAllowed": false
+        },
+        {
+          "id": "EV-LIT2-028",
+          "latin": "℟. Líbera nos, Dómine",
+          "pt": "℟. Livrai-nos, Senhor",
+          "speaker": "ALL",
+          "kind": "RESPONSE",
+          "sourceIds": [
+            "EV-LIT2-600"
+          ],
+          "renderAllowed": false
+        },
+        {
+          "id": "EV-LIT2-029",
+          "latin": "℣. In die iudícii",
+          "pt": "℣. No dia do juízo",
+          "speaker": "CANTORS",
+          "kind": "VERSICLE",
+          "sourceIds": [
+            "EV-LIT2-600"
+          ],
+          "renderAllowed": false
+        },
+        {
+          "id": "EV-LIT2-030",
+          "latin": "℟. Líbera nos, Dómine",
+          "pt": "℟. Livrai-nos, Senhor",
+          "speaker": "ALL",
+          "kind": "RESPONSE",
+          "sourceIds": [
+            "EV-LIT2-600"
+          ],
+          "renderAllowed": false
+        },
+        {
+          "id": "EV-LIT2-031",
+          "latin": "℣. Peccatóres",
+          "pt": "℣. Nós, pecadores",
+          "speaker": "CANTORS",
+          "kind": "VERSICLE",
+          "sourceIds": [
+            "EV-LIT2-600"
+          ],
+          "renderAllowed": false
+        },
+        {
+          "id": "EV-LIT2-032",
+          "latin": "℟. Te rogámus, audi nos",
+          "pt": "℟. Nós Vos rogamos, ouvi-nos",
+          "speaker": "ALL",
+          "kind": "RESPONSE",
+          "sourceIds": [
+            "EV-LIT2-600"
+          ],
+          "renderAllowed": false
+        },
+        {
+          "id": "EV-LIT2-033",
+          "latin": "℣. Ut nobis parcas",
+          "pt": "℣. Que Vos digneis perdoar-nos",
+          "speaker": "CANTORS",
+          "kind": "VERSICLE",
+          "sourceIds": [
+            "EV-LIT2-600"
+          ],
+          "renderAllowed": false
+        },
+        {
+          "id": "EV-LIT2-034",
+          "latin": "℟. Te rogámus, audi nos",
+          "pt": "℟. Nós Vos rogamos, ouvi-nos",
+          "speaker": "ALL",
+          "kind": "RESPONSE",
+          "sourceIds": [
+            "EV-LIT2-600"
+          ],
+          "renderAllowed": false
+        },
+        {
+          "id": "EV-LIT2-035",
+          "latin": "℣. Ut Ecclésiam tuam sanctam régere et conserváre dignéris",
+          "pt": "℣. Que Vos digneis reger e conservar a vossa santa Igreja",
+          "speaker": "CANTORS",
+          "kind": "VERSICLE",
+          "sourceIds": [
+            "EV-LIT2-600"
+          ],
+          "renderAllowed": false
+        },
+        {
+          "id": "EV-LIT2-036",
+          "latin": "℟. Te rogámus, audi nos",
+          "pt": "℟. Nós Vos rogamos, ouvi-nos",
+          "speaker": "ALL",
+          "kind": "RESPONSE",
+          "sourceIds": [
+            "EV-LIT2-600"
+          ],
+          "renderAllowed": false
+        },
+        {
+          "id": "EV-LIT2-037",
+          "latin": "℣. Ut domnum apostólicum et omnes ecclesiásticos órdines in sancta religióne conserváre dignéris",
+          "pt": "℣. Que Vos digneis conservar o Sumo Pontífice e todas as ordens eclesiásticas na santa religião",
+          "speaker": "CANTORS",
+          "kind": "VERSICLE",
+          "sourceIds": [
+            "EV-LIT2-600"
+          ],
+          "renderAllowed": false
+        },
+        {
+          "id": "EV-LIT2-038",
+          "latin": "℟. Te rogámus, audi nos",
+          "pt": "℟. Nós Vos rogamos, ouvi-nos",
+          "speaker": "ALL",
+          "kind": "RESPONSE",
+          "sourceIds": [
+            "EV-LIT2-600"
+          ],
+          "renderAllowed": false
+        },
+        {
+          "id": "EV-LIT2-039",
+          "latin": "℣. Ut inimícos sanctæ Ecclésiæ humiliáre dignéris",
+          "pt": "℣. Que Vos digneis humilhar os inimigos da santa Igreja",
+          "speaker": "CANTORS",
+          "kind": "VERSICLE",
+          "sourceIds": [
+            "EV-LIT2-600"
+          ],
+          "renderAllowed": false
+        },
+        {
+          "id": "EV-LIT2-040",
+          "latin": "℟. Te rogámus, audi nos",
+          "pt": "℟. Nós Vos rogamos, ouvi-nos",
+          "speaker": "ALL",
+          "kind": "RESPONSE",
+          "sourceIds": [
+            "EV-LIT2-600"
+          ],
+          "renderAllowed": false
+        },
+        {
+          "id": "EV-LIT2-041",
+          "latin": "℣. Ut régibus et princípibus christiánis, pacem et veram concórdiam donáre dignéris",
+          "pt": "℣. Que Vos digneis conceder aos reis e príncipes cristãos a paz e a verdadeira concórdia",
+          "speaker": "CANTORS",
+          "kind": "VERSICLE",
+          "sourceIds": [
+            "EV-LIT2-600"
+          ],
+          "renderAllowed": false
+        },
+        {
+          "id": "EV-LIT2-042",
+          "latin": "℟. Te rogámus, audi nos",
+          "pt": "℟. Nós Vos rogamos, ouvi-nos",
+          "speaker": "ALL",
+          "kind": "RESPONSE",
+          "sourceIds": [
+            "EV-LIT2-600"
+          ],
+          "renderAllowed": false
+        },
+        {
+          "id": "EV-LIT2-043",
+          "latin": "℣. Ut nosmetípsos in tuo sancto servítio confortáre et conserváre dignéris",
+          "pt": "℣. Que Vos digneis fortalecer-nos e conservar-nos no vosso santo serviço",
+          "speaker": "CANTORS",
+          "kind": "VERSICLE",
+          "sourceIds": [
+            "EV-LIT2-600"
+          ],
+          "renderAllowed": false
+        },
+        {
+          "id": "EV-LIT2-044",
+          "latin": "℟. Te rogámus, audi nos",
+          "pt": "℟. Nós Vos rogamos, ouvi-nos",
+          "speaker": "ALL",
+          "kind": "RESPONSE",
+          "sourceIds": [
+            "EV-LIT2-600"
+          ],
+          "renderAllowed": false
+        },
+        {
+          "id": "EV-LIT2-045",
+          "latin": "℣. Ut ómnibus benefactóribus nostris sempitérna bona retríbuas",
+          "pt": "℣. Que recompenseis todos os nossos benfeitores com os bens eternos",
+          "speaker": "CANTORS",
+          "kind": "VERSICLE",
+          "sourceIds": [
+            "EV-LIT2-600"
+          ],
+          "renderAllowed": false
+        },
+        {
+          "id": "EV-LIT2-046",
+          "latin": "℟. Te rogámus, audi nos",
+          "pt": "℟. Nós Vos rogamos, ouvi-nos",
+          "speaker": "ALL",
+          "kind": "RESPONSE",
+          "sourceIds": [
+            "EV-LIT2-600"
+          ],
+          "renderAllowed": false
+        },
+        {
+          "id": "EV-LIT2-047",
+          "latin": "℣. Ut fructus terræ dare et conserváre dignéris",
+          "pt": "℣. Que Vos digneis dar e conservar os frutos da terra",
+          "speaker": "CANTORS",
+          "kind": "VERSICLE",
+          "sourceIds": [
+            "EV-LIT2-600"
+          ],
+          "renderAllowed": false
+        },
+        {
+          "id": "EV-LIT2-048",
+          "latin": "℟. Te rogámus, audi nos",
+          "pt": "℟. Nós Vos rogamos, ouvi-nos",
+          "speaker": "ALL",
+          "kind": "RESPONSE",
+          "sourceIds": [
+            "EV-LIT2-600"
+          ],
+          "renderAllowed": false
+        },
+        {
+          "id": "EV-LIT2-049",
+          "latin": "℣. Ut ómnibus fidélibus defúnctis réquiem ætérnam donáre dignéris",
+          "pt": "℣. Que Vos digneis conceder o descanso eterno a todos os fiéis defuntos",
+          "speaker": "CANTORS",
+          "kind": "VERSICLE",
+          "sourceIds": [
+            "EV-LIT2-600"
+          ],
+          "renderAllowed": false
+        },
+        {
+          "id": "EV-LIT2-050",
+          "latin": "℟. Te rogámus, audi nos",
+          "pt": "℟. Nós Vos rogamos, ouvi-nos",
+          "speaker": "ALL",
+          "kind": "RESPONSE",
+          "sourceIds": [
+            "EV-LIT2-600"
+          ],
+          "renderAllowed": false
+        },
+        {
+          "id": "EV-LIT2-051",
+          "latin": "℣. Ut nos exaudíre dignéris",
+          "pt": "℣. Que Vos digneis ouvir-nos",
+          "speaker": "CANTORS",
+          "kind": "VERSICLE",
+          "sourceIds": [
+            "EV-LIT2-600"
+          ],
+          "renderAllowed": false
+        },
+        {
+          "id": "EV-LIT2-052",
+          "latin": "℟. Te rogámus, audi nos",
+          "pt": "℟. Nós Vos rogamos, ouvi-nos",
+          "speaker": "ALL",
+          "kind": "RESPONSE",
+          "sourceIds": [
+            "EV-LIT2-600"
+          ],
+          "renderAllowed": false
+        },
+        {
+          "id": "EV-LIT2-053",
+          "latin": "℣. Agnus Dei, qui tollis peccáta mundi",
+          "pt": "℣. Cordeiro de Deus, que tirais os pecados do mundo",
+          "speaker": "CANTORS",
+          "kind": "VERSICLE",
+          "sourceIds": [
+            "EV-LIT2-600"
+          ],
+          "renderAllowed": false
+        },
+        {
+          "id": "EV-LIT2-054",
+          "latin": "℟. Parce nobis, Dómine",
+          "pt": "℟. Perdoai-nos, Senhor",
+          "speaker": "ALL",
+          "kind": "RESPONSE",
+          "sourceIds": [
+            "EV-LIT2-600"
+          ],
+          "renderAllowed": false
+        },
+        {
+          "id": "EV-LIT2-055",
+          "latin": "℣. Agnus Dei, qui tollis peccáta mundi",
+          "pt": "℣. Cordeiro de Deus, que tirais os pecados do mundo",
+          "speaker": "CANTORS",
+          "kind": "VERSICLE",
+          "sourceIds": [
+            "EV-LIT2-600"
+          ],
+          "renderAllowed": false
+        },
+        {
+          "id": "EV-LIT2-056",
+          "latin": "℟. Exáudi nos, Dómine",
+          "pt": "℟. Ouvi-nos, Senhor",
+          "speaker": "ALL",
+          "kind": "RESPONSE",
+          "sourceIds": [
+            "EV-LIT2-600"
+          ],
+          "renderAllowed": false
+        },
+        {
+          "id": "EV-LIT2-057",
+          "latin": "℣. Agnus Dei, qui tollis peccáta mundi",
+          "pt": "℣. Cordeiro de Deus, que tirais os pecados do mundo",
+          "speaker": "CANTORS",
+          "kind": "VERSICLE",
+          "sourceIds": [
+            "EV-LIT2-600"
+          ],
+          "renderAllowed": false
+        },
+        {
+          "id": "EV-LIT2-058",
+          "latin": "℟. Miserére nobis",
+          "pt": "℟. Tende piedade de nós",
+          "speaker": "ALL",
+          "kind": "RESPONSE",
+          "sourceIds": [
+            "EV-LIT2-600"
+          ],
+          "renderAllowed": false
+        },
+        {
+          "id": "EV-LIT2-059",
+          "latin": "℣. Christe, audi nos",
+          "pt": "℣. Cristo, ouvi-nos",
+          "speaker": "CANTORS",
+          "kind": "VERSICLE",
+          "sourceIds": [
+            "EV-LIT2-600"
+          ],
+          "renderAllowed": false
+        },
+        {
+          "id": "EV-LIT2-060",
+          "latin": "℟. Christe, exáudi nos",
+          "pt": "℟. Cristo, atendei-nos",
+          "speaker": "ALL",
+          "kind": "RESPONSE",
+          "sourceIds": [
+            "EV-LIT2-600"
+          ],
+          "renderAllowed": false
+        }
+      ]
+    }
+  ],
+  "policy": {
+    "latinFirst": true,
+    "retainGreekKyrie": true,
+    "litanyPart1State": "EV-LIT1-400",
+    "litanyPart2State": "EV-LIT2-600",
+    "handoff": "EV-MASS-700",
+    "noAutomaticOrdinaryMassActivation": true
+  },
+  "holds": [
+    "Textual drafts derived from retained Latin, not an approved Portuguese liturgical text.",
+    "Actual native controller replay is performed using retained original JavaScript; Portuguese attachment is a review sidecar, not a modification of the native renderer.",
+    "Printed 1962 source verification and timing/repetition at separate baptistery remain outstanding. No browser or production activation."
+  ]
+}
