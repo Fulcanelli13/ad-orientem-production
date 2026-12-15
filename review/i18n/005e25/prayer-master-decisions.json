@@ -1,0 +1,142 @@
+{
+  "schema": "AO_ES_DEVOTIONAL_MASTER_DECISIONS_V1",
+  "productionApproved": false,
+  "releaseAuthorized": false,
+  "baselineArchiveSha256": "9792007413776aedc1ce239d773e04c41892d72759e1ed0bd918b94995657146",
+  "candidateArchiveSha256": "890b7a99da8ef0dfbd90e8f1f45d4bd2ea6393fe8a3ddec96b08cd10f762958e",
+  "masterSha256": "64b4faa3c2f49ce6b5d1243e83696f5b6a74324feba9502c37163b1301d83fa4",
+  "recordsByScope": {
+    "core": 22,
+    "daily": 16,
+    "folio": 12,
+    "litany": 7,
+    "benediction": 9,
+    "marian": 4
+  },
+  "groupsByRelation": {
+    "EXACT_LATIN": 6,
+    "EXACT_REUSE": 6,
+    "COMPOSITE_LATIN_AND_SHARED_PAIR": 1,
+    "RELATED_FRAME_REVIEW": 2
+  },
+  "proposedDecisions": [
+    [
+      "sign",
+      "Señal de la Cruz",
+      "Existing source and Spanish agree."
+    ],
+    [
+      "pater",
+      "Padre nuestro",
+      "Prefer E20 native Latin-based draft; retain deudas/deudores."
+    ],
+    [
+      "ave",
+      "Ave María",
+      "Prefer E20 Dios te salve without interpolated todas. Preserve group boundary at Santa María."
+    ],
+    [
+      "credo",
+      "Credo de los Apóstoles",
+      "Prefer E20 Latin-based draft; never apply to Nicene Creed."
+    ],
+    [
+      "gloria",
+      "Gloria Patri",
+      "Prefer E20 wording; keep now/always; preserve group boundary before Como era."
+    ],
+    [
+      "salve",
+      "Salve Regina",
+      "Prefer E20; body and V/R separate; Angelus receives only intercession comparison; no added Amen."
+    ],
+    [
+      "oremus",
+      "Oremus",
+      "Oremos beneath Latin cue; no new cue."
+    ],
+    [
+      "sacred-heart",
+      "Litany of Sacred Heart",
+      "Exact source and Spanish rows agree between standalone and Benediction."
+    ],
+    [
+      "angelus-collect",
+      "Angelus Collect",
+      "E18 proposal for comparison only; Compline frame/source role differs."
+    ],
+    [
+      "angelus-announcement",
+      "Annunciation pair",
+      "Compare shared V/R within Advent antiphon, never replace entire antiphon."
+    ],
+    [
+      "sacrament_come_holy_spirit",
+      "Mass folio and daily prayer",
+      "Exact Latin and draft already agree."
+    ],
+    [
+      "foundations_act_of_faith",
+      "Mass folio and daily prayer",
+      "Exact Latin and draft already agree."
+    ],
+    [
+      "foundations_act_of_hope",
+      "Mass folio and daily prayer",
+      "Exact Latin and draft already agree."
+    ],
+    [
+      "foundations_act_of_love",
+      "Mass folio and daily prayer",
+      "Exact Latin and draft already agree."
+    ],
+    [
+      "sacrament_act_of_contrition",
+      "Mass folio and daily prayer",
+      "Exact Latin and draft already agree."
+    ]
+  ],
+  "terminology": [
+    [
+      "miserere nobis",
+      "ten piedad de nosotros",
+      7
+    ],
+    [
+      "ora pro nobis",
+      "ruega por nosotros",
+      10
+    ],
+    [
+      "orate pro nobis",
+      "rogad por nosotros",
+      1
+    ],
+    [
+      "exaudi nos",
+      "escúchanos",
+      7
+    ],
+    [
+      "Per Christum Dominum nostrum",
+      "Por Cristo nuestro Señor.",
+      4
+    ],
+    [
+      "Per eundem Christum Dominum nostrum",
+      "Por el mismo Cristo nuestro Señor.",
+      2
+    ],
+    [
+      "qui tecum vivit et regnat",
+      "que vive y reina contigo",
+      4
+    ],
+    [
+      "Amen",
+      "Amén.",
+      51
+    ]
+  ],
+  "policy": "All preferences provisional. Counts are source records containing formula after accent normalization. Do not perform global replacements. Full master preserves 70 original source records and 4 earlier editorial proposals. No prayer text rewritten in native readers."
+}
