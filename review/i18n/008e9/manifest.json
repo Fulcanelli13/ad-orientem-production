@@ -1,0 +1,92 @@
+{
+  "phase": "008E9",
+  "productionApproved": false,
+  "baselineSha256": "8fced4c8850b32944e3203400eb3423c674da72336ab5091c25dda456ac7879d",
+  "candidate": {
+    "name": "Ad-Orientem-AO-I18N-008E9-review.zip",
+    "sha256": "004cf86e04f9159cfed894dd27d13fa9111c9d45fd81b848688698cba70e797a"
+  },
+  "kit": {
+    "name": "AO-I18N-008E9-propers-kit.zip",
+    "sha256": "1f757176e7bc322f55cb9994f9b64b91a965a4d2bbff0a4e7fb7b1d376e45b0d",
+    "ledgerSha256": "413b57c75414a0c05ac6555a1f26976e7407251cc14ec30cd7cddbc153fb8b06",
+    "deltaSha256": "a5dfc3b6c29b50c7437a62464079ef63aa1fcb8ac49c459cb88d394554510093",
+    "coverageSha256": "1831522df72ea569ab4e07bdb3fe4184fc1cb4dc53af8b0d78e4e7c827b309d7",
+    "resultsSha256": "67fb327a2e16aa7d3fc4fbc6f019e6dadebd889f17e9c129913ee0b8ea197bbf",
+    "draftsSha256": "d9e0fa90f5a6148e277121b24fbc925a003c685817365fddc4e2cb1c41aee68d"
+  },
+  "coverage": {
+    "previous": 3164,
+    "newDistinctReadingDrafts": 44,
+    "newUnits": 96,
+    "total": 3260,
+    "allNativeUnits": 3330,
+    "eligibleNativeUnits": 3324,
+    "completeNonemptyFormularies": 75,
+    "formularyCount": 105,
+    "heldGroups": 27,
+    "heldUnits": 64,
+    "blockedUnits": 6,
+    "slots": {
+      "ALLELUIA_TRACT_SEQUENCE": [
+        8,
+        8
+      ],
+      "COLLECT_SET": [
+        592,
+        624
+      ],
+      "COMMUNION": [
+        196,
+        198
+      ],
+      "EPISTLE_OR_LESSON": [
+        404,
+        404
+      ],
+      "GOSPEL": [
+        600,
+        600
+      ],
+      "GRADUAL": [
+        202,
+        202
+      ],
+      "INTROIT": [
+        196,
+        196
+      ],
+      "OFFERTORY": [
+        200,
+        202
+      ],
+      "POSTCOMMUNION_SET": [
+        602,
+        620
+      ],
+      "SECRET_SET": [
+        260,
+        270
+      ]
+    }
+  },
+  "qualification": {
+    "static": 27700,
+    "composition": 206182,
+    "total": 233882,
+    "failed": 0,
+    "polishScenarios": 420,
+    "ENFRRegressionScenarios": 210,
+    "offlineInventory": 470,
+    "runtime": "Node v22.16.0 minimal DOM shim",
+    "browser": "not executed",
+    "serviceWorker": "not executed"
+  },
+  "changedFiles": {
+    "app/src/mass/pl-propers-preview.mjs": "3fe201280968c76efd371eada3032346939dbe87d035c9e0b72409ab3b4c3042",
+    "app/offline-worker.js": "a02f78b4a86b9fa8ff71643a9954683a497c74bca0d089c21999fad7704c8e40"
+  },
+  "unchangedArchiveFiles": 525,
+  "scope": "Original provisional editorial drafts; not approved Bible or missal translation. All unheld frozen native units covered. Typographical readings interpreted and disclosed; original Latin unchanged. Full canonical register and replayable patch/test kit supplied in chat; GitHub records manifest and triage index. Missing Ember sequences and Dawn commemoration remain outside the frozen denominator. No production deployment.",
+  "next": "008F: inventory native Holy Week and Triduum rite and Passion identities; draft exact bilingual material separately while canonical repairs proceed in shared engine review."
+}
