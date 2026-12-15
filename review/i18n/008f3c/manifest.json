@@ -1,0 +1,67 @@
+{
+  "phase": "008F3C",
+  "productionApproved": false,
+  "baselineSha256": "1a259108635ea9c7b0bccfe2664e7f4d3165c6a5a237d5506ef44160db8be738",
+  "candidate": {
+    "name": "Ad-Orientem-AO-I18N-008F3C-review.zip",
+    "sha256": "01489406e3004ab292d8955ca3301cec43683036f2386b9c57d5c7133e3f6507",
+    "bytes": 43930691
+  },
+  "kit": {
+    "name": "AO-I18N-008F3C-repose-review-kit.zip",
+    "sha256": "ef382cd42f2b7dbb385d9816fedcaf0d8d83c6bc39bc8e380d1c1a1feecc83a0",
+    "bytes": 10339
+  },
+  "source": {
+    "latinBlob": "3141a6f6297dce272cb0d80234166dac59d5ba9a",
+    "section": "Post Missam",
+    "lines": [
+      [
+        21,
+        76
+      ],
+      [
+        127,
+        127
+      ]
+    ]
+  },
+  "coverage": {
+    "hymnStanzas": 6,
+    "processionalStanzas": 4,
+    "arrivalStanzas": 2,
+    "reviewPositions": 12,
+    "explicitFaithfulPosture": "KNEEL during silent adoration",
+    "nativeHandoff": false
+  },
+  "qualification": {
+    "nodeVersion": "22.16.0",
+    "modelAndTextChecks": 755,
+    "paths": 8,
+    "inventoryAndHookChecks": 983,
+    "total": 1738,
+    "failed": 0,
+    "offlineInventory": 487,
+    "archiveZipIntegrity": "passed",
+    "browser": "not executed",
+    "serviceWorkerRuntime": "not executed",
+    "resolver": "not executed"
+  },
+  "archive": {
+    "unchangedAppFiles": 485,
+    "unchangedArchiveFiles": 538,
+    "modified": 2,
+    "added": 4,
+    "removed": 0,
+    "hashes": {
+      "holy-thursday-review.html": "25415484429bd7bf11408d0855b846f72bb1cdd5c52aa745a5103d5a65e015c7",
+      "offline-worker.js": "fe064f5715c994c0a503b6f4d987ed79f3a924fa14e9b4018963b35228407a49",
+      "repose-review.html": "ac24011f3413a9c159c89ab50bb7d9d2c7d9f3bfb15e8f4ec1edac4f81808e1c",
+      "src/pray/repose-data.mjs": "805d6c111c646f65c34ae77011e4a6488ef79d0e0674db6dbfc5cc2500d43408",
+      "src/pray/repose-ui.mjs": "c1c1ef5c1ffb0c9655d9cf07add4d6e4b6f4f73f73facd57f7522ed0b90a4934",
+      "src/pray/repose.mjs": "2aeb8eab23404bf3ff70e5240d27b6aab0c6b8ca5bf93b63ef8116d3133905d1"
+    }
+  },
+  "scope": "Standalone application-linked review with original literal Polish drafts and manually transcribed Latin. Repeat first four stanzas as needed, confirm arrival at end of review cycle before Tantum ergo and Genitori. Arrival earlier in a repeat cycle not modelled. Manual silent adoration pause, no timer or actual rite completion inference. Incensation and additional ciboria transfer guidance, not executable ministerial sequence. Public adoration continuing at least until midnight recorded from witness; no automated termination. No native Mass or cinematic handoff, no active chant ticker, no source rights or independent linguistic approval. Full patch and executable tests supplied in kit; GitHub manifest only.",
+  "next": "008F3D: stripping of altars; Psalm 21 and antiphon, conditional clergy recitation and exclusion of altar of repose; distinct ceremonial handoff."
+}
