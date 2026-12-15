@@ -1,0 +1,767 @@
+{
+  "schema": "AO_IT_OCTAVE_NATIVE_QUALIFICATION_V1",
+  "productionApproved": false,
+  "readerLaunchAllowed": false,
+  "execution": "Isolated V8 execution of original session engine and native reader modules, with exact Italian review patches and extracted native visibility functions.",
+  "runnerBlob": "fefa8599710d8b4c147da2ebdb6bcc99b0dd6282",
+  "nativeRef": "14cd9d3ac11a6f27856f4740ae7c81e1b073bf1a",
+  "integrationRef": "review/ao-integration-006u-unified-sessions",
+  "donorBundlePins": [
+    "2096bc6a95e3fc9ecb760c87c9dc51515463328e",
+    "b398e8f0ddb89949ae685dea415e62894ece55ba",
+    "ea70bb314ec7d0a5dfc42f81c516a13c9f2f07ab",
+    "55e23cc9f7c02cf308112a51e39397a890048847",
+    "2aa77e87d568c1726e56580848fdbcf67c85267e"
+  ],
+  "modeSessionDonorBlob": "6c766f4ef1aeb141db14f80f2e1295714328e4b1",
+  "extraDonors": [
+    [
+      "src/mass/reader-holy-thursday-canon.js",
+      "7700b12e80f86e7a4238822f21172fb27048a944"
+    ],
+    [
+      "src/mass/reader-holy-thursday-mandatum.js",
+      "4383eaed1e76a8df198153f52d1b51f3a1c523c0"
+    ],
+    [
+      "src/mass/reader-holy-thursday-mandatum-events.js",
+      "2337b4134f5d533d903222cc3c328096d05f82e2"
+    ]
+  ],
+  "inputs": {
+    "nativePatch": [
+      "007i/it-native-reader-review.mjs",
+      "db339c0248ebe2fc8b5ef8d7133934b22e2d0f73"
+    ],
+    "octavePatch": [
+      "007p/it-octave-repair-review.mjs",
+      "742a38446bf8fb8d9972e79eeefafbb380fb7646"
+    ],
+    "visibility": [
+      "007j/it-visible-session-review.mjs",
+      "c574459829f811ad1ceee4fdd7b97fceab3acd54"
+    ],
+    "ordinary": [
+      "007d/it-ordinary-editorial.v1.json",
+      "ea53689d993d4edfcdeaa3cd8318ad955d5da37e"
+    ],
+    "variants": [
+      "007d/it-ordinary-variants.v1.json",
+      "6db741810af2437a9b778f3e306ecc06d5234582"
+    ],
+    "canon": [
+      "007l/it-christmas-communicantes-cue-witness.v1.json",
+      "e1ca5c3d55974bebd9ec1e6545f6e7dd591aa398"
+    ],
+    "pkg": [
+      "007g/it-proper-cumulative.v3.json",
+      "5e0ab8e171c4d2bee21b68a9305a81a179f02662"
+    ],
+    "collation": [
+      "007o/it-octave-collation.v1.json",
+      "85e58bea48c458443dca4e6dba02fc87c6637cb8"
+    ],
+    "batch": [
+      "007o/octave-source-cache-g.json",
+      "7141c576501875be3ff057bcea625ca218dc07c5"
+    ]
+  },
+  "donorMapSize": 60,
+  "initialRun": {
+    "assertionsBeforeFaults": 3189,
+    "completedConfigurations": 0,
+    "faultCount": 21,
+    "reason": "Test predicate required sourceSectionId on unsplit Missal Gloria card. Fixed identity lookup to use sourceSectionId ?? sectionId; no engine behavior changed."
+  },
+  "finalRun": {
+    "assertionsPassed": 6357,
+    "completedConfigurations": 21,
+    "presentationModels": 42,
+    "faults": []
+  },
+  "rows": [
+    {
+      "date": "2026-12-26",
+      "id": "sancti:12-26:2:r",
+      "form": "LOW",
+      "conventual": false,
+      "commemoration": true,
+      "models": [
+        {
+          "mode": "LIVE",
+          "visibleCards": 63,
+          "prayerParagraphs": [
+            "COLLECT_SET.1",
+            "COLLECT_SET.2",
+            "SECRET_SET.1",
+            "SECRET_SET.2",
+            "POSTCOMMUNION_SET.1",
+            "POSTCOMMUNION_SET.2"
+          ]
+        },
+        {
+          "mode": "MISSAL",
+          "visibleCards": 66,
+          "prayerParagraphs": [
+            "COLLECT_SET.1",
+            "COLLECT_SET.2",
+            "SECRET_SET.1",
+            "SECRET_SET.2",
+            "POSTCOMMUNION_SET.1",
+            "POSTCOMMUNION_SET.2"
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2026-12-26",
+      "id": "sancti:12-26:2:r",
+      "form": "MISSA_CANTATA_SIMPLE",
+      "conventual": false,
+      "commemoration": true,
+      "models": [
+        {
+          "mode": "LIVE",
+          "visibleCards": 63,
+          "prayerParagraphs": [
+            "COLLECT_SET.1",
+            "COLLECT_SET.2",
+            "SECRET_SET.1",
+            "SECRET_SET.2",
+            "POSTCOMMUNION_SET.1",
+            "POSTCOMMUNION_SET.2"
+          ]
+        },
+        {
+          "mode": "MISSAL",
+          "visibleCards": 66,
+          "prayerParagraphs": [
+            "COLLECT_SET.1",
+            "COLLECT_SET.2",
+            "SECRET_SET.1",
+            "SECRET_SET.2",
+            "POSTCOMMUNION_SET.1",
+            "POSTCOMMUNION_SET.2"
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2026-12-26",
+      "id": "sancti:12-26:2:r",
+      "form": "MISSA_CANTATA_SIMPLE",
+      "conventual": true,
+      "commemoration": true,
+      "models": [
+        {
+          "mode": "LIVE",
+          "visibleCards": 63,
+          "prayerParagraphs": [
+            "COLLECT_SET.1",
+            "COLLECT_SET.2",
+            "SECRET_SET.1",
+            "SECRET_SET.2",
+            "POSTCOMMUNION_SET.1",
+            "POSTCOMMUNION_SET.2"
+          ]
+        },
+        {
+          "mode": "MISSAL",
+          "visibleCards": 66,
+          "prayerParagraphs": [
+            "COLLECT_SET.1",
+            "COLLECT_SET.2",
+            "SECRET_SET.1",
+            "SECRET_SET.2",
+            "POSTCOMMUNION_SET.1",
+            "POSTCOMMUNION_SET.2"
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2026-12-26",
+      "id": "sancti:12-26:2:r",
+      "form": "MISSA_CANTATA_INCENSE",
+      "conventual": false,
+      "commemoration": true,
+      "models": [
+        {
+          "mode": "LIVE",
+          "visibleCards": 64,
+          "prayerParagraphs": [
+            "COLLECT_SET.1",
+            "COLLECT_SET.2",
+            "SECRET_SET.1",
+            "SECRET_SET.2",
+            "POSTCOMMUNION_SET.1",
+            "POSTCOMMUNION_SET.2"
+          ]
+        },
+        {
+          "mode": "MISSAL",
+          "visibleCards": 67,
+          "prayerParagraphs": [
+            "COLLECT_SET.1",
+            "COLLECT_SET.2",
+            "SECRET_SET.1",
+            "SECRET_SET.2",
+            "POSTCOMMUNION_SET.1",
+            "POSTCOMMUNION_SET.2"
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2026-12-26",
+      "id": "sancti:12-26:2:r",
+      "form": "MISSA_CANTATA_INCENSE",
+      "conventual": true,
+      "commemoration": true,
+      "models": [
+        {
+          "mode": "LIVE",
+          "visibleCards": 64,
+          "prayerParagraphs": [
+            "COLLECT_SET.1",
+            "COLLECT_SET.2",
+            "SECRET_SET.1",
+            "SECRET_SET.2",
+            "POSTCOMMUNION_SET.1",
+            "POSTCOMMUNION_SET.2"
+          ]
+        },
+        {
+          "mode": "MISSAL",
+          "visibleCards": 67,
+          "prayerParagraphs": [
+            "COLLECT_SET.1",
+            "COLLECT_SET.2",
+            "SECRET_SET.1",
+            "SECRET_SET.2",
+            "POSTCOMMUNION_SET.1",
+            "POSTCOMMUNION_SET.2"
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2026-12-26",
+      "id": "sancti:12-26:2:r",
+      "form": "SOLEMN",
+      "conventual": false,
+      "commemoration": true,
+      "models": [
+        {
+          "mode": "LIVE",
+          "visibleCards": 64,
+          "prayerParagraphs": [
+            "COLLECT_SET.1",
+            "COLLECT_SET.2",
+            "SECRET_SET.1",
+            "SECRET_SET.2",
+            "POSTCOMMUNION_SET.1",
+            "POSTCOMMUNION_SET.2"
+          ]
+        },
+        {
+          "mode": "MISSAL",
+          "visibleCards": 67,
+          "prayerParagraphs": [
+            "COLLECT_SET.1",
+            "COLLECT_SET.2",
+            "SECRET_SET.1",
+            "SECRET_SET.2",
+            "POSTCOMMUNION_SET.1",
+            "POSTCOMMUNION_SET.2"
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2026-12-26",
+      "id": "sancti:12-26:2:r",
+      "form": "SOLEMN",
+      "conventual": true,
+      "commemoration": true,
+      "models": [
+        {
+          "mode": "LIVE",
+          "visibleCards": 64,
+          "prayerParagraphs": [
+            "COLLECT_SET.1",
+            "COLLECT_SET.2",
+            "SECRET_SET.1",
+            "SECRET_SET.2",
+            "POSTCOMMUNION_SET.1",
+            "POSTCOMMUNION_SET.2"
+          ]
+        },
+        {
+          "mode": "MISSAL",
+          "visibleCards": 67,
+          "prayerParagraphs": [
+            "COLLECT_SET.1",
+            "COLLECT_SET.2",
+            "SECRET_SET.1",
+            "SECRET_SET.2",
+            "POSTCOMMUNION_SET.1",
+            "POSTCOMMUNION_SET.2"
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2026-12-27",
+      "id": "tempora:Nat1-0:2:w",
+      "form": "LOW",
+      "conventual": false,
+      "commemoration": true,
+      "models": [
+        {
+          "mode": "LIVE",
+          "visibleCards": 63,
+          "prayerParagraphs": [
+            "COLLECT_SET.1",
+            "COLLECT_SET.2",
+            "SECRET_SET.1",
+            "SECRET_SET.2",
+            "POSTCOMMUNION_SET.1",
+            "POSTCOMMUNION_SET.2"
+          ]
+        },
+        {
+          "mode": "MISSAL",
+          "visibleCards": 66,
+          "prayerParagraphs": [
+            "COLLECT_SET.1",
+            "COLLECT_SET.2",
+            "SECRET_SET.1",
+            "SECRET_SET.2",
+            "POSTCOMMUNION_SET.1",
+            "POSTCOMMUNION_SET.2"
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2026-12-27",
+      "id": "tempora:Nat1-0:2:w",
+      "form": "MISSA_CANTATA_SIMPLE",
+      "conventual": false,
+      "commemoration": false,
+      "models": [
+        {
+          "mode": "LIVE",
+          "visibleCards": 63,
+          "prayerParagraphs": [
+            "COLLECT_SET.1",
+            "SECRET_SET.1",
+            "POSTCOMMUNION_SET.1"
+          ]
+        },
+        {
+          "mode": "MISSAL",
+          "visibleCards": 66,
+          "prayerParagraphs": [
+            "COLLECT_SET.1",
+            "SECRET_SET.1",
+            "POSTCOMMUNION_SET.1"
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2026-12-27",
+      "id": "tempora:Nat1-0:2:w",
+      "form": "MISSA_CANTATA_SIMPLE",
+      "conventual": true,
+      "commemoration": true,
+      "models": [
+        {
+          "mode": "LIVE",
+          "visibleCards": 63,
+          "prayerParagraphs": [
+            "COLLECT_SET.1",
+            "COLLECT_SET.2",
+            "SECRET_SET.1",
+            "SECRET_SET.2",
+            "POSTCOMMUNION_SET.1",
+            "POSTCOMMUNION_SET.2"
+          ]
+        },
+        {
+          "mode": "MISSAL",
+          "visibleCards": 66,
+          "prayerParagraphs": [
+            "COLLECT_SET.1",
+            "COLLECT_SET.2",
+            "SECRET_SET.1",
+            "SECRET_SET.2",
+            "POSTCOMMUNION_SET.1",
+            "POSTCOMMUNION_SET.2"
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2026-12-27",
+      "id": "tempora:Nat1-0:2:w",
+      "form": "MISSA_CANTATA_INCENSE",
+      "conventual": false,
+      "commemoration": false,
+      "models": [
+        {
+          "mode": "LIVE",
+          "visibleCards": 64,
+          "prayerParagraphs": [
+            "COLLECT_SET.1",
+            "SECRET_SET.1",
+            "POSTCOMMUNION_SET.1"
+          ]
+        },
+        {
+          "mode": "MISSAL",
+          "visibleCards": 67,
+          "prayerParagraphs": [
+            "COLLECT_SET.1",
+            "SECRET_SET.1",
+            "POSTCOMMUNION_SET.1"
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2026-12-27",
+      "id": "tempora:Nat1-0:2:w",
+      "form": "MISSA_CANTATA_INCENSE",
+      "conventual": true,
+      "commemoration": true,
+      "models": [
+        {
+          "mode": "LIVE",
+          "visibleCards": 64,
+          "prayerParagraphs": [
+            "COLLECT_SET.1",
+            "COLLECT_SET.2",
+            "SECRET_SET.1",
+            "SECRET_SET.2",
+            "POSTCOMMUNION_SET.1",
+            "POSTCOMMUNION_SET.2"
+          ]
+        },
+        {
+          "mode": "MISSAL",
+          "visibleCards": 67,
+          "prayerParagraphs": [
+            "COLLECT_SET.1",
+            "COLLECT_SET.2",
+            "SECRET_SET.1",
+            "SECRET_SET.2",
+            "POSTCOMMUNION_SET.1",
+            "POSTCOMMUNION_SET.2"
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2026-12-27",
+      "id": "tempora:Nat1-0:2:w",
+      "form": "SOLEMN",
+      "conventual": false,
+      "commemoration": false,
+      "models": [
+        {
+          "mode": "LIVE",
+          "visibleCards": 64,
+          "prayerParagraphs": [
+            "COLLECT_SET.1",
+            "SECRET_SET.1",
+            "POSTCOMMUNION_SET.1"
+          ]
+        },
+        {
+          "mode": "MISSAL",
+          "visibleCards": 67,
+          "prayerParagraphs": [
+            "COLLECT_SET.1",
+            "SECRET_SET.1",
+            "POSTCOMMUNION_SET.1"
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2026-12-27",
+      "id": "tempora:Nat1-0:2:w",
+      "form": "SOLEMN",
+      "conventual": true,
+      "commemoration": true,
+      "models": [
+        {
+          "mode": "LIVE",
+          "visibleCards": 64,
+          "prayerParagraphs": [
+            "COLLECT_SET.1",
+            "COLLECT_SET.2",
+            "SECRET_SET.1",
+            "SECRET_SET.2",
+            "POSTCOMMUNION_SET.1",
+            "POSTCOMMUNION_SET.2"
+          ]
+        },
+        {
+          "mode": "MISSAL",
+          "visibleCards": 67,
+          "prayerParagraphs": [
+            "COLLECT_SET.1",
+            "COLLECT_SET.2",
+            "SECRET_SET.1",
+            "SECRET_SET.2",
+            "POSTCOMMUNION_SET.1",
+            "POSTCOMMUNION_SET.2"
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2026-12-28",
+      "id": "sancti:12-28:2:r",
+      "form": "LOW",
+      "conventual": false,
+      "commemoration": true,
+      "models": [
+        {
+          "mode": "LIVE",
+          "visibleCards": 63,
+          "prayerParagraphs": [
+            "COLLECT_SET.1",
+            "COLLECT_SET.2",
+            "SECRET_SET.1",
+            "SECRET_SET.2",
+            "POSTCOMMUNION_SET.1",
+            "POSTCOMMUNION_SET.2"
+          ]
+        },
+        {
+          "mode": "MISSAL",
+          "visibleCards": 66,
+          "prayerParagraphs": [
+            "COLLECT_SET.1",
+            "COLLECT_SET.2",
+            "SECRET_SET.1",
+            "SECRET_SET.2",
+            "POSTCOMMUNION_SET.1",
+            "POSTCOMMUNION_SET.2"
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2026-12-28",
+      "id": "sancti:12-28:2:r",
+      "form": "MISSA_CANTATA_SIMPLE",
+      "conventual": false,
+      "commemoration": true,
+      "models": [
+        {
+          "mode": "LIVE",
+          "visibleCards": 63,
+          "prayerParagraphs": [
+            "COLLECT_SET.1",
+            "COLLECT_SET.2",
+            "SECRET_SET.1",
+            "SECRET_SET.2",
+            "POSTCOMMUNION_SET.1",
+            "POSTCOMMUNION_SET.2"
+          ]
+        },
+        {
+          "mode": "MISSAL",
+          "visibleCards": 66,
+          "prayerParagraphs": [
+            "COLLECT_SET.1",
+            "COLLECT_SET.2",
+            "SECRET_SET.1",
+            "SECRET_SET.2",
+            "POSTCOMMUNION_SET.1",
+            "POSTCOMMUNION_SET.2"
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2026-12-28",
+      "id": "sancti:12-28:2:r",
+      "form": "MISSA_CANTATA_SIMPLE",
+      "conventual": true,
+      "commemoration": true,
+      "models": [
+        {
+          "mode": "LIVE",
+          "visibleCards": 63,
+          "prayerParagraphs": [
+            "COLLECT_SET.1",
+            "COLLECT_SET.2",
+            "SECRET_SET.1",
+            "SECRET_SET.2",
+            "POSTCOMMUNION_SET.1",
+            "POSTCOMMUNION_SET.2"
+          ]
+        },
+        {
+          "mode": "MISSAL",
+          "visibleCards": 66,
+          "prayerParagraphs": [
+            "COLLECT_SET.1",
+            "COLLECT_SET.2",
+            "SECRET_SET.1",
+            "SECRET_SET.2",
+            "POSTCOMMUNION_SET.1",
+            "POSTCOMMUNION_SET.2"
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2026-12-28",
+      "id": "sancti:12-28:2:r",
+      "form": "MISSA_CANTATA_INCENSE",
+      "conventual": false,
+      "commemoration": true,
+      "models": [
+        {
+          "mode": "LIVE",
+          "visibleCards": 64,
+          "prayerParagraphs": [
+            "COLLECT_SET.1",
+            "COLLECT_SET.2",
+            "SECRET_SET.1",
+            "SECRET_SET.2",
+            "POSTCOMMUNION_SET.1",
+            "POSTCOMMUNION_SET.2"
+          ]
+        },
+        {
+          "mode": "MISSAL",
+          "visibleCards": 67,
+          "prayerParagraphs": [
+            "COLLECT_SET.1",
+            "COLLECT_SET.2",
+            "SECRET_SET.1",
+            "SECRET_SET.2",
+            "POSTCOMMUNION_SET.1",
+            "POSTCOMMUNION_SET.2"
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2026-12-28",
+      "id": "sancti:12-28:2:r",
+      "form": "MISSA_CANTATA_INCENSE",
+      "conventual": true,
+      "commemoration": true,
+      "models": [
+        {
+          "mode": "LIVE",
+          "visibleCards": 64,
+          "prayerParagraphs": [
+            "COLLECT_SET.1",
+            "COLLECT_SET.2",
+            "SECRET_SET.1",
+            "SECRET_SET.2",
+            "POSTCOMMUNION_SET.1",
+            "POSTCOMMUNION_SET.2"
+          ]
+        },
+        {
+          "mode": "MISSAL",
+          "visibleCards": 67,
+          "prayerParagraphs": [
+            "COLLECT_SET.1",
+            "COLLECT_SET.2",
+            "SECRET_SET.1",
+            "SECRET_SET.2",
+            "POSTCOMMUNION_SET.1",
+            "POSTCOMMUNION_SET.2"
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2026-12-28",
+      "id": "sancti:12-28:2:r",
+      "form": "SOLEMN",
+      "conventual": false,
+      "commemoration": true,
+      "models": [
+        {
+          "mode": "LIVE",
+          "visibleCards": 64,
+          "prayerParagraphs": [
+            "COLLECT_SET.1",
+            "COLLECT_SET.2",
+            "SECRET_SET.1",
+            "SECRET_SET.2",
+            "POSTCOMMUNION_SET.1",
+            "POSTCOMMUNION_SET.2"
+          ]
+        },
+        {
+          "mode": "MISSAL",
+          "visibleCards": 67,
+          "prayerParagraphs": [
+            "COLLECT_SET.1",
+            "COLLECT_SET.2",
+            "SECRET_SET.1",
+            "SECRET_SET.2",
+            "POSTCOMMUNION_SET.1",
+            "POSTCOMMUNION_SET.2"
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2026-12-28",
+      "id": "sancti:12-28:2:r",
+      "form": "SOLEMN",
+      "conventual": true,
+      "commemoration": true,
+      "models": [
+        {
+          "mode": "LIVE",
+          "visibleCards": 64,
+          "prayerParagraphs": [
+            "COLLECT_SET.1",
+            "COLLECT_SET.2",
+            "SECRET_SET.1",
+            "SECRET_SET.2",
+            "POSTCOMMUNION_SET.1",
+            "POSTCOMMUNION_SET.2"
+          ]
+        },
+        {
+          "mode": "MISSAL",
+          "visibleCards": 67,
+          "prayerParagraphs": [
+            "COLLECT_SET.1",
+            "COLLECT_SET.2",
+            "SECRET_SET.1",
+            "SECRET_SET.2",
+            "POSTCOMMUNION_SET.1",
+            "POSTCOMMUNION_SET.2"
+          ]
+        }
+      ]
+    }
+  ],
+  "holds": [
+    "Model qualification only; no browser, mobile, offline, timings, icons or sensory checks.",
+    "Christmas Day Gospel gesture and Christmas Credo kneeling remain unqualified.",
+    "No independently approved Italian edition or release permission.",
+    "007P form/conventual rule exercised as supplied; no new independent rubric adjudication.",
+    "Missal visibility and mode navigation evaluated in isolated source models, not an installed application.",
+    "No 29–31 December, 1 January or Epiphany source recovery in this increment."
+  ]
+}
