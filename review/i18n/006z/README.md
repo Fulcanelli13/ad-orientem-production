@@ -1,0 +1,8 @@
+# AO-I18N-006Z — host visibility and Requiem draft attachment
+
+Original planAwareCard, isLastGospelCard, visibleCardAllowed, visibleProgress and nextVisibleCard functions extracted intact from native host blob c4fe4ec92deb8831eb06cdf17d61647d782b688d into a scoped review harness. Replayed 24 archival native scenarios using 006Y, then executed these functions with Mass-only prepared plan fixture (blessing disallowed, Last Gospel retained, second Confiteor off). Gloria and Credo hidden in all 24 scenarios. Navigation and visible progress tested. No browser or actual host mount. This closes the model-level concern for this extracted visibility path, not all production routes.
+
+168 draft occurrences matched exact raw native Latin, visible paragraph IDs and source/speaker ownership; 9 unique revised slots. Preface heading omitted from prose, oration conclusions kept with prayer, Amen separately owned. No mutation, rendering or activation. 9 sung LIVE scenarios still use native VERNACULAR sequence metadata; requested LATIN-first remains a proposal. Missal parallel display is a proposal for Portuguese, not a DOM test. No independent translation review or production Latin equivalence. Trusted committed editorial manifest only.
+
+8491 assertions (3997 native replay + 4494 additional, including 18 expected rejections). Reproduction: use existing 006Q loader and 006S capture, 006Y replay with onModel hook immediately before cards snapshot, then use 006Z qualification hook. Source original unchanged. Next: seasonal Canon and Paschal dismissal authority, actual direct LIVE/browser integration.
+
