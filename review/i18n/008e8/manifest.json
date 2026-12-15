@@ -1,0 +1,91 @@
+{
+  "phase": "008E8",
+  "productionApproved": false,
+  "baselineSha256": "f64ddbafe9232e1a52e083ed1fe0202faee268247b604509a5833b313900159e",
+  "candidate": {
+    "name": "Ad-Orientem-AO-I18N-008E8-review.zip",
+    "sha256": "8fced4c8850b32944e3203400eb3423c674da72336ab5091c25dda456ac7879d"
+  },
+  "kit": {
+    "name": "AO-I18N-008E8-propers-kit.zip",
+    "sha256": "48f9956e5424b6f5624115f877546f5f4c1e746baf703a85f0e6d1de7e55f778",
+    "ledgerSha256": "95ba7c8b5f60943fc3b14032cd9efd3a0cdbd5432de8a608961a5266e9c0d6fe",
+    "deltaSha256": "7c6dfbebebcd35e5bbdb8edc921954ae0a0d5c5f79e0fb099062600bc20f7a07",
+    "draftsSha256": "e2bb45eb50ec0fabe1b17d96f72216636c8d5982c082e3105ec4ec08b3358cc6",
+    "coverageSha256": "a990aa2f30f06ea1f4296ca8e7abba064a7451da13cc704039ae877380e14df7",
+    "resultsSha256": "5a523e647e8516d4c5f77a749a23634dff19a6477214363d719ba2b7d1bbf497"
+  },
+  "coverage": {
+    "previous": 3006,
+    "newUnits": 158,
+    "total": 3164,
+    "allNativeUnits": 3330,
+    "eligibleNativeUnits": 3324,
+    "completeNonemptyFormularies": 49,
+    "formularyCount": 105,
+    "newDistinctDrafts": 73,
+    "slots": {
+      "ALLELUIA_TRACT_SEQUENCE": [
+        8,
+        8
+      ],
+      "COLLECT_SET": [
+        592,
+        624
+      ],
+      "COMMUNION": [
+        196,
+        198
+      ],
+      "EPISTLE_OR_LESSON": [
+        362,
+        404
+      ],
+      "GOSPEL": [
+        546,
+        600
+      ],
+      "GRADUAL": [
+        202,
+        202
+      ],
+      "INTROIT": [
+        196,
+        196
+      ],
+      "OFFERTORY": [
+        200,
+        202
+      ],
+      "POSTCOMMUNION_SET": [
+        602,
+        620
+      ],
+      "SECRET_SET": [
+        260,
+        270
+      ]
+    },
+    "heldGroups": 27,
+    "blockedNativeUnits": 6
+  },
+  "qualification": {
+    "static": 26932,
+    "composition": 205798,
+    "total": 232730,
+    "failed": 0,
+    "polishScenarios": 420,
+    "ENFRRegressionScenarios": 210,
+    "offlineInventory": 470,
+    "runtime": "Node 22.16.0 minimal DOM shim",
+    "browser": "not executed",
+    "serviceWorker": "not executed"
+  },
+  "changedFiles": {
+    "app/src/mass/pl-propers-preview.mjs": "fc885ce7ef4109a097af78b749a9b5d4d4a6da06e49aab9bfb134dec4b794ede",
+    "app/offline-worker.js": "4fbc6962b8325bc047fdcd6f89407ab2949a0df57e2ff71a20b1eb07a26fe272"
+  },
+  "unchangedArchiveFiles": 525,
+  "scope": "Original provisional editorial drafts, Easter sequence literal not metrical, includes inherited terminal rubric. No canonical changes or production activation. All eligible Introit and Gradual and separate sequence units covered; six blocked Introit units and 27 held groups remain. No native language or rights signoff. Full patch and tests downloadable; GitHub manifest only.",
+  "next": "Finish remaining eligible readings and isolate canonical source corrections before Holy Week."
+}
