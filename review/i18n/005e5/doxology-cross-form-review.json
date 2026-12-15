@@ -1,0 +1,479 @@
+{
+  "schema": "AO_DOXOLOGY_CROSS_FORM_REVIEW_V1",
+  "productionApproved": false,
+  "inputBlobs": [
+    "ab4bd249e5546312a4db3d0a3885c0f2c6aba2d4",
+    "bfcff43bdf2f33fe8e61e9c9c69dbb1570268708",
+    "111e8964e269e12db18fbae73a26952eb1ca091c"
+  ],
+  "summary": {
+    "forms": 5,
+    "occurrences": 15,
+    "distinctSourceEndings": 4,
+    "missingExplicitTecum": 12,
+    "counts": {
+      "Qui vivis": 1,
+      "Per Dominum": 2,
+      "Qui tecum": 6,
+      "Per eumdem": 6
+    },
+    "approved": 0
+  },
+  "rows": [
+    {
+      "identity": "tempora:Adv4-0:1:v",
+      "id": "COLLECT_SET.1",
+      "key": "Qui vivis",
+      "es": {
+        "kind": "TEXT",
+        "sourceRole": "r",
+        "text": "Tú que vives y reinas con el Padre en la unidad del Espíritu Santo y eres Dios por los siglos de los siglos.",
+        "source": {
+          "path": "Ordo/Prayers.txt",
+          "blobSha": "3809acbf1dfc81df9b73ae9eb06083a8e6e1eead",
+          "line": 124
+        }
+      },
+      "la": {
+        "kind": "TEXT",
+        "sourceRole": "r",
+        "text": "Qui vivis et regnas cum Deo Patre, in unitáte Spíritus Sancti, Deus, per ómnia sǽcula sæculórum.",
+        "source": {
+          "path": "Ordo/Prayers.txt",
+          "blobSha": "ce8cd5b10867182271c0ba1b721c2383bed6728c",
+          "line": 116
+        }
+      },
+      "classification": "PRESENT_SECOND_PERSON_REVIEW",
+      "runtimeAllowed": false,
+      "approved": false
+    },
+    {
+      "identity": "tempora:Adv4-0:1:v",
+      "id": "SECRET_SET.1",
+      "key": "Per Dominum",
+      "es": {
+        "kind": "TEXT",
+        "sourceRole": "r",
+        "text": "Por nuestro Señor Jesucristo, tu Hijo, que vive y reina contigo en la unidad del Espíritu Santo, Dios,",
+        "source": {
+          "path": "Ordo/Prayers.txt",
+          "blobSha": "3809acbf1dfc81df9b73ae9eb06083a8e6e1eead",
+          "line": 104
+        },
+        "fragment": "BEFORE_PUBLIC_CONCLUSION"
+      },
+      "la": {
+        "kind": "TEXT",
+        "sourceRole": "r",
+        "text": "Per Dóminum nostrum Jesum Christum, Fílium tuum: qui tecum vivit et regnat in unitáte Spíritus Sancti Deus,",
+        "source": {
+          "path": "Ordo/Prayers.txt",
+          "blobSha": "ce8cd5b10867182271c0ba1b721c2383bed6728c",
+          "line": 96
+        },
+        "fragment": "BEFORE_PUBLIC_CONCLUSION"
+      },
+      "classification": "PRESENT_TECUM_REVIEW",
+      "runtimeAllowed": false,
+      "approved": false
+    },
+    {
+      "identity": "tempora:Adv4-0:1:v",
+      "id": "POSTCOMMUNION_SET.1",
+      "key": "Per Dominum",
+      "es": {
+        "kind": "TEXT",
+        "sourceRole": "r",
+        "text": "Por nuestro Señor Jesucristo, tu Hijo, que vive y reina contigo en la unidad del Espíritu Santo, Dios, por todos los siglos de los siglos.",
+        "source": {
+          "path": "Ordo/Prayers.txt",
+          "blobSha": "3809acbf1dfc81df9b73ae9eb06083a8e6e1eead",
+          "line": 104
+        }
+      },
+      "la": {
+        "kind": "TEXT",
+        "sourceRole": "r",
+        "text": "Per Dóminum nostrum Jesum Christum, Fílium tuum: qui tecum vivit et regnat in unitáte Spíritus Sancti Deus, per ómnia sǽcula sæculórum.",
+        "source": {
+          "path": "Ordo/Prayers.txt",
+          "blobSha": "ce8cd5b10867182271c0ba1b721c2383bed6728c",
+          "line": 96
+        }
+      },
+      "classification": "PRESENT_TECUM_REVIEW",
+      "runtimeAllowed": false,
+      "approved": false
+    },
+    {
+      "identity": "sancti:12-25m1:1:w",
+      "id": "COLLECT_SET.1",
+      "key": "Qui tecum",
+      "es": {
+        "kind": "TEXT",
+        "text": "Que vive y reina en unión del Espíritu Santo, Dios, por todos los siglos de los siglos.",
+        "source": {
+          "path": "Ordo/Prayers.txt",
+          "blobSha": "3809acbf1dfc81df9b73ae9eb06083a8e6e1eead",
+          "line": 128
+        },
+        "raw": "r. Que vive y reina en unión del Espíritu Santo, Dios, por todos los siglos de los siglos.",
+        "sourceRole": "r"
+      },
+      "la": {
+        "kind": "TEXT",
+        "text": "Qui tecum vivit et regnat in unitáte Spíritus Sancti Deus per ómnia sǽcula sæculórum.",
+        "source": {
+          "path": "Ordo/Prayers.txt",
+          "blobSha": "ce8cd5b10867182271c0ba1b721c2383bed6728c",
+          "line": 120
+        },
+        "raw": "r. Qui tecum vivit et regnat in unitáte Spíritus Sancti Deus per ómnia sǽcula sæculórum.",
+        "sourceRole": "r"
+      },
+      "classification": "EXPLICIT_TECUM_MISSING",
+      "runtimeAllowed": false,
+      "approved": false
+    },
+    {
+      "identity": "sancti:12-25m1:1:w",
+      "id": "SECRET_SET.1",
+      "key": "Qui tecum",
+      "es": {
+        "kind": "TEXT",
+        "text": "Que vive y reina en unión del Espíritu Santo, Dios,",
+        "source": {
+          "path": "Ordo/Prayers.txt",
+          "blobSha": "3809acbf1dfc81df9b73ae9eb06083a8e6e1eead",
+          "line": 128
+        },
+        "raw": "r. Que vive y reina en unión del Espíritu Santo, Dios, por todos los siglos de los siglos.",
+        "sourceRole": "r",
+        "fragment": "QUIET"
+      },
+      "la": {
+        "kind": "TEXT",
+        "text": "Qui tecum vivit et regnat in unitáte Spíritus Sancti Deus",
+        "source": {
+          "path": "Ordo/Prayers.txt",
+          "blobSha": "ce8cd5b10867182271c0ba1b721c2383bed6728c",
+          "line": 120
+        },
+        "raw": "r. Qui tecum vivit et regnat in unitáte Spíritus Sancti Deus per ómnia sǽcula sæculórum.",
+        "sourceRole": "r",
+        "fragment": "QUIET"
+      },
+      "classification": "EXPLICIT_TECUM_MISSING",
+      "runtimeAllowed": false,
+      "approved": false
+    },
+    {
+      "identity": "sancti:12-25m1:1:w",
+      "id": "POSTCOMMUNION_SET.1",
+      "key": "Qui tecum",
+      "es": {
+        "kind": "TEXT",
+        "text": "Que vive y reina en unión del Espíritu Santo, Dios, por todos los siglos de los siglos.",
+        "source": {
+          "path": "Ordo/Prayers.txt",
+          "blobSha": "3809acbf1dfc81df9b73ae9eb06083a8e6e1eead",
+          "line": 128
+        },
+        "raw": "r. Que vive y reina en unión del Espíritu Santo, Dios, por todos los siglos de los siglos.",
+        "sourceRole": "r"
+      },
+      "la": {
+        "kind": "TEXT",
+        "text": "Qui tecum vivit et regnat in unitáte Spíritus Sancti Deus per ómnia sǽcula sæculórum.",
+        "source": {
+          "path": "Ordo/Prayers.txt",
+          "blobSha": "ce8cd5b10867182271c0ba1b721c2383bed6728c",
+          "line": 120
+        },
+        "raw": "r. Qui tecum vivit et regnat in unitáte Spíritus Sancti Deus per ómnia sǽcula sæculórum.",
+        "sourceRole": "r"
+      },
+      "classification": "EXPLICIT_TECUM_MISSING",
+      "runtimeAllowed": false,
+      "approved": false
+    },
+    {
+      "identity": "sancti:12-25m2:1:w",
+      "id": "COLLECT_SET.1",
+      "key": "Per eumdem",
+      "es": {
+        "kind": "TEXT",
+        "text": "Por el mismo Señor Nuestro Jesucristo, tu Hijo, que vive y reina en la unidad del Espíritu Santo, Dios, por todos los siglos de los siglos.",
+        "source": {
+          "path": "Ordo/Prayers.txt",
+          "blobSha": "3809acbf1dfc81df9b73ae9eb06083a8e6e1eead",
+          "line": 116
+        },
+        "raw": "r. Por el mismo Señor Nuestro Jesucristo, tu Hijo, que vive y reina en la unidad del Espíritu Santo, Dios, por todos los siglos de los siglos.",
+        "sourceRole": "r"
+      },
+      "la": {
+        "kind": "TEXT",
+        "text": "Per eúndem Dóminum nostrum Jesum Christum Fílium tuum, qui tecum vivit et regnat in unitáte Spíritus Sancti, Deus, per ómnia sǽcula sæculórum.",
+        "source": {
+          "path": "Ordo/Prayers.txt",
+          "blobSha": "ce8cd5b10867182271c0ba1b721c2383bed6728c",
+          "line": 112
+        },
+        "raw": "r. Per eúndem Dóminum nostrum Jesum Christum Fílium tuum, qui tecum vivit et regnat in unitáte Spíritus Sancti, Deus, per ómnia sǽcula sæculórum.",
+        "sourceRole": "r"
+      },
+      "classification": "EXPLICIT_TECUM_MISSING",
+      "runtimeAllowed": false,
+      "approved": false
+    },
+    {
+      "identity": "sancti:12-25m2:1:w",
+      "id": "SECRET_SET.1",
+      "key": "Per eumdem",
+      "es": {
+        "kind": "TEXT",
+        "text": "Por el mismo Señor Nuestro Jesucristo, tu Hijo, que vive y reina en la unidad del Espíritu Santo, Dios,",
+        "source": {
+          "path": "Ordo/Prayers.txt",
+          "blobSha": "3809acbf1dfc81df9b73ae9eb06083a8e6e1eead",
+          "line": 116
+        },
+        "raw": "r. Por el mismo Señor Nuestro Jesucristo, tu Hijo, que vive y reina en la unidad del Espíritu Santo, Dios, por todos los siglos de los siglos.",
+        "sourceRole": "r",
+        "fragment": "QUIET"
+      },
+      "la": {
+        "kind": "TEXT",
+        "text": "Per eúndem Dóminum nostrum Jesum Christum Fílium tuum, qui tecum vivit et regnat in unitáte Spíritus Sancti, Deus,",
+        "source": {
+          "path": "Ordo/Prayers.txt",
+          "blobSha": "ce8cd5b10867182271c0ba1b721c2383bed6728c",
+          "line": 112
+        },
+        "raw": "r. Per eúndem Dóminum nostrum Jesum Christum Fílium tuum, qui tecum vivit et regnat in unitáte Spíritus Sancti, Deus, per ómnia sǽcula sæculórum.",
+        "sourceRole": "r",
+        "fragment": "QUIET"
+      },
+      "classification": "EXPLICIT_TECUM_MISSING",
+      "runtimeAllowed": false,
+      "approved": false
+    },
+    {
+      "identity": "sancti:12-25m2:1:w",
+      "id": "POSTCOMMUNION_SET.1",
+      "key": "Per eumdem",
+      "es": {
+        "kind": "TEXT",
+        "text": "Por el mismo Señor Nuestro Jesucristo, tu Hijo, que vive y reina en la unidad del Espíritu Santo, Dios, por todos los siglos de los siglos.",
+        "source": {
+          "path": "Ordo/Prayers.txt",
+          "blobSha": "3809acbf1dfc81df9b73ae9eb06083a8e6e1eead",
+          "line": 116
+        },
+        "raw": "r. Por el mismo Señor Nuestro Jesucristo, tu Hijo, que vive y reina en la unidad del Espíritu Santo, Dios, por todos los siglos de los siglos.",
+        "sourceRole": "r"
+      },
+      "la": {
+        "kind": "TEXT",
+        "text": "Per eúndem Dóminum nostrum Jesum Christum Fílium tuum, qui tecum vivit et regnat in unitáte Spíritus Sancti, Deus, per ómnia sǽcula sæculórum.",
+        "source": {
+          "path": "Ordo/Prayers.txt",
+          "blobSha": "ce8cd5b10867182271c0ba1b721c2383bed6728c",
+          "line": 112
+        },
+        "raw": "r. Per eúndem Dóminum nostrum Jesum Christum Fílium tuum, qui tecum vivit et regnat in unitáte Spíritus Sancti, Deus, per ómnia sǽcula sæculórum.",
+        "sourceRole": "r"
+      },
+      "classification": "EXPLICIT_TECUM_MISSING",
+      "runtimeAllowed": false,
+      "approved": false
+    },
+    {
+      "identity": "sancti:12-25m3:1:w",
+      "id": "COLLECT_SET.1",
+      "key": "Per eumdem",
+      "es": {
+        "kind": "TEXT",
+        "text": "Por el mismo Señor Nuestro Jesucristo, tu Hijo, que vive y reina en la unidad del Espíritu Santo, Dios, por todos los siglos de los siglos.",
+        "source": {
+          "path": "Ordo/Prayers.txt",
+          "blobSha": "3809acbf1dfc81df9b73ae9eb06083a8e6e1eead",
+          "line": 116
+        },
+        "raw": "r. Por el mismo Señor Nuestro Jesucristo, tu Hijo, que vive y reina en la unidad del Espíritu Santo, Dios, por todos los siglos de los siglos.",
+        "sourceRole": "r"
+      },
+      "la": {
+        "kind": "TEXT",
+        "text": "Per eúndem Dóminum nostrum Jesum Christum Fílium tuum, qui tecum vivit et regnat in unitáte Spíritus Sancti, Deus, per ómnia sǽcula sæculórum.",
+        "source": {
+          "path": "Ordo/Prayers.txt",
+          "blobSha": "ce8cd5b10867182271c0ba1b721c2383bed6728c",
+          "line": 112
+        },
+        "raw": "r. Per eúndem Dóminum nostrum Jesum Christum Fílium tuum, qui tecum vivit et regnat in unitáte Spíritus Sancti, Deus, per ómnia sǽcula sæculórum.",
+        "sourceRole": "r"
+      },
+      "classification": "EXPLICIT_TECUM_MISSING",
+      "runtimeAllowed": false,
+      "approved": false
+    },
+    {
+      "identity": "sancti:12-25m3:1:w",
+      "id": "SECRET_SET.1",
+      "key": "Per eumdem",
+      "es": {
+        "kind": "TEXT",
+        "text": "Por el mismo Señor Nuestro Jesucristo, tu Hijo, que vive y reina en la unidad del Espíritu Santo, Dios,",
+        "source": {
+          "path": "Ordo/Prayers.txt",
+          "blobSha": "3809acbf1dfc81df9b73ae9eb06083a8e6e1eead",
+          "line": 116
+        },
+        "raw": "r. Por el mismo Señor Nuestro Jesucristo, tu Hijo, que vive y reina en la unidad del Espíritu Santo, Dios, por todos los siglos de los siglos.",
+        "sourceRole": "r",
+        "fragment": "QUIET"
+      },
+      "la": {
+        "kind": "TEXT",
+        "text": "Per eúndem Dóminum nostrum Jesum Christum Fílium tuum, qui tecum vivit et regnat in unitáte Spíritus Sancti, Deus,",
+        "source": {
+          "path": "Ordo/Prayers.txt",
+          "blobSha": "ce8cd5b10867182271c0ba1b721c2383bed6728c",
+          "line": 112
+        },
+        "raw": "r. Per eúndem Dóminum nostrum Jesum Christum Fílium tuum, qui tecum vivit et regnat in unitáte Spíritus Sancti, Deus, per ómnia sǽcula sæculórum.",
+        "sourceRole": "r",
+        "fragment": "QUIET"
+      },
+      "classification": "EXPLICIT_TECUM_MISSING",
+      "runtimeAllowed": false,
+      "approved": false
+    },
+    {
+      "identity": "sancti:12-25m3:1:w",
+      "id": "POSTCOMMUNION_SET.1",
+      "key": "Qui tecum",
+      "es": {
+        "kind": "TEXT",
+        "text": "Que vive y reina en unión del Espíritu Santo, Dios, por todos los siglos de los siglos.",
+        "source": {
+          "path": "Ordo/Prayers.txt",
+          "blobSha": "3809acbf1dfc81df9b73ae9eb06083a8e6e1eead",
+          "line": 128
+        },
+        "raw": "r. Que vive y reina en unión del Espíritu Santo, Dios, por todos los siglos de los siglos.",
+        "sourceRole": "r"
+      },
+      "la": {
+        "kind": "TEXT",
+        "text": "Qui tecum vivit et regnat in unitáte Spíritus Sancti Deus per ómnia sǽcula sæculórum.",
+        "source": {
+          "path": "Ordo/Prayers.txt",
+          "blobSha": "ce8cd5b10867182271c0ba1b721c2383bed6728c",
+          "line": 120
+        },
+        "raw": "r. Qui tecum vivit et regnat in unitáte Spíritus Sancti Deus per ómnia sǽcula sæculórum.",
+        "sourceRole": "r"
+      },
+      "classification": "EXPLICIT_TECUM_MISSING",
+      "runtimeAllowed": false,
+      "approved": false
+    },
+    {
+      "identity": "sancti:12-24:1:v",
+      "id": "COLLECT_SET.1",
+      "key": "Qui tecum",
+      "es": {
+        "kind": "TEXT",
+        "text": "Que vive y reina en unión del Espíritu Santo, Dios, por todos los siglos de los siglos.",
+        "source": {
+          "path": "Ordo/Prayers.txt",
+          "blobSha": "3809acbf1dfc81df9b73ae9eb06083a8e6e1eead",
+          "line": 128
+        },
+        "raw": "r. Que vive y reina en unión del Espíritu Santo, Dios, por todos los siglos de los siglos.",
+        "sourceRole": "r"
+      },
+      "la": {
+        "kind": "TEXT",
+        "text": "Qui tecum vivit et regnat in unitáte Spíritus Sancti Deus per ómnia sǽcula sæculórum.",
+        "source": {
+          "path": "Ordo/Prayers.txt",
+          "blobSha": "ce8cd5b10867182271c0ba1b721c2383bed6728c",
+          "line": 120
+        },
+        "raw": "r. Qui tecum vivit et regnat in unitáte Spíritus Sancti Deus per ómnia sǽcula sæculórum.",
+        "sourceRole": "r"
+      },
+      "classification": "EXPLICIT_TECUM_MISSING",
+      "runtimeAllowed": false,
+      "approved": false
+    },
+    {
+      "identity": "sancti:12-24:1:v",
+      "id": "SECRET_SET.1",
+      "key": "Qui tecum",
+      "es": {
+        "kind": "TEXT",
+        "text": "Que vive y reina en unión del Espíritu Santo, Dios,",
+        "source": {
+          "path": "Ordo/Prayers.txt",
+          "blobSha": "3809acbf1dfc81df9b73ae9eb06083a8e6e1eead",
+          "line": 128
+        },
+        "raw": "r. Que vive y reina en unión del Espíritu Santo, Dios, por todos los siglos de los siglos.",
+        "sourceRole": "r",
+        "fragment": "QUIET"
+      },
+      "la": {
+        "kind": "TEXT",
+        "text": "Qui tecum vivit et regnat in unitáte Spíritus Sancti Deus",
+        "source": {
+          "path": "Ordo/Prayers.txt",
+          "blobSha": "ce8cd5b10867182271c0ba1b721c2383bed6728c",
+          "line": 120
+        },
+        "raw": "r. Qui tecum vivit et regnat in unitáte Spíritus Sancti Deus per ómnia sǽcula sæculórum.",
+        "sourceRole": "r",
+        "fragment": "QUIET"
+      },
+      "classification": "EXPLICIT_TECUM_MISSING",
+      "runtimeAllowed": false,
+      "approved": false
+    },
+    {
+      "identity": "sancti:12-24:1:v",
+      "id": "POSTCOMMUNION_SET.1",
+      "key": "Per eumdem",
+      "es": {
+        "kind": "TEXT",
+        "text": "Por el mismo Señor Nuestro Jesucristo, tu Hijo, que vive y reina en la unidad del Espíritu Santo, Dios, por todos los siglos de los siglos.",
+        "source": {
+          "path": "Ordo/Prayers.txt",
+          "blobSha": "3809acbf1dfc81df9b73ae9eb06083a8e6e1eead",
+          "line": 116
+        },
+        "raw": "r. Por el mismo Señor Nuestro Jesucristo, tu Hijo, que vive y reina en la unidad del Espíritu Santo, Dios, por todos los siglos de los siglos.",
+        "sourceRole": "r"
+      },
+      "la": {
+        "kind": "TEXT",
+        "text": "Per eúndem Dóminum nostrum Jesum Christum Fílium tuum, qui tecum vivit et regnat in unitáte Spíritus Sancti, Deus, per ómnia sǽcula sæculórum.",
+        "source": {
+          "path": "Ordo/Prayers.txt",
+          "blobSha": "ce8cd5b10867182271c0ba1b721c2383bed6728c",
+          "line": 112
+        },
+        "raw": "r. Per eúndem Dóminum nostrum Jesum Christum Fílium tuum, qui tecum vivit et regnat in unitáte Spíritus Sancti, Deus, per ómnia sǽcula sæculórum.",
+        "sourceRole": "r"
+      },
+      "classification": "EXPLICIT_TECUM_MISSING",
+      "runtimeAllowed": false,
+      "approved": false
+    }
+  ],
+  "note": "Explicit source-word comparison, not theological judgment or replacement translation. Both missing-tecum source variants require independent historical witness or documented editorial correction; no words inserted automatically. Per eumdem is the Spanish source spelling; Latin section uses Per eundem."
+}
