@@ -1,0 +1,334 @@
+{
+  "schema": "AO_PT_NATIVE_EDITORIAL_QUALIFICATION_V1",
+  "status": "REVIEW_ONLY",
+  "productionApproved": false,
+  "sourceDate": "2027-02-07",
+  "sourceBatchBlob": "6cca5fc8db08b2b10b11ea3d555ee77f8988a842",
+  "donorPacks": [
+    "2096bc6a95e3fc9ecb760c87c9dc51515463328e",
+    "b398e8f0ddb89949ae685dea415e62894ece55ba",
+    "ea70bb314ec7d0a5dfc42f81c516a13c9f2f07ab",
+    "55e23cc9f7c02cf308112a51e39397a890048847",
+    "2aa77e87d568c1726e56580848fdbcf67c85267e"
+  ],
+  "pins": {
+    "006q/isolated-native-donor-loader.mjs": "49fffcf0b1064f14f9e6342d8abdcf8bff7245f1",
+    "006s/native-projection-capture.mjs": "793a317cb2947441a61eb72b84ac5e7974804fe3",
+    "006s/pt-native-editorial-reader.mjs": "6981fed8ad0a2c4a728223e83478c4001b6447e8",
+    "006l/pt-reader-package-review.json": "045430ddea372f70f471ab70b61b332b52fd06cb",
+    "006e/pt-live65-witness-map.json": "0a08369611a976909a40a12c285645b7f13534cc",
+    "006h/pt-ordinary-variants-review.json": "cca72bc869536bb95dff7f3bbc95c0bab2198cb1"
+  },
+  "result": {
+    "passed": 12812,
+    "total": 12812,
+    "failures": []
+  },
+  "results": [
+    {
+      "form": "LOW",
+      "presentationMode": "LIVE",
+      "language": "en",
+      "cards": 65,
+      "matches": 261,
+      "counts": {
+        "PROVISIONAL_ORDINARY_EVIDENCE": 198,
+        "SEMANTIC_RESERVATION": 6,
+        "DYNAMIC_PROPER_REVIEW": 10,
+        "EDITORIAL_BOUNDARY_REVIEW": 16,
+        "CANONICAL_ACTION_ONLY": 13,
+        "DYNAMIC_GOSPEL_HEADING": 1,
+        "NATIVE_LATIN_DIFFERENCE": 2,
+        "SEASONAL_CANON_REVIEW": 6,
+        "OPTIONAL_CUSTOM_REVIEW": 7,
+        "PROVISIONAL_VARIANT_EVIDENCE": 2
+      }
+    },
+    {
+      "form": "LOW",
+      "presentationMode": "LIVE",
+      "language": "fr",
+      "cards": 65,
+      "matches": 261,
+      "counts": {
+        "PROVISIONAL_ORDINARY_EVIDENCE": 198,
+        "SEMANTIC_RESERVATION": 6,
+        "DYNAMIC_PROPER_REVIEW": 10,
+        "EDITORIAL_BOUNDARY_REVIEW": 16,
+        "CANONICAL_ACTION_ONLY": 13,
+        "DYNAMIC_GOSPEL_HEADING": 1,
+        "NATIVE_LATIN_DIFFERENCE": 2,
+        "SEASONAL_CANON_REVIEW": 6,
+        "OPTIONAL_CUSTOM_REVIEW": 7,
+        "PROVISIONAL_VARIANT_EVIDENCE": 2
+      }
+    },
+    {
+      "form": "LOW",
+      "presentationMode": "MISSAL",
+      "language": "en",
+      "cards": 66,
+      "matches": 261,
+      "counts": {
+        "PROVISIONAL_ORDINARY_EVIDENCE": 198,
+        "SEMANTIC_RESERVATION": 6,
+        "DYNAMIC_PROPER_REVIEW": 10,
+        "EDITORIAL_BOUNDARY_REVIEW": 16,
+        "CANONICAL_ACTION_ONLY": 13,
+        "DYNAMIC_GOSPEL_HEADING": 1,
+        "NATIVE_LATIN_DIFFERENCE": 2,
+        "SEASONAL_CANON_REVIEW": 6,
+        "OPTIONAL_CUSTOM_REVIEW": 7,
+        "PROVISIONAL_VARIANT_EVIDENCE": 2
+      }
+    },
+    {
+      "form": "LOW",
+      "presentationMode": "MISSAL",
+      "language": "fr",
+      "cards": 66,
+      "matches": 261,
+      "counts": {
+        "PROVISIONAL_ORDINARY_EVIDENCE": 198,
+        "SEMANTIC_RESERVATION": 6,
+        "DYNAMIC_PROPER_REVIEW": 10,
+        "EDITORIAL_BOUNDARY_REVIEW": 16,
+        "CANONICAL_ACTION_ONLY": 13,
+        "DYNAMIC_GOSPEL_HEADING": 1,
+        "NATIVE_LATIN_DIFFERENCE": 2,
+        "SEASONAL_CANON_REVIEW": 6,
+        "OPTIONAL_CUSTOM_REVIEW": 7,
+        "PROVISIONAL_VARIANT_EVIDENCE": 2
+      }
+    },
+    {
+      "form": "MISSA_CANTATA_SIMPLE",
+      "presentationMode": "LIVE",
+      "language": "en",
+      "cards": 65,
+      "matches": 261,
+      "counts": {
+        "PROVISIONAL_ORDINARY_EVIDENCE": 198,
+        "SEMANTIC_RESERVATION": 6,
+        "DYNAMIC_PROPER_REVIEW": 10,
+        "EDITORIAL_BOUNDARY_REVIEW": 16,
+        "CANONICAL_ACTION_ONLY": 13,
+        "DYNAMIC_GOSPEL_HEADING": 1,
+        "NATIVE_LATIN_DIFFERENCE": 2,
+        "SEASONAL_CANON_REVIEW": 6,
+        "OPTIONAL_CUSTOM_REVIEW": 7,
+        "PROVISIONAL_VARIANT_EVIDENCE": 2
+      }
+    },
+    {
+      "form": "MISSA_CANTATA_SIMPLE",
+      "presentationMode": "LIVE",
+      "language": "fr",
+      "cards": 65,
+      "matches": 261,
+      "counts": {
+        "PROVISIONAL_ORDINARY_EVIDENCE": 198,
+        "SEMANTIC_RESERVATION": 6,
+        "DYNAMIC_PROPER_REVIEW": 10,
+        "EDITORIAL_BOUNDARY_REVIEW": 16,
+        "CANONICAL_ACTION_ONLY": 13,
+        "DYNAMIC_GOSPEL_HEADING": 1,
+        "NATIVE_LATIN_DIFFERENCE": 2,
+        "SEASONAL_CANON_REVIEW": 6,
+        "OPTIONAL_CUSTOM_REVIEW": 7,
+        "PROVISIONAL_VARIANT_EVIDENCE": 2
+      }
+    },
+    {
+      "form": "MISSA_CANTATA_SIMPLE",
+      "presentationMode": "MISSAL",
+      "language": "en",
+      "cards": 66,
+      "matches": 261,
+      "counts": {
+        "PROVISIONAL_ORDINARY_EVIDENCE": 198,
+        "SEMANTIC_RESERVATION": 6,
+        "DYNAMIC_PROPER_REVIEW": 10,
+        "EDITORIAL_BOUNDARY_REVIEW": 16,
+        "CANONICAL_ACTION_ONLY": 13,
+        "DYNAMIC_GOSPEL_HEADING": 1,
+        "NATIVE_LATIN_DIFFERENCE": 2,
+        "SEASONAL_CANON_REVIEW": 6,
+        "OPTIONAL_CUSTOM_REVIEW": 7,
+        "PROVISIONAL_VARIANT_EVIDENCE": 2
+      }
+    },
+    {
+      "form": "MISSA_CANTATA_SIMPLE",
+      "presentationMode": "MISSAL",
+      "language": "fr",
+      "cards": 66,
+      "matches": 261,
+      "counts": {
+        "PROVISIONAL_ORDINARY_EVIDENCE": 198,
+        "SEMANTIC_RESERVATION": 6,
+        "DYNAMIC_PROPER_REVIEW": 10,
+        "EDITORIAL_BOUNDARY_REVIEW": 16,
+        "CANONICAL_ACTION_ONLY": 13,
+        "DYNAMIC_GOSPEL_HEADING": 1,
+        "NATIVE_LATIN_DIFFERENCE": 2,
+        "SEASONAL_CANON_REVIEW": 6,
+        "OPTIONAL_CUSTOM_REVIEW": 7,
+        "PROVISIONAL_VARIANT_EVIDENCE": 2
+      }
+    },
+    {
+      "form": "MISSA_CANTATA_INCENSE",
+      "presentationMode": "LIVE",
+      "language": "en",
+      "cards": 65,
+      "matches": 268,
+      "counts": {
+        "PROVISIONAL_ORDINARY_EVIDENCE": 202,
+        "SEMANTIC_RESERVATION": 6,
+        "CANONICAL_ACTION_ONLY": 15,
+        "DYNAMIC_PROPER_REVIEW": 10,
+        "EDITORIAL_BOUNDARY_REVIEW": 17,
+        "DYNAMIC_GOSPEL_HEADING": 1,
+        "NATIVE_LATIN_DIFFERENCE": 2,
+        "SEASONAL_CANON_REVIEW": 6,
+        "OPTIONAL_CUSTOM_REVIEW": 7,
+        "PROVISIONAL_VARIANT_EVIDENCE": 2
+      }
+    },
+    {
+      "form": "MISSA_CANTATA_INCENSE",
+      "presentationMode": "LIVE",
+      "language": "fr",
+      "cards": 65,
+      "matches": 268,
+      "counts": {
+        "PROVISIONAL_ORDINARY_EVIDENCE": 202,
+        "SEMANTIC_RESERVATION": 6,
+        "CANONICAL_ACTION_ONLY": 15,
+        "DYNAMIC_PROPER_REVIEW": 10,
+        "EDITORIAL_BOUNDARY_REVIEW": 17,
+        "DYNAMIC_GOSPEL_HEADING": 1,
+        "NATIVE_LATIN_DIFFERENCE": 2,
+        "SEASONAL_CANON_REVIEW": 6,
+        "OPTIONAL_CUSTOM_REVIEW": 7,
+        "PROVISIONAL_VARIANT_EVIDENCE": 2
+      }
+    },
+    {
+      "form": "MISSA_CANTATA_INCENSE",
+      "presentationMode": "MISSAL",
+      "language": "en",
+      "cards": 67,
+      "matches": 268,
+      "counts": {
+        "PROVISIONAL_ORDINARY_EVIDENCE": 202,
+        "SEMANTIC_RESERVATION": 6,
+        "CANONICAL_ACTION_ONLY": 15,
+        "DYNAMIC_PROPER_REVIEW": 10,
+        "EDITORIAL_BOUNDARY_REVIEW": 17,
+        "DYNAMIC_GOSPEL_HEADING": 1,
+        "NATIVE_LATIN_DIFFERENCE": 2,
+        "SEASONAL_CANON_REVIEW": 6,
+        "OPTIONAL_CUSTOM_REVIEW": 7,
+        "PROVISIONAL_VARIANT_EVIDENCE": 2
+      }
+    },
+    {
+      "form": "MISSA_CANTATA_INCENSE",
+      "presentationMode": "MISSAL",
+      "language": "fr",
+      "cards": 67,
+      "matches": 268,
+      "counts": {
+        "PROVISIONAL_ORDINARY_EVIDENCE": 202,
+        "SEMANTIC_RESERVATION": 6,
+        "CANONICAL_ACTION_ONLY": 15,
+        "DYNAMIC_PROPER_REVIEW": 10,
+        "EDITORIAL_BOUNDARY_REVIEW": 17,
+        "DYNAMIC_GOSPEL_HEADING": 1,
+        "NATIVE_LATIN_DIFFERENCE": 2,
+        "SEASONAL_CANON_REVIEW": 6,
+        "OPTIONAL_CUSTOM_REVIEW": 7,
+        "PROVISIONAL_VARIANT_EVIDENCE": 2
+      }
+    },
+    {
+      "form": "SOLEMN",
+      "presentationMode": "LIVE",
+      "language": "en",
+      "cards": 65,
+      "matches": 268,
+      "counts": {
+        "PROVISIONAL_ORDINARY_EVIDENCE": 202,
+        "SEMANTIC_RESERVATION": 6,
+        "CANONICAL_ACTION_ONLY": 15,
+        "DYNAMIC_PROPER_REVIEW": 10,
+        "EDITORIAL_BOUNDARY_REVIEW": 17,
+        "DYNAMIC_GOSPEL_HEADING": 1,
+        "NATIVE_LATIN_DIFFERENCE": 2,
+        "SEASONAL_CANON_REVIEW": 6,
+        "OPTIONAL_CUSTOM_REVIEW": 7,
+        "PROVISIONAL_VARIANT_EVIDENCE": 2
+      }
+    },
+    {
+      "form": "SOLEMN",
+      "presentationMode": "LIVE",
+      "language": "fr",
+      "cards": 65,
+      "matches": 268,
+      "counts": {
+        "PROVISIONAL_ORDINARY_EVIDENCE": 202,
+        "SEMANTIC_RESERVATION": 6,
+        "CANONICAL_ACTION_ONLY": 15,
+        "DYNAMIC_PROPER_REVIEW": 10,
+        "EDITORIAL_BOUNDARY_REVIEW": 17,
+        "DYNAMIC_GOSPEL_HEADING": 1,
+        "NATIVE_LATIN_DIFFERENCE": 2,
+        "SEASONAL_CANON_REVIEW": 6,
+        "OPTIONAL_CUSTOM_REVIEW": 7,
+        "PROVISIONAL_VARIANT_EVIDENCE": 2
+      }
+    },
+    {
+      "form": "SOLEMN",
+      "presentationMode": "MISSAL",
+      "language": "en",
+      "cards": 67,
+      "matches": 268,
+      "counts": {
+        "PROVISIONAL_ORDINARY_EVIDENCE": 202,
+        "SEMANTIC_RESERVATION": 6,
+        "CANONICAL_ACTION_ONLY": 15,
+        "DYNAMIC_PROPER_REVIEW": 10,
+        "EDITORIAL_BOUNDARY_REVIEW": 17,
+        "DYNAMIC_GOSPEL_HEADING": 1,
+        "NATIVE_LATIN_DIFFERENCE": 2,
+        "SEASONAL_CANON_REVIEW": 6,
+        "OPTIONAL_CUSTOM_REVIEW": 7,
+        "PROVISIONAL_VARIANT_EVIDENCE": 2
+      }
+    },
+    {
+      "form": "SOLEMN",
+      "presentationMode": "MISSAL",
+      "language": "fr",
+      "cards": 67,
+      "matches": 268,
+      "counts": {
+        "PROVISIONAL_ORDINARY_EVIDENCE": 202,
+        "SEMANTIC_RESERVATION": 6,
+        "CANONICAL_ACTION_ONLY": 15,
+        "DYNAMIC_PROPER_REVIEW": 10,
+        "EDITORIAL_BOUNDARY_REVIEW": 17,
+        "DYNAMIC_GOSPEL_HEADING": 1,
+        "NATIVE_LATIN_DIFFERENCE": 2,
+        "SEASONAL_CANON_REVIEW": 6,
+        "OPTIONAL_CUSTOM_REVIEW": 7,
+        "PROVISIONAL_VARIANT_EVIDENCE": 2
+      }
+    }
+  ],
+  "environment": "Isolated V8 original native source execution with captured raw-to-projected pairs; no browser or authoritative Portuguese runtime."
+}
