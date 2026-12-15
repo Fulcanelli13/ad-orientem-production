@@ -34,7 +34,7 @@ export function qualifyPreLentNative(files,inputs){
      check(v.visible.some(c=>(c.sourceSectionId??c.sectionId)==="AO.CARD.030"||Number(c.sourceSequence)===30),"LAST_GOSPEL");
      const tract=ps.filter(x=>x.liturgicalGroup==="AO.CHANT.TRACT"||x.sourcePath?.endsWith("Graduale#TRACT"));
      check(tract.length===(p.splitWitness?1:0),"TRACT_COUNT");
-     if(p.splitWitness){check(tract[0].id==="ALLELUIA_TRACT_SEQUENCE.1","TRACT_SLOT");check(JSON.stringify(tract[0]).includes(p.splitWitness.parts[1].it),"TRACT_IT");check(ids.indexOf("GRADUAL.1")<ids.indexOf(tract[0].id)&&ids.indexOf(tract[0].id)<ids.indexOf("GOSPEL.1"),"CHANT_ORDER");}
+     if(p.splitWitness){check(tract[0].id==="ALLELUIA_TRACT_SEQUENCE.1","TRACT_SLOT");check([tract[0].primary,tract[0].secondary,tract[0].alternate].includes(p.splitWitness.parts[1].it),"TRACT_IT:"+JSON.stringify(tract[0]));check(ids.indexOf("GRADUAL.1")<ids.indexOf(tract[0].id)&&ids.indexOf(tract[0].id)<ids.indexOf("GOSPEL.1"),"CHANT_ORDER");}
      const cp=ps.find(x=>x.id==="AO.SM.C0157");check(cp,"CANON_CUE");const ct=JSON.stringify(cp);check(p.variant==="ORDINARY"?!ct.includes("diem sacratíssimum"):p.variant==="EPIPHANY"?ct.includes("Unigénitus tuus, in tua tecum"):ct.includes("beátæ Maríæ intemeráta"),"CANON_VARIANT");
      for(const slot of ["COLLECT_SET","SECRET_SET","POSTCOMMUNION_SET"]){check(ids.includes(slot+".1"),"PRINCIPAL_"+slot);check(ids.includes(slot+".2")===include,"COMMEMORATION_"+slot);}
      for(const [slot,label,final] of [["COLLECT_SET","COLLECT","AO.SM.C0074"],["POSTCOMMUNION_SET","POSTCOMMUNION","AO.SM.C0255"]]){
