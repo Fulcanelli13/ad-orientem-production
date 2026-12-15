@@ -1,0 +1,2039 @@
+{
+  "schema": "AO_PL_PASSION_ALIGNMENT_CANDIDATES_V1",
+  "productionApproved": false,
+  "sourceIndex": "passion-source-index.json",
+  "roleLegend": {
+    "C": "Narrator",
+    "J": "Christ",
+    "S": "Other speakers"
+  },
+  "alignmentPolicy": "Ordinal anchors are review navigation only. Not translation spans, not verse segmentation, not a reader or Schola cue. No auto-publication, no automatic narrator default for unlabelled text.",
+  "checks": 152,
+  "records": [
+    {
+      "id": "MT",
+      "christAnchors": [
+        {
+          "id": "MT-J-001",
+          "la": {
+            "line": 237,
+            "offsetUtf16": 88
+          },
+          "pl": {
+            "line": 234,
+            "offsetUtf16": 106
+          },
+          "role": "J",
+          "status": "ORDINAL_CANDIDATE_NOT_SEMANTICALLY_VERIFIED"
+        },
+        {
+          "id": "MT-J-002",
+          "la": {
+            "line": 237,
+            "offsetUtf16": 227
+          },
+          "pl": {
+            "line": 234,
+            "offsetUtf16": 262
+          },
+          "role": "J",
+          "status": "ORDINAL_CANDIDATE_NOT_SEMANTICALLY_VERIFIED"
+        },
+        {
+          "id": "MT-J-003",
+          "la": {
+            "line": 237,
+            "offsetUtf16": 372
+          },
+          "pl": {
+            "line": 234,
+            "offsetUtf16": 402
+          },
+          "role": "J",
+          "status": "ORDINAL_CANDIDATE_NOT_SEMANTICALLY_VERIFIED"
+        },
+        {
+          "id": "MT-J-004",
+          "la": {
+            "line": 237,
+            "offsetUtf16": 549
+          },
+          "pl": {
+            "line": 234,
+            "offsetUtf16": 589
+          },
+          "role": "J",
+          "status": "ORDINAL_CANDIDATE_NOT_SEMANTICALLY_VERIFIED"
+        },
+        {
+          "id": "MT-J-005",
+          "la": {
+            "line": 237,
+            "offsetUtf16": 739
+          },
+          "pl": {
+            "line": 234,
+            "offsetUtf16": 799
+          },
+          "role": "J",
+          "status": "ORDINAL_CANDIDATE_NOT_SEMANTICALLY_VERIFIED"
+        },
+        {
+          "id": "MT-J-006",
+          "la": {
+            "line": 237,
+            "offsetUtf16": 1023
+          },
+          "pl": {
+            "line": 234,
+            "offsetUtf16": 1116
+          },
+          "role": "J",
+          "status": "ORDINAL_CANDIDATE_NOT_SEMANTICALLY_VERIFIED"
+        },
+        {
+          "id": "MT-J-007",
+          "la": {
+            "line": 237,
+            "offsetUtf16": 1550
+          },
+          "pl": {
+            "line": 234,
+            "offsetUtf16": 1643
+          },
+          "role": "J",
+          "status": "ORDINAL_CANDIDATE_NOT_SEMANTICALLY_VERIFIED"
+        },
+        {
+          "id": "MT-J-008",
+          "la": {
+            "line": 237,
+            "offsetUtf16": 1815
+          },
+          "pl": {
+            "line": 234,
+            "offsetUtf16": 1896
+          },
+          "role": "J",
+          "status": "ORDINAL_CANDIDATE_NOT_SEMANTICALLY_VERIFIED"
+        },
+        {
+          "id": "MT-J-009",
+          "la": {
+            "line": 237,
+            "offsetUtf16": 2112
+          },
+          "pl": {
+            "line": 234,
+            "offsetUtf16": 2200
+          },
+          "role": "J",
+          "status": "ORDINAL_CANDIDATE_NOT_SEMANTICALLY_VERIFIED"
+        },
+        {
+          "id": "MT-J-010",
+          "la": {
+            "line": 237,
+            "offsetUtf16": 3166
+          },
+          "pl": {
+            "line": 234,
+            "offsetUtf16": 3314
+          },
+          "role": "J",
+          "status": "ORDINAL_CANDIDATE_NOT_SEMANTICALLY_VERIFIED"
+        },
+        {
+          "id": "MT-J-011",
+          "la": {
+            "line": 237,
+            "offsetUtf16": 5524
+          },
+          "pl": {
+            "line": 234,
+            "offsetUtf16": 5702
+          },
+          "role": "J",
+          "status": "ORDINAL_CANDIDATE_NOT_SEMANTICALLY_VERIFIED"
+        },
+        {
+          "id": "MT-J-012",
+          "la": {
+            "line": 237,
+            "offsetUtf16": 8869
+          },
+          "pl": {
+            "line": 234,
+            "offsetUtf16": 9050
+          },
+          "role": "J",
+          "status": "ORDINAL_CANDIDATE_NOT_SEMANTICALLY_VERIFIED"
+        },
+        {
+          "id": "MT-J-013",
+          "la": {
+            "line": 237,
+            "offsetUtf16": 8912
+          },
+          "pl": {
+            "line": 234,
+            "offsetUtf16": 9092
+          },
+          "role": "J",
+          "status": "ORDINAL_CANDIDATE_NOT_SEMANTICALLY_VERIFIED"
+        }
+      ],
+      "fullExplicitTurnAnchors": null,
+      "deathCue": {
+        "verse": "Mt 27:50",
+        "la": {
+          "line": 238,
+          "startUtf16": 0,
+          "endUtf16": 45,
+          "duplicateLine": null
+        },
+        "pl": {
+          "line": 234,
+          "startUtf16": 9452,
+          "endUtf16": 9493,
+          "duplicateLine": 235
+        },
+        "action": "KNEEL_AND_PAUSE",
+        "resume": "Manual continuation; no timed auto-advance",
+        "duplicatePolicy": "One logical cue per Passion; any duplicate source instruction is editorial metadata",
+        "status": "CANDIDATE_ONLY"
+      }
+    },
+    {
+      "id": "MK",
+      "christAnchors": [
+        {
+          "id": "MK-J-001",
+          "la": {
+            "line": 55,
+            "offsetUtf16": 69
+          },
+          "pl": {
+            "line": 51,
+            "offsetUtf16": 109
+          },
+          "role": "J",
+          "status": "ORDINAL_CANDIDATE_NOT_SEMANTICALLY_VERIFIED"
+        },
+        {
+          "id": "MK-J-002",
+          "la": {
+            "line": 55,
+            "offsetUtf16": 187
+          },
+          "pl": {
+            "line": 51,
+            "offsetUtf16": 239
+          },
+          "role": "J",
+          "status": "ORDINAL_CANDIDATE_NOT_SEMANTICALLY_VERIFIED"
+        },
+        {
+          "id": "MK-J-003",
+          "la": {
+            "line": 55,
+            "offsetUtf16": 377
+          },
+          "pl": {
+            "line": 51,
+            "offsetUtf16": 415
+          },
+          "role": "J",
+          "status": "ORDINAL_CANDIDATE_NOT_SEMANTICALLY_VERIFIED"
+        },
+        {
+          "id": "MK-J-004",
+          "la": {
+            "line": 55,
+            "offsetUtf16": 538
+          },
+          "pl": {
+            "line": 51,
+            "offsetUtf16": 585
+          },
+          "role": "J",
+          "status": "ORDINAL_CANDIDATE_NOT_SEMANTICALLY_VERIFIED"
+        },
+        {
+          "id": "MK-J-005",
+          "la": {
+            "line": 55,
+            "offsetUtf16": 885
+          },
+          "pl": {
+            "line": 51,
+            "offsetUtf16": 947
+          },
+          "role": "J",
+          "status": "ORDINAL_CANDIDATE_NOT_SEMANTICALLY_VERIFIED"
+        },
+        {
+          "id": "MK-J-006",
+          "la": {
+            "line": 55,
+            "offsetUtf16": 1606
+          },
+          "pl": {
+            "line": 52,
+            "offsetUtf16": 573
+          },
+          "role": "J",
+          "status": "ORDINAL_CANDIDATE_NOT_SEMANTICALLY_VERIFIED"
+        },
+        {
+          "id": "MK-J-007",
+          "la": {
+            "line": 55,
+            "offsetUtf16": 2935
+          },
+          "pl": {
+            "line": 53,
+            "offsetUtf16": 964
+          },
+          "role": "J",
+          "status": "ORDINAL_CANDIDATE_NOT_SEMANTICALLY_VERIFIED"
+        },
+        {
+          "id": "MK-J-008",
+          "la": {
+            "line": 55,
+            "offsetUtf16": 4348
+          },
+          "pl": {
+            "line": 55,
+            "offsetUtf16": 229
+          },
+          "role": "J",
+          "status": "ORDINAL_CANDIDATE_NOT_SEMANTICALLY_VERIFIED"
+        },
+        {
+          "id": "MK-J-009",
+          "la": {
+            "line": 55,
+            "offsetUtf16": 6999
+          },
+          "pl": {
+            "line": 60,
+            "offsetUtf16": 149
+          },
+          "role": "J",
+          "status": "ORDINAL_CANDIDATE_NOT_SEMANTICALLY_VERIFIED"
+        },
+        {
+          "id": "MK-J-010",
+          "la": {
+            "line": 55,
+            "offsetUtf16": 7059
+          },
+          "pl": {
+            "line": 60,
+            "offsetUtf16": 201
+          },
+          "role": "J",
+          "status": "ORDINAL_CANDIDATE_NOT_SEMANTICALLY_VERIFIED"
+        }
+      ],
+      "fullExplicitTurnAnchors": null,
+      "deathCue": {
+        "verse": "Mk 15:37",
+        "la": {
+          "line": 55,
+          "startUtf16": 7383,
+          "endUtf16": 7428,
+          "duplicateLine": null
+        },
+        "pl": {
+          "line": 60,
+          "startUtf16": 530,
+          "endUtf16": 571,
+          "duplicateLine": null
+        },
+        "action": "KNEEL_AND_PAUSE",
+        "resume": "Manual continuation; no timed auto-advance",
+        "duplicatePolicy": "One logical cue per Passion; any duplicate source instruction is editorial metadata",
+        "status": "CANDIDATE_ONLY"
+      }
+    },
+    {
+      "id": "LK",
+      "christAnchors": [
+        {
+          "id": "LK-J-001",
+          "la": {
+            "line": 74,
+            "offsetUtf16": 201
+          },
+          "pl": {
+            "line": 73,
+            "offsetUtf16": 139
+          },
+          "role": "J",
+          "status": "ORDINAL_CANDIDATE_NOT_SEMANTICALLY_VERIFIED"
+        },
+        {
+          "id": "LK-J-002",
+          "la": {
+            "line": 74,
+            "offsetUtf16": 333
+          },
+          "pl": {
+            "line": 73,
+            "offsetUtf16": 282
+          },
+          "role": "J",
+          "status": "ORDINAL_CANDIDATE_NOT_SEMANTICALLY_VERIFIED"
+        },
+        {
+          "id": "LK-J-003",
+          "la": {
+            "line": 74,
+            "offsetUtf16": 927
+          },
+          "pl": {
+            "line": 73,
+            "offsetUtf16": 634
+          },
+          "role": "J",
+          "status": "ORDINAL_CANDIDATE_NOT_SEMANTICALLY_VERIFIED"
+        },
+        {
+          "id": "LK-J-004",
+          "la": {
+            "line": 74,
+            "offsetUtf16": 1205
+          },
+          "pl": {
+            "line": 74,
+            "offsetUtf16": 162
+          },
+          "role": "J",
+          "status": "ORDINAL_CANDIDATE_NOT_SEMANTICALLY_VERIFIED"
+        },
+        {
+          "id": "LK-J-005",
+          "la": {
+            "line": 74,
+            "offsetUtf16": 1378
+          },
+          "pl": {
+            "line": 74,
+            "offsetUtf16": 599
+          },
+          "role": "J",
+          "status": "ORDINAL_CANDIDATE_NOT_SEMANTICALLY_VERIFIED"
+        },
+        {
+          "id": "LK-J-006",
+          "la": {
+            "line": 74,
+            "offsetUtf16": 2822
+          },
+          "pl": {
+            "line": 78,
+            "offsetUtf16": 177
+          },
+          "role": "J",
+          "status": "ORDINAL_CANDIDATE_NOT_SEMANTICALLY_VERIFIED"
+        },
+        {
+          "id": "LK-J-007",
+          "la": {
+            "line": 74,
+            "offsetUtf16": 3057
+          },
+          "pl": {
+            "line": 78,
+            "offsetUtf16": 420
+          },
+          "role": "J",
+          "status": "ORDINAL_CANDIDATE_NOT_SEMANTICALLY_VERIFIED"
+        },
+        {
+          "id": "LK-J-008",
+          "la": {
+            "line": 74,
+            "offsetUtf16": 3498
+          },
+          "pl": {
+            "line": 79,
+            "offsetUtf16": 303
+          },
+          "role": "J",
+          "status": "ORDINAL_CANDIDATE_NOT_SEMANTICALLY_VERIFIED"
+        },
+        {
+          "id": "LK-J-009",
+          "la": {
+            "line": 74,
+            "offsetUtf16": 5845
+          },
+          "pl": {
+            "line": 84,
+            "offsetUtf16": 234
+          },
+          "role": "J",
+          "status": "ORDINAL_CANDIDATE_NOT_SEMANTICALLY_VERIFIED"
+        },
+        {
+          "id": "LK-J-010",
+          "la": {
+            "line": 74,
+            "offsetUtf16": 6411
+          },
+          "pl": {
+            "line": 85,
+            "offsetUtf16": 218
+          },
+          "role": "J",
+          "status": "ORDINAL_CANDIDATE_NOT_SEMANTICALLY_VERIFIED"
+        },
+        {
+          "id": "LK-J-011",
+          "la": {
+            "line": 74,
+            "offsetUtf16": 7311
+          },
+          "pl": {
+            "line": 87,
+            "offsetUtf16": 64
+          },
+          "role": "J",
+          "status": "ORDINAL_CANDIDATE_NOT_SEMANTICALLY_VERIFIED"
+        },
+        {
+          "id": "LK-J-012",
+          "la": {
+            "line": 74,
+            "offsetUtf16": 7549
+          },
+          "pl": {
+            "line": 88,
+            "offsetUtf16": 196
+          },
+          "role": "J",
+          "status": "ORDINAL_CANDIDATE_NOT_SEMANTICALLY_VERIFIED"
+        }
+      ],
+      "fullExplicitTurnAnchors": null,
+      "deathCue": {
+        "verse": "Lk 23:46",
+        "la": {
+          "line": 74,
+          "startUtf16": 7627,
+          "endUtf16": 7672,
+          "duplicateLine": null
+        },
+        "pl": {
+          "line": 88,
+          "startUtf16": 264,
+          "endUtf16": 305,
+          "duplicateLine": null
+        },
+        "action": "KNEEL_AND_PAUSE",
+        "resume": "Manual continuation; no timed auto-advance",
+        "duplicatePolicy": "One logical cue per Passion; any duplicate source instruction is editorial metadata",
+        "status": "CANDIDATE_ONLY"
+      }
+    },
+    {
+      "id": "JN",
+      "christAnchors": [
+        {
+          "id": "JN-J-001",
+          "la": {
+            "line": 76,
+            "offsetUtf16": 456
+          },
+          "pl": {
+            "line": 83,
+            "offsetUtf16": 434
+          },
+          "role": "J",
+          "status": "ORDINAL_CANDIDATE_NOT_SEMANTICALLY_VERIFIED"
+        },
+        {
+          "id": "JN-J-002",
+          "la": {
+            "line": 76,
+            "offsetUtf16": 534
+          },
+          "pl": {
+            "line": 83,
+            "offsetUtf16": 518
+          },
+          "role": "J",
+          "status": "ORDINAL_CANDIDATE_NOT_SEMANTICALLY_VERIFIED"
+        },
+        {
+          "id": "JN-J-003",
+          "la": {
+            "line": 76,
+            "offsetUtf16": 704
+          },
+          "pl": {
+            "line": 83,
+            "offsetUtf16": 672
+          },
+          "role": "J",
+          "status": "ORDINAL_CANDIDATE_NOT_SEMANTICALLY_VERIFIED"
+        },
+        {
+          "id": "JN-J-004",
+          "la": {
+            "line": 76,
+            "offsetUtf16": 786
+          },
+          "pl": {
+            "line": 83,
+            "offsetUtf16": 760
+          },
+          "role": "J",
+          "status": "ORDINAL_CANDIDATE_NOT_SEMANTICALLY_VERIFIED"
+        },
+        {
+          "id": "JN-J-005",
+          "la": {
+            "line": 76,
+            "offsetUtf16": 1113
+          },
+          "pl": {
+            "line": 84,
+            "offsetUtf16": 164
+          },
+          "role": "J",
+          "status": "ORDINAL_CANDIDATE_NOT_SEMANTICALLY_VERIFIED"
+        },
+        {
+          "id": "JN-J-006",
+          "la": {
+            "line": 76,
+            "offsetUtf16": 2097
+          },
+          "pl": {
+            "line": 86,
+            "offsetUtf16": 82
+          },
+          "role": "J",
+          "status": "ORDINAL_CANDIDATE_NOT_SEMANTICALLY_VERIFIED"
+        },
+        {
+          "id": "JN-J-007",
+          "la": {
+            "line": 76,
+            "offsetUtf16": 2471
+          },
+          "pl": {
+            "line": 86,
+            "offsetUtf16": 469
+          },
+          "role": "J",
+          "status": "ORDINAL_CANDIDATE_NOT_SEMANTICALLY_VERIFIED"
+        },
+        {
+          "id": "JN-J-008",
+          "la": {
+            "line": 76,
+            "offsetUtf16": 3631
+          },
+          "pl": {
+            "line": 89,
+            "offsetUtf16": 122
+          },
+          "role": "J",
+          "status": "ORDINAL_CANDIDATE_NOT_SEMANTICALLY_VERIFIED"
+        },
+        {
+          "id": "JN-J-009",
+          "la": {
+            "line": 76,
+            "offsetUtf16": 3814
+          },
+          "pl": {
+            "line": 89,
+            "offsetUtf16": 320
+          },
+          "role": "J",
+          "status": "ORDINAL_CANDIDATE_NOT_SEMANTICALLY_VERIFIED"
+        },
+        {
+          "id": "JN-J-010",
+          "la": {
+            "line": 76,
+            "offsetUtf16": 4046
+          },
+          "pl": {
+            "line": 89,
+            "offsetUtf16": 576
+          },
+          "role": "J",
+          "status": "ORDINAL_CANDIDATE_NOT_SEMANTICALLY_VERIFIED"
+        },
+        {
+          "id": "JN-J-011",
+          "la": {
+            "line": 76,
+            "offsetUtf16": 5625
+          },
+          "pl": {
+            "line": 92,
+            "offsetUtf16": 68
+          },
+          "role": "J",
+          "status": "ORDINAL_CANDIDATE_NOT_SEMANTICALLY_VERIFIED"
+        },
+        {
+          "id": "JN-J-012",
+          "la": {
+            "line": 76,
+            "offsetUtf16": 7614
+          },
+          "pl": {
+            "line": 96,
+            "offsetUtf16": 202
+          },
+          "role": "J",
+          "status": "ORDINAL_CANDIDATE_NOT_SEMANTICALLY_VERIFIED"
+        },
+        {
+          "id": "JN-J-013",
+          "la": {
+            "line": 76,
+            "offsetUtf16": 7670
+          },
+          "pl": {
+            "line": 96,
+            "offsetUtf16": 255
+          },
+          "role": "J",
+          "status": "ORDINAL_CANDIDATE_NOT_SEMANTICALLY_VERIFIED"
+        },
+        {
+          "id": "JN-J-014",
+          "la": {
+            "line": 76,
+            "offsetUtf16": 7822
+          },
+          "pl": {
+            "line": 97,
+            "offsetUtf16": 83
+          },
+          "role": "J",
+          "status": "ORDINAL_CANDIDATE_NOT_SEMANTICALLY_VERIFIED"
+        },
+        {
+          "id": "JN-J-015",
+          "la": {
+            "line": 76,
+            "offsetUtf16": 7991
+          },
+          "pl": {
+            "line": 97,
+            "offsetUtf16": 255
+          },
+          "role": "J",
+          "status": "ORDINAL_CANDIDATE_NOT_SEMANTICALLY_VERIFIED"
+        }
+      ],
+      "fullExplicitTurnAnchors": [
+        {
+          "id": "JN-TURN-001",
+          "la": {
+            "line": 76,
+            "offsetUtf16": 456
+          },
+          "pl": {
+            "line": 83,
+            "offsetUtf16": 434
+          },
+          "role": "J",
+          "status": "ORDINAL_CANDIDATE_NOT_SEMANTICALLY_VERIFIED"
+        },
+        {
+          "id": "JN-TURN-002",
+          "la": {
+            "line": 76,
+            "offsetUtf16": 474
+          },
+          "pl": {
+            "line": 83,
+            "offsetUtf16": 452
+          },
+          "role": "C",
+          "status": "ORDINAL_CANDIDATE_NOT_SEMANTICALLY_VERIFIED"
+        },
+        {
+          "id": "JN-TURN-003",
+          "la": {
+            "line": 76,
+            "offsetUtf16": 494
+          },
+          "pl": {
+            "line": 83,
+            "offsetUtf16": 473
+          },
+          "role": "S",
+          "status": "ORDINAL_CANDIDATE_NOT_SEMANTICALLY_VERIFIED"
+        },
+        {
+          "id": "JN-TURN-004",
+          "la": {
+            "line": 76,
+            "offsetUtf16": 514
+          },
+          "pl": {
+            "line": 83,
+            "offsetUtf16": 498
+          },
+          "role": "C",
+          "status": "ORDINAL_CANDIDATE_NOT_SEMANTICALLY_VERIFIED"
+        },
+        {
+          "id": "JN-TURN-005",
+          "la": {
+            "line": 76,
+            "offsetUtf16": 534
+          },
+          "pl": {
+            "line": 83,
+            "offsetUtf16": 518
+          },
+          "role": "J",
+          "status": "ORDINAL_CANDIDATE_NOT_SEMANTICALLY_VERIFIED"
+        },
+        {
+          "id": "JN-TURN-006",
+          "la": {
+            "line": 76,
+            "offsetUtf16": 546
+          },
+          "pl": {
+            "line": 83,
+            "offsetUtf16": 531
+          },
+          "role": "C",
+          "status": "ORDINAL_CANDIDATE_NOT_SEMANTICALLY_VERIFIED"
+        },
+        {
+          "id": "JN-TURN-007",
+          "la": {
+            "line": 76,
+            "offsetUtf16": 704
+          },
+          "pl": {
+            "line": 83,
+            "offsetUtf16": 672
+          },
+          "role": "J",
+          "status": "ORDINAL_CANDIDATE_NOT_SEMANTICALLY_VERIFIED"
+        },
+        {
+          "id": "JN-TURN-008",
+          "la": {
+            "line": 76,
+            "offsetUtf16": 722
+          },
+          "pl": {
+            "line": 83,
+            "offsetUtf16": 690
+          },
+          "role": "C",
+          "status": "ORDINAL_CANDIDATE_NOT_SEMANTICALLY_VERIFIED"
+        },
+        {
+          "id": "JN-TURN-009",
+          "la": {
+            "line": 76,
+            "offsetUtf16": 746
+          },
+          "pl": {
+            "line": 83,
+            "offsetUtf16": 712
+          },
+          "role": "S",
+          "status": "ORDINAL_CANDIDATE_NOT_SEMANTICALLY_VERIFIED"
+        },
+        {
+          "id": "JN-TURN-010",
+          "la": {
+            "line": 76,
+            "offsetUtf16": 766
+          },
+          "pl": {
+            "line": 83,
+            "offsetUtf16": 737
+          },
+          "role": "C",
+          "status": "ORDINAL_CANDIDATE_NOT_SEMANTICALLY_VERIFIED"
+        },
+        {
+          "id": "JN-TURN-011",
+          "la": {
+            "line": 76,
+            "offsetUtf16": 786
+          },
+          "pl": {
+            "line": 83,
+            "offsetUtf16": 760
+          },
+          "role": "J",
+          "status": "ORDINAL_CANDIDATE_NOT_SEMANTICALLY_VERIFIED"
+        },
+        {
+          "id": "JN-TURN-012",
+          "la": {
+            "line": 76,
+            "offsetUtf16": 854
+          },
+          "pl": {
+            "line": 83,
+            "offsetUtf16": 846
+          },
+          "role": "C",
+          "status": "ORDINAL_CANDIDATE_NOT_SEMANTICALLY_VERIFIED"
+        },
+        {
+          "id": "JN-TURN-013",
+          "la": {
+            "line": 76,
+            "offsetUtf16": 1113
+          },
+          "pl": {
+            "line": 84,
+            "offsetUtf16": 164
+          },
+          "role": "J",
+          "status": "ORDINAL_CANDIDATE_NOT_SEMANTICALLY_VERIFIED"
+        },
+        {
+          "id": "JN-TURN-014",
+          "la": {
+            "line": 76,
+            "offsetUtf16": 1196
+          },
+          "pl": {
+            "line": 84,
+            "offsetUtf16": 245
+          },
+          "role": "C",
+          "status": "ORDINAL_CANDIDATE_NOT_SEMANTICALLY_VERIFIED"
+        },
+        {
+          "id": "JN-TURN-015",
+          "la": {
+            "line": 76,
+            "offsetUtf16": 1786
+          },
+          "pl": {
+            "line": 85,
+            "offsetUtf16": 524
+          },
+          "role": "S",
+          "status": "ORDINAL_CANDIDATE_NOT_SEMANTICALLY_VERIFIED"
+        },
+        {
+          "id": "JN-TURN-016",
+          "la": {
+            "line": 76,
+            "offsetUtf16": 1836
+          },
+          "pl": {
+            "line": 85,
+            "offsetUtf16": 575
+          },
+          "role": "C",
+          "status": "ORDINAL_CANDIDATE_NOT_SEMANTICALLY_VERIFIED"
+        },
+        {
+          "id": "JN-TURN-017",
+          "la": {
+            "line": 76,
+            "offsetUtf16": 1851
+          },
+          "pl": {
+            "line": 85,
+            "offsetUtf16": 589
+          },
+          "role": "S",
+          "status": "ORDINAL_CANDIDATE_NOT_SEMANTICALLY_VERIFIED"
+        },
+        {
+          "id": "JN-TURN-018",
+          "la": {
+            "line": 76,
+            "offsetUtf16": 1863
+          },
+          "pl": {
+            "line": 85,
+            "offsetUtf16": 604
+          },
+          "role": "C",
+          "status": "ORDINAL_CANDIDATE_NOT_SEMANTICALLY_VERIFIED"
+        },
+        {
+          "id": "JN-TURN-019",
+          "la": {
+            "line": 76,
+            "offsetUtf16": 2097
+          },
+          "pl": {
+            "line": 86,
+            "offsetUtf16": 82
+          },
+          "role": "J",
+          "status": "ORDINAL_CANDIDATE_NOT_SEMANTICALLY_VERIFIED"
+        },
+        {
+          "id": "JN-TURN-020",
+          "la": {
+            "line": 76,
+            "offsetUtf16": 2339
+          },
+          "pl": {
+            "line": 86,
+            "offsetUtf16": 311
+          },
+          "role": "C",
+          "status": "ORDINAL_CANDIDATE_NOT_SEMANTICALLY_VERIFIED"
+        },
+        {
+          "id": "JN-TURN-021",
+          "la": {
+            "line": 76,
+            "offsetUtf16": 2420
+          },
+          "pl": {
+            "line": 86,
+            "offsetUtf16": 401
+          },
+          "role": "S",
+          "status": "ORDINAL_CANDIDATE_NOT_SEMANTICALLY_VERIFIED"
+        },
+        {
+          "id": "JN-TURN-022",
+          "la": {
+            "line": 76,
+            "offsetUtf16": 2448
+          },
+          "pl": {
+            "line": 86,
+            "offsetUtf16": 443
+          },
+          "role": "C",
+          "status": "ORDINAL_CANDIDATE_NOT_SEMANTICALLY_VERIFIED"
+        },
+        {
+          "id": "JN-TURN-023",
+          "la": {
+            "line": 76,
+            "offsetUtf16": 2471
+          },
+          "pl": {
+            "line": 86,
+            "offsetUtf16": 469
+          },
+          "role": "J",
+          "status": "ORDINAL_CANDIDATE_NOT_SEMANTICALLY_VERIFIED"
+        },
+        {
+          "id": "JN-TURN-024",
+          "la": {
+            "line": 76,
+            "offsetUtf16": 2554
+          },
+          "pl": {
+            "line": 87,
+            "offsetUtf16": 0
+          },
+          "role": "C",
+          "status": "ORDINAL_CANDIDATE_NOT_SEMANTICALLY_VERIFIED"
+        },
+        {
+          "id": "JN-TURN-025",
+          "la": {
+            "line": 76,
+            "offsetUtf16": 2675
+          },
+          "pl": {
+            "line": 87,
+            "offsetUtf16": 116
+          },
+          "role": "S",
+          "status": "ORDINAL_CANDIDATE_NOT_SEMANTICALLY_VERIFIED"
+        },
+        {
+          "id": "JN-TURN-026",
+          "la": {
+            "line": 76,
+            "offsetUtf16": 2715
+          },
+          "pl": {
+            "line": 87,
+            "offsetUtf16": 158
+          },
+          "role": "C",
+          "status": "ORDINAL_CANDIDATE_NOT_SEMANTICALLY_VERIFIED"
+        },
+        {
+          "id": "JN-TURN-027",
+          "la": {
+            "line": 76,
+            "offsetUtf16": 2742
+          },
+          "pl": {
+            "line": 87,
+            "offsetUtf16": 186
+          },
+          "role": "S",
+          "status": "ORDINAL_CANDIDATE_NOT_SEMANTICALLY_VERIFIED"
+        },
+        {
+          "id": "JN-TURN-028",
+          "la": {
+            "line": 76,
+            "offsetUtf16": 2754
+          },
+          "pl": {
+            "line": 87,
+            "offsetUtf16": 201
+          },
+          "role": "C",
+          "status": "ORDINAL_CANDIDATE_NOT_SEMANTICALLY_VERIFIED"
+        },
+        {
+          "id": "JN-TURN-029",
+          "la": {
+            "line": 76,
+            "offsetUtf16": 2841
+          },
+          "pl": {
+            "line": 87,
+            "offsetUtf16": 291
+          },
+          "role": "S",
+          "status": "ORDINAL_CANDIDATE_NOT_SEMANTICALLY_VERIFIED"
+        },
+        {
+          "id": "JN-TURN-030",
+          "la": {
+            "line": 76,
+            "offsetUtf16": 2881
+          },
+          "pl": {
+            "line": 87,
+            "offsetUtf16": 341
+          },
+          "role": "C",
+          "status": "ORDINAL_CANDIDATE_NOT_SEMANTICALLY_VERIFIED"
+        },
+        {
+          "id": "JN-TURN-031",
+          "la": {
+            "line": 76,
+            "offsetUtf16": 3132
+          },
+          "pl": {
+            "line": 88,
+            "offsetUtf16": 181
+          },
+          "role": "S",
+          "status": "ORDINAL_CANDIDATE_NOT_SEMANTICALLY_VERIFIED"
+        },
+        {
+          "id": "JN-TURN-032",
+          "la": {
+            "line": 76,
+            "offsetUtf16": 3185
+          },
+          "pl": {
+            "line": 88,
+            "offsetUtf16": 236
+          },
+          "role": "C",
+          "status": "ORDINAL_CANDIDATE_NOT_SEMANTICALLY_VERIFIED"
+        },
+        {
+          "id": "JN-TURN-033",
+          "la": {
+            "line": 76,
+            "offsetUtf16": 3217
+          },
+          "pl": {
+            "line": 88,
+            "offsetUtf16": 265
+          },
+          "role": "S",
+          "status": "ORDINAL_CANDIDATE_NOT_SEMANTICALLY_VERIFIED"
+        },
+        {
+          "id": "JN-TURN-034",
+          "la": {
+            "line": 76,
+            "offsetUtf16": 3277
+          },
+          "pl": {
+            "line": 88,
+            "offsetUtf16": 322
+          },
+          "role": "C",
+          "status": "ORDINAL_CANDIDATE_NOT_SEMANTICALLY_VERIFIED"
+        },
+        {
+          "id": "JN-TURN-035",
+          "la": {
+            "line": 76,
+            "offsetUtf16": 3304
+          },
+          "pl": {
+            "line": 88,
+            "offsetUtf16": 346
+          },
+          "role": "S",
+          "status": "ORDINAL_CANDIDATE_NOT_SEMANTICALLY_VERIFIED"
+        },
+        {
+          "id": "JN-TURN-036",
+          "la": {
+            "line": 76,
+            "offsetUtf16": 3365
+          },
+          "pl": {
+            "line": 88,
+            "offsetUtf16": 398
+          },
+          "role": "C",
+          "status": "ORDINAL_CANDIDATE_NOT_SEMANTICALLY_VERIFIED"
+        },
+        {
+          "id": "JN-TURN-037",
+          "la": {
+            "line": 76,
+            "offsetUtf16": 3392
+          },
+          "pl": {
+            "line": 88,
+            "offsetUtf16": 423
+          },
+          "role": "S",
+          "status": "ORDINAL_CANDIDATE_NOT_SEMANTICALLY_VERIFIED"
+        },
+        {
+          "id": "JN-TURN-038",
+          "la": {
+            "line": 76,
+            "offsetUtf16": 3433
+          },
+          "pl": {
+            "line": 88,
+            "offsetUtf16": 456
+          },
+          "role": "C",
+          "status": "ORDINAL_CANDIDATE_NOT_SEMANTICALLY_VERIFIED"
+        },
+        {
+          "id": "JN-TURN-039",
+          "la": {
+            "line": 76,
+            "offsetUtf16": 3588
+          },
+          "pl": {
+            "line": 89,
+            "offsetUtf16": 67
+          },
+          "role": "S",
+          "status": "ORDINAL_CANDIDATE_NOT_SEMANTICALLY_VERIFIED"
+        },
+        {
+          "id": "JN-TURN-040",
+          "la": {
+            "line": 76,
+            "offsetUtf16": 3611
+          },
+          "pl": {
+            "line": 89,
+            "offsetUtf16": 99
+          },
+          "role": "C",
+          "status": "ORDINAL_CANDIDATE_NOT_SEMANTICALLY_VERIFIED"
+        },
+        {
+          "id": "JN-TURN-041",
+          "la": {
+            "line": 76,
+            "offsetUtf16": 3631
+          },
+          "pl": {
+            "line": 89,
+            "offsetUtf16": 122
+          },
+          "role": "J",
+          "status": "ORDINAL_CANDIDATE_NOT_SEMANTICALLY_VERIFIED"
+        },
+        {
+          "id": "JN-TURN-042",
+          "la": {
+            "line": 76,
+            "offsetUtf16": 3686
+          },
+          "pl": {
+            "line": 89,
+            "offsetUtf16": 186
+          },
+          "role": "C",
+          "status": "ORDINAL_CANDIDATE_NOT_SEMANTICALLY_VERIFIED"
+        },
+        {
+          "id": "JN-TURN-043",
+          "la": {
+            "line": 76,
+            "offsetUtf16": 3708
+          },
+          "pl": {
+            "line": 89,
+            "offsetUtf16": 209
+          },
+          "role": "S",
+          "status": "ORDINAL_CANDIDATE_NOT_SEMANTICALLY_VERIFIED"
+        },
+        {
+          "id": "JN-TURN-044",
+          "la": {
+            "line": 76,
+            "offsetUtf16": 3794
+          },
+          "pl": {
+            "line": 89,
+            "offsetUtf16": 297
+          },
+          "role": "C",
+          "status": "ORDINAL_CANDIDATE_NOT_SEMANTICALLY_VERIFIED"
+        },
+        {
+          "id": "JN-TURN-045",
+          "la": {
+            "line": 76,
+            "offsetUtf16": 3814
+          },
+          "pl": {
+            "line": 89,
+            "offsetUtf16": 320
+          },
+          "role": "J",
+          "status": "ORDINAL_CANDIDATE_NOT_SEMANTICALLY_VERIFIED"
+        },
+        {
+          "id": "JN-TURN-046",
+          "la": {
+            "line": 76,
+            "offsetUtf16": 3979
+          },
+          "pl": {
+            "line": 89,
+            "offsetUtf16": 505
+          },
+          "role": "C",
+          "status": "ORDINAL_CANDIDATE_NOT_SEMANTICALLY_VERIFIED"
+        },
+        {
+          "id": "JN-TURN-047",
+          "la": {
+            "line": 76,
+            "offsetUtf16": 4007
+          },
+          "pl": {
+            "line": 89,
+            "offsetUtf16": 529
+          },
+          "role": "S",
+          "status": "ORDINAL_CANDIDATE_NOT_SEMANTICALLY_VERIFIED"
+        },
+        {
+          "id": "JN-TURN-048",
+          "la": {
+            "line": 76,
+            "offsetUtf16": 4026
+          },
+          "pl": {
+            "line": 89,
+            "offsetUtf16": 553
+          },
+          "role": "C",
+          "status": "ORDINAL_CANDIDATE_NOT_SEMANTICALLY_VERIFIED"
+        },
+        {
+          "id": "JN-TURN-049",
+          "la": {
+            "line": 76,
+            "offsetUtf16": 4046
+          },
+          "pl": {
+            "line": 89,
+            "offsetUtf16": 576
+          },
+          "role": "J",
+          "status": "ORDINAL_CANDIDATE_NOT_SEMANTICALLY_VERIFIED"
+        },
+        {
+          "id": "JN-TURN-050",
+          "la": {
+            "line": 76,
+            "offsetUtf16": 4205
+          },
+          "pl": {
+            "line": 89,
+            "offsetUtf16": 741
+          },
+          "role": "C",
+          "status": "ORDINAL_CANDIDATE_NOT_SEMANTICALLY_VERIFIED"
+        },
+        {
+          "id": "JN-TURN-051",
+          "la": {
+            "line": 76,
+            "offsetUtf16": 4226
+          },
+          "pl": {
+            "line": 89,
+            "offsetUtf16": 765
+          },
+          "role": "S",
+          "status": "ORDINAL_CANDIDATE_NOT_SEMANTICALLY_VERIFIED"
+        },
+        {
+          "id": "JN-TURN-052",
+          "la": {
+            "line": 76,
+            "offsetUtf16": 4247
+          },
+          "pl": {
+            "line": 89,
+            "offsetUtf16": 788
+          },
+          "role": "C",
+          "status": "ORDINAL_CANDIDATE_NOT_SEMANTICALLY_VERIFIED"
+        },
+        {
+          "id": "JN-TURN-053",
+          "la": {
+            "line": 76,
+            "offsetUtf16": 4310
+          },
+          "pl": {
+            "line": 89,
+            "offsetUtf16": 846
+          },
+          "role": "S",
+          "status": "ORDINAL_CANDIDATE_NOT_SEMANTICALLY_VERIFIED"
+        },
+        {
+          "id": "JN-TURN-054",
+          "la": {
+            "line": 76,
+            "offsetUtf16": 4450
+          },
+          "pl": {
+            "line": 89,
+            "offsetUtf16": 1001
+          },
+          "role": "C",
+          "status": "ORDINAL_CANDIDATE_NOT_SEMANTICALLY_VERIFIED"
+        },
+        {
+          "id": "JN-TURN-055",
+          "la": {
+            "line": 76,
+            "offsetUtf16": 4494
+          },
+          "pl": {
+            "line": 89,
+            "offsetUtf16": 1036
+          },
+          "role": "S",
+          "status": "ORDINAL_CANDIDATE_NOT_SEMANTICALLY_VERIFIED"
+        },
+        {
+          "id": "JN-TURN-056",
+          "la": {
+            "line": 76,
+            "offsetUtf16": 4521
+          },
+          "pl": {
+            "line": 89,
+            "offsetUtf16": 1064
+          },
+          "role": "C",
+          "status": "ORDINAL_CANDIDATE_NOT_SEMANTICALLY_VERIFIED"
+        },
+        {
+          "id": "JN-TURN-057",
+          "la": {
+            "line": 76,
+            "offsetUtf16": 4742
+          },
+          "pl": {
+            "line": 90,
+            "offsetUtf16": 168
+          },
+          "role": "S",
+          "status": "ORDINAL_CANDIDATE_NOT_SEMANTICALLY_VERIFIED"
+        },
+        {
+          "id": "JN-TURN-058",
+          "la": {
+            "line": 76,
+            "offsetUtf16": 4763
+          },
+          "pl": {
+            "line": 90,
+            "offsetUtf16": 196
+          },
+          "role": "C",
+          "status": "ORDINAL_CANDIDATE_NOT_SEMANTICALLY_VERIFIED"
+        },
+        {
+          "id": "JN-TURN-059",
+          "la": {
+            "line": 76,
+            "offsetUtf16": 4835
+          },
+          "pl": {
+            "line": 90,
+            "offsetUtf16": 271
+          },
+          "role": "S",
+          "status": "ORDINAL_CANDIDATE_NOT_SEMANTICALLY_VERIFIED"
+        },
+        {
+          "id": "JN-TURN-060",
+          "la": {
+            "line": 76,
+            "offsetUtf16": 4917
+          },
+          "pl": {
+            "line": 90,
+            "offsetUtf16": 360
+          },
+          "role": "C",
+          "status": "ORDINAL_CANDIDATE_NOT_SEMANTICALLY_VERIFIED"
+        },
+        {
+          "id": "JN-TURN-061",
+          "la": {
+            "line": 76,
+            "offsetUtf16": 5003
+          },
+          "pl": {
+            "line": 90,
+            "offsetUtf16": 443
+          },
+          "role": "S",
+          "status": "ORDINAL_CANDIDATE_NOT_SEMANTICALLY_VERIFIED"
+        },
+        {
+          "id": "JN-TURN-062",
+          "la": {
+            "line": 76,
+            "offsetUtf16": 5017
+          },
+          "pl": {
+            "line": 90,
+            "offsetUtf16": 460
+          },
+          "role": "C",
+          "status": "ORDINAL_CANDIDATE_NOT_SEMANTICALLY_VERIFIED"
+        },
+        {
+          "id": "JN-TURN-063",
+          "la": {
+            "line": 76,
+            "offsetUtf16": 5088
+          },
+          "pl": {
+            "line": 90,
+            "offsetUtf16": 528
+          },
+          "role": "S",
+          "status": "ORDINAL_CANDIDATE_NOT_SEMANTICALLY_VERIFIED"
+        },
+        {
+          "id": "JN-TURN-064",
+          "la": {
+            "line": 76,
+            "offsetUtf16": 5117
+          },
+          "pl": {
+            "line": 90,
+            "offsetUtf16": 554
+          },
+          "role": "C",
+          "status": "ORDINAL_CANDIDATE_NOT_SEMANTICALLY_VERIFIED"
+        },
+        {
+          "id": "JN-TURN-065",
+          "la": {
+            "line": 76,
+            "offsetUtf16": 5139
+          },
+          "pl": {
+            "line": 90,
+            "offsetUtf16": 574
+          },
+          "role": "S",
+          "status": "ORDINAL_CANDIDATE_NOT_SEMANTICALLY_VERIFIED"
+        },
+        {
+          "id": "JN-TURN-066",
+          "la": {
+            "line": 76,
+            "offsetUtf16": 5211
+          },
+          "pl": {
+            "line": 90,
+            "offsetUtf16": 636
+          },
+          "role": "C",
+          "status": "ORDINAL_CANDIDATE_NOT_SEMANTICALLY_VERIFIED"
+        },
+        {
+          "id": "JN-TURN-067",
+          "la": {
+            "line": 76,
+            "offsetUtf16": 5237
+          },
+          "pl": {
+            "line": 90,
+            "offsetUtf16": 663
+          },
+          "role": "S",
+          "status": "ORDINAL_CANDIDATE_NOT_SEMANTICALLY_VERIFIED"
+        },
+        {
+          "id": "JN-TURN-068",
+          "la": {
+            "line": 76,
+            "offsetUtf16": 5315
+          },
+          "pl": {
+            "line": 90,
+            "offsetUtf16": 745
+          },
+          "role": "C",
+          "status": "ORDINAL_CANDIDATE_NOT_SEMANTICALLY_VERIFIED"
+        },
+        {
+          "id": "JN-TURN-069",
+          "la": {
+            "line": 76,
+            "offsetUtf16": 5427
+          },
+          "pl": {
+            "line": 91,
+            "offsetUtf16": 48
+          },
+          "role": "S",
+          "status": "ORDINAL_CANDIDATE_NOT_SEMANTICALLY_VERIFIED"
+        },
+        {
+          "id": "JN-TURN-070",
+          "la": {
+            "line": 76,
+            "offsetUtf16": 5442
+          },
+          "pl": {
+            "line": 91,
+            "offsetUtf16": 64
+          },
+          "role": "C",
+          "status": "ORDINAL_CANDIDATE_NOT_SEMANTICALLY_VERIFIED"
+        },
+        {
+          "id": "JN-TURN-071",
+          "la": {
+            "line": 76,
+            "offsetUtf16": 5504
+          },
+          "pl": {
+            "line": 91,
+            "offsetUtf16": 121
+          },
+          "role": "S",
+          "status": "ORDINAL_CANDIDATE_NOT_SEMANTICALLY_VERIFIED"
+        },
+        {
+          "id": "JN-TURN-072",
+          "la": {
+            "line": 76,
+            "offsetUtf16": 5605
+          },
+          "pl": {
+            "line": 92,
+            "offsetUtf16": 45
+          },
+          "role": "C",
+          "status": "ORDINAL_CANDIDATE_NOT_SEMANTICALLY_VERIFIED"
+        },
+        {
+          "id": "JN-TURN-073",
+          "la": {
+            "line": 76,
+            "offsetUtf16": 5625
+          },
+          "pl": {
+            "line": 92,
+            "offsetUtf16": 68
+          },
+          "role": "J",
+          "status": "ORDINAL_CANDIDATE_NOT_SEMANTICALLY_VERIFIED"
+        },
+        {
+          "id": "JN-TURN-074",
+          "la": {
+            "line": 76,
+            "offsetUtf16": 5756
+          },
+          "pl": {
+            "line": 92,
+            "offsetUtf16": 209
+          },
+          "role": "C",
+          "status": "ORDINAL_CANDIDATE_NOT_SEMANTICALLY_VERIFIED"
+        },
+        {
+          "id": "JN-TURN-075",
+          "la": {
+            "line": 76,
+            "offsetUtf16": 5833
+          },
+          "pl": {
+            "line": 92,
+            "offsetUtf16": 274
+          },
+          "role": "S",
+          "status": "ORDINAL_CANDIDATE_NOT_SEMANTICALLY_VERIFIED"
+        },
+        {
+          "id": "JN-TURN-076",
+          "la": {
+            "line": 76,
+            "offsetUtf16": 5929
+          },
+          "pl": {
+            "line": 92,
+            "offsetUtf16": 396
+          },
+          "role": "C",
+          "status": "ORDINAL_CANDIDATE_NOT_SEMANTICALLY_VERIFIED"
+        },
+        {
+          "id": "JN-TURN-077",
+          "la": {
+            "line": 76,
+            "offsetUtf16": 6142
+          },
+          "pl": {
+            "line": 92,
+            "offsetUtf16": 624
+          },
+          "role": "S",
+          "status": "ORDINAL_CANDIDATE_NOT_SEMANTICALLY_VERIFIED"
+        },
+        {
+          "id": "JN-TURN-078",
+          "la": {
+            "line": 76,
+            "offsetUtf16": 6162
+          },
+          "pl": {
+            "line": 92,
+            "offsetUtf16": 642
+          },
+          "role": "C",
+          "status": "ORDINAL_CANDIDATE_NOT_SEMANTICALLY_VERIFIED"
+        },
+        {
+          "id": "JN-TURN-079",
+          "la": {
+            "line": 76,
+            "offsetUtf16": 6187
+          },
+          "pl": {
+            "line": 92,
+            "offsetUtf16": 661
+          },
+          "role": "S",
+          "status": "ORDINAL_CANDIDATE_NOT_SEMANTICALLY_VERIFIED"
+        },
+        {
+          "id": "JN-TURN-080",
+          "la": {
+            "line": 76,
+            "offsetUtf16": 6219
+          },
+          "pl": {
+            "line": 92,
+            "offsetUtf16": 697
+          },
+          "role": "C",
+          "status": "ORDINAL_CANDIDATE_NOT_SEMANTICALLY_VERIFIED"
+        },
+        {
+          "id": "JN-TURN-081",
+          "la": {
+            "line": 76,
+            "offsetUtf16": 6241
+          },
+          "pl": {
+            "line": 92,
+            "offsetUtf16": 717
+          },
+          "role": "S",
+          "status": "ORDINAL_CANDIDATE_NOT_SEMANTICALLY_VERIFIED"
+        },
+        {
+          "id": "JN-TURN-082",
+          "la": {
+            "line": 76,
+            "offsetUtf16": 6270
+          },
+          "pl": {
+            "line": 92,
+            "offsetUtf16": 750
+          },
+          "role": "C",
+          "status": "ORDINAL_CANDIDATE_NOT_SEMANTICALLY_VERIFIED"
+        },
+        {
+          "id": "JN-TURN-083",
+          "la": {
+            "line": 76,
+            "offsetUtf16": 6298
+          },
+          "pl": {
+            "line": 92,
+            "offsetUtf16": 788
+          },
+          "role": "S",
+          "status": "ORDINAL_CANDIDATE_NOT_SEMANTICALLY_VERIFIED"
+        },
+        {
+          "id": "JN-TURN-084",
+          "la": {
+            "line": 76,
+            "offsetUtf16": 6334
+          },
+          "pl": {
+            "line": 92,
+            "offsetUtf16": 821
+          },
+          "role": "C",
+          "status": "ORDINAL_CANDIDATE_NOT_SEMANTICALLY_VERIFIED"
+        },
+        {
+          "id": "JN-TURN-085",
+          "la": {
+            "line": 76,
+            "offsetUtf16": 6896
+          },
+          "pl": {
+            "line": 94,
+            "offsetUtf16": 296
+          },
+          "role": "S",
+          "status": "ORDINAL_CANDIDATE_NOT_SEMANTICALLY_VERIFIED"
+        },
+        {
+          "id": "JN-TURN-086",
+          "la": {
+            "line": 76,
+            "offsetUtf16": 6967
+          },
+          "pl": {
+            "line": 94,
+            "offsetUtf16": 369
+          },
+          "role": "C",
+          "status": "ORDINAL_CANDIDATE_NOT_SEMANTICALLY_VERIFIED"
+        },
+        {
+          "id": "JN-TURN-087",
+          "la": {
+            "line": 76,
+            "offsetUtf16": 6989
+          },
+          "pl": {
+            "line": 94,
+            "offsetUtf16": 392
+          },
+          "role": "S",
+          "status": "ORDINAL_CANDIDATE_NOT_SEMANTICALLY_VERIFIED"
+        },
+        {
+          "id": "JN-TURN-088",
+          "la": {
+            "line": 76,
+            "offsetUtf16": 7015
+          },
+          "pl": {
+            "line": 95,
+            "offsetUtf16": 0
+          },
+          "role": "C",
+          "status": "ORDINAL_CANDIDATE_NOT_SEMANTICALLY_VERIFIED"
+        },
+        {
+          "id": "JN-TURN-089",
+          "la": {
+            "line": 76,
+            "offsetUtf16": 7233
+          },
+          "pl": {
+            "line": 95,
+            "offsetUtf16": 201
+          },
+          "role": "S",
+          "status": "ORDINAL_CANDIDATE_NOT_SEMANTICALLY_VERIFIED"
+        },
+        {
+          "id": "JN-TURN-090",
+          "la": {
+            "line": 76,
+            "offsetUtf16": 7288
+          },
+          "pl": {
+            "line": 95,
+            "offsetUtf16": 258
+          },
+          "role": "C",
+          "status": "ORDINAL_CANDIDATE_NOT_SEMANTICALLY_VERIFIED"
+        },
+        {
+          "id": "JN-TURN-091",
+          "la": {
+            "line": 76,
+            "offsetUtf16": 7614
+          },
+          "pl": {
+            "line": 96,
+            "offsetUtf16": 202
+          },
+          "role": "J",
+          "status": "ORDINAL_CANDIDATE_NOT_SEMANTICALLY_VERIFIED"
+        },
+        {
+          "id": "JN-TURN-092",
+          "la": {
+            "line": 76,
+            "offsetUtf16": 7643
+          },
+          "pl": {
+            "line": 96,
+            "offsetUtf16": 230
+          },
+          "role": "C",
+          "status": "ORDINAL_CANDIDATE_NOT_SEMANTICALLY_VERIFIED"
+        },
+        {
+          "id": "JN-TURN-093",
+          "la": {
+            "line": 76,
+            "offsetUtf16": 7670
+          },
+          "pl": {
+            "line": 96,
+            "offsetUtf16": 255
+          },
+          "role": "J",
+          "status": "ORDINAL_CANDIDATE_NOT_SEMANTICALLY_VERIFIED"
+        },
+        {
+          "id": "JN-TURN-094",
+          "la": {
+            "line": 76,
+            "offsetUtf16": 7689
+          },
+          "pl": {
+            "line": 96,
+            "offsetUtf16": 275
+          },
+          "role": "C",
+          "status": "ORDINAL_CANDIDATE_NOT_SEMANTICALLY_VERIFIED"
+        },
+        {
+          "id": "JN-TURN-095",
+          "la": {
+            "line": 76,
+            "offsetUtf16": 7822
+          },
+          "pl": {
+            "line": 97,
+            "offsetUtf16": 83
+          },
+          "role": "J",
+          "status": "ORDINAL_CANDIDATE_NOT_SEMANTICALLY_VERIFIED"
+        },
+        {
+          "id": "JN-TURN-096",
+          "la": {
+            "line": 76,
+            "offsetUtf16": 7832
+          },
+          "pl": {
+            "line": 97,
+            "offsetUtf16": 94
+          },
+          "role": "C",
+          "status": "ORDINAL_CANDIDATE_NOT_SEMANTICALLY_VERIFIED"
+        },
+        {
+          "id": "JN-TURN-097",
+          "la": {
+            "line": 76,
+            "offsetUtf16": 7991
+          },
+          "pl": {
+            "line": 97,
+            "offsetUtf16": 255
+          },
+          "role": "J",
+          "status": "ORDINAL_CANDIDATE_NOT_SEMANTICALLY_VERIFIED"
+        },
+        {
+          "id": "JN-TURN-098",
+          "la": {
+            "line": 76,
+            "offsetUtf16": 8011
+          },
+          "pl": {
+            "line": 97,
+            "offsetUtf16": 272
+          },
+          "role": "C",
+          "status": "ORDINAL_CANDIDATE_NOT_SEMANTICALLY_VERIFIED"
+        }
+      ],
+      "deathCue": {
+        "verse": "Jn 19:30",
+        "la": {
+          "line": 77,
+          "startUtf16": 0,
+          "endUtf16": 45,
+          "duplicateLine": null
+        },
+        "pl": {
+          "line": 97,
+          "startUtf16": 307,
+          "endUtf16": 348,
+          "duplicateLine": null
+        },
+        "action": "KNEEL_AND_PAUSE",
+        "resume": "Manual continuation; no timed auto-advance",
+        "duplicatePolicy": "One logical cue per Passion; any duplicate source instruction is editorial metadata",
+        "status": "CANDIDATE_ONLY"
+      }
+    }
+  ]
+}
