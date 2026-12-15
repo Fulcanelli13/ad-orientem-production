@@ -1,0 +1,314 @@
+{
+  "schema": "AO_PT_PASSION_SUNDAY_REVIEW_V1",
+  "status": "REVIEW_ONLY",
+  "productionApproved": false,
+  "canOpenLiveSession": false,
+  "source": {
+    "repo": "Fulcanelli13/ad-orientem",
+    "ref": "bf7cd585e7c7138c0a44e3a6a56bd4948034e821",
+    "path": "app/src/mass/propers/2027-03-14.json",
+    "blob": "d66b92db91f6d753a8b47c68febea149a06e2879",
+    "rawWitness": {
+      "path": "reviews/v1.3.1/seasonal/2027-03-14-passion-sunday-source.json",
+      "blob": "2425020002231f080ce91cda6a2fd145b0d45036"
+    },
+    "readerWitness": {
+      "path": "app/src/mass/mass-reader.js",
+      "blob": "6a066098bf62fea7b2b394cf9e04b73f1aaad30d",
+      "expression": "function passionSeason(path){return /^Tempora\\/Quad(?:5-[0-6]|6-[0-3]|6-0r)$/.test(path||\"\")}"
+    }
+  },
+  "day": {
+    "date": "2027-03-14",
+    "sourcePath": "Tempora/Quad5-0",
+    "formularyIndex": 0,
+    "flags": [
+      false,
+      true
+    ],
+    "color": "Violet",
+    "preface": "de Sancta Cruce",
+    "records": [
+      {
+        "slot": "INTROIT",
+        "id": "INTROIT.1",
+        "latin": "Ps 42:1-2.\n℣. Júdica me, Deus, et discérne causam meam de gente non sancta: ab hómine iníquo et dolóso éripe me: quia tu es Deus meus et fortitúdo mea.\nPs 42:3\nEmítte lucem tuam et veritátem tuam: ipsa me deduxérunt et adduxérunt in montem sanctum tuum et in tabernácula tua.\n℣. Júdica me, Deus, et discérne causam meam de gente non sancta: ab hómine iníquo et dolóso éripe me: quia tu es Deus meus et fortitúdo mea.",
+        "latinBody": "Ps 42:1-2.\n℣. Júdica me, Deus, et discérne causam meam de gente non sancta: ab hómine iníquo et dolóso éripe me: quia tu es Deus meus et fortitúdo mea.\nPs 42:3\nEmítte lucem tuam et veritátem tuam: ipsa me deduxérunt et adduxérunt in montem sanctum tuum et in tabernácula tua.\n℣. Júdica me, Deus, et discérne causam meam de gente non sancta: ab hómine iníquo et dolóso éripe me: quia tu es Deus meus et fortitúdo mea.",
+        "ptDraft": "Julgai-me, ó Deus, e distingui a minha causa da de uma nação que não é santa; livrai-me do homem iníquo e enganador, porque Vós sois o meu Deus e a minha fortaleza.\nEnviai a vossa luz e a vossa verdade; elas me conduziram e levaram ao vosso monte santo e aos vossos tabernáculos.\nJulgai-me, ó Deus, e distingui a minha causa da de uma nação que não é santa; livrai-me do homem iníquo e enganador, porque Vós sois o meu Deus e a minha fortaleza.",
+        "conclusion": null,
+        "roles": {
+          "LOW": null,
+          "SUNG": null
+        },
+        "kind": "TEXT",
+        "group": null,
+        "status": "UNAPPROVED_LATIN_DERIVED_DRAFT",
+        "renderAllowed": false
+      },
+      {
+        "slot": "COLLECT_SET",
+        "id": "COLLECT_SET.1",
+        "latin": "Quǽsumus, omnípotens Deus, famíliam tuam propítius réspice: ut, te largiénte, regátur in córpore; et, te servánte, custodiátur in mente.\nPer Dóminum nostrum Iesum Christum, Fílium tuum: Qui tecum vivit et regnat in unitáte Spíritus Sancti, Deus, per ómnia sǽcula sæculórum.",
+        "latinBody": "Quǽsumus, omnípotens Deus, famíliam tuam propítius réspice: ut, te largiénte, regátur in córpore; et, te servánte, custodiátur in mente.",
+        "ptDraft": "Olhai benignamente, Vos suplicamos, ó Deus omnipotente, para a vossa família, a fim de que, pela vossa liberalidade, seja governada no corpo e, pela vossa protecção, guardada na alma.",
+        "conclusion": {
+          "la": "Per Dóminum nostrum Iesum Christum, Fílium tuum: Qui tecum vivit et regnat in unitáte Spíritus Sancti, Deus, per ómnia sǽcula sæculórum.",
+          "pt": "Por Nosso Senhor Jesus Cristo, vosso Filho, que convosco vive e reina na unidade do Espírito Santo, Deus, por todos os séculos dos séculos.",
+          "audibleTailCue": null,
+          "amenCue": "AO.SM.C0074"
+        },
+        "roles": {
+          "LOW": "PRIEST",
+          "SUNG": "PRIEST"
+        },
+        "kind": "TEXT",
+        "group": 1,
+        "status": "UNAPPROVED_LATIN_DERIVED_DRAFT",
+        "renderAllowed": false
+      },
+      {
+        "slot": "EPISTLE_OR_LESSON",
+        "id": "EPISTLE_OR_LESSON.1",
+        "latin": "Léctio Epístolæ beáti Pauli Apóstoli ad Hebrǽos.\nHebr 9:11-15\nFratres: Christus assístens Póntifex futurórum bonórum, per ámplius et perféctius tabernáculum non manufáctum, id est, non hujus creatiónis: neque per sánguinem hircórum aut vitulórum, sed per próprium sánguinem introívit semel in Sancta, ætérna redemptióne invénta. Si enim sanguis hircórum et taurórum, et cinis vítulæ aspérsus, inquinátos sanctíficat ad emundatiónem carnis: quanto magis sanguis Christi, qui per Spíritum Sanctum semetípsum óbtulit immaculátum Deo, emundábit consciéntiam nostram ab opéribus mórtuis, ad serviéndum Deo vivénti? Et ídeo novi Testaménti mediátor est: ut, morte intercedénte, in redemptiónem eárum prævaricatiónum, quæ erant sub prióri Testaménto, repromissiónem accípiant, qui vocáti sunt ætérnæ hereditátis, in Christo Jesu, Dómino nostro.",
+        "latinBody": "Léctio Epístolæ beáti Pauli Apóstoli ad Hebrǽos.\nHebr 9:11-15\nFratres: Christus assístens Póntifex futurórum bonórum, per ámplius et perféctius tabernáculum non manufáctum, id est, non hujus creatiónis: neque per sánguinem hircórum aut vitulórum, sed per próprium sánguinem introívit semel in Sancta, ætérna redemptióne invénta. Si enim sanguis hircórum et taurórum, et cinis vítulæ aspérsus, inquinátos sanctíficat ad emundatiónem carnis: quanto magis sanguis Christi, qui per Spíritum Sanctum semetípsum óbtulit immaculátum Deo, emundábit consciéntiam nostram ab opéribus mórtuis, ad serviéndum Deo vivénti? Et ídeo novi Testaménti mediátor est: ut, morte intercedénte, in redemptiónem eárum prævaricatiónum, quæ erant sub prióri Testaménto, repromissiónem accípiant, qui vocáti sunt ætérnæ hereditátis, in Christo Jesu, Dómino nostro.",
+        "ptDraft": "Lição da Epístola do bem-aventurado Apóstolo São Paulo aos Hebreus.\nIrmãos: Cristo, vindo como Pontífice dos bens futuros, pelo tabernáculo maior e mais perfeito, não feito por mãos humanas, isto é, não desta criação, entrou uma vez por todas no Santo dos Santos, não pelo sangue de bodes ou de novilhos, mas pelo seu próprio sangue, tendo alcançado uma redenção eterna. Pois, se o sangue de bodes e de touros e a cinza de uma novilha, aspergida sobre os impuros, os santificam para a purificação da carne, quanto mais o sangue de Cristo, que pelo Espírito Santo Se ofereceu imaculado a Deus, purificará a nossa consciência das obras mortas, para servirmos ao Deus vivo? E por isso é mediador do Novo Testamento, para que, intervindo a morte para remissão das transgressões cometidas sob o primeiro Testamento, os que são chamados recebam a promessa da herança eterna, em Jesus Cristo, Nosso Senhor.",
+        "conclusion": null,
+        "roles": {
+          "LOW": null,
+          "SUNG": null
+        },
+        "kind": "TEXT",
+        "group": null,
+        "status": "UNAPPROVED_LATIN_DERIVED_DRAFT",
+        "renderAllowed": false
+      },
+      {
+        "slot": "GRADUAL",
+        "id": "GRADUAL.1",
+        "latin": "Ps 142:9, 10\nEripe me, Dómine, de inimícis meis: doce me fácere voluntátem tuam\nPs 17:48-49\nLiberátor meus, Dómine, de géntibus iracúndis: ab insurgéntibus in me exaltábis me: a viro iníquo erípies me.",
+        "latinBody": "Ps 142:9, 10\nEripe me, Dómine, de inimícis meis: doce me fácere voluntátem tuam\nPs 17:48-49\nLiberátor meus, Dómine, de géntibus iracúndis: ab insurgéntibus in me exaltábis me: a viro iníquo erípies me.",
+        "ptDraft": "Livrai-me, Senhor, dos meus inimigos; ensinai-me a fazer a vossa vontade.\nMeu libertador, Senhor, das nações enfurecidas; exaltar-me-eis acima dos que se levantam contra mim; livrar-me-eis do homem iníquo.",
+        "conclusion": null,
+        "roles": {
+          "LOW": null,
+          "SUNG": null
+        },
+        "kind": "TEXT",
+        "group": null,
+        "status": "UNAPPROVED_LATIN_DERIVED_DRAFT",
+        "renderAllowed": false
+      },
+      {
+        "slot": "ALLELUIA_TRACT_SEQUENCE",
+        "id": "ALLELUIA_TRACT_SEQUENCE.1",
+        "latin": "Ps 128:1-4\nSæpe expugnavérunt me a juventúte mea.\n℣. Dicat nunc Israël: sæpe expugnavérunt me a juventúte mea.\n℣. Etenim non potuérunt mihi: supra dorsum meum fabricavérunt peccatóres.\n℣. Prolongavérunt iniquitátes suas: Dóminus justus concídit cervíces peccatórum.",
+        "latinBody": "Ps 128:1-4\nSæpe expugnavérunt me a juventúte mea.\n℣. Dicat nunc Israël: sæpe expugnavérunt me a juventúte mea.\n℣. Etenim non potuérunt mihi: supra dorsum meum fabricavérunt peccatóres.\n℣. Prolongavérunt iniquitátes suas: Dóminus justus concídit cervíces peccatórum.",
+        "ptDraft": "Muitas vezes me combateram desde a minha juventude.\n℣. Diga agora Israel: Muitas vezes me combateram desde a minha juventude.\n℣. Contudo não prevaleceram contra mim; sobre as minhas costas trabalharam os pecadores.\n℣. Prolongaram as suas iniquidades; o Senhor justo cortou o pescoço dos pecadores.",
+        "conclusion": null,
+        "roles": {
+          "LOW": null,
+          "SUNG": null
+        },
+        "kind": "TEXT",
+        "group": null,
+        "status": "UNAPPROVED_LATIN_DERIVED_DRAFT",
+        "renderAllowed": false
+      },
+      {
+        "slot": "GOSPEL",
+        "id": "GOSPEL.1",
+        "latin": "Sequéntia ✠ sancti Evangélii secúndum Joánnem.\nJoann 8:46-59\nIn illo témpore: Dicébat Jesus turbis Judæórum: Quis ex vobis árguet me de peccáto? Si veritátem dico vobis, quare non créditis mihi? Qui ex Deo est, verba Dei audit. Proptérea vos non audítis, quia ex Deo non estis. Respondérunt ergo Judǽi et dixérunt ei: Nonne bene dícimus nos, quia Samaritánus es tu, et dæmónium habes? Respóndit Jesus: Ego dæmónium non hábeo, sed honorífico Patrem meum, et vos inhonorástis me. Ego autem non quæro glóriam meam: est, qui quærat et júdicet. Amen, amen, dico vobis: si quis sermónem meum serváverit, mortem non vidébit in ætérnum. Dixérunt ergo Judǽi: Nunc cognóvimus, quia dæmónium habes. Abraham mórtuus est et Prophétæ; et tu dicis: Si quis sermónem meum serváverit, non gustábit mortem in ætérnum. Numquid tu major es patre nostro Abraham, qui mórtuus est? et Prophétæ mórtui sunt. Quem teípsum facis? Respóndit Jesus: Si ego glorífico meípsum, glória mea nihil est: est Pater meus, qui gloríficat me, quem vos dícitis, quia Deus vester est, et non cognovístis eum: ego autem novi eum: et si díxero, quia non scio eum, ero símilis vobis, mendax. Sed scio eum et sermónem ejus servo. Abraham pater vester exsultávit, ut vidéret diem meum: vidit, et gavísus est. Dixérunt ergo Judǽi ad eum: Quinquagínta annos nondum habes, et Abraham vidísti? Dixit eis Jesus: Amen, amen, dico vobis, ántequam Abraham fíeret, ego sum. Tulérunt ergo lápides, ut jácerent in eum: Jesus autem abscóndit se, et exívit de templo.",
+        "latinBody": "Sequéntia ✠ sancti Evangélii secúndum Joánnem.\nJoann 8:46-59\nIn illo témpore: Dicébat Jesus turbis Judæórum: Quis ex vobis árguet me de peccáto? Si veritátem dico vobis, quare non créditis mihi? Qui ex Deo est, verba Dei audit. Proptérea vos non audítis, quia ex Deo non estis. Respondérunt ergo Judǽi et dixérunt ei: Nonne bene dícimus nos, quia Samaritánus es tu, et dæmónium habes? Respóndit Jesus: Ego dæmónium non hábeo, sed honorífico Patrem meum, et vos inhonorástis me. Ego autem non quæro glóriam meam: est, qui quærat et júdicet. Amen, amen, dico vobis: si quis sermónem meum serváverit, mortem non vidébit in ætérnum. Dixérunt ergo Judǽi: Nunc cognóvimus, quia dæmónium habes. Abraham mórtuus est et Prophétæ; et tu dicis: Si quis sermónem meum serváverit, non gustábit mortem in ætérnum. Numquid tu major es patre nostro Abraham, qui mórtuus est? et Prophétæ mórtui sunt. Quem teípsum facis? Respóndit Jesus: Si ego glorífico meípsum, glória mea nihil est: est Pater meus, qui gloríficat me, quem vos dícitis, quia Deus vester est, et non cognovístis eum: ego autem novi eum: et si díxero, quia non scio eum, ero símilis vobis, mendax. Sed scio eum et sermónem ejus servo. Abraham pater vester exsultávit, ut vidéret diem meum: vidit, et gavísus est. Dixérunt ergo Judǽi ad eum: Quinquagínta annos nondum habes, et Abraham vidísti? Dixit eis Jesus: Amen, amen, dico vobis, ántequam Abraham fíeret, ego sum. Tulérunt ergo lápides, ut jácerent in eum: Jesus autem abscóndit se, et exívit de templo.",
+        "ptDraft": "Continuação ✠ do santo Evangelho segundo São João.\nNaquele tempo, dizia Jesus às multidões dos judeus: Quem de vós Me arguirá de pecado? Se vos digo a verdade, por que não Me credes? Quem é de Deus ouve as palavras de Deus. Por isso não ouvis, porque não sois de Deus. Responderam-Lhe, pois, os judeus: Não dizemos com razão que és samaritano e tens um demónio? Jesus respondeu: Eu não tenho demónio, mas honro o meu Pai, e vós desonrastes-Me. Eu, porém, não procuro a minha glória; há quem a procure e julgue. Em verdade, em verdade vos digo: Se alguém guardar a minha palavra, não verá a morte eternamente. Disseram-Lhe então os judeus: Agora sabemos que tens um demónio. Abraão morreu, e também os Profetas; e Tu dizes: Se alguém guardar a minha palavra, não provará a morte eternamente. Acaso és maior do que nosso pai Abraão, que morreu? Também os Profetas morreram. Quem pretendes ser? Jesus respondeu: Se Eu Me glorifico a Mim mesmo, a minha glória nada é; é meu Pai quem Me glorifica, Aquele de quem dizeis que é vosso Deus, e não O conhecestes. Eu, porém, conheço-O, e, se disser que não O conheço, serei mentiroso como vós. Mas conheço-O e guardo a sua palavra. Abraão, vosso pai, exultou por ver o meu dia; viu-o e alegrou-se. Disseram-Lhe então os judeus: Ainda não tens cinquenta anos e viste Abraão? Jesus disse-lhes: Em verdade, em verdade vos digo: Antes que Abraão existisse, Eu sou. Tomaram então pedras para Lhas lançarem; Jesus, porém, escondeu-Se e saiu do templo.",
+        "conclusion": null,
+        "roles": {
+          "LOW": null,
+          "SUNG": null
+        },
+        "kind": "TEXT",
+        "group": null,
+        "status": "UNAPPROVED_LATIN_DERIVED_DRAFT",
+        "renderAllowed": false
+      },
+      {
+        "slot": "OFFERTORY",
+        "id": "OFFERTORY.1",
+        "latin": "Ps 9:1, 118:17, 107\nConfitébor tibi, Dómine, in toto corde meo: retríbue servo tuo: vivam, et custódiam sermónes tuos: vivífica me secúndum verbum tuum, Dómine.",
+        "latinBody": "Ps 9:1, 118:17, 107\nConfitébor tibi, Dómine, in toto corde meo: retríbue servo tuo: vivam, et custódiam sermónes tuos: vivífica me secúndum verbum tuum, Dómine.",
+        "ptDraft": "Louvar-Vos-ei, Senhor, de todo o meu coração; recompensai o vosso servo, para que eu viva e guarde as vossas palavras; vivificai-me segundo a vossa palavra, Senhor.",
+        "conclusion": null,
+        "roles": {
+          "LOW": null,
+          "SUNG": null
+        },
+        "kind": "TEXT",
+        "group": null,
+        "status": "UNAPPROVED_LATIN_DERIVED_DRAFT",
+        "renderAllowed": false
+      },
+      {
+        "slot": "SECRET_SET",
+        "id": "SECRET_SET.1",
+        "latin": "Hæc múnera, quǽsumus Dómine, et víncula nostræ pravitátis absólvant, et tuæ nobis misericórdiæ dona concílient.\nPer Dóminum nostrum Iesum Christum, Fílium tuum: Qui tecum vivit et regnat in unitáte Spíritus Sancti, Deus,",
+        "latinBody": "Hæc múnera, quǽsumus Dómine, et víncula nostræ pravitátis absólvant, et tuæ nobis misericórdiæ dona concílient.",
+        "ptDraft": "Estes dons, Vos suplicamos, Senhor, desatem os vínculos da nossa malícia e nos alcancem os dons da vossa misericórdia.",
+        "conclusion": {
+          "la": "Per Dóminum nostrum Iesum Christum, Fílium tuum: Qui tecum vivit et regnat in unitáte Spíritus Sancti, Deus,",
+          "pt": "Por Nosso Senhor Jesus Cristo, vosso Filho, que convosco vive e reina na unidade do Espírito Santo, Deus,",
+          "audibleTailCue": "AO.SM.C0135",
+          "amenCue": "AO.SM.C0136"
+        },
+        "roles": {
+          "LOW": "PRIEST",
+          "SUNG": "PRIEST"
+        },
+        "kind": "TEXT",
+        "group": 1,
+        "status": "UNAPPROVED_LATIN_DERIVED_DRAFT",
+        "renderAllowed": false
+      },
+      {
+        "slot": "PREFACE",
+        "id": "PREFACE.1",
+        "latin": "Vere dignum et justum est, æquum et salutáre, nos tibi semper et ubíque grátias ágere: Dómine sancte, Pater omnípotens, ætérne Deus: Qui salútem humáni géneris in ligno Crucis constituísti: ut, unde mors oriebátur, inde vita resúrgeret: et, qui in ligno vincébat, in ligno quoque vincerétur: per Christum, Dóminum nostrum. Per quem majestátem tuam laudant Angeli, adórant Dominatiónes, tremunt Potestátes. Cæli cælorúmque Virtútes ac beáta Séraphim sócia exsultatióne concélebrant. Cum quibus et nostras voces ut admítti júbeas, deprecámur, súpplici confessióne dicéntes:",
+        "latinBody": "Vere dignum et justum est, æquum et salutáre, nos tibi semper et ubíque grátias ágere: Dómine sancte, Pater omnípotens, ætérne Deus: Qui salútem humáni géneris in ligno Crucis constituísti: ut, unde mors oriebátur, inde vita resúrgeret: et, qui in ligno vincébat, in ligno quoque vincerétur: per Christum, Dóminum nostrum. Per quem majestátem tuam laudant Angeli, adórant Dominatiónes, tremunt Potestátes. Cæli cælorúmque Virtútes ac beáta Séraphim sócia exsultatióne concélebrant. Cum quibus et nostras voces ut admítti júbeas, deprecámur, súpplici confessióne dicéntes:",
+        "ptDraft": "É verdadeiramente digno e justo, equitativo e salutar dar-Vos graças sempre e em toda a parte, Senhor santo, Pai omnipotente, Deus eterno: Vós que estabelecestes a salvação do género humano no lenho da Cruz, para que donde nascera a morte daí ressurgisse a vida, e aquele que vencera por meio de um lenho fosse também vencido por um lenho, por Cristo Nosso Senhor. Por Ele louvam a vossa majestade os Anjos, adoram-na as Dominações, tremem as Potestades. Os céus e as Virtudes dos céus e os bem-aventurados Serafins celebram-na com exultação comum. Suplicamos-Vos que ordeneis que sejam admitidas também as nossas vozes com as deles, dizendo em humilde confissão:",
+        "conclusion": null,
+        "roles": {
+          "LOW": null,
+          "SUNG": null
+        },
+        "kind": "TEXT",
+        "group": null,
+        "status": "UNAPPROVED_LATIN_DERIVED_DRAFT",
+        "renderAllowed": false
+      },
+      {
+        "slot": "COMMUNION",
+        "id": "COMMUNION.1",
+        "latin": "1 Cor 11:24, 25\nHoc corpus, quod pro vobis tradétur: hic calix novi Testaménti est in meo sánguine, dicit Dóminus: hoc fácite, quotiescúmque súmitis, in meam commemoratiónem.",
+        "latinBody": "1 Cor 11:24, 25\nHoc corpus, quod pro vobis tradétur: hic calix novi Testaménti est in meo sánguine, dicit Dóminus: hoc fácite, quotiescúmque súmitis, in meam commemoratiónem.",
+        "ptDraft": "Este é o corpo que será entregue por vós; este cálice é o Novo Testamento no meu sangue, diz o Senhor. Fazei isto todas as vezes que o receberdes, em memória de Mim.",
+        "conclusion": null,
+        "roles": {
+          "LOW": null,
+          "SUNG": null
+        },
+        "kind": "TEXT",
+        "group": null,
+        "status": "UNAPPROVED_LATIN_DERIVED_DRAFT",
+        "renderAllowed": false
+      },
+      {
+        "slot": "POSTCOMMUNION_SET",
+        "id": "POSTCOMMUNION_SET.1",
+        "latin": "Adésto nobis, Dómine, Deus noster: et, quos tuis mystériis recreásti, perpétuis defénde subsídiis.\nPer Dóminum nostrum Iesum Christum, Fílium tuum: Qui tecum vivit et regnat in unitáte Spíritus Sancti, Deus, per ómnia sǽcula sæculórum.",
+        "latinBody": "Adésto nobis, Dómine, Deus noster: et, quos tuis mystériis recreásti, perpétuis defénde subsídiis.",
+        "ptDraft": "Assisti-nos, Senhor, nosso Deus, e defendei com perpétuos auxílios aqueles que restaurastes pelos vossos mistérios.",
+        "conclusion": {
+          "la": "Per Dóminum nostrum Iesum Christum, Fílium tuum: Qui tecum vivit et regnat in unitáte Spíritus Sancti, Deus, per ómnia sǽcula sæculórum.",
+          "pt": "Por Nosso Senhor Jesus Cristo, vosso Filho, que convosco vive e reina na unidade do Espírito Santo, Deus, por todos os séculos dos séculos.",
+          "audibleTailCue": null,
+          "amenCue": "AO.SM.C0255"
+        },
+        "roles": {
+          "LOW": "PRIEST",
+          "SUNG": "PRIEST"
+        },
+        "kind": "TEXT",
+        "group": 1,
+        "status": "UNAPPROVED_LATIN_DERIVED_DRAFT",
+        "renderAllowed": false
+      }
+    ],
+    "responseWitness": [
+      {
+        "id": "AO.SM.C0074",
+        "la": "℟. Amen.",
+        "roles": {
+          "LOW": "MINISTERS",
+          "SUNG": "RESPONDERS"
+        },
+        "kind": "RESPONSE"
+      },
+      {
+        "id": "AO.SM.C0076",
+        "la": "℟. Deo grátias.",
+        "roles": {
+          "LOW": "MINISTERS",
+          "SUNG": "RESPONDERS"
+        },
+        "kind": "RESPONSE"
+      },
+      {
+        "id": "AO.SM.C0087",
+        "la": "℟. Laus tibi, Christe.",
+        "roles": {
+          "LOW": "MINISTERS",
+          "SUNG": "RESPONDERS"
+        },
+        "kind": "RESPONSE"
+      },
+      {
+        "id": "AO.SM.C0088",
+        "la": "Per evangélica dicta deleántur nostra delícta.",
+        "roles": {
+          "LOW": "PRIEST",
+          "SUNG": "PRIEST"
+        },
+        "kind": "TEXT"
+      },
+      {
+        "id": "AO.SM.C0255",
+        "la": "℟. Amen.",
+        "roles": {
+          "LOW": "MINISTERS",
+          "SUNG": "RESPONDERS"
+        },
+        "kind": "RESPONSE"
+      }
+    ]
+  },
+  "policy": {
+    "scope": "Passion Sunday actual Proper; broader path guard comparison is review-only, not qualification of other formularies",
+    "omitOrdinaryCueIds": [
+      "AO.SM.C0004",
+      "AO.SM.C0005",
+      "AO.SM.C0006",
+      "AO.SM.C0007",
+      "AO.SM.C0008",
+      "AO.SM.C0009",
+      "AO.SM.C0010",
+      "AO.SM.C0011",
+      "AO.SM.C0012",
+      "AO.SM.C0013",
+      "AO.SM.C0126",
+      "AO.SM.C0127"
+    ],
+    "omitIntroitDoxology": true,
+    "retainIntroitPsalm": true,
+    "retainConfiteors": true,
+    "retainFinalBlessing": true,
+    "canon": "ORDINARY",
+    "dismissal": "DISMISSAL_ORDINARY",
+    "lastGospel": "NORMAL_JOHN",
+    "asparagusCandidate": "PASSIONTIDE_WITHOUT_GLORIA_PATRI",
+    "excluded": [
+      "SANCTORAL",
+      "VOTIVE",
+      "REQUIEM",
+      "TRIDUUM"
+    ],
+    "palmHandoff": "UNQUALIFIED_SEPARATE_PHASE"
+  },
+  "holds": [
+    "HISTORICAL_PORTUGUESE_COLLATION",
+    "SCRIPTURE_AUTHORITY",
+    "INDEPENDENT_TEXTUAL_REVIEW",
+    "SOURCE_RIGHTS",
+    "NATIVE_PORTUGUESE_RUNTIME",
+    "ASPERGES_NATIVE_BINDING",
+    "PASSIONTIDE_WEEKDAYS",
+    "PALM_PROCESSION_AND_PASSION"
+  ]
+}
