@@ -1,0 +1,4 @@
+# AO-I18N-007A — seasonal Canon and dismissal text review
+
+Seven Canon drafts (six Communicantes openings including common, one regenerated Hanc igitur); two dismissal witness pairs. Native low/sung cue identity recovered from donor corpus, source lines retained from pinned historical Latin/PT files. Preserve St Joseph, full apostle/martyr list, private Amen and independent minister/response cues. Formal traditional Portuguese provisional. Nativity/Easter night forms not asserted. All selected rows must match exact trusted manifest; no date, calendar or Preface-derived selection. 127 assertions including 27 negative rejections. This does not execute native seasonal selector; absence of a selector in examined reader model is not proof of absence throughout application. No production approval, browser test or rights clearance. No production changes.
+

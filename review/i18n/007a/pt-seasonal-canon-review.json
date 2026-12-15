@@ -1,0 +1,722 @@
+{
+  "schema": "AO_PT_SEASONAL_CANON_REVIEW_V1",
+  "productionApproved": false,
+  "status": "REVIEW_ONLY",
+  "upstream": {
+    "repo": "DivinumOfficium/divinum-officium",
+    "ref": "1766e470e44d124eca3079e84709862ee8dfc7e0"
+  },
+  "nativeCorpus": [
+    {
+      "path": "data/presentation/reader-text-low.v1.json",
+      "blob": "afabbd1679f88a45a19f6a24a7795692803d594a",
+      "units": [
+        {
+          "cue_id": "AO.SM.C0157",
+          "sort": 157,
+          "latin": "Communicántes, et memóriam venerántes, in primis gloriósæ semper Vírginis Maríæ, Genetrícis Dei et Dómini nostri",
+          "english": "In communion with, and venerating the memory first of the glorious ever-Virgin Mary, Mother of our God and Lord",
+          "type": "text",
+          "clock": "PRIEST_PRIVATE",
+          "proper_slot": null
+        },
+        {
+          "cue_id": "AO.SM.C0158",
+          "sort": 158,
+          "latin": "Iesu Christi:",
+          "english": "Jesus Christ:",
+          "type": "text",
+          "clock": "PRIEST_PRIVATE",
+          "proper_slot": null
+        },
+        {
+          "cue_id": "AO.SM.C0159",
+          "sort": 159,
+          "latin": "sed et beati Ioseph, eiusdem Virginis Sponsi, et beatórum Apostolórum ac Mártyrum tuórum, Petri et Pauli, Andréæ, Iacóbi, Ioánnis, Thomæ, Iacóbi, Philíppi, Bartholomaei, Matthaei, Simónis et Thaddaei: Lini, Cleti, Cleméntis, Xysti, Cornélii, Cypriáni, Lauréntii, Chrysógoni, Ioánnis et Pauli, Cosmæ et Damiáni: et ómnium Sanctórum tuórum; quorum méritis precibúsque concédas, ut in ómnibus protectiónis tuæ muniámur auxílio.",
+          "english": "also of blessed Joseph, her Spouse; and likewise of Thy blessed Apostles and Martyrs, Peter and Paul, Andrew, James, John, Thomas, James, Philip, Bartholomew, Matthew, Simon and Thaddeus, Linus, Cletus, Clement, Sixtus, Cornelius, Cyprian, Lawrence, Chrysogonus, John and Paul, Cosmas and Damian, and of all Thy Saints. Grant for the sake of their merits and prayers that in all things we may be guarded and helped by Thy protection.",
+          "type": "text",
+          "clock": "PRIEST_PRIVATE",
+          "proper_slot": null
+        },
+        {
+          "cue_id": "AO.SM.C0160",
+          "sort": 160,
+          "latin": "Per eúndem Christum, Dóminum nostrum. Amen.",
+          "english": "Through the same Christ our Lord. Amen.",
+          "type": "text",
+          "clock": "PRIEST_PRIVATE",
+          "proper_slot": null
+        },
+        {
+          "cue_id": "AO.SM.C0161",
+          "sort": 161,
+          "latin": "Hanc igitur oblatiónem servitutis nostræ, sed et cunctae famíliæ tuæ, quaesumus, Dómine, ut placátus accípias: diésque nostros in tua pace dispónas, atque ab ætérna damnatióne nos éripi, et in electórum tuórum iúbeas grege numerári.",
+          "english": "O Lord, we beseech Thee, graciously to accept this oblation of our service and that of Thy whole household. Order our days in Thy peace, and command that we be rescued from eternal damnation and numbered in the flock of Thine elect.",
+          "type": "text",
+          "clock": "PRIEST_PRIVATE",
+          "proper_slot": null
+        },
+        {
+          "cue_id": "AO.SM.C0162",
+          "sort": 162,
+          "latin": "Per Christum, Dóminum nostrum. Amen.",
+          "english": "Through Christ our Lord. Amen.",
+          "type": "text",
+          "clock": "PRIEST_PRIVATE",
+          "proper_slot": null
+        },
+        {
+          "cue_id": "AO.SM.C0259",
+          "sort": 259,
+          "latin": "℣. Ite, missa est.",
+          "english": "℣. Go, the Mass is ended.",
+          "type": "text",
+          "clock": "PUBLIC_TEXT",
+          "proper_slot": null
+        },
+        {
+          "cue_id": "AO.SM.C0260",
+          "sort": 260,
+          "latin": "℟. Deo grátias.",
+          "english": "℟. Thanks be to God.",
+          "type": "text",
+          "clock": "MINISTER_RESPONSE",
+          "proper_slot": null
+        }
+      ]
+    },
+    {
+      "path": "data/presentation/reader-text-sung.v1.json",
+      "blob": "29dd8a6da521cf1c16b2c3d13005bd1e3bb76f25",
+      "units": [
+        {
+          "cue_id": "AO.SM.C0157",
+          "sort": 157,
+          "latin": "Communicántes, et memóriam venerántes, in primis gloriósæ semper Vírginis Maríæ, Genetrícis Dei et Dómini nostri",
+          "english": "In communion with, and venerating the memory first of the glorious ever-Virgin Mary, Mother of our God and Lord",
+          "type": "text",
+          "clock": "PRIEST_PRIVATE",
+          "proper_slot": null
+        },
+        {
+          "cue_id": "AO.SM.C0158",
+          "sort": 158,
+          "latin": "Iesu Christi:",
+          "english": "Jesus Christ:",
+          "type": "text",
+          "clock": "PRIEST_PRIVATE",
+          "proper_slot": null
+        },
+        {
+          "cue_id": "AO.SM.C0159",
+          "sort": 159,
+          "latin": "sed et beati Ioseph, eiusdem Virginis Sponsi, et beatórum Apostolórum ac Mártyrum tuórum, Petri et Pauli, Andréæ, Iacóbi, Ioánnis, Thomæ, Iacóbi, Philíppi, Bartholomaei, Matthaei, Simónis et Thaddaei: Lini, Cleti, Cleméntis, Xysti, Cornélii, Cypriáni, Lauréntii, Chrysógoni, Ioánnis et Pauli, Cosmæ et Damiáni: et ómnium Sanctórum tuórum; quorum méritis precibúsque concédas, ut in ómnibus protectiónis tuæ muniámur auxílio.",
+          "english": "also of blessed Joseph, her Spouse; and likewise of Thy blessed Apostles and Martyrs, Peter and Paul, Andrew, James, John, Thomas, James, Philip, Bartholomew, Matthew, Simon and Thaddeus, Linus, Cletus, Clement, Sixtus, Cornelius, Cyprian, Lawrence, Chrysogonus, John and Paul, Cosmas and Damian, and of all Thy Saints. Grant for the sake of their merits and prayers that in all things we may be guarded and helped by Thy protection.",
+          "type": "text",
+          "clock": "PRIEST_PRIVATE",
+          "proper_slot": null
+        },
+        {
+          "cue_id": "AO.SM.C0160",
+          "sort": 160,
+          "latin": "Per eúndem Christum, Dóminum nostrum. Amen.",
+          "english": "Through the same Christ our Lord. Amen.",
+          "type": "text",
+          "clock": "PRIEST_PRIVATE",
+          "proper_slot": null
+        },
+        {
+          "cue_id": "AO.SM.C0161",
+          "sort": 161,
+          "latin": "Hanc igitur oblatiónem servitutis nostræ, sed et cunctae famíliæ tuæ, quaesumus, Dómine, ut placátus accípias: diésque nostros in tua pace dispónas, atque ab ætérna damnatióne nos éripi, et in electórum tuórum iúbeas grege numerári.",
+          "english": "O Lord, we beseech Thee, graciously to accept this oblation of our service and that of Thy whole household. Order our days in Thy peace, and command that we be rescued from eternal damnation and numbered in the flock of Thine elect.",
+          "type": "text",
+          "clock": "PRIEST_PRIVATE",
+          "proper_slot": null
+        },
+        {
+          "cue_id": "AO.SM.C0162",
+          "sort": 162,
+          "latin": "Per Christum, Dóminum nostrum. Amen.",
+          "english": "Through Christ our Lord. Amen.",
+          "type": "text",
+          "clock": "PRIEST_PRIVATE",
+          "proper_slot": null
+        },
+        {
+          "cue_id": "AO.SM.C0259",
+          "sort": 259,
+          "latin": "℣. Ite, missa est.",
+          "english": "℣. Go, the Mass is ended.",
+          "type": "text",
+          "clock": "PUBLIC_TEXT",
+          "proper_slot": null
+        },
+        {
+          "cue_id": "AO.SM.C0260",
+          "sort": 260,
+          "latin": "℟. Deo grátias.",
+          "english": "℟. Thanks be to God.",
+          "type": "text",
+          "clock": "USER_RESPONSE",
+          "proper_slot": null
+        }
+      ]
+    }
+  ],
+  "records": [
+    {
+      "key": "COMMUNICANTES_COMMON",
+      "authority": "REQUIRES_NATIVE_EXPLICIT_SELECTION",
+      "latinWitness": {
+        "path": "web/www/missa/Latin/Ordo/Prefationes.txt",
+        "blob": "b619f21ffd647ad98069e8c33f92a96bb66bf297",
+        "line": 138,
+        "raw": "v. Communicántes, et memóriam venerántes, in primis gloriósæ semper Vírginis Maríæ, Genetrícis Dei et Dómini nostri Jesu Christi: sed et beáti Joseph, ejúsdem Vírginis Sponsi,"
+      },
+      "portugueseWitness": {
+        "path": "web/www/missa/Portugues/Ordo/Prefationes.txt",
+        "blob": "5d731dc866e407b7361dd8f109eb26bffce46932",
+        "line": 108,
+        "raw": "v. Unidos na mesma comunhão, honramos a memória, em primeiro lugar, da gloriosa sempre Virgem Maria, Mãe de Deus e Senhor nosso Jesus Cristo, e também de S. José, o Esposo da mesma Virgem,"
+      },
+      "sharedHistoricalTail": [
+        {
+          "path": "web/www/missa/Portugues/Ordo/Ordo.txt",
+          "blob": "4c8d1fc3a12f6f97d71b58a7f90e863652890be1",
+          "line": 295,
+          "raw": "e depois também a dos vossos bem-aventurados Apóstolos e Mártires: Pedro e Paulo, André, Tiago, João, Tomé, Tiago, ~"
+        },
+        {
+          "path": "web/www/missa/Portugues/Ordo/Ordo.txt",
+          "blob": "4c8d1fc3a12f6f97d71b58a7f90e863652890be1",
+          "line": 296,
+          "raw": "Filipe, Bartolomeu, Mateus, Simão e Tadeu: Lino, Cleto, Clemente, Xisto, Cornélio, Cipriano, Lourenço, Crisógono, ~"
+        },
+        {
+          "path": "web/www/missa/Portugues/Ordo/Ordo.txt",
+          "blob": "4c8d1fc3a12f6f97d71b58a7f90e863652890be1",
+          "line": 297,
+          "raw": "João e Paulo, Cosme e Damião: e de todos vossos Santos. ~"
+        },
+        {
+          "path": "web/www/missa/Portugues/Ordo/Ordo.txt",
+          "blob": "4c8d1fc3a12f6f97d71b58a7f90e863652890be1",
+          "line": 298,
+          "raw": "Dignai-Vos permitir que pelos seus méritos e preces gozemos do poderoso auxílio da vossa protecção. ~"
+        },
+        {
+          "path": "web/www/missa/Portugues/Ordo/Ordo.txt",
+          "blob": "4c8d1fc3a12f6f97d71b58a7f90e863652890be1",
+          "line": 299,
+          "raw": "Pelo mesmo Cristo, Nosso Senhor."
+        }
+      ],
+      "rows": [
+        {
+          "cueId": "AO.SM.C0157",
+          "latin": "Communicántes, et memóriam venerántes, in primis gloriósæ semper Vírginis Maríæ, Genetrícis Dei et Dómini nostri",
+          "draft": "Unidos na mesma comunhão e venerando a memória, em primeiro lugar, da gloriosa sempre Virgem Maria, Mãe do nosso Deus e Senhor"
+        },
+        {
+          "cueId": "AO.SM.C0158",
+          "latin": "Iesu Christi:",
+          "draft": "Jesus Cristo:"
+        },
+        {
+          "cueId": "AO.SM.C0159",
+          "latin": "sed et beati Ioseph, eiusdem Virginis Sponsi, et beatórum Apostolórum ac Mártyrum tuórum, Petri et Pauli, Andréæ, Iacóbi, Ioánnis, Thomæ, Iacóbi, Philíppi, Bartholomaei, Matthaei, Simónis et Thaddaei: Lini, Cleti, Cleméntis, Xysti, Cornélii, Cypriáni, Lauréntii, Chrysógoni, Ioánnis et Pauli, Cosmæ et Damiáni: et ómnium Sanctórum tuórum; quorum méritis precibúsque concédas, ut in ómnibus protectiónis tuæ muniámur auxílio.",
+          "draft": "e também do bem-aventurado José, esposo da mesma Virgem, e dos vossos bem-aventurados Apóstolos e Mártires: Pedro e Paulo, André, Tiago, João, Tomé, Tiago, Filipe, Bartolomeu, Mateus, Simão e Tadeu; Lino, Cleto, Clemente, Xisto, Cornélio, Cipriano, Lourenço, Crisógono, João e Paulo, Cosme e Damião, e de todos os vossos Santos; concedei que, pelos seus méritos e preces, sejamos em tudo amparados pelo auxílio da vossa protecção."
+        },
+        {
+          "cueId": "AO.SM.C0160",
+          "latin": "Per eúndem Christum, Dóminum nostrum. Amen.",
+          "draft": "Pelo mesmo Cristo, Nosso Senhor. Ámen."
+        }
+      ],
+      "status": "UNAPPROVED_LATIN_DERIVED_DRAFT",
+      "runtimeAllowed": false
+    },
+    {
+      "key": "COMMUNICANTES_NATIVITY",
+      "authority": "REQUIRES_NATIVE_EXPLICIT_SELECTION",
+      "latinWitness": {
+        "path": "web/www/missa/Latin/Ordo/Prefationes.txt",
+        "blob": "b619f21ffd647ad98069e8c33f92a96bb66bf297",
+        "line": 142,
+        "raw": "v. Communicántes, et diem sacratíssimum celebrántes, quo beátæ Maríæ intemeráta virgínitas huic mundo édidit Salvatórem: sed et memóriam venerántes, in primis ejúsdem gloriósæ semper Vírginis Maríæ, Genetrícis ejúsdem Dei et Dómini nostri Jesu Christi: sed et beáti Joseph, ejúsdem Vírginis Sponsi,"
+      },
+      "portugueseWitness": {
+        "path": "web/www/missa/Portugues/Ordo/Prefationes.txt",
+        "blob": "5d731dc866e407b7361dd8f109eb26bffce46932",
+        "line": 111,
+        "raw": "v. Unidos na mesma comunhão, e celebrando o dia sacratíssimo em que a intemerata virgindade da bem-aventurada Maria deu à luz deste mundo o Salvador, veneramos a memória, em primeiro lugar, da mesma gloriosa sempre Virgem, Mãe de Deus e Senhor nosso Jesus Cristo, e também de S. José, o Esposo da mesma Virgem,"
+      },
+      "sharedHistoricalTail": [
+        {
+          "path": "web/www/missa/Portugues/Ordo/Ordo.txt",
+          "blob": "4c8d1fc3a12f6f97d71b58a7f90e863652890be1",
+          "line": 295,
+          "raw": "e depois também a dos vossos bem-aventurados Apóstolos e Mártires: Pedro e Paulo, André, Tiago, João, Tomé, Tiago, ~"
+        },
+        {
+          "path": "web/www/missa/Portugues/Ordo/Ordo.txt",
+          "blob": "4c8d1fc3a12f6f97d71b58a7f90e863652890be1",
+          "line": 296,
+          "raw": "Filipe, Bartolomeu, Mateus, Simão e Tadeu: Lino, Cleto, Clemente, Xisto, Cornélio, Cipriano, Lourenço, Crisógono, ~"
+        },
+        {
+          "path": "web/www/missa/Portugues/Ordo/Ordo.txt",
+          "blob": "4c8d1fc3a12f6f97d71b58a7f90e863652890be1",
+          "line": 297,
+          "raw": "João e Paulo, Cosme e Damião: e de todos vossos Santos. ~"
+        },
+        {
+          "path": "web/www/missa/Portugues/Ordo/Ordo.txt",
+          "blob": "4c8d1fc3a12f6f97d71b58a7f90e863652890be1",
+          "line": 298,
+          "raw": "Dignai-Vos permitir que pelos seus méritos e preces gozemos do poderoso auxílio da vossa protecção. ~"
+        },
+        {
+          "path": "web/www/missa/Portugues/Ordo/Ordo.txt",
+          "blob": "4c8d1fc3a12f6f97d71b58a7f90e863652890be1",
+          "line": 299,
+          "raw": "Pelo mesmo Cristo, Nosso Senhor."
+        }
+      ],
+      "rows": [
+        {
+          "cueId": "AO.SM.C0157",
+          "latin": "Communicántes, et diem sacratíssimum celebrántes, quo beátæ Maríæ intemeráta virgínitas huic mundo édidit Salvatórem: sed et memóriam venerántes, in primis ejúsdem gloriósæ semper Vírginis Maríæ, Genetrícis ejúsdem Dei et Dómini nostri",
+          "draft": "Unidos na mesma comunhão e celebrando o dia sacratíssimo em que a virgindade imaculada da bem-aventurada Maria deu ao mundo o Salvador, e venerando a memória, em primeiro lugar, da mesma gloriosa sempre Virgem Maria, Mãe do mesmo Deus e Senhor nosso"
+        },
+        {
+          "cueId": "AO.SM.C0158",
+          "latin": "Iesu Christi:",
+          "draft": "Jesus Cristo:"
+        },
+        {
+          "cueId": "AO.SM.C0159",
+          "latin": "sed et beati Ioseph, eiusdem Virginis Sponsi, et beatórum Apostolórum ac Mártyrum tuórum, Petri et Pauli, Andréæ, Iacóbi, Ioánnis, Thomæ, Iacóbi, Philíppi, Bartholomaei, Matthaei, Simónis et Thaddaei: Lini, Cleti, Cleméntis, Xysti, Cornélii, Cypriáni, Lauréntii, Chrysógoni, Ioánnis et Pauli, Cosmæ et Damiáni: et ómnium Sanctórum tuórum; quorum méritis precibúsque concédas, ut in ómnibus protectiónis tuæ muniámur auxílio.",
+          "draft": "e também do bem-aventurado José, esposo da mesma Virgem, e dos vossos bem-aventurados Apóstolos e Mártires: Pedro e Paulo, André, Tiago, João, Tomé, Tiago, Filipe, Bartolomeu, Mateus, Simão e Tadeu; Lino, Cleto, Clemente, Xisto, Cornélio, Cipriano, Lourenço, Crisógono, João e Paulo, Cosme e Damião, e de todos os vossos Santos; concedei que, pelos seus méritos e preces, sejamos em tudo amparados pelo auxílio da vossa protecção."
+        },
+        {
+          "cueId": "AO.SM.C0160",
+          "latin": "Per eúndem Christum, Dóminum nostrum. Amen.",
+          "draft": "Pelo mesmo Cristo, Nosso Senhor. Ámen."
+        }
+      ],
+      "status": "UNAPPROVED_LATIN_DERIVED_DRAFT",
+      "runtimeAllowed": false
+    },
+    {
+      "key": "COMMUNICANTES_EPIPHANY",
+      "authority": "REQUIRES_NATIVE_EXPLICIT_SELECTION",
+      "latinWitness": {
+        "path": "web/www/missa/Latin/Ordo/Prefationes.txt",
+        "blob": "b619f21ffd647ad98069e8c33f92a96bb66bf297",
+        "line": 146,
+        "raw": "v. Communicántes, et diem sacratíssimum celebrántes, quo Unigénitus tuus, in tua tecum glória coætérnus, in veritáte carnis nostræ visibíliter corporális appáruit: sed et memóriam venerántes, in primis gloriósæ semper Vírginis Maríæ, Genetrícis ejúsdem Dei et Dómini nostri Jesu Christi: sed et beáti Joseph, ejúsdem Vírginis Sponsi,"
+      },
+      "portugueseWitness": {
+        "path": "web/www/missa/Portugues/Ordo/Prefationes.txt",
+        "blob": "5d731dc866e407b7361dd8f109eb26bffce46932",
+        "line": 115,
+        "raw": "v. Unidos na mesma comunhão e celebando o dia sacratíssimo em que o vosso Filho Unigénito, co-eterno convosco na vossa glória, apareceu de modo visível na realidade do nosso corpo de carne, veneramos a memória, em primeiro lugar, da gloriosa sempre Virgem Maria, Mãe de Deus e Senhor nosso Jesus Cristo, e também de S. José, o Esposo da mesma Virgem,"
+      },
+      "sharedHistoricalTail": [
+        {
+          "path": "web/www/missa/Portugues/Ordo/Ordo.txt",
+          "blob": "4c8d1fc3a12f6f97d71b58a7f90e863652890be1",
+          "line": 295,
+          "raw": "e depois também a dos vossos bem-aventurados Apóstolos e Mártires: Pedro e Paulo, André, Tiago, João, Tomé, Tiago, ~"
+        },
+        {
+          "path": "web/www/missa/Portugues/Ordo/Ordo.txt",
+          "blob": "4c8d1fc3a12f6f97d71b58a7f90e863652890be1",
+          "line": 296,
+          "raw": "Filipe, Bartolomeu, Mateus, Simão e Tadeu: Lino, Cleto, Clemente, Xisto, Cornélio, Cipriano, Lourenço, Crisógono, ~"
+        },
+        {
+          "path": "web/www/missa/Portugues/Ordo/Ordo.txt",
+          "blob": "4c8d1fc3a12f6f97d71b58a7f90e863652890be1",
+          "line": 297,
+          "raw": "João e Paulo, Cosme e Damião: e de todos vossos Santos. ~"
+        },
+        {
+          "path": "web/www/missa/Portugues/Ordo/Ordo.txt",
+          "blob": "4c8d1fc3a12f6f97d71b58a7f90e863652890be1",
+          "line": 298,
+          "raw": "Dignai-Vos permitir que pelos seus méritos e preces gozemos do poderoso auxílio da vossa protecção. ~"
+        },
+        {
+          "path": "web/www/missa/Portugues/Ordo/Ordo.txt",
+          "blob": "4c8d1fc3a12f6f97d71b58a7f90e863652890be1",
+          "line": 299,
+          "raw": "Pelo mesmo Cristo, Nosso Senhor."
+        }
+      ],
+      "rows": [
+        {
+          "cueId": "AO.SM.C0157",
+          "latin": "Communicántes, et diem sacratíssimum celebrántes, quo Unigénitus tuus, in tua tecum glória coætérnus, in veritáte carnis nostræ visibíliter corporális appáruit: sed et memóriam venerántes, in primis gloriósæ semper Vírginis Maríæ, Genetrícis ejúsdem Dei et Dómini nostri",
+          "draft": "Unidos na mesma comunhão e celebrando o dia sacratíssimo em que o vosso Unigénito, coeterno convosco na vossa glória, apareceu visivelmente em corpo, na realidade da nossa carne, e venerando a memória, em primeiro lugar, da gloriosa sempre Virgem Maria, Mãe do mesmo Deus e Senhor nosso"
+        },
+        {
+          "cueId": "AO.SM.C0158",
+          "latin": "Iesu Christi:",
+          "draft": "Jesus Cristo:"
+        },
+        {
+          "cueId": "AO.SM.C0159",
+          "latin": "sed et beati Ioseph, eiusdem Virginis Sponsi, et beatórum Apostolórum ac Mártyrum tuórum, Petri et Pauli, Andréæ, Iacóbi, Ioánnis, Thomæ, Iacóbi, Philíppi, Bartholomaei, Matthaei, Simónis et Thaddaei: Lini, Cleti, Cleméntis, Xysti, Cornélii, Cypriáni, Lauréntii, Chrysógoni, Ioánnis et Pauli, Cosmæ et Damiáni: et ómnium Sanctórum tuórum; quorum méritis precibúsque concédas, ut in ómnibus protectiónis tuæ muniámur auxílio.",
+          "draft": "e também do bem-aventurado José, esposo da mesma Virgem, e dos vossos bem-aventurados Apóstolos e Mártires: Pedro e Paulo, André, Tiago, João, Tomé, Tiago, Filipe, Bartolomeu, Mateus, Simão e Tadeu; Lino, Cleto, Clemente, Xisto, Cornélio, Cipriano, Lourenço, Crisógono, João e Paulo, Cosme e Damião, e de todos os vossos Santos; concedei que, pelos seus méritos e preces, sejamos em tudo amparados pelo auxílio da vossa protecção."
+        },
+        {
+          "cueId": "AO.SM.C0160",
+          "latin": "Per eúndem Christum, Dóminum nostrum. Amen.",
+          "draft": "Pelo mesmo Cristo, Nosso Senhor. Ámen."
+        }
+      ],
+      "status": "UNAPPROVED_LATIN_DERIVED_DRAFT",
+      "runtimeAllowed": false
+    },
+    {
+      "key": "COMMUNICANTES_EASTER",
+      "authority": "REQUIRES_NATIVE_EXPLICIT_SELECTION",
+      "latinWitness": {
+        "path": "web/www/missa/Latin/Ordo/Prefationes.txt",
+        "blob": "b619f21ffd647ad98069e8c33f92a96bb66bf297",
+        "line": 150,
+        "raw": "v. Communicántes, et diem sacratíssimum celebrántes Resurrectiónis Dómini nostri Jesu Christi secúndum carnem: sed et memóriam venerántes, in primis gloriósæ semper Vírginis Maríæ, Genetrícis ejúsdem Dei et Dómini nostri Jesu Christi: sed et beáti Joseph, ejúsdem Vírginis Sponsi,"
+      },
+      "portugueseWitness": {
+        "path": "web/www/missa/Portugues/Ordo/Prefationes.txt",
+        "blob": "5d731dc866e407b7361dd8f109eb26bffce46932",
+        "line": 118,
+        "raw": "v. Unidos na mesma comunhão e celebrando o dia sacratíssimo da ressurreição de Nosso Senhor Jesus Cristo segundo a carne, veneramos a memória, em primeiro lugar, da gloriosa sempre Virgem Maria, Mãe de Deus e Senhor nosso Jesus Cristo, e também de S. José, o Esposo da mesma Virgem,"
+      },
+      "sharedHistoricalTail": [
+        {
+          "path": "web/www/missa/Portugues/Ordo/Ordo.txt",
+          "blob": "4c8d1fc3a12f6f97d71b58a7f90e863652890be1",
+          "line": 295,
+          "raw": "e depois também a dos vossos bem-aventurados Apóstolos e Mártires: Pedro e Paulo, André, Tiago, João, Tomé, Tiago, ~"
+        },
+        {
+          "path": "web/www/missa/Portugues/Ordo/Ordo.txt",
+          "blob": "4c8d1fc3a12f6f97d71b58a7f90e863652890be1",
+          "line": 296,
+          "raw": "Filipe, Bartolomeu, Mateus, Simão e Tadeu: Lino, Cleto, Clemente, Xisto, Cornélio, Cipriano, Lourenço, Crisógono, ~"
+        },
+        {
+          "path": "web/www/missa/Portugues/Ordo/Ordo.txt",
+          "blob": "4c8d1fc3a12f6f97d71b58a7f90e863652890be1",
+          "line": 297,
+          "raw": "João e Paulo, Cosme e Damião: e de todos vossos Santos. ~"
+        },
+        {
+          "path": "web/www/missa/Portugues/Ordo/Ordo.txt",
+          "blob": "4c8d1fc3a12f6f97d71b58a7f90e863652890be1",
+          "line": 298,
+          "raw": "Dignai-Vos permitir que pelos seus méritos e preces gozemos do poderoso auxílio da vossa protecção. ~"
+        },
+        {
+          "path": "web/www/missa/Portugues/Ordo/Ordo.txt",
+          "blob": "4c8d1fc3a12f6f97d71b58a7f90e863652890be1",
+          "line": 299,
+          "raw": "Pelo mesmo Cristo, Nosso Senhor."
+        }
+      ],
+      "rows": [
+        {
+          "cueId": "AO.SM.C0157",
+          "latin": "Communicántes, et diem sacratíssimum celebrántes Resurrectiónis Dómini nostri Jesu Christi secúndum carnem: sed et memóriam venerántes, in primis gloriósæ semper Vírginis Maríæ, Genetrícis ejúsdem Dei et Dómini nostri",
+          "draft": "Unidos na mesma comunhão e celebrando o dia sacratíssimo da ressurreição de Nosso Senhor Jesus Cristo segundo a carne, e venerando a memória, em primeiro lugar, da gloriosa sempre Virgem Maria, Mãe do mesmo Deus e Senhor nosso"
+        },
+        {
+          "cueId": "AO.SM.C0158",
+          "latin": "Iesu Christi:",
+          "draft": "Jesus Cristo:"
+        },
+        {
+          "cueId": "AO.SM.C0159",
+          "latin": "sed et beati Ioseph, eiusdem Virginis Sponsi, et beatórum Apostolórum ac Mártyrum tuórum, Petri et Pauli, Andréæ, Iacóbi, Ioánnis, Thomæ, Iacóbi, Philíppi, Bartholomaei, Matthaei, Simónis et Thaddaei: Lini, Cleti, Cleméntis, Xysti, Cornélii, Cypriáni, Lauréntii, Chrysógoni, Ioánnis et Pauli, Cosmæ et Damiáni: et ómnium Sanctórum tuórum; quorum méritis precibúsque concédas, ut in ómnibus protectiónis tuæ muniámur auxílio.",
+          "draft": "e também do bem-aventurado José, esposo da mesma Virgem, e dos vossos bem-aventurados Apóstolos e Mártires: Pedro e Paulo, André, Tiago, João, Tomé, Tiago, Filipe, Bartolomeu, Mateus, Simão e Tadeu; Lino, Cleto, Clemente, Xisto, Cornélio, Cipriano, Lourenço, Crisógono, João e Paulo, Cosme e Damião, e de todos os vossos Santos; concedei que, pelos seus méritos e preces, sejamos em tudo amparados pelo auxílio da vossa protecção."
+        },
+        {
+          "cueId": "AO.SM.C0160",
+          "latin": "Per eúndem Christum, Dóminum nostrum. Amen.",
+          "draft": "Pelo mesmo Cristo, Nosso Senhor. Ámen."
+        }
+      ],
+      "status": "UNAPPROVED_LATIN_DERIVED_DRAFT",
+      "runtimeAllowed": false
+    },
+    {
+      "key": "COMMUNICANTES_ASCENSION",
+      "authority": "REQUIRES_NATIVE_EXPLICIT_SELECTION",
+      "latinWitness": {
+        "path": "web/www/missa/Latin/Ordo/Prefationes.txt",
+        "blob": "b619f21ffd647ad98069e8c33f92a96bb66bf297",
+        "line": 154,
+        "raw": "v. Communicántes, et diem sacratíssimum celebrántes, quo Dóminus noster, unigénitus Fílius tuus, unítam sibi fragilitátis nostræ substántiam in glóriæ tuæ déxtera collocávit: sed et memóriam venerántes, in primis gloriósæ semper Vírginis Maríæ, Genetrícis ejúsdem Dei et Dómini nostri Jesu Christi: sed et beáti Joseph, ejúsdem Vírginis Sponsi,"
+      },
+      "portugueseWitness": {
+        "path": "web/www/missa/Portugues/Ordo/Prefationes.txt",
+        "blob": "5d731dc866e407b7361dd8f109eb26bffce46932",
+        "line": 122,
+        "raw": "v. Unidos na mesma comunhão e celebrando o dia sacratíssimo em que o vosso Filho Unigénito colocou à vossa direita, na glória, a nossa frágil natureza humana unida à sua Divindade, veneramos a memória, em primeiro lugar, da gloriosa sempre Virgem Maria, Mãe de Deus e Senhor nosso Jesus Cristo, e também de S. José, o Esposo da mesma Virgem,"
+      },
+      "sharedHistoricalTail": [
+        {
+          "path": "web/www/missa/Portugues/Ordo/Ordo.txt",
+          "blob": "4c8d1fc3a12f6f97d71b58a7f90e863652890be1",
+          "line": 295,
+          "raw": "e depois também a dos vossos bem-aventurados Apóstolos e Mártires: Pedro e Paulo, André, Tiago, João, Tomé, Tiago, ~"
+        },
+        {
+          "path": "web/www/missa/Portugues/Ordo/Ordo.txt",
+          "blob": "4c8d1fc3a12f6f97d71b58a7f90e863652890be1",
+          "line": 296,
+          "raw": "Filipe, Bartolomeu, Mateus, Simão e Tadeu: Lino, Cleto, Clemente, Xisto, Cornélio, Cipriano, Lourenço, Crisógono, ~"
+        },
+        {
+          "path": "web/www/missa/Portugues/Ordo/Ordo.txt",
+          "blob": "4c8d1fc3a12f6f97d71b58a7f90e863652890be1",
+          "line": 297,
+          "raw": "João e Paulo, Cosme e Damião: e de todos vossos Santos. ~"
+        },
+        {
+          "path": "web/www/missa/Portugues/Ordo/Ordo.txt",
+          "blob": "4c8d1fc3a12f6f97d71b58a7f90e863652890be1",
+          "line": 298,
+          "raw": "Dignai-Vos permitir que pelos seus méritos e preces gozemos do poderoso auxílio da vossa protecção. ~"
+        },
+        {
+          "path": "web/www/missa/Portugues/Ordo/Ordo.txt",
+          "blob": "4c8d1fc3a12f6f97d71b58a7f90e863652890be1",
+          "line": 299,
+          "raw": "Pelo mesmo Cristo, Nosso Senhor."
+        }
+      ],
+      "rows": [
+        {
+          "cueId": "AO.SM.C0157",
+          "latin": "Communicántes, et diem sacratíssimum celebrántes, quo Dóminus noster, unigénitus Fílius tuus, unítam sibi fragilitátis nostræ substántiam in glóriæ tuæ déxtera collocávit: sed et memóriam venerántes, in primis gloriósæ semper Vírginis Maríæ, Genetrícis ejúsdem Dei et Dómini nostri",
+          "draft": "Unidos na mesma comunhão e celebrando o dia sacratíssimo em que Nosso Senhor, vosso Filho Unigénito, colocou à direita da vossa glória a substância da nossa fragilidade, unida a Si, e venerando a memória, em primeiro lugar, da gloriosa sempre Virgem Maria, Mãe do mesmo Deus e Senhor nosso"
+        },
+        {
+          "cueId": "AO.SM.C0158",
+          "latin": "Iesu Christi:",
+          "draft": "Jesus Cristo:"
+        },
+        {
+          "cueId": "AO.SM.C0159",
+          "latin": "sed et beati Ioseph, eiusdem Virginis Sponsi, et beatórum Apostolórum ac Mártyrum tuórum, Petri et Pauli, Andréæ, Iacóbi, Ioánnis, Thomæ, Iacóbi, Philíppi, Bartholomaei, Matthaei, Simónis et Thaddaei: Lini, Cleti, Cleméntis, Xysti, Cornélii, Cypriáni, Lauréntii, Chrysógoni, Ioánnis et Pauli, Cosmæ et Damiáni: et ómnium Sanctórum tuórum; quorum méritis precibúsque concédas, ut in ómnibus protectiónis tuæ muniámur auxílio.",
+          "draft": "e também do bem-aventurado José, esposo da mesma Virgem, e dos vossos bem-aventurados Apóstolos e Mártires: Pedro e Paulo, André, Tiago, João, Tomé, Tiago, Filipe, Bartolomeu, Mateus, Simão e Tadeu; Lino, Cleto, Clemente, Xisto, Cornélio, Cipriano, Lourenço, Crisógono, João e Paulo, Cosme e Damião, e de todos os vossos Santos; concedei que, pelos seus méritos e preces, sejamos em tudo amparados pelo auxílio da vossa protecção."
+        },
+        {
+          "cueId": "AO.SM.C0160",
+          "latin": "Per eúndem Christum, Dóminum nostrum. Amen.",
+          "draft": "Pelo mesmo Cristo, Nosso Senhor. Ámen."
+        }
+      ],
+      "status": "UNAPPROVED_LATIN_DERIVED_DRAFT",
+      "runtimeAllowed": false
+    },
+    {
+      "key": "COMMUNICANTES_PENTECOST",
+      "authority": "REQUIRES_NATIVE_EXPLICIT_SELECTION",
+      "latinWitness": {
+        "path": "web/www/missa/Latin/Ordo/Prefationes.txt",
+        "blob": "b619f21ffd647ad98069e8c33f92a96bb66bf297",
+        "line": 158,
+        "raw": "v. Communicántes, et diem sacratíssimum Pentecóstes celebrántes, quo Spíritus Sanctus Apóstolis innúmeris linguis appáruit: sed et memóriam venerántes, in primis gloriósæ semper Vírginis Maríæ, Genetrícis Dei et Dómini nostri Jesu Christi: sed et beáti Joseph, ejúsdem Vírginis Sponsi,"
+      },
+      "portugueseWitness": {
+        "path": "web/www/missa/Portugues/Ordo/Prefationes.txt",
+        "blob": "5d731dc866e407b7361dd8f109eb26bffce46932",
+        "line": 125,
+        "raw": "v. Unidos na mesma comunhão e celebrando o dia sacratíssimo em que o Espírito Santo apareceu aos Apóstolos em inumeráveis línguas de fogo, veneramos a memória, em primeiro lugar, da gloriosa sempre Virgem Maria, Mãe de Deus e Senhor nosso Jesus Cristo, e também de S. José, o Esposo da mesma Virgem,"
+      },
+      "sharedHistoricalTail": [
+        {
+          "path": "web/www/missa/Portugues/Ordo/Ordo.txt",
+          "blob": "4c8d1fc3a12f6f97d71b58a7f90e863652890be1",
+          "line": 295,
+          "raw": "e depois também a dos vossos bem-aventurados Apóstolos e Mártires: Pedro e Paulo, André, Tiago, João, Tomé, Tiago, ~"
+        },
+        {
+          "path": "web/www/missa/Portugues/Ordo/Ordo.txt",
+          "blob": "4c8d1fc3a12f6f97d71b58a7f90e863652890be1",
+          "line": 296,
+          "raw": "Filipe, Bartolomeu, Mateus, Simão e Tadeu: Lino, Cleto, Clemente, Xisto, Cornélio, Cipriano, Lourenço, Crisógono, ~"
+        },
+        {
+          "path": "web/www/missa/Portugues/Ordo/Ordo.txt",
+          "blob": "4c8d1fc3a12f6f97d71b58a7f90e863652890be1",
+          "line": 297,
+          "raw": "João e Paulo, Cosme e Damião: e de todos vossos Santos. ~"
+        },
+        {
+          "path": "web/www/missa/Portugues/Ordo/Ordo.txt",
+          "blob": "4c8d1fc3a12f6f97d71b58a7f90e863652890be1",
+          "line": 298,
+          "raw": "Dignai-Vos permitir que pelos seus méritos e preces gozemos do poderoso auxílio da vossa protecção. ~"
+        },
+        {
+          "path": "web/www/missa/Portugues/Ordo/Ordo.txt",
+          "blob": "4c8d1fc3a12f6f97d71b58a7f90e863652890be1",
+          "line": 299,
+          "raw": "Pelo mesmo Cristo, Nosso Senhor."
+        }
+      ],
+      "rows": [
+        {
+          "cueId": "AO.SM.C0157",
+          "latin": "Communicántes, et diem sacratíssimum Pentecóstes celebrántes, quo Spíritus Sanctus Apóstolis innúmeris linguis appáruit: sed et memóriam venerántes, in primis gloriósæ semper Vírginis Maríæ, Genetrícis Dei et Dómini nostri",
+          "draft": "Unidos na mesma comunhão e celebrando o dia sacratíssimo de Pentecostes, em que o Espírito Santo apareceu aos Apóstolos em inúmeras línguas, e venerando a memória, em primeiro lugar, da gloriosa sempre Virgem Maria, Mãe do nosso Deus e Senhor"
+        },
+        {
+          "cueId": "AO.SM.C0158",
+          "latin": "Iesu Christi:",
+          "draft": "Jesus Cristo:"
+        },
+        {
+          "cueId": "AO.SM.C0159",
+          "latin": "sed et beati Ioseph, eiusdem Virginis Sponsi, et beatórum Apostolórum ac Mártyrum tuórum, Petri et Pauli, Andréæ, Iacóbi, Ioánnis, Thomæ, Iacóbi, Philíppi, Bartholomaei, Matthaei, Simónis et Thaddaei: Lini, Cleti, Cleméntis, Xysti, Cornélii, Cypriáni, Lauréntii, Chrysógoni, Ioánnis et Pauli, Cosmæ et Damiáni: et ómnium Sanctórum tuórum; quorum méritis precibúsque concédas, ut in ómnibus protectiónis tuæ muniámur auxílio.",
+          "draft": "e também do bem-aventurado José, esposo da mesma Virgem, e dos vossos bem-aventurados Apóstolos e Mártires: Pedro e Paulo, André, Tiago, João, Tomé, Tiago, Filipe, Bartolomeu, Mateus, Simão e Tadeu; Lino, Cleto, Clemente, Xisto, Cornélio, Cipriano, Lourenço, Crisógono, João e Paulo, Cosme e Damião, e de todos os vossos Santos; concedei que, pelos seus méritos e preces, sejamos em tudo amparados pelo auxílio da vossa protecção."
+        },
+        {
+          "cueId": "AO.SM.C0160",
+          "latin": "Per eúndem Christum, Dóminum nostrum. Amen.",
+          "draft": "Pelo mesmo Cristo, Nosso Senhor. Ámen."
+        }
+      ],
+      "status": "UNAPPROVED_LATIN_DERIVED_DRAFT",
+      "runtimeAllowed": false
+    },
+    {
+      "key": "HANC_IGITUR_REGENERATED",
+      "authority": "REQUIRES_NATIVE_EXPLICIT_SELECTION",
+      "latinWitness": {
+        "path": "web/www/missa/Latin/Ordo/Prefationes.txt",
+        "blob": "b619f21ffd647ad98069e8c33f92a96bb66bf297",
+        "line": 135,
+        "raw": "quam tibi offérimus pro his quoque, quos regeneráre dignatus es ex aqua et Spíritu Sancto, tríbuens eis remissiónem omnium peccatórum,"
+      },
+      "portugueseWitness": {
+        "path": "web/www/missa/Portugues/Ordo/Prefationes.txt",
+        "blob": "5d731dc866e407b7361dd8f109eb26bffce46932",
+        "line": 105,
+        "raw": "também por aqueles que Vos dignastes regenerar pela água e pelo Espírito Santo, concedendo-lhes a remissão de todos os pecados,"
+      },
+      "rows": [
+        {
+          "cueId": "AO.SM.C0161",
+          "latin": "Hanc igitur oblatiónem servitutis nostræ, sed et cunctae famíliæ tuæ, quaesumus, Dómine, ut placátus accípias: quam tibi offérimus pro his quoque, quos regeneráre dignatus es ex aqua et Spíritu Sancto, tríbuens eis remissiónem omnium peccatórum, diésque nostros in tua pace dispónas, atque ab ætérna damnatióne nos éripi, et in electórum tuórum iúbeas grege numerári.",
+          "draft": "Esta oblação da nossa servidão e de toda a vossa família, Vos suplicamos, Senhor, que benignamente aceiteis, a qual Vos oferecemos também por aqueles que Vos dignastes regenerar pela água e pelo Espírito Santo, concedendo-lhes a remissão de todos os pecados; ordenai os nossos dias na vossa paz, livrai-nos da condenação eterna e mandai que sejamos contados no número dos vossos eleitos."
+        },
+        {
+          "cueId": "AO.SM.C0162",
+          "latin": "Per Christum, Dóminum nostrum. Amen.",
+          "draft": "Por Cristo, Nosso Senhor. Ámen."
+        }
+      ],
+      "status": "UNAPPROVED_LATIN_DERIVED_DRAFT",
+      "runtimeAllowed": false
+    },
+    {
+      "key": "DISMISSAL_PASCHAL",
+      "authority": "REQUIRES_NATIVE_EXPLICIT_SELECTION",
+      "rows": [
+        {
+          "cueId": "AO.SM.C0259",
+          "latin": "℣. Ite, Missa est, allelúja, allelúja.",
+          "draft": "Ide, a Missa terminou. Aleluia, aleluia.",
+          "latinWitness": {
+            "path": "web/www/missa/Latin/Ordo/Prayers.txt",
+            "blob": "ce8cd5b10867182271c0ba1b721c2383bed6728c",
+            "line": 45,
+            "raw": "V. Ite, Missa est, allelúja, allelúja."
+          },
+          "portugueseWitness": {
+            "path": "web/www/missa/Portugues/Ordo/Prayers.txt",
+            "blob": "a776bd4f401ef9173a46c99c7cd46b0cc1b45d99",
+            "line": 71,
+            "raw": "V. Ide, a Missa terminou. Aleluia, aleluia."
+          }
+        },
+        {
+          "cueId": "AO.SM.C0260",
+          "latin": "℟. Deo grátias, allelúja, allelúja.",
+          "draft": "Graças a Deus. Aleluia, aleluia.",
+          "latinWitness": {
+            "path": "web/www/missa/Latin/Ordo/Prayers.txt",
+            "blob": "ce8cd5b10867182271c0ba1b721c2383bed6728c",
+            "line": 46,
+            "raw": "R. Deo grátias, allelúja, allelúja."
+          },
+          "portugueseWitness": {
+            "path": "web/www/missa/Portugues/Ordo/Prayers.txt",
+            "blob": "a776bd4f401ef9173a46c99c7cd46b0cc1b45d99",
+            "line": 72,
+            "raw": "R. Graças a Deus. Aleluia, aleluia."
+          }
+        }
+      ],
+      "status": "PROVISIONAL_TEXT_WITNESS",
+      "runtimeAllowed": false
+    },
+    {
+      "key": "DISMISSAL_BENEDICAMUS",
+      "authority": "REQUIRES_NATIVE_EXPLICIT_SELECTION",
+      "rows": [
+        {
+          "cueId": "AO.SM.C0259",
+          "latin": "℣. Benedicámus Dómino.",
+          "draft": "Bendigamos o Senhor.",
+          "latinWitness": {
+            "path": "web/www/missa/Latin/Ordo/Prayers.txt",
+            "blob": "ce8cd5b10867182271c0ba1b721c2383bed6728c",
+            "line": 47,
+            "raw": "V. Benedicámus Dómino."
+          },
+          "portugueseWitness": {
+            "path": "web/www/missa/Portugues/Ordo/Prayers.txt",
+            "blob": "a776bd4f401ef9173a46c99c7cd46b0cc1b45d99",
+            "line": 73,
+            "raw": "V. Bendigamos o Senhor."
+          }
+        },
+        {
+          "cueId": "AO.SM.C0260",
+          "latin": "℟. Deo grátias.",
+          "draft": "Graças a Deus.",
+          "latinWitness": {
+            "path": "web/www/missa/Latin/Ordo/Prayers.txt",
+            "blob": "ce8cd5b10867182271c0ba1b721c2383bed6728c",
+            "line": 48,
+            "raw": "R. Deo grátias."
+          },
+          "portugueseWitness": {
+            "path": "web/www/missa/Portugues/Ordo/Prayers.txt",
+            "blob": "a776bd4f401ef9173a46c99c7cd46b0cc1b45d99",
+            "line": 74,
+            "raw": "R. Graças a Deus."
+          }
+        }
+      ],
+      "status": "PROVISIONAL_TEXT_WITNESS",
+      "runtimeAllowed": false
+    }
+  ],
+  "holds": [
+    "Native seasonal selection not located in retained reader model; do not derive from civil date or Preface alone.",
+    "Day/night Nativity and Easter Vigil variants require independent exact source adjudication; these records cover only retained day-form witnesses.",
+    "Hanc insertion location proposed against existing C0161; requires production Latin comparison.",
+    "Paschal and Benedicamus text pairs not proof of native selector."
+  ],
+  "canOpenLiveSession": false
+}
