@@ -1,0 +1,58 @@
+{
+  "schema": "AO_ES_SCRIPTURE_ACQUISITION_V1",
+  "productionApproved": false,
+  "releaseAuthorized": false,
+  "edition": {
+    "id": "es-torres-amat-1884",
+    "translator": "Félix Torres Amat",
+    "publication": "Barcelona, Montaner y Simón, 1883–1884",
+    "dataVersion": "1.0.0",
+    "licence": "CC0-1.0 as stated by provider",
+    "canon": "catholic-73",
+    "versification": "vulgate",
+    "catalogue": "https://emendatio.reverdin.eu/es/bibles/es-torres-amat-1884/",
+    "index": "https://emendatio.reverdin.eu/api/v1/bibles/es-torres-amat-1884/index.json",
+    "bulk": "https://emendatio.reverdin.eu/scarica/es-torres-amat-1884.json",
+    "usfm": "https://emendatio.reverdin.eu/scarica/es-torres-amat-1884.usfm.zip"
+  },
+  "expectations": {
+    "books": 73,
+    "chapters": 1334,
+    "chapterCountMethod": "sum of provider catalogue book chapter counts",
+    "integralEsther": "ESG 16",
+    "integralDaniel": "DAG 14",
+    "Baruch": 6,
+    "psalms": 150
+  },
+  "acquisition": {
+    "actualVerseRows": 0,
+    "actualChapterFiles": 0,
+    "actualIndexBytes": 0,
+    "indexMetadataViewed": true,
+    "blocker": "web bulk/chapter URLs inaccessible; runtime DNS resolution failed; repository search returned no matching accessible edition"
+  },
+  "nativeAudit": {
+    "archiveSha256": "890b7a99da8ef0dfbd90e8f1f45d4bd2ea6393fe8a3ddec96b08cd10f762958e",
+    "mysteries": 15,
+    "beadReferences": 150,
+    "contextReferences": 15,
+    "candidateScriptureAddresses": 157,
+    "nonScriptureReferences": 8,
+    "distinctCandidateChapters": 12,
+    "referenceInventorySha256": "b8d708b95fb8f9916d22bc5b7a42aae800bfd5515d050320106bb2891b06f285",
+    "fullBibleReaderNotIdentifiedInReviewArchive": true
+  },
+  "qualification": {
+    "pythonUnitTests": 17,
+    "rosaryAssertions": 6,
+    "realNetworkAcquisition": false,
+    "syntheticOnly": true,
+    "applicationModified": false
+  },
+  "remaining": [
+    "Acquire original provider bulk or API bytes and independently verify provenance",
+    "Validate verse-level completeness and textual collation; address existence is not crosswalk validation",
+    "Use latest canonical Bible reader rather than manufacture one in old review archive",
+    "Native Spanish integration, approval and browser qualification"
+  ]
+}
