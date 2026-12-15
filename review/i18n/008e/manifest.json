@@ -1,0 +1,41 @@
+{
+  "phase": "008E",
+  "productionApproved": false,
+  "baselineSha256": "c1fa8d880bf62d03d5d14cb00189d4fd2302d62e95a899ec50569c29d6028096",
+  "candidate": {
+    "name": "Ad-Orientem-AO-I18N-008E-review.zip",
+    "sha256": "67b1b910312e1ca6aa8cfc1cde554c059bc80be79650dc0af54218fdec1b726c"
+  },
+  "kit": {
+    "name": "AO-I18N-008E-propers-kit.zip",
+    "sha256": "6c902a16d430faab56717bda4ae755bb7b5b817a9470ea3ee4d5885275e0d015",
+    "ledgerSha256": "190c784aeee2b0f849860e793f480e91d890767f6b0f8efec7037cba514b2fd8",
+    "qualificationSha256": "ad2602e4b56b4e0af2edb64b8f0e28b4eec2b04e1415c35c260f4c348cb55087",
+    "resultsSha256": "6d4285a07e6af54ccca0694c4a42e809ff36483e646fc67747070c04cd285782"
+  },
+  "coverage": {
+    "nativeIndexedDates": 101,
+    "nativeFormularies": 105,
+    "nonPrefaceFormSpecificUnits": 3330,
+    "formulariesWithCommemorations": 35,
+    "pilotFormularies": 8,
+    "prayerDrafts": 24,
+    "translatedFormSpecificUnits": 140,
+    "formIndependentRows": 70,
+    "fourthAdventNonPrefaceUnitsPerForm": 14
+  },
+  "qualification": {
+    "static": 2740,
+    "composition": 17454,
+    "total": 20194,
+    "failed": 0,
+    "polishScenarios": 36,
+    "ENFRRegressionScenarios": 18,
+    "offlineInventory": 470,
+    "runtime": "Node v22.16.0 minimal DOM shim",
+    "browser": "not executed",
+    "serviceWorker": "not executed"
+  },
+  "scope": "Original provisional Polish drafts for the four Advent Sundays, Christmas Vigil and three Christmas formularies (Collect, Secret, Postcommunion, recurring responses); all non-Preface units present for Advent IV translated. Exact date, formulary, sourcePath, form, slot, cue, kind and Latin match required. No canonical payload changes. Ember Wednesday first lesson and Christmas Dawn commemoration of St Anastasia absent in native payload and not recovered here. Full patch and test kit supplied separately in chat; this is the manifest, not full source.",
+  "next": "Extend remaining Advent and Christmas chants/readings; recover Ember lessons and Dawn commemoration separately before claiming complete liturgical coverage."
+}
