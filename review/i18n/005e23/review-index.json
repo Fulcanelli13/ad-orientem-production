@@ -1,0 +1,68 @@
+{
+  "schema": "AO_ES_LITANIES_MARIAN_REVIEW_INDEX_V1",
+  "productionApproved": false,
+  "releaseAuthorized": false,
+  "baselineArchiveSha256": "57c02194396973d85bfbd22ded74b0c58dd1948c3fef359a39dd474fc1ee15cc",
+  "candidateArchiveSha256": "f1b7f13ea35006174f833a3ac7c527a3be209047b0e8adc4ada55fdceb64b739",
+  "litanyLedgerSha256": "6123fdff9980c69a00a66c73bdf8ef1891d5657936193a74d4ea4c2d24ace40e",
+  "marianLedgerSha256": "73deee9ce7c632d8c5b53c2e6734ff740832aadf912999a628dd356fa1834c14",
+  "litanies": [
+    {
+      "id": "litany_loreto_1962",
+      "rows": 69,
+      "invocations": 49,
+      "method": "NEW_LATIN_EDITORIAL_DRAFT"
+    },
+    {
+      "id": "litany_sacred_heart",
+      "rows": 54,
+      "invocations": 33,
+      "method": "E21_EXACT_LATIN_REUSE"
+    }
+  ],
+  "marian": [
+    {
+      "id": "Psalterium/Mariaant#Advent",
+      "method": "LATIN_EDITORIAL_DRAFT",
+      "scope": "EXACT_NATIVE_COMPLINE_FRAME"
+    },
+    {
+      "id": "Psalterium/Mariaant#Advent:Oratio",
+      "method": "LATIN_EDITORIAL_DRAFT",
+      "scope": "EXACT_NATIVE_COMPLINE_FRAME"
+    },
+    {
+      "id": "Psalterium/Mariaant#Nativiti",
+      "method": "LATIN_EDITORIAL_DRAFT",
+      "scope": "EXACT_NATIVE_COMPLINE_FRAME"
+    },
+    {
+      "id": "Psalterium/Mariaant#Nativiti:Oratio",
+      "method": "LATIN_EDITORIAL_DRAFT",
+      "scope": "EXACT_NATIVE_COMPLINE_FRAME"
+    }
+  ],
+  "aveRegina": {
+    "key": "Quadragesimae",
+    "status": "SOURCE_CATALOGUE_ONLY",
+    "reason": "No matching native snapshot frame in 44 certified dates"
+  },
+  "flags": "aoPrayerPreview=es on litany and compline routes. Exact native identity, Latin and source metadata checks; no production admission.",
+  "remainingLitanies": [
+    "adoration_litany_blessed_sacrament",
+    "devotion_litany_st_joseph",
+    "holy_name_litany",
+    "holy_spirit_litany",
+    "litany_saints_1962"
+  ],
+  "qualification": {
+    "passed": 1534,
+    "total": 1534,
+    "a3Visits": 132,
+    "complineVisits": 360,
+    "offlineVerified": 469,
+    "unchangedArchiveEntries": 558,
+    "replayIdentical": true,
+    "actualBrowser": false
+  }
+}
