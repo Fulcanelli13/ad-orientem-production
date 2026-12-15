@@ -1,0 +1,117 @@
+{
+  "status": "REVIEW_ONLY",
+  "productionApproved": false,
+  "sourceBatchBlob": "88fee943bab458bb10098d956217a1b3bdf9c267",
+  "pins": {
+    "006q/isolated-native-donor-loader.mjs": "49fffcf0b1064f14f9e6342d8abdcf8bff7245f1",
+    "006s/native-projection-capture.mjs": "793a317cb2947441a61eb72b84ac5e7974804fe3",
+    "006s/pt-native-editorial-reader.mjs": "6981fed8ad0a2c4a728223e83478c4001b6447e8",
+    "006l/pt-reader-package-review.json": "045430ddea372f70f471ab70b61b332b52fd06cb",
+    "006e/pt-live65-witness-map.json": "0a08369611a976909a40a12c285645b7f13534cc",
+    "006h/pt-ordinary-variants-review.json": "cca72bc869536bb95dff7f3bbc95c0bab2198cb1"
+  },
+  "result": {
+    "passed": 20,
+    "total": 20,
+    "failures": []
+  },
+  "results": [
+    {
+      "form": "LOW",
+      "presentationMode": "LIVE",
+      "cards": 61,
+      "counts": {
+        "PROVISIONAL_ORDINARY_EVIDENCE": 181,
+        "SEMANTIC_RESERVATION": 6,
+        "DYNAMIC_PROPER_REVIEW": 10,
+        "EDITORIAL_BOUNDARY_REVIEW": 16,
+        "CANONICAL_ACTION_ONLY": 13,
+        "DYNAMIC_GOSPEL_HEADING": 1,
+        "NATIVE_LATIN_DIFFERENCE": 2,
+        "HOLY_THURSDAY_SOURCE_BLOCKED": 4,
+        "SEASONAL_CANON_REVIEW": 3,
+        "OPTIONAL_CUSTOM_REVIEW": 7,
+        "PROVISIONAL_VARIANT_EVIDENCE": 2
+      },
+      "selector": {
+        "sourcePath": "Tempora/Quad6-4r",
+        "requiem": false,
+        "holyThursday": true,
+        "dismissalKey": "DISMISSAL_ORDINARY"
+      }
+    },
+    {
+      "form": "LOW",
+      "presentationMode": "MISSAL",
+      "cards": 65,
+      "counts": {
+        "PROVISIONAL_ORDINARY_EVIDENCE": 181,
+        "SEMANTIC_RESERVATION": 6,
+        "DYNAMIC_PROPER_REVIEW": 10,
+        "EDITORIAL_BOUNDARY_REVIEW": 16,
+        "CANONICAL_ACTION_ONLY": 13,
+        "DYNAMIC_GOSPEL_HEADING": 1,
+        "NATIVE_LATIN_DIFFERENCE": 2,
+        "HOLY_THURSDAY_SOURCE_BLOCKED": 4,
+        "SEASONAL_CANON_REVIEW": 3,
+        "OPTIONAL_CUSTOM_REVIEW": 7,
+        "PROVISIONAL_VARIANT_EVIDENCE": 2
+      },
+      "selector": {
+        "sourcePath": "Tempora/Quad6-4r",
+        "requiem": false,
+        "holyThursday": true,
+        "dismissalKey": "DISMISSAL_ORDINARY"
+      }
+    },
+    {
+      "form": "SOLEMN",
+      "presentationMode": "LIVE",
+      "cards": 61,
+      "counts": {
+        "PROVISIONAL_ORDINARY_EVIDENCE": 185,
+        "SEMANTIC_RESERVATION": 6,
+        "CANONICAL_ACTION_ONLY": 15,
+        "DYNAMIC_PROPER_REVIEW": 10,
+        "EDITORIAL_BOUNDARY_REVIEW": 17,
+        "DYNAMIC_GOSPEL_HEADING": 1,
+        "NATIVE_LATIN_DIFFERENCE": 2,
+        "HOLY_THURSDAY_SOURCE_BLOCKED": 4,
+        "SEASONAL_CANON_REVIEW": 3,
+        "OPTIONAL_CUSTOM_REVIEW": 7,
+        "PROVISIONAL_VARIANT_EVIDENCE": 2
+      },
+      "selector": {
+        "sourcePath": "Tempora/Quad6-4r",
+        "requiem": false,
+        "holyThursday": true,
+        "dismissalKey": "DISMISSAL_ORDINARY"
+      }
+    },
+    {
+      "form": "SOLEMN",
+      "presentationMode": "MISSAL",
+      "cards": 66,
+      "counts": {
+        "PROVISIONAL_ORDINARY_EVIDENCE": 185,
+        "SEMANTIC_RESERVATION": 6,
+        "CANONICAL_ACTION_ONLY": 15,
+        "DYNAMIC_PROPER_REVIEW": 10,
+        "EDITORIAL_BOUNDARY_REVIEW": 17,
+        "DYNAMIC_GOSPEL_HEADING": 1,
+        "NATIVE_LATIN_DIFFERENCE": 2,
+        "HOLY_THURSDAY_SOURCE_BLOCKED": 4,
+        "SEASONAL_CANON_REVIEW": 3,
+        "OPTIONAL_CUSTOM_REVIEW": 7,
+        "PROVISIONAL_VARIANT_EVIDENCE": 2
+      },
+      "selector": {
+        "sourcePath": "Tempora/Quad6-4r",
+        "requiem": false,
+        "holyThursday": true,
+        "dismissalKey": "DISMISSAL_ORDINARY"
+      }
+    }
+  ],
+  "environment": "Original native source replay, explicit retained Holy Thursday prepared fixture; no Mandatum or following rites qualification."
+}
