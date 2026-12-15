@@ -1,0 +1,3 @@
+# AO-I18N-007M — Christmas repair review
+
+Five retained native resolver outputs replayed through a review-only Proper adapter. Ten principal slots are matched before attaching Italian; Dawn gains three separate commemoration groups, including the corrected singular Postcommunion; Day gains a corrected Epistle and an anchored Gospel gesture candidate. The night/day Canon cue projection is not yet mounted. The third Mass plan patch is pinned and anchor-tested only, not installed. Sources and holds are in qualification.json. Original resolver payloads unchanged. No production release or reader-launch authorization.

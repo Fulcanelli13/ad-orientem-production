@@ -1,0 +1,96 @@
+{
+  "schema": "AO_IT_CHRISTMAS_REPAIR_REVIEW_V1",
+  "productionApproved": false,
+  "readerLaunchAllowed": false,
+  "base": "85e97c17bd31dc89905ab9826864ac2f3a8eeb7c",
+  "execution": "Isolated V8 review adapter against retained native resolver outputs; not full native plan or reader execution.",
+  "assertionsPassed": 77,
+  "rows": [
+    {
+      "id": "tempora:Adv4-0:1:v",
+      "groups": [
+        1,
+        1,
+        1
+      ],
+      "variant": null,
+      "lastGospel": true,
+      "gesture": null,
+      "changes": []
+    },
+    {
+      "id": "sancti:12-24:1:v",
+      "groups": [
+        1,
+        1,
+        1
+      ],
+      "variant": null,
+      "lastGospel": true,
+      "gesture": null,
+      "changes": []
+    },
+    {
+      "id": "sancti:12-25m1:1:w",
+      "groups": [
+        1,
+        1,
+        1
+      ],
+      "variant": "NIGHT",
+      "lastGospel": true,
+      "gesture": null,
+      "changes": []
+    },
+    {
+      "id": "sancti:12-25m2:1:w",
+      "groups": [
+        2,
+        2,
+        2
+      ],
+      "variant": "DAY",
+      "lastGospel": true,
+      "gesture": null,
+      "changes": [
+        "Commemoratio Oratio",
+        "Commemoratio Secreta",
+        "Commemoratio Postcommunio"
+      ]
+    },
+    {
+      "id": "sancti:12-25m3:1:w",
+      "groups": [
+        1,
+        1,
+        1
+      ],
+      "variant": "DAY",
+      "lastGospel": false,
+      "gesture": {
+        "slot": "GOSPEL",
+        "scripture": "John 1:14",
+        "latin": "Et Verbum caro factum est",
+        "it": "E il Verbo si è fatto carne,",
+        "action": "GENUFLECT",
+        "resumeAt": "et habitávit in nobis",
+        "status": "ANCHOR_VERIFIED_NOT_MOUNTED"
+      },
+      "changes": [
+        "HEBREWS_1_3"
+      ]
+    }
+  ],
+  "sourceAuthorities": {
+    "christmas": "https://1962ordo.today/day/the-nativity-of-the-lord/",
+    "generalRubrics": "https://isidore.co/divinum/www/horas/Help/Rubrics/Missal1960%20rubrics.html",
+    "dawnAndDay": "https://icrspfrance.fr/textes-liturgiques.php?article=a0096_ancien"
+  },
+  "holds": [
+    "Native plan patch only anchor-tested; execute all date/form combinations with full dependency graph.",
+    "Native Gospel cue split, posture and Last Gospel visibility not executed.",
+    "Canon cue witness not mounted; English/French seasonal cue text composition not yet changed.",
+    "Dawn separate groups not yet qualified through native reader, including titles, Amen and Oremus.",
+    "Historical Italian editorial approval, octave, Epiphany, trination and browser/offline testing pending."
+  ]
+}
