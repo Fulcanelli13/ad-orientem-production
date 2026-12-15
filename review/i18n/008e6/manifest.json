@@ -1,0 +1,108 @@
+{
+  "phase": "008E6",
+  "productionApproved": false,
+  "baselineSha256": "1c1f9383b636bdeb8357de931a2929a320d4ea9c813e80652fc29b235eb6a3b3",
+  "candidate": {
+    "name": "Ad-Orientem-AO-I18N-008E6-review.zip",
+    "sha256": "c3c0cc49263110d93258afc21af44948908ed7977bc855981882a51d0d650682"
+  },
+  "kit": {
+    "name": "AO-I18N-008E6-propers-kit.zip",
+    "sha256": "a47febf6abab121aba54a2fc5ad304812f9052fa6f48f214f5c1064ead6950ad",
+    "ledgerSha256": "4ac28466888c4a7cedb12f2f9b63c468bf1f089174adce60e0724bc6c2b0f53d",
+    "deltaSha256": "b5d17f8b07bf5e24a23a8b54d77fd8514fa6f5454e00e2b8b512b7fdd6daca30",
+    "resultsSha256": "bb1ff43a8786594475f37ef7e6b48e13c00eb4006b61da9dbac0144a5362553b",
+    "coverageSha256": "2e38991f08a5d9a2fa967b922afd1dd257f24086920fa2bdd8a2e69831bf568e"
+  },
+  "coverage": {
+    "previous": 2522,
+    "newUnits": 404,
+    "total": 2926,
+    "allNativeUnits": 3330,
+    "eligibleUnits": 3324,
+    "completeNonemptyFormularies": 27,
+    "formularyCount": 105,
+    "methods": {
+      "originalPrayer": {
+        "drafts": 93,
+        "units": 204
+      },
+      "originalChant": {
+        "drafts": 38,
+        "units": 76
+      },
+      "originalGospel": {
+        "drafts": 9,
+        "units": 72
+      },
+      "exactReuse": {
+        "units": 46
+      },
+      "bodyConclusionReuse": {
+        "units": 6
+      }
+    },
+    "slots": {
+      "COLLECT_SET": [
+        592,
+        624
+      ],
+      "SECRET_SET": [
+        258,
+        270
+      ],
+      "POSTCOMMUNION_SET": [
+        602,
+        620
+      ],
+      "INTROIT": [
+        154,
+        196
+      ],
+      "GRADUAL": [
+        138,
+        202
+      ],
+      "OFFERTORY": [
+        200,
+        202
+      ],
+      "COMMUNION": [
+        196,
+        198
+      ],
+      "EPISTLE_OR_LESSON": [
+        262,
+        404
+      ],
+      "GOSPEL": [
+        524,
+        600
+      ],
+      "ALLELUIA_TRACT_SEQUENCE": [
+        0,
+        8
+      ]
+    },
+    "heldTargetGroups": 27
+  },
+  "qualification": {
+    "static": 25028,
+    "composition": 204846,
+    "total": 229874,
+    "failed": 0,
+    "polishScenarios": 420,
+    "ENFRRegressionScenarios": 210,
+    "offlineInventory": 470,
+    "runtime": "Node v22.16.0 minimal DOM shim",
+    "browser": "not executed",
+    "serviceWorker": "not executed"
+  },
+  "changedFiles": {
+    "app/src/mass/pl-propers-preview.mjs": "a4208f5c90a702ec85b8686eb92a977b357332a2e325a821532cc7107ec2aa2f",
+    "app/offline-worker.js": "5b6c373bd0fccb67570da7b54e1b318bae7ae750ca483fd26aaace908bd123cf"
+  },
+  "unchangedArchiveFiles": 525,
+  "scope": "Original provisional editorial drafts, not verified Wujek or missal edition. Exact runtime identity and frozen canonical payload preserved. No canonical repair. 27 target groups held for unresolved placeholders, malformed or compound prayer boundaries, questionable Scripture reference or embedded rubric. Six blocked native Introit units remain. Ember Day/Dawn defects remain. Full patch and tests in downloadable kit; GitHub records manifest. Native Polish and rights signoff pending.",
+  "next": "71 additional units required for 90 percent overall; prioritize remaining chants and lessons, then separate canonical repairs and Holy Week."
+}
