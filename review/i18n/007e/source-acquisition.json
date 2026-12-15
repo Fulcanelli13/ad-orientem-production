@@ -1,0 +1,396 @@
+{
+  "schema": "AO_PT_FIGUEIREDO_ACQUISITION_V1",
+  "status": "REVIEW_ONLY",
+  "productionApproved": false,
+  "editionId": "pt-figueiredo-1791",
+  "editionCandidate": "Lisboa 1791–1803, Emendatio collation; historical Portuguese",
+  "providerDeclaredLicence": "CC0-1.0",
+  "indexUrl": "https://emendatio.reverdin.eu/api/v1/bibles/pt-figueiredo-1791/index.json",
+  "archiveUrl": "https://emendatio.reverdin.eu/scarica/pt-figueiredo-1791.usfm.zip",
+  "sourceStatus": "PROVIDER_DOCUMENTATION_VERIFIED_ACTUAL_BYTES_UNAVAILABLE",
+  "nativePins": {
+    "ref": "14cd9d3ac11a6f27856f4740ae7c81e1b073bf1a",
+    "canon": "3ff8d9eaa712799f153d7788fbbde1c119c7cb49",
+    "counts": "320b1efda9c28f17337a7733791ef1f3bdcc14ef",
+    "catalogue": "7cba1a1cfdad6b76c80a588555c5a697af588465",
+    "intake": "7c57fb5872ea9898dfd5cbabfe2a5621fa0a8650"
+  },
+  "mapping": [
+    {
+      "id": "Genesis",
+      "code": "GEN",
+      "expectedChapters": 50
+    },
+    {
+      "id": "Exodus",
+      "code": "EXO",
+      "expectedChapters": 40
+    },
+    {
+      "id": "Leviticus",
+      "code": "LEV",
+      "expectedChapters": 27
+    },
+    {
+      "id": "Numbers",
+      "code": "NUM",
+      "expectedChapters": 36
+    },
+    {
+      "id": "Deuteronomy",
+      "code": "DEU",
+      "expectedChapters": 34
+    },
+    {
+      "id": "Joshua",
+      "code": "JOS",
+      "expectedChapters": 24
+    },
+    {
+      "id": "Judges",
+      "code": "JDG",
+      "expectedChapters": 21
+    },
+    {
+      "id": "Ruth",
+      "code": "RUT",
+      "expectedChapters": 4
+    },
+    {
+      "id": "1Samuel",
+      "code": "1SA",
+      "expectedChapters": 31
+    },
+    {
+      "id": "2Samuel",
+      "code": "2SA",
+      "expectedChapters": 24
+    },
+    {
+      "id": "1Kings",
+      "code": "1KI",
+      "expectedChapters": 22
+    },
+    {
+      "id": "2Kings",
+      "code": "2KI",
+      "expectedChapters": 25
+    },
+    {
+      "id": "1Chronicles",
+      "code": "1CH",
+      "expectedChapters": 29
+    },
+    {
+      "id": "2Chronicles",
+      "code": "2CH",
+      "expectedChapters": 36
+    },
+    {
+      "id": "Ezra",
+      "code": "EZR",
+      "expectedChapters": 10
+    },
+    {
+      "id": "Nehemiah",
+      "code": "NEH",
+      "expectedChapters": 13
+    },
+    {
+      "id": "Tobit",
+      "code": "TOB",
+      "expectedChapters": 14
+    },
+    {
+      "id": "Judith",
+      "code": "JDT",
+      "expectedChapters": 16
+    },
+    {
+      "id": "Esther",
+      "code": "EST",
+      "expectedChapters": 16
+    },
+    {
+      "id": "1Maccabees",
+      "code": "1MA",
+      "expectedChapters": 16
+    },
+    {
+      "id": "2Maccabees",
+      "code": "2MA",
+      "expectedChapters": 15
+    },
+    {
+      "id": "Job",
+      "code": "JOB",
+      "expectedChapters": 42
+    },
+    {
+      "id": "Psalms",
+      "code": "PSA",
+      "expectedChapters": 150
+    },
+    {
+      "id": "Proverbs",
+      "code": "PRO",
+      "expectedChapters": 31
+    },
+    {
+      "id": "Ecclesiastes",
+      "code": "ECC",
+      "expectedChapters": 12
+    },
+    {
+      "id": "SongOfSongs",
+      "code": "SNG",
+      "expectedChapters": 8
+    },
+    {
+      "id": "Wisdom",
+      "code": "WIS",
+      "expectedChapters": 19
+    },
+    {
+      "id": "Sirach",
+      "code": "SIR",
+      "expectedChapters": 51
+    },
+    {
+      "id": "Isaiah",
+      "code": "ISA",
+      "expectedChapters": 66
+    },
+    {
+      "id": "Jeremiah",
+      "code": "JER",
+      "expectedChapters": 52
+    },
+    {
+      "id": "Lamentations",
+      "code": "LAM",
+      "expectedChapters": 5
+    },
+    {
+      "id": "Baruch",
+      "code": "BAR",
+      "expectedChapters": 6
+    },
+    {
+      "id": "Ezekiel",
+      "code": "EZK",
+      "expectedChapters": 48
+    },
+    {
+      "id": "Daniel",
+      "code": "DAN",
+      "expectedChapters": 14
+    },
+    {
+      "id": "Hosea",
+      "code": "HOS",
+      "expectedChapters": 14
+    },
+    {
+      "id": "Joel",
+      "code": "JOL",
+      "expectedChapters": 3
+    },
+    {
+      "id": "Amos",
+      "code": "AMO",
+      "expectedChapters": 9
+    },
+    {
+      "id": "Obadiah",
+      "code": "OBA",
+      "expectedChapters": 1
+    },
+    {
+      "id": "Jonah",
+      "code": "JON",
+      "expectedChapters": 4
+    },
+    {
+      "id": "Micah",
+      "code": "MIC",
+      "expectedChapters": 7
+    },
+    {
+      "id": "Nahum",
+      "code": "NAM",
+      "expectedChapters": 3
+    },
+    {
+      "id": "Habakkuk",
+      "code": "HAB",
+      "expectedChapters": 3
+    },
+    {
+      "id": "Zephaniah",
+      "code": "ZEP",
+      "expectedChapters": 3
+    },
+    {
+      "id": "Haggai",
+      "code": "HAG",
+      "expectedChapters": 2
+    },
+    {
+      "id": "Zechariah",
+      "code": "ZEC",
+      "expectedChapters": 14
+    },
+    {
+      "id": "Malachi",
+      "code": "MAL",
+      "expectedChapters": 4
+    },
+    {
+      "id": "Matthew",
+      "code": "MAT",
+      "expectedChapters": 28
+    },
+    {
+      "id": "Mark",
+      "code": "MRK",
+      "expectedChapters": 16
+    },
+    {
+      "id": "Luke",
+      "code": "LUK",
+      "expectedChapters": 24
+    },
+    {
+      "id": "John",
+      "code": "JHN",
+      "expectedChapters": 21
+    },
+    {
+      "id": "Acts",
+      "code": "ACT",
+      "expectedChapters": 28
+    },
+    {
+      "id": "Romans",
+      "code": "ROM",
+      "expectedChapters": 16
+    },
+    {
+      "id": "1Corinthians",
+      "code": "1CO",
+      "expectedChapters": 16
+    },
+    {
+      "id": "2Corinthians",
+      "code": "2CO",
+      "expectedChapters": 13
+    },
+    {
+      "id": "Galatians",
+      "code": "GAL",
+      "expectedChapters": 6
+    },
+    {
+      "id": "Ephesians",
+      "code": "EPH",
+      "expectedChapters": 6
+    },
+    {
+      "id": "Philippians",
+      "code": "PHP",
+      "expectedChapters": 4
+    },
+    {
+      "id": "Colossians",
+      "code": "COL",
+      "expectedChapters": 4
+    },
+    {
+      "id": "1Thessalonians",
+      "code": "1TH",
+      "expectedChapters": 5
+    },
+    {
+      "id": "2Thessalonians",
+      "code": "2TH",
+      "expectedChapters": 3
+    },
+    {
+      "id": "1Timothy",
+      "code": "1TI",
+      "expectedChapters": 6
+    },
+    {
+      "id": "2Timothy",
+      "code": "2TI",
+      "expectedChapters": 4
+    },
+    {
+      "id": "Titus",
+      "code": "TIT",
+      "expectedChapters": 3
+    },
+    {
+      "id": "Philemon",
+      "code": "PHM",
+      "expectedChapters": 1
+    },
+    {
+      "id": "Hebrews",
+      "code": "HEB",
+      "expectedChapters": 13
+    },
+    {
+      "id": "James",
+      "code": "JAS",
+      "expectedChapters": 5
+    },
+    {
+      "id": "1Peter",
+      "code": "1PE",
+      "expectedChapters": 5
+    },
+    {
+      "id": "2Peter",
+      "code": "2PE",
+      "expectedChapters": 3
+    },
+    {
+      "id": "1John",
+      "code": "1JN",
+      "expectedChapters": 5
+    },
+    {
+      "id": "2John",
+      "code": "2JN",
+      "expectedChapters": 1
+    },
+    {
+      "id": "3John",
+      "code": "3JN",
+      "expectedChapters": 1
+    },
+    {
+      "id": "Jude",
+      "code": "JUD",
+      "expectedChapters": 1
+    },
+    {
+      "id": "Revelation",
+      "code": "REV",
+      "expectedChapters": 22
+    }
+  ],
+  "expectedNativeChapterCount": 1334,
+  "nativeEditionRegistration": "ABSENT",
+  "releaseHolds": [
+    "AUTHENTIC_SOURCE_ACQUISITION",
+    "INDEPENDENT_ARCHIVE_DIGEST_AND_EDITION_VERIFICATION",
+    "FULL_VERSE_COUNT_AND_TEXT_COLLATION",
+    "HUMAN_RIGHTS_EDITION_VERSIFICATION_APPROVAL",
+    "NATIVE_BRIDGE_AWARE_IMPORT_CONTRACT",
+    "EXPLICIT_CROSS_EDITION_REFERENCE_MAPPING",
+    "PRODUCT_ACTIVATION"
+  ]
+}
