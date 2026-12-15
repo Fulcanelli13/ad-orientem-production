@@ -1,0 +1,30 @@
+{
+  "status": "REVIEW_ONLY",
+  "assertionsPassed": 1166,
+  "assertionsFailed": 0,
+  "expectedRejections": 7,
+  "ordinaryDrafts": 17,
+  "commonCanonDrafts": 6,
+  "optionalDrafts": 7,
+  "modeCoverage": {
+    "LIVE": {
+      "cards": 65,
+      "paragraphs": 268,
+      "candidates": 253
+    },
+    "MISSAL": {
+      "cards": 67,
+      "paragraphs": 268,
+      "candidates": 253
+    }
+  },
+  "actualApprovedText": 0,
+  "environment": "Isolated V8 fixture overlay and HTML payload/syntax checks, not actual browser test",
+  "holds": [
+    "C0080 native Solemn Gospel-blessing formula/actor requires independent liturgical correction.",
+    "Seasonal common-text match is not runtime variant selection.",
+    "Optional Confiteor remains conditional.",
+    "Historical Portuguese spelling and linked syntax need final editorial review.",
+    "No Figueiredo corpus or source-rights approval."
+  ]
+}
