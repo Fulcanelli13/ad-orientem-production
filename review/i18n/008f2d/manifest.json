@@ -1,0 +1,45 @@
+{
+  "phase": "008F2D",
+  "productionApproved": false,
+  "applicationChanged": false,
+  "baselineApplication": "008F1",
+  "baselineLedger": "../008f2c/synoptic-turn-ledger.json",
+  "coverage": {
+    "newSynopticTextPairsReviewed": 242,
+    "totalTextPairsReviewed": 342,
+    "firstPassNarratives": 4,
+    "flaggedTurns": {
+      "MT": 10,
+      "MK": 11,
+      "LK": 13,
+      "JN": 6,
+      "total": 40
+    },
+    "newEditorialAnnotations": 22,
+    "deathPauseEvents": 4,
+    "displayOnlyMetadataExclusions": 1
+  },
+  "qualification": {
+    "sourceAndDisplayChecks": 1511,
+    "retainedIdentityAndReviewChecks": 2223,
+    "total": 3734,
+    "failed": 0,
+    "runtime": "JavaScript connector execution; replay test committed, not separately run under Node",
+    "nativeReader": "not integrated",
+    "browser": "not executed"
+  },
+  "decisions": [
+    "First-pass semantic comparison is not independent editorial approval or verse-by-verse textual certification.",
+    "Retain all source spans; isolate one leading Luke edition directive in display spans only.",
+    "Preserve the Mark double-parenthesis conditional wording pending upstream edition resolver qualification.",
+    "Preserve prior candidate speaker changes as review metadata and all four manual death-pause anchors.",
+    "No full upstream Polish text redistributed; rights status remains unqualified."
+  ],
+  "outstanding": [
+    "Actual 1962 resolver execution and edition boundary certification",
+    "40 flagged text turns require adjudication; unflagged turns still require linguistic and rights approval",
+    "Native Holy Week Mass handoffs and text-driven Passion reader integration",
+    "Native Good Friday cinematic timer remains unchanged"
+  ],
+  "next": "008F2E: qualify resolver output and build review-only native Passion integration using approved source boundaries; maintain explicit rights and edition gates; then Holy Thursday."
+}
