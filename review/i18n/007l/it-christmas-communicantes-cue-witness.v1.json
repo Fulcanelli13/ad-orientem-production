@@ -1,0 +1,70 @@
+{
+  "schema": "AO_IT_CHRISTMAS_COMMUNICANTES_CUE_WITNESS_V1",
+  "productionApproved": false,
+  "readerLaunchAllowed": false,
+  "pins": {
+    "replay": "c310a0bf1f22592e35e7d736f41bbbcc796d9af1",
+    "ordinary": "ea53689d993d4edfcdeaa3cd8318ad955d5da37e",
+    "variableCanon": "8b45b6e3270fcf0dfb36040dfd239f6453362def"
+  },
+  "source": {
+    "url": "https://raw.githubusercontent.com/DivinumOfficium/divinum-officium/126a07f91ede04664108abb6fb20ace3f4de14b9/web/www/missa/Latin/Ordo/Prefationes.txt",
+    "blob": "607d4f170d72a889c1cdf329a6c501ff8b38b380",
+    "section": "C-Nat1962",
+    "lines": [
+      "!In Nativitate Domini et per Octavam dicitur: ",
+      "v. Communicántes, et diem sacratíssimum celebrántes, quo beátæ Maríæ intemeráta virgínitas huic mundo édidit Salvatórem: sed et memóriam venerántes, in primis ejúsdem gloriósæ semper Vírginis Maríæ, Genetrícis ejúsdem Dei et Dómini nostri Jesu Christi: sed et beáti Joseph, ejúsdem Vírginis Sponsi,"
+    ]
+  },
+  "scope": "Editorial daytime cue-slice witness only; not a seasonal Canon selector or production patch.",
+  "candidateIdentities": [
+    "sancti:12-25m2:1:w",
+    "sancti:12-25m3:1:w"
+  ],
+  "excludedIdentities": [
+    {
+      "id": "sancti:12-25m1:1:w",
+      "reason": "Exact Christmas night Communicantes witness and canonical selection required. Do not use the daytime diem wording."
+    }
+  ],
+  "variants": [
+    {
+      "cueId": "AO.SM.C0157",
+      "blockId": "AO.SM.B049",
+      "originalLatin": {
+        "LOW": "Communicántes, et memóriam venerántes, in primis gloriósæ semper Vírginis Maríæ, Genetrícis Dei et Dómini nostri",
+        "SUNG": "Communicántes, et memóriam venerántes, in primis gloriósæ semper Vírginis Maríæ, Genetrícis Dei et Dómini nostri"
+      },
+      "originalItalian": "In comunione con i santi e venerando la memoria, anzitutto, della gloriosa Maria sempre Vergine, Madre di Dio e nostro Signore",
+      "selectedLatin": "Communicántes, et diem sacratíssimum celebrántes, quo beátæ Maríæ intemeráta virgínitas huic mundo édidit Salvatórem: sed et memóriam venerántes, in primis ejúsdem gloriósæ semper Vírginis Maríæ, Genetrícis ejúsdem Dei et Dómini nostri",
+      "selectedItalian": "In comunione con i santi e celebrando il giorno santissimo in cui l’intemerata verginità della beata Maria diede a questo mondo il Salvatore, veneriamo anzitutto la memoria della medesima gloriosa Maria sempre Vergine, Madre del medesimo Dio e nostro Signore"
+    },
+    {
+      "cueId": "AO.SM.C0158",
+      "blockId": "AO.SM.B049",
+      "originalLatin": {
+        "LOW": "Iesu Christi:",
+        "SUNG": "Iesu Christi:"
+      },
+      "originalItalian": "Gesù Cristo,",
+      "selectedLatin": "Jesu Christi:",
+      "selectedItalian": "Gesù Cristo,"
+    },
+    {
+      "cueId": "AO.SM.C0159",
+      "blockId": "AO.SM.B049",
+      "originalLatin": {
+        "LOW": "sed et beati Ioseph, eiusdem Virginis Sponsi, et beatórum Apostolórum ac Mártyrum tuórum, Petri et Pauli, Andréæ, Iacóbi, Ioánnis, Thomæ, Iacóbi, Philíppi, Bartholomaei, Matthaei, Simónis et Thaddaei: Lini, Cleti, Cleméntis, Xysti, Cornélii, Cypriáni, Lauréntii, Chrysógoni, Ioánnis et Pauli, Cosmæ et Damiáni: et ómnium Sanctórum tuórum; quorum méritis precibúsque concédas, ut in ómnibus protectiónis tuæ muniámur auxílio.",
+        "SUNG": "sed et beati Ioseph, eiusdem Virginis Sponsi, et beatórum Apostolórum ac Mártyrum tuórum, Petri et Pauli, Andréæ, Iacóbi, Ioánnis, Thomæ, Iacóbi, Philíppi, Bartholomaei, Matthaei, Simónis et Thaddaei: Lini, Cleti, Cleméntis, Xysti, Cornélii, Cypriáni, Lauréntii, Chrysógoni, Ioánnis et Pauli, Cosmæ et Damiáni: et ómnium Sanctórum tuórum; quorum méritis precibúsque concédas, ut in ómnibus protectiónis tuæ muniámur auxílio."
+      },
+      "originalItalian": "e del beato Giuseppe, sposo della medesima Vergine, e dei tuoi beati apostoli e martiri Pietro e Paolo, Andrea, Giacomo, Giovanni, Tommaso, Giacomo, Filippo, Bartolomeo, Matteo, Simone e Taddeo; Lino, Cleto, Clemente, Sisto, Cornelio, Cipriano, Lorenzo, Crisogono, Giovanni e Paolo, Cosma e Damiano, e di tutti i tuoi santi: per i loro meriti e le loro preghiere concedici di essere in ogni cosa muniti dell’aiuto della tua protezione.",
+      "selectedLatin": "sed et beáti Joseph, ejúsdem Vírginis Sponsi, et beatórum Apostolórum ac Mártyrum tuórum, Petri et Pauli, Andréæ, Iacóbi, Ioánnis, Thomæ, Iacóbi, Philíppi, Bartholomaei, Matthaei, Simónis et Thaddaei: Lini, Cleti, Cleméntis, Xysti, Cornélii, Cypriáni, Lauréntii, Chrysógoni, Ioánnis et Pauli, Cosmæ et Damiáni: et ómnium Sanctórum tuórum; quorum méritis precibúsque concédas, ut in ómnibus protectiónis tuæ muniámur auxílio.",
+      "selectedItalian": "e del beato Giuseppe, sposo della medesima Vergine, e dei tuoi beati apostoli e martiri Pietro e Paolo, Andrea, Giacomo, Giovanni, Tommaso, Giacomo, Filippo, Bartolomeo, Matteo, Simone e Taddeo; Lino, Cleto, Clemente, Sisto, Cornelio, Cipriano, Lorenzo, Crisogono, Giovanni e Paolo, Cosma e Damiano, e di tutti i tuoi santi: per i loro meriti e le loro preghiere concedici di essere in ogni cosa muniti dell’aiuto della tua protezione."
+    }
+  ],
+  "unchangedClosingCue": "AO.SM.C0160",
+  "holds": [
+    "Confirm exact authorized seasonal variant and original native cue composition.",
+    "Do not use this witness to choose a variant or activate reader launch."
+  ]
+}
