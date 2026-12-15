@@ -1,0 +1,1693 @@
+{
+  "schema": "AO_PL_UI_DRAFT_V1",
+  "productionApproved": false,
+  "locale": "pl",
+  "regionCandidate": "PL",
+  "mappedModules": [
+    "shell",
+    "home-calendar"
+  ],
+  "unmappedModules": [
+    "mass-reader-draft",
+    "prayer-draft",
+    "formation-draft",
+    "explore-draft"
+  ],
+  "note": "Mapped means shared adapter key parity only; no browser or donor wiring. No canonical text.",
+  "packages": [
+    {
+      "schema": "AO_LOCALE_PACKAGE_V1",
+      "module": "shell",
+      "kind": "ui",
+      "language": "pl",
+      "version": "008a",
+      "entries": {
+        "today": {
+          "text": "Dzisiaj",
+          "status": "PROVISIONAL",
+          "provenance": {
+            "source": "AO-I18N-008A original editorial Polish UI draft",
+            "edition": "review only",
+            "revision": "008a",
+            "rights": "UNVERIFIED"
+          }
+        },
+        "pray": {
+          "text": "Modlitwa",
+          "status": "PROVISIONAL",
+          "provenance": {
+            "source": "AO-I18N-008A original editorial Polish UI draft",
+            "edition": "review only",
+            "revision": "008a",
+            "rights": "UNVERIFIED"
+          }
+        },
+        "formation": {
+          "text": "Formacja",
+          "status": "PROVISIONAL",
+          "provenance": {
+            "source": "AO-I18N-008A original editorial Polish UI draft",
+            "edition": "review only",
+            "revision": "008a",
+            "rights": "UNVERIFIED"
+          }
+        },
+        "explore": {
+          "text": "Odkrywaj",
+          "status": "PROVISIONAL",
+          "provenance": {
+            "source": "AO-I18N-008A original editorial Polish UI draft",
+            "edition": "review only",
+            "revision": "008a",
+            "rights": "UNVERIFIED"
+          }
+        },
+        "outside": {
+          "text": "Poza zakresem tej wersji próbnej",
+          "status": "PROVISIONAL",
+          "provenance": {
+            "source": "AO-I18N-008A original editorial Polish UI draft",
+            "edition": "review only",
+            "revision": "008a",
+            "rights": "UNVERIFIED"
+          }
+        },
+        "eyb": {
+          "text": "USTAWIENIA",
+          "status": "PROVISIONAL",
+          "provenance": {
+            "source": "AO-I18N-008A original editorial Polish UI draft",
+            "edition": "review only",
+            "revision": "008a",
+            "rights": "UNVERIFIED"
+          }
+        },
+        "h": {
+          "text": "Ustawienia",
+          "status": "PROVISIONAL",
+          "provenance": {
+            "source": "AO-I18N-008A original editorial Polish UI draft",
+            "edition": "review only",
+            "revision": "008a",
+            "rights": "UNVERIFIED"
+          }
+        },
+        "lang": {
+          "text": "Język modułów",
+          "status": "PROVISIONAL",
+          "provenance": {
+            "source": "AO-I18N-008A original editorial Polish UI draft",
+            "edition": "review only",
+            "revision": "008a",
+            "rights": "UNVERIFIED"
+          }
+        },
+        "art": {
+          "text": "Sztuka sakralna",
+          "status": "PROVISIONAL",
+          "provenance": {
+            "source": "AO-I18N-008A original editorial Polish UI draft",
+            "edition": "review only",
+            "revision": "008a",
+            "rights": "UNVERIFIED"
+          }
+        },
+        "artp": {
+          "text": "Obrazy w całej aplikacji, dyskretny monogram lub sam tekst.",
+          "status": "PROVISIONAL",
+          "provenance": {
+            "source": "AO-I18N-008A original editorial Polish UI draft",
+            "edition": "review only",
+            "revision": "008a",
+            "rights": "UNVERIFIED"
+          }
+        },
+        "full": {
+          "text": "Pełna",
+          "status": "PROVISIONAL",
+          "provenance": {
+            "source": "AO-I18N-008A original editorial Polish UI draft",
+            "edition": "review only",
+            "revision": "008a",
+            "rights": "UNVERIFIED"
+          }
+        },
+        "minimal": {
+          "text": "Dyskretna",
+          "status": "PROVISIONAL",
+          "provenance": {
+            "source": "AO-I18N-008A original editorial Polish UI draft",
+            "edition": "review only",
+            "revision": "008a",
+            "rights": "UNVERIFIED"
+          }
+        },
+        "text": {
+          "text": "Tylko tekst",
+          "status": "PROVISIONAL",
+          "provenance": {
+            "source": "AO-I18N-008A original editorial Polish UI draft",
+            "edition": "review only",
+            "revision": "008a",
+            "rights": "UNVERIFIED"
+          }
+        },
+        "motion": {
+          "text": "Animacje",
+          "status": "PROVISIONAL",
+          "provenance": {
+            "source": "AO-I18N-008A original editorial Polish UI draft",
+            "edition": "review only",
+            "revision": "008a",
+            "rights": "UNVERIFIED"
+          }
+        },
+        "motionp": {
+          "text": "Zgodnie z ustawieniami urządzenia lub bez animacji.",
+          "status": "PROVISIONAL",
+          "provenance": {
+            "source": "AO-I18N-008A original editorial Polish UI draft",
+            "edition": "review only",
+            "revision": "008a",
+            "rights": "UNVERIFIED"
+          }
+        },
+        "sys": {
+          "text": "Ustawienia urządzenia",
+          "status": "PROVISIONAL",
+          "provenance": {
+            "source": "AO-I18N-008A original editorial Polish UI draft",
+            "edition": "review only",
+            "revision": "008a",
+            "rights": "UNVERIFIED"
+          }
+        },
+        "still": {
+          "text": "Bez animacji",
+          "status": "PROVISIONAL",
+          "provenance": {
+            "source": "AO-I18N-008A original editorial Polish UI draft",
+            "edition": "review only",
+            "revision": "008a",
+            "rights": "UNVERIFIED"
+          }
+        },
+        "done": {
+          "text": "Gotowe",
+          "status": "PROVISIONAL",
+          "provenance": {
+            "source": "AO-I18N-008A original editorial Polish UI draft",
+            "edition": "review only",
+            "revision": "008a",
+            "rights": "UNVERIFIED"
+          }
+        },
+        "allset": {
+          "text": "Wszystkie ustawienia",
+          "status": "PROVISIONAL",
+          "provenance": {
+            "source": "AO-I18N-008A original editorial Polish UI draft",
+            "edition": "review only",
+            "revision": "008a",
+            "rights": "UNVERIFIED"
+          }
+        },
+        "banner": {
+          "text": "Podgląd PL · Język modułów:",
+          "status": "PROVISIONAL",
+          "provenance": {
+            "source": "AO-I18N-008A original editorial Polish UI draft",
+            "edition": "review only",
+            "revision": "008a",
+            "rights": "UNVERIFIED"
+          }
+        },
+        "scope": {
+          "text": "Wersja próbna. Tylko nawigacja i ten panel są po polsku. Moduły i ich teksty pozostają w języku wybranym poniżej.",
+          "status": "PROVISIONAL",
+          "provenance": {
+            "source": "AO-I18N-008A original editorial Polish UI draft",
+            "edition": "review only",
+            "revision": "008a",
+            "rights": "UNVERIFIED"
+          }
+        }
+      }
+    },
+    {
+      "schema": "AO_LOCALE_PACKAGE_V1",
+      "module": "home-calendar",
+      "kind": "ui",
+      "language": "pl",
+      "version": "008a",
+      "entries": {
+        "today": {
+          "text": "Dzisiaj",
+          "status": "PROVISIONAL",
+          "provenance": {
+            "source": "AO-I18N-008A original editorial Polish UI draft",
+            "edition": "review only",
+            "revision": "008a",
+            "rights": "UNVERIFIED"
+          }
+        },
+        "pray": {
+          "text": "Modlitwa",
+          "status": "PROVISIONAL",
+          "provenance": {
+            "source": "AO-I18N-008A original editorial Polish UI draft",
+            "edition": "review only",
+            "revision": "008a",
+            "rights": "UNVERIFIED"
+          }
+        },
+        "formation": {
+          "text": "Formacja",
+          "status": "PROVISIONAL",
+          "provenance": {
+            "source": "AO-I18N-008A original editorial Polish UI draft",
+            "edition": "review only",
+            "revision": "008a",
+            "rights": "UNVERIFIED"
+          }
+        },
+        "explore": {
+          "text": "Odkrywaj",
+          "status": "PROVISIONAL",
+          "provenance": {
+            "source": "AO-I18N-008A original editorial Polish UI draft",
+            "edition": "review only",
+            "revision": "008a",
+            "rights": "UNVERIFIED"
+          }
+        },
+        "enter": {
+          "text": "Uczestnicz we Mszy",
+          "status": "PROVISIONAL",
+          "provenance": {
+            "source": "AO-I18N-008A original editorial Polish UI draft",
+            "edition": "review only",
+            "revision": "008a",
+            "rights": "UNVERIFIED"
+          }
+        },
+        "comingup": {
+          "text": "Wkrótce",
+          "status": "PROVISIONAL",
+          "provenance": {
+            "source": "AO-I18N-008A original editorial Polish UI draft",
+            "edition": "review only",
+            "revision": "008a",
+            "rights": "UNVERIFIED"
+          }
+        },
+        "calendar": {
+          "text": "Kalendarz",
+          "status": "PROVISIONAL",
+          "provenance": {
+            "source": "AO-I18N-008A original editorial Polish UI draft",
+            "edition": "review only",
+            "revision": "008a",
+            "rights": "UNVERIFIED"
+          }
+        },
+        "custom": {
+          "text": "Tradycja dnia",
+          "status": "PROVISIONAL",
+          "provenance": {
+            "source": "AO-I18N-008A original editorial Polish UI draft",
+            "edition": "review only",
+            "revision": "008a",
+            "rights": "UNVERIFIED"
+          }
+        },
+        "backtoday": {
+          "text": "Wróć do dzisiaj",
+          "status": "PROVISIONAL",
+          "provenance": {
+            "source": "AO-I18N-008A original editorial Polish UI draft",
+            "edition": "review only",
+            "revision": "008a",
+            "rights": "UNVERIFIED"
+          }
+        },
+        "allprayers": {
+          "text": "Wszystkie modlitwy",
+          "status": "PROVISIONAL",
+          "provenance": {
+            "source": "AO-I18N-008A original editorial Polish UI draft",
+            "edition": "review only",
+            "revision": "008a",
+            "rights": "UNVERIFIED"
+          }
+        },
+        "day": {
+          "text": "Dzień",
+          "status": "PROVISIONAL",
+          "provenance": {
+            "source": "AO-I18N-008A original editorial Polish UI draft",
+            "edition": "review only",
+            "revision": "008a",
+            "rights": "UNVERIFIED"
+          }
+        },
+        "month": {
+          "text": "Miesiąc",
+          "status": "PROVISIONAL",
+          "provenance": {
+            "source": "AO-I18N-008A original editorial Polish UI draft",
+            "edition": "review only",
+            "revision": "008a",
+            "rights": "UNVERIFIED"
+          }
+        },
+        "year": {
+          "text": "Rok liturgiczny",
+          "status": "PROVISIONAL",
+          "provenance": {
+            "source": "AO-I18N-008A original editorial Polish UI draft",
+            "edition": "review only",
+            "revision": "008a",
+            "rights": "UNVERIFIED"
+          }
+        },
+        "openmass": {
+          "text": "Otwórz tę Mszę",
+          "status": "PROVISIONAL",
+          "provenance": {
+            "source": "AO-I18N-008A original editorial Polish UI draft",
+            "edition": "review only",
+            "revision": "008a",
+            "rights": "UNVERIFIED"
+          }
+        },
+        "openday": {
+          "text": "Otwórz dzień",
+          "status": "PROVISIONAL",
+          "provenance": {
+            "source": "AO-I18N-008A original editorial Polish UI draft",
+            "edition": "review only",
+            "revision": "008a",
+            "rights": "UNVERIFIED"
+          }
+        },
+        "mass": {
+          "text": "Msza",
+          "status": "PROVISIONAL",
+          "provenance": {
+            "source": "AO-I18N-008A original editorial Polish UI draft",
+            "edition": "review only",
+            "revision": "008a",
+            "rights": "UNVERIFIED"
+          }
+        },
+        "grid": {
+          "text": "Kalendarz miesięczny",
+          "status": "PROVISIONAL",
+          "provenance": {
+            "source": "AO-I18N-008A original editorial Polish UI draft",
+            "edition": "review only",
+            "revision": "008a",
+            "rights": "UNVERIFIED"
+          }
+        },
+        "ordo": {
+          "text": "Ordo",
+          "status": "PROVISIONAL",
+          "provenance": {
+            "source": "AO-I18N-008A original editorial Polish UI draft",
+            "edition": "review only",
+            "revision": "008a",
+            "rights": "UNVERIFIED"
+          }
+        },
+        "nextsunday": {
+          "text": "Najbliższa niedziela",
+          "status": "PROVISIONAL",
+          "provenance": {
+            "source": "AO-I18N-008A original editorial Polish UI draft",
+            "edition": "review only",
+            "revision": "008a",
+            "rights": "UNVERIFIED"
+          }
+        },
+        "nextfeast": {
+          "text": "Najbliższe wielkie święto",
+          "status": "PROVISIONAL",
+          "provenance": {
+            "source": "AO-I18N-008A original editorial Polish UI draft",
+            "edition": "review only",
+            "revision": "008a",
+            "rights": "UNVERIFIED"
+          }
+        },
+        "seasons": {
+          "text": "Okresy roku liturgicznego",
+          "status": "PROVISIONAL",
+          "provenance": {
+            "source": "AO-I18N-008A original editorial Polish UI draft",
+            "edition": "review only",
+            "revision": "008a",
+            "rights": "UNVERIFIED"
+          }
+        },
+        "greatfeasts": {
+          "text": "Nadchodzące wielkie święta",
+          "status": "PROVISIONAL",
+          "provenance": {
+            "source": "AO-I18N-008A original editorial Polish UI draft",
+            "edition": "review only",
+            "revision": "008a",
+            "rights": "UNVERIFIED"
+          }
+        },
+        "withheld": {
+          "text": "Jeszcze niezweryfikowane",
+          "status": "PROVISIONAL",
+          "provenance": {
+            "source": "AO-I18N-008A original editorial Polish UI draft",
+            "edition": "review only",
+            "revision": "008a",
+            "rights": "UNVERIFIED"
+          }
+        },
+        "noproper": {
+          "text": "Części własne niedostępne w tej wersji próbnej",
+          "status": "PROVISIONAL",
+          "provenance": {
+            "source": "AO-I18N-008A original editorial Polish UI draft",
+            "edition": "review only",
+            "revision": "008a",
+            "rights": "UNVERIFIED"
+          }
+        }
+      }
+    },
+    {
+      "schema": "AO_LOCALE_PACKAGE_V1",
+      "module": "mass-reader-draft",
+      "kind": "ui",
+      "language": "pl",
+      "version": "008a",
+      "entries": {
+        "simple": {
+          "text": "Prosty",
+          "status": "PROVISIONAL",
+          "provenance": {
+            "source": "AO-I18N-008A original editorial Polish UI draft",
+            "edition": "review only",
+            "revision": "008a",
+            "rights": "UNVERIFIED"
+          }
+        },
+        "live": {
+          "text": "Przebieg Mszy",
+          "status": "PROVISIONAL",
+          "provenance": {
+            "source": "AO-I18N-008A original editorial Polish UI draft",
+            "edition": "review only",
+            "revision": "008a",
+            "rights": "UNVERIFIED"
+          }
+        },
+        "missal": {
+          "text": "Mszalik",
+          "status": "PROVISIONAL",
+          "provenance": {
+            "source": "AO-I18N-008A original editorial Polish UI draft",
+            "edition": "review only",
+            "revision": "008a",
+            "rights": "UNVERIFIED"
+          }
+        },
+        "before": {
+          "text": "Przed Mszą",
+          "status": "PROVISIONAL",
+          "provenance": {
+            "source": "AO-I18N-008A original editorial Polish UI draft",
+            "edition": "review only",
+            "revision": "008a",
+            "rights": "UNVERIFIED"
+          }
+        },
+        "after": {
+          "text": "Po Mszy",
+          "status": "PROVISIONAL",
+          "provenance": {
+            "source": "AO-I18N-008A original editorial Polish UI draft",
+            "edition": "review only",
+            "revision": "008a",
+            "rights": "UNVERIFIED"
+          }
+        },
+        "rites": {
+          "text": "Obrzędy",
+          "status": "PROVISIONAL",
+          "provenance": {
+            "source": "AO-I18N-008A original editorial Polish UI draft",
+            "edition": "review only",
+            "revision": "008a",
+            "rights": "UNVERIFIED"
+          }
+        },
+        "ordinary": {
+          "text": "Części stałe Mszy",
+          "status": "PROVISIONAL",
+          "provenance": {
+            "source": "AO-I18N-008A original editorial Polish UI draft",
+            "edition": "review only",
+            "revision": "008a",
+            "rights": "UNVERIFIED"
+          }
+        },
+        "proper": {
+          "text": "Części własne Mszy",
+          "status": "PROVISIONAL",
+          "provenance": {
+            "source": "AO-I18N-008A original editorial Polish UI draft",
+            "edition": "review only",
+            "revision": "008a",
+            "rights": "UNVERIFIED"
+          }
+        },
+        "lowmass": {
+          "text": "Msza czytana",
+          "status": "PROVISIONAL",
+          "provenance": {
+            "source": "AO-I18N-008A original editorial Polish UI draft",
+            "edition": "review only",
+            "revision": "008a",
+            "rights": "UNVERIFIED"
+          }
+        },
+        "sungmass": {
+          "text": "Msza śpiewana",
+          "status": "PROVISIONAL",
+          "provenance": {
+            "source": "AO-I18N-008A original editorial Polish UI draft",
+            "edition": "review only",
+            "revision": "008a",
+            "rights": "UNVERIFIED"
+          }
+        },
+        "solemnmass": {
+          "text": "Msza uroczysta",
+          "status": "PROVISIONAL",
+          "provenance": {
+            "source": "AO-I18N-008A original editorial Polish UI draft",
+            "edition": "review only",
+            "revision": "008a",
+            "rights": "UNVERIFIED"
+          }
+        },
+        "priest": {
+          "text": "Kapłan",
+          "status": "PROVISIONAL",
+          "provenance": {
+            "source": "AO-I18N-008A original editorial Polish UI draft",
+            "edition": "review only",
+            "revision": "008a",
+            "rights": "UNVERIFIED"
+          }
+        },
+        "celebrant": {
+          "text": "Celebrans",
+          "status": "PROVISIONAL",
+          "provenance": {
+            "source": "AO-I18N-008A original editorial Polish UI draft",
+            "edition": "review only",
+            "revision": "008a",
+            "rights": "UNVERIFIED"
+          }
+        },
+        "deacon": {
+          "text": "Diakon",
+          "status": "PROVISIONAL",
+          "provenance": {
+            "source": "AO-I18N-008A original editorial Polish UI draft",
+            "edition": "review only",
+            "revision": "008a",
+            "rights": "UNVERIFIED"
+          }
+        },
+        "subdeacon": {
+          "text": "Subdiakon",
+          "status": "PROVISIONAL",
+          "provenance": {
+            "source": "AO-I18N-008A original editorial Polish UI draft",
+            "edition": "review only",
+            "revision": "008a",
+            "rights": "UNVERIFIED"
+          }
+        },
+        "thurifer": {
+          "text": "Turyferariusz",
+          "status": "PROVISIONAL",
+          "provenance": {
+            "source": "AO-I18N-008A original editorial Polish UI draft",
+            "edition": "review only",
+            "revision": "008a",
+            "rights": "UNVERIFIED"
+          }
+        },
+        "faithful": {
+          "text": "Wierni",
+          "status": "PROVISIONAL",
+          "provenance": {
+            "source": "AO-I18N-008A original editorial Polish UI draft",
+            "edition": "review only",
+            "revision": "008a",
+            "rights": "UNVERIFIED"
+          }
+        },
+        "schola": {
+          "text": "Schola",
+          "status": "PROVISIONAL",
+          "provenance": {
+            "source": "AO-I18N-008A original editorial Polish UI draft",
+            "edition": "review only",
+            "revision": "008a",
+            "rights": "UNVERIFIED"
+          }
+        },
+        "stand": {
+          "text": "Stań",
+          "status": "PROVISIONAL",
+          "provenance": {
+            "source": "AO-I18N-008A original editorial Polish UI draft",
+            "edition": "review only",
+            "revision": "008a",
+            "rights": "UNVERIFIED"
+          }
+        },
+        "sit": {
+          "text": "Usiądź",
+          "status": "PROVISIONAL",
+          "provenance": {
+            "source": "AO-I18N-008A original editorial Polish UI draft",
+            "edition": "review only",
+            "revision": "008a",
+            "rights": "UNVERIFIED"
+          }
+        },
+        "kneel": {
+          "text": "Uklęknij",
+          "status": "PROVISIONAL",
+          "provenance": {
+            "source": "AO-I18N-008A original editorial Polish UI draft",
+            "edition": "review only",
+            "revision": "008a",
+            "rights": "UNVERIFIED"
+          }
+        },
+        "bow": {
+          "text": "Ukłon",
+          "status": "PROVISIONAL",
+          "provenance": {
+            "source": "AO-I18N-008A original editorial Polish UI draft",
+            "edition": "review only",
+            "revision": "008a",
+            "rights": "UNVERIFIED"
+          }
+        },
+        "genuflect": {
+          "text": "Przyklęknięcie",
+          "status": "PROVISIONAL",
+          "provenance": {
+            "source": "AO-I18N-008A original editorial Polish UI draft",
+            "edition": "review only",
+            "revision": "008a",
+            "rights": "UNVERIFIED"
+          }
+        },
+        "silence": {
+          "text": "Cisza",
+          "status": "PROVISIONAL",
+          "provenance": {
+            "source": "AO-I18N-008A original editorial Polish UI draft",
+            "edition": "review only",
+            "revision": "008a",
+            "rights": "UNVERIFIED"
+          }
+        },
+        "bells": {
+          "text": "Dzwonki",
+          "status": "PROVISIONAL",
+          "provenance": {
+            "source": "AO-I18N-008A original editorial Polish UI draft",
+            "edition": "review only",
+            "revision": "008a",
+            "rights": "UNVERIFIED"
+          }
+        },
+        "chant": {
+          "text": "Śpiew",
+          "status": "PROVISIONAL",
+          "provenance": {
+            "source": "AO-I18N-008A original editorial Polish UI draft",
+            "edition": "review only",
+            "revision": "008a",
+            "rights": "UNVERIFIED"
+          }
+        },
+        "audible": {
+          "text": "Głosem słyszalnym",
+          "status": "PROVISIONAL",
+          "provenance": {
+            "source": "AO-I18N-008A original editorial Polish UI draft",
+            "edition": "review only",
+            "revision": "008a",
+            "rights": "UNVERIFIED"
+          }
+        },
+        "inaudible": {
+          "text": "Po cichu",
+          "status": "PROVISIONAL",
+          "provenance": {
+            "source": "AO-I18N-008A original editorial Polish UI draft",
+            "edition": "review only",
+            "revision": "008a",
+            "rights": "UNVERIFIED"
+          }
+        },
+        "responses": {
+          "text": "Odpowiedzi",
+          "status": "PROVISIONAL",
+          "provenance": {
+            "source": "AO-I18N-008A original editorial Polish UI draft",
+            "edition": "review only",
+            "revision": "008a",
+            "rights": "UNVERIFIED"
+          }
+        },
+        "latin": {
+          "text": "Łacina",
+          "status": "PROVISIONAL",
+          "provenance": {
+            "source": "AO-I18N-008A original editorial Polish UI draft",
+            "edition": "review only",
+            "revision": "008a",
+            "rights": "UNVERIFIED"
+          }
+        },
+        "vernacular": {
+          "text": "Polski",
+          "status": "PROVISIONAL",
+          "provenance": {
+            "source": "AO-I18N-008A original editorial Polish UI draft",
+            "edition": "review only",
+            "revision": "008a",
+            "rights": "UNVERIFIED"
+          }
+        },
+        "bilingual": {
+          "text": "Dwujęzyczny",
+          "status": "PROVISIONAL",
+          "provenance": {
+            "source": "AO-I18N-008A original editorial Polish UI draft",
+            "edition": "review only",
+            "revision": "008a",
+            "rights": "UNVERIFIED"
+          }
+        },
+        "previous": {
+          "text": "Wstecz",
+          "status": "PROVISIONAL",
+          "provenance": {
+            "source": "AO-I18N-008A original editorial Polish UI draft",
+            "edition": "review only",
+            "revision": "008a",
+            "rights": "UNVERIFIED"
+          }
+        },
+        "next": {
+          "text": "Dalej",
+          "status": "PROVISIONAL",
+          "provenance": {
+            "source": "AO-I18N-008A original editorial Polish UI draft",
+            "edition": "review only",
+            "revision": "008a",
+            "rights": "UNVERIFIED"
+          }
+        },
+        "pause": {
+          "text": "Wstrzymaj",
+          "status": "PROVISIONAL",
+          "provenance": {
+            "source": "AO-I18N-008A original editorial Polish UI draft",
+            "edition": "review only",
+            "revision": "008a",
+            "rights": "UNVERIFIED"
+          }
+        },
+        "resume": {
+          "text": "Wznów",
+          "status": "PROVISIONAL",
+          "provenance": {
+            "source": "AO-I18N-008A original editorial Polish UI draft",
+            "edition": "review only",
+            "revision": "008a",
+            "rights": "UNVERIFIED"
+          }
+        },
+        "restart": {
+          "text": "Od początku",
+          "status": "PROVISIONAL",
+          "provenance": {
+            "source": "AO-I18N-008A original editorial Polish UI draft",
+            "edition": "review only",
+            "revision": "008a",
+            "rights": "UNVERIFIED"
+          }
+        },
+        "settings": {
+          "text": "Ustawienia",
+          "status": "PROVISIONAL",
+          "provenance": {
+            "source": "AO-I18N-008A original editorial Polish UI draft",
+            "edition": "review only",
+            "revision": "008a",
+            "rights": "UNVERIFIED"
+          }
+        },
+        "preface": {
+          "text": "Prefacja",
+          "status": "PROVISIONAL",
+          "provenance": {
+            "source": "AO-I18N-008A original editorial Polish UI draft",
+            "edition": "review only",
+            "revision": "008a",
+            "rights": "UNVERIFIED"
+          }
+        },
+        "collect": {
+          "text": "Kolekta",
+          "status": "PROVISIONAL",
+          "provenance": {
+            "source": "AO-I18N-008A original editorial Polish UI draft",
+            "edition": "review only",
+            "revision": "008a",
+            "rights": "UNVERIFIED"
+          }
+        },
+        "epistle": {
+          "text": "Lekcja",
+          "status": "PROVISIONAL",
+          "provenance": {
+            "source": "AO-I18N-008A original editorial Polish UI draft",
+            "edition": "review only",
+            "revision": "008a",
+            "rights": "UNVERIFIED"
+          }
+        },
+        "gospel": {
+          "text": "Ewangelia",
+          "status": "PROVISIONAL",
+          "provenance": {
+            "source": "AO-I18N-008A original editorial Polish UI draft",
+            "edition": "review only",
+            "revision": "008a",
+            "rights": "UNVERIFIED"
+          }
+        },
+        "offertory": {
+          "text": "Ofiarowanie",
+          "status": "PROVISIONAL",
+          "provenance": {
+            "source": "AO-I18N-008A original editorial Polish UI draft",
+            "edition": "review only",
+            "revision": "008a",
+            "rights": "UNVERIFIED"
+          }
+        },
+        "secret": {
+          "text": "Sekreta",
+          "status": "PROVISIONAL",
+          "provenance": {
+            "source": "AO-I18N-008A original editorial Polish UI draft",
+            "edition": "review only",
+            "revision": "008a",
+            "rights": "UNVERIFIED"
+          }
+        },
+        "communion": {
+          "text": "Komunia",
+          "status": "PROVISIONAL",
+          "provenance": {
+            "source": "AO-I18N-008A original editorial Polish UI draft",
+            "edition": "review only",
+            "revision": "008a",
+            "rights": "UNVERIFIED"
+          }
+        },
+        "postcommunion": {
+          "text": "Modlitwa po Komunii",
+          "status": "PROVISIONAL",
+          "provenance": {
+            "source": "AO-I18N-008A original editorial Polish UI draft",
+            "edition": "review only",
+            "revision": "008a",
+            "rights": "UNVERIFIED"
+          }
+        },
+        "lastgospel": {
+          "text": "Ostatnia Ewangelia",
+          "status": "PROVISIONAL",
+          "provenance": {
+            "source": "AO-I18N-008A original editorial Polish UI draft",
+            "edition": "review only",
+            "revision": "008a",
+            "rights": "UNVERIFIED"
+          }
+        },
+        "blessing": {
+          "text": "Błogosławieństwo",
+          "status": "PROVISIONAL",
+          "provenance": {
+            "source": "AO-I18N-008A original editorial Polish UI draft",
+            "edition": "review only",
+            "revision": "008a",
+            "rights": "UNVERIFIED"
+          }
+        },
+        "missing": {
+          "text": "Brak tekstu",
+          "status": "PROVISIONAL",
+          "provenance": {
+            "source": "AO-I18N-008A original editorial Polish UI draft",
+            "edition": "review only",
+            "revision": "008a",
+            "rights": "UNVERIFIED"
+          }
+        },
+        "unverified": {
+          "text": "Niezweryfikowane",
+          "status": "PROVISIONAL",
+          "provenance": {
+            "source": "AO-I18N-008A original editorial Polish UI draft",
+            "edition": "review only",
+            "revision": "008a",
+            "rights": "UNVERIFIED"
+          }
+        }
+      }
+    },
+    {
+      "schema": "AO_LOCALE_PACKAGE_V1",
+      "module": "prayer-draft",
+      "kind": "ui",
+      "language": "pl",
+      "version": "008a",
+      "entries": {
+        "prayer": {
+          "text": "Modlitwa",
+          "status": "PROVISIONAL",
+          "provenance": {
+            "source": "AO-I18N-008A original editorial Polish UI draft",
+            "edition": "review only",
+            "revision": "008a",
+            "rights": "UNVERIFIED"
+          }
+        },
+        "prayers": {
+          "text": "Modlitwy",
+          "status": "PROVISIONAL",
+          "provenance": {
+            "source": "AO-I18N-008A original editorial Polish UI draft",
+            "edition": "review only",
+            "revision": "008a",
+            "rights": "UNVERIFIED"
+          }
+        },
+        "morning": {
+          "text": "Modlitwy poranne",
+          "status": "PROVISIONAL",
+          "provenance": {
+            "source": "AO-I18N-008A original editorial Polish UI draft",
+            "edition": "review only",
+            "revision": "008a",
+            "rights": "UNVERIFIED"
+          }
+        },
+        "evening": {
+          "text": "Modlitwy wieczorne",
+          "status": "PROVISIONAL",
+          "provenance": {
+            "source": "AO-I18N-008A original editorial Polish UI draft",
+            "edition": "review only",
+            "revision": "008a",
+            "rights": "UNVERIFIED"
+          }
+        },
+        "angelus": {
+          "text": "Anioł Pański",
+          "status": "PROVISIONAL",
+          "provenance": {
+            "source": "AO-I18N-008A original editorial Polish UI draft",
+            "edition": "review only",
+            "revision": "008a",
+            "rights": "UNVERIFIED"
+          }
+        },
+        "reginacaeli": {
+          "text": "Królowo nieba",
+          "status": "PROVISIONAL",
+          "provenance": {
+            "source": "AO-I18N-008A original editorial Polish UI draft",
+            "edition": "review only",
+            "revision": "008a",
+            "rights": "UNVERIFIED"
+          }
+        },
+        "rosary": {
+          "text": "Różaniec",
+          "status": "PROVISIONAL",
+          "provenance": {
+            "source": "AO-I18N-008A original editorial Polish UI draft",
+            "edition": "review only",
+            "revision": "008a",
+            "rights": "UNVERIFIED"
+          }
+        },
+        "joyful": {
+          "text": "Tajemnice radosne",
+          "status": "PROVISIONAL",
+          "provenance": {
+            "source": "AO-I18N-008A original editorial Polish UI draft",
+            "edition": "review only",
+            "revision": "008a",
+            "rights": "UNVERIFIED"
+          }
+        },
+        "sorrowful": {
+          "text": "Tajemnice bolesne",
+          "status": "PROVISIONAL",
+          "provenance": {
+            "source": "AO-I18N-008A original editorial Polish UI draft",
+            "edition": "review only",
+            "revision": "008a",
+            "rights": "UNVERIFIED"
+          }
+        },
+        "glorious": {
+          "text": "Tajemnice chwalebne",
+          "status": "PROVISIONAL",
+          "provenance": {
+            "source": "AO-I18N-008A original editorial Polish UI draft",
+            "edition": "review only",
+            "revision": "008a",
+            "rights": "UNVERIFIED"
+          }
+        },
+        "bead": {
+          "text": "Paciorek",
+          "status": "PROVISIONAL",
+          "provenance": {
+            "source": "AO-I18N-008A original editorial Polish UI draft",
+            "edition": "review only",
+            "revision": "008a",
+            "rights": "UNVERIFIED"
+          }
+        },
+        "decade": {
+          "text": "Dziesiątka",
+          "status": "PROVISIONAL",
+          "provenance": {
+            "source": "AO-I18N-008A original editorial Polish UI draft",
+            "edition": "review only",
+            "revision": "008a",
+            "rights": "UNVERIFIED"
+          }
+        },
+        "intentions": {
+          "text": "Intencje",
+          "status": "PROVISIONAL",
+          "provenance": {
+            "source": "AO-I18N-008A original editorial Polish UI draft",
+            "edition": "review only",
+            "revision": "008a",
+            "rights": "UNVERIFIED"
+          }
+        },
+        "scriptural": {
+          "text": "Biblijny",
+          "status": "PROVISIONAL",
+          "provenance": {
+            "source": "AO-I18N-008A original editorial Polish UI draft",
+            "edition": "review only",
+            "revision": "008a",
+            "rights": "UNVERIFIED"
+          }
+        },
+        "litany": {
+          "text": "Litania",
+          "status": "PROVISIONAL",
+          "provenance": {
+            "source": "AO-I18N-008A original editorial Polish UI draft",
+            "edition": "review only",
+            "revision": "008a",
+            "rights": "UNVERIFIED"
+          }
+        },
+        "novena": {
+          "text": "Nowenna",
+          "status": "PROVISIONAL",
+          "provenance": {
+            "source": "AO-I18N-008A original editorial Polish UI draft",
+            "edition": "review only",
+            "revision": "008a",
+            "rights": "UNVERIFIED"
+          }
+        },
+        "devotions": {
+          "text": "Nabożeństwa",
+          "status": "PROVISIONAL",
+          "provenance": {
+            "source": "AO-I18N-008A original editorial Polish UI draft",
+            "edition": "review only",
+            "revision": "008a",
+            "rights": "UNVERIFIED"
+          }
+        },
+        "firstfriday": {
+          "text": "Pierwszy piątek",
+          "status": "PROVISIONAL",
+          "provenance": {
+            "source": "AO-I18N-008A original editorial Polish UI draft",
+            "edition": "review only",
+            "revision": "008a",
+            "rights": "UNVERIFIED"
+          }
+        },
+        "firstsaturday": {
+          "text": "Pierwsza sobota",
+          "status": "PROVISIONAL",
+          "provenance": {
+            "source": "AO-I18N-008A original editorial Polish UI draft",
+            "edition": "review only",
+            "revision": "008a",
+            "rights": "UNVERIFIED"
+          }
+        },
+        "adoration": {
+          "text": "Adoracja",
+          "status": "PROVISIONAL",
+          "provenance": {
+            "source": "AO-I18N-008A original editorial Polish UI draft",
+            "edition": "review only",
+            "revision": "008a",
+            "rights": "UNVERIFIED"
+          }
+        },
+        "thanksgiving": {
+          "text": "Dziękczynienie",
+          "status": "PROVISIONAL",
+          "provenance": {
+            "source": "AO-I18N-008A original editorial Polish UI draft",
+            "edition": "review only",
+            "revision": "008a",
+            "rights": "UNVERIFIED"
+          }
+        },
+        "examination": {
+          "text": "Rachunek sumienia",
+          "status": "PROVISIONAL",
+          "provenance": {
+            "source": "AO-I18N-008A original editorial Polish UI draft",
+            "edition": "review only",
+            "revision": "008a",
+            "rights": "UNVERIFIED"
+          }
+        },
+        "confession": {
+          "text": "Spowiedź",
+          "status": "PROVISIONAL",
+          "provenance": {
+            "source": "AO-I18N-008A original editorial Polish UI draft",
+            "edition": "review only",
+            "revision": "008a",
+            "rights": "UNVERIFIED"
+          }
+        },
+        "contrition": {
+          "text": "Żal za grzechy",
+          "status": "PROVISIONAL",
+          "provenance": {
+            "source": "AO-I18N-008A original editorial Polish UI draft",
+            "edition": "review only",
+            "revision": "008a",
+            "rights": "UNVERIFIED"
+          }
+        },
+        "spiritualcommunion": {
+          "text": "Komunia duchowa",
+          "status": "PROVISIONAL",
+          "provenance": {
+            "source": "AO-I18N-008A original editorial Polish UI draft",
+            "edition": "review only",
+            "revision": "008a",
+            "rights": "UNVERIFIED"
+          }
+        }
+      }
+    },
+    {
+      "schema": "AO_LOCALE_PACKAGE_V1",
+      "module": "formation-draft",
+      "kind": "ui",
+      "language": "pl",
+      "version": "008a",
+      "entries": {
+        "bible": {
+          "text": "Biblia",
+          "status": "PROVISIONAL",
+          "provenance": {
+            "source": "AO-I18N-008A original editorial Polish UI draft",
+            "edition": "review only",
+            "revision": "008a",
+            "rights": "UNVERIFIED"
+          }
+        },
+        "scripture": {
+          "text": "Pismo Święte",
+          "status": "PROVISIONAL",
+          "provenance": {
+            "source": "AO-I18N-008A original editorial Polish UI draft",
+            "edition": "review only",
+            "revision": "008a",
+            "rights": "UNVERIFIED"
+          }
+        },
+        "history": {
+          "text": "Historia zbawienia",
+          "status": "PROVISIONAL",
+          "provenance": {
+            "source": "AO-I18N-008A original editorial Polish UI draft",
+            "edition": "review only",
+            "revision": "008a",
+            "rights": "UNVERIFIED"
+          }
+        },
+        "covenants": {
+          "text": "Przymierza",
+          "status": "PROVISIONAL",
+          "provenance": {
+            "source": "AO-I18N-008A original editorial Polish UI draft",
+            "edition": "review only",
+            "revision": "008a",
+            "rights": "UNVERIFIED"
+          }
+        },
+        "genealogy": {
+          "text": "Genealogia",
+          "status": "PROVISIONAL",
+          "provenance": {
+            "source": "AO-I18N-008A original editorial Polish UI draft",
+            "edition": "review only",
+            "revision": "008a",
+            "rights": "UNVERIFIED"
+          }
+        },
+        "typology": {
+          "text": "Typologia",
+          "status": "PROVISIONAL",
+          "provenance": {
+            "source": "AO-I18N-008A original editorial Polish UI draft",
+            "edition": "review only",
+            "revision": "008a",
+            "rights": "UNVERIFIED"
+          }
+        },
+        "parallel": {
+          "text": "Miejsca paralelne",
+          "status": "PROVISIONAL",
+          "provenance": {
+            "source": "AO-I18N-008A original editorial Polish UI draft",
+            "edition": "review only",
+            "revision": "008a",
+            "rights": "UNVERIFIED"
+          }
+        },
+        "book": {
+          "text": "Księga",
+          "status": "PROVISIONAL",
+          "provenance": {
+            "source": "AO-I18N-008A original editorial Polish UI draft",
+            "edition": "review only",
+            "revision": "008a",
+            "rights": "UNVERIFIED"
+          }
+        },
+        "chapter": {
+          "text": "Rozdział",
+          "status": "PROVISIONAL",
+          "provenance": {
+            "source": "AO-I18N-008A original editorial Polish UI draft",
+            "edition": "review only",
+            "revision": "008a",
+            "rights": "UNVERIFIED"
+          }
+        },
+        "verse": {
+          "text": "Werset",
+          "status": "PROVISIONAL",
+          "provenance": {
+            "source": "AO-I18N-008A original editorial Polish UI draft",
+            "edition": "review only",
+            "revision": "008a",
+            "rights": "UNVERIFIED"
+          }
+        },
+        "oldtestament": {
+          "text": "Stary Testament",
+          "status": "PROVISIONAL",
+          "provenance": {
+            "source": "AO-I18N-008A original editorial Polish UI draft",
+            "edition": "review only",
+            "revision": "008a",
+            "rights": "UNVERIFIED"
+          }
+        },
+        "newtestament": {
+          "text": "Nowy Testament",
+          "status": "PROVISIONAL",
+          "provenance": {
+            "source": "AO-I18N-008A original editorial Polish UI draft",
+            "edition": "review only",
+            "revision": "008a",
+            "rights": "UNVERIFIED"
+          }
+        },
+        "catechism": {
+          "text": "Katechizm",
+          "status": "PROVISIONAL",
+          "provenance": {
+            "source": "AO-I18N-008A original editorial Polish UI draft",
+            "edition": "review only",
+            "revision": "008a",
+            "rights": "UNVERIFIED"
+          }
+        },
+        "saints": {
+          "text": "Święci",
+          "status": "PROVISIONAL",
+          "provenance": {
+            "source": "AO-I18N-008A original editorial Polish UI draft",
+            "edition": "review only",
+            "revision": "008a",
+            "rights": "UNVERIFIED"
+          }
+        },
+        "saintlives": {
+          "text": "Żywoty świętych",
+          "status": "PROVISIONAL",
+          "provenance": {
+            "source": "AO-I18N-008A original editorial Polish UI draft",
+            "edition": "review only",
+            "revision": "008a",
+            "rights": "UNVERIFIED"
+          }
+        },
+        "fathers": {
+          "text": "Ojcowie Kościoła",
+          "status": "PROVISIONAL",
+          "provenance": {
+            "source": "AO-I18N-008A original editorial Polish UI draft",
+            "edition": "review only",
+            "revision": "008a",
+            "rights": "UNVERIFIED"
+          }
+        },
+        "catena": {
+          "text": "Katena",
+          "status": "PROVISIONAL",
+          "provenance": {
+            "source": "AO-I18N-008A original editorial Polish UI draft",
+            "edition": "review only",
+            "revision": "008a",
+            "rights": "UNVERIFIED"
+          }
+        },
+        "ask": {
+          "text": "Zapytaj Kościół",
+          "status": "PROVISIONAL",
+          "provenance": {
+            "source": "AO-I18N-008A original editorial Polish UI draft",
+            "edition": "review only",
+            "revision": "008a",
+            "rights": "UNVERIFIED"
+          }
+        },
+        "doctrine": {
+          "text": "Nauka wiary",
+          "status": "PROVISIONAL",
+          "provenance": {
+            "source": "AO-I18N-008A original editorial Polish UI draft",
+            "edition": "review only",
+            "revision": "008a",
+            "rights": "UNVERIFIED"
+          }
+        },
+        "sacraments": {
+          "text": "Sakramenty",
+          "status": "PROVISIONAL",
+          "provenance": {
+            "source": "AO-I18N-008A original editorial Polish UI draft",
+            "edition": "review only",
+            "revision": "008a",
+            "rights": "UNVERIFIED"
+          }
+        },
+        "commandments": {
+          "text": "Przykazania",
+          "status": "PROVISIONAL",
+          "provenance": {
+            "source": "AO-I18N-008A original editorial Polish UI draft",
+            "edition": "review only",
+            "revision": "008a",
+            "rights": "UNVERIFIED"
+          }
+        },
+        "virtues": {
+          "text": "Cnoty",
+          "status": "PROVISIONAL",
+          "provenance": {
+            "source": "AO-I18N-008A original editorial Polish UI draft",
+            "edition": "review only",
+            "revision": "008a",
+            "rights": "UNVERIFIED"
+          }
+        },
+        "spirituallife": {
+          "text": "Życie duchowe",
+          "status": "PROVISIONAL",
+          "provenance": {
+            "source": "AO-I18N-008A original editorial Polish UI draft",
+            "edition": "review only",
+            "revision": "008a",
+            "rights": "UNVERIFIED"
+          }
+        },
+        "apostolate": {
+          "text": "Apostolat",
+          "status": "PROVISIONAL",
+          "provenance": {
+            "source": "AO-I18N-008A original editorial Polish UI draft",
+            "edition": "review only",
+            "revision": "008a",
+            "rights": "UNVERIFIED"
+          }
+        },
+        "library": {
+          "text": "Biblioteka",
+          "status": "PROVISIONAL",
+          "provenance": {
+            "source": "AO-I18N-008A original editorial Polish UI draft",
+            "edition": "review only",
+            "revision": "008a",
+            "rights": "UNVERIFIED"
+          }
+        }
+      }
+    },
+    {
+      "schema": "AO_LOCALE_PACKAGE_V1",
+      "module": "explore-draft",
+      "kind": "ui",
+      "language": "pl",
+      "version": "008a",
+      "entries": {
+        "map": {
+          "text": "Mapa",
+          "status": "PROVISIONAL",
+          "provenance": {
+            "source": "AO-I18N-008A original editorial Polish UI draft",
+            "edition": "review only",
+            "revision": "008a",
+            "rights": "UNVERIFIED"
+          }
+        },
+        "churches": {
+          "text": "Kościoły",
+          "status": "PROVISIONAL",
+          "provenance": {
+            "source": "AO-I18N-008A original editorial Polish UI draft",
+            "edition": "review only",
+            "revision": "008a",
+            "rights": "UNVERIFIED"
+          }
+        },
+        "chapels": {
+          "text": "Kaplice",
+          "status": "PROVISIONAL",
+          "provenance": {
+            "source": "AO-I18N-008A original editorial Polish UI draft",
+            "edition": "review only",
+            "revision": "008a",
+            "rights": "UNVERIFIED"
+          }
+        },
+        "masslocations": {
+          "text": "Miejsca odprawiania Mszy",
+          "status": "PROVISIONAL",
+          "provenance": {
+            "source": "AO-I18N-008A original editorial Polish UI draft",
+            "edition": "review only",
+            "revision": "008a",
+            "rights": "UNVERIFIED"
+          }
+        },
+        "nearby": {
+          "text": "W pobliżu",
+          "status": "PROVISIONAL",
+          "provenance": {
+            "source": "AO-I18N-008A original editorial Polish UI draft",
+            "edition": "review only",
+            "revision": "008a",
+            "rights": "UNVERIFIED"
+          }
+        },
+        "search": {
+          "text": "Szukaj",
+          "status": "PROVISIONAL",
+          "provenance": {
+            "source": "AO-I18N-008A original editorial Polish UI draft",
+            "edition": "review only",
+            "revision": "008a",
+            "rights": "UNVERIFIED"
+          }
+        },
+        "filter": {
+          "text": "Filtruj",
+          "status": "PROVISIONAL",
+          "provenance": {
+            "source": "AO-I18N-008A original editorial Polish UI draft",
+            "edition": "review only",
+            "revision": "008a",
+            "rights": "UNVERIFIED"
+          }
+        },
+        "institute": {
+          "text": "Instytut",
+          "status": "PROVISIONAL",
+          "provenance": {
+            "source": "AO-I18N-008A original editorial Polish UI draft",
+            "edition": "review only",
+            "revision": "008a",
+            "rights": "UNVERIFIED"
+          }
+        },
+        "diocese": {
+          "text": "Diecezja",
+          "status": "PROVISIONAL",
+          "provenance": {
+            "source": "AO-I18N-008A original editorial Polish UI draft",
+            "edition": "review only",
+            "revision": "008a",
+            "rights": "UNVERIFIED"
+          }
+        },
+        "source": {
+          "text": "Źródło",
+          "status": "PROVISIONAL",
+          "provenance": {
+            "source": "AO-I18N-008A original editorial Polish UI draft",
+            "edition": "review only",
+            "revision": "008a",
+            "rights": "UNVERIFIED"
+          }
+        },
+        "directions": {
+          "text": "Wskazówki dojazdu",
+          "status": "PROVISIONAL",
+          "provenance": {
+            "source": "AO-I18N-008A original editorial Polish UI draft",
+            "edition": "review only",
+            "revision": "008a",
+            "rights": "UNVERIFIED"
+          }
+        },
+        "country": {
+          "text": "Kraj",
+          "status": "PROVISIONAL",
+          "provenance": {
+            "source": "AO-I18N-008A original editorial Polish UI draft",
+            "edition": "review only",
+            "revision": "008a",
+            "rights": "UNVERIFIED"
+          }
+        },
+        "region": {
+          "text": "Region",
+          "status": "PROVISIONAL",
+          "provenance": {
+            "source": "AO-I18N-008A original editorial Polish UI draft",
+            "edition": "review only",
+            "revision": "008a",
+            "rights": "UNVERIFIED"
+          }
+        },
+        "city": {
+          "text": "Miasto",
+          "status": "PROVISIONAL",
+          "provenance": {
+            "source": "AO-I18N-008A original editorial Polish UI draft",
+            "edition": "review only",
+            "revision": "008a",
+            "rights": "UNVERIFIED"
+          }
+        },
+        "verified": {
+          "text": "Zweryfikowane",
+          "status": "PROVISIONAL",
+          "provenance": {
+            "source": "AO-I18N-008A original editorial Polish UI draft",
+            "edition": "review only",
+            "revision": "008a",
+            "rights": "UNVERIFIED"
+          }
+        },
+        "unverified": {
+          "text": "Niezweryfikowane",
+          "status": "PROVISIONAL",
+          "provenance": {
+            "source": "AO-I18N-008A original editorial Polish UI draft",
+            "edition": "review only",
+            "revision": "008a",
+            "rights": "UNVERIFIED"
+          }
+        },
+        "lastchecked": {
+          "text": "Ostatnia weryfikacja",
+          "status": "PROVISIONAL",
+          "provenance": {
+            "source": "AO-I18N-008A original editorial Polish UI draft",
+            "edition": "review only",
+            "revision": "008a",
+            "rights": "UNVERIFIED"
+          }
+        }
+      }
+    }
+  ]
+}
