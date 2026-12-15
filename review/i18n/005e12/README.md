@@ -1,0 +1,9 @@
+# AO-I18N-005E12 — Targeted textual qualification
+
+Review-only, 15 December 2026. Sixteen Ordinary cue proposals (13 previously held, three flagged candidates) and 12 Proper conclusion proposals across Christmas Vigil and the three Christmas Masses. One cue retains the existing words and separates the threefold fault. Two shared doxology variants receive an explicit minimal editorial draft restoring tecum correspondence. This is a proposed correction, not a historical transcription or release approval. Existing source witnesses remain intact, including the 286 previously mapped native review records. Independent historical evidence includes the 1962 Lefebvre Missal, printed p.36 (parsed text read, screenshot unavailable). All source rights and editorial approvals remain pending.
+
+Native comparison sheet now has an isolated editorial section with exact original/proposed wording, source references and donor Latin. The selected form and sequence are checked; absent Ordinary references remain separately labelled. No canonical text, gesture, reader or ceremonial data modified. Exact 005E11 baseline; only es-source-review.mjs and offline-worker.js changed. Complete reproducible builder and focused tests are delivered in the conversation kit; not committed here in full. 
+
+320/320 focused checks passed in eight actual-module synthetic DOM contexts. All 16 Ordinary and 12 ending draft identities reached. 468 offline hashes verified, byte-identical rebuild and archive integrity confirmed. Broader inherited regression was attempted but timed out; not requalified for this candidate. No browser/device, accessibility, service-worker install, rights or production approval. No deployment or new dependencies.
+
+Next: complete remaining textual holds, independent devotional witness review, and newer canonical donor reconciliation before activating approved Spanish text.
