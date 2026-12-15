@@ -1,0 +1,46 @@
+{
+  "phase": "008D4",
+  "productionApproved": false,
+  "baselineSha256": "9bc9ab6ff30e8a5a7e4819d5450d1c77d8631bf048dc04feb8df1a62e60b52d0",
+  "candidate": {
+    "name": "Ad-Orientem-AO-I18N-008D4-review.zip",
+    "sha256": "c1fa8d880bf62d03d5d14cb00189d4fd2302d62e95a899ec50569c29d6028096"
+  },
+  "kit": {
+    "name": "AO-I18N-008D4-shared-texts-kit.zip",
+    "sha256": "81e8712c137d72bb5c9c39f7e9fe9251d100f2b15f5485f8826469dab62f000f",
+    "ledgerSha256": "b8701b5c2d3b6fc078a43caf55ebb08f91538a758efd30604f250a147ba52123",
+    "testSha256": "85502ac908f4e77dd92fb4039f6a475274f90211ab664ef6c11f924be5b6e3be",
+    "resultsSha256": "da1a853d509ebf7af9adda7201b2331072458c4f9100d9ebaa7f999126b5326a"
+  },
+  "coverage": {
+    "prefaceDistinctLatinPayloads": 13,
+    "prefaceFormSpecificRows": 210,
+    "requiemCueVariants": 5,
+    "aspergesVidiAquamExactPairs": 18,
+    "leonineUnits": 7,
+    "canonEditorialOnly": 6
+  },
+  "changedFiles": {
+    "app/offline-worker.js": "5de510a91a810a060bb8bc5a8a9230d95b8f85a510b4fb37d54d3b457ec26df5",
+    "app/src/mass/mass-reader.js": "ee7fd01da445a14ebac3d18ba1379bb407778b9e77bb3ba7c22388f5cce04ba9"
+  },
+  "addedFiles": {
+    "app/src/mass/pl-shared-preview.mjs": "22e61a8a7ffbbef0fc230f8ded33764f1fd3677b4427f258d382b9a9a03027e8"
+  },
+  "unchangedArchiveFiles": 523,
+  "qualification": {
+    "static": 1693,
+    "composition": 24993,
+    "total": 26686,
+    "failed": 0,
+    "nativeScenarios": 52,
+    "ENFRRegressionScenarios": 6,
+    "offlineInventory": 469,
+    "runtime": "Node v22.16.0 with minimal DOM shim",
+    "browser": "Not executed; previous navigation blocked",
+    "serviceWorker": "Not executed"
+  },
+  "scope": "Original provisional editorial translations, exact matches only. All Preface payloads currently present, not full 1962 corpus. Existing source conflicts unchanged. Conditional Canon fragments available only in editorial review sheet; no splice or seasonal selection activated. Preparation, thanksgiving and absolution pending. No changes to canonical data or production. Full source patch and results supplied in chat kit; GitHub manifest only.",
+  "next": "Daily Proper source and slot inventory, Advent/Christmas pilot, remaining shared prayers; preserve variant identity and explicit missing states."
+}
