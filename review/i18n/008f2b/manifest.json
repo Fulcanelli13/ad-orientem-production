@@ -1,0 +1,38 @@
+{
+  "phase": "008F2B",
+  "productionApproved": false,
+  "baseline": "008F1",
+  "applicationChanged": false,
+  "coverage": {
+    "narrativesWithFirstPassContentAlignment": 1,
+    "totalNarratives": 4,
+    "John": {
+      "textTurns": 100,
+      "explicitMarkers": 98,
+      "narratorTurns": 51,
+      "ChristTurns": 15,
+      "otherSpeakerTurns": 34,
+      "crossLinePolishTurns": 12,
+      "editorialIssueTurns": 6,
+      "otherReviewedTurns": 94,
+      "deathPause": 1
+    }
+  },
+  "qualification": {
+    "sourcePartitionAndPairChecks": 440,
+    "modelChecks": 3439,
+    "total": 3879,
+    "failed": 0,
+    "runtime": "JavaScript connector execution; reusable Node test committed, not separately executed in Node",
+    "browser": "not executed",
+    "nativeReader": "not integrated"
+  },
+  "decisions": [
+    "Text correspondence assessed at speech-turn level, not individual verse level.",
+    "Explicit source role attribution preserved, initial and post-pause prose assigned to narrator after review. Continuations across Polish line breaks preserve previous role.",
+    "Review model exposes three posture sections, 101 cursor positions, Latin-first and parallel-column presentation metadata, explicit manual resume. Missal seek is permitted for reference; not equivalent to completing LIVE liturgy.",
+    "Timer events never advance the review model. No inferred Schola allocation.",
+    "No source text redistributed; rights unqualified. The six flagged turns and all other turns remain provisional."
+  ],
+  "next": "008F2C reconcile Matthew, Mark and Luke role-span mismatches and edition selection; separately qualify source defects and native Mass handoffs. Integrate only after canonical and rights gates."
+}
