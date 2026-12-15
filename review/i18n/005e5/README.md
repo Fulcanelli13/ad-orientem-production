@@ -1,0 +1,11 @@
+# AO-I18N-005E5 — Christmas Vigil and shared doxology review
+
+15 December 2026. Review only. No production approval.
+
+The Christmas Vigil (24 December 2026, Sancti/12-24, index 0) now has a complete 15-paragraph source review packet. Exact donor archive inspected locally; Proper SHA256 1b840f37da6d107b9d0440527316b05e9f310327f2a0024132b687e827f662cd. Low and Sung paragraph IDs, Latin texts and speaker assignments retained. Spanish and Latin source files acquired at resolver revision 126a07f91ede04664108abb6fb20ace3f4de14b9, together with the linked Latin Gospel from Sancti/03-19. Reused the previous scoped alias resolver. Introit Gloria Patri is expanded independently of the omitted Mass Gloria; Credo remains omitted. Secret conclusion and Amen separated. Common Preface comparison matches donor text, but donor canonical status remains WITHHELD; no Preface selection authorized.
+
+15/15 Latin digest matches; nine source candidates, six specific holds (three doxologies, Epistle semantic comparison, Gradual spelling, Preface canonical hold). 292/292 final structural assertions passed in isolated JavaScript. Initial harness concatenated module scopes and hit duplicate splitAmen identifier; corrected harness to inject imported functions in separate module scope, then executed successfully. Actual Node/browser qualification not performed.
+
+Cross-form doxology ledger covers five composed formularies and 15 Collect/Secret/Postcommunion occurrences. Four distinct source endings: Qui vivis (1), Per Dominum (2), Qui tecum (6), Per eumdem (6). Twelve occurrences share two Spanish witness variants that omit explicit Latin tecum (contigo). The other three still require normal editorial review. No generated correction or source rewriting; acquire independent historic witness or document editorial correction. The original source line references are retained.
+
+Cumulative Proper review: 5/8 acquired formularies composed; 75 paragraphs, 54 source candidates and 21 specifically held, 73 Latin alignments (two unresolved Advent IV). Zero approved. Dawn commemorations, Last Gospel and Christmas Canon variants remain held; no claim of reconciliation. Next: three Ember Day formularies and independent doxology source recovery, then reader consolidation. No application changes, deployment, dependencies or expenditure.
