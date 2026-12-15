@@ -1,0 +1,68 @@
+{
+  "productionApproved": false,
+  "status": "SOURCE_SECTIONS_LOCATED_NOT_INTEGRATED",
+  "source": "DivinumOfficium/divinum-officium",
+  "gaps": [
+    {
+      "celebration": "Advent Ember Wednesday",
+      "date": "2026-12-16",
+      "path": "Tempora/Adv3-3.txt",
+      "latinBlob": "bf00640c4231aa6382e1fd18ea3fa2a650559e5b",
+      "polishBlob": "012157eaea27186732a685ba8d41827aec1c4587",
+      "sections": [
+        "LectioL1",
+        "GradualeL1",
+        "OratioL1"
+      ],
+      "lessonReferences": [
+        "Is 2:2-5"
+      ],
+      "nativeDefect": "Native payload has only the later lesson; first lesson sequence missing."
+    },
+    {
+      "celebration": "Advent Ember Saturday",
+      "date": "2026-12-19",
+      "path": "Tempora/Adv3-6.txt",
+      "latinBlob": "6abd2214a11f0ed3ec809ed586ee4f1005c80321",
+      "polishBlob": "0ab7c623cfe60f1b438fb4dc6997e61cfc7327f1",
+      "sections": [
+        "LectioL1",
+        "GradualeL1",
+        "OratioL1",
+        "LectioL2",
+        "GradualeL2",
+        "OratioL2",
+        "LectioL3",
+        "GradualeL3",
+        "OratioL3",
+        "LectioL4",
+        "GradualeL4",
+        "OratioL4",
+        "LectioL5",
+        "OratioL5"
+      ],
+      "lessonReferences": [
+        "Is 19:20-22",
+        "Is 35:1-7",
+        "Is 40:9-11",
+        "Is 45:1-8",
+        "Latin cross-reference @Tempora/093-6; resolve dependency before import"
+      ],
+      "nativeDefect": "Native payload only exposes final epistle. Full long-form sequence and permitted short form require separate qualification."
+    },
+    {
+      "celebration": "Christmas Dawn",
+      "date": "2026-12-25",
+      "path": "Sancti/12-25m2.txt",
+      "latinBlob": "e9c7579c692cee14c9f3e4d8e5b31b07eea52a43",
+      "polishBlob": "62c309e3e75311559e90da8829090b34e06db716",
+      "sections": [
+        "Commemoratio Oratio",
+        "Commemoratio Secreta",
+        "Commemoratio Postcommunio"
+      ],
+      "nativeDefect": "Native Dawn payload lists no commemorations; source has three St Anastasia sections."
+    }
+  ],
+  "note": "Pinned blob sections inspected in both languages; no upstream prayer text copied. Source rights and 1962 applicability require independent qualification. Do not inject missing slots via translation overlay."
+}
