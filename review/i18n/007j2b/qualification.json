@@ -1,0 +1,795 @@
+{
+  "status": "REVIEW_ONLY",
+  "productionApproved": false,
+  "canOpenLiveSession": false,
+  "pins": {
+    "principal": {
+      "path": "review/i18n/007l/christmas-resolver-batch-c.json",
+      "blob": "4489b5a06d0a8687e5f425c9239c73d72829b0dc"
+    },
+    "options": {
+      "path": "review/i18n/007l/christmas-options-batch-b.json",
+      "blob": "c310a0bf1f22592e35e7d736f41bbbcc796d9af1"
+    },
+    "advent": {
+      "path": "review/i18n/007l/it-advent-iv-preface-repair.v1.json",
+      "blob": "3ed693d64c902abc492872e42db92ce03a6ff68e"
+    },
+    "dawn": {
+      "path": "review/i18n/007l/it-dawn-commemoration-review.v1.json",
+      "blob": "1905cd46f58cefce1b093f09f8a7416635b93607"
+    },
+    "pt": {
+      "path": "review/i18n/007j/pt-christmas-proper-review.json",
+      "blob": "c4ea8bc44e1c724eeccf7fc321dbd59b9ff1a69c"
+    }
+  },
+  "results": {
+    "checks": 127,
+    "rejections": 102,
+    "rows": [
+      {
+        "id": "tempora:Adv4-0:1:v",
+        "principal": 10,
+        "secondary": 0,
+        "repairs": 0,
+        "normalLastGospel": null,
+        "canonVariant": null,
+        "gesture": null
+      },
+      {
+        "id": "sancti:12-24:1:v",
+        "principal": 10,
+        "secondary": 0,
+        "repairs": 0,
+        "normalLastGospel": null,
+        "canonVariant": null,
+        "gesture": null
+      },
+      {
+        "id": "sancti:12-25m1:1:w",
+        "principal": 10,
+        "secondary": 0,
+        "repairs": 0,
+        "normalLastGospel": null,
+        "canonVariant": "NIGHT",
+        "gesture": null
+      },
+      {
+        "id": "sancti:12-25m2:1:w",
+        "principal": 10,
+        "secondary": 3,
+        "repairs": 0,
+        "normalLastGospel": null,
+        "canonVariant": "DAY",
+        "gesture": null
+      },
+      {
+        "id": "sancti:12-25m3:1:w",
+        "principal": 10,
+        "secondary": 0,
+        "repairs": 1,
+        "normalLastGospel": false,
+        "canonVariant": "DAY",
+        "gesture": "ANCHOR_VERIFIED_NOT_MOUNTED"
+      }
+    ],
+    "actualRetainedResolverPayloads": 5,
+    "principalMatches": 50,
+    "secondaryCandidates": 3,
+    "nativeReaderReplays": 0,
+    "approvedTexts": 0
+  },
+  "sidecars": [
+    {
+      "id": "tempora:Adv4-0:1:v",
+      "date": "2026-12-20",
+      "formularyIndex": 0,
+      "status": "REVIEW_ONLY",
+      "productionApproved": false,
+      "canOpenLiveSession": false,
+      "canRenderAsReading": false,
+      "slots": [
+        {
+          "slot": "INTROIT",
+          "latin": "Isa 45:8\n℣. Roráte, cœli, désuper, et nubes pluant justum: aperiátur terra, et gérminet Salvatórem\nPs 18:2\nCœli enárrant glóriam Dei: et ópera mánuum ejus annúntiat firmaméntum.\nGlória Patri, et Fílio, et Spirítui Sancto. Sicut erat in princípio, et nunc, et semper, et in sǽcula sæculórum. Amen.\n℣. Roráte, cœli, désuper, et nubes pluant justum: aperiátur terra, et gérminet Salvatórem",
+          "pt": "Derramai, ó céus, o orvalho do alto, e as nuvens chovam o Justo; abra-se a terra e germine o Salvador.\nOs céus narram a glória de Deus, e o firmamento anuncia as obras das suas mãos.\nGlória ao Pai, e ao Filho, e ao Espírito Santo. Como era no princípio, agora e sempre, e por todos os séculos dos séculos. Ámen.\nDerramai, ó céus, o orvalho do alto, e as nuvens chovam o Justo; abra-se a terra e germine o Salvador.",
+          "conclusion": null,
+          "authoritative": false,
+          "canRenderAsReading": false
+        },
+        {
+          "slot": "COLLECT_SET",
+          "latin": "Excita, quǽsumus, Dómine, poténtiam tuam, et veni: et magna nobis virtúte succúrre; ut per auxílium grátiæ tuæ, quod nostra peccáta præpédiunt, indulgéntia tuæ propitiatiónis accéleret:\nQui vivis et regnas cum Deo Patre in unitáte Spíritus Sancti, Deus, per ómnia sǽcula sæculórum. Amen.",
+          "pt": "Despertai, Vos suplicamos, Senhor, o vosso poder e vinde; socorrei-nos com grande força, para que, pelo auxílio da vossa graça, a indulgência da vossa misericórdia apresse aquilo que os nossos pecados retardam:",
+          "conclusion": {
+            "key": "QUI_VIVIS",
+            "latin": "Qui vivis et regnas cum Deo Patre in unitáte Spíritus Sancti, Deus, per ómnia sǽcula sæculórum. Amen.",
+            "pt": "Vós que viveis e reinais com Deus Pai na unidade do Espírito Santo, Deus, por todos os séculos dos séculos.",
+            "amen": "Ámen."
+          },
+          "authoritative": false,
+          "canRenderAsReading": false
+        },
+        {
+          "slot": "EPISTLE_OR_LESSON",
+          "latin": "Léctio Epístolæ beáti Pauli Apóstoli ad Corínthios\n1 Cor 4:1-5\nFratres: Sic nos exístimet homo ut minístros Christi, et dispensatóres mysteriórum Dei. Hic jam quǽritur inter dispensatóres, ut fidélis quis inveniátur. Mihi autem pro mínimo est, ut a vobis júdicer aut ab humáno die: sed neque meípsum júdico. Nihil enim mihi cónscius sum: sed non in hoc justificátus sum: qui autem júdicat me, Dóminus est. Ítaque nolíte ante tempus judicáre, quoadúsque véniat Dóminus: qui et illuminábit abscóndita tenebrárum, et manifestábit consília córdium: et tunc laus erit unicúique a Deo.",
+          "pt": "Lição da Epístola do bem-aventurado Apóstolo São Paulo aos Coríntios.\nIrmãos: Considere-nos cada um como ministros de Cristo e dispensadores dos mistérios de Deus. Ora, o que se requer dos dispensadores é que cada um seja encontrado fiel. Pouco me importa ser julgado por vós ou por um tribunal humano; nem eu mesmo me julgo. De nada me acusa a consciência, mas nem por isso estou justificado: quem me julga é o Senhor. Não julgueis, pois, antes do tempo, até que venha o Senhor, que iluminará os segredos das trevas e manifestará os desígnios dos corações; então cada um receberá de Deus o seu louvor.",
+          "conclusion": null,
+          "authoritative": false,
+          "canRenderAsReading": false
+        },
+        {
+          "slot": "GRADUAL",
+          "latin": "Ps 144:18; 144:21\nPrope est Dóminus ómnibus invocántibus eum: ómnibus, qui ínvocant eum in veritáte.\n℣. Laudem Dómini loquétur os meum: et benedícat omnis caro nomen sanctum ejus. Allelúja, allelúja,\n℣. Veni, Dómine, et noli tardáre: reláxa facínora plebis tuæ Israël. Allelúja.",
+          "pt": "O Senhor está próximo de todos os que O invocam, de todos os que O invocam na verdade.\n℣. A minha boca proclame o louvor do Senhor, e toda a carne bendiga o seu santo nome. Aleluia, aleluia.\n℣. Vinde, Senhor, e não tardeis; perdoai os crimes do vosso povo Israel. Aleluia.",
+          "conclusion": null,
+          "authoritative": false,
+          "canRenderAsReading": false
+        },
+        {
+          "slot": "GOSPEL",
+          "latin": "Sequéntia ✠ sancti Evangélii secundum Lucam\nLuc 3:1-6\nAnno quintodécimo impérii Tibérii Cǽsaris, procuránte Póntio Piláto Judǽam, tetrárcha autem Galilǽæ Heróde, Philíppo autem fratre ejus tetrárcha Iturǽæ et Trachonítidis regionis, et Lysánia Abilínæ tetrárcha, sub princípibus sacerdotum Anna et Cáipha: factum est verbum Domini super Joannem, Zacharíæ filium, in deserto. Et venit in omnem regiónem Jordánis, prǽdicans baptísmum pæniténtiæ in remissiónem peccatórum, sicut scriptum est in libro sermónum Isaíæ Prophétæ: Vox clamántis in desérto: Paráte viam Dómini: rectas fácite sémitas ejus: omnis vallis implébitur: et omnis mons et collis humiliábitur: et erunt prava in dirécta, et áspera in vias planas: et vidébit omnis caro salutáre Dei.",
+          "pt": "Continuação ✠ do santo Evangelho segundo São Lucas.\nNo décimo quinto ano do império de Tibério César, sendo Pôncio Pilatos governador da Judeia, Herodes tetrarca da Galileia, Filipe, seu irmão, tetrarca da Itureia e da região de Traconítide, e Lisânias tetrarca da Abilínia, sob os sumos sacerdotes Anás e Caifás, foi dirigida a palavra de Deus a João, filho de Zacarias, no deserto. E percorreu toda a região do Jordão, pregando o baptismo de penitência para a remissão dos pecados, como está escrito no livro das palavras do profeta Isaías: Voz do que clama no deserto: Preparai o caminho do Senhor, endireitai as suas veredas; todo o vale será cheio, todo o monte e colina serão abaixados; os caminhos tortuosos serão endireitados e os ásperos aplanados; e toda a carne verá a salvação de Deus.",
+          "conclusion": null,
+          "authoritative": false,
+          "canRenderAsReading": false
+        },
+        {
+          "slot": "OFFERTORY",
+          "latin": "Luc 1:28\nAve, María, gratia plena; Dóminus tecum: benedícta tu in muliéribus, et benedíctus fructus ventris tui.",
+          "pt": "Ave, Maria, cheia de graça; o Senhor é convosco; bendita sois vós entre as mulheres, e bendito é o fruto do vosso ventre.",
+          "conclusion": null,
+          "authoritative": false,
+          "canRenderAsReading": false
+        },
+        {
+          "slot": "SECRET_SET",
+          "latin": "Sacrifíciis præséntibus, quǽsumus, Dómine, placátus inténde: ut et devotióni nostræ profíciant et salúti.\nPer Dóminum nostrum Iesum Christum, Fílium tuum: Qui tecum vivit et regnat in unitáte Spíritus Sancti, Deus, per ómnia sǽcula sæculórum. Amen.",
+          "pt": "Olhai benignamente, Vos suplicamos, Senhor, para estes sacrifícios, a fim de que aproveitem à nossa devoção e à nossa salvação.",
+          "conclusion": {
+            "key": "PER_DOMINUM",
+            "latin": "Per Dóminum nostrum Iesum Christum, Fílium tuum: Qui tecum vivit et regnat in unitáte Spíritus Sancti, Deus, per ómnia sǽcula sæculórum. Amen.",
+            "pt": "Por Nosso Senhor Jesus Cristo, vosso Filho, que convosco vive e reina na unidade do Espírito Santo, Deus, por todos os séculos dos séculos.",
+            "amen": "Ámen."
+          },
+          "authoritative": false,
+          "canRenderAsReading": false
+        },
+        {
+          "slot": "COMMUNION",
+          "latin": "Is 7:14\nEcce, Virgo concípiet et páriet fílium: et vocábitur nomen ejus Emmánuel.",
+          "pt": "Eis que a Virgem conceberá e dará à luz um filho, e o seu nome será chamado Emanuel.",
+          "conclusion": null,
+          "authoritative": false,
+          "canRenderAsReading": false
+        },
+        {
+          "slot": "POSTCOMMUNION_SET",
+          "latin": "Sumptis munéribus, quǽsumus, Dómine: ut, cum frequentatióne mystérii, crescat nostræ salútis efféctus.\nPer Dóminum nostrum Iesum Christum, Fílium tuum: Qui tecum vivit et regnat in unitáte Spíritus Sancti, Deus, per ómnia sǽcula sæculórum. Amen.",
+          "pt": "Recebidos os dons, Vos suplicamos, Senhor, que, pela frequente participação neste mistério, cresça o efeito da nossa salvação.",
+          "conclusion": {
+            "key": "PER_DOMINUM",
+            "latin": "Per Dóminum nostrum Iesum Christum, Fílium tuum: Qui tecum vivit et regnat in unitáte Spíritus Sancti, Deus, per ómnia sǽcula sæculórum. Amen.",
+            "pt": "Por Nosso Senhor Jesus Cristo, vosso Filho, que convosco vive e reina na unidade do Espírito Santo, Deus, por todos os séculos dos séculos.",
+            "amen": "Ámen."
+          },
+          "authoritative": false,
+          "canRenderAsReading": false
+        },
+        {
+          "slot": "PREFACE",
+          "latin": "de sanctissima Trinitate\n℣. Vere dignum et justum est, æquum et salutáre, nos tibi semper et ubíque grátias ágere: Dómine sancte, Pater omnípotens, ætérne Deus: Qui cum unigénito Fílio tuo et Spíritu Sancto unus es Deus, unus es Dóminus: non in uníus singularitáte persónæ, sed in uníus Trinitáte substántiæ. Quod enim de tua glória, revelánte te, crédimus, hoc de Fílio tuo, hoc de Spíritu Sancto sine differéntia discretiónis sentímus. Ut in confessióne veræ sempiternǽque Deitátis, et in persónis propríetas, et in esséntia únitas, et in majestáte adorétur æquálitas. Quam laudant Angeli atque Archángeli, Chérubim quoque ac Séraphim: qui non cessant clamáre cotídie, una voce dicéntes:",
+          "pt": "É verdadeiramente digno e justo, equitativo e salutar dar-Vos graças sempre e em toda a parte, Senhor santo, Pai omnipotente, Deus eterno: Vós que, com o vosso Filho Unigénito e o Espírito Santo, sois um só Deus e um só Senhor, não na singularidade de uma só pessoa, mas na Trindade de uma só substância. Pois aquilo que, por vossa revelação, cremos acerca da vossa glória, o mesmo sentimos acerca do vosso Filho e do Espírito Santo, sem diferença de distinção. De modo que, na confissão da verdadeira e eterna Divindade, se adore a propriedade das pessoas, a unidade da essência e a igualdade da majestade. A qual louvam os Anjos e os Arcanjos, os Querubins e os Serafins, que não cessam de clamar todos os dias, dizendo a uma só voz:",
+          "conclusion": null,
+          "authoritative": false,
+          "canRenderAsReading": false
+        }
+      ],
+      "commemoration": [],
+      "repairs": [],
+      "normalLastGospel": null,
+      "gesture": null,
+      "canonVariant": null,
+      "holds": [
+        "PRIOR_RESOLVER_REPLAY_ONLY_NOT_REEXECUTED",
+        "INDEPENDENT_LINGUISTIC_AND_LITURGICAL_REVIEW",
+        "SOURCE_RIGHTS_REVIEW",
+        "NATIVE_PRAYER_GROUP_BOUNDARY_QUALIFICATION",
+        "DAWN_COMMEMORATION_REPAIR",
+        "CHRISTMAS_DAY_LAST_GOSPEL_POLICY",
+        "NO_RUNTIME_SELECTION",
+        "NATIVE_CHRISTMAS_REPLAY_NOT_EXECUTED"
+      ]
+    },
+    {
+      "id": "sancti:12-24:1:v",
+      "date": "2026-12-24",
+      "formularyIndex": 0,
+      "status": "REVIEW_ONLY",
+      "productionApproved": false,
+      "canOpenLiveSession": false,
+      "canRenderAsReading": false,
+      "slots": [
+        {
+          "slot": "INTROIT",
+          "latin": "Exod 16:6; 16:7\n℣. Hódie sciétis, quia véniet Dóminus et salvábit nos: et mane vidébitis glóriam ejus.\nPs 23:1\nDómini est terra, et plenitúdo ejus: orbis terrárum, et univérsi, qui hábitant in eo.\nGlória Patri, et Fílio, et Spirítui Sancto. Sicut erat in princípio, et nunc, et semper, et in sǽcula sæculórum. Amen.\n℣. Hódie sciétis, quia véniet Dóminus et salvábit nos: et mane vidébitis glóriam ejus.",
+          "pt": "Hoje sabereis que o Senhor virá e nos salvará, e amanhã vereis a sua glória.\nDo Senhor é a terra e tudo quanto nela existe, o mundo e todos os que nele habitam.\nGlória ao Pai, e ao Filho, e ao Espírito Santo. Como era no princípio, agora e sempre, e por todos os séculos dos séculos. Ámen.\nHoje sabereis que o Senhor virá e nos salvará, e amanhã vereis a sua glória.",
+          "conclusion": null,
+          "authoritative": false,
+          "canRenderAsReading": false
+        },
+        {
+          "slot": "COLLECT_SET",
+          "latin": "Deus, qui nos redemptiónis nostræ ánnua exspectatióne lætíficas: præsta; ut Unigénitum tuum, quem Redemptórem læti suscípimus, veniéntem quoque Júdicem secúri videámus, Dóminum nostrum Jesum Christum, Fílium tuum:\nQui tecum vivit et regnat in unitáte Spíritus Sancti, Deus, per ómnia sǽcula sæculórum. Amen.",
+          "pt": "Ó Deus, que nos alegrais com a expectativa anual da nossa redenção, concedei que, recebendo com alegria como Redentor o vosso Unigénito, O vejamos também sem temor quando vier como Juiz, Nosso Senhor Jesus Cristo, vosso Filho:",
+          "conclusion": {
+            "key": "QUI_TECUM",
+            "latin": "Qui tecum vivit et regnat in unitáte Spíritus Sancti, Deus, per ómnia sǽcula sæculórum. Amen.",
+            "pt": "Que convosco vive e reina na unidade do Espírito Santo, Deus, por todos os séculos dos séculos.",
+            "amen": "Ámen."
+          },
+          "authoritative": false,
+          "canRenderAsReading": false
+        },
+        {
+          "slot": "EPISTLE_OR_LESSON",
+          "latin": "Lectio Epístolæ beati Pauli Apostoli ad Romános\nRom 1:1-6\nPaulus, servus Jesu Christi, vocátus Apóstolus, segregátus in Evangélium Dei, quod ante promíserat per Prophétas suos in Scriptúris sanctis de Fílio suo, qui factus est ei ex sémine David secúndum carnem: qui prædestinátus est Fílius Dei in virtúte secúndum spíritum sanctificatiónis ex resurrectióne mortuórum Jesu Christi, Dómini nostri: per quem accépimus grátiam, et apostolátum ad obœdiéndum fídei in ómnibus géntibus pro nómine ejus, in quibus estis et vos vocáti Jesu Christi, Dómini nostri.",
+          "pt": "Lição da Epístola do bem-aventurado Apóstolo São Paulo aos Romanos.\nPaulo, servo de Jesus Cristo, chamado a ser Apóstolo, separado para o Evangelho de Deus, que Ele antes prometera pelos seus Profetas nas Sagradas Escrituras, acerca de seu Filho, nascido da descendência de David segundo a carne, predestinado Filho de Deus em poder segundo o espírito de santificação, pela ressurreição dentre os mortos, Jesus Cristo, Nosso Senhor; por quem recebemos a graça e o apostolado, para a obediência da fé entre todas as nações, pelo seu nome, entre as quais estais também vós, chamados de Jesus Cristo, Nosso Senhor.",
+          "conclusion": null,
+          "authoritative": false,
+          "canRenderAsReading": false
+        },
+        {
+          "slot": "GRADUAL",
+          "latin": "Exod 16:6; 16:7\nHódie sciétis, quia véniet Dóminus et salvábit nos: et mane vidébitis glóriam ejus.\nPs 79:2-3\nQui regis Israël, inténde: qui dedúcis, velut ovem, Joseph: qui sedes super Chérubim, appáre coram Ephraim, Bénjamin, et Manásse.",
+          "pt": "Hoje sabereis que o Senhor virá e nos salvará, e amanhã vereis a sua glória.\nVós que regeis Israel, escutai; Vós que conduzis José como uma ovelha, Vós que estais sentado sobre os Querubins, manifestai-Vos diante de Efraim, Benjamim e Manassés.",
+          "conclusion": null,
+          "authoritative": false,
+          "canRenderAsReading": false
+        },
+        {
+          "slot": "GOSPEL",
+          "latin": "Sequéntia ✠ sancti Evangélii secúndum Matthǽum\nMatt 1:18-21\nCum esset desponsáta Mater Jesu María Joseph, ántequam convenírent, invénta est in útero habens de Spíritu Sancto. Joseph autem, vir ejus, cum esset justus et nollet eam tradúcere, vóluit occúlte dimíttere eam. Hæc autem eo cogitánte, ecce, Angelus Dómini appáruit in somnis ei, dicens: Joseph, fili David, noli timére accípere Maríam cónjugem tuam: quod enim in ea natum est, de Spíritu Sancto est. Páriet autem fílium, et vocábis nomen ejus Jesum: ipse enim salvum fáciet pópulum suum a peccátis eórum.",
+          "pt": "Continuação ✠ do santo Evangelho segundo São Mateus.\nEstando Maria, Mãe de Jesus, desposada com José, antes de viverem juntos, achou-se que tinha concebido do Espírito Santo. José, seu esposo, sendo justo e não querendo expô-la à infâmia, quis deixá-la secretamente. Enquanto assim pensava, eis que um Anjo do Senhor lhe apareceu em sonhos, dizendo: José, filho de David, não temas receber Maria, tua esposa, porque o que nela foi concebido é do Espírito Santo. Dará à luz um filho, e tu Lhe porás o nome de Jesus, porque Ele salvará o seu povo dos seus pecados.",
+          "conclusion": null,
+          "authoritative": false,
+          "canRenderAsReading": false
+        },
+        {
+          "slot": "OFFERTORY",
+          "latin": "Ps 23:7\nTóllite portas, principes, vestras: et elevámini, portæ æternáles, et introíbit Rex glóriæ.",
+          "pt": "Levantai, ó príncipes, as vossas portas, e erguei-vos, portas eternas, e entrará o Rei da glória.",
+          "conclusion": null,
+          "authoritative": false,
+          "canRenderAsReading": false
+        },
+        {
+          "slot": "SECRET_SET",
+          "latin": "Da nobis, quǽsumus, omnípotens Deus: ut, sicut adoránda Fílii tui natalítia prævenímus, sic ejus múnera capiámus sempitérna gaudéntes:\nQui tecum vivit et regnat in unitáte Spíritus Sancti, Deus, per ómnia sǽcula sæculórum. Amen.",
+          "pt": "Concedei-nos, Vos suplicamos, ó Deus omnipotente, que, assim como antecipamos o adorável nascimento do vosso Filho, assim recebamos com alegria os seus dons eternos:",
+          "conclusion": {
+            "key": "QUI_TECUM",
+            "latin": "Qui tecum vivit et regnat in unitáte Spíritus Sancti, Deus, per ómnia sǽcula sæculórum. Amen.",
+            "pt": "Que convosco vive e reina na unidade do Espírito Santo, Deus, por todos os séculos dos séculos.",
+            "amen": "Ámen."
+          },
+          "authoritative": false,
+          "canRenderAsReading": false
+        },
+        {
+          "slot": "COMMUNION",
+          "latin": "Isa 40:5\nRevelábitur glória Dómini: et vidébit omnis caro salutáre Dei nostri.",
+          "pt": "Revelar-se-á a glória do Senhor, e toda a carne verá a salvação do nosso Deus.",
+          "conclusion": null,
+          "authoritative": false,
+          "canRenderAsReading": false
+        },
+        {
+          "slot": "POSTCOMMUNION_SET",
+          "latin": "Da nobis, quǽsumus, Dómine: unigéniti Fílii tui recensíta nativitáte respiráre; cujus cœlésti mystério páscimur et potámur.\nPer eúndem Dóminum nostrum Iesum Christum, Fílium tuum: Qui tecum vivit et regnat in unitáte Spíritus Sancti, Deus, per ómnia sǽcula sæculórum. Amen.",
+          "pt": "Concedei-nos, Vos suplicamos, Senhor, que respiremos de alegria celebrando o nascimento do vosso Filho Unigénito, de cujo mistério celeste nos alimentamos e bebemos.",
+          "conclusion": {
+            "key": "PER_EUNDEM",
+            "latin": "Per eúndem Dóminum nostrum Iesum Christum, Fílium tuum: Qui tecum vivit et regnat in unitáte Spíritus Sancti, Deus, per ómnia sǽcula sæculórum. Amen.",
+            "pt": "Pelo mesmo Nosso Senhor Jesus Cristo, vosso Filho, que convosco vive e reina na unidade do Espírito Santo, Deus, por todos os séculos dos séculos.",
+            "amen": "Ámen."
+          },
+          "authoritative": false,
+          "canRenderAsReading": false
+        },
+        {
+          "slot": "PREFACE",
+          "latin": "Communis\n℣. Vere dignum et justum est, æquum et salutáre, nos tibi semper et ubíque grátias ágere: Dómine sancte, Pater omnípotens, ætérne Deus: per Christum, Dóminum nostrum. Per quem majestátem tuam laudant Angeli, adórant Dominatiónes, tremunt Potestátes. Cæli cælorúmque Virtútes ac beáta Séraphim sócia exsultatióne concélebrant. Cum quibus et nostras voces ut admítti jubeas, deprecámur, súpplici confessione dicéntes:",
+          "pt": "É verdadeiramente digno e justo, equitativo e salutar dar-Vos graças sempre e em toda a parte, Senhor santo, Pai omnipotente, Deus eterno: por Cristo, Nosso Senhor. Por Ele louvam a vossa majestade os Anjos, adoram-na as Dominações e tremem as Potestades. Os céus, as Virtudes dos céus e os bem-aventurados Serafins celebram-na em comum exultação. Suplicamos que Vos digneis admitir também as nossas vozes entre as suas, dizendo em humilde confissão:",
+          "conclusion": null,
+          "authoritative": false,
+          "canRenderAsReading": false
+        }
+      ],
+      "commemoration": [],
+      "repairs": [],
+      "normalLastGospel": null,
+      "gesture": null,
+      "canonVariant": null,
+      "holds": [
+        "PRIOR_RESOLVER_REPLAY_ONLY_NOT_REEXECUTED",
+        "INDEPENDENT_LINGUISTIC_AND_LITURGICAL_REVIEW",
+        "SOURCE_RIGHTS_REVIEW",
+        "NATIVE_PRAYER_GROUP_BOUNDARY_QUALIFICATION",
+        "DAWN_COMMEMORATION_REPAIR",
+        "CHRISTMAS_DAY_LAST_GOSPEL_POLICY",
+        "NO_RUNTIME_SELECTION",
+        "NATIVE_CHRISTMAS_REPLAY_NOT_EXECUTED"
+      ]
+    },
+    {
+      "id": "sancti:12-25m1:1:w",
+      "date": "2026-12-25",
+      "formularyIndex": 0,
+      "status": "REVIEW_ONLY",
+      "productionApproved": false,
+      "canOpenLiveSession": false,
+      "canRenderAsReading": false,
+      "slots": [
+        {
+          "slot": "INTROIT",
+          "latin": "Ps 2:7.\n℣. Dóminus dixit ad me: Fílius meus es tu, ego hódie génui te.\nPs 2:1\nQuare fremuérunt gentes: et pópuli meditáti sunt inánia?\nGlória Patri, et Fílio, et Spirítui Sancto. Sicut erat in princípio, et nunc, et semper, et in sǽcula sæculórum. Amen.\n℣. Dóminus dixit ad me: Fílius meus es tu, ego hódie génui te.",
+          "pt": "O Senhor disse-me: Tu és meu Filho, Eu hoje Te gerei.\nPorque bramaram as nações, e os povos meditaram coisas vãs?\nGlória ao Pai, e ao Filho, e ao Espírito Santo. Como era no princípio, agora e sempre, e por todos os séculos dos séculos. Ámen.\nO Senhor disse-me: Tu és meu Filho, Eu hoje Te gerei.",
+          "conclusion": null,
+          "authoritative": false,
+          "canRenderAsReading": false
+        },
+        {
+          "slot": "COLLECT_SET",
+          "latin": "Deus, qui hanc sacratíssimam noctem veri lúminis fecísti illustratióne claréscere: da, quǽsumus; ut, cujus lucis mystéria in terra cognóvimus, ejus quoque gáudiis in cœlo perfruámur:\nQui tecum vivit et regnat in unitáte Spíritus Sancti, Deus, per ómnia sǽcula sæculórum. Amen.",
+          "pt": "Ó Deus, que fizestes resplandecer esta noite santíssima com a claridade da verdadeira luz, concedei, Vos suplicamos, que, tendo conhecido na terra os mistérios dessa luz, gozemos também no céu das suas alegrias:",
+          "conclusion": {
+            "key": "QUI_TECUM",
+            "latin": "Qui tecum vivit et regnat in unitáte Spíritus Sancti, Deus, per ómnia sǽcula sæculórum. Amen.",
+            "pt": "Que convosco vive e reina na unidade do Espírito Santo, Deus, por todos os séculos dos séculos.",
+            "amen": "Ámen."
+          },
+          "authoritative": false,
+          "canRenderAsReading": false
+        },
+        {
+          "slot": "EPISTLE_OR_LESSON",
+          "latin": "Léctio Epístolæ beati Pauli Apóstoli ad Titum\nTit 2:11-15\nCaríssime: Appáruit grátia Dei Salvatóris nostri ómnibus homínibus, erúdiens nos, ut, abnegántes impietátem et sæculária desidéria, sóbrie et juste et pie vivámus in hoc sǽculo, exspectántes beátam spem et advéntum glóriæ magni Dei et Salvatóris nostri Jesu Christi: qui dedit semetípsum pro nobis: ut nos redímeret ab omni iniquitáte, et mundáret sibi pópulum acceptábilem, sectatórem bonórum óperum. Hæc lóquere et exhortáre: in Christo Jesu, Dómino nostro.",
+          "pt": "Lição da Epístola do bem-aventurado Apóstolo São Paulo a Tito.\nCaríssimo: Manifestou-se a graça de Deus, nosso Salvador, a todos os homens, ensinando-nos a renunciar à impiedade e aos desejos mundanos, para vivermos neste século sóbria, justa e piedosamente, aguardando a bem-aventurada esperança e a vinda da glória do nosso grande Deus e Salvador Jesus Cristo, que Se entregou por nós, para nos resgatar de toda a iniquidade e purificar para Si um povo aceitável, zeloso de boas obras. Diz e exorta estas coisas em Cristo Jesus, Nosso Senhor.",
+          "conclusion": null,
+          "authoritative": false,
+          "canRenderAsReading": false
+        },
+        {
+          "slot": "GRADUAL",
+          "latin": "Ps 109:3; 109:1\nTecum princípium in die virtútis tuæ: in splendóribus Sanctórum, ex útero ante lucíferum génui te.\n℣. Dixit Dóminus Dómino meo: Sede a dextris meis: donec ponam inimícos tuos, scabéllum pedum tuórum. Allelúja, allelúja.\nPs 2:7\n℣. Dóminus dixit ad me: Fílius meus es tu, ego hódie génui te. Allelúja.",
+          "pt": "Contigo está o principado no dia do teu poder, nos esplendores dos Santos; do meu seio, antes da estrela da manhã, Te gerei.\n℣. Disse o Senhor ao meu Senhor: Senta-Te à minha direita, até que ponha os teus inimigos por escabelo dos teus pés. Aleluia, aleluia.\n℣. O Senhor disse-me: Tu és meu Filho, Eu hoje Te gerei. Aleluia.",
+          "conclusion": null,
+          "authoritative": false,
+          "canRenderAsReading": false
+        },
+        {
+          "slot": "GOSPEL",
+          "latin": "Sequéntia ✠ sancti Evangélii secundum Lucam\nLuc 2:1-14\nIn illo témpore: Exiit edíctum a Cæsare Augústo, ut describerétur univérsus orbis. Hæc descríptio prima facta est a præside Sýriæ Cyríno: et ibant omnes ut profiteréntur sínguli in suam civitátem. Ascéndit autem et Joseph a Galilæa de civitáte Názareth, in Judæam in civitátem David, quæ vocatur Béthlehem: eo quod esset de domo et fámilia David, ut profiterétur cum María desponsáta sibi uxóre prægnánte. Factum est autem, cum essent ibi, impléti sunt dies, ut páreret. Et péperit fílium suum primogénitum, et pannis eum invólvit, et reclinávit eum in præsépio: quia non erat eis locus in diversório. Et pastóres erant in regióne eádem vigilántes, et custodiéntes vigílias noctis super gregem suum. Et ecce, Angelus Dómini stetit juxta illos, et cláritas Dei circumfúlsit illos, et timuérunt timóre magno. Et dixit illis Angelus: Nolíte timére: ecce enim, evangelízo vobis gáudium magnum, quod erit omni pópulo: quia natus est vobis hódie Salvátor, qui est Christus Dóminus, in civitáte David. Et hoc vobis signum: Inveniétis infántem pannis involútum, et pósitum in præsépio. Et súbito facta est cum Angelo multitúdo milítiæ cœléstis, laudántium Deum et dicéntium: Glória in altíssimis Deo, et in terra pax hóminibus bonæ voluntátis.",
+          "pt": "Continuação ✠ do santo Evangelho segundo São Lucas.\nNaquele tempo, saiu um édito de César Augusto para que todo o mundo fosse recenseado. Este primeiro recenseamento realizou-se sendo Cirino governador da Síria. E iam todos recensear-se, cada um à sua cidade. Subiu também José da Galileia, da cidade de Nazaré, à Judeia, à cidade de David chamada Belém, por ser da casa e família de David, para se recensear com Maria, sua esposa desposada, que estava grávida. E aconteceu que, estando eles ali, se cumpriram os dias em que ela devia dar à luz. E deu à luz o seu Filho primogénito, envolveu-O em panos e deitou-O num presépio, porque não havia lugar para eles na hospedaria. Havia naquela região pastores que velavam, guardando durante a noite o seu rebanho. E eis que um Anjo do Senhor apareceu junto deles, e a claridade de Deus os rodeou, e temeram com grande temor. Disse-lhes o Anjo: Não temais, pois eis que vos anuncio uma grande alegria, que será para todo o povo: hoje vos nasceu um Salvador, que é Cristo Senhor, na cidade de David. E este será o sinal para vós: encontrareis um Menino envolvido em panos e deitado num presépio. E subitamente apareceu com o Anjo uma multidão da milícia celeste, louvando a Deus e dizendo: Glória a Deus nas alturas, e paz na terra aos homens de boa vontade.",
+          "conclusion": null,
+          "authoritative": false,
+          "canRenderAsReading": false
+        },
+        {
+          "slot": "OFFERTORY",
+          "latin": "Ps 95:11; 95:13\nLæténtur cœli et exsúltet terra ante fáciem Dómini: quóniam venit.",
+          "pt": "Alegrem-se os céus e exulte a terra diante do Senhor, porque Ele veio.",
+          "conclusion": null,
+          "authoritative": false,
+          "canRenderAsReading": false
+        },
+        {
+          "slot": "SECRET_SET",
+          "latin": "Accépta tibi sit, Dómine, quǽsumus, hodiérnæ festivitátis oblátio: ut, tua gratia largiénte, per hæc sacrosáncta commércia, in illíus inveniámur forma, in quo tecum est nostra substántia:\nQui tecum vivit et regnat in unitáte Spíritus Sancti, Deus, per ómnia sǽcula sæculórum. Amen.",
+          "pt": "Seja-Vos aceitável, Vos suplicamos, Senhor, a oblação da festividade de hoje, para que, pela largueza da vossa graça, mediante estas sacrossantas trocas, sejamos encontrados na forma d’Aquele em quem a nossa substância está unida a Vós:",
+          "conclusion": {
+            "key": "QUI_TECUM",
+            "latin": "Qui tecum vivit et regnat in unitáte Spíritus Sancti, Deus, per ómnia sǽcula sæculórum. Amen.",
+            "pt": "Que convosco vive e reina na unidade do Espírito Santo, Deus, por todos os séculos dos séculos.",
+            "amen": "Ámen."
+          },
+          "authoritative": false,
+          "canRenderAsReading": false
+        },
+        {
+          "slot": "COMMUNION",
+          "latin": "Ps 109:3\nIn splendóribus Sanctórum, ex útero ante lucíferum génui te.",
+          "pt": "Nos esplendores dos Santos, do meu seio, antes da estrela da manhã, Te gerei.",
+          "conclusion": null,
+          "authoritative": false,
+          "canRenderAsReading": false
+        },
+        {
+          "slot": "POSTCOMMUNION_SET",
+          "latin": "Da nobis, quǽsumus, Dómine, Deus noster: ut, qui Nativitátem Dómini nostri Jesu Christi mystériis nos frequentáre gaudémus; dignis conversatiónibus ad ejus mereámur perveníre consórtium:\nQui tecum vivit et regnat in unitáte Spíritus Sancti, Deus, per ómnia sǽcula sæculórum. Amen.",
+          "pt": "Concedei-nos, Vos suplicamos, Senhor nosso Deus, que, alegrando-nos em celebrar o Nascimento de Nosso Senhor Jesus Cristo nestes mistérios, mereçamos, por uma conduta digna, chegar à comunhão com Ele:",
+          "conclusion": {
+            "key": "QUI_TECUM",
+            "latin": "Qui tecum vivit et regnat in unitáte Spíritus Sancti, Deus, per ómnia sǽcula sæculórum. Amen.",
+            "pt": "Que convosco vive e reina na unidade do Espírito Santo, Deus, por todos os séculos dos séculos.",
+            "amen": "Ámen."
+          },
+          "authoritative": false,
+          "canRenderAsReading": false
+        },
+        {
+          "slot": "PREFACE",
+          "latin": "de Nativitate Domini\n℣. Vere dignum et justum est, æquum et salutáre, nos tibi semper et ubíque grátias ágere: Dómine sancte, Pater omnípotens, ætérne Deus: Quia per incarnáti Verbi mystérium nova mentis nostræ óculis lux tuæ claritátis infúlsit: ut, dum visibíliter Deum cognóscimus, per hunc in invisibílium amorem rapiámur. Et ídeo cum Angelis et Archángelis, cum Thronis et Dominatiónibus cumque omni milítia cæléstis exércitus hymnum glóriæ tuæ cánimus, sine fine dicéntes.",
+          "pt": "É verdadeiramente digno e justo, equitativo e salutar dar-Vos graças sempre e em toda a parte, Senhor santo, Pai omnipotente, Deus eterno: porque pelo mistério do Verbo encarnado brilhou aos olhos da nossa alma uma nova luz da vossa claridade, para que, conhecendo Deus visivelmente, por Ele sejamos arrebatados ao amor das coisas invisíveis. E por isso, com os Anjos e os Arcanjos, com os Tronos e as Dominações e com toda a milícia do exército celeste, cantamos o hino da vossa glória, dizendo sem cessar:",
+          "conclusion": null,
+          "authoritative": false,
+          "canRenderAsReading": false
+        }
+      ],
+      "commemoration": [],
+      "repairs": [],
+      "normalLastGospel": null,
+      "gesture": null,
+      "canonVariant": "NIGHT",
+      "holds": [
+        "PRIOR_RESOLVER_REPLAY_ONLY_NOT_REEXECUTED",
+        "INDEPENDENT_LINGUISTIC_AND_LITURGICAL_REVIEW",
+        "SOURCE_RIGHTS_REVIEW",
+        "NATIVE_PRAYER_GROUP_BOUNDARY_QUALIFICATION",
+        "DAWN_COMMEMORATION_REPAIR",
+        "CHRISTMAS_DAY_LAST_GOSPEL_POLICY",
+        "NO_RUNTIME_SELECTION",
+        "NATIVE_CHRISTMAS_REPLAY_NOT_EXECUTED"
+      ]
+    },
+    {
+      "id": "sancti:12-25m2:1:w",
+      "date": "2026-12-25",
+      "formularyIndex": 1,
+      "status": "REVIEW_ONLY",
+      "productionApproved": false,
+      "canOpenLiveSession": false,
+      "canRenderAsReading": false,
+      "slots": [
+        {
+          "slot": "INTROIT",
+          "latin": "Is 9:2 et 6.\n℣. Lux fulgébit hódie super nos: quia natus est nobis Dóminus: et vocábitur Admirábilis, Deus, Princeps pacis, Pater futúri sǽculi: cujus regni non erit finis.\nPs 92:1\nDóminus regnávit, decórem indútus est: indútus est Dóminus fortitúdinem, et præcínxit se.\nGlória Patri, et Fílio, et Spirítui Sancto. Sicut erat in princípio, et nunc, et semper, et in sǽcula sæculórum. Amen.\n℣. Lux fulgébit hódie super nos: quia natus est nobis Dóminus: et vocábitur Admirábilis, Deus, Princeps pacis, Pater futúri sǽculi: cujus regni non erit finis.",
+          "pt": "Hoje brilhará sobre nós a luz, porque nos nasceu o Senhor; e será chamado Admirável, Deus, Príncipe da paz, Pai do século futuro, cujo reino não terá fim.\nO Senhor reinou, revestiu-Se de majestade; revestiu-Se o Senhor de fortaleza e cingiu-Se.\nGlória ao Pai, e ao Filho, e ao Espírito Santo. Como era no princípio, agora e sempre, e por todos os séculos dos séculos. Ámen.\nHoje brilhará sobre nós a luz, porque nos nasceu o Senhor; e será chamado Admirável, Deus, Príncipe da paz, Pai do século futuro, cujo reino não terá fim.",
+          "conclusion": null,
+          "authoritative": false,
+          "canRenderAsReading": false
+        },
+        {
+          "slot": "COLLECT_SET",
+          "latin": "Da nobis, quǽsumus, omnípotens Deus: ut, qui nova incarnáti Verbi tui luce perfúndimur; hoc in nostro respléndeat ópere, quod per fidem fulget in mente.\nPer eúndem Dóminum nostrum Iesum Christum, Fílium tuum: Qui tecum vivit et regnat in unitáte Spíritus Sancti, Deus, per ómnia sǽcula sæculórum. Amen.",
+          "pt": "Concedei-nos, Vos suplicamos, ó Deus omnipotente, que, inundados pela nova luz do vosso Verbo encarnado, resplandeça nas nossas obras aquilo que pela fé brilha na nossa alma.",
+          "conclusion": {
+            "key": "PER_EUNDEM",
+            "latin": "Per eúndem Dóminum nostrum Iesum Christum, Fílium tuum: Qui tecum vivit et regnat in unitáte Spíritus Sancti, Deus, per ómnia sǽcula sæculórum. Amen.",
+            "pt": "Pelo mesmo Nosso Senhor Jesus Cristo, vosso Filho, que convosco vive e reina na unidade do Espírito Santo, Deus, por todos os séculos dos séculos.",
+            "amen": "Ámen."
+          },
+          "authoritative": false,
+          "canRenderAsReading": false
+        },
+        {
+          "slot": "EPISTLE_OR_LESSON",
+          "latin": "Léctio Epístolæ beáti Pauli Apóstoli ad Titum\nTit 3:4-7\nCaríssime: Appáruit benígnitas et humánitas Salvatóris nostri Dei: non ex opéribus justítiæ, quæ fécimus nos, sed secúndum suam misericórdiam salvos nos fecit, per lavácrum regeneratiónis et renovatiónis Spíritus Sancti, quem effúdit in nos abúnde per Jesum Christum, Salvatórem nostrum: ut, justificáti grátia ipsíus, herédes simus secúndum spem vitæ ætérnæ: in Christo Jesu, Dómino nostro.",
+          "pt": "Lição da Epístola do bem-aventurado Apóstolo São Paulo a Tito.\nCaríssimo: Manifestaram-se a benignidade e o amor pelos homens de Deus, nosso Salvador: não pelas obras de justiça que fizemos, mas segundo a sua misericórdia nos salvou, pelo banho da regeneração e da renovação do Espírito Santo, que abundantemente derramou sobre nós por Jesus Cristo, nosso Salvador, para que, justificados pela sua graça, sejamos herdeiros segundo a esperança da vida eterna, em Cristo Jesus, Nosso Senhor.",
+          "conclusion": null,
+          "authoritative": false,
+          "canRenderAsReading": false
+        },
+        {
+          "slot": "GRADUAL",
+          "latin": "Ps 117:26; 117:27; 117:23\nBenedíctus, qui venit in nómine Dómini: Deus Dóminus, et illúxit nobis.\n℣. A Dómino factum est istud: et est mirábile in óculis nostris.\nAllelúja, allelúja.\nPs 92:1\n℣. Dóminus regnávit, decórem índuit: índuit Dóminus fortitúdinem, et præcínxit se virtúte. Allelúja.",
+          "pt": "Bendito Aquele que vem em nome do Senhor; o Senhor é Deus e iluminou-nos.\n℣. Pelo Senhor foi feito isto, e é admirável aos nossos olhos. Aleluia, aleluia.\n℣. O Senhor reinou, revestiu-Se de majestade; revestiu-Se o Senhor de fortaleza e cingiu-Se de poder. Aleluia.",
+          "conclusion": null,
+          "authoritative": false,
+          "canRenderAsReading": false
+        },
+        {
+          "slot": "GOSPEL",
+          "latin": "Sequéntia ✠ sancti Evangélii secúndum Lucam\nLuc 2:15-20\nIn illo témpore: Pastóres loquebántur ad ínvicem: Transeámus usque Béthlehem, et videámus hoc verbum, quod factum est, quod Dóminus osténdit nobis. Et venérunt festinántes, et invenérunt Maríam, et Joseph, et Infántem pósitum in præsépio. Vidéntes autem cognovérunt de verbo, quod dictum erat illis de Púero hoc. Et omnes, qui audiérunt, miráti sunt: et de his, quæ dicta erant a pastóribus ad ipsos. María autem conservábat ómnia verba hæc, cónferens in corde suo. Et revérsi sunt pastores, glorificántes et laudántes Deum in ómnibus, quæ audíerant et víderant, sicut dictum est ad illos.",
+          "pt": "Continuação ✠ do santo Evangelho segundo São Lucas.\nNaquele tempo, os pastores diziam uns aos outros: Vamos até Belém e vejamos este acontecimento que o Senhor nos mostrou. E foram apressadamente e encontraram Maria, José e o Menino deitado no presépio. Vendo-O, reconheceram o que lhes fora dito acerca daquele Menino. E todos os que ouviram se admiraram das coisas que os pastores lhes contaram. Maria, porém, conservava todas estas palavras, meditando-as no seu coração. E voltaram os pastores, glorificando e louvando a Deus por tudo o que tinham ouvido e visto, conforme lhes fora anunciado.",
+          "conclusion": null,
+          "authoritative": false,
+          "canRenderAsReading": false
+        },
+        {
+          "slot": "OFFERTORY",
+          "latin": "Ps 92:1-2\nDeus firmávit orbem terræ, qui non commovébitur: paráta sedes tua, Deus, ex tunc, a sǽculo tu es.",
+          "pt": "Deus firmou o mundo, que não será abalado; o vosso trono, ó Deus, está estabelecido desde então; desde a eternidade existis.",
+          "conclusion": null,
+          "authoritative": false,
+          "canRenderAsReading": false
+        },
+        {
+          "slot": "SECRET_SET",
+          "latin": "Múnera nostra, quǽsumus, Dómine, Nativitátis hodiérnæ mystériis apta provéniant, et pacem nobis semper infúndant: ut, sicut homo génitus idem refúlsit et Deus, sic nobis hæc terréna substántia cónferat, quod divínum est.\nPer eúndem Dóminum nostrum Iesum Christum, Fílium tuum: Qui tecum vivit et regnat in unitáte Spíritus Sancti, Deus, per ómnia sǽcula sæculórum. Amen.",
+          "pt": "Que os nossos dons, Vos suplicamos, Senhor, se tornem dignos dos mistérios do Nascimento de hoje e nos infundam sempre a paz, para que, assim como Aquele que nasceu homem resplandeceu também como Deus, assim esta substância terrena nos comunique o que é divino.",
+          "conclusion": {
+            "key": "PER_EUNDEM",
+            "latin": "Per eúndem Dóminum nostrum Iesum Christum, Fílium tuum: Qui tecum vivit et regnat in unitáte Spíritus Sancti, Deus, per ómnia sǽcula sæculórum. Amen.",
+            "pt": "Pelo mesmo Nosso Senhor Jesus Cristo, vosso Filho, que convosco vive e reina na unidade do Espírito Santo, Deus, por todos os séculos dos séculos.",
+            "amen": "Ámen."
+          },
+          "authoritative": false,
+          "canRenderAsReading": false
+        },
+        {
+          "slot": "COMMUNION",
+          "latin": "Zach 9:9\nExsúlta, fília Sion, lauda, fília Jerúsalem: ecce, Rex tuus venit sanctus et Salvátor mundi.",
+          "pt": "Exulta, filha de Sião, louva, filha de Jerusalém; eis que vem o teu Rei, santo e Salvador do mundo.",
+          "conclusion": null,
+          "authoritative": false,
+          "canRenderAsReading": false
+        },
+        {
+          "slot": "POSTCOMMUNION_SET",
+          "latin": "Hujus nos, Dómine, sacraménti semper nóvitas natális instáuret: cujus Natívitas singuláris humánam réppulit vetustátem.\nPer eúndem Dóminum nostrum Iesum Christum, Fílium tuum: Qui tecum vivit et regnat in unitáte Spíritus Sancti, Deus, per ómnia sǽcula sæculórum. Amen.",
+          "pt": "Que a novidade do nascimento deste sacramento, Senhor, sempre nos renove, pois o nascimento singular d’Aquele que nele recebemos afastou a antiga condição humana.",
+          "conclusion": {
+            "key": "PER_EUNDEM",
+            "latin": "Per eúndem Dóminum nostrum Iesum Christum, Fílium tuum: Qui tecum vivit et regnat in unitáte Spíritus Sancti, Deus, per ómnia sǽcula sæculórum. Amen.",
+            "pt": "Pelo mesmo Nosso Senhor Jesus Cristo, vosso Filho, que convosco vive e reina na unidade do Espírito Santo, Deus, por todos os séculos dos séculos.",
+            "amen": "Ámen."
+          },
+          "authoritative": false,
+          "canRenderAsReading": false
+        },
+        {
+          "slot": "PREFACE",
+          "latin": "de Nativitate Domini\n℣. Vere dignum et justum est, æquum et salutáre, nos tibi semper et ubíque grátias ágere: Dómine sancte, Pater omnípotens, ætérne Deus: Quia per incarnáti Verbi mystérium nova mentis nostræ óculis lux tuæ claritátis infúlsit: ut, dum visibíliter Deum cognóscimus, per hunc in invisibílium amorem rapiámur. Et ídeo cum Angelis et Archángelis, cum Thronis et Dominatiónibus cumque omni milítia cæléstis exércitus hymnum glóriæ tuæ cánimus, sine fine dicéntes.",
+          "pt": "É verdadeiramente digno e justo, equitativo e salutar dar-Vos graças sempre e em toda a parte, Senhor santo, Pai omnipotente, Deus eterno: porque pelo mistério do Verbo encarnado brilhou aos olhos da nossa alma uma nova luz da vossa claridade, para que, conhecendo Deus visivelmente, por Ele sejamos arrebatados ao amor das coisas invisíveis. E por isso, com os Anjos e os Arcanjos, com os Tronos e as Dominações e com toda a milícia do exército celeste, cantamos o hino da vossa glória, dizendo sem cessar:",
+          "conclusion": null,
+          "authoritative": false,
+          "canRenderAsReading": false
+        }
+      ],
+      "commemoration": [
+        {
+          "slot": "COLLECT_SET",
+          "key": "Commemoratio Oratio",
+          "identity": "st-anastasia",
+          "title": "Comemoração de Santa Anastácia",
+          "latinHeading": "Pro S. Anastasiæ",
+          "latinBody": "Da, quǽsumus, omnípotens Deus: ut, qui beátæ Anastásiæ Mártyris tuæ sollémnia cólimus; ejus apud te patrocínia sentiámus.",
+          "portugueseBody": "Concedei, Vos suplicamos, ó Deus omnipotente, que, celebrando a solenidade da vossa bem-aventurada Mártir Anastácia, sintamos junto de Vós a sua protecção.",
+          "conclusion": {
+            "key": "PER_DOMINUM",
+            "latin": "Per Dóminum nostrum Iesum Christum, Fílium tuum: Qui tecum vivit et regnat in unitáte Spíritus Sancti, Deus, per ómnia sǽcula sæculórum. Amen.",
+            "pt": "Por Nosso Senhor Jesus Cristo, vosso Filho, que convosco vive e reina na unidade do Espírito Santo, Deus, por todos os séculos dos séculos.",
+            "amen": "Ámen."
+          },
+          "source": {
+            "path": "Sancti/12-25m2.txt",
+            "blob": "e9c7579c692cee14c9f3e4d8e5b31b07eea52a43",
+            "key": "Commemoratio Oratio",
+            "startLine": 25,
+            "endLine": 29
+          },
+          "actualLatin": "Pro S. Anastasiæ\nDa, quǽsumus, omnípotens Deus: ut, qui beátæ Anastásiæ Mártyris tuæ sollémnia cólimus; ejus apud te patrocínia sentiámus.\nPer Dóminum nostrum Iesum Christum, Fílium tuum: Qui tecum vivit et regnat in unitáte Spíritus Sancti, Deus, per ómnia sǽcula sæculórum. Amen.",
+          "repair": false,
+          "authoritative": false,
+          "canRenderAsReading": false,
+          "status": "PROPOSED_SECOND_GROUP_NOT_INSERTED"
+        },
+        {
+          "slot": "SECRET_SET",
+          "key": "Commemoratio Secreta",
+          "identity": "st-anastasia",
+          "title": "Comemoração de Santa Anastácia",
+          "latinHeading": "Pro S. Anastasia",
+          "latinBody": "Accipe, quǽsumus, Dómine, múnera dignánter obláta: et, beátæ Anastásiæ Mártyris tuæ suffragántibus méritis, ad nostræ salútis auxílium proveníre concéde.",
+          "portugueseBody": "Recebei, Vos suplicamos, Senhor, os dons dignamente oferecidos, e, pelos méritos intercessores da vossa bem-aventurada Mártir Anastácia, concedei que aproveitem em auxílio da nossa salvação.",
+          "conclusion": {
+            "key": "PER_DOMINUM",
+            "latin": "Per Dóminum nostrum Iesum Christum, Fílium tuum: Qui tecum vivit et regnat in unitáte Spíritus Sancti, Deus, per ómnia sǽcula sæculórum. Amen.",
+            "pt": "Por Nosso Senhor Jesus Cristo, vosso Filho, que convosco vive e reina na unidade do Espírito Santo, Deus, por todos os séculos dos séculos.",
+            "amen": "Ámen."
+          },
+          "source": {
+            "path": "Sancti/12-25m2.txt",
+            "blob": "e9c7579c692cee14c9f3e4d8e5b31b07eea52a43",
+            "key": "Commemoratio Secreta",
+            "startLine": 55,
+            "endLine": 59
+          },
+          "actualLatin": "Pro S. Anastasia\nAccipe, quǽsumus, Dómine, múnera dignánter obláta: et, beátæ Anastásiæ Mártyris tuæ suffragántibus méritis, ad nostræ salútis auxílium proveníre concéde.\nPer Dóminum nostrum Iesum Christum, Fílium tuum: Qui tecum vivit et regnat in unitáte Spíritus Sancti, Deus, per ómnia sǽcula sæculórum. Amen.",
+          "repair": false,
+          "authoritative": false,
+          "canRenderAsReading": false,
+          "status": "PROPOSED_SECOND_GROUP_NOT_INSERTED"
+        },
+        {
+          "slot": "POSTCOMMUNION_SET",
+          "key": "Commemoratio Postcommunio",
+          "identity": "st-anastasia",
+          "title": "Comemoração de Santa Anastácia",
+          "latinHeading": null,
+          "latinBody": "Satiásti, Dómine, famíliam tuam munéribus sacris: ejus, quǽsumus, semper interventióne nos réfove, cujus sollémnia celebrámus.",
+          "portugueseBody": "Saciastes, Senhor, a vossa família com dons sagrados; Vos suplicamos que sempre nos conforte a intercessão daquela cuja solenidade celebramos.",
+          "conclusion": {
+            "key": "PER_DOMINUM",
+            "latin": "Per Dóminum nostrum Iesum Christum, Fílium tuum: Qui tecum vivit et regnat in unitáte Spíritus Sancti, Deus, per ómnia sǽcula sæculórum. Amen.",
+            "pt": "Por Nosso Senhor Jesus Cristo, vosso Filho, que convosco vive e reina na unidade do Espírito Santo, Deus, por todos os séculos dos séculos.",
+            "amen": "Ámen."
+          },
+          "source": {
+            "path": "Sancti/12-25m2.txt",
+            "blob": "e9c7579c692cee14c9f3e4d8e5b31b07eea52a43",
+            "ref": null,
+            "key": "Commemoratio Postcommunio",
+            "startLine": 68,
+            "endLine": 71
+          },
+          "actualLatin": "Præsta nobis, quǽsumus, Dómine, intercedéntibus sanctis Virgínibus et Martýribus tuis N. et N.: ut, quod ore contíngimus, pura mente capiámus.\nPer Dóminum nostrum Iesum Christum, Fílium tuum: Qui tecum vivit et regnat in unitáte Spíritus Sancti, Deus, per ómnia sǽcula sæculórum. Amen.",
+          "repair": true,
+          "authoritative": false,
+          "canRenderAsReading": false,
+          "status": "PROPOSED_SECOND_GROUP_NOT_INSERTED"
+        }
+      ],
+      "repairs": [],
+      "normalLastGospel": null,
+      "gesture": null,
+      "canonVariant": "DAY",
+      "holds": [
+        "PRIOR_RESOLVER_REPLAY_ONLY_NOT_REEXECUTED",
+        "INDEPENDENT_LINGUISTIC_AND_LITURGICAL_REVIEW",
+        "SOURCE_RIGHTS_REVIEW",
+        "NATIVE_PRAYER_GROUP_BOUNDARY_QUALIFICATION",
+        "DAWN_COMMEMORATION_REPAIR",
+        "CHRISTMAS_DAY_LAST_GOSPEL_POLICY",
+        "NO_RUNTIME_SELECTION",
+        "DAWN_ANASTASIA_COMMEmORATION_NOT_AUTHORIZED",
+        "NATIVE_CHRISTMAS_REPLAY_NOT_EXECUTED"
+      ]
+    },
+    {
+      "id": "sancti:12-25m3:1:w",
+      "date": "2026-12-25",
+      "formularyIndex": 2,
+      "status": "REVIEW_ONLY",
+      "productionApproved": false,
+      "canOpenLiveSession": false,
+      "canRenderAsReading": false,
+      "slots": [
+        {
+          "slot": "INTROIT",
+          "latin": "Isa 9:6\n℣. Puer natus est nobis, et fílius datus est nobis: cujus impérium super húmerum ejus: et vocábitur nomen ejus magni consílii Angelus.\nPs 97:1\nCantáte Dómino cánticum novum, quia mirabília fecit.\nGlória Patri, et Fílio, et Spirítui Sancto. Sicut erat in princípio, et nunc, et semper, et in sǽcula sæculórum. Amen.\n℣. Puer natus est nobis, et fílius datus est nobis: cujus impérium super húmerum ejus: et vocábitur nomen ejus magni consílii Angelus.",
+          "pt": "Nasceu-nos um Menino e foi-nos dado um Filho, cujo império está sobre os seus ombros, e será chamado Anjo do grande conselho.\nCantai ao Senhor um cântico novo, porque fez maravilhas.\nGlória ao Pai, e ao Filho, e ao Espírito Santo. Como era no princípio, agora e sempre, e por todos os séculos dos séculos. Ámen.\nNasceu-nos um Menino e foi-nos dado um Filho, cujo império está sobre os seus ombros, e será chamado Anjo do grande conselho.",
+          "conclusion": null,
+          "authoritative": false,
+          "canRenderAsReading": false
+        },
+        {
+          "slot": "COLLECT_SET",
+          "latin": "Concéde, quǽsumus, omnípotens Deus: ut nos Unigéniti tui nova per carnem Natívitas líberet; quos sub peccáti jugo vetústa sérvitus tenet.\nPer eúndem Dóminum nostrum Iesum Christum, Fílium tuum: Qui tecum vivit et regnat in unitáte Spíritus Sancti, Deus, per ómnia sǽcula sæculórum. Amen.",
+          "pt": "Concedei, Vos suplicamos, ó Deus omnipotente, que o novo Nascimento na carne do vosso Unigénito nos liberte, a nós que a antiga servidão conserva sob o jugo do pecado.",
+          "conclusion": {
+            "key": "PER_EUNDEM",
+            "latin": "Per eúndem Dóminum nostrum Iesum Christum, Fílium tuum: Qui tecum vivit et regnat in unitáte Spíritus Sancti, Deus, per ómnia sǽcula sæculórum. Amen.",
+            "pt": "Pelo mesmo Nosso Senhor Jesus Cristo, vosso Filho, que convosco vive e reina na unidade do Espírito Santo, Deus, por todos os séculos dos séculos.",
+            "amen": "Ámen."
+          },
+          "authoritative": false,
+          "canRenderAsReading": false
+        },
+        {
+          "slot": "EPISTLE_OR_LESSON",
+          "latin": "Léctio Epístolæ beáti Pauli Apóstoli ad Hebrǽos\nHebr 1:1-12\nMultifáriam, multísque modis olim Deus loquens pátribus in Prophétis: novíssime diébus istis locútus est nobis in Fílio, quem constítuit herédem universórum, per quem fecit et sǽcula: qui cum sit splendor glóriæ, et figúra substántia? ejus, portánsque ómnia verbo virtútis suæ, purgatiónem peccatórum fáciens, sedet ad déxteram majestátis in excélsis: tanto mélior Angelis efféctus, quanto differéntius præ illis nomen hereditávit. Cui enim dixit aliquándo Angelórum: Fílius meus es tu, ego hódie génui te? Et rursum: Ego ero illi in patrem, et ipse erit mihi in fílium? Et cum íterum introdúcit Primogénitum in orbem terræ, dicit: Et adórent eum omnes Angeli Dei. Et ad Angelos quidem dicit: Qui facit Angelos suos spíritus, et minístros suos flammam ignis. Ad Fílium autem: Thronus tuus, Deus, in sǽculum sǽculi: virga æquitátis, virga regni tui. Dilexísti justítiam et odísti iniquitátem: proptérea unxit te Deus, Deus tuus, óleo exsultatiónis præ particípibus tuis. Et: Tu in princípio, Dómine, terram fundásti: et ópera mánuum tuárum sunt cœli. Ipsi períbunt, tu autem permanébis; et omnes ut vestiméntum veteráscent: et velut amíctum mutábis eos, et mutabúntur: tu autem idem ipse es, et anni tui non defícient.",
+          "pt": "Lição da Epístola do bem-aventurado Apóstolo São Paulo aos Hebreus.\nTendo Deus falado outrora aos nossos pais muitas vezes e de muitos modos pelos Profetas, nestes últimos dias falou-nos no Filho, que constituiu herdeiro de todas as coisas, por quem fez também os séculos. Sendo Ele o esplendor da glória e a figura da sua substância, sustentando tudo pela palavra do seu poder, depois de purificar os pecados, sentou-Se à direita da Majestade nas alturas; tanto superior aos Anjos quanto mais excelente é o nome que herdou. Pois a qual dos Anjos disse alguma vez: Tu és meu Filho, Eu hoje Te gerei? E de novo: Eu Lhe serei Pai e Ele Me será Filho? E quando introduz de novo o Primogénito no mundo, diz: Adorem-No todos os Anjos de Deus. Acerca dos Anjos diz: Aquele que faz dos seus Anjos espíritos e dos seus ministros chama de fogo. Mas acerca do Filho: O vosso trono, ó Deus, é pelos séculos dos séculos; ceptro de equidade é o ceptro do vosso reino. Amastes a justiça e odiastes a iniquidade; por isso Vos ungiu Deus, o vosso Deus, com óleo de exultação mais do que aos vossos companheiros. E: Vós, Senhor, no princípio fundastes a terra, e os céus são obras das vossas mãos. Eles perecerão, mas Vós permanecereis; todos envelhecerão como um vestido; como um manto os mudareis, e serão mudados; Vós, porém, sois sempre o mesmo, e os vossos anos não acabarão.",
+          "conclusion": null,
+          "authoritative": false,
+          "canRenderAsReading": false
+        },
+        {
+          "slot": "GRADUAL",
+          "latin": "Ps 97:3; 97:2\nVidérunt omnes fines terræ salutare Dei nostri: jubiláte Deo, omnis terra.\n℣. Notum fecit Dominus salutare suum: ante conspéctum géntium revelávit justitiam suam. Allelúja, allelúja.\n℣. Dies sanctificátus illúxit nobis: veníte, gentes, et adoráte Dóminum: quia hódie descéndit lux magna super terram. Allelúja.",
+          "pt": "Todos os confins da terra viram a salvação do nosso Deus; aclamai a Deus, ó terra inteira.\n℣. O Senhor deu a conhecer a sua salvação; diante das nações revelou a sua justiça. Aleluia, aleluia.\n℣. Brilhou para nós um dia santificado: vinde, ó nações, e adorai o Senhor, porque hoje desceu uma grande luz sobre a terra. Aleluia.",
+          "conclusion": null,
+          "authoritative": false,
+          "canRenderAsReading": false
+        },
+        {
+          "slot": "GOSPEL",
+          "latin": "Initium ✠ sancti Evangélii secúndum Joánnem\nJoann 1:1-14\nIn princípio erat Verbum, et Verbum erat apud Deum, et Deus erat Verbum. Hoc erat in princípio apud Deum. Omnia per ipsum facta sunt: et sine ipso factum est nihil, quod factum est: in ipso vita erat, et vita erat lux hóminum: et lux in ténebris lucet, et ténebræ eam non comprehendérunt. Fuit homo missus a Deo, cui nomen erat Joánnes. Hic venit in testimónium, ut testimónium perhibéret de lúmine, ut omnes créderent per illum. Non erat ille lux, sed ut testimónium perhibéret de lúmine. Erat lux vera, quæ illúminat omnem hóminem veniéntem in hunc mundum. In mundo erat, et mundus per ipsum factus est, et mundus eum non cognóvit. In própria venit, et sui eum non recepérunt. Quotquot autem recepérunt eum, dedit eis potestátem fílios Dei fíeri, his, qui credunt in nómine ejus: qui non ex sanguínibus, neque ex voluntáte carnis, neque ex voluntáte viri, sed ex Deo nati sunt. (Hic genuflectitur) Et Verbum caro factum est, et habitávit in nobis: et vídimus glóriam ejus, glóriam quasi Unigéniti a Patre, plenum grátiæ et veritátis.",
+          "pt": "Início ✠ do santo Evangelho segundo São João.\nNo princípio era o Verbo, e o Verbo estava com Deus, e o Verbo era Deus. Ele estava no princípio com Deus. Todas as coisas foram feitas por Ele, e sem Ele nada se fez do que foi feito. N’Ele estava a vida, e a vida era a luz dos homens; e a luz brilha nas trevas, e as trevas não a receberam. Houve um homem enviado por Deus, cujo nome era João. Este veio para dar testemunho da luz, para que todos cressem por meio dele. Ele não era a luz, mas veio para dar testemunho da luz. Era a luz verdadeira, que ilumina todo o homem que vem a este mundo. Estava no mundo, e o mundo foi feito por Ele, e o mundo não O conheceu. Veio para o que era seu, e os seus não O receberam. Mas a quantos O receberam deu o poder de se tornarem filhos de Deus, aos que crêem no seu nome: os quais não nasceram do sangue, nem da vontade da carne, nem da vontade do homem, mas de Deus. E o Verbo fez-se carne, e habitou entre nós; e vimos a sua glória, glória como a do Unigénito do Pai, cheio de graça e de verdade.",
+          "conclusion": null,
+          "authoritative": false,
+          "canRenderAsReading": false
+        },
+        {
+          "slot": "OFFERTORY",
+          "latin": "Ps 88:12; 88:15\nTui sunt cœli et tua est terra: orbem terrárum et plenitúdinem ejus tu fundásti: justítia et judícium præparátio sedis tuæ.",
+          "pt": "Vossos são os céus e vossa é a terra; Vós fundastes o mundo e tudo o que ele contém; a justiça e o juízo são o fundamento do vosso trono.",
+          "conclusion": null,
+          "authoritative": false,
+          "canRenderAsReading": false
+        },
+        {
+          "slot": "SECRET_SET",
+          "latin": "Obláta, Dómine, múnera, nova Unigéniti tui Nativitáte sanctífica: nosque a peccatórum nostrórum máculis emúnda.\nPer eúndem Dóminum nostrum Iesum Christum, Fílium tuum: Qui tecum vivit et regnat in unitáte Spíritus Sancti, Deus, per ómnia sǽcula sæculórum. Amen.",
+          "pt": "Santificai, Senhor, os dons oferecidos pelo novo Nascimento do vosso Unigénito, e purificai-nos das manchas dos nossos pecados.",
+          "conclusion": {
+            "key": "PER_EUNDEM",
+            "latin": "Per eúndem Dóminum nostrum Iesum Christum, Fílium tuum: Qui tecum vivit et regnat in unitáte Spíritus Sancti, Deus, per ómnia sǽcula sæculórum. Amen.",
+            "pt": "Pelo mesmo Nosso Senhor Jesus Cristo, vosso Filho, que convosco vive e reina na unidade do Espírito Santo, Deus, por todos os séculos dos séculos.",
+            "amen": "Ámen."
+          },
+          "authoritative": false,
+          "canRenderAsReading": false
+        },
+        {
+          "slot": "COMMUNION",
+          "latin": "Ps 97:3\nVidérunt omnes fines terræ salutáre Dei nostri.",
+          "pt": "Todos os confins da terra viram a salvação do nosso Deus.",
+          "conclusion": null,
+          "authoritative": false,
+          "canRenderAsReading": false
+        },
+        {
+          "slot": "POSTCOMMUNION_SET",
+          "latin": "Præsta, quǽsumus, omnípotens Deus: ut natus hódie Salvátor mundi, sicut divínæ nobis generatiónis est auctor; ita et immortalitátis sit ipse largítor:\nQui tecum vivit et regnat in unitáte Spíritus Sancti, Deus, per ómnia sǽcula sæculórum. Amen.",
+          "pt": "Concedei, Vos suplicamos, ó Deus omnipotente, que o Salvador do mundo, nascido hoje, assim como é o autor da nossa geração divina, seja também o dispensador da imortalidade:",
+          "conclusion": {
+            "key": "QUI_TECUM",
+            "latin": "Qui tecum vivit et regnat in unitáte Spíritus Sancti, Deus, per ómnia sǽcula sæculórum. Amen.",
+            "pt": "Que convosco vive e reina na unidade do Espírito Santo, Deus, por todos os séculos dos séculos.",
+            "amen": "Ámen."
+          },
+          "authoritative": false,
+          "canRenderAsReading": false
+        },
+        {
+          "slot": "PREFACE",
+          "latin": "de Nativitate Domini\n℣. Vere dignum et justum est, æquum et salutáre, nos tibi semper et ubíque grátias ágere: Dómine sancte, Pater omnípotens, ætérne Deus: Quia per incarnáti Verbi mystérium nova mentis nostræ óculis lux tuæ claritátis infúlsit: ut, dum visibíliter Deum cognóscimus, per hunc in invisibílium amorem rapiámur. Et ídeo cum Angelis et Archángelis, cum Thronis et Dominatiónibus cumque omni milítia cæléstis exércitus hymnum glóriæ tuæ cánimus, sine fine dicéntes.",
+          "pt": "É verdadeiramente digno e justo, equitativo e salutar dar-Vos graças sempre e em toda a parte, Senhor santo, Pai omnipotente, Deus eterno: porque pelo mistério do Verbo encarnado brilhou aos olhos da nossa alma uma nova luz da vossa claridade, para que, conhecendo Deus visivelmente, por Ele sejamos arrebatados ao amor das coisas invisíveis. E por isso, com os Anjos e os Arcanjos, com os Tronos e as Dominações e com toda a milícia do exército celeste, cantamos o hino da vossa glória, dizendo sem cessar:",
+          "conclusion": null,
+          "authoritative": false,
+          "canRenderAsReading": false
+        }
+      ],
+      "commemoration": [],
+      "repairs": [
+        {
+          "slot": "EPISTLE_OR_LESSON",
+          "originalLatin": "Léctio Epístolæ beáti Pauli Apóstoli ad Hebrǽos\nHebr 1:1-12\nMultifáriam, multísque modis olim Deus loquens pátribus in Prophétis: novíssime diébus istis locútus est nobis in Fílio, quem constítuit herédem universórum, per quem fecit et sǽcula: qui cum sit splendor glóriæ, et figúra substántia? ejus, portánsque ómnia verbo virtútis suæ, purgatiónem peccatórum fáciens, sedet ad déxteram majestátis in excélsis: tanto mélior Angelis efféctus, quanto differéntius præ illis nomen hereditávit. Cui enim dixit aliquándo Angelórum: Fílius meus es tu, ego hódie génui te? Et rursum: Ego ero illi in patrem, et ipse erit mihi in fílium? Et cum íterum introdúcit Primogénitum in orbem terræ, dicit: Et adórent eum omnes Angeli Dei. Et ad Angelos quidem dicit: Qui facit Angelos suos spíritus, et minístros suos flammam ignis. Ad Fílium autem: Thronus tuus, Deus, in sǽculum sǽculi: virga æquitátis, virga regni tui. Dilexísti justítiam et odísti iniquitátem: proptérea unxit te Deus, Deus tuus, óleo exsultatiónis præ particípibus tuis. Et: Tu in princípio, Dómine, terram fundásti: et ópera mánuum tuárum sunt cœli. Ipsi períbunt, tu autem permanébis; et omnes ut vestiméntum veteráscent: et velut amíctum mutábis eos, et mutabúntur: tu autem idem ipse es, et anni tui non defícient.",
+          "proposedLatin": "Léctio Epístolæ beáti Pauli Apóstoli ad Hebrǽos\nHebr 1:1-12\nMultifáriam, multísque modis olim Deus loquens pátribus in Prophétis: novíssime diébus istis locútus est nobis in Fílio, quem constítuit herédem universórum, per quem fecit et sǽcula: qui cum sit splendor glóriæ, et figúra substántiæ ejus, portánsque ómnia verbo virtútis suæ, purgatiónem peccatórum fáciens, sedet ad déxteram majestátis in excélsis: tanto mélior Angelis efféctus, quanto differéntius præ illis nomen hereditávit. Cui enim dixit aliquándo Angelórum: Fílius meus es tu, ego hódie génui te? Et rursum: Ego ero illi in patrem, et ipse erit mihi in fílium? Et cum íterum introdúcit Primogénitum in orbem terræ, dicit: Et adórent eum omnes Angeli Dei. Et ad Angelos quidem dicit: Qui facit Angelos suos spíritus, et minístros suos flammam ignis. Ad Fílium autem: Thronus tuus, Deus, in sǽculum sǽculi: virga æquitátis, virga regni tui. Dilexísti justítiam et odísti iniquitátem: proptérea unxit te Deus, Deus tuus, óleo exsultatiónis præ particípibus tuis. Et: Tu in princípio, Dómine, terram fundásti: et ópera mánuum tuárum sunt cœli. Ipsi períbunt, tu autem permanébis; et omnes ut vestiméntum veteráscent: et velut amíctum mutábis eos, et mutabúntur: tu autem idem ipse es, et anni tui non defícient.",
+          "status": "PROPOSED_CANONICAL_CORRECTION"
+        }
+      ],
+      "normalLastGospel": false,
+      "gesture": {
+        "slot": "GOSPEL",
+        "action": "GENUFLECT",
+        "latin": "Et Verbum caro factum est",
+        "pt": "E o Verbo fez-se carne",
+        "resumeLatin": "et habitávit in nobis",
+        "resumePt": "e habitou entre nós",
+        "status": "ANCHOR_VERIFIED_NOT_MOUNTED"
+      },
+      "canonVariant": "DAY",
+      "holds": [
+        "PRIOR_RESOLVER_REPLAY_ONLY_NOT_REEXECUTED",
+        "INDEPENDENT_LINGUISTIC_AND_LITURGICAL_REVIEW",
+        "SOURCE_RIGHTS_REVIEW",
+        "NATIVE_PRAYER_GROUP_BOUNDARY_QUALIFICATION",
+        "DAWN_COMMEMORATION_REPAIR",
+        "CHRISTMAS_DAY_LAST_GOSPEL_POLICY",
+        "NO_RUNTIME_SELECTION",
+        "LAST_GOSPEL_ARCHIVAL_HEADING_BODY_CONFLICT_NOT_IMPORTED",
+        "NATIVE_CHRISTMAS_REPLAY_NOT_EXECUTED"
+      ]
+    }
+  ],
+  "limitations": [
+    "Actual retained resolver payloads, not a rerun of the resolver or native reader.",
+    "No Italian translation consumed; Latin and native EN/FR comparison witnesses only.",
+    "No native gesture, commemoration insertion or Canon cue activation; no browser or rights clearance."
+  ]
+}
