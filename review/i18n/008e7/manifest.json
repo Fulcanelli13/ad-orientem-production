@@ -1,0 +1,93 @@
+{
+  "phase": "008E7",
+  "productionApproved": false,
+  "baselineSha256": "c3c0cc49263110d93258afc21af44948908ed7977bc855981882a51d0d650682",
+  "candidate": {
+    "name": "Ad-Orientem-AO-I18N-008E7-review.zip",
+    "sha256": "f64ddbafe9232e1a52e083ed1fe0202faee268247b604509a5833b313900159e"
+  },
+  "kit": {
+    "name": "AO-I18N-008E7-propers-kit.zip",
+    "sha256": "0fc9b3ef52cd10c33f21daf9536b1dcec72792300279076dc060271e6de00236",
+    "ledgerSha256": "3ee8942f6703b59d1abb72f13d2131cab4f149d4d488f9db04698120c059f840",
+    "deltaSha256": "66ff79af9c0a4c762dc6c02a5d34a6017f6ff0e922728b35bd6cc60698869873",
+    "resultsSha256": "017bf90814c112f6e34bafc5433a9370dd5128cd1901443572c21259a408021d",
+    "draftsSha256": "90aae4303fa1bfc9f6c0c670cf6fdc8c6a6b29c2af9e4ca0401a3bf51813060b",
+    "coverageSha256": "7a87df5c1db82024832f2602c63005bd0a3a03318d9b93cf68636e3c1927edbb"
+  },
+  "coverage": {
+    "previous": 2926,
+    "newUnits": 80,
+    "total": 3006,
+    "allNativeUnits": 3330,
+    "eligibleUnits": 3324,
+    "completeNonemptyFormularies": 40,
+    "formularyCount": 105,
+    "newDistinctDrafts": 15,
+    "readingUnits": 68,
+    "gradualUnits": 6,
+    "sequenceUnits": 6,
+    "slots": {
+      "ALLELUIA_TRACT_SEQUENCE": [
+        6,
+        8
+      ],
+      "COLLECT_SET": [
+        592,
+        624
+      ],
+      "COMMUNION": [
+        196,
+        198
+      ],
+      "EPISTLE_OR_LESSON": [
+        330,
+        404
+      ],
+      "GOSPEL": [
+        524,
+        600
+      ],
+      "GRADUAL": [
+        144,
+        202
+      ],
+      "INTROIT": [
+        154,
+        196
+      ],
+      "OFFERTORY": [
+        200,
+        202
+      ],
+      "POSTCOMMUNION_SET": [
+        602,
+        620
+      ],
+      "SECRET_SET": [
+        258,
+        270
+      ]
+    },
+    "heldGroups": 27
+  },
+  "qualification": {
+    "static": 25668,
+    "composition": 205166,
+    "total": 230834,
+    "failed": 0,
+    "polishScenarios": 420,
+    "ENFRRegressionScenarios": 210,
+    "offlineInventory": 470,
+    "runtime": "Node 22.16.0 minimal DOM shim",
+    "browser": "not executed",
+    "serviceWorker": "not executed"
+  },
+  "changedFiles": {
+    "app/src/mass/pl-propers-preview.mjs": "8a8e7c8e66ba54cb37f74d6329173f1f957facd88752e0d1945a413aa47ed12e",
+    "app/offline-worker.js": "7d4bcaa6612e1306d2ec968ca1ee1bc0714bf8d260f5a99e9ccaa43226ab77c0"
+  },
+  "unchangedArchiveFiles": 525,
+  "scope": "Original provisional literal editorial drafts. Dies irae is line-aligned, not a metrical singing adaptation. Native Latin, source data and inherited translations preserved. No canonical repair. Six blocked Introit units and 27 held groups remain. Full implementation and executable tests in downloadable kit; GitHub manifest only. No production approval.",
+  "next": "Complete remaining eligible readings and chants, isolate held groups for canonical repair, begin Holy Week after available native dataset is substantially complete."
+}
