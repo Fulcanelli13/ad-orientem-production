@@ -1,0 +1,33 @@
+{
+  "phase": "008F2",
+  "productionApproved": false,
+  "baselineSha256": "3fc024c8db5649f7e17b1ad0f173ed3490d09e723b7d1decb1a06b77c4e16ffe",
+  "candidateApplication": "unchanged 008F1",
+  "sourceQualification": {
+    "uniqueBlobsRead": 10,
+    "bilingualNarratives": 4,
+    "explicitLatinMarkers": 329,
+    "explicitPolishMarkers": 331,
+    "ordinalChristAnchors": 50,
+    "JohnExplicitTurnAnchors": 98,
+    "deathCuePairs": 4,
+    "checks": 986,
+    "failed": 0,
+    "fullMarkerSequenceMatches": 1
+  },
+  "nativeInspection": {
+    "properFilesMarch2027": [
+      "2027-03-28.json"
+    ],
+    "PalmSundayHolyTuesdayHolyWednesday": "Native Proper files absent in frozen candidate.",
+    "goodFriday": "Native r4-stage.js less scene has fixed 8000ms duration, faith kneels at 6000ms and stands at 7600ms. It is a demonstration and not linked to actual John Passion text."
+  },
+  "decisions": [
+    "No ordinal role candidate is a verified text span or verse alignment.",
+    "Do not convert S markers to Schola instructions automatically.",
+    "A death pause must be anchored to the actual reading, not a cinematic timer; preserve one event even with duplicate rubric.",
+    "Keep original source offsets; do not redistribute full Polish source pending rights clearance."
+  ],
+  "remaining": "Resolve edition macros with native resolver, qualify unmarked prose/speaker transitions and verse alignment; obtain Polish edition rights and editorial signoff. No application files modified, no browser or offline runtime tests executed.",
+  "next": "008F2B complete John semantic alignment and text-driven death-pause review; then align remaining narratives and restore native Mass handoffs before active reader integration."
+}
