@@ -1,0 +1,63 @@
+{
+  "phase": "008F3B",
+  "productionApproved": false,
+  "baselineSha256": "81679fa203a0a0ed2b95efb009da16957797ba7b0f9925a377c6335f0c921b30",
+  "candidate": {
+    "name": "Ad-Orientem-AO-I18N-008F3B-review.zip",
+    "sha256": "1a259108635ea9c7b0bccfe2664e7f4d3165c6a5a237d5506ef44160db8be738",
+    "bytes": 43924209
+  },
+  "kit": {
+    "name": "AO-I18N-008F3B-mandatum-review-kit.zip",
+    "sha256": "50a0c4b176e08cb7715b91e4f07fe945861825a7c0a2b11c2b2feabbe391c96b",
+    "bytes": 12888
+  },
+  "source": {
+    "latinBlob": "3141a6f6297dce272cb0d80234166dac59d5ba9a",
+    "section": "Maundi",
+    "lines": [
+      172,
+      275
+    ],
+    "polishConclusionWitness": "cf7e4fc513840e10ed2baf8126eb8e84e9daa752"
+  },
+  "coverage": {
+    "antiphons": 8,
+    "bilingualTextGroups": 10,
+    "navigationPositions": 11,
+    "optionalEarlierAntiphons": 7,
+    "mandatoryFinalAntiphon": "Ubi caritas et amor",
+    "conditionalRite": true,
+    "completeNativeHandoff": false
+  },
+  "qualification": {
+    "nodeVersion": "22.16.0",
+    "modelAndTextChecks": 1969,
+    "paths": 18,
+    "inventoryAndHookChecks": 974,
+    "total": 2943,
+    "failed": 0,
+    "offlineInventory": 483,
+    "archiveZipIntegrity": "passed",
+    "browser": "not executed",
+    "serviceWorkerRuntime": "not executed",
+    "resolver": "not executed"
+  },
+  "archive": {
+    "unchangedAppFiles": 481,
+    "unchangedArchiveFiles": 534,
+    "modified": 2,
+    "added": 4,
+    "removed": 0,
+    "hashes": {
+      "holy-thursday-review.html": "daa2d5141f6baf6e5a2fbdf5dd152a682ba29bfee5d6f3c30268c8288c515b87",
+      "offline-worker.js": "d25e6bc17db9ae60cbd9023106fafc4d61ca9987aff1c382a0ad33fe3bee28ae",
+      "mandatum-review.html": "69e51efc15adbb6359738ad57b7a2088c5476b603be33298487021bc9bb9a2d3",
+      "src/pray/mandatum-data.mjs": "1029dd8917425559237fed689bd66e9bb28027646dfd7b3f7ef74b327d4b874f",
+      "src/pray/mandatum-ui.mjs": "2d0c7e1bec20a5a4d7987f4e643ed9936cecb9622a878901121140da8a7a6aac",
+      "src/pray/mandatum.mjs": "808dcee873902f37662665065b9bae42b94b8e5a00e98c4096eefe5c61fac9be"
+    }
+  },
+  "scope": "Original Polish editorial drafts, manually transcribed Latin source with response-marker normalization. Explicit included/omitted review branches; optional antiphons 1–7 can be curtailed as washing nears completion, antiphon 8 always retained when included. Schola or clergy rubric only, no active ticker or faithful posture assignment. Separate ceremony outside Mass recorded but not executable. Pater noster macro expanded provisionally; recitation manner and response division not resolved. Link from and return to Holy Thursday review surface, not native Mass. No cinematic change or production activation. Source rights and linguistic approval outstanding; tests are structural not edition certification. Full patch and executable tests supplied in downloadable kit; GitHub manifest only.",
+  "next": "008F3C: transfer and reposition of the Blessed Sacrament, processional Pange lingua and Tantum ergo; qualify distinct post-Mass handoff."
+}
