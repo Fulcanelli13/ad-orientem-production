@@ -1,0 +1,179 @@
+{
+  "schema": "AO_ES_WITNESS_REVIEW_V1",
+  "productionApproved": false,
+  "sources": [
+    {
+      "id": "P1851",
+      "title": "Misal Romano, José Pulido y Espinosa",
+      "edition": "Madrid, Zacarías Soler, 1851",
+      "url": "https://es.scribd.com/document/531169722/Misal-Romano",
+      "catalogue": "https://books.google.com/books?id=mE9Xg0g913kC",
+      "access": "OCR transcription read; catalogue link inaccessible; page image not verified",
+      "rights": "Historical edition likely public domain; digital copy and transcription verification pending",
+      "scope": "Comparative evidence only; predates 1962"
+    },
+    {
+      "id": "CEC",
+      "title": "Ordinario de la Misa en castellano, aprobado por el Episcopado Colombiano",
+      "url": "https://www.cec.org.co/sites/default/files/WEB_CEC/Documentos/Documentos-Historicos/1953%20Ordinario%20de%20la%20misa%20en%20castellano%2C%20aprobado%20por%20el%20episcopado%20colombiano.pdf",
+      "access": "First PDF page visually checked; filename labels 1953 but actual edition/date not independently verified",
+      "rights": "Unverified",
+      "scope": "First-page grammatical evidence only; later text has divergent dialogue and Creed forms; not a 1962 donor"
+    },
+    {
+      "id": "ASF",
+      "title": "Amigos de San Francisco — Ordinario de la Santa Misa",
+      "url": "https://amigosdesanfrancisco.com/s/misal",
+      "access": "Bilingual web text read; publisher states 1962 basis",
+      "rights": "Unverified; edition provenance not established",
+      "scope": "Comparative witness, not import"
+    },
+    {
+      "id": "LP",
+      "title": "Liturgia Papal — Missale1962, Ofertorio",
+      "url": "https://www.liturgiapapal.org/index.php/recursos-lit%C3%BArgicos/misal/missale-1962/1712-ofertorio.html",
+      "access": "Bilingual HTML read",
+      "rights": "Unverified",
+      "scope": "Comparative witness, not import"
+    }
+  ],
+  "findings": [
+    {
+      "ids": [
+        16,
+        17,
+        18
+      ],
+      "sources": [
+        {
+          "id": "P1851",
+          "locator": "Printed p. 157, parsed lines 6094–6127"
+        },
+        {
+          "id": "CEC",
+          "locator": "PDF page 1, visually verified Confesión del celebrante"
+        },
+        {
+          "id": "ASF",
+          "locator": "Confíteor, parsed lines 80–83"
+        }
+      ],
+      "observation": "All three distinguish the celebrant's address to brethren from the minister's address to the priest. CEC displays the threefold fault separately.",
+      "disposition": "ALTERNATE_WITNESS_IDENTIFIED"
+    },
+    {
+      "ids": [
+        19
+      ],
+      "sources": [
+        {
+          "id": "P1851",
+          "locator": "Printed p. 157, lines 6120–6124"
+        },
+        {
+          "id": "CEC",
+          "locator": "PDF page 1, Respuesta de los fieles"
+        },
+        {
+          "id": "ASF",
+          "locator": "Lines 86–90"
+        }
+      ],
+      "observation": "All three use singular second person for the minister's response to the celebrant.",
+      "disposition": "ALTERNATE_WITNESS_IDENTIFIED"
+    },
+    {
+      "ids": [
+        110,
+        113
+      ],
+      "sources": [
+        {
+          "id": "LP",
+          "locator": "Ofertorio, lines 197–202"
+        }
+      ],
+      "observation": "Offering of host explicitly includes eternity; water prayer explicitly names the Son and retains the relation to the Father in its ending.",
+      "disposition": "ALTERNATE_WITNESS_IDENTIFIED"
+    },
+    {
+      "ids": [
+        125
+      ],
+      "sources": [
+        {
+          "id": "LP",
+          "locator": "Lavabo, lines 253–259"
+        }
+      ],
+      "observation": "Psalm 25 witness renders iniquitates as iniquities rather than the donor source typo.",
+      "disposition": "ALTERNATE_WITNESS_IDENTIFIED"
+    },
+    {
+      "ids": [
+        152,
+        153
+      ],
+      "sources": [
+        {
+          "id": "ASF",
+          "locator": "Te igitur, lines 380–381"
+        }
+      ],
+      "observation": "Immaculate sacrifice qualifier explicitly rendered; Pope and Bishop placeholders retained separately in alternate source.",
+      "disposition": "ALTERNATE_WITNESS_IDENTIFIED"
+    },
+    {
+      "ids": [
+        240
+      ],
+      "sources": [
+        {
+          "id": "ASF",
+          "locator": "First Indulgentiam, lines 98–105"
+        }
+      ],
+      "observation": "Plural first-person wording independently attested at the opening absolution. It is not itself proof of the optional pre-Communion placement.",
+      "disposition": "PARALLEL_ONLY"
+    },
+    {
+      "ids": [
+        243,
+        244,
+        245
+      ],
+      "sources": [
+        {
+          "id": "ASF",
+          "locator": "Celebrant communion, lines 529–534"
+        }
+      ],
+      "observation": "Roof and healing image independently attested, but celebrant wording not silently assigned to faithful variant.",
+      "disposition": "PARALLEL_ONLY"
+    }
+  ],
+  "doxologies": {
+    "sourceKeys": [
+      "Qui tecum",
+      "Per eumdem"
+    ],
+    "affectedExistingOccurrences": 12,
+    "sourceRefs": [
+      {
+        "id": "LP",
+        "locator": "Water prayer, line 202"
+      },
+      {
+        "id": "ASF",
+        "locator": "Libera nos, lines 478–484"
+      },
+      {
+        "id": "P1851",
+        "locator": "Printed Ordinary, parsed lines 6789–6796; OCR incomplete"
+      }
+    ],
+    "observation": "Independent witnesses attest explicit relationship to the Father. Pulido's OCR has incomplete adjacent text; no whole doxology substituted. The Libera nos ending has distinct public conclusion, not proof of every Proper's formula.",
+    "status": "ALTERNATE_FORMULA_REVIEW_REQUIRED"
+  },
+  "note": "Source locations and observations only; no external translation copied into application or republished. No rights or native-language approval inferred."
+}
