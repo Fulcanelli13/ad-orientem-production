@@ -1,0 +1,54 @@
+{
+  "phase": "008F1",
+  "productionApproved": false,
+  "baselineSha256": "004cf86e04f9159cfed894dd27d13fa9111c9d45fd81b848688698cba70e797a",
+  "candidate": {
+    "name": "Ad-Orientem-AO-I18N-008F1-review.zip",
+    "sha256": "3fc024c8db5649f7e17b1ad0f173ed3490d09e723b7d1decb1a06b77c4e16ffe"
+  },
+  "kit": {
+    "name": "AO-I18N-008F1-palm-review-kit.zip",
+    "sha256": "60f0846303b2e90ee956841a239b40a864762bbf07fed5048e970718a7bbf987",
+    "ledgerSha256": "6db6c2d7fde0a7831e448fb6dbf5a02452f0de0ada96a516a9861443de351d17",
+    "resultsSha256": "2d919cf4cc9f8d113d1b50562594cf4c3645d9ad78472661c17ed48bfe42f054"
+  },
+  "coverage": {
+    "sceneIds": [
+      "bless",
+      "dist",
+      "gosp",
+      "proc",
+      "door",
+      "end"
+    ],
+    "selectedTextGroups": 13,
+    "priorProperUnits": 3260,
+    "priorProperDenominator": 3330
+  },
+  "witness": {
+    "repository": "DivinumOfficium/divinum-officium",
+    "path": "Tempora/Quad6-0r.txt",
+    "blob": "7ac44d682046288bdd8265052ddeca1b606c024f",
+    "section": "Prelude",
+    "status": "candidate, rights and 1962 applicability not signed off"
+  },
+  "qualification": {
+    "assertions": 1669,
+    "failed": 0,
+    "sceneCases": 24,
+    "offlineInventory": 471,
+    "unchangedArchiveFiles": 523,
+    "changedArchiveFiles": 4,
+    "newArchiveFiles": 1,
+    "runtime": "Node VM, extracted native scene objects and actual preview hooks with animation helpers stubbed; no full browser or service worker runtime"
+  },
+  "changedFiles": {
+    "src/pray/pl-palm-preview.js": "c4af0e6c055135e907bc3b93fe5cd5da21bd959133e45b163ca80fea9e836271",
+    "devotions.html": "9be43d1d335459d9423bceea11c09cf9ceff21d969a5a6943165ade8dae94b03",
+    "index.html": "0e772848825484fe13905497fb361bb0f20f866b54633bc8f01383c789d7d580",
+    "src/pray/r4-stage.js": "63d5a6f88412e07966f086a6626160af8b7f324cbe8b8afdeca205534a7522b5",
+    "offline-worker.js": "3f14a53f9bcb741840babb8e8c1aeec8ed4ef9e661870a153b42df571c9acee3"
+  },
+  "scope": "Explicit review-only Polish Palm Sunday native scene titles, guidance and selected bilingual candidate texts. Native ceremony commands unchanged. Full distribution Psalms and processional hymns not supplied. Source faults tecerunt and hoc ramos disclosed, interpreted in Polish. Door-knocking animation is retained and flagged as not prescribed by inspected revised witness. Palm Sunday 2027-03-21 Mass payload absent; no substitute handoff. Existing Proper ledger unchanged. Full patch and tests in downloadable kit; GitHub records manifest only.",
+  "next": "008F2 identify exact four Passion witnesses and verse/speaker boundaries; qualify Palm Sunday native Mass restoration independently; continue complete processional chants."
+}
