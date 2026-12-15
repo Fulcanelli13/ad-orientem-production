@@ -28,9 +28,9 @@ export function qualifyOctaveNative(files,inputs){
     for(const m of ["LIVE","MISSAL"]){
      const model=mode.buildReaderModeModels({prepared,data,mode:m,directSourceCurated:m==="LIVE"}).presentationModel;
      const v=visibility.createItalianVisibilityReview({readerModel:model,prepared}),ps=v.visible.flatMap(c=>c.paragraphs),ids=ps.map(x=>x.id),include=p.commemorationDecision.include;
-     check(v.visible.some(c=>c.sourceSectionId==="AO.CARD.003"),"GLORIA");
-     check(v.visible.some(c=>c.sourceSectionId==="AO.CARD.009"),"CREDO");
-     check(v.visible.some(c=>c.sourceSectionId==="AO.CARD.030"||Number(c.sourceSequence)===30),"LAST_GOSPEL");
+     check(v.visible.some(c=>(c.sourceSectionId??c.sectionId)==="AO.CARD.003"),"GLORIA");
+     check(v.visible.some(c=>(c.sourceSectionId??c.sectionId)==="AO.CARD.009"),"CREDO");
+     check(v.visible.some(c=>(c.sourceSectionId??c.sectionId)==="AO.CARD.030"||Number(c.sourceSequence)===30),"LAST_GOSPEL");
      check(ps.some(x=>x.id==="AO.SM.C0157"&&JSON.stringify(x).includes("diem sacratíssimum")),"CANON_DAY");
      for(const slot of ["COLLECT_SET","SECRET_SET","POSTCOMMUNION_SET"]){check(ids.includes(slot+".1"),"PRINCIPAL_"+slot);check(ids.includes(slot+".2")===include,"COMMEMORATION_"+slot);}
      for(const [slot,label,final] of [["COLLECT_SET","COLLECT","AO.SM.C0074"],["POSTCOMMUNION_SET","POSTCOMMUNION","AO.SM.C0255"]]){
