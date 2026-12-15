@@ -1,0 +1,146 @@
+{
+  "schema": "AO_ES_DEVOTIONAL_NATIVE_REVIEW_V1",
+  "productionApproved": false,
+  "releaseAuthorized": false,
+  "candidateBlob": "a4636de0ccd6671576987ff6e1065c1613cfdb1d",
+  "ledgerBlob": "19a8f59b4659127cc44f645d9bfbebe701c94f5f",
+  "candidatePath": "review/i18n/005c4/prayer-candidates.json",
+  "ledgerPath": "review/i18n/005c3/es-prayer-review-ledger.v2.json",
+  "stageMap": {
+    "angelus": [
+      [
+        "angelus.announcement",
+        "angelus.ave"
+      ],
+      [
+        "angelus.ecce",
+        "angelus.ave"
+      ],
+      [
+        "angelus.verbum",
+        "angelus.ave"
+      ],
+      [
+        "angelus.intercession",
+        "angelus.oremus",
+        "angelus.collect"
+      ],
+      [
+        "angelus.gloria",
+        "angelus.fidelium",
+        "angelus.divinum"
+      ]
+    ],
+    "regina": [
+      [
+        "regina.antiphon:0-1"
+      ],
+      [
+        "regina.antiphon:2-3"
+      ],
+      [
+        "regina.gaude",
+        "regina.oremus",
+        "regina.collect"
+      ],
+      [
+        "angelus.gloria",
+        "angelus.fidelium",
+        "angelus.divinum"
+      ]
+    ],
+    "rosary": {
+      "sign": [
+        "rosary.sign"
+      ],
+      "credo": [
+        "rosary.credo"
+      ],
+      "pater": [
+        "rosary.pater"
+      ],
+      "ave": [
+        "rosary.ave"
+      ],
+      "ave3": [
+        "rosary.ave"
+      ],
+      "gloria": [
+        "rosary.gloria"
+      ],
+      "fatima": [
+        "rosary.fatima"
+      ],
+      "salve": [
+        "rosary.salve",
+        "rosary.salveVR"
+      ],
+      "ann": []
+    }
+  },
+  "rows": [
+    {
+      "id": "angelus.collect",
+      "proposed": [
+        [
+          "TEXT",
+          "Derrama, te rogamos, Señor, tu gracia en nuestros corazones, para que quienes hemos conocido por el anuncio del ángel la Encarnación de Cristo, tu Hijo, lleguemos por su Pasión y Cruz a la gloria de la Resurrección. Por el mismo Cristo nuestro Señor. Amén."
+        ]
+      ],
+      "note": "Restores quaesumus, Christi Filii tui and Per eundem.",
+      "status": "EDITORIAL_DRAFT",
+      "runtimeAllowed": false
+    },
+    {
+      "id": "angelus.fidelium",
+      "proposed": [
+        [
+          "V",
+          "Las almas de los fieles difuntos, por la misericordia de Dios, descansen en paz."
+        ],
+        [
+          "R",
+          "Amén."
+        ]
+      ],
+      "note": "Explicit difuntos follows the sense of the native EN/FR, not an additional Latin word.",
+      "status": "EDITORIAL_DRAFT",
+      "runtimeAllowed": false
+    },
+    {
+      "id": "regina.gaude",
+      "proposed": [
+        [
+          "V",
+          "Alégrate y regocíjate, Virgen María. Aleluya."
+        ],
+        [
+          "R",
+          "Porque verdaderamente ha resucitado el Señor. Aleluya."
+        ]
+      ],
+      "note": "Restores lætare and vere.",
+      "status": "EDITORIAL_DRAFT",
+      "runtimeAllowed": false
+    },
+    {
+      "id": "regina.collect",
+      "proposed": [
+        [
+          "TEXT",
+          "Oh Dios, que te dignaste alegrar al mundo por la Resurrección de tu Hijo, nuestro Señor Jesucristo, concédenos, te rogamos, que por su Madre, la Virgen María, alcancemos los gozos de la vida eterna. Por el mismo Cristo nuestro Señor. Amén."
+        ]
+      ],
+      "note": "Restores dignatus es, quaesumus and perpetuæ vitæ.",
+      "status": "EDITORIAL_DRAFT",
+      "runtimeAllowed": false
+    }
+  ],
+  "remaining": [
+    "Fatima wording variant unresolved; donor English comparison only",
+    "Independent edition and rights verification",
+    "No active Spanish prayer admission",
+    "Scripture meditations not translated",
+    "Morning/evening, pre/post Mass and further devotions not yet added"
+  ]
+}
