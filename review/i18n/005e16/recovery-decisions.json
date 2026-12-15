@@ -1,0 +1,73 @@
+{
+  "schema": "AO_ES_COMMON_RECOVERY_DECISIONS_V1",
+  "productionApproved": false,
+  "releaseAuthorized": false,
+  "revision": "126a07f91ede04664108abb6fb20ace3f4de14b9",
+  "resolver": "web/cgi-bin/DivinumOfficium/SetupString.pl:569-572",
+  "resolverBlob": "6954c23040fbc3d379a68405a3d107d534444d8e",
+  "records": [
+    [
+      "2026-12-16",
+      "COLLECT_SET.2",
+      "SOURCE_ADAPTED",
+      "Oh Dios, que cada año nos alegras con la solemnidad de tu santo obispo y mártir Eusebio; concédenos propicio gozar de la protección de aquel cuya entrada en el cielo celebramos.",
+      "Latin C2-1:7; Spanish C2-1:17; insert Eusebio."
+    ],
+    [
+      "2026-12-16",
+      "SECRET_SET.2",
+      "EDITORIAL_TRANSLATION",
+      "Santifica, Señor, los dones que te están consagrados y, por intercesión de tu bienaventurado mártir y pontífice Eusebio, míranos propicio por medio de ellos.",
+      "Latin C2-1:57; Spanish C2-1:25 is a different prayer. Quiet conclusion only."
+    ],
+    [
+      "2026-12-16",
+      "POSTCOMMUNION_SET.2",
+      "EDITORIAL_TRANSLATION",
+      "Que esta comunión, Señor, nos purifique de toda culpa y, por intercesión de tu bienaventurado mártir y pontífice Eusebio, nos haga partícipes del remedio celestial.",
+      "Latin C2-1:65; Spanish C2-1 lacks this section; C2 alternative is a different prayer."
+    ],
+    [
+      "2026-12-16",
+      "COMMUNION.1",
+      "SOURCE_CANDIDATE",
+      "Sabed que una Virgen concebirá y dará a luz un Hijo, y su nombre será Emmanuel.",
+      "Latin C10a:40-41; retain Spanish Adv3-3:55-56."
+    ],
+    [
+      "2026-12-20",
+      "COMMUNION.1",
+      "SOURCE_CANDIDATE",
+      "He aquí que una Virgen concebirá y dará a luz un hijo que se llamará Emmanuel.",
+      "Latin C10a:40-41; retain Spanish Adv4-0:46-47."
+    ]
+  ],
+  "ending": "Per Dominum; Spanish Ordo/Prayers.txt line 104, full except final Secret. No added public Amen or Oremus.",
+  "remaining": [
+    [
+      "2026-12-18",
+      "SECRET_SET.1",
+      "C2 alias located, but Latin C2 Secret differs from exact native donor; Spanish source section absent."
+    ],
+    [
+      "2026-12-20",
+      "PREFACE.1",
+      "Expected TRINITATE / actual COMMUNIS; canonical owner must resolve."
+    ],
+    [
+      "2026-12-24",
+      "PREFACE.1",
+      "Canonical selection withheld."
+    ]
+  ],
+  "summary": {
+    "newReviewRecords": 5,
+    "latinAnchorsMatched": 5,
+    "sourceAdapted": 1,
+    "unchangedSpanishCandidates": 2,
+    "newEditorialTranslations": 2,
+    "remaining": 3,
+    "earlierEndingOnly": 12,
+    "earlierTextualDrafts": 16
+  }
+}
