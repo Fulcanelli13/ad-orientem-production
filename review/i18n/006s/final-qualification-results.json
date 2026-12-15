@@ -1,0 +1,464 @@
+{
+  "schema": "AO_PT_NATIVE_EDITORIAL_QUALIFICATION_V2",
+  "status": "REVIEW_ONLY",
+  "productionApproved": false,
+  "sourceDates": [
+    "2027-02-07",
+    "2027-03-25"
+  ],
+  "sourceBatchBlobs": [
+    "6cca5fc8db08b2b10b11ea3d555ee77f8988a842",
+    "88fee943bab458bb10098d956217a1b3bdf9c267"
+  ],
+  "donorPacks": [
+    "2096bc6a95e3fc9ecb760c87c9dc51515463328e",
+    "b398e8f0ddb89949ae685dea415e62894ece55ba",
+    "ea70bb314ec7d0a5dfc42f81c516a13c9f2f07ab",
+    "55e23cc9f7c02cf308112a51e39397a890048847",
+    "2aa77e87d568c1726e56580848fdbcf67c85267e"
+  ],
+  "pins": {
+    "006q/isolated-native-donor-loader.mjs": "49fffcf0b1064f14f9e6342d8abdcf8bff7245f1",
+    "006s/native-projection-capture.mjs": "793a317cb2947441a61eb72b84ac5e7974804fe3",
+    "006s/pt-native-editorial-reader.mjs": "05039867a9701e71e36ab7c316ab890fb153e5a3",
+    "006l/pt-reader-package-review.json": "045430ddea372f70f471ab70b61b332b52fd06cb",
+    "006e/pt-live65-witness-map.json": "0a08369611a976909a40a12c285645b7f13534cc",
+    "006h/pt-ordinary-variants-review.json": "cca72bc869536bb95dff7f3bbc95c0bab2198cb1"
+  },
+  "result": {
+    "passed": 16447,
+    "total": 16447,
+    "failures": []
+  },
+  "results": [
+    {
+      "celebration": "Quinquagesima",
+      "form": "LOW",
+      "presentationMode": "LIVE",
+      "language": "en",
+      "cards": 65,
+      "matches": 261,
+      "titleCandidates": 61,
+      "counts": {
+        "PROVISIONAL_ORDINARY_EVIDENCE": 198,
+        "SEMANTIC_RESERVATION": 6,
+        "DYNAMIC_PROPER_REVIEW": 10,
+        "EDITORIAL_BOUNDARY_REVIEW": 16,
+        "CANONICAL_ACTION_ONLY": 13,
+        "DYNAMIC_GOSPEL_HEADING": 1,
+        "NATIVE_LATIN_DIFFERENCE": 2,
+        "SEASONAL_CANON_REVIEW": 6,
+        "OPTIONAL_CUSTOM_REVIEW": 7,
+        "PROVISIONAL_VARIANT_EVIDENCE": 2
+      }
+    },
+    {
+      "celebration": "Quinquagesima",
+      "form": "LOW",
+      "presentationMode": "LIVE",
+      "language": "fr",
+      "cards": 65,
+      "matches": 261,
+      "titleCandidates": 61,
+      "counts": {
+        "PROVISIONAL_ORDINARY_EVIDENCE": 198,
+        "SEMANTIC_RESERVATION": 6,
+        "DYNAMIC_PROPER_REVIEW": 10,
+        "EDITORIAL_BOUNDARY_REVIEW": 16,
+        "CANONICAL_ACTION_ONLY": 13,
+        "DYNAMIC_GOSPEL_HEADING": 1,
+        "NATIVE_LATIN_DIFFERENCE": 2,
+        "SEASONAL_CANON_REVIEW": 6,
+        "OPTIONAL_CUSTOM_REVIEW": 7,
+        "PROVISIONAL_VARIANT_EVIDENCE": 2
+      }
+    },
+    {
+      "celebration": "Quinquagesima",
+      "form": "LOW",
+      "presentationMode": "MISSAL",
+      "language": "en",
+      "cards": 66,
+      "matches": 261,
+      "titleCandidates": 0,
+      "counts": {
+        "PROVISIONAL_ORDINARY_EVIDENCE": 198,
+        "SEMANTIC_RESERVATION": 6,
+        "DYNAMIC_PROPER_REVIEW": 10,
+        "EDITORIAL_BOUNDARY_REVIEW": 16,
+        "CANONICAL_ACTION_ONLY": 13,
+        "DYNAMIC_GOSPEL_HEADING": 1,
+        "NATIVE_LATIN_DIFFERENCE": 2,
+        "SEASONAL_CANON_REVIEW": 6,
+        "OPTIONAL_CUSTOM_REVIEW": 7,
+        "PROVISIONAL_VARIANT_EVIDENCE": 2
+      }
+    },
+    {
+      "celebration": "Quinquagesima",
+      "form": "LOW",
+      "presentationMode": "MISSAL",
+      "language": "fr",
+      "cards": 66,
+      "matches": 261,
+      "titleCandidates": 0,
+      "counts": {
+        "PROVISIONAL_ORDINARY_EVIDENCE": 198,
+        "SEMANTIC_RESERVATION": 6,
+        "DYNAMIC_PROPER_REVIEW": 10,
+        "EDITORIAL_BOUNDARY_REVIEW": 16,
+        "CANONICAL_ACTION_ONLY": 13,
+        "DYNAMIC_GOSPEL_HEADING": 1,
+        "NATIVE_LATIN_DIFFERENCE": 2,
+        "SEASONAL_CANON_REVIEW": 6,
+        "OPTIONAL_CUSTOM_REVIEW": 7,
+        "PROVISIONAL_VARIANT_EVIDENCE": 2
+      }
+    },
+    {
+      "celebration": "Quinquagesima",
+      "form": "MISSA_CANTATA_SIMPLE",
+      "presentationMode": "LIVE",
+      "language": "en",
+      "cards": 65,
+      "matches": 261,
+      "titleCandidates": 63,
+      "counts": {
+        "PROVISIONAL_ORDINARY_EVIDENCE": 198,
+        "SEMANTIC_RESERVATION": 6,
+        "DYNAMIC_PROPER_REVIEW": 10,
+        "EDITORIAL_BOUNDARY_REVIEW": 16,
+        "CANONICAL_ACTION_ONLY": 13,
+        "DYNAMIC_GOSPEL_HEADING": 1,
+        "NATIVE_LATIN_DIFFERENCE": 2,
+        "SEASONAL_CANON_REVIEW": 6,
+        "OPTIONAL_CUSTOM_REVIEW": 7,
+        "PROVISIONAL_VARIANT_EVIDENCE": 2
+      }
+    },
+    {
+      "celebration": "Quinquagesima",
+      "form": "MISSA_CANTATA_SIMPLE",
+      "presentationMode": "LIVE",
+      "language": "fr",
+      "cards": 65,
+      "matches": 261,
+      "titleCandidates": 63,
+      "counts": {
+        "PROVISIONAL_ORDINARY_EVIDENCE": 198,
+        "SEMANTIC_RESERVATION": 6,
+        "DYNAMIC_PROPER_REVIEW": 10,
+        "EDITORIAL_BOUNDARY_REVIEW": 16,
+        "CANONICAL_ACTION_ONLY": 13,
+        "DYNAMIC_GOSPEL_HEADING": 1,
+        "NATIVE_LATIN_DIFFERENCE": 2,
+        "SEASONAL_CANON_REVIEW": 6,
+        "OPTIONAL_CUSTOM_REVIEW": 7,
+        "PROVISIONAL_VARIANT_EVIDENCE": 2
+      }
+    },
+    {
+      "celebration": "Quinquagesima",
+      "form": "MISSA_CANTATA_SIMPLE",
+      "presentationMode": "MISSAL",
+      "language": "en",
+      "cards": 66,
+      "matches": 261,
+      "titleCandidates": 0,
+      "counts": {
+        "PROVISIONAL_ORDINARY_EVIDENCE": 198,
+        "SEMANTIC_RESERVATION": 6,
+        "DYNAMIC_PROPER_REVIEW": 10,
+        "EDITORIAL_BOUNDARY_REVIEW": 16,
+        "CANONICAL_ACTION_ONLY": 13,
+        "DYNAMIC_GOSPEL_HEADING": 1,
+        "NATIVE_LATIN_DIFFERENCE": 2,
+        "SEASONAL_CANON_REVIEW": 6,
+        "OPTIONAL_CUSTOM_REVIEW": 7,
+        "PROVISIONAL_VARIANT_EVIDENCE": 2
+      }
+    },
+    {
+      "celebration": "Quinquagesima",
+      "form": "MISSA_CANTATA_SIMPLE",
+      "presentationMode": "MISSAL",
+      "language": "fr",
+      "cards": 66,
+      "matches": 261,
+      "titleCandidates": 0,
+      "counts": {
+        "PROVISIONAL_ORDINARY_EVIDENCE": 198,
+        "SEMANTIC_RESERVATION": 6,
+        "DYNAMIC_PROPER_REVIEW": 10,
+        "EDITORIAL_BOUNDARY_REVIEW": 16,
+        "CANONICAL_ACTION_ONLY": 13,
+        "DYNAMIC_GOSPEL_HEADING": 1,
+        "NATIVE_LATIN_DIFFERENCE": 2,
+        "SEASONAL_CANON_REVIEW": 6,
+        "OPTIONAL_CUSTOM_REVIEW": 7,
+        "PROVISIONAL_VARIANT_EVIDENCE": 2
+      }
+    },
+    {
+      "celebration": "Quinquagesima",
+      "form": "MISSA_CANTATA_INCENSE",
+      "presentationMode": "LIVE",
+      "language": "en",
+      "cards": 65,
+      "matches": 268,
+      "titleCandidates": 64,
+      "counts": {
+        "PROVISIONAL_ORDINARY_EVIDENCE": 202,
+        "SEMANTIC_RESERVATION": 6,
+        "CANONICAL_ACTION_ONLY": 15,
+        "DYNAMIC_PROPER_REVIEW": 10,
+        "EDITORIAL_BOUNDARY_REVIEW": 17,
+        "DYNAMIC_GOSPEL_HEADING": 1,
+        "NATIVE_LATIN_DIFFERENCE": 2,
+        "SEASONAL_CANON_REVIEW": 6,
+        "OPTIONAL_CUSTOM_REVIEW": 7,
+        "PROVISIONAL_VARIANT_EVIDENCE": 2
+      }
+    },
+    {
+      "celebration": "Quinquagesima",
+      "form": "MISSA_CANTATA_INCENSE",
+      "presentationMode": "LIVE",
+      "language": "fr",
+      "cards": 65,
+      "matches": 268,
+      "titleCandidates": 64,
+      "counts": {
+        "PROVISIONAL_ORDINARY_EVIDENCE": 202,
+        "SEMANTIC_RESERVATION": 6,
+        "CANONICAL_ACTION_ONLY": 15,
+        "DYNAMIC_PROPER_REVIEW": 10,
+        "EDITORIAL_BOUNDARY_REVIEW": 17,
+        "DYNAMIC_GOSPEL_HEADING": 1,
+        "NATIVE_LATIN_DIFFERENCE": 2,
+        "SEASONAL_CANON_REVIEW": 6,
+        "OPTIONAL_CUSTOM_REVIEW": 7,
+        "PROVISIONAL_VARIANT_EVIDENCE": 2
+      }
+    },
+    {
+      "celebration": "Quinquagesima",
+      "form": "MISSA_CANTATA_INCENSE",
+      "presentationMode": "MISSAL",
+      "language": "en",
+      "cards": 67,
+      "matches": 268,
+      "titleCandidates": 0,
+      "counts": {
+        "PROVISIONAL_ORDINARY_EVIDENCE": 202,
+        "SEMANTIC_RESERVATION": 6,
+        "CANONICAL_ACTION_ONLY": 15,
+        "DYNAMIC_PROPER_REVIEW": 10,
+        "EDITORIAL_BOUNDARY_REVIEW": 17,
+        "DYNAMIC_GOSPEL_HEADING": 1,
+        "NATIVE_LATIN_DIFFERENCE": 2,
+        "SEASONAL_CANON_REVIEW": 6,
+        "OPTIONAL_CUSTOM_REVIEW": 7,
+        "PROVISIONAL_VARIANT_EVIDENCE": 2
+      }
+    },
+    {
+      "celebration": "Quinquagesima",
+      "form": "MISSA_CANTATA_INCENSE",
+      "presentationMode": "MISSAL",
+      "language": "fr",
+      "cards": 67,
+      "matches": 268,
+      "titleCandidates": 0,
+      "counts": {
+        "PROVISIONAL_ORDINARY_EVIDENCE": 202,
+        "SEMANTIC_RESERVATION": 6,
+        "CANONICAL_ACTION_ONLY": 15,
+        "DYNAMIC_PROPER_REVIEW": 10,
+        "EDITORIAL_BOUNDARY_REVIEW": 17,
+        "DYNAMIC_GOSPEL_HEADING": 1,
+        "NATIVE_LATIN_DIFFERENCE": 2,
+        "SEASONAL_CANON_REVIEW": 6,
+        "OPTIONAL_CUSTOM_REVIEW": 7,
+        "PROVISIONAL_VARIANT_EVIDENCE": 2
+      }
+    },
+    {
+      "celebration": "Quinquagesima",
+      "form": "SOLEMN",
+      "presentationMode": "LIVE",
+      "language": "en",
+      "cards": 65,
+      "matches": 268,
+      "titleCandidates": 64,
+      "counts": {
+        "PROVISIONAL_ORDINARY_EVIDENCE": 202,
+        "SEMANTIC_RESERVATION": 6,
+        "CANONICAL_ACTION_ONLY": 15,
+        "DYNAMIC_PROPER_REVIEW": 10,
+        "EDITORIAL_BOUNDARY_REVIEW": 17,
+        "DYNAMIC_GOSPEL_HEADING": 1,
+        "NATIVE_LATIN_DIFFERENCE": 2,
+        "SEASONAL_CANON_REVIEW": 6,
+        "OPTIONAL_CUSTOM_REVIEW": 7,
+        "PROVISIONAL_VARIANT_EVIDENCE": 2
+      }
+    },
+    {
+      "celebration": "Quinquagesima",
+      "form": "SOLEMN",
+      "presentationMode": "LIVE",
+      "language": "fr",
+      "cards": 65,
+      "matches": 268,
+      "titleCandidates": 64,
+      "counts": {
+        "PROVISIONAL_ORDINARY_EVIDENCE": 202,
+        "SEMANTIC_RESERVATION": 6,
+        "CANONICAL_ACTION_ONLY": 15,
+        "DYNAMIC_PROPER_REVIEW": 10,
+        "EDITORIAL_BOUNDARY_REVIEW": 17,
+        "DYNAMIC_GOSPEL_HEADING": 1,
+        "NATIVE_LATIN_DIFFERENCE": 2,
+        "SEASONAL_CANON_REVIEW": 6,
+        "OPTIONAL_CUSTOM_REVIEW": 7,
+        "PROVISIONAL_VARIANT_EVIDENCE": 2
+      }
+    },
+    {
+      "celebration": "Quinquagesima",
+      "form": "SOLEMN",
+      "presentationMode": "MISSAL",
+      "language": "en",
+      "cards": 67,
+      "matches": 268,
+      "titleCandidates": 0,
+      "counts": {
+        "PROVISIONAL_ORDINARY_EVIDENCE": 202,
+        "SEMANTIC_RESERVATION": 6,
+        "CANONICAL_ACTION_ONLY": 15,
+        "DYNAMIC_PROPER_REVIEW": 10,
+        "EDITORIAL_BOUNDARY_REVIEW": 17,
+        "DYNAMIC_GOSPEL_HEADING": 1,
+        "NATIVE_LATIN_DIFFERENCE": 2,
+        "SEASONAL_CANON_REVIEW": 6,
+        "OPTIONAL_CUSTOM_REVIEW": 7,
+        "PROVISIONAL_VARIANT_EVIDENCE": 2
+      }
+    },
+    {
+      "celebration": "Quinquagesima",
+      "form": "SOLEMN",
+      "presentationMode": "MISSAL",
+      "language": "fr",
+      "cards": 67,
+      "matches": 268,
+      "titleCandidates": 0,
+      "counts": {
+        "PROVISIONAL_ORDINARY_EVIDENCE": 202,
+        "SEMANTIC_RESERVATION": 6,
+        "CANONICAL_ACTION_ONLY": 15,
+        "DYNAMIC_PROPER_REVIEW": 10,
+        "EDITORIAL_BOUNDARY_REVIEW": 17,
+        "DYNAMIC_GOSPEL_HEADING": 1,
+        "NATIVE_LATIN_DIFFERENCE": 2,
+        "SEASONAL_CANON_REVIEW": 6,
+        "OPTIONAL_CUSTOM_REVIEW": 7,
+        "PROVISIONAL_VARIANT_EVIDENCE": 2
+      }
+    },
+    {
+      "celebration": "Holy Thursday",
+      "form": "LOW",
+      "presentationMode": "LIVE",
+      "language": "en",
+      "cards": 61,
+      "matches": 245,
+      "titleCandidates": 58,
+      "counts": {
+        "PROVISIONAL_ORDINARY_EVIDENCE": 181,
+        "SEMANTIC_RESERVATION": 6,
+        "DYNAMIC_PROPER_REVIEW": 10,
+        "EDITORIAL_BOUNDARY_REVIEW": 16,
+        "CANONICAL_ACTION_ONLY": 13,
+        "DYNAMIC_GOSPEL_HEADING": 1,
+        "NATIVE_LATIN_DIFFERENCE": 2,
+        "HOLY_THURSDAY_SOURCE_BLOCKED": 4,
+        "SEASONAL_CANON_REVIEW": 3,
+        "OPTIONAL_CUSTOM_REVIEW": 7,
+        "HOLY_THURSDAY_DISMISSAL_REVIEW": 2
+      }
+    },
+    {
+      "celebration": "Holy Thursday",
+      "form": "LOW",
+      "presentationMode": "MISSAL",
+      "language": "en",
+      "cards": 65,
+      "matches": 245,
+      "titleCandidates": 0,
+      "counts": {
+        "PROVISIONAL_ORDINARY_EVIDENCE": 181,
+        "SEMANTIC_RESERVATION": 6,
+        "DYNAMIC_PROPER_REVIEW": 10,
+        "EDITORIAL_BOUNDARY_REVIEW": 16,
+        "CANONICAL_ACTION_ONLY": 13,
+        "DYNAMIC_GOSPEL_HEADING": 1,
+        "NATIVE_LATIN_DIFFERENCE": 2,
+        "HOLY_THURSDAY_SOURCE_BLOCKED": 4,
+        "SEASONAL_CANON_REVIEW": 3,
+        "OPTIONAL_CUSTOM_REVIEW": 7,
+        "HOLY_THURSDAY_DISMISSAL_REVIEW": 2
+      }
+    },
+    {
+      "celebration": "Holy Thursday",
+      "form": "SOLEMN",
+      "presentationMode": "LIVE",
+      "language": "en",
+      "cards": 61,
+      "matches": 252,
+      "titleCandidates": 60,
+      "counts": {
+        "PROVISIONAL_ORDINARY_EVIDENCE": 185,
+        "SEMANTIC_RESERVATION": 6,
+        "CANONICAL_ACTION_ONLY": 15,
+        "DYNAMIC_PROPER_REVIEW": 10,
+        "EDITORIAL_BOUNDARY_REVIEW": 17,
+        "DYNAMIC_GOSPEL_HEADING": 1,
+        "NATIVE_LATIN_DIFFERENCE": 2,
+        "HOLY_THURSDAY_SOURCE_BLOCKED": 4,
+        "SEASONAL_CANON_REVIEW": 3,
+        "OPTIONAL_CUSTOM_REVIEW": 7,
+        "HOLY_THURSDAY_DISMISSAL_REVIEW": 2
+      }
+    },
+    {
+      "celebration": "Holy Thursday",
+      "form": "SOLEMN",
+      "presentationMode": "MISSAL",
+      "language": "en",
+      "cards": 66,
+      "matches": 252,
+      "titleCandidates": 0,
+      "counts": {
+        "PROVISIONAL_ORDINARY_EVIDENCE": 185,
+        "SEMANTIC_RESERVATION": 6,
+        "CANONICAL_ACTION_ONLY": 15,
+        "DYNAMIC_PROPER_REVIEW": 10,
+        "EDITORIAL_BOUNDARY_REVIEW": 17,
+        "DYNAMIC_GOSPEL_HEADING": 1,
+        "NATIVE_LATIN_DIFFERENCE": 2,
+        "HOLY_THURSDAY_SOURCE_BLOCKED": 4,
+        "SEASONAL_CANON_REVIEW": 3,
+        "OPTIONAL_CUSTOM_REVIEW": 7,
+        "HOLY_THURSDAY_DISMISSAL_REVIEW": 2
+      }
+    }
+  ],
+  "environment": "Isolated V8 native source replay; no browser, live session, following-rite or authoritative Portuguese qualification.",
+  "supersedes": [
+    "qualification-results.json",
+    "holy-thursday-native-qualification.json"
+  ]
+}
