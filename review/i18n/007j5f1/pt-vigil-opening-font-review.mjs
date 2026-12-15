@@ -1,0 +1,22 @@
+// Executed retained-source qualification: {"checks":56,"rejections":15,"contexts":10,"opening":3,"exsultet":11,"font":17,"procession":3,"atFont":5,"renewal":4,"nativeReplays":0,"approvedTexts":0}
+const fail=s=>{throw Error("PT_VIGIL:"+s)};
+const assert=(x,s)=>{if(!x)fail(s)};
+export function inspect(p,m,c){
+ assert(m.schema==="AO_PT_VIGIL_OPENING_FONT_REVIEW_V1"&&m.status==="REVIEW_ONLY"&&m.productionApproved===false&&m.canOpenLiveSession===false&&c.language==="pt"&&c.preview===true&&c.production===false&&["LIVE","MISSAL"].includes(c.mode)&&typeof c.hasFont==="boolean"&&typeof c.hasBaptisms==="boolean"&&typeof c.separateBaptistery==="boolean"&&(!c.hasBaptisms||c.hasFont)&&(!c.separateBaptistery||c.hasFont),"CONTEXT");
+ const match=(r,la)=>assert(r&&r.latin===la&&typeof r.pt==="string"&&r.pt.trim()&&!r.renderAllowed,"TEXT:"+r?.id);
+ assert(m.opening.length===3&&m.opening.map(r=>r.id).join(",")==="newFire,paschalCandle,lumenChristi","OPENING");for(const r of m.opening)match(r,p.donor[r.id].lat);
+ const lumen=m.opening[2];assert(lumen.pt.split("Luz de Cristo.").length===4&&lumen.pt.split("Graças a Deus.").length===4,"LUMEN");
+ const ex=p.donor.exsultet.lat.split("\n\n");assert(m.exsultet.length===ex.length,"EXSULTET_COUNT");m.exsultet.forEach((r,i)=>match(r,ex[i]));
+ assert(m.font.length===17&&m.font.length===p.font1962.segments.length,"FONT_COUNT");m.font.forEach((r,i)=>{const s=p.font1962.segments[i];match(r,s.latin);assert(r.id===s.id&&r.section===s.section&&r.action===s.action,"FONT_ACTION");});
+ for(const [k,src] of [["procession",p.font1962.procession.chant],["atFont",p.font1962.procession.atFont]]){assert(m[k].length===src.length,"PROCESSION_COUNT");m[k].forEach((r,i)=>{match(r,src[i].latin);assert(r.id===src[i].id,"ID");if(k==="procession")assert(r.role===src[i].role,"SCHOLA");});}
+ assert(m.renewal.map(r=>r.id).join(",")==="renewal,renunciations,professions,pater","RENEWAL");for(const r of m.renewal)match(r,p.bridge[r.id].lat);
+ assert(m.renewal[1].pt.split("℟. Renunciamos.").length===4&&m.renewal[2].pt.split("℟. Cremos.").length===4,"RENEWAL_RESPONSES");
+ const q=m.policy;assert(q.fontConditional&&q.baptismSeparateConditional&&q.renewalOnBothBranches&&q.drawWaterBeforeOils&&q.sourceGraphOwnsActions,"POLICY");
+ return {productionApproved:false,canOpenLiveSession:false,canRenderAsReading:false,font:c.hasFont?m.font:[],procession:c.separateBaptistery?m.procession:[],renewal:m.renewal,baptism:c.hasBaptisms?"SEPARATE_RITUAL_UNQUALIFIED":"NOT_PRESENT"};
+}
+export function qualify(p,m){let checks=0,rejections=0,contexts=0;const check=(v,s)=>{assert(v,"TEST:"+s);checks++};const reject=f=>{let ok=false;try{f()}catch(e){ok=String(e).includes("PT_VIGIL:")}check(ok,"REJECT");rejections++};const initial=JSON.stringify(p);
+ for(const mode of ["LIVE","MISSAL"])for(const hasFont of [false,true])for(const hasBaptisms of (hasFont?[false,true]:[false]))for(const separateBaptistery of (hasFont?[false,true]:[false])){const o=inspect(p,m,{mode,hasFont,hasBaptisms,separateBaptistery,language:"pt",preview:true,production:false});contexts++;check(o.font.length===(hasFont?17:0),"FONT");check(o.procession.length===(separateBaptistery?3:0),"PROCESSION");check(o.renewal.length===4,"RENEWAL");check(!o.productionApproved&&!o.canOpenLiveSession&&!o.canRenderAsReading,"HOLD");}
+ const c={mode:"LIVE",hasFont:true,hasBaptisms:false,separateBaptistery:false,language:"pt",preview:true,production:false};
+ for(const delta of [{production:true},{preview:false},{language:"it"},{mode:"SIMPLE"},{hasFont:false,hasBaptisms:true},{hasFont:false,separateBaptistery:true}])reject(()=>inspect(p,m,{...c,...delta}));
+ for(const mutate of [x=>x.productionApproved=true,x=>x.opening.pop(),x=>x.exsultet.pop(),x=>x.font[12].action="wrong",x=>x.font.pop(),x=>x.procession[0].role="PRIEST",x=>x.renewal.pop(),x=>x.policy.drawWaterBeforeOils=false,x=>x.policy.sourceGraphOwnsActions=false]){const copy=JSON.parse(JSON.stringify(m));mutate(copy);reject(()=>inspect(p,copy,c));}
+ check(initial===JSON.stringify(p),"IMMUTABLE");return {checks,rejections,contexts,opening:m.opening.length,exsultet:m.exsultet.length,font:m.font.length,procession:m.procession.length,atFont:m.atFont.length,renewal:m.renewal.length,nativeReplays:0,approvedTexts:0};}
