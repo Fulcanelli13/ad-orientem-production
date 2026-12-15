@@ -1,0 +1,69 @@
+{
+  "status": "REVIEW_ONLY",
+  "productionApproved": false,
+  "sourceRepo": "Fulcanelli13/ad-orientem",
+  "sourceRef": "14cd9d3ac11a6f27856f4740ae7c81e1b073bf1a",
+  "sourceBlobs": {
+    "boot": "74ea99bfe3a4943642f2847734d8ef56e80ec5ec",
+    "packed": "4d11f6201e39deeb3fc358dfad2ba3e27014a63b",
+    "fixture": "6cca5fc8db08b2b10b11ea3d555ee77f8988a842"
+  },
+  "pins": {
+    "006r/native-owner-patch.mjs": "3ecd11ca0058295531d020c1a4a11cb5ba176cf2",
+    "006b/pt-preview-adapter.mjs": "5255f0f78bc37d7c3d37fb186f74cef0fd65e539",
+    "localisation-engine.mjs": "e7f12a8a19c3132bbfadf95841db662d8b6655c9",
+    "006r/pt-native-ui.mjs": "646fdc4bc7d8721cf736f14f53f771ca1dd8ec54",
+    "006m/pt-calendar-preview.mjs": "3dbcdba92bbd3507a382aabde281862b27e35b5a",
+    "006b/pt-ui-packages.json": "57dad7e0e57031dcb4a873fdab9ee07460d13787",
+    "006r/pt-native-ui-labels.json": "89c6563d7059a231bcfafbc6f16234994acc633c",
+    "006m/pt-calendar-editorial.json": "34c280774b19f809deac785cc6390a006dc3799f"
+  },
+  "result": {
+    "passed": 67,
+    "total": 67,
+    "failures": []
+  },
+  "scenarios": [
+    {
+      "language": "en",
+      "sheet": null,
+      "previewCharacters": 3660
+    },
+    {
+      "language": "en",
+      "sheet": "settings",
+      "previewCharacters": 5709
+    },
+    {
+      "language": "en",
+      "sheet": "mass",
+      "previewCharacters": 4617
+    },
+    {
+      "language": "en",
+      "sheet": "more",
+      "previewCharacters": 4230
+    },
+    {
+      "language": "fr",
+      "sheet": null,
+      "previewCharacters": 3660
+    },
+    {
+      "language": "fr",
+      "sheet": "settings",
+      "previewCharacters": 5709
+    },
+    {
+      "language": "fr",
+      "sheet": "mass",
+      "previewCharacters": 4617
+    },
+    {
+      "language": "fr",
+      "sheet": "more",
+      "previewCharacters": 4230
+    }
+  ],
+  "environment": "Original native Home module 16–20 execution, patched full sources syntax, original ribbon IIFE with simulated DOM; no complete app/browser/device execution"
+}
