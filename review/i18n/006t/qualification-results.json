@@ -1,0 +1,60 @@
+{
+  "schema": "AO_PT_006T_QUALIFICATION_V1",
+  "status": "REVIEW_ONLY",
+  "execution": "Isolated JavaScript evaluation of committed adapter candidate against two pinned retained 006S editorial fixtures; not native replay, browser, or textual approval.",
+  "assertionsPassed": 6092,
+  "assertionsFailed": 0,
+  "negativeCases": 24,
+  "scenarios": [
+    {
+      "mode": "LIVE",
+      "cards": 65,
+      "paragraphs": 268,
+      "counts": {
+        "PROVISIONAL_ORDINARY_EVIDENCE": 202,
+        "SEMANTIC_RESERVATION": 6,
+        "CANONICAL_ACTION_ONLY": 15,
+        "PROVISIONAL_PROPER_EVIDENCE": 6,
+        "EDITORIAL_BOUNDARY_REVIEW": 17,
+        "PROPER_SEMANTIC_RESERVATION": 4,
+        "PROVISIONAL_GOSPEL_HEADING_EVIDENCE": 1,
+        "NATIVE_LATIN_DIFFERENCE": 2,
+        "SEASONAL_CANON_REVIEW": 6,
+        "OPTIONAL_CUSTOM_REVIEW": 7,
+        "PROVISIONAL_VARIANT_EVIDENCE": 2
+      }
+    },
+    {
+      "mode": "MISSAL",
+      "cards": 67,
+      "paragraphs": 268,
+      "counts": {
+        "PROVISIONAL_ORDINARY_EVIDENCE": 202,
+        "SEMANTIC_RESERVATION": 6,
+        "CANONICAL_ACTION_ONLY": 15,
+        "PROVISIONAL_PROPER_EVIDENCE": 6,
+        "EDITORIAL_BOUNDARY_REVIEW": 17,
+        "PROPER_SEMANTIC_RESERVATION": 4,
+        "PROVISIONAL_GOSPEL_HEADING_EVIDENCE": 1,
+        "NATIVE_LATIN_DIFFERENCE": 2,
+        "SEASONAL_CANON_REVIEW": 6,
+        "OPTIONAL_CUSTOM_REVIEW": 7,
+        "PROVISIONAL_VARIANT_EVIDENCE": 2
+      }
+    }
+  ],
+  "entryStatuses": {
+    "INTROIT.1": "PROVISIONAL_PROPER_EVIDENCE",
+    "COLLECT_SET.1": "PROVISIONAL_PROPER_EVIDENCE",
+    "EPISTLE_OR_LESSON.1": "PROPER_SEMANTIC_RESERVATION",
+    "GRADUAL.1": "PROPER_SEMANTIC_RESERVATION",
+    "AO.SM.C0084": "PROVISIONAL_GOSPEL_HEADING_EVIDENCE",
+    "GOSPEL.1": "PROPER_SEMANTIC_RESERVATION",
+    "OFFERTORY.1": "PROVISIONAL_PROPER_EVIDENCE",
+    "SECRET_SET.1": "PROVISIONAL_PROPER_EVIDENCE",
+    "PREFACE.1": "PROVISIONAL_PROPER_EVIDENCE",
+    "COMMUNION.1": "PROVISIONAL_PROPER_EVIDENCE",
+    "POSTCOMMUNION_SET.1": "PROPER_SEMANTIC_RESERVATION"
+  },
+  "baselineCommit": "71db6e0210d28c906cf51f0f14c040ec08284e2f"
+}
