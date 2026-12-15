@@ -1,0 +1,53 @@
+{
+  "phase": "008F2E",
+  "productionApproved": false,
+  "baselineSha256": "3fc024c8db5649f7e17b1ad0f173ed3490d09e723b7d1decb1a06b77c4e16ffe",
+  "candidate": {
+    "name": "Ad-Orientem-AO-I18N-008F2E-review.zip",
+    "sha256": "bc7b067e0d04df8fb5a202fe52d6ebb7430f9878fcb7042f3e3ffdec213ce6d4"
+  },
+  "kit": {
+    "name": "AO-I18N-008F2E-passion-review-kit.zip",
+    "sha256": "6ef55d68e6b508539f42038580198ce1db4fbe785f734d56e57cbe90f9767fcb"
+  },
+  "coverage": {
+    "narratives": 4,
+    "reviewedTextPairs": 342,
+    "flaggedTurns": 40,
+    "pauseEvents": 4,
+    "positions": 346,
+    "packedLedgerFNV32": {
+      "MT": "87349fc2",
+      "MK": "563afc7d",
+      "LK": "cdaa91e5",
+      "JN": "1fdcb805"
+    }
+  },
+  "qualification": {
+    "nodeVersion": "22.16.0",
+    "modelAndSyntheticImport": 7635,
+    "inventoryAndHookChecks": 953,
+    "total": 8588,
+    "failed": 0,
+    "offlineInventory": 475,
+    "browser": "ERR_BLOCKED_BY_ADMINISTRATOR before local navigation",
+    "actualSourceByteImport": "not executed",
+    "serviceWorkerRuntime": "not executed"
+  },
+  "archive": {
+    "unchangedFiles": 525,
+    "changedFiles": 3,
+    "addedFiles": 4,
+    "sha256": {
+      "devotions.html": "a50552d42cdc377e756f82cc361c394a348cd3ac9aed68391f2235c332b573b2",
+      "index.html": "fbb793e477119458c27ca2176182c52b0b08283c46c6e9cd824268f4837703c0",
+      "offline-worker.js": "5b86745044b073d019d1781d795c09935a11c9ae661c997774a0dbe30966920b",
+      "passion-review.html": "fba7aa674477bb816df63f5b409a17ab7002bf8f6c7d936b8d1c6ae21541e51a",
+      "src/pray/passion-review-data.mjs": "f9aeeaebe297a4045de0ce3152d307c02abc4820ecfdbadd76d3e424fafa568c",
+      "src/pray/passion-review-ui.mjs": "b1dbebd9ce818784c05b4c45e46184cd42c0fcd23d42fbd6a19870f7b29055eb",
+      "src/pray/passion-review.mjs": "96405bd8a5aa3fd3a5e3ef7db02f3c165ea29b2f2879c0879750f63189b880ce"
+    }
+  },
+  "scope": "Explicit Polish review links on native Palm Sunday and Good Friday pages open an application-linked separate Passion review surface. Four narratives selectable, paired display only after import of both exact locally held UTF-8 text or GitHub blob JSON files, verified by Git blob SHA-1 and bounds. No source text bundled or automatically fetched, no storage. Sequential LIVE-style turn review, continuous Missal-style review, manual death-pause resume and flagged turn indicators. Not native Mass card integration. Canonical handoffs, source rights, 40 editorial adjudications, 1962 resolver execution, cinematic timers, Schola cues and browser qualification remain unresolved. Complete patch and tests in downloadable kit; GitHub records manifest only.",
+  "next": "Proceed with Holy Thursday source and native rite review while shared resolver and rights gates remain outstanding. Do not represent the Passion preview as an approved reader."
+}
