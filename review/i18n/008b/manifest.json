@@ -1,0 +1,28 @@
+{
+  "schema": "AO_I18N_008B_REVIEW_MANIFEST_V1",
+  "productionApproved": false,
+  "baseline": "Ad-Orientem-AO-I18N-005A2-review.zip",
+  "baselineSha256": "b6f79835124ac8f75379203470713ea260757c4ba2a602f3bac0f39844f25154",
+  "candidate": "Ad-Orientem-AO-I18N-008B-review.zip",
+  "candidateSha256": "56f76e409c0528ef284557ed8d86e1ef3b39e965734d066af3abf2666f8f8298",
+  "unchangedFiles": 521,
+  "changedFiles": {
+    "index.html": "d8414d12a0263631ec97c539b367fb6b7a3057cedf8e98cd544de430e3137ceb",
+    "offline-worker.js": "b2b0e1a738078d8e851f4347d350e18f7705dbe5ee12c6fbd5007f7e20397848",
+    "assets/ao-i18n-shell-review.js": "eb27bb742f09b1bf85d78da4bc0e77f5d889deec614034552598f509fc7e889a"
+  },
+  "qualification": {
+    "nodeAssertionsPassed": 1026,
+    "failures": 0,
+    "offlineInventoryFiles": 467,
+    "browser": "Blocked before initial navigation: ERR_BLOCKED_BY_ADMINISTRATOR; no DOM, screenshot or visual/mobile acceptance",
+    "serviceWorker": "Not executed"
+  },
+  "scope": "21 shell labels wired; Home and Calendar remain legacy-language content. Preview only via ?ao-i18n-preview=pl. Spanish 005A2 shell retained; later Spanish work not included in this isolated build.",
+  "reproduce": [
+    "Extract exact baseline archive",
+    "python review/i18n/008b/apply-polish.py <app-dir> review/i18n/008a/pl-ui-packages.v1.json",
+    "node review/i18n/008b/qualify.mjs <app-dir>"
+  ],
+  "next": "Home/Calendar UI and calendar heading candidates; native browser and offline runtime verification remain release gates."
+}
