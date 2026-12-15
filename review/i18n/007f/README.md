@@ -1,0 +1,4 @@
+# AO-I18N-007F — native sung Proper projection review
+
+Exact source block/slot ownership verified against native reader-schola.js 7aa18e995e7a6108647788f4f8a9b4bfb3c9af4a. Patch to isolated native reader-text raw projection seam, before original projectResolvedReaderText. Five slots only: Introit, Gradual, Alleluia/Tract/Sequence, Offertory and Communion. Sung forms use existing LATIN policy (Latin primary, existing vernacular alternate); Low and nonchant rows unchanged. No text/actor/cue/clock/card mutation. All 24 archived All Souls scenarios replayed twice, 90 affected occurrences. 19857 assertions, including original baseline and patched regression suites. No Portuguese render, actual browser or production patch. Missal DOM and simultaneous undertext are still pending. Seasonal source selector not located; do not invent from dates. Next: consolidated review preview using existing sidecars and explicit release holds.
+

@@ -1,0 +1,171 @@
+{
+  "status": "REVIEW_ONLY",
+  "productionApproved": false,
+  "baselineReplayChecks": 3997,
+  "patchedReplayChecks": 3997,
+  "additionalAssertions": 11863,
+  "totalPassed": 19857,
+  "failed": 0,
+  "scenarios": 24,
+  "changedSungProperOccurrences": 90,
+  "seasonalRuntimeQualified": 0,
+  "rows": [
+    {
+      "scenario": "1:LOW:LIVE",
+      "changed": 0,
+      "cardCount": 66,
+      "paragraphCount": 243
+    },
+    {
+      "scenario": "1:LOW:MISSAL",
+      "changed": 0,
+      "cardCount": 66,
+      "paragraphCount": 243
+    },
+    {
+      "scenario": "1:MISSA_CANTATA_SIMPLE:LIVE",
+      "changed": 5,
+      "cardCount": 66,
+      "paragraphCount": 243
+    },
+    {
+      "scenario": "1:MISSA_CANTATA_SIMPLE:MISSAL",
+      "changed": 5,
+      "cardCount": 66,
+      "paragraphCount": 243
+    },
+    {
+      "scenario": "1:MISSA_CANTATA_INCENSE:LIVE",
+      "changed": 5,
+      "cardCount": 66,
+      "paragraphCount": 248
+    },
+    {
+      "scenario": "1:MISSA_CANTATA_INCENSE:MISSAL",
+      "changed": 5,
+      "cardCount": 67,
+      "paragraphCount": 248
+    },
+    {
+      "scenario": "1:SOLEMN:LIVE",
+      "changed": 5,
+      "cardCount": 66,
+      "paragraphCount": 248
+    },
+    {
+      "scenario": "1:SOLEMN:MISSAL",
+      "changed": 5,
+      "cardCount": 67,
+      "paragraphCount": 248
+    },
+    {
+      "scenario": "2:LOW:LIVE",
+      "changed": 0,
+      "cardCount": 66,
+      "paragraphCount": 243
+    },
+    {
+      "scenario": "2:LOW:MISSAL",
+      "changed": 0,
+      "cardCount": 66,
+      "paragraphCount": 243
+    },
+    {
+      "scenario": "2:MISSA_CANTATA_SIMPLE:LIVE",
+      "changed": 5,
+      "cardCount": 66,
+      "paragraphCount": 243
+    },
+    {
+      "scenario": "2:MISSA_CANTATA_SIMPLE:MISSAL",
+      "changed": 5,
+      "cardCount": 66,
+      "paragraphCount": 243
+    },
+    {
+      "scenario": "2:MISSA_CANTATA_INCENSE:LIVE",
+      "changed": 5,
+      "cardCount": 66,
+      "paragraphCount": 248
+    },
+    {
+      "scenario": "2:MISSA_CANTATA_INCENSE:MISSAL",
+      "changed": 5,
+      "cardCount": 67,
+      "paragraphCount": 248
+    },
+    {
+      "scenario": "2:SOLEMN:LIVE",
+      "changed": 5,
+      "cardCount": 66,
+      "paragraphCount": 248
+    },
+    {
+      "scenario": "2:SOLEMN:MISSAL",
+      "changed": 5,
+      "cardCount": 67,
+      "paragraphCount": 248
+    },
+    {
+      "scenario": "3:LOW:LIVE",
+      "changed": 0,
+      "cardCount": 66,
+      "paragraphCount": 243
+    },
+    {
+      "scenario": "3:LOW:MISSAL",
+      "changed": 0,
+      "cardCount": 66,
+      "paragraphCount": 243
+    },
+    {
+      "scenario": "3:MISSA_CANTATA_SIMPLE:LIVE",
+      "changed": 5,
+      "cardCount": 66,
+      "paragraphCount": 243
+    },
+    {
+      "scenario": "3:MISSA_CANTATA_SIMPLE:MISSAL",
+      "changed": 5,
+      "cardCount": 66,
+      "paragraphCount": 243
+    },
+    {
+      "scenario": "3:MISSA_CANTATA_INCENSE:LIVE",
+      "changed": 5,
+      "cardCount": 66,
+      "paragraphCount": 248
+    },
+    {
+      "scenario": "3:MISSA_CANTATA_INCENSE:MISSAL",
+      "changed": 5,
+      "cardCount": 67,
+      "paragraphCount": 248
+    },
+    {
+      "scenario": "3:SOLEMN:LIVE",
+      "changed": 5,
+      "cardCount": 66,
+      "paragraphCount": 248
+    },
+    {
+      "scenario": "3:SOLEMN:MISSAL",
+      "changed": 5,
+      "cardCount": 67,
+      "paragraphCount": 248
+    }
+  ],
+  "pins": {
+    "nativeRef": "14cd9d3ac11a6f27856f4740ae7c81e1b073bf1a",
+    "scholaBlob": "7aa18e995e7a6108647788f4f8a9b4bfb3c9af4a",
+    "modelBlob": "6d70c25d29ffd5112532bff084981a0c9123dbed",
+    "archiveBlob": "7615b64594d728341c8d95d58fddde59e42fec81",
+    "seasonalManifestBlob": "26c54f0713ed7c07088709c5d8d9c4631a4a0f76"
+  },
+  "limitations": [
+    "Archived All Souls source fixtures only; no actual production calendar, Portuguese runtime or browser mount.",
+    "Sung Latin primary and native alternate retained (not simultaneous undertext in LIVE); Missal parallel layout remains untested in DOM.",
+    "No observed schola performance or actor changes.",
+    "Seasonal Canon and Paschal dismissal remain blocked."
+  ]
+}
