@@ -1,0 +1,43 @@
+{
+  "phase": "008D2",
+  "productionApproved": false,
+  "baselineSha256": "8f2e6579354e630364e6238d10a006dcb0b113ea77b5153a49e3fbf3438012a8",
+  "donorSha256": "176b7e447e4a4643a303a2c8d0204f90ee141d43c7f00bf5cc975700011a0058",
+  "coverage": {
+    "forms": [
+      "LOW",
+      "SUNG"
+    ],
+    "blocksPerForm": 96,
+    "ordinaryDraftsPerForm": 241,
+    "newOrdinaryCueIds": 78,
+    "rubricDraftsPerForm": 15,
+    "dynamicProperPlaceholdersPerForm": 19,
+    "nonTextUnits": {
+      "LOW": 1,
+      "SUNG": 5
+    }
+  },
+  "qualification": {
+    "builder": 1679,
+    "independentLedgerComparison": 6938,
+    "total": 8617,
+    "failures": 0,
+    "runtime": "Node v22.16.0",
+    "browser": "not executed",
+    "nativeReaderIntegration": false
+  },
+  "artifact": {
+    "name": "AO-I18N-008D2-ordinary-review-kit.zip",
+    "sha256": "6b4c7199e9341f70c77f9774333cada00d7d76b374ea4a1563b641531d7a75d7",
+    "files": {
+      "build-ledger.mjs": "07a5d94e956b93781d76ca93cd88ebae2c8a48315ca5f55c8cbe28614faae30f",
+      "pl-additions.tsv": "566ef6be002ffbf3aee8a89c81e2898586aaec3f494efa9ade41739e944b7785",
+      "pl-rubrics.tsv": "b3c22912e1eb354b94e0209a94e4d46f2bf4e753ba1ba188b9084264d3207116",
+      "pl-native-ordinary-ledger.json": "b6117e19c4600e1ed76ac5eca477bd4395c2a369c6cf264df2fae54e7eaead58",
+      "qualify-ledger.mjs": "362ee757b03318e09e64096c2348fdedb47d06b9d4aa551a111709acda361217"
+    }
+  },
+  "scope": "Original provisional editorial drafts for frozen native text cues only; inherited 163 drafts unchanged. No authority claimed for historical wording or Scripture. No source text, native reader, calendar, ceremonial condition or production changes. Full text and tests supplied in chat archive; this GitHub file records hashes and results.",
+  "next": "Fail-closed native LIVE/Missal preview adapter keyed by exact cue and Latin text; retain conditional branches and explicit provisional/missing states; qualify actual reader composition."
+}
