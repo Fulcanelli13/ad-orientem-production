@@ -1,0 +1,1357 @@
+{
+  "schema": "AO_PT_006Y_QUALIFICATION_V1",
+  "status": "REVIEW_ONLY",
+  "productionApproved": false,
+  "assertionsPassed": 3997,
+  "assertionsFailed": 0,
+  "scenarioCount": 24,
+  "loadedNativeModules": 49,
+  "sourceBlob": "7615b64594d728341c8d95d58fddde59e42fec81",
+  "pins": {
+    "nativeRef": "14cd9d3ac11a6f27856f4740ae7c81e1b073bf1a",
+    "donorPacks": {
+      "a": "2096bc6a95e3fc9ecb760c87c9dc51515463328e",
+      "b": "b398e8f0ddb89949ae685dea415e62894ece55ba",
+      "c": "ea70bb314ec7d0a5dfc42f81c516a13c9f2f07ab",
+      "d": "55e23cc9f7c02cf308112a51e39397a890048847",
+      "e": "2aa77e87d568c1726e56580848fdbcf67c85267e"
+    },
+    "modules": [
+      {
+        "path": "src/mass/reader-model.js",
+        "blob": "6d70c25d29ffd5112532bff084981a0c9123dbed"
+      },
+      {
+        "path": "src/mass/reader-live-curated-cards.js",
+        "blob": "7d041ef260640030bbabf601e73893e185bc09a8"
+      },
+      {
+        "path": "src/mass/reader-missal-granularity.js",
+        "blob": "eee42f60c72b53b7c9d0ed464dacbecd43c36ce0"
+      },
+      {
+        "path": "src/mass/reader-sections.js",
+        "blob": "f0c1cb35a3a641a88c455dcfc60f2151c40cd0f7"
+      },
+      {
+        "path": "src/mass/reader-text.js",
+        "blob": "1c320ff3dc894b07ae3b23673dd0a1a5045385ac"
+      },
+      {
+        "path": "src/mass/proper-reader-slots.js",
+        "blob": "e85d4fca62b239b787674643d70fe8c1deab675f"
+      },
+      {
+        "path": "src/mass/reader-live-source.js",
+        "blob": "7dac55d9a3a65274c4fecf5b796e4870797bba74"
+      },
+      {
+        "path": "src/mass/reader-prayer-over-people.js",
+        "blob": "c7093eef80fc97f6dc34173046feef6056e883fc"
+      },
+      {
+        "path": "src/mass/reader-ember-lessons.js",
+        "blob": "fdf597d16e64e440466c37caf167595a3ace55b7"
+      },
+      {
+        "path": "src/mass/reader-nuptial.js",
+        "blob": "78883a00dd9807e9848197bda999de240609c580"
+      },
+      {
+        "path": "src/mass/reader-gospel-heading.js",
+        "blob": "20758fc120b0fe461122bd3cf985ad98d52a7245"
+      },
+      {
+        "path": "src/mass/reader-requiem-conditions.js",
+        "blob": "5070fd33e8324e74aa9f88f3a056cc19617b02cb"
+      },
+      {
+        "path": "src/mass/reader-source-only-cues.js",
+        "blob": "cf0a3db2a59e1e3e88f92885b30e988e83de6339"
+      },
+      {
+        "path": "src/mass/reader-projection.js",
+        "blob": "2254e00e7c476e79cefc0f5910cd032f3f9f9cef"
+      },
+      {
+        "path": "src/mass/proper-reader-composition.js",
+        "blob": "75a8f2317ca0b9dd093a57739d0f1103905aa5aa"
+      },
+      {
+        "path": "src/mass/ordinary-reader-composition.js",
+        "blob": "d09366845cac17943bc4be655b752df22c97fa1e"
+      },
+      {
+        "path": "src/mass/canonical-text-corrections.js",
+        "blob": "a8c254e7aa078e1658b353e568df7d553920cc3c"
+      },
+      {
+        "path": "src/mass/reader-speaker-roles.js",
+        "blob": "8b81e317f79611067541144d70f5f86a6ba28d2e"
+      },
+      {
+        "path": "src/mass/reader-pre-gospel-chant-source.js",
+        "blob": "c50de3d0ddbf262e3abae5b448f977ffdbc1770a"
+      },
+      {
+        "path": "src/mass/1962-april-paschal-proper-correction.js",
+        "blob": "60add27274d9ada9bb16d649782f3b093f1b4994"
+      },
+      {
+        "path": "src/mass/1962-proper-editorial-corrections.js",
+        "blob": "31774bb928bc70c0e10510423ee5f358f9d4300e"
+      },
+      {
+        "path": "src/mass/1962-ps113-alleluia-editorial.js",
+        "blob": "fb795d854ef65e2a4bbde7d8e13f0f5aa71a1865"
+      },
+      {
+        "path": "src/mass/1962-all-souls-sequence-english.js",
+        "blob": "25280411cca55a50c45d80f78b5b53b04d57ba5a"
+      },
+      {
+        "path": "src/mass/1962-preface-decision.js",
+        "blob": "6703233c5cc2c2a02579e2e23dafde898111bbb4"
+      },
+      {
+        "path": "src/mass/1962-plural-martyr-french-source.js",
+        "blob": "e26b3212223795d10f21d70621239e1d17a29d15"
+      },
+      {
+        "path": "src/mass/reader-canon-source.js",
+        "blob": "d152334be650505742606166c2362fb087670ca0"
+      },
+      {
+        "path": "src/mass/proper-contracts.js",
+        "blob": "f00bfef4232ea63f1adbfc5587dae82995cf8d96"
+      },
+      {
+        "path": "src/mass/postcommunion-exit.js",
+        "blob": "a33bd1b893190af19878796abb2f4f8eb2aef9db"
+      },
+      {
+        "path": "src/mass/pre-gospel-sequence.js",
+        "blob": "f7e7450a9e7492899cb3e47d3b767a57249b95da"
+      },
+      {
+        "path": "src/mass/ember-saturday-variant.js",
+        "blob": "8f5ee0a5626d628a6378a3331ffe2801ce612aa7"
+      },
+      {
+        "path": "src/mass/scripture-reading-context.js",
+        "blob": "03303ecf7710ebaadb833703b7ab60f8a9e18a1c"
+      },
+      {
+        "path": "src/mass/reader-state.js",
+        "blob": "975c8c104ccd6b647f18535c413f02859f069409"
+      },
+      {
+        "path": "src/mass/1962-april-paschal-archival-witnesses.js",
+        "blob": "c7adbe65a3c6f01ca4444b45092ed5cecebaa3f9"
+      },
+      {
+        "path": "src/mass/1962-marian-preface-source.js",
+        "blob": "39376d42cbca2ddd94d88e3e1f77f6ea6eeb0de4"
+      },
+      {
+        "path": "src/mass/1962-seasonal-sanctoral-preface-source.js",
+        "blob": "6b98bb2a1ae0f36706d0b59f4c097126f4232322"
+      },
+      {
+        "path": "src/mass/1962-residual-preface-source.js",
+        "blob": "a4e20d64560e964a3d285adfef675ba5403eb37e"
+      },
+      {
+        "path": "src/mass/proper-container-coverage.js",
+        "blob": "277f80c8ff5fc39d047c18d93325afb5a08a0b47"
+      },
+      {
+        "path": "src/mass/source-provenance.js",
+        "blob": "5eefefead09604cd813aa0b3577ed98dc41b6333"
+      },
+      {
+        "path": "src/mass/scripture-segmented-reading-index.js",
+        "blob": "9c4ade6b114a35976865de6c02fbedb731d52bdf"
+      },
+      {
+        "path": "src/mass/scripture-reading-witness-index.js",
+        "blob": "b4c51d4f3d8fed659d9f2c94e575b4e16c1d7f98"
+      },
+      {
+        "path": "src/mass/scripture-feast-reading-index.js",
+        "blob": "246807da410f47c0fef628eb7beee8e14e505e01"
+      },
+      {
+        "path": "src/scripture/context.js",
+        "blob": "20d99c354c1060b648b65f74521d452e08791504"
+      },
+      {
+        "path": "src/scripture/segments.js",
+        "blob": "e546bf7d65c43f54529d3992d4020b0267f045e1"
+      },
+      {
+        "path": "data/presentation/reader-section-map.v0.13.1.json",
+        "blob": "a70699c28b60bd9292cdd7e4a2a825b5b88298dc"
+      },
+      {
+        "path": "data/presentation/reader-text-low.v1.json",
+        "blob": "afabbd1679f88a45a19f6a24a7795692803d594a"
+      },
+      {
+        "path": "data/presentation/reader-text-sung.v1.json",
+        "blob": "29dd8a6da521cf1c16b2c3d13005bd1e3bb76f25"
+      },
+      {
+        "path": "data/presentation/reader-canon-source-map.v1.json",
+        "blob": "a63a56301cee7385a8db42d3745fd5a972f47fc0"
+      },
+      {
+        "path": "data/presentation/reader-french-ordinary.v1.json",
+        "blob": "c419dc678a51565c3ae35a086064bcb7e97b45ba"
+      },
+      {
+        "path": "src/scripture/catalogue.js",
+        "blob": "7cba1a1cfdad6b76c80a588555c5a697af588465"
+      },
+      {
+        "path": "src/scripture/chapter-counts.js",
+        "blob": "320b1efda9c28f17337a7733791ef1f3bdcc14ef"
+      },
+      {
+        "path": "src/scripture/canon.js",
+        "blob": "3ff8d9eaa712799f153d7788fbbde1c119c7cb49"
+      },
+      {
+        "path": "src/mass/reader-holy-thursday-canon.js",
+        "blob": "7700b12e80f86e7a4238822f21172fb27048a944"
+      },
+      {
+        "path": "src/mass/reader-holy-thursday-mandatum.js",
+        "blob": "4383eaed1e76a8df198153f52d1b51f3a1c523c0"
+      },
+      {
+        "path": "src/mass/reader-holy-thursday-mandatum-events.js",
+        "blob": "2337b4134f5d533d903222cc3c328096d05f82e2"
+      }
+    ]
+  },
+  "scenarios": [
+    {
+      "label": "1:LOW:LIVE",
+      "mass": 1,
+      "form": "LOW",
+      "mode": "LIVE",
+      "sourcePath": "Sancti/11-02m1",
+      "cardCount": 66,
+      "paragraphCount": 243,
+      "omittedCueCount": 21,
+      "variantCount": 5,
+      "dynamicCount": 15,
+      "gloriaCredoUnderlyingCards": 7,
+      "sequencePolicy": "VERNACULAR"
+    },
+    {
+      "label": "1:LOW:MISSAL",
+      "mass": 1,
+      "form": "LOW",
+      "mode": "MISSAL",
+      "sourcePath": "Sancti/11-02m1",
+      "cardCount": 66,
+      "paragraphCount": 243,
+      "omittedCueCount": 21,
+      "variantCount": 5,
+      "dynamicCount": 15,
+      "gloriaCredoUnderlyingCards": 2,
+      "sequencePolicy": "VERNACULAR"
+    },
+    {
+      "label": "1:MISSA_CANTATA_SIMPLE:LIVE",
+      "mass": 1,
+      "form": "MISSA_CANTATA_SIMPLE",
+      "mode": "LIVE",
+      "sourcePath": "Sancti/11-02m1",
+      "cardCount": 66,
+      "paragraphCount": 243,
+      "omittedCueCount": 21,
+      "variantCount": 5,
+      "dynamicCount": 15,
+      "gloriaCredoUnderlyingCards": 7,
+      "sequencePolicy": "VERNACULAR"
+    },
+    {
+      "label": "1:MISSA_CANTATA_SIMPLE:MISSAL",
+      "mass": 1,
+      "form": "MISSA_CANTATA_SIMPLE",
+      "mode": "MISSAL",
+      "sourcePath": "Sancti/11-02m1",
+      "cardCount": 66,
+      "paragraphCount": 243,
+      "omittedCueCount": 21,
+      "variantCount": 5,
+      "dynamicCount": 15,
+      "gloriaCredoUnderlyingCards": 2,
+      "sequencePolicy": "VERNACULAR"
+    },
+    {
+      "label": "1:MISSA_CANTATA_INCENSE:LIVE",
+      "mass": 1,
+      "form": "MISSA_CANTATA_INCENSE",
+      "mode": "LIVE",
+      "sourcePath": "Sancti/11-02m1",
+      "cardCount": 66,
+      "paragraphCount": 248,
+      "omittedCueCount": 21,
+      "variantCount": 5,
+      "dynamicCount": 15,
+      "gloriaCredoUnderlyingCards": 7,
+      "sequencePolicy": "VERNACULAR"
+    },
+    {
+      "label": "1:MISSA_CANTATA_INCENSE:MISSAL",
+      "mass": 1,
+      "form": "MISSA_CANTATA_INCENSE",
+      "mode": "MISSAL",
+      "sourcePath": "Sancti/11-02m1",
+      "cardCount": 67,
+      "paragraphCount": 248,
+      "omittedCueCount": 21,
+      "variantCount": 5,
+      "dynamicCount": 15,
+      "gloriaCredoUnderlyingCards": 2,
+      "sequencePolicy": "VERNACULAR"
+    },
+    {
+      "label": "1:SOLEMN:LIVE",
+      "mass": 1,
+      "form": "SOLEMN",
+      "mode": "LIVE",
+      "sourcePath": "Sancti/11-02m1",
+      "cardCount": 66,
+      "paragraphCount": 248,
+      "omittedCueCount": 21,
+      "variantCount": 5,
+      "dynamicCount": 15,
+      "gloriaCredoUnderlyingCards": 7,
+      "sequencePolicy": "VERNACULAR"
+    },
+    {
+      "label": "1:SOLEMN:MISSAL",
+      "mass": 1,
+      "form": "SOLEMN",
+      "mode": "MISSAL",
+      "sourcePath": "Sancti/11-02m1",
+      "cardCount": 67,
+      "paragraphCount": 248,
+      "omittedCueCount": 21,
+      "variantCount": 5,
+      "dynamicCount": 15,
+      "gloriaCredoUnderlyingCards": 2,
+      "sequencePolicy": "VERNACULAR"
+    },
+    {
+      "label": "2:LOW:LIVE",
+      "mass": 2,
+      "form": "LOW",
+      "mode": "LIVE",
+      "sourcePath": "Sancti/11-02m2",
+      "cardCount": 66,
+      "paragraphCount": 243,
+      "omittedCueCount": 21,
+      "variantCount": 5,
+      "dynamicCount": 15,
+      "gloriaCredoUnderlyingCards": 7,
+      "sequencePolicy": "VERNACULAR"
+    },
+    {
+      "label": "2:LOW:MISSAL",
+      "mass": 2,
+      "form": "LOW",
+      "mode": "MISSAL",
+      "sourcePath": "Sancti/11-02m2",
+      "cardCount": 66,
+      "paragraphCount": 243,
+      "omittedCueCount": 21,
+      "variantCount": 5,
+      "dynamicCount": 15,
+      "gloriaCredoUnderlyingCards": 2,
+      "sequencePolicy": "VERNACULAR"
+    },
+    {
+      "label": "2:MISSA_CANTATA_SIMPLE:LIVE",
+      "mass": 2,
+      "form": "MISSA_CANTATA_SIMPLE",
+      "mode": "LIVE",
+      "sourcePath": "Sancti/11-02m2",
+      "cardCount": 66,
+      "paragraphCount": 243,
+      "omittedCueCount": 21,
+      "variantCount": 5,
+      "dynamicCount": 15,
+      "gloriaCredoUnderlyingCards": 7,
+      "sequencePolicy": "VERNACULAR"
+    },
+    {
+      "label": "2:MISSA_CANTATA_SIMPLE:MISSAL",
+      "mass": 2,
+      "form": "MISSA_CANTATA_SIMPLE",
+      "mode": "MISSAL",
+      "sourcePath": "Sancti/11-02m2",
+      "cardCount": 66,
+      "paragraphCount": 243,
+      "omittedCueCount": 21,
+      "variantCount": 5,
+      "dynamicCount": 15,
+      "gloriaCredoUnderlyingCards": 2,
+      "sequencePolicy": "VERNACULAR"
+    },
+    {
+      "label": "2:MISSA_CANTATA_INCENSE:LIVE",
+      "mass": 2,
+      "form": "MISSA_CANTATA_INCENSE",
+      "mode": "LIVE",
+      "sourcePath": "Sancti/11-02m2",
+      "cardCount": 66,
+      "paragraphCount": 248,
+      "omittedCueCount": 21,
+      "variantCount": 5,
+      "dynamicCount": 15,
+      "gloriaCredoUnderlyingCards": 7,
+      "sequencePolicy": "VERNACULAR"
+    },
+    {
+      "label": "2:MISSA_CANTATA_INCENSE:MISSAL",
+      "mass": 2,
+      "form": "MISSA_CANTATA_INCENSE",
+      "mode": "MISSAL",
+      "sourcePath": "Sancti/11-02m2",
+      "cardCount": 67,
+      "paragraphCount": 248,
+      "omittedCueCount": 21,
+      "variantCount": 5,
+      "dynamicCount": 15,
+      "gloriaCredoUnderlyingCards": 2,
+      "sequencePolicy": "VERNACULAR"
+    },
+    {
+      "label": "2:SOLEMN:LIVE",
+      "mass": 2,
+      "form": "SOLEMN",
+      "mode": "LIVE",
+      "sourcePath": "Sancti/11-02m2",
+      "cardCount": 66,
+      "paragraphCount": 248,
+      "omittedCueCount": 21,
+      "variantCount": 5,
+      "dynamicCount": 15,
+      "gloriaCredoUnderlyingCards": 7,
+      "sequencePolicy": "VERNACULAR"
+    },
+    {
+      "label": "2:SOLEMN:MISSAL",
+      "mass": 2,
+      "form": "SOLEMN",
+      "mode": "MISSAL",
+      "sourcePath": "Sancti/11-02m2",
+      "cardCount": 67,
+      "paragraphCount": 248,
+      "omittedCueCount": 21,
+      "variantCount": 5,
+      "dynamicCount": 15,
+      "gloriaCredoUnderlyingCards": 2,
+      "sequencePolicy": "VERNACULAR"
+    },
+    {
+      "label": "3:LOW:LIVE",
+      "mass": 3,
+      "form": "LOW",
+      "mode": "LIVE",
+      "sourcePath": "Sancti/11-02m3",
+      "cardCount": 66,
+      "paragraphCount": 243,
+      "omittedCueCount": 21,
+      "variantCount": 5,
+      "dynamicCount": 15,
+      "gloriaCredoUnderlyingCards": 7,
+      "sequencePolicy": "VERNACULAR"
+    },
+    {
+      "label": "3:LOW:MISSAL",
+      "mass": 3,
+      "form": "LOW",
+      "mode": "MISSAL",
+      "sourcePath": "Sancti/11-02m3",
+      "cardCount": 66,
+      "paragraphCount": 243,
+      "omittedCueCount": 21,
+      "variantCount": 5,
+      "dynamicCount": 15,
+      "gloriaCredoUnderlyingCards": 2,
+      "sequencePolicy": "VERNACULAR"
+    },
+    {
+      "label": "3:MISSA_CANTATA_SIMPLE:LIVE",
+      "mass": 3,
+      "form": "MISSA_CANTATA_SIMPLE",
+      "mode": "LIVE",
+      "sourcePath": "Sancti/11-02m3",
+      "cardCount": 66,
+      "paragraphCount": 243,
+      "omittedCueCount": 21,
+      "variantCount": 5,
+      "dynamicCount": 15,
+      "gloriaCredoUnderlyingCards": 7,
+      "sequencePolicy": "VERNACULAR"
+    },
+    {
+      "label": "3:MISSA_CANTATA_SIMPLE:MISSAL",
+      "mass": 3,
+      "form": "MISSA_CANTATA_SIMPLE",
+      "mode": "MISSAL",
+      "sourcePath": "Sancti/11-02m3",
+      "cardCount": 66,
+      "paragraphCount": 243,
+      "omittedCueCount": 21,
+      "variantCount": 5,
+      "dynamicCount": 15,
+      "gloriaCredoUnderlyingCards": 2,
+      "sequencePolicy": "VERNACULAR"
+    },
+    {
+      "label": "3:MISSA_CANTATA_INCENSE:LIVE",
+      "mass": 3,
+      "form": "MISSA_CANTATA_INCENSE",
+      "mode": "LIVE",
+      "sourcePath": "Sancti/11-02m3",
+      "cardCount": 66,
+      "paragraphCount": 248,
+      "omittedCueCount": 21,
+      "variantCount": 5,
+      "dynamicCount": 15,
+      "gloriaCredoUnderlyingCards": 7,
+      "sequencePolicy": "VERNACULAR"
+    },
+    {
+      "label": "3:MISSA_CANTATA_INCENSE:MISSAL",
+      "mass": 3,
+      "form": "MISSA_CANTATA_INCENSE",
+      "mode": "MISSAL",
+      "sourcePath": "Sancti/11-02m3",
+      "cardCount": 67,
+      "paragraphCount": 248,
+      "omittedCueCount": 21,
+      "variantCount": 5,
+      "dynamicCount": 15,
+      "gloriaCredoUnderlyingCards": 2,
+      "sequencePolicy": "VERNACULAR"
+    },
+    {
+      "label": "3:SOLEMN:LIVE",
+      "mass": 3,
+      "form": "SOLEMN",
+      "mode": "LIVE",
+      "sourcePath": "Sancti/11-02m3",
+      "cardCount": 66,
+      "paragraphCount": 248,
+      "omittedCueCount": 21,
+      "variantCount": 5,
+      "dynamicCount": 15,
+      "gloriaCredoUnderlyingCards": 7,
+      "sequencePolicy": "VERNACULAR"
+    },
+    {
+      "label": "3:SOLEMN:MISSAL",
+      "mass": 3,
+      "form": "SOLEMN",
+      "mode": "MISSAL",
+      "sourcePath": "Sancti/11-02m3",
+      "cardCount": 67,
+      "paragraphCount": 248,
+      "omittedCueCount": 21,
+      "variantCount": 5,
+      "dynamicCount": 15,
+      "gloriaCredoUnderlyingCards": 2,
+      "sequencePolicy": "VERNACULAR"
+    }
+  ],
+  "openIssues": [
+    {
+      "scenario": "1:LOW:LIVE",
+      "code": "GLORIA_CREDO_PRESENT_IN_UNDERLYING_MODEL",
+      "cards": [
+        {
+          "id": "AO.LIVECURATED.AO.CARD.003.1",
+          "title": "Gloria · Opening",
+          "count": 1
+        },
+        {
+          "id": "AO.LIVECURATED.AO.CARD.003.2",
+          "title": "Gloria · Praise and Supplication",
+          "count": 11
+        },
+        {
+          "id": "AO.LIVECURATED.AO.CARD.003.3",
+          "title": "Gloria · Doxology",
+          "count": 4
+        },
+        {
+          "id": "AO.LIVECURATED.AO.CARD.009.1",
+          "title": "Credo · Opening",
+          "count": 1
+        },
+        {
+          "id": "AO.LIVECURATED.AO.CARD.009.2",
+          "title": "Credo · The Father and the Son",
+          "count": 4
+        },
+        {
+          "id": "AO.LIVECURATED.AO.CARD.009.3",
+          "title": "Credo · Incarnation, Passion and Resurrection",
+          "count": 4
+        },
+        {
+          "id": "AO.LIVECURATED.AO.CARD.009.4",
+          "title": "Credo · The Holy Spirit, Church and Life Eternal",
+          "count": 7
+        }
+      ]
+    },
+    {
+      "scenario": "1:LOW:MISSAL",
+      "code": "GLORIA_CREDO_PRESENT_IN_UNDERLYING_MODEL",
+      "cards": [
+        {
+          "id": "AO.CARD.003",
+          "title": "Gloria",
+          "count": 16
+        },
+        {
+          "id": "AO.CARD.009",
+          "title": "Credo",
+          "count": 16
+        }
+      ]
+    },
+    {
+      "scenario": "1:MISSA_CANTATA_SIMPLE:LIVE",
+      "code": "GLORIA_CREDO_PRESENT_IN_UNDERLYING_MODEL",
+      "cards": [
+        {
+          "id": "AO.LIVECURATED.AO.CARD.003.1",
+          "title": "Gloria · The Celebrant's Intonation",
+          "count": 1
+        },
+        {
+          "id": "AO.LIVECURATED.AO.CARD.003.2",
+          "title": "Gloria · Praise and Supplication",
+          "count": 11
+        },
+        {
+          "id": "AO.LIVECURATED.AO.CARD.003.3",
+          "title": "Gloria · Doxology",
+          "count": 4
+        },
+        {
+          "id": "AO.LIVECURATED.AO.CARD.009.1",
+          "title": "Credo · The Celebrant's Intonation",
+          "count": 1
+        },
+        {
+          "id": "AO.LIVECURATED.AO.CARD.009.2",
+          "title": "Credo · The Father and the Son",
+          "count": 4
+        },
+        {
+          "id": "AO.LIVECURATED.AO.CARD.009.3",
+          "title": "Credo · Incarnation, Passion and Resurrection",
+          "count": 4
+        },
+        {
+          "id": "AO.LIVECURATED.AO.CARD.009.4",
+          "title": "Credo · The Holy Spirit, Church and Life Eternal",
+          "count": 7
+        }
+      ]
+    },
+    {
+      "scenario": "1:MISSA_CANTATA_SIMPLE:LIVE",
+      "code": "SEQUENCE_RAW_DISPLAY_POLICY_NOT_LATIN",
+      "displayLanguage": "VERNACULAR"
+    },
+    {
+      "scenario": "1:MISSA_CANTATA_SIMPLE:MISSAL",
+      "code": "GLORIA_CREDO_PRESENT_IN_UNDERLYING_MODEL",
+      "cards": [
+        {
+          "id": "AO.CARD.003",
+          "title": "Gloria",
+          "count": 16
+        },
+        {
+          "id": "AO.CARD.009",
+          "title": "Credo",
+          "count": 16
+        }
+      ]
+    },
+    {
+      "scenario": "1:MISSA_CANTATA_SIMPLE:MISSAL",
+      "code": "SEQUENCE_RAW_DISPLAY_POLICY_NOT_LATIN",
+      "displayLanguage": "VERNACULAR"
+    },
+    {
+      "scenario": "1:MISSA_CANTATA_INCENSE:LIVE",
+      "code": "GLORIA_CREDO_PRESENT_IN_UNDERLYING_MODEL",
+      "cards": [
+        {
+          "id": "AO.LIVECURATED.AO.CARD.003.1",
+          "title": "Gloria · The Celebrant's Intonation",
+          "count": 1
+        },
+        {
+          "id": "AO.LIVECURATED.AO.CARD.003.2",
+          "title": "Gloria · Praise and Supplication",
+          "count": 11
+        },
+        {
+          "id": "AO.LIVECURATED.AO.CARD.003.3",
+          "title": "Gloria · Doxology",
+          "count": 4
+        },
+        {
+          "id": "AO.LIVECURATED.AO.CARD.009.1",
+          "title": "Credo · The Celebrant's Intonation",
+          "count": 1
+        },
+        {
+          "id": "AO.LIVECURATED.AO.CARD.009.2",
+          "title": "Credo · The Father and the Son",
+          "count": 4
+        },
+        {
+          "id": "AO.LIVECURATED.AO.CARD.009.3",
+          "title": "Credo · Incarnation, Passion and Resurrection",
+          "count": 4
+        },
+        {
+          "id": "AO.LIVECURATED.AO.CARD.009.4",
+          "title": "Credo · The Holy Spirit, Church and Life Eternal",
+          "count": 7
+        }
+      ]
+    },
+    {
+      "scenario": "1:MISSA_CANTATA_INCENSE:LIVE",
+      "code": "SEQUENCE_RAW_DISPLAY_POLICY_NOT_LATIN",
+      "displayLanguage": "VERNACULAR"
+    },
+    {
+      "scenario": "1:MISSA_CANTATA_INCENSE:MISSAL",
+      "code": "GLORIA_CREDO_PRESENT_IN_UNDERLYING_MODEL",
+      "cards": [
+        {
+          "id": "AO.CARD.003",
+          "title": "Gloria",
+          "count": 16
+        },
+        {
+          "id": "AO.CARD.009",
+          "title": "Credo",
+          "count": 16
+        }
+      ]
+    },
+    {
+      "scenario": "1:MISSA_CANTATA_INCENSE:MISSAL",
+      "code": "SEQUENCE_RAW_DISPLAY_POLICY_NOT_LATIN",
+      "displayLanguage": "VERNACULAR"
+    },
+    {
+      "scenario": "1:SOLEMN:LIVE",
+      "code": "GLORIA_CREDO_PRESENT_IN_UNDERLYING_MODEL",
+      "cards": [
+        {
+          "id": "AO.LIVECURATED.AO.CARD.003.1",
+          "title": "Gloria · The Celebrant's Intonation",
+          "count": 1
+        },
+        {
+          "id": "AO.LIVECURATED.AO.CARD.003.2",
+          "title": "Gloria · Praise and Supplication",
+          "count": 11
+        },
+        {
+          "id": "AO.LIVECURATED.AO.CARD.003.3",
+          "title": "Gloria · Doxology",
+          "count": 4
+        },
+        {
+          "id": "AO.LIVECURATED.AO.CARD.009.1",
+          "title": "Credo · The Celebrant's Intonation",
+          "count": 1
+        },
+        {
+          "id": "AO.LIVECURATED.AO.CARD.009.2",
+          "title": "Credo · The Father and the Son",
+          "count": 4
+        },
+        {
+          "id": "AO.LIVECURATED.AO.CARD.009.3",
+          "title": "Credo · Incarnation, Passion and Resurrection",
+          "count": 4
+        },
+        {
+          "id": "AO.LIVECURATED.AO.CARD.009.4",
+          "title": "Credo · The Holy Spirit, Church and Life Eternal",
+          "count": 7
+        }
+      ]
+    },
+    {
+      "scenario": "1:SOLEMN:LIVE",
+      "code": "SEQUENCE_RAW_DISPLAY_POLICY_NOT_LATIN",
+      "displayLanguage": "VERNACULAR"
+    },
+    {
+      "scenario": "1:SOLEMN:MISSAL",
+      "code": "GLORIA_CREDO_PRESENT_IN_UNDERLYING_MODEL",
+      "cards": [
+        {
+          "id": "AO.CARD.003",
+          "title": "Gloria",
+          "count": 16
+        },
+        {
+          "id": "AO.CARD.009",
+          "title": "Credo",
+          "count": 16
+        }
+      ]
+    },
+    {
+      "scenario": "1:SOLEMN:MISSAL",
+      "code": "SEQUENCE_RAW_DISPLAY_POLICY_NOT_LATIN",
+      "displayLanguage": "VERNACULAR"
+    },
+    {
+      "scenario": "2:LOW:LIVE",
+      "code": "GLORIA_CREDO_PRESENT_IN_UNDERLYING_MODEL",
+      "cards": [
+        {
+          "id": "AO.LIVECURATED.AO.CARD.003.1",
+          "title": "Gloria · Opening",
+          "count": 1
+        },
+        {
+          "id": "AO.LIVECURATED.AO.CARD.003.2",
+          "title": "Gloria · Praise and Supplication",
+          "count": 11
+        },
+        {
+          "id": "AO.LIVECURATED.AO.CARD.003.3",
+          "title": "Gloria · Doxology",
+          "count": 4
+        },
+        {
+          "id": "AO.LIVECURATED.AO.CARD.009.1",
+          "title": "Credo · Opening",
+          "count": 1
+        },
+        {
+          "id": "AO.LIVECURATED.AO.CARD.009.2",
+          "title": "Credo · The Father and the Son",
+          "count": 4
+        },
+        {
+          "id": "AO.LIVECURATED.AO.CARD.009.3",
+          "title": "Credo · Incarnation, Passion and Resurrection",
+          "count": 4
+        },
+        {
+          "id": "AO.LIVECURATED.AO.CARD.009.4",
+          "title": "Credo · The Holy Spirit, Church and Life Eternal",
+          "count": 7
+        }
+      ]
+    },
+    {
+      "scenario": "2:LOW:MISSAL",
+      "code": "GLORIA_CREDO_PRESENT_IN_UNDERLYING_MODEL",
+      "cards": [
+        {
+          "id": "AO.CARD.003",
+          "title": "Gloria",
+          "count": 16
+        },
+        {
+          "id": "AO.CARD.009",
+          "title": "Credo",
+          "count": 16
+        }
+      ]
+    },
+    {
+      "scenario": "2:MISSA_CANTATA_SIMPLE:LIVE",
+      "code": "GLORIA_CREDO_PRESENT_IN_UNDERLYING_MODEL",
+      "cards": [
+        {
+          "id": "AO.LIVECURATED.AO.CARD.003.1",
+          "title": "Gloria · The Celebrant's Intonation",
+          "count": 1
+        },
+        {
+          "id": "AO.LIVECURATED.AO.CARD.003.2",
+          "title": "Gloria · Praise and Supplication",
+          "count": 11
+        },
+        {
+          "id": "AO.LIVECURATED.AO.CARD.003.3",
+          "title": "Gloria · Doxology",
+          "count": 4
+        },
+        {
+          "id": "AO.LIVECURATED.AO.CARD.009.1",
+          "title": "Credo · The Celebrant's Intonation",
+          "count": 1
+        },
+        {
+          "id": "AO.LIVECURATED.AO.CARD.009.2",
+          "title": "Credo · The Father and the Son",
+          "count": 4
+        },
+        {
+          "id": "AO.LIVECURATED.AO.CARD.009.3",
+          "title": "Credo · Incarnation, Passion and Resurrection",
+          "count": 4
+        },
+        {
+          "id": "AO.LIVECURATED.AO.CARD.009.4",
+          "title": "Credo · The Holy Spirit, Church and Life Eternal",
+          "count": 7
+        }
+      ]
+    },
+    {
+      "scenario": "2:MISSA_CANTATA_SIMPLE:LIVE",
+      "code": "SEQUENCE_RAW_DISPLAY_POLICY_NOT_LATIN",
+      "displayLanguage": "VERNACULAR"
+    },
+    {
+      "scenario": "2:MISSA_CANTATA_SIMPLE:MISSAL",
+      "code": "GLORIA_CREDO_PRESENT_IN_UNDERLYING_MODEL",
+      "cards": [
+        {
+          "id": "AO.CARD.003",
+          "title": "Gloria",
+          "count": 16
+        },
+        {
+          "id": "AO.CARD.009",
+          "title": "Credo",
+          "count": 16
+        }
+      ]
+    },
+    {
+      "scenario": "2:MISSA_CANTATA_SIMPLE:MISSAL",
+      "code": "SEQUENCE_RAW_DISPLAY_POLICY_NOT_LATIN",
+      "displayLanguage": "VERNACULAR"
+    },
+    {
+      "scenario": "2:MISSA_CANTATA_INCENSE:LIVE",
+      "code": "GLORIA_CREDO_PRESENT_IN_UNDERLYING_MODEL",
+      "cards": [
+        {
+          "id": "AO.LIVECURATED.AO.CARD.003.1",
+          "title": "Gloria · The Celebrant's Intonation",
+          "count": 1
+        },
+        {
+          "id": "AO.LIVECURATED.AO.CARD.003.2",
+          "title": "Gloria · Praise and Supplication",
+          "count": 11
+        },
+        {
+          "id": "AO.LIVECURATED.AO.CARD.003.3",
+          "title": "Gloria · Doxology",
+          "count": 4
+        },
+        {
+          "id": "AO.LIVECURATED.AO.CARD.009.1",
+          "title": "Credo · The Celebrant's Intonation",
+          "count": 1
+        },
+        {
+          "id": "AO.LIVECURATED.AO.CARD.009.2",
+          "title": "Credo · The Father and the Son",
+          "count": 4
+        },
+        {
+          "id": "AO.LIVECURATED.AO.CARD.009.3",
+          "title": "Credo · Incarnation, Passion and Resurrection",
+          "count": 4
+        },
+        {
+          "id": "AO.LIVECURATED.AO.CARD.009.4",
+          "title": "Credo · The Holy Spirit, Church and Life Eternal",
+          "count": 7
+        }
+      ]
+    },
+    {
+      "scenario": "2:MISSA_CANTATA_INCENSE:LIVE",
+      "code": "SEQUENCE_RAW_DISPLAY_POLICY_NOT_LATIN",
+      "displayLanguage": "VERNACULAR"
+    },
+    {
+      "scenario": "2:MISSA_CANTATA_INCENSE:MISSAL",
+      "code": "GLORIA_CREDO_PRESENT_IN_UNDERLYING_MODEL",
+      "cards": [
+        {
+          "id": "AO.CARD.003",
+          "title": "Gloria",
+          "count": 16
+        },
+        {
+          "id": "AO.CARD.009",
+          "title": "Credo",
+          "count": 16
+        }
+      ]
+    },
+    {
+      "scenario": "2:MISSA_CANTATA_INCENSE:MISSAL",
+      "code": "SEQUENCE_RAW_DISPLAY_POLICY_NOT_LATIN",
+      "displayLanguage": "VERNACULAR"
+    },
+    {
+      "scenario": "2:SOLEMN:LIVE",
+      "code": "GLORIA_CREDO_PRESENT_IN_UNDERLYING_MODEL",
+      "cards": [
+        {
+          "id": "AO.LIVECURATED.AO.CARD.003.1",
+          "title": "Gloria · The Celebrant's Intonation",
+          "count": 1
+        },
+        {
+          "id": "AO.LIVECURATED.AO.CARD.003.2",
+          "title": "Gloria · Praise and Supplication",
+          "count": 11
+        },
+        {
+          "id": "AO.LIVECURATED.AO.CARD.003.3",
+          "title": "Gloria · Doxology",
+          "count": 4
+        },
+        {
+          "id": "AO.LIVECURATED.AO.CARD.009.1",
+          "title": "Credo · The Celebrant's Intonation",
+          "count": 1
+        },
+        {
+          "id": "AO.LIVECURATED.AO.CARD.009.2",
+          "title": "Credo · The Father and the Son",
+          "count": 4
+        },
+        {
+          "id": "AO.LIVECURATED.AO.CARD.009.3",
+          "title": "Credo · Incarnation, Passion and Resurrection",
+          "count": 4
+        },
+        {
+          "id": "AO.LIVECURATED.AO.CARD.009.4",
+          "title": "Credo · The Holy Spirit, Church and Life Eternal",
+          "count": 7
+        }
+      ]
+    },
+    {
+      "scenario": "2:SOLEMN:LIVE",
+      "code": "SEQUENCE_RAW_DISPLAY_POLICY_NOT_LATIN",
+      "displayLanguage": "VERNACULAR"
+    },
+    {
+      "scenario": "2:SOLEMN:MISSAL",
+      "code": "GLORIA_CREDO_PRESENT_IN_UNDERLYING_MODEL",
+      "cards": [
+        {
+          "id": "AO.CARD.003",
+          "title": "Gloria",
+          "count": 16
+        },
+        {
+          "id": "AO.CARD.009",
+          "title": "Credo",
+          "count": 16
+        }
+      ]
+    },
+    {
+      "scenario": "2:SOLEMN:MISSAL",
+      "code": "SEQUENCE_RAW_DISPLAY_POLICY_NOT_LATIN",
+      "displayLanguage": "VERNACULAR"
+    },
+    {
+      "scenario": "3:LOW:LIVE",
+      "code": "GLORIA_CREDO_PRESENT_IN_UNDERLYING_MODEL",
+      "cards": [
+        {
+          "id": "AO.LIVECURATED.AO.CARD.003.1",
+          "title": "Gloria · Opening",
+          "count": 1
+        },
+        {
+          "id": "AO.LIVECURATED.AO.CARD.003.2",
+          "title": "Gloria · Praise and Supplication",
+          "count": 11
+        },
+        {
+          "id": "AO.LIVECURATED.AO.CARD.003.3",
+          "title": "Gloria · Doxology",
+          "count": 4
+        },
+        {
+          "id": "AO.LIVECURATED.AO.CARD.009.1",
+          "title": "Credo · Opening",
+          "count": 1
+        },
+        {
+          "id": "AO.LIVECURATED.AO.CARD.009.2",
+          "title": "Credo · The Father and the Son",
+          "count": 4
+        },
+        {
+          "id": "AO.LIVECURATED.AO.CARD.009.3",
+          "title": "Credo · Incarnation, Passion and Resurrection",
+          "count": 4
+        },
+        {
+          "id": "AO.LIVECURATED.AO.CARD.009.4",
+          "title": "Credo · The Holy Spirit, Church and Life Eternal",
+          "count": 7
+        }
+      ]
+    },
+    {
+      "scenario": "3:LOW:MISSAL",
+      "code": "GLORIA_CREDO_PRESENT_IN_UNDERLYING_MODEL",
+      "cards": [
+        {
+          "id": "AO.CARD.003",
+          "title": "Gloria",
+          "count": 16
+        },
+        {
+          "id": "AO.CARD.009",
+          "title": "Credo",
+          "count": 16
+        }
+      ]
+    },
+    {
+      "scenario": "3:MISSA_CANTATA_SIMPLE:LIVE",
+      "code": "GLORIA_CREDO_PRESENT_IN_UNDERLYING_MODEL",
+      "cards": [
+        {
+          "id": "AO.LIVECURATED.AO.CARD.003.1",
+          "title": "Gloria · The Celebrant's Intonation",
+          "count": 1
+        },
+        {
+          "id": "AO.LIVECURATED.AO.CARD.003.2",
+          "title": "Gloria · Praise and Supplication",
+          "count": 11
+        },
+        {
+          "id": "AO.LIVECURATED.AO.CARD.003.3",
+          "title": "Gloria · Doxology",
+          "count": 4
+        },
+        {
+          "id": "AO.LIVECURATED.AO.CARD.009.1",
+          "title": "Credo · The Celebrant's Intonation",
+          "count": 1
+        },
+        {
+          "id": "AO.LIVECURATED.AO.CARD.009.2",
+          "title": "Credo · The Father and the Son",
+          "count": 4
+        },
+        {
+          "id": "AO.LIVECURATED.AO.CARD.009.3",
+          "title": "Credo · Incarnation, Passion and Resurrection",
+          "count": 4
+        },
+        {
+          "id": "AO.LIVECURATED.AO.CARD.009.4",
+          "title": "Credo · The Holy Spirit, Church and Life Eternal",
+          "count": 7
+        }
+      ]
+    },
+    {
+      "scenario": "3:MISSA_CANTATA_SIMPLE:LIVE",
+      "code": "SEQUENCE_RAW_DISPLAY_POLICY_NOT_LATIN",
+      "displayLanguage": "VERNACULAR"
+    },
+    {
+      "scenario": "3:MISSA_CANTATA_SIMPLE:MISSAL",
+      "code": "GLORIA_CREDO_PRESENT_IN_UNDERLYING_MODEL",
+      "cards": [
+        {
+          "id": "AO.CARD.003",
+          "title": "Gloria",
+          "count": 16
+        },
+        {
+          "id": "AO.CARD.009",
+          "title": "Credo",
+          "count": 16
+        }
+      ]
+    },
+    {
+      "scenario": "3:MISSA_CANTATA_SIMPLE:MISSAL",
+      "code": "SEQUENCE_RAW_DISPLAY_POLICY_NOT_LATIN",
+      "displayLanguage": "VERNACULAR"
+    },
+    {
+      "scenario": "3:MISSA_CANTATA_INCENSE:LIVE",
+      "code": "GLORIA_CREDO_PRESENT_IN_UNDERLYING_MODEL",
+      "cards": [
+        {
+          "id": "AO.LIVECURATED.AO.CARD.003.1",
+          "title": "Gloria · The Celebrant's Intonation",
+          "count": 1
+        },
+        {
+          "id": "AO.LIVECURATED.AO.CARD.003.2",
+          "title": "Gloria · Praise and Supplication",
+          "count": 11
+        },
+        {
+          "id": "AO.LIVECURATED.AO.CARD.003.3",
+          "title": "Gloria · Doxology",
+          "count": 4
+        },
+        {
+          "id": "AO.LIVECURATED.AO.CARD.009.1",
+          "title": "Credo · The Celebrant's Intonation",
+          "count": 1
+        },
+        {
+          "id": "AO.LIVECURATED.AO.CARD.009.2",
+          "title": "Credo · The Father and the Son",
+          "count": 4
+        },
+        {
+          "id": "AO.LIVECURATED.AO.CARD.009.3",
+          "title": "Credo · Incarnation, Passion and Resurrection",
+          "count": 4
+        },
+        {
+          "id": "AO.LIVECURATED.AO.CARD.009.4",
+          "title": "Credo · The Holy Spirit, Church and Life Eternal",
+          "count": 7
+        }
+      ]
+    },
+    {
+      "scenario": "3:MISSA_CANTATA_INCENSE:LIVE",
+      "code": "SEQUENCE_RAW_DISPLAY_POLICY_NOT_LATIN",
+      "displayLanguage": "VERNACULAR"
+    },
+    {
+      "scenario": "3:MISSA_CANTATA_INCENSE:MISSAL",
+      "code": "GLORIA_CREDO_PRESENT_IN_UNDERLYING_MODEL",
+      "cards": [
+        {
+          "id": "AO.CARD.003",
+          "title": "Gloria",
+          "count": 16
+        },
+        {
+          "id": "AO.CARD.009",
+          "title": "Credo",
+          "count": 16
+        }
+      ]
+    },
+    {
+      "scenario": "3:MISSA_CANTATA_INCENSE:MISSAL",
+      "code": "SEQUENCE_RAW_DISPLAY_POLICY_NOT_LATIN",
+      "displayLanguage": "VERNACULAR"
+    },
+    {
+      "scenario": "3:SOLEMN:LIVE",
+      "code": "GLORIA_CREDO_PRESENT_IN_UNDERLYING_MODEL",
+      "cards": [
+        {
+          "id": "AO.LIVECURATED.AO.CARD.003.1",
+          "title": "Gloria · The Celebrant's Intonation",
+          "count": 1
+        },
+        {
+          "id": "AO.LIVECURATED.AO.CARD.003.2",
+          "title": "Gloria · Praise and Supplication",
+          "count": 11
+        },
+        {
+          "id": "AO.LIVECURATED.AO.CARD.003.3",
+          "title": "Gloria · Doxology",
+          "count": 4
+        },
+        {
+          "id": "AO.LIVECURATED.AO.CARD.009.1",
+          "title": "Credo · The Celebrant's Intonation",
+          "count": 1
+        },
+        {
+          "id": "AO.LIVECURATED.AO.CARD.009.2",
+          "title": "Credo · The Father and the Son",
+          "count": 4
+        },
+        {
+          "id": "AO.LIVECURATED.AO.CARD.009.3",
+          "title": "Credo · Incarnation, Passion and Resurrection",
+          "count": 4
+        },
+        {
+          "id": "AO.LIVECURATED.AO.CARD.009.4",
+          "title": "Credo · The Holy Spirit, Church and Life Eternal",
+          "count": 7
+        }
+      ]
+    },
+    {
+      "scenario": "3:SOLEMN:LIVE",
+      "code": "SEQUENCE_RAW_DISPLAY_POLICY_NOT_LATIN",
+      "displayLanguage": "VERNACULAR"
+    },
+    {
+      "scenario": "3:SOLEMN:MISSAL",
+      "code": "GLORIA_CREDO_PRESENT_IN_UNDERLYING_MODEL",
+      "cards": [
+        {
+          "id": "AO.CARD.003",
+          "title": "Gloria",
+          "count": 16
+        },
+        {
+          "id": "AO.CARD.009",
+          "title": "Credo",
+          "count": 16
+        }
+      ]
+    },
+    {
+      "scenario": "3:SOLEMN:MISSAL",
+      "code": "SEQUENCE_RAW_DISPLAY_POLICY_NOT_LATIN",
+      "displayLanguage": "VERNACULAR"
+    }
+  ],
+  "limitations": [
+    "Archive-derived constructed Latin/English Proper inputs, not actual native calendar resolver or authenticated production source.",
+    "Underlying native reader models only; no final shell visibility, DOM, browser, device or Portuguese rendering.",
+    "Portuguese 006X drafts remain separate and unapproved; no native equivalence asserted."
+  ]
+}
