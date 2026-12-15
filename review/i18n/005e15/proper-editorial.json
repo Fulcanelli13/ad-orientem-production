@@ -1,0 +1,857 @@
+{
+  "schema": "AO_ES_PROPER_EDITORIAL_V1",
+  "productionApproved": false,
+  "releaseAuthorized": false,
+  "pins": {
+    "005e3/advent-iv-proper-review.json": "ab4bd249e5546312a4db3d0a3885c0f2c6aba2d4",
+    "005e4/christmas-proper-review.json": "bfcff43bdf2f33fe8e61e9c9c69dbb1570268708",
+    "005e5/vigil-proper-review.json": "111e8964e269e12db18fbae73a26952eb1ca091c",
+    "005e6/ember-proper-review.json": "04b86d60fe5927421ff97c371cd7b1ea75bc3aec"
+  },
+  "drafts": [
+    {
+      "date": "2026-12-20",
+      "fi": 0,
+      "id": "EPISTLE_OR_LESSON.1",
+      "packetPath": "005e3/advent-iv-proper-review.json",
+      "donorSha256": "450d888098bfc0dd72ec83df3884e47886c9316d926f118c2f5e25b73cf3cf70",
+      "original": "Lección de la carta del Apóstol san Pablo a los Corintios\n1 Cor 4:1-5\nHermanos: Que la gente solo vea en nosotros servidores de Cristo y administradores de los misterios de Dios. Ahora, lo que se busca en los administradores es que sean fieles. Para mí lo de menos es que me pidáis cuentas vosotros o un tribunal humano; ni siquiera yo me pido cuentas. La conciencia, es verdad, no me remuerde; pero tampoco por eso quedo absuelto: mi juez es el Señor. Así, pues, no juzguéis antes de tiempo, dejad que venga el Señor. Él iluminará lo que esconden las tinieblas y pondrá al descubierto los designios del corazón; entonces cada uno recibirá de Dios lo que merece.",
+      "proposed": "Lección de la carta del Apóstol san Pablo a los Corintios\n1 Cor 4:1-5\nHermanos: Que la gente solo vea en nosotros servidores de Cristo y administradores de los misterios de Dios. Ahora, lo que se busca en los administradores es que sean fieles. Para mí lo de menos es que me pidáis cuentas vosotros o un tribunal humano; ni siquiera yo me pido cuentas. La conciencia, es verdad, no me remuerde; pero tampoco por eso quedo absuelto: mi juez es el Señor. Así, pues, no juzguéis antes de tiempo, dejad que venga el Señor. Él iluminará lo que esconden las tinieblas y pondrá al descubierto los designios del corazón; entonces cada uno recibirá de Dios su alabanza.",
+      "edits": [
+        [
+          "lo que merece",
+          "su alabanza"
+        ]
+      ],
+      "note": "Restore laus; biblical edition still requires clearance.",
+      "source": [
+        {
+          "kind": "TEXT",
+          "text": "Lección de la carta del Apóstol san Pablo a los Corintios",
+          "source": {
+            "path": "Tempora/Adv4-0.txt",
+            "blobSha": "41430f8ae02ce7b275e793005ff62a1c02c7e2ff",
+            "line": 17
+          }
+        },
+        {
+          "kind": "REFERENCE",
+          "text": "1 Cor 4:1-5",
+          "source": {
+            "path": "Tempora/Adv4-0.txt",
+            "blobSha": "41430f8ae02ce7b275e793005ff62a1c02c7e2ff",
+            "line": 18
+          }
+        },
+        {
+          "kind": "TEXT",
+          "text": "Hermanos: Que la gente solo vea en nosotros servidores de Cristo y administradores de los misterios de Dios. Ahora, lo que se busca en los administradores es que sean fieles. Para mí lo de menos es que me pidáis cuentas vosotros o un tribunal humano; ni siquiera yo me pido cuentas. La conciencia, es verdad, no me remuerde; pero tampoco por eso quedo absuelto: mi juez es el Señor. Así, pues, no juzguéis antes de tiempo, dejad que venga el Señor. Él iluminará lo que esconden las tinieblas y pondrá al descubierto los designios del corazón; entonces cada uno recibirá de Dios lo que merece.",
+          "source": {
+            "path": "Tempora/Adv4-0.txt",
+            "blobSha": "41430f8ae02ce7b275e793005ff62a1c02c7e2ff",
+            "line": 19
+          }
+        }
+      ],
+      "status": "EDITORIAL_DRAFT",
+      "runtimeAllowed": false
+    },
+    {
+      "date": "2026-12-20",
+      "fi": 0,
+      "id": "GRADUAL.1",
+      "packetPath": "005e3/advent-iv-proper-review.json",
+      "donorSha256": "450d888098bfc0dd72ec83df3884e47886c9316d926f118c2f5e25b73cf3cf70",
+      "original": "Ps 144:18, 21\nCerca está el Señor de todos los que le invocan, de verdad.\nMi boca hablará la alabanza del Señor, y bendecirá toda criatura su santo nombre. Aleluya, aleluya.\nVen, Señor, y no tardes; perdona los pecados de tu pueblo Israel. Aleluya.",
+      "proposed": "Ps 144:18, 21\nCerca está el Señor de todos los que le invocan, de todos los que le invocan de verdad.\nMi boca hablará la alabanza del Señor, y bendecirá toda criatura su santo nombre. Aleluya, aleluya.\nVen, Señor, y no tardes; perdona los pecados de tu pueblo Israel. Aleluya.",
+      "edits": [
+        [
+          "Cerca está el Señor de todos los que le invocan, de verdad.",
+          "Cerca está el Señor de todos los que le invocan, de todos los que le invocan de verdad."
+        ]
+      ],
+      "note": "Restore repeated invocation; retain Alleluia in same slot.",
+      "source": [
+        {
+          "kind": "REFERENCE",
+          "text": "Ps 144:18, 21",
+          "source": {
+            "path": "Tempora/Adv4-0.txt",
+            "blobSha": "41430f8ae02ce7b275e793005ff62a1c02c7e2ff",
+            "line": 22
+          }
+        },
+        {
+          "kind": "TEXT",
+          "text": "Cerca está el Señor de todos los que le invocan, de verdad.",
+          "source": {
+            "path": "Tempora/Adv4-0.txt",
+            "blobSha": "41430f8ae02ce7b275e793005ff62a1c02c7e2ff",
+            "line": 23
+          }
+        },
+        {
+          "kind": "TEXT",
+          "text": "Mi boca hablará la alabanza del Señor, y bendecirá toda criatura su santo nombre. Aleluya, aleluya.",
+          "source": {
+            "path": "Tempora/Adv4-0.txt",
+            "blobSha": "41430f8ae02ce7b275e793005ff62a1c02c7e2ff",
+            "line": 24
+          }
+        },
+        {
+          "kind": "TEXT",
+          "text": "Ven, Señor, y no tardes; perdona los pecados de tu pueblo Israel. Aleluya.",
+          "source": {
+            "path": "Tempora/Adv4-0.txt",
+            "blobSha": "41430f8ae02ce7b275e793005ff62a1c02c7e2ff",
+            "line": 25
+          }
+        }
+      ],
+      "status": "EDITORIAL_DRAFT",
+      "runtimeAllowed": false
+    },
+    {
+      "date": "2026-12-25",
+      "fi": 0,
+      "id": "INTROIT.1",
+      "packetPath": "005e4/christmas-proper-review.json",
+      "donorSha256": "286bb6f32391a32f6021a4bcb913d42b73aa2090e15c8adee04c3605f2fb6744",
+      "original": "Ps 2:7\nEl Señor me ha dicho: Tú eres mi Hijo, yo te he engredado hoy.\nPs 2:1\n¿Por qué se embravecen las pueblos y maquinan las naciones planes vanos?\nGloria al Padre, al Hijo, y al Espíritu Santo.\nComo era en el principio, ahora y siempre, por los siglos de los siglos. Amén.\nEl Señor me ha dicho: Tú eres mi Hijo, yo te he engredado hoy.",
+      "proposed": "Ps 2:7\nEl Señor me ha dicho: Tú eres mi Hijo, yo te he engendrado hoy.\nPs 2:1\n¿Por qué se embravecen los pueblos y maquinan las naciones planes vanos?\nGloria al Padre, al Hijo, y al Espíritu Santo.\nComo era en el principio, ahora y siempre, por los siglos de los siglos. Amén.\nEl Señor me ha dicho: Tú eres mi Hijo, yo te he engendrado hoy.",
+      "edits": [
+        [
+          "engredado",
+          "engendrado"
+        ],
+        [
+          "las pueblos",
+          "los pueblos"
+        ]
+      ],
+      "note": "Correct both antiphon occurrences and Psalm typo.",
+      "source": [
+        {
+          "kind": "REFERENCE",
+          "text": "Ps 2:7",
+          "source": {
+            "path": "Sancti/12-25m1.txt",
+            "blobSha": "91e13331b14a7ad615b42388cac3f348470ba0ed",
+            "line": 5
+          }
+        },
+        {
+          "kind": "TEXT",
+          "text": "El Señor me ha dicho: Tú eres mi Hijo, yo te he engredado hoy.",
+          "source": {
+            "path": "Sancti/12-25m1.txt",
+            "blobSha": "91e13331b14a7ad615b42388cac3f348470ba0ed",
+            "line": 6
+          }
+        },
+        {
+          "kind": "REFERENCE",
+          "text": "Ps 2:1",
+          "source": {
+            "path": "Sancti/12-25m1.txt",
+            "blobSha": "91e13331b14a7ad615b42388cac3f348470ba0ed",
+            "line": 7
+          }
+        },
+        {
+          "kind": "TEXT",
+          "text": "¿Por qué se embravecen las pueblos y maquinan las naciones planes vanos?",
+          "source": {
+            "path": "Sancti/12-25m1.txt",
+            "blobSha": "91e13331b14a7ad615b42388cac3f348470ba0ed",
+            "line": 8
+          }
+        },
+        {
+          "kind": "TEXT",
+          "text": "Gloria al Padre, al Hijo, y al Espíritu Santo.",
+          "source": {
+            "path": "Ordo/Prayers.txt",
+            "blobSha": "3809acbf1dfc81df9b73ae9eb06083a8e6e1eead",
+            "line": 21
+          }
+        },
+        {
+          "kind": "RESPONSE",
+          "text": "Como era en el principio, ahora y siempre, por los siglos de los siglos. Amén.",
+          "source": {
+            "path": "Ordo/Prayers.txt",
+            "blobSha": "3809acbf1dfc81df9b73ae9eb06083a8e6e1eead",
+            "line": 22
+          }
+        },
+        {
+          "kind": "TEXT",
+          "text": "El Señor me ha dicho: Tú eres mi Hijo, yo te he engredado hoy.",
+          "source": {
+            "path": "Sancti/12-25m1.txt",
+            "blobSha": "91e13331b14a7ad615b42388cac3f348470ba0ed",
+            "line": 10
+          }
+        }
+      ],
+      "status": "EDITORIAL_DRAFT",
+      "runtimeAllowed": false
+    },
+    {
+      "date": "2026-12-25",
+      "fi": 2,
+      "id": "GOSPEL.1",
+      "packetPath": "005e4/christmas-proper-review.json",
+      "donorSha256": "e09fa593af842ee0c6392488bed2ada21e6e2423c3390ff37b9ee4fc964cbff0",
+      "original": "Continuación ++ del santo Evangelio según San Juan\nJn 1:1-14\nEn el principio existía el Verbo, y el Verbo estaba junto a Dios, y el Verbo era Dios. Él estaba en el principio junto a Dios. Por medio de él se hizo todo, y sin él no se hizo nada de cuanto se ha hecho. En él estaba la vida, y la vida era la luz de los hombres. Y la luz brilla en la tiniebla, y la tiniebla no lo recibió. Surgió un hombre enviado por Dios, que se llamaba Juan: este venía como testigo, para dar testimonio de la luz, para que todos creyeran por medio de él. No era él la luz, sino el que daba testimonio de la luz. El Verbo era la luz verdadera, que alumbra a todo hombre, viniendo al mundo. En el mundo estaba; el mundo se hizo por medio de él, y el mundo no lo conoció. Vino a su casa, y los suyos no lo recibieron. Pero a cuantos lo recibieron, les dio poder de ser hijos de Dios, a los que creen en su nombre. Estos no han nacido de sangre, ni de deseo de carne, ni de deseo de varón, sino que han nacido de Dios. [Genuflexión] Y el Verbo se hizo carne y habitó entre nosotros, y hemos contemplado su gloria: gloria como del Unigénito del Padre, lleno de gracia y de verdad.",
+      "proposed": "Principio ++ del santo Evangelio según San Juan\nJn 1:1-14\nEn el principio existía el Verbo, y el Verbo estaba junto a Dios, y el Verbo era Dios. Él estaba en el principio junto a Dios. Por medio de él se hizo todo, y sin él no se hizo nada de cuanto se ha hecho. En él estaba la vida, y la vida era la luz de los hombres. Y la luz brilla en la tiniebla, y la tiniebla no lo recibió. Surgió un hombre enviado por Dios, que se llamaba Juan: este venía como testigo, para dar testimonio de la luz, para que todos creyeran por medio de él. No era él la luz, sino el que daba testimonio de la luz. El Verbo era la luz verdadera, que alumbra a todo hombre, viniendo al mundo. En el mundo estaba; el mundo se hizo por medio de él, y el mundo no lo conoció. Vino a su casa, y los suyos no lo recibieron. Pero a cuantos lo recibieron, les dio poder de ser hijos de Dios, a los que creen en su nombre. Estos no han nacido de sangre, ni de deseo de carne, ni de deseo de varón, sino que han nacido de Dios. Y el Verbo se hizo carne y habitó entre nosotros, y hemos contemplado su gloria: gloria como del Unigénito del Padre, lleno de gracia y de verdad.",
+      "edits": [
+        [
+          "Continuación ++",
+          "Principio ++"
+        ],
+        [
+          "[Genuflexión] ",
+          ""
+        ]
+      ],
+      "note": "Initium not Sequentia; witness rubric excluded, native gesture untouched.",
+      "source": [
+        {
+          "kind": "TEXT",
+          "text": "Continuación ++ del santo Evangelio según San Juan",
+          "source": {
+            "path": "Sancti/12-25m3.txt",
+            "blobSha": "7b62ad7d568ed4f0393ecfde338a58a6c266acb7",
+            "line": 23
+          }
+        },
+        {
+          "kind": "REFERENCE",
+          "text": "Jn 1:1-14",
+          "source": {
+            "path": "Sancti/12-25m3.txt",
+            "blobSha": "7b62ad7d568ed4f0393ecfde338a58a6c266acb7",
+            "line": 24
+          }
+        },
+        {
+          "kind": "TEXT",
+          "text": "En el principio existía el Verbo, y el Verbo estaba junto a Dios, y el Verbo era Dios. Él estaba en el principio junto a Dios. Por medio de él se hizo todo, y sin él no se hizo nada de cuanto se ha hecho. En él estaba la vida, y la vida era la luz de los hombres. Y la luz brilla en la tiniebla, y la tiniebla no lo recibió. Surgió un hombre enviado por Dios, que se llamaba Juan: este venía como testigo, para dar testimonio de la luz, para que todos creyeran por medio de él. No era él la luz, sino el que daba testimonio de la luz. El Verbo era la luz verdadera, que alumbra a todo hombre, viniendo al mundo. En el mundo estaba; el mundo se hizo por medio de él, y el mundo no lo conoció. Vino a su casa, y los suyos no lo recibieron. Pero a cuantos lo recibieron, les dio poder de ser hijos de Dios, a los que creen en su nombre. Estos no han nacido de sangre, ni de deseo de carne, ni de deseo de varón, sino que han nacido de Dios. [Genuflexión] Y el Verbo se hizo carne y habitó entre nosotros, y hemos contemplado su gloria: gloria como del Unigénito del Padre, lleno de gracia y de verdad.",
+          "source": {
+            "path": "Sancti/12-25m3.txt",
+            "blobSha": "7b62ad7d568ed4f0393ecfde338a58a6c266acb7",
+            "line": 25
+          }
+        }
+      ],
+      "status": "EDITORIAL_DRAFT",
+      "runtimeAllowed": false
+    },
+    {
+      "date": "2026-12-24",
+      "fi": 0,
+      "id": "EPISTLE_OR_LESSON.1",
+      "packetPath": "005e5/vigil-proper-review.json",
+      "donorSha256": "1b840f37da6d107b9d0440527316b05e9f310327f2a0024132b687e827f662cd",
+      "original": "Lección de la carta del Apóstol san Pablo a los Romanos\nRom 1:1-6\nPablo, siervo de Cristo Jesús, llamado a ser apóstol, escogido para el Evangelio de Dios, que fue prometido por sus profetas en las Escrituras Santas y se refiere a su Hijo, nacido de la estirpe de David según la carne, constituido Hijo de Dios en poder según el Espíritu de santidad por la resurrección de entre los muertos: Jesucristo nuestro Señor. Por él hemos recibido la gracia del apostolado, para suscitar la obediencia de la fe entre todos los gentiles, para gloria de su nombre. Entre ellos os encontráis también vosotros, llamados de Jesucristo.",
+      "proposed": "Lección de la carta del Apóstol san Pablo a los Romanos\nRom 1:1-6\nPablo, siervo de Cristo Jesús, llamado a ser apóstol, escogido para el Evangelio de Dios, que fue prometido por sus profetas en las Escrituras Santas y se refiere a su Hijo, nacido de la estirpe de David según la carne, predestinado Hijo de Dios en poder según el Espíritu de santidad por la resurrección de entre los muertos: Jesucristo nuestro Señor. Por él hemos recibido la gracia del apostolado, para suscitar la obediencia de la fe entre todos los gentiles, para gloria de su nombre. Entre ellos os encontráis también vosotros, llamados de Jesucristo nuestro Señor.",
+      "edits": [
+        [
+          "constituido Hijo",
+          "predestinado Hijo"
+        ],
+        [
+          "llamados de Jesucristo.",
+          "llamados de Jesucristo nuestro Señor."
+        ]
+      ],
+      "note": "Closer correspondence to praedestinatus and final Domini nostri.",
+      "source": [
+        {
+          "kind": "TEXT",
+          "text": "Lección de la carta del Apóstol san Pablo a los Romanos",
+          "source": {
+            "path": "Sancti/12-24.txt",
+            "blobSha": "b9ae3040d5340f40616cee1fd09fc715d6c99da5",
+            "line": 20
+          }
+        },
+        {
+          "kind": "REFERENCE",
+          "text": "Rom 1:1-6",
+          "source": {
+            "path": "Sancti/12-24.txt",
+            "blobSha": "b9ae3040d5340f40616cee1fd09fc715d6c99da5",
+            "line": 21
+          }
+        },
+        {
+          "kind": "TEXT",
+          "text": "Pablo, siervo de Cristo Jesús, llamado a ser apóstol, escogido para el Evangelio de Dios, que fue prometido por sus profetas en las Escrituras Santas y se refiere a su Hijo, nacido de la estirpe de David según la carne, constituido Hijo de Dios en poder según el Espíritu de santidad por la resurrección de entre los muertos: Jesucristo nuestro Señor. Por él hemos recibido la gracia del apostolado, para suscitar la obediencia de la fe entre todos los gentiles, para gloria de su nombre. Entre ellos os encontráis también vosotros, llamados de Jesucristo.",
+          "source": {
+            "path": "Sancti/12-24.txt",
+            "blobSha": "b9ae3040d5340f40616cee1fd09fc715d6c99da5",
+            "line": 22
+          }
+        }
+      ],
+      "status": "EDITORIAL_DRAFT",
+      "runtimeAllowed": false
+    },
+    {
+      "date": "2026-12-24",
+      "fi": 0,
+      "id": "GRADUAL.1",
+      "packetPath": "005e5/vigil-proper-review.json",
+      "donorSha256": "1b840f37da6d107b9d0440527316b05e9f310327f2a0024132b687e827f662cd",
+      "original": "Exod 16:6-7\nHoy sabréis que viene el Señor a salvarnos; mañana veréis su gloria.\nPs 79:2-3\nTú, que gobiernas a Israel, atiende; tú, que guías a José como a una ovejuela; tú que estás sentado sobre Querubines, manifestate a Efraím, Bejamín y Manasés.",
+      "proposed": "Exod 16:6-7\nHoy sabréis que viene el Señor a salvarnos; mañana veréis su gloria.\nPs 79:2-3\nTú, que gobiernas a Israel, atiende; tú, que guías a José como a una ovejuela; tú que estás sentado sobre Querubines, manifiéstate a Efraím, Benjamín y Manasés.",
+      "edits": [
+        [
+          "manifestate",
+          "manifiéstate"
+        ],
+        [
+          "Bejamín",
+          "Benjamín"
+        ]
+      ],
+      "note": "Transcription correction.",
+      "source": [
+        {
+          "kind": "REFERENCE",
+          "text": "Exod 16:6-7",
+          "source": {
+            "path": "Sancti/12-24.txt",
+            "blobSha": "b9ae3040d5340f40616cee1fd09fc715d6c99da5",
+            "line": 25
+          }
+        },
+        {
+          "kind": "TEXT",
+          "text": "Hoy sabréis que viene el Señor a salvarnos; mañana veréis su gloria.",
+          "source": {
+            "path": "Sancti/12-24.txt",
+            "blobSha": "b9ae3040d5340f40616cee1fd09fc715d6c99da5",
+            "line": 26
+          }
+        },
+        {
+          "kind": "REFERENCE",
+          "text": "Ps 79:2-3",
+          "source": {
+            "path": "Sancti/12-24.txt",
+            "blobSha": "b9ae3040d5340f40616cee1fd09fc715d6c99da5",
+            "line": 27
+          }
+        },
+        {
+          "kind": "TEXT",
+          "text": "Tú, que gobiernas a Israel, atiende; tú, que guías a José como a una ovejuela; tú que estás sentado sobre Querubines, manifestate a Efraím, Bejamín y Manasés.",
+          "source": {
+            "path": "Sancti/12-24.txt",
+            "blobSha": "b9ae3040d5340f40616cee1fd09fc715d6c99da5",
+            "line": 28
+          }
+        }
+      ],
+      "status": "EDITORIAL_DRAFT",
+      "runtimeAllowed": false
+    },
+    {
+      "date": "2026-12-16",
+      "fi": 0,
+      "id": "COLLECT_SET.1",
+      "packetPath": "005e6/ember-proper-review.json",
+      "donorSha256": "a8337c9cb9c88cfae1ab7aa6b57bb34ef03b38c4a1a9fddd0e9addd3176bc6b1",
+      "original": "Te suplicamos, Dios todopoderoso, nos concedas que la solemnidad venidera de nuestra redención, nos confiera los consuelos de la vida presente y nos conceda el premio de la eterna bienaventuranza.\nPor nuestro Señor Jesucristo, tu Hijo, que vive y reina contigo en la unidad del Espíritu Santo, Dios, por todos los siglos de los siglos.",
+      "proposed": "Te suplicamos, Dios todopoderoso, nos concedas que la solemnidad venidera de nuestra redención, nos confiera los auxilios de la vida presente y nos conceda el premio de la eterna bienaventuranza.\nPor nuestro Señor Jesucristo, tu Hijo, que vive y reina contigo en la unidad del Espíritu Santo, Dios, por todos los siglos de los siglos.",
+      "edits": [
+        [
+          "los consuelos de la vida presente",
+          "los auxilios de la vida presente"
+        ]
+      ],
+      "note": "Subsídia; retain full ending and separate Amen.",
+      "source": [
+        {
+          "kind": "TEXT",
+          "text": "Te suplicamos, Dios todopoderoso, nos concedas que la solemnidad venidera de nuestra redención, nos confiera los consuelos de la vida presente y nos conceda el premio de la eterna bienaventuranza.",
+          "source": {
+            "path": "Tempora/Adv3-3.txt",
+            "blobSha": "ef30092a22938a7ec4384165513efa5eaf7c4d5e",
+            "line": 28
+          }
+        },
+        {
+          "kind": "TEXT",
+          "text": "Por nuestro Señor Jesucristo, tu Hijo, que vive y reina contigo en la unidad del Espíritu Santo, Dios, por todos los siglos de los siglos.",
+          "source": {
+            "path": "Ordo/Prayers.txt",
+            "blobSha": "3809acbf1dfc81df9b73ae9eb06083a8e6e1eead",
+            "line": 104
+          }
+        }
+      ],
+      "status": "EDITORIAL_DRAFT",
+      "runtimeAllowed": false
+    },
+    {
+      "date": "2026-12-16",
+      "fi": 0,
+      "id": "GRADUAL.1",
+      "packetPath": "005e6/ember-proper-review.json",
+      "donorSha256": "a8337c9cb9c88cfae1ab7aa6b57bb34ef03b38c4a1a9fddd0e9addd3176bc6b1",
+      "original": "Ps 144:18, 21\nEl Señor esta cerca de los que le invocan; de los que le imploran con sinceridad.\nMi boca publique las alabanzas del Señor; y toda carne bendiga su nombre.",
+      "proposed": "Ps 144:18, 21\nEl Señor está cerca de todos los que le invocan; de todos los que le invocan de verdad.\nMi boca publique las alabanzas del Señor; y toda carne bendiga su santo nombre.",
+      "edits": [
+        [
+          "El Señor esta cerca de los que le invocan; de los que le imploran con sinceridad.",
+          "El Señor está cerca de todos los que le invocan; de todos los que le invocan de verdad."
+        ],
+        [
+          "bendiga su nombre",
+          "bendiga su santo nombre"
+        ]
+      ],
+      "note": "Restore omnibus and sanctum.",
+      "source": [
+        {
+          "kind": "REFERENCE",
+          "text": "Ps 144:18, 21",
+          "source": {
+            "path": "Tempora/Adv3-3.txt",
+            "blobSha": "ef30092a22938a7ec4384165513efa5eaf7c4d5e",
+            "line": 37
+          }
+        },
+        {
+          "kind": "TEXT",
+          "text": "El Señor esta cerca de los que le invocan; de los que le imploran con sinceridad.",
+          "source": {
+            "path": "Tempora/Adv3-3.txt",
+            "blobSha": "ef30092a22938a7ec4384165513efa5eaf7c4d5e",
+            "line": 38
+          }
+        },
+        {
+          "kind": "TEXT",
+          "text": "Mi boca publique las alabanzas del Señor; y toda carne bendiga su nombre.",
+          "source": {
+            "path": "Tempora/Adv3-3.txt",
+            "blobSha": "ef30092a22938a7ec4384165513efa5eaf7c4d5e",
+            "line": 39
+          }
+        }
+      ],
+      "status": "EDITORIAL_DRAFT",
+      "runtimeAllowed": false
+    },
+    {
+      "date": "2026-12-16",
+      "fi": 0,
+      "id": "SECRET_SET.1",
+      "packetPath": "005e6/ember-proper-review.json",
+      "donorSha256": "a8337c9cb9c88cfae1ab7aa6b57bb34ef03b38c4a1a9fddd0e9addd3176bc6b1",
+      "original": "Te pedimos, Señor, que te sean gratos nuestros ayunos: los cuales, expiándonos, nos hagan dignos de tu gracia y de las promesas eternas.\nPor nuestro Señor Jesucristo, tu Hijo, que vive y reina contigo en la unidad del Espíritu Santo, Dios, por todos los siglos de los siglos.\nAmén.",
+      "proposed": "Te pedimos, Señor, que te sean gratos nuestros ayunos: los cuales, expiándonos, nos hagan dignos de tu gracia y nos conduzcan a las promesas eternas.\nPor nuestro Señor Jesucristo, tu Hijo, que vive y reina contigo en la unidad del Espíritu Santo, Dios, por todos los siglos de los siglos.\nAmén.",
+      "edits": [
+        [
+          "y de las promesas eternas",
+          "y nos conduzcan a las promesas eternas"
+        ]
+      ],
+      "note": "Restore perdúcant; preserve full first quiet Secret including its Amen.",
+      "source": [
+        {
+          "kind": "TEXT",
+          "text": "Te pedimos, Señor, que te sean gratos nuestros ayunos: los cuales, expiándonos, nos hagan dignos de tu gracia y de las promesas eternas.",
+          "source": {
+            "path": "Tempora/Adv3-3.txt",
+            "blobSha": "ef30092a22938a7ec4384165513efa5eaf7c4d5e",
+            "line": 51
+          }
+        },
+        {
+          "kind": "TEXT",
+          "text": "Por nuestro Señor Jesucristo, tu Hijo, que vive y reina contigo en la unidad del Espíritu Santo, Dios, por todos los siglos de los siglos.",
+          "source": {
+            "path": "Ordo/Prayers.txt",
+            "blobSha": "3809acbf1dfc81df9b73ae9eb06083a8e6e1eead",
+            "line": 104
+          }
+        },
+        {
+          "kind": "RESPONSE",
+          "text": "Amén.",
+          "source": {
+            "path": "Ordo/Prayers.txt",
+            "blobSha": "3809acbf1dfc81df9b73ae9eb06083a8e6e1eead",
+            "line": 105
+          }
+        }
+      ],
+      "status": "EDITORIAL_DRAFT",
+      "runtimeAllowed": false
+    },
+    {
+      "date": "2026-12-16",
+      "fi": 0,
+      "id": "POSTCOMMUNION_SET.1",
+      "packetPath": "005e6/ember-proper-review.json",
+      "donorSha256": "a8337c9cb9c88cfae1ab7aa6b57bb34ef03b38c4a1a9fddd0e9addd3176bc6b1",
+      "original": "Satisfechos, Señor, con el don de tu salvación, te rogamos humildemente que quienes nos alegramos de haberle recibido y nos renovemos por efecto de él.\nPor nuestro Señor Jesucristo, tu Hijo, que vive y reina contigo en la unidad del Espíritu Santo, Dios, por todos los siglos de los siglos.",
+      "proposed": "Satisfechos, Señor, con el don de tu salvación, te rogamos humildemente que, así como nos alegramos de haberlo gustado, nos renovemos por su efecto.\nPor nuestro Señor Jesucristo, tu Hijo, que vive y reina contigo en la unidad del Espíritu Santo, Dios, por todos los siglos de los siglos.",
+      "edits": [
+        [
+          "que quienes nos alegramos de haberle recibido y nos renovemos por efecto de él.",
+          "que, así como nos alegramos de haberlo gustado, nos renovemos por su efecto."
+        ]
+      ],
+      "note": "Repair malformed syntax and restore gustu/efféctu.",
+      "source": [
+        {
+          "kind": "TEXT",
+          "text": "Satisfechos, Señor, con el don de tu salvación, te rogamos humildemente que quienes nos alegramos de haberle recibido y nos renovemos por efecto de él.",
+          "source": {
+            "path": "Tempora/Adv3-3.txt",
+            "blobSha": "ef30092a22938a7ec4384165513efa5eaf7c4d5e",
+            "line": 59
+          }
+        },
+        {
+          "kind": "TEXT",
+          "text": "Por nuestro Señor Jesucristo, tu Hijo, que vive y reina contigo en la unidad del Espíritu Santo, Dios, por todos los siglos de los siglos.",
+          "source": {
+            "path": "Ordo/Prayers.txt",
+            "blobSha": "3809acbf1dfc81df9b73ae9eb06083a8e6e1eead",
+            "line": 104
+          }
+        }
+      ],
+      "status": "EDITORIAL_DRAFT",
+      "runtimeAllowed": false
+    },
+    {
+      "date": "2026-12-18",
+      "fi": 0,
+      "id": "COLLECT_SET.1",
+      "packetPath": "005e6/ember-proper-review.json",
+      "donorSha256": "23b2de7290fc0c2453e18e4ec444a754cd08a021e6d378b367f85314eab1d927",
+      "original": "Te suplicamos, Señor, que hagas ostentación de tu poder y vengas, a fin de que aquellos que confían en tu piedad sean liberados de toda adversidad.\nTú que vives y reinas con el Padre en la unidad del Espíritu Santo y eres Dios por los siglos de los siglos.",
+      "proposed": "Te suplicamos, Señor, que hagas ostentación de tu poder y vengas, a fin de que aquellos que confían en tu piedad sean prontamente liberados de toda adversidad.\nTú que vives y reinas con el Padre en la unidad del Espíritu Santo y eres Dios por los siglos de los siglos.",
+      "edits": [
+        [
+          "sean liberados de toda adversidad",
+          "sean prontamente liberados de toda adversidad"
+        ]
+      ],
+      "note": "Restore cítius.",
+      "source": [
+        {
+          "kind": "TEXT",
+          "text": "Te suplicamos, Señor, que hagas ostentación de tu poder y vengas, a fin de que aquellos que confían en tu piedad sean liberados de toda adversidad.",
+          "source": {
+            "path": "Tempora/Adv3-5.txt",
+            "blobSha": "a807dfed414ada00740aa8d3b72343338a41e7c5",
+            "line": 13
+          }
+        },
+        {
+          "kind": "TEXT",
+          "text": "Tú que vives y reinas con el Padre en la unidad del Espíritu Santo y eres Dios por los siglos de los siglos.",
+          "source": {
+            "path": "Ordo/Prayers.txt",
+            "blobSha": "3809acbf1dfc81df9b73ae9eb06083a8e6e1eead",
+            "line": 124
+          }
+        }
+      ],
+      "status": "EDITORIAL_DRAFT",
+      "runtimeAllowed": false
+    },
+    {
+      "date": "2026-12-18",
+      "fi": 0,
+      "id": "POSTCOMMUNION_SET.1",
+      "packetPath": "005e6/ember-proper-review.json",
+      "donorSha256": "23b2de7290fc0c2453e18e4ec444a754cd08a021e6d378b367f85314eab1d927",
+      "original": "Fortifíquenos, oh Señor, la santa libación de tu sacramento: y purificados de nuestros antiguos pecados, haz que podamos unirnos al misterio de la salvación.\nPor nuestro Señor Jesucristo, tu Hijo, que vive y reina contigo en la unidad del Espíritu Santo, Dios, por todos los siglos de los siglos.",
+      "proposed": "Renuévenos, oh Señor, la santa libación de tu sacramento: y purificados de nuestra antigua condición, haz que entremos en la participación del misterio de la salvación.\nPor nuestro Señor Jesucristo, tu Hijo, que vive y reina contigo en la unidad del Espíritu Santo, Dios, por todos los siglos de los siglos.",
+      "edits": [
+        [
+          "Fortifíquenos",
+          "Renuévenos"
+        ],
+        [
+          "de nuestros antiguos pecados",
+          "de nuestra antigua condición"
+        ],
+        [
+          "haz que podamos unirnos al misterio de la salvación",
+          "haz que entremos en la participación del misterio de la salvación"
+        ]
+      ],
+      "note": "Editorial correspondence to restáuret, vetustáte, transíre consórtium.",
+      "source": [
+        {
+          "kind": "TEXT",
+          "text": "Fortifíquenos, oh Señor, la santa libación de tu sacramento: y purificados de nuestros antiguos pecados, haz que podamos unirnos al misterio de la salvación.",
+          "source": {
+            "path": "Tempora/Adv3-5.txt",
+            "blobSha": "a807dfed414ada00740aa8d3b72343338a41e7c5",
+            "line": 40
+          }
+        },
+        {
+          "kind": "TEXT",
+          "text": "Por nuestro Señor Jesucristo, tu Hijo, que vive y reina contigo en la unidad del Espíritu Santo, Dios, por todos los siglos de los siglos.",
+          "source": {
+            "path": "Ordo/Prayers.txt",
+            "blobSha": "3809acbf1dfc81df9b73ae9eb06083a8e6e1eead",
+            "line": 104
+          }
+        }
+      ],
+      "status": "EDITORIAL_DRAFT",
+      "runtimeAllowed": false
+    },
+    {
+      "date": "2026-12-19",
+      "fi": 0,
+      "id": "COLLECT_SET.1",
+      "packetPath": "005e6/ember-proper-review.json",
+      "donorSha256": "bbb410128ff2ed9de75745f5eb151c6cf9bf0a7574a7f4863a1758d58e326349",
+      "original": "Oh Dios, que conoces que nuestra aflicción proviene de nuestras maldades; concédenos propicio: que con tu venida quedemos consolados.\nTú que vives y reinas con el Padre en la unidad del Espíritu Santo y eres Dios por los siglos de los siglos.",
+      "proposed": "Oh Dios, que conoces que nuestra aflicción proviene de nuestras maldades; concédenos propicio: que con tu visita quedemos consolados.\nTú que vives y reinas con el Padre en la unidad del Espíritu Santo y eres Dios por los siglos de los siglos.",
+      "edits": [
+        [
+          "con tu venida",
+          "con tu visita"
+        ]
+      ],
+      "note": "Visitatióne.",
+      "source": [
+        {
+          "kind": "TEXT",
+          "text": "Oh Dios, que conoces que nuestra aflicción proviene de nuestras maldades; concédenos propicio: que con tu venida quedemos consolados.",
+          "source": {
+            "path": "Tempora/Adv3-6.txt",
+            "blobSha": "a5b82626c53de7008af24ab80f1efd8f94548485",
+            "line": 85
+          }
+        },
+        {
+          "kind": "TEXT",
+          "text": "Tú que vives y reinas con el Padre en la unidad del Espíritu Santo y eres Dios por los siglos de los siglos.",
+          "source": {
+            "path": "Ordo/Prayers.txt",
+            "blobSha": "3809acbf1dfc81df9b73ae9eb06083a8e6e1eead",
+            "line": 124
+          }
+        }
+      ],
+      "status": "EDITORIAL_DRAFT",
+      "runtimeAllowed": false
+    },
+    {
+      "date": "2026-12-19",
+      "fi": 0,
+      "id": "SECRET_SET.1",
+      "packetPath": "005e6/ember-proper-review.json",
+      "donorSha256": "bbb410128ff2ed9de75745f5eb151c6cf9bf0a7574a7f4863a1758d58e326349",
+      "original": "Te pedimos, Señor, que mires benigno nuestros sacrificios presentes, a fin de que provechen a nuestra devoción y a nuestra salvación.\nPor nuestro Señor Jesucristo, tu Hijo, que vive y reina contigo en la unidad del Espíritu Santo, Dios,",
+      "proposed": "Te pedimos, Señor, que mires propicio estos sacrificios, a fin de que provechen a nuestra devoción y a nuestra salvación.\nPor nuestro Señor Jesucristo, tu Hijo, que vive y reina contigo en la unidad del Espíritu Santo, Dios,",
+      "edits": [
+        [
+          "mires benigno nuestros sacrificios presentes",
+          "mires propicio estos sacrificios"
+        ]
+      ],
+      "note": "Placátus inténde; keep public ending separate.",
+      "source": [
+        {
+          "kind": "TEXT",
+          "text": "Te pedimos, Señor, que mires benigno nuestros sacrificios presentes, a fin de que provechen a nuestra devoción y a nuestra salvación.",
+          "source": {
+            "path": "Tempora/Adv3-6.txt",
+            "blobSha": "a5b82626c53de7008af24ab80f1efd8f94548485",
+            "line": 109
+          }
+        },
+        {
+          "kind": "TEXT",
+          "text": "Por nuestro Señor Jesucristo, tu Hijo, que vive y reina contigo en la unidad del Espíritu Santo, Dios,",
+          "source": {
+            "path": "Ordo/Prayers.txt",
+            "blobSha": "3809acbf1dfc81df9b73ae9eb06083a8e6e1eead",
+            "line": 104
+          }
+        }
+      ],
+      "status": "EDITORIAL_DRAFT",
+      "runtimeAllowed": false
+    },
+    {
+      "date": "2026-12-19",
+      "fi": 0,
+      "id": "COMMUNION.1",
+      "packetPath": "005e6/ember-proper-review.json",
+      "donorSha256": "bbb410128ff2ed9de75745f5eb151c6cf9bf0a7574a7f4863a1758d58e326349",
+      "original": "Ps 18:6-7\nSalta como gigante a corres su carrera: sale de una extremidad del cielo, y corre hasta la otra extremidad del mismo.",
+      "proposed": "Ps 18:6-7\nSalta como gigante a correr su carrera: sale de una extremidad del cielo, y corre hasta la otra extremidad del mismo.",
+      "edits": [
+        [
+          "a corres su carrera",
+          "a correr su carrera"
+        ]
+      ],
+      "note": "Correct source typo.",
+      "source": [
+        {
+          "kind": "REFERENCE",
+          "text": "Ps 18:6-7",
+          "source": {
+            "path": "Tempora/Adv3-6.txt",
+            "blobSha": "a5b82626c53de7008af24ab80f1efd8f94548485",
+            "line": 113
+          }
+        },
+        {
+          "kind": "TEXT",
+          "text": "Salta como gigante a corres su carrera: sale de una extremidad del cielo, y corre hasta la otra extremidad del mismo.",
+          "source": {
+            "path": "Tempora/Adv3-6.txt",
+            "blobSha": "a5b82626c53de7008af24ab80f1efd8f94548485",
+            "line": 114
+          }
+        }
+      ],
+      "status": "EDITORIAL_DRAFT",
+      "runtimeAllowed": false
+    },
+    {
+      "date": "2026-12-19",
+      "fi": 0,
+      "id": "POSTCOMMUNION_SET.1",
+      "packetPath": "005e6/ember-proper-review.json",
+      "donorSha256": "bbb410128ff2ed9de75745f5eb151c6cf9bf0a7574a7f4863a1758d58e326349",
+      "original": "Te suplicamos, oh Señor, Dios nuestro que los sacrosantos misterios que en apoyo de nuestra reparación instituiste, nos sirvan de remedio de los males presentes y futuros.\nPor nuestro Señor Jesucristo, tu Hijo, que vive y reina contigo en la unidad del Espíritu Santo, Dios, por todos los siglos de los siglos.",
+      "proposed": "Te suplicamos, oh Señor, Dios nuestro que los sacrosantos misterios que en apoyo de nuestra reparación instituiste, nos sirvan de remedio presente y futuro.\nPor nuestro Señor Jesucristo, tu Hijo, que vive y reina contigo en la unidad del Espíritu Santo, Dios, por todos los siglos de los siglos.",
+      "edits": [
+        [
+          "nos sirvan de remedio de los males presentes y futuros",
+          "nos sirvan de remedio presente y futuro"
+        ]
+      ],
+      "note": "Closer to præsens nobis remédium et futúrum.",
+      "source": [
+        {
+          "kind": "TEXT",
+          "text": "Te suplicamos, oh Señor, Dios nuestro que los sacrosantos misterios que en apoyo de nuestra reparación instituiste, nos sirvan de remedio de los males presentes y futuros.",
+          "source": {
+            "path": "Tempora/Adv3-6.txt",
+            "blobSha": "a5b82626c53de7008af24ab80f1efd8f94548485",
+            "line": 117
+          }
+        },
+        {
+          "kind": "TEXT",
+          "text": "Por nuestro Señor Jesucristo, tu Hijo, que vive y reina contigo en la unidad del Espíritu Santo, Dios, por todos los siglos de los siglos.",
+          "source": {
+            "path": "Ordo/Prayers.txt",
+            "blobSha": "3809acbf1dfc81df9b73ae9eb06083a8e6e1eead",
+            "line": 104
+          }
+        }
+      ],
+      "status": "EDITORIAL_DRAFT",
+      "runtimeAllowed": false
+    }
+  ],
+  "held": [
+    {
+      "date": "2026-12-20",
+      "fi": 0,
+      "id": "PREFACE.1",
+      "reason": "Donor explicitly reports expected TRINITATE / actual COMMUNIS. Neither source selected by localisation.",
+      "runtimeAllowed": false
+    },
+    {
+      "date": "2026-12-20",
+      "fi": 0,
+      "id": "COMMUNION.1",
+      "reason": "Latin C10a path absent in pinned tree; donor text exists but alias not independently resolved.",
+      "runtimeAllowed": false
+    },
+    {
+      "date": "2026-12-24",
+      "fi": 0,
+      "id": "PREFACE.1",
+      "reason": [
+        "CANONICAL_PREFACE_WITHHELD: source comparison only, not a selection."
+      ],
+      "runtimeAllowed": false
+    },
+    {
+      "date": "2026-12-16",
+      "fi": 0,
+      "id": "COLLECT_SET.2",
+      "reason": [
+        "es:EUSEBIUS_COMMON_C2-1_UNAVAILABLE",
+        "la:EUSEBIUS_COMMON_C2-1_UNAVAILABLE"
+      ],
+      "runtimeAllowed": false
+    },
+    {
+      "date": "2026-12-16",
+      "fi": 0,
+      "id": "SECRET_SET.2",
+      "reason": [
+        "es:EUSEBIUS_COMMON_C2-1_UNAVAILABLE",
+        "la:EUSEBIUS_COMMON_C2-1_UNAVAILABLE"
+      ],
+      "runtimeAllowed": false
+    },
+    {
+      "date": "2026-12-16",
+      "fi": 0,
+      "id": "COMMUNION.1",
+      "reason": [
+        "la:MISSING_SOURCE:Commune/C10a.txt"
+      ],
+      "runtimeAllowed": false
+    },
+    {
+      "date": "2026-12-16",
+      "fi": 0,
+      "id": "POSTCOMMUNION_SET.2",
+      "reason": [
+        "es:EUSEBIUS_COMMON_C2-1_UNAVAILABLE",
+        "la:EUSEBIUS_COMMON_C2-1_UNAVAILABLE"
+      ],
+      "runtimeAllowed": false
+    },
+    {
+      "date": "2026-12-18",
+      "fi": 0,
+      "id": "SECRET_SET.1",
+      "reason": [
+        "Exact revision has no Spanish Secret; newer witness may not be substituted automatically.",
+        "DOXOLOGY_AND_PRAYER_WORDING_REVIEW",
+        "es:NONUNIQUE_SECTION:Tempora/Adv3-5.txt:Secreta",
+        "la:MISSING_SOURCE:Commune/C2.txt"
+      ],
+      "runtimeAllowed": false
+    }
+  ],
+  "summary": {
+    "baselineHeld": 36,
+    "priorEndingOnly": 12,
+    "newDrafts": 16,
+    "residual": 8
+  }
+}
