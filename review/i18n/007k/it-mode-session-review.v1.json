@@ -1,0 +1,511 @@
+{
+  "schema": "AO_IT_MODE_SESSION_REVIEW_V1",
+  "productionApproved": false,
+  "readerLaunchAllowed": false,
+  "execution": "Original makeResolvedMass, compileMassPlan and reader-mode-switch in isolated V8 with 007I Italian source patch. No browser mounting.",
+  "pins": {
+    "bundles": [
+      "2096bc6a95e3fc9ecb760c87c9dc51515463328e",
+      "b398e8f0ddb89949ae685dea415e62894ece55ba",
+      "ea70bb314ec7d0a5dfc42f81c516a13c9f2f07ab",
+      "55e23cc9f7c02cf308112a51e39397a890048847",
+      "2aa77e87d568c1726e56580848fdbcf67c85267e"
+    ],
+    "review": {
+      "007h/advent-iii-resolver-batch-b.json": "83d0424cd924f535e9e886704845a9136530a47f",
+      "007h/it-advent-iii-resolved-propers.v1.json": "8cbacc93eb8ee5f06a26e6759dde3dad75b2111c",
+      "007i/it-gaudete-preface-repair.v1.json": "e3e7cfa6b1ae9f7371c401bea58339bcfe118afb",
+      "007d/it-ordinary-editorial.v1.json": "ea53689d993d4edfcdeaa3cd8318ad955d5da37e",
+      "007d/it-ordinary-variants.v1.json": "6db741810af2437a9b778f3e306ecc06d5234582",
+      "007i/it-native-reader-review.mjs": "db339c0248ebe2fc8b5ef8d7133934b22e2d0f73",
+      "007i/it-native-reader-qualification-logic.mjs": "bd51beff113ea98a1e4d70b9f0ae4f089ff9af89",
+      "007j/it-visible-session-review.mjs": "c574459829f811ad1ceee4fdd7b97fceab3acd54"
+    },
+    "extra": [
+      [
+        "src/mass/reader-holy-thursday-canon.js",
+        "7700b12e80f86e7a4238822f21172fb27048a944"
+      ],
+      [
+        "src/mass/reader-holy-thursday-mandatum.js",
+        "4383eaed1e76a8df198153f52d1b51f3a1c523c0"
+      ],
+      [
+        "src/mass/reader-holy-thursday-mandatum-events.js",
+        "2337b4134f5d533d903222cc3c328096d05f82e2"
+      ],
+      [
+        "src/mass/session-engine.js",
+        "e9e7597b8271b024996df5d4be80d3aac5138719"
+      ],
+      [
+        "src/mass/form-lifecycle.js",
+        "16895005d7947b79a092887007b6797dce5bd07b"
+      ],
+      [
+        "src/mass/reader-mode-switch.js",
+        "fe31ee365d2d6071dd99bd66f9f8a10592b86e4a"
+      ],
+      [
+        "src/mass/reader-live-direct-curated.js",
+        "ec558eece3ca01a29ea6dfd914fff386b497f463"
+      ],
+      [
+        "src/mass/reader-posture-profile.js",
+        "aa0bd7c9bf272229fd550233757540352144018f"
+      ],
+      [
+        "src/mass/reader-requiem-choir-posture.js",
+        "ebe26172bb207aa7e4df5390929670351986c2df"
+      ]
+    ]
+  },
+  "checks": 2166,
+  "rows": [
+    {
+      "date": "2026-12-13",
+      "form": "LOW",
+      "live": 65,
+      "visibleLive": 60,
+      "missal": 66,
+      "visibleMissal": 65,
+      "anchors": 240,
+      "optionalConfiteorInMissal": true,
+      "plan": {
+        "form": "LOW",
+        "incenseEnabled": false,
+        "gloriaPresent": false,
+        "sequencePresent": false,
+        "credoPresent": true,
+        "chantSetting": "GREGORIAN",
+        "faithfulCommunicantsPresent": true,
+        "oratioSuperPopulumPresent": false,
+        "blessingAllowed": true,
+        "normalLastGospel": true
+      },
+      "legacySimple": "LIVE"
+    },
+    {
+      "date": "2026-12-13",
+      "form": "MISSA_CANTATA_INCENSE",
+      "live": 65,
+      "visibleLive": 61,
+      "missal": 67,
+      "visibleMissal": 66,
+      "anchors": 247,
+      "optionalConfiteorInMissal": true,
+      "plan": null,
+      "legacySimple": "LIVE"
+    },
+    {
+      "date": "2026-12-13",
+      "form": "SOLEMN",
+      "live": 65,
+      "visibleLive": 61,
+      "missal": 67,
+      "visibleMissal": 66,
+      "anchors": 247,
+      "optionalConfiteorInMissal": true,
+      "plan": {
+        "form": "SOLEMN",
+        "incenseEnabled": true,
+        "gloriaPresent": false,
+        "sequencePresent": false,
+        "credoPresent": true,
+        "chantSetting": "GREGORIAN",
+        "faithfulCommunicantsPresent": true,
+        "oratioSuperPopulumPresent": false,
+        "blessingAllowed": true,
+        "normalLastGospel": true
+      },
+      "legacySimple": "LIVE"
+    },
+    {
+      "date": "2026-12-14",
+      "form": "LOW",
+      "live": 65,
+      "visibleLive": 56,
+      "missal": 66,
+      "visibleMissal": 64,
+      "anchors": 223,
+      "optionalConfiteorInMissal": true,
+      "plan": {
+        "form": "LOW",
+        "incenseEnabled": false,
+        "gloriaPresent": false,
+        "sequencePresent": false,
+        "credoPresent": false,
+        "chantSetting": "GREGORIAN",
+        "faithfulCommunicantsPresent": true,
+        "oratioSuperPopulumPresent": false,
+        "blessingAllowed": true,
+        "normalLastGospel": true
+      },
+      "legacySimple": "LIVE"
+    },
+    {
+      "date": "2026-12-14",
+      "form": "MISSA_CANTATA_INCENSE",
+      "live": 65,
+      "visibleLive": 57,
+      "missal": 67,
+      "visibleMissal": 65,
+      "anchors": 230,
+      "optionalConfiteorInMissal": true,
+      "plan": null,
+      "legacySimple": "LIVE"
+    },
+    {
+      "date": "2026-12-14",
+      "form": "SOLEMN",
+      "live": 65,
+      "visibleLive": 57,
+      "missal": 67,
+      "visibleMissal": 65,
+      "anchors": 230,
+      "optionalConfiteorInMissal": true,
+      "plan": {
+        "form": "SOLEMN",
+        "incenseEnabled": true,
+        "gloriaPresent": false,
+        "sequencePresent": false,
+        "credoPresent": false,
+        "chantSetting": "GREGORIAN",
+        "faithfulCommunicantsPresent": true,
+        "oratioSuperPopulumPresent": false,
+        "blessingAllowed": true,
+        "normalLastGospel": true
+      },
+      "legacySimple": "LIVE"
+    },
+    {
+      "date": "2026-12-15",
+      "form": "LOW",
+      "live": 65,
+      "visibleLive": 56,
+      "missal": 66,
+      "visibleMissal": 64,
+      "anchors": 223,
+      "optionalConfiteorInMissal": true,
+      "plan": {
+        "form": "LOW",
+        "incenseEnabled": false,
+        "gloriaPresent": false,
+        "sequencePresent": false,
+        "credoPresent": false,
+        "chantSetting": "GREGORIAN",
+        "faithfulCommunicantsPresent": true,
+        "oratioSuperPopulumPresent": false,
+        "blessingAllowed": true,
+        "normalLastGospel": true
+      },
+      "legacySimple": "LIVE"
+    },
+    {
+      "date": "2026-12-15",
+      "form": "MISSA_CANTATA_INCENSE",
+      "live": 65,
+      "visibleLive": 57,
+      "missal": 67,
+      "visibleMissal": 65,
+      "anchors": 230,
+      "optionalConfiteorInMissal": true,
+      "plan": null,
+      "legacySimple": "LIVE"
+    },
+    {
+      "date": "2026-12-15",
+      "form": "SOLEMN",
+      "live": 65,
+      "visibleLive": 57,
+      "missal": 67,
+      "visibleMissal": 65,
+      "anchors": 230,
+      "optionalConfiteorInMissal": true,
+      "plan": {
+        "form": "SOLEMN",
+        "incenseEnabled": true,
+        "gloriaPresent": false,
+        "sequencePresent": false,
+        "credoPresent": false,
+        "chantSetting": "GREGORIAN",
+        "faithfulCommunicantsPresent": true,
+        "oratioSuperPopulumPresent": false,
+        "blessingAllowed": true,
+        "normalLastGospel": true
+      },
+      "legacySimple": "LIVE"
+    }
+  ],
+  "faults": [],
+  "missalTitles": [
+    [
+      "AO.MISSAL.001.1",
+      "In nomine Patris"
+    ],
+    [
+      "AO.MISSAL.001.2",
+      "Confiteor — Celebrant"
+    ],
+    [
+      "AO.MISSAL.001.3",
+      "Confiteor — Ministers / People"
+    ],
+    [
+      "AO.MISSAL.001.4",
+      "Versicles before the Ascent"
+    ],
+    [
+      "AO.MISSAL.001.5",
+      "Ab illo benedicaris · Incensation"
+    ],
+    [
+      "AO.CARD.002",
+      "Kyrie"
+    ],
+    [
+      "AO.CARD.003",
+      "Gloria"
+    ],
+    [
+      "AO.MISSAL.004.1",
+      "Dominus vobiscum — before Collect"
+    ],
+    [
+      "AO.MISSAL.004.2",
+      "Collect"
+    ],
+    [
+      "AO.CARD.005",
+      "Epistle / Lesson"
+    ],
+    [
+      "AO.MISSAL.006.1",
+      "Gradual"
+    ],
+    [
+      "AO.MISSAL.007.1",
+      "Munda cor meum"
+    ],
+    [
+      "AO.MISSAL.007.2",
+      "Dominus vobiscum — Gospel"
+    ],
+    [
+      "AO.CARD.008",
+      "Sermon / Homily"
+    ],
+    [
+      "AO.CARD.009",
+      "Credo"
+    ],
+    [
+      "AO.MISSAL.010.1",
+      "Dominus vobiscum — Offertory"
+    ],
+    [
+      "AO.MISSAL.010.2",
+      "Suscipe, sancte Pater"
+    ],
+    [
+      "AO.MISSAL.010.3",
+      "Deus, qui humanae substantiae"
+    ],
+    [
+      "AO.MISSAL.010.4",
+      "Offerimus tibi, Domine"
+    ],
+    [
+      "AO.MISSAL.010.5",
+      "In spiritu humilitatis"
+    ],
+    [
+      "AO.MISSAL.010.7",
+      "Lavabo inter innocentes (Psalm 25)"
+    ],
+    [
+      "AO.MISSAL.010.8",
+      "Suscipe, sancta Trinitas"
+    ],
+    [
+      "AO.MISSAL.011.1",
+      "Orate, fratres"
+    ],
+    [
+      "AO.MISSAL.011.2",
+      "Secret"
+    ],
+    [
+      "AO.MISSAL.012.1",
+      "Dominus vobiscum — Preface"
+    ],
+    [
+      "AO.MISSAL.012.2",
+      "Preface"
+    ],
+    [
+      "AO.CARD.013",
+      "Sanctus · Benedictus"
+    ],
+    [
+      "AO.MISSAL.014.1",
+      "Te igitur"
+    ],
+    [
+      "AO.MISSAL.014.2",
+      "Memento, Domine — Living"
+    ],
+    [
+      "AO.MISSAL.014.3",
+      "Communicantes"
+    ],
+    [
+      "AO.MISSAL.014.4",
+      "Hanc igitur"
+    ],
+    [
+      "AO.MISSAL.014.5",
+      "Quam oblationem"
+    ],
+    [
+      "AO.CARD.015",
+      "Consecration of the Sacred Host"
+    ],
+    [
+      "AO.CARD.016",
+      "Consecration of the Chalice"
+    ],
+    [
+      "AO.MISSAL.017.1",
+      "Unde et memores"
+    ],
+    [
+      "AO.MISSAL.017.2",
+      "Supra quae"
+    ],
+    [
+      "AO.MISSAL.017.3",
+      "Supplices te rogamus"
+    ],
+    [
+      "AO.MISSAL.017.4",
+      "Memento etiam, Domine — Dead"
+    ],
+    [
+      "AO.MISSAL.017.5",
+      "Nobis quoque peccatoribus"
+    ],
+    [
+      "AO.MISSAL.017.6",
+      "Per quem haec omnia"
+    ],
+    [
+      "AO.MISSAL.018.1",
+      "Per ipsum"
+    ],
+    [
+      "AO.MISSAL.018.2",
+      "Per omnia saecula saeculorum — Canon conclusion"
+    ],
+    [
+      "AO.MISSAL.019.1",
+      "Praeceptis salutaribus moniti"
+    ],
+    [
+      "AO.MISSAL.019.2",
+      "Pater noster"
+    ],
+    [
+      "AO.MISSAL.020.1",
+      "Libera nos"
+    ],
+    [
+      "AO.MISSAL.020.2",
+      "Per omnia saecula saeculorum — Libera nos conclusion"
+    ],
+    [
+      "AO.MISSAL.020.3",
+      "Pax Domini"
+    ],
+    [
+      "AO.CARD.021",
+      "Agnus Dei"
+    ],
+    [
+      "AO.MISSAL.022.1",
+      "Domine Iesu Christe, qui dixisti Apostolis"
+    ],
+    [
+      "AO.MISSAL.022.2",
+      "Panem caelestem accipiam"
+    ],
+    [
+      "AO.MISSAL.022.3",
+      "Domine, non sum dignus — Priest"
+    ],
+    [
+      "AO.MISSAL.023.1",
+      "Communion of the Priest — Sacred Host"
+    ],
+    [
+      "AO.MISSAL.023.2",
+      "Quid retribuam Domino"
+    ],
+    [
+      "AO.MISSAL.023.3",
+      "Communion of the Priest — Precious Blood"
+    ],
+    [
+      "AO.MISSAL.024.1",
+      "Second Confiteor before Communion — local/older custom"
+    ],
+    [
+      "AO.MISSAL.024.2",
+      "Ecce Agnus Dei"
+    ],
+    [
+      "AO.CARD.025",
+      "Communion of the Faithful"
+    ],
+    [
+      "AO.MISSAL.026.1",
+      "Quod ore sumpsimus"
+    ],
+    [
+      "AO.MISSAL.026.2",
+      "Communion"
+    ],
+    [
+      "AO.MISSAL.027.1",
+      "Dominus vobiscum — before Postcommunion"
+    ],
+    [
+      "AO.MISSAL.027.2",
+      "Postcommunion"
+    ],
+    [
+      "AO.CARD.028",
+      "Dismissal"
+    ],
+    [
+      "AO.MISSAL.029.1",
+      "Placeat tibi, sancta Trinitas"
+    ],
+    [
+      "AO.MISSAL.029.2",
+      "Benedicat vos omnipotens Deus"
+    ],
+    [
+      "AO.MISSAL.030.1",
+      "Dominus vobiscum — Last Gospel"
+    ],
+    [
+      "AO.MISSAL.030.2",
+      "In principio erat Verbum · Last Gospel"
+    ],
+    [
+      "AO.MISSAL.010.6",
+      "Per intercessionem beati Michaelis · Incensation"
+    ]
+  ]
+}
