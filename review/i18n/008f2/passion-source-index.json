@@ -1,0 +1,3456 @@
+{
+  "schema": "AO_PL_PASSION_SOURCE_INDEX_V1",
+  "productionApproved": false,
+  "baselineSha256": "3fc024c8db5649f7e17b1ad0f173ed3490d09e723b7d1decb1a06b77c4e16ffe",
+  "source": "DivinumOfficium/divinum-officium",
+  "latinTree": "e4613bb825cf01468604c0806ac19c5a3ef03321",
+  "polishTree": "aa9bba1c4f661ea27c0a003591f91d2b9773c655",
+  "notes": [
+    "Offsets are UTF-16 zero-based within 1-based decoded source lines. Only explicit C/J/S markers indexed. Unmarked initial or continuation prose requires human semantic review, not automatic narrator assignment.",
+    "Revised textual selection is a candidate, not a verified execution of upstream edition macros. All four death pauses located; MT Polish duplicate rubric must become one event. Polish LK heading excluded; PL LK line 87 and JN line 92 continue speech across lines.",
+    "No Polish source text redistributed, no source rights approval, no runtime integration or canonical repair. Source markers do not by themselves identify exact biblical verse boundaries or authorize Schola participation."
+  ],
+  "checks": 834,
+  "records": [
+    {
+      "id": "MT",
+      "day": "Palm Sunday",
+      "date": "2027-03-21",
+      "refs": "Mt 26:36–75; 27:1–60",
+      "death": "Mt 27:50",
+      "la": {
+        "path": "Tempora/Quad6-0.txt",
+        "sha": "9d0de35b80e978aa01d8b194ae7068a7ee14714b",
+        "lines": [
+          237,
+          239
+        ],
+        "pauseLine": 238,
+        "heading": {
+          "path": "Tempora/Quad6-0r.txt",
+          "sha": "7ac44d682046288bdd8265052ddeca1b606c024f",
+          "line": 222
+        },
+        "rows": [
+          {
+            "line": 237,
+            "lengthUtf16": 9276,
+            "markers": [
+              {
+                "role": "J",
+                "offset": 88
+              },
+              {
+                "role": "C",
+                "offset": 130
+              },
+              {
+                "role": "J",
+                "offset": 227
+              },
+              {
+                "role": "C",
+                "offset": 303
+              },
+              {
+                "role": "J",
+                "offset": 372
+              },
+              {
+                "role": "C",
+                "offset": 474
+              },
+              {
+                "role": "J",
+                "offset": 549
+              },
+              {
+                "role": "C",
+                "offset": 696
+              },
+              {
+                "role": "J",
+                "offset": 739
+              },
+              {
+                "role": "C",
+                "offset": 823
+              },
+              {
+                "role": "J",
+                "offset": 1023
+              },
+              {
+                "role": "C",
+                "offset": 1182
+              },
+              {
+                "role": "S",
+                "offset": 1394
+              },
+              {
+                "role": "C",
+                "offset": 1447
+              },
+              {
+                "role": "S",
+                "offset": 1489
+              },
+              {
+                "role": "C",
+                "offset": 1504
+              },
+              {
+                "role": "J",
+                "offset": 1550
+              },
+              {
+                "role": "C",
+                "offset": 1577
+              },
+              {
+                "role": "J",
+                "offset": 1815
+              },
+              {
+                "role": "C",
+                "offset": 2076
+              },
+              {
+                "role": "J",
+                "offset": 2112
+              },
+              {
+                "role": "C",
+                "offset": 2249
+              },
+              {
+                "role": "S",
+                "offset": 2826
+              },
+              {
+                "role": "C",
+                "offset": 2905
+              },
+              {
+                "role": "S",
+                "offset": 2950
+              },
+              {
+                "role": "C",
+                "offset": 3012
+              },
+              {
+                "role": "S",
+                "offset": 3069
+              },
+              {
+                "role": "C",
+                "offset": 3145
+              },
+              {
+                "role": "J",
+                "offset": 3166
+              },
+              {
+                "role": "C",
+                "offset": 3298
+              },
+              {
+                "role": "S",
+                "offset": 3357
+              },
+              {
+                "role": "C",
+                "offset": 3455
+              },
+              {
+                "role": "S",
+                "offset": 3489
+              },
+              {
+                "role": "C",
+                "offset": 3509
+              },
+              {
+                "role": "S",
+                "offset": 3625
+              },
+              {
+                "role": "C",
+                "offset": 3683
+              },
+              {
+                "role": "S",
+                "offset": 3762
+              },
+              {
+                "role": "C",
+                "offset": 3794
+              },
+              {
+                "role": "S",
+                "offset": 3836
+              },
+              {
+                "role": "C",
+                "offset": 3859
+              },
+              {
+                "role": "S",
+                "offset": 3940
+              },
+              {
+                "role": "C",
+                "offset": 3974
+              },
+              {
+                "role": "S",
+                "offset": 4095
+              },
+              {
+                "role": "C",
+                "offset": 4162
+              },
+              {
+                "role": "S",
+                "offset": 4717
+              },
+              {
+                "role": "C",
+                "offset": 4755
+              },
+              {
+                "role": "S",
+                "offset": 4776
+              },
+              {
+                "role": "C",
+                "offset": 4804
+              },
+              {
+                "role": "S",
+                "offset": 4941
+              },
+              {
+                "role": "C",
+                "offset": 5007
+              },
+              {
+                "role": "S",
+                "offset": 5480
+              },
+              {
+                "role": "C",
+                "offset": 5503
+              },
+              {
+                "role": "J",
+                "offset": 5524
+              },
+              {
+                "role": "C",
+                "offset": 5537
+              },
+              {
+                "role": "S",
+                "offset": 5641
+              },
+              {
+                "role": "C",
+                "offset": 5693
+              },
+              {
+                "role": "S",
+                "offset": 5961
+              },
+              {
+                "role": "C",
+                "offset": 6034
+              },
+              {
+                "role": "S",
+                "offset": 6153
+              },
+              {
+                "role": "C",
+                "offset": 6232
+              },
+              {
+                "role": "S",
+                "offset": 6376
+              },
+              {
+                "role": "C",
+                "offset": 6416
+              },
+              {
+                "role": "S",
+                "offset": 6437
+              },
+              {
+                "role": "C",
+                "offset": 6450
+              },
+              {
+                "role": "S",
+                "offset": 6474
+              },
+              {
+                "role": "C",
+                "offset": 6527
+              },
+              {
+                "role": "S",
+                "offset": 6544
+              },
+              {
+                "role": "C",
+                "offset": 6561
+              },
+              {
+                "role": "S",
+                "offset": 6582
+              },
+              {
+                "role": "C",
+                "offset": 6607
+              },
+              {
+                "role": "S",
+                "offset": 6645
+              },
+              {
+                "role": "C",
+                "offset": 6662
+              },
+              {
+                "role": "S",
+                "offset": 6785
+              },
+              {
+                "role": "C",
+                "offset": 6844
+              },
+              {
+                "role": "S",
+                "offset": 6887
+              },
+              {
+                "role": "C",
+                "offset": 6938
+              },
+              {
+                "role": "S",
+                "offset": 7320
+              },
+              {
+                "role": "C",
+                "offset": 7342
+              },
+              {
+                "role": "S",
+                "offset": 8256
+              },
+              {
+                "role": "C",
+                "offset": 8375
+              },
+              {
+                "role": "S",
+                "offset": 8460
+              },
+              {
+                "role": "C",
+                "offset": 8654
+              },
+              {
+                "role": "J",
+                "offset": 8869
+              },
+              {
+                "role": "C",
+                "offset": 8900
+              },
+              {
+                "role": "J",
+                "offset": 8912
+              },
+              {
+                "role": "C",
+                "offset": 8962
+              },
+              {
+                "role": "S",
+                "offset": 9015
+              },
+              {
+                "role": "C",
+                "offset": 9036
+              },
+              {
+                "role": "S",
+                "offset": 9169
+              },
+              {
+                "role": "C",
+                "offset": 9218
+              }
+            ],
+            "initialRoleExplicit": false,
+            "requiresLeadingRoleReview": true
+          },
+          {
+            "line": 239,
+            "lengthUtf16": 1016,
+            "markers": [
+              {
+                "role": "S",
+                "offset": 421
+              },
+              {
+                "role": "C",
+                "offset": 451
+              }
+            ],
+            "initialRoleExplicit": false,
+            "requiresLeadingRoleReview": true
+          }
+        ],
+        "pause": {
+          "line": 238,
+          "startUtf16": 0,
+          "endUtf16": 45,
+          "duplicateLine": null
+        },
+        "counts": {
+          "markers": 92,
+          "lines": 2,
+          "leadingRoleReview": 2,
+          "roles": {
+            "C": 46,
+            "J": 13,
+            "S": 33
+          }
+        },
+        "checks": 100
+      },
+      "pl": {
+        "path": "Tempora/Quad6-0.txt",
+        "sha": "84e1ff99259baf50e5e1ae739e52fa87ec522f27",
+        "lines": [
+          234,
+          236
+        ],
+        "pauseLine": 234,
+        "duplicatePauseLine": 235,
+        "heading": {
+          "path": "Tempora/Quad6-0r.txt",
+          "sha": "59988787f7919101c7d724fb095086433e9d7a3d",
+          "line": 192
+        },
+        "rows": [
+          {
+            "line": 234,
+            "lengthUtf16": 9493,
+            "markers": [
+              {
+                "role": "J",
+                "offset": 106
+              },
+              {
+                "role": "C",
+                "offset": 156
+              },
+              {
+                "role": "J",
+                "offset": 262
+              },
+              {
+                "role": "C",
+                "offset": 336
+              },
+              {
+                "role": "J",
+                "offset": 402
+              },
+              {
+                "role": "J",
+                "offset": 589
+              },
+              {
+                "role": "C",
+                "offset": 751
+              },
+              {
+                "role": "J",
+                "offset": 799
+              },
+              {
+                "role": "C",
+                "offset": 905
+              },
+              {
+                "role": "J",
+                "offset": 1116
+              },
+              {
+                "role": "C",
+                "offset": 1280
+              },
+              {
+                "role": "S",
+                "offset": 1477
+              },
+              {
+                "role": "C",
+                "offset": 1523
+              },
+              {
+                "role": "S",
+                "offset": 1570
+              },
+              {
+                "role": "C",
+                "offset": 1600
+              },
+              {
+                "role": "J",
+                "offset": 1643
+              },
+              {
+                "role": "C",
+                "offset": 1677
+              },
+              {
+                "role": "J",
+                "offset": 1896
+              },
+              {
+                "role": "J",
+                "offset": 2200
+              },
+              {
+                "role": "C",
+                "offset": 2410
+              },
+              {
+                "role": "S",
+                "offset": 2963
+              },
+              {
+                "role": "C",
+                "offset": 3039
+              },
+              {
+                "role": "S",
+                "offset": 3083
+              },
+              {
+                "role": "C",
+                "offset": 3145
+              },
+              {
+                "role": "S",
+                "offset": 3196
+              },
+              {
+                "role": "C",
+                "offset": 3295
+              },
+              {
+                "role": "J",
+                "offset": 3314
+              },
+              {
+                "role": "C",
+                "offset": 3462
+              },
+              {
+                "role": "S",
+                "offset": 3517
+              },
+              {
+                "role": "C",
+                "offset": 3623
+              },
+              {
+                "role": "S",
+                "offset": 3651
+              },
+              {
+                "role": "C",
+                "offset": 3675
+              },
+              {
+                "role": "S",
+                "offset": 3766
+              },
+              {
+                "role": "C",
+                "offset": 3816
+              },
+              {
+                "role": "S",
+                "offset": 3921
+              },
+              {
+                "role": "C",
+                "offset": 3957
+              },
+              {
+                "role": "S",
+                "offset": 4004
+              },
+              {
+                "role": "C",
+                "offset": 4031
+              },
+              {
+                "role": "S",
+                "offset": 4126
+              },
+              {
+                "role": "C",
+                "offset": 4162
+              },
+              {
+                "role": "S",
+                "offset": 4289
+              },
+              {
+                "role": "C",
+                "offset": 4351
+              },
+              {
+                "role": "S",
+                "offset": 4923
+              },
+              {
+                "role": "C",
+                "offset": 4968
+              },
+              {
+                "role": "S",
+                "offset": 4985
+              },
+              {
+                "role": "C",
+                "offset": 5021
+              },
+              {
+                "role": "S",
+                "offset": 5146
+              },
+              {
+                "role": "C",
+                "offset": 5206
+              },
+              {
+                "role": "S",
+                "offset": 5656
+              },
+              {
+                "role": "C",
+                "offset": 5683
+              },
+              {
+                "role": "J",
+                "offset": 5702
+              },
+              {
+                "role": "C",
+                "offset": 5717
+              },
+              {
+                "role": "S",
+                "offset": 5813
+              },
+              {
+                "role": "C",
+                "offset": 5870
+              },
+              {
+                "role": "S",
+                "offset": 6138
+              },
+              {
+                "role": "C",
+                "offset": 6226
+              },
+              {
+                "role": "S",
+                "offset": 6350
+              },
+              {
+                "role": "C",
+                "offset": 6438
+              },
+              {
+                "role": "S",
+                "offset": 6566
+              },
+              {
+                "role": "C",
+                "offset": 6613
+              },
+              {
+                "role": "S",
+                "offset": 6635
+              },
+              {
+                "role": "C",
+                "offset": 6649
+              },
+              {
+                "role": "S",
+                "offset": 6669
+              },
+              {
+                "role": "C",
+                "offset": 6730
+              },
+              {
+                "role": "S",
+                "offset": 6751
+              },
+              {
+                "role": "C",
+                "offset": 6780
+              },
+              {
+                "role": "S",
+                "offset": 6804
+              },
+              {
+                "role": "C",
+                "offset": 6831
+              },
+              {
+                "role": "S",
+                "offset": 6868
+              },
+              {
+                "role": "C",
+                "offset": 6897
+              },
+              {
+                "role": "S",
+                "offset": 7017
+              },
+              {
+                "role": "C",
+                "offset": 7078
+              },
+              {
+                "role": "S",
+                "offset": 7116
+              },
+              {
+                "role": "C",
+                "offset": 7153
+              },
+              {
+                "role": "S",
+                "offset": 7522
+              },
+              {
+                "role": "C",
+                "offset": 7559
+              },
+              {
+                "role": "S",
+                "offset": 8406
+              },
+              {
+                "role": "C",
+                "offset": 8541
+              },
+              {
+                "role": "S",
+                "offset": 8632
+              },
+              {
+                "role": "C",
+                "offset": 8847
+              },
+              {
+                "role": "J",
+                "offset": 9050
+              },
+              {
+                "role": "C",
+                "offset": 9080
+              },
+              {
+                "role": "J",
+                "offset": 9092
+              },
+              {
+                "role": "C",
+                "offset": 9135
+              },
+              {
+                "role": "S",
+                "offset": 9188
+              },
+              {
+                "role": "C",
+                "offset": 9206
+              },
+              {
+                "role": "S",
+                "offset": 9328
+              },
+              {
+                "role": "C",
+                "offset": 9391
+              }
+            ],
+            "initialRoleExplicit": false,
+            "requiresLeadingRoleReview": true
+          },
+          {
+            "line": 236,
+            "lengthUtf16": 1017,
+            "markers": [
+              {
+                "role": "S",
+                "offset": 418
+              }
+            ],
+            "initialRoleExplicit": false,
+            "requiresLeadingRoleReview": true
+          }
+        ],
+        "pause": {
+          "line": 234,
+          "startUtf16": 9452,
+          "endUtf16": 9493,
+          "duplicateLine": 235
+        },
+        "counts": {
+          "markers": 89,
+          "lines": 2,
+          "leadingRoleReview": 2,
+          "roles": {
+            "C": 43,
+            "J": 13,
+            "S": 33
+          }
+        },
+        "checks": 98
+      },
+      "markerSequenceEqual": false,
+      "alignmentStatus": "BLOCKED_PENDING_SEMANTIC_ROLE_AND_VERSE_REVIEW"
+    },
+    {
+      "id": "MK",
+      "day": "Holy Tuesday",
+      "date": "2027-03-23",
+      "refs": "Mk 14:32–72; 15:1–46",
+      "death": "Mk 15:37",
+      "la": {
+        "path": "Tempora/Quad6-2.txt",
+        "sha": "32f0f73817a3177bca5aedef628049584b818a3d",
+        "lines": [
+          55,
+          64
+        ],
+        "pauseLine": 55,
+        "headingLine": 48,
+        "conditionalOmissions": [
+          52,
+          59,
+          60,
+          61
+        ],
+        "rows": [
+          {
+            "line": 55,
+            "lengthUtf16": 7856,
+            "markers": [
+              {
+                "role": "J",
+                "offset": 69
+              },
+              {
+                "role": "C",
+                "offset": 96
+              },
+              {
+                "role": "J",
+                "offset": 187
+              },
+              {
+                "role": "C",
+                "offset": 257
+              },
+              {
+                "role": "J",
+                "offset": 377
+              },
+              {
+                "role": "C",
+                "offset": 485
+              },
+              {
+                "role": "J",
+                "offset": 538
+              },
+              {
+                "role": "C",
+                "offset": 688
+              },
+              {
+                "role": "J",
+                "offset": 885
+              },
+              {
+                "role": "C",
+                "offset": 1037
+              },
+              {
+                "role": "S",
+                "offset": 1246
+              },
+              {
+                "role": "C",
+                "offset": 1315
+              },
+              {
+                "role": "S",
+                "offset": 1364
+              },
+              {
+                "role": "C",
+                "offset": 1379
+              },
+              {
+                "role": "J",
+                "offset": 1606
+              },
+              {
+                "role": "C",
+                "offset": 1767
+              },
+              {
+                "role": "S",
+                "offset": 2470
+              },
+              {
+                "role": "C",
+                "offset": 2594
+              },
+              {
+                "role": "S",
+                "offset": 2709
+              },
+              {
+                "role": "C",
+                "offset": 2771
+              },
+              {
+                "role": "S",
+                "offset": 2867
+              },
+              {
+                "role": "C",
+                "offset": 2908
+              },
+              {
+                "role": "J",
+                "offset": 2935
+              },
+              {
+                "role": "C",
+                "offset": 3039
+              },
+              {
+                "role": "S",
+                "offset": 3094
+              },
+              {
+                "role": "C",
+                "offset": 3170
+              },
+              {
+                "role": "S",
+                "offset": 3315
+              },
+              {
+                "role": "C",
+                "offset": 3330
+              },
+              {
+                "role": "S",
+                "offset": 3507
+              },
+              {
+                "role": "C",
+                "offset": 3540
+              },
+              {
+                "role": "S",
+                "offset": 3568
+              },
+              {
+                "role": "C",
+                "offset": 3606
+              },
+              {
+                "role": "S",
+                "offset": 3830
+              },
+              {
+                "role": "C",
+                "offset": 3871
+              },
+              {
+                "role": "S",
+                "offset": 4292
+              },
+              {
+                "role": "C",
+                "offset": 4315
+              },
+              {
+                "role": "J",
+                "offset": 4348
+              },
+              {
+                "role": "C",
+                "offset": 4361
+              },
+              {
+                "role": "S",
+                "offset": 4457
+              },
+              {
+                "role": "C",
+                "offset": 4514
+              },
+              {
+                "role": "S",
+                "offset": 4880
+              },
+              {
+                "role": "C",
+                "offset": 4921
+              },
+              {
+                "role": "S",
+                "offset": 5108
+              },
+              {
+                "role": "C",
+                "offset": 5150
+              },
+              {
+                "role": "S",
+                "offset": 5181
+              },
+              {
+                "role": "C",
+                "offset": 5199
+              },
+              {
+                "role": "S",
+                "offset": 5230
+              },
+              {
+                "role": "C",
+                "offset": 5255
+              },
+              {
+                "role": "S",
+                "offset": 5283
+              },
+              {
+                "role": "C",
+                "offset": 5301
+              },
+              {
+                "role": "S",
+                "offset": 6498
+              },
+              {
+                "role": "C",
+                "offset": 6608
+              },
+              {
+                "role": "S",
+                "offset": 6689
+              },
+              {
+                "role": "C",
+                "offset": 6816
+              },
+              {
+                "role": "J",
+                "offset": 6999
+              },
+              {
+                "role": "C",
+                "offset": 7032
+              },
+              {
+                "role": "J",
+                "offset": 7059
+              },
+              {
+                "role": "C",
+                "offset": 7109
+              },
+              {
+                "role": "S",
+                "offset": 7162
+              },
+              {
+                "role": "C",
+                "offset": 7184
+              },
+              {
+                "role": "S",
+                "offset": 7282
+              },
+              {
+                "role": "C",
+                "offset": 7338
+              },
+              {
+                "role": "S",
+                "offset": 7569
+              },
+              {
+                "role": "C",
+                "offset": 7603
+              }
+            ],
+            "initialRoleExplicit": false,
+            "requiresLeadingRoleReview": true
+          },
+          {
+            "line": 64,
+            "lengthUtf16": 543,
+            "markers": [],
+            "initialRoleExplicit": false,
+            "requiresLeadingRoleReview": true
+          }
+        ],
+        "pause": {
+          "line": 55,
+          "startUtf16": 7383,
+          "endUtf16": 7428,
+          "duplicateLine": null
+        },
+        "counts": {
+          "markers": 64,
+          "lines": 2,
+          "leadingRoleReview": 2,
+          "roles": {
+            "C": 32,
+            "J": 10,
+            "S": 22
+          }
+        },
+        "checks": 76
+      },
+      "pl": {
+        "path": "Tempora/Quad6-2.txt",
+        "sha": "b388ea2851d926465272ffc22a5f042f4ec90536",
+        "lines": [
+          51,
+          52,
+          53,
+          54,
+          55,
+          56,
+          57,
+          58,
+          59,
+          60,
+          61,
+          70
+        ],
+        "pauseLine": 60,
+        "headingLine": 43,
+        "conditionalOmissions": [
+          48,
+          65,
+          66,
+          67
+        ],
+        "rows": [
+          {
+            "line": 51,
+            "lengthUtf16": 1113,
+            "markers": [
+              {
+                "role": "J",
+                "offset": 109
+              },
+              {
+                "role": "C",
+                "offset": 142
+              },
+              {
+                "role": "J",
+                "offset": 239
+              },
+              {
+                "role": "C",
+                "offset": 306
+              },
+              {
+                "role": "J",
+                "offset": 415
+              },
+              {
+                "role": "C",
+                "offset": 527
+              },
+              {
+                "role": "J",
+                "offset": 585
+              },
+              {
+                "role": "C",
+                "offset": 746
+              },
+              {
+                "role": "J",
+                "offset": 947
+              }
+            ],
+            "initialRoleExplicit": false,
+            "requiresLeadingRoleReview": true
+          },
+          {
+            "line": 52,
+            "lengthUtf16": 946,
+            "markers": [
+              {
+                "role": "C",
+                "offset": 0
+              },
+              {
+                "role": "S",
+                "offset": 215
+              },
+              {
+                "role": "C",
+                "offset": 285
+              },
+              {
+                "role": "S",
+                "offset": 343
+              },
+              {
+                "role": "C",
+                "offset": 373
+              },
+              {
+                "role": "J",
+                "offset": 573
+              },
+              {
+                "role": "C",
+                "offset": 750
+              }
+            ],
+            "initialRoleExplicit": true,
+            "requiresLeadingRoleReview": false
+          },
+          {
+            "line": 53,
+            "lengthUtf16": 1414,
+            "markers": [
+              {
+                "role": "S",
+                "offset": 500
+              },
+              {
+                "role": "C",
+                "offset": 648
+              },
+              {
+                "role": "S",
+                "offset": 748
+              },
+              {
+                "role": "C",
+                "offset": 796
+              },
+              {
+                "role": "S",
+                "offset": 887
+              },
+              {
+                "role": "C",
+                "offset": 939
+              },
+              {
+                "role": "J",
+                "offset": 964
+              },
+              {
+                "role": "C",
+                "offset": 1080
+              },
+              {
+                "role": "S",
+                "offset": 1136
+              },
+              {
+                "role": "C",
+                "offset": 1222
+              },
+              {
+                "role": "S",
+                "offset": 1373
+              },
+              {
+                "role": "C",
+                "offset": 1386
+              }
+            ],
+            "initialRoleExplicit": false,
+            "requiresLeadingRoleReview": true
+          },
+          {
+            "line": 54,
+            "lengthUtf16": 816,
+            "markers": [
+              {
+                "role": "S",
+                "offset": 154
+              },
+              {
+                "role": "C",
+                "offset": 190
+              },
+              {
+                "role": "S",
+                "offset": 221
+              },
+              {
+                "role": "C",
+                "offset": 267
+              },
+              {
+                "role": "S",
+                "offset": 387
+              },
+              {
+                "role": "C",
+                "offset": 413
+              },
+              {
+                "role": "S",
+                "offset": 506
+              },
+              {
+                "role": "C",
+                "offset": 564
+              }
+            ],
+            "initialRoleExplicit": false,
+            "requiresLeadingRoleReview": true
+          },
+          {
+            "line": 55,
+            "lengthUtf16": 466,
+            "markers": [
+              {
+                "role": "S",
+                "offset": 167
+              },
+              {
+                "role": "C",
+                "offset": 198
+              },
+              {
+                "role": "J",
+                "offset": 229
+              },
+              {
+                "role": "C",
+                "offset": 244
+              },
+              {
+                "role": "S",
+                "offset": 337
+              },
+              {
+                "role": "C",
+                "offset": 402
+              }
+            ],
+            "initialRoleExplicit": false,
+            "requiresLeadingRoleReview": true
+          },
+          {
+            "line": 56,
+            "lengthUtf16": 820,
+            "markers": [
+              {
+                "role": "S",
+                "offset": 275
+              },
+              {
+                "role": "C",
+                "offset": 320
+              },
+              {
+                "role": "S",
+                "offset": 505
+              },
+              {
+                "role": "C",
+                "offset": 560
+              },
+              {
+                "role": "S",
+                "offset": 585
+              },
+              {
+                "role": "C",
+                "offset": 601
+              },
+              {
+                "role": "S",
+                "offset": 627
+              },
+              {
+                "role": "C",
+                "offset": 654
+              },
+              {
+                "role": "S",
+                "offset": 688
+              },
+              {
+                "role": "C",
+                "offset": 704
+              }
+            ],
+            "initialRoleExplicit": false,
+            "requiresLeadingRoleReview": true
+          },
+          {
+            "line": 57,
+            "lengthUtf16": 392,
+            "markers": [
+              {
+                "role": "S",
+                "offset": 170
+              },
+              {
+                "role": "C",
+                "offset": 196
+              }
+            ],
+            "initialRoleExplicit": false,
+            "requiresLeadingRoleReview": true
+          },
+          {
+            "line": 58,
+            "lengthUtf16": 583,
+            "markers": [],
+            "initialRoleExplicit": false,
+            "requiresLeadingRoleReview": true
+          },
+          {
+            "line": 59,
+            "lengthUtf16": 455,
+            "markers": [
+              {
+                "role": "S",
+                "offset": 69
+              },
+              {
+                "role": "C",
+                "offset": 185
+              },
+              {
+                "role": "S",
+                "offset": 271
+              },
+              {
+                "role": "C",
+                "offset": 404
+              }
+            ],
+            "initialRoleExplicit": false,
+            "requiresLeadingRoleReview": true
+          },
+          {
+            "line": 60,
+            "lengthUtf16": 571,
+            "markers": [
+              {
+                "role": "J",
+                "offset": 149
+              },
+              {
+                "role": "C",
+                "offset": 182
+              },
+              {
+                "role": "J",
+                "offset": 201
+              },
+              {
+                "role": "C",
+                "offset": 245
+              },
+              {
+                "role": "S",
+                "offset": 297
+              },
+              {
+                "role": "C",
+                "offset": 319
+              },
+              {
+                "role": "S",
+                "offset": 413
+              },
+              {
+                "role": "C",
+                "offset": 476
+              }
+            ],
+            "initialRoleExplicit": false,
+            "requiresLeadingRoleReview": true
+          },
+          {
+            "line": 61,
+            "lengthUtf16": 426,
+            "markers": [
+              {
+                "role": "S",
+                "offset": 132
+              },
+              {
+                "role": "C",
+                "offset": 177
+              }
+            ],
+            "initialRoleExplicit": false,
+            "requiresLeadingRoleReview": true
+          },
+          {
+            "line": 70,
+            "lengthUtf16": 530,
+            "markers": [],
+            "initialRoleExplicit": false,
+            "requiresLeadingRoleReview": true
+          }
+        ],
+        "pause": {
+          "line": 60,
+          "startUtf16": 530,
+          "endUtf16": 571,
+          "duplicateLine": null
+        },
+        "counts": {
+          "markers": 68,
+          "lines": 12,
+          "leadingRoleReview": 11,
+          "roles": {
+            "C": 34,
+            "J": 10,
+            "S": 24
+          }
+        },
+        "checks": 100
+      },
+      "markerSequenceEqual": false,
+      "alignmentStatus": "BLOCKED_PENDING_SEMANTIC_ROLE_AND_VERSE_REVIEW"
+    },
+    {
+      "id": "LK",
+      "day": "Holy Wednesday",
+      "date": "2027-03-24",
+      "refs": "Lk 22:39–71; 23:1–53",
+      "death": "Lk 23:46",
+      "la": {
+        "path": "Tempora/Quad6-3.txt",
+        "sha": "581e7517fed980c688b3e8aba5ccd6abe383df99",
+        "lines": [
+          74,
+          83
+        ],
+        "pauseLine": 74,
+        "headingLine": 68,
+        "conditionalOmissions": [
+          72,
+          78,
+          79,
+          80
+        ],
+        "rows": [
+          {
+            "line": 74,
+            "lengthUtf16": 7999,
+            "markers": [
+              {
+                "role": "J",
+                "offset": 201
+              },
+              {
+                "role": "C",
+                "offset": 239
+              },
+              {
+                "role": "J",
+                "offset": 333
+              },
+              {
+                "role": "C",
+                "offset": 423
+              },
+              {
+                "role": "C",
+                "offset": 766
+              },
+              {
+                "role": "J",
+                "offset": 927
+              },
+              {
+                "role": "C",
+                "offset": 966
+              },
+              {
+                "role": "S",
+                "offset": 1043
+              },
+              {
+                "role": "C",
+                "offset": 1079
+              },
+              {
+                "role": "J",
+                "offset": 1205
+              },
+              {
+                "role": "C",
+                "offset": 1226
+              },
+              {
+                "role": "J",
+                "offset": 1378
+              },
+              {
+                "role": "C",
+                "offset": 1548
+              },
+              {
+                "role": "S",
+                "offset": 1823
+              },
+              {
+                "role": "C",
+                "offset": 1848
+              },
+              {
+                "role": "S",
+                "offset": 1880
+              },
+              {
+                "role": "C",
+                "offset": 1907
+              },
+              {
+                "role": "S",
+                "offset": 1952
+              },
+              {
+                "role": "C",
+                "offset": 1974
+              },
+              {
+                "role": "S",
+                "offset": 1994
+              },
+              {
+                "role": "C",
+                "offset": 2014
+              },
+              {
+                "role": "S",
+                "offset": 2088
+              },
+              {
+                "role": "C",
+                "offset": 2139
+              },
+              {
+                "role": "S",
+                "offset": 2157
+              },
+              {
+                "role": "C",
+                "offset": 2186
+              },
+              {
+                "role": "S",
+                "offset": 2548
+              },
+              {
+                "role": "C",
+                "offset": 2591
+              },
+              {
+                "role": "S",
+                "offset": 2772
+              },
+              {
+                "role": "C",
+                "offset": 2805
+              },
+              {
+                "role": "J",
+                "offset": 2822
+              },
+              {
+                "role": "C",
+                "offset": 2994
+              },
+              {
+                "role": "S",
+                "offset": 3019
+              },
+              {
+                "role": "C",
+                "offset": 3045
+              },
+              {
+                "role": "J",
+                "offset": 3057
+              },
+              {
+                "role": "C",
+                "offset": 3087
+              },
+              {
+                "role": "S",
+                "offset": 3108
+              },
+              {
+                "role": "C",
+                "offset": 3180
+              },
+              {
+                "role": "S",
+                "offset": 3285
+              },
+              {
+                "role": "C",
+                "offset": 3404
+              },
+              {
+                "role": "S",
+                "offset": 3447
+              },
+              {
+                "role": "C",
+                "offset": 3470
+              },
+              {
+                "role": "J",
+                "offset": 3498
+              },
+              {
+                "role": "C",
+                "offset": 3511
+              },
+              {
+                "role": "S",
+                "offset": 3567
+              },
+              {
+                "role": "C",
+                "offset": 3605
+              },
+              {
+                "role": "S",
+                "offset": 3641
+              },
+              {
+                "role": "C",
+                "offset": 3722
+              },
+              {
+                "role": "S",
+                "offset": 4507
+              },
+              {
+                "role": "C",
+                "offset": 4790
+              },
+              {
+                "role": "S",
+                "offset": 4899
+              },
+              {
+                "role": "C",
+                "offset": 4941
+              },
+              {
+                "role": "S",
+                "offset": 5130
+              },
+              {
+                "role": "C",
+                "offset": 5159
+              },
+              {
+                "role": "S",
+                "offset": 5196
+              },
+              {
+                "role": "C",
+                "offset": 5296
+              },
+              {
+                "role": "J",
+                "offset": 5845
+              },
+              {
+                "role": "C",
+                "offset": 6195
+              },
+              {
+                "role": "J",
+                "offset": 6411
+              },
+              {
+                "role": "C",
+                "offset": 6467
+              },
+              {
+                "role": "S",
+                "offset": 6595
+              },
+              {
+                "role": "C",
+                "offset": 6669
+              },
+              {
+                "role": "S",
+                "offset": 6753
+              },
+              {
+                "role": "C",
+                "offset": 6794
+              },
+              {
+                "role": "S",
+                "offset": 6978
+              },
+              {
+                "role": "C",
+                "offset": 7031
+              },
+              {
+                "role": "S",
+                "offset": 7081
+              },
+              {
+                "role": "C",
+                "offset": 7211
+              },
+              {
+                "role": "S",
+                "offset": 7235
+              },
+              {
+                "role": "C",
+                "offset": 7287
+              },
+              {
+                "role": "J",
+                "offset": 7311
+              },
+              {
+                "role": "C",
+                "offset": 7361
+              },
+              {
+                "role": "J",
+                "offset": 7549
+              },
+              {
+                "role": "C",
+                "offset": 7597
+              },
+              {
+                "role": "S",
+                "offset": 7742
+              },
+              {
+                "role": "C",
+                "offset": 7772
+              }
+            ],
+            "initialRoleExplicit": false,
+            "requiresLeadingRoleReview": true
+          },
+          {
+            "line": 83,
+            "lengthUtf16": 330,
+            "markers": [],
+            "initialRoleExplicit": false,
+            "requiresLeadingRoleReview": true
+          }
+        ],
+        "pause": {
+          "line": 74,
+          "startUtf16": 7627,
+          "endUtf16": 7672,
+          "duplicateLine": null
+        },
+        "counts": {
+          "markers": 75,
+          "lines": 2,
+          "leadingRoleReview": 2,
+          "roles": {
+            "C": 38,
+            "J": 12,
+            "S": 25
+          }
+        },
+        "checks": 87
+      },
+      "pl": {
+        "path": "Tempora/Quad6-3.txt",
+        "sha": "1c355650ca4f061850e2b097b9b7e9358dd5a4ce",
+        "lines": [
+          73,
+          74,
+          76,
+          77,
+          78,
+          79,
+          80,
+          81,
+          82,
+          83,
+          84,
+          85,
+          86,
+          87,
+          88,
+          89,
+          90,
+          99
+        ],
+        "pauseLine": 88,
+        "headingLine": 64,
+        "editorialHeadingLines": [
+          75
+        ],
+        "conditionalOmissions": [
+          70,
+          94,
+          95,
+          96
+        ],
+        "rows": [
+          {
+            "line": 73,
+            "lengthUtf16": 707,
+            "markers": [
+              {
+                "role": "J",
+                "offset": 139
+              },
+              {
+                "role": "C",
+                "offset": 188
+              },
+              {
+                "role": "J",
+                "offset": 282
+              },
+              {
+                "role": "C",
+                "offset": 385
+              },
+              {
+                "role": "J",
+                "offset": 634
+              }
+            ],
+            "initialRoleExplicit": false,
+            "requiresLeadingRoleReview": true
+          },
+          {
+            "line": 74,
+            "lengthUtf16": 766,
+            "markers": [
+              {
+                "role": "C",
+                "offset": 0
+              },
+              {
+                "role": "J",
+                "offset": 162
+              },
+              {
+                "role": "C",
+                "offset": 215
+              },
+              {
+                "role": "S",
+                "offset": 284
+              },
+              {
+                "role": "C",
+                "offset": 320
+              },
+              {
+                "role": "S",
+                "offset": 423
+              },
+              {
+                "role": "C",
+                "offset": 447
+              },
+              {
+                "role": "J",
+                "offset": 599
+              }
+            ],
+            "initialRoleExplicit": true,
+            "requiresLeadingRoleReview": false
+          },
+          {
+            "line": 76,
+            "lengthUtf16": 902,
+            "markers": [
+              {
+                "role": "C",
+                "offset": 0
+              },
+              {
+                "role": "S",
+                "offset": 279
+              },
+              {
+                "role": "C",
+                "offset": 299
+              },
+              {
+                "role": "S",
+                "offset": 329
+              },
+              {
+                "role": "C",
+                "offset": 356
+              },
+              {
+                "role": "S",
+                "offset": 406
+              },
+              {
+                "role": "C",
+                "offset": 435
+              },
+              {
+                "role": "S",
+                "offset": 453
+              },
+              {
+                "role": "C",
+                "offset": 480
+              },
+              {
+                "role": "S",
+                "offset": 547
+              },
+              {
+                "role": "C",
+                "offset": 600
+              },
+              {
+                "role": "S",
+                "offset": 618
+              },
+              {
+                "role": "C",
+                "offset": 654
+              }
+            ],
+            "initialRoleExplicit": true,
+            "requiresLeadingRoleReview": false
+          },
+          {
+            "line": 77,
+            "lengthUtf16": 192,
+            "markers": [
+              {
+                "role": "S",
+                "offset": 111
+              },
+              {
+                "role": "C",
+                "offset": 141
+              }
+            ],
+            "initialRoleExplicit": false,
+            "requiresLeadingRoleReview": true
+          },
+          {
+            "line": 78,
+            "lengthUtf16": 544,
+            "markers": [
+              {
+                "role": "S",
+                "offset": 118
+              },
+              {
+                "role": "C",
+                "offset": 162
+              },
+              {
+                "role": "J",
+                "offset": 177
+              },
+              {
+                "role": "C",
+                "offset": 340
+              },
+              {
+                "role": "S",
+                "offset": 375
+              },
+              {
+                "role": "C",
+                "offset": 402
+              },
+              {
+                "role": "J",
+                "offset": 420
+              },
+              {
+                "role": "C",
+                "offset": 450
+              },
+              {
+                "role": "S",
+                "offset": 467
+              }
+            ],
+            "initialRoleExplicit": false,
+            "requiresLeadingRoleReview": true
+          },
+          {
+            "line": 79,
+            "lengthUtf16": 518,
+            "markers": [
+              {
+                "role": "C",
+                "offset": 0
+              },
+              {
+                "role": "S",
+                "offset": 91
+              },
+              {
+                "role": "C",
+                "offset": 218
+              },
+              {
+                "role": "S",
+                "offset": 248
+              },
+              {
+                "role": "C",
+                "offset": 275
+              },
+              {
+                "role": "J",
+                "offset": 303
+              },
+              {
+                "role": "C",
+                "offset": 318
+              },
+              {
+                "role": "S",
+                "offset": 375
+              },
+              {
+                "role": "C",
+                "offset": 420
+              },
+              {
+                "role": "S",
+                "offset": 449
+              }
+            ],
+            "initialRoleExplicit": true,
+            "requiresLeadingRoleReview": false
+          },
+          {
+            "line": 80,
+            "lengthUtf16": 701,
+            "markers": [
+              {
+                "role": "C",
+                "offset": 0
+              }
+            ],
+            "initialRoleExplicit": true,
+            "requiresLeadingRoleReview": false
+          },
+          {
+            "line": 81,
+            "lengthUtf16": 368,
+            "markers": [
+              {
+                "role": "S",
+                "offset": 82
+              }
+            ],
+            "initialRoleExplicit": false,
+            "requiresLeadingRoleReview": true
+          },
+          {
+            "line": 82,
+            "lengthUtf16": 212,
+            "markers": [
+              {
+                "role": "C",
+                "offset": 0
+              },
+              {
+                "role": "S",
+                "offset": 93
+              },
+              {
+                "role": "C",
+                "offset": 130
+              }
+            ],
+            "initialRoleExplicit": true,
+            "requiresLeadingRoleReview": false
+          },
+          {
+            "line": 83,
+            "lengthUtf16": 502,
+            "markers": [
+              {
+                "role": "S",
+                "offset": 82
+              },
+              {
+                "role": "C",
+                "offset": 108
+              },
+              {
+                "role": "S",
+                "offset": 145
+              },
+              {
+                "role": "C",
+                "offset": 244
+              }
+            ],
+            "initialRoleExplicit": false,
+            "requiresLeadingRoleReview": true
+          },
+          {
+            "line": 84,
+            "lengthUtf16": 601,
+            "markers": [
+              {
+                "role": "J",
+                "offset": 234
+              }
+            ],
+            "initialRoleExplicit": false,
+            "requiresLeadingRoleReview": true
+          },
+          {
+            "line": 85,
+            "lengthUtf16": 623,
+            "markers": [
+              {
+                "role": "C",
+                "offset": 0
+              },
+              {
+                "role": "J",
+                "offset": 218
+              },
+              {
+                "role": "C",
+                "offset": 265
+              },
+              {
+                "role": "S",
+                "offset": 395
+              },
+              {
+                "role": "C",
+                "offset": 477
+              },
+              {
+                "role": "S",
+                "offset": 565
+              }
+            ],
+            "initialRoleExplicit": true,
+            "requiresLeadingRoleReview": false
+          },
+          {
+            "line": 86,
+            "lengthUtf16": 453,
+            "markers": [
+              {
+                "role": "C",
+                "offset": 0
+              },
+              {
+                "role": "S",
+                "offset": 143
+              },
+              {
+                "role": "C",
+                "offset": 200
+              },
+              {
+                "role": "S",
+                "offset": 244
+              },
+              {
+                "role": "C",
+                "offset": 410
+              },
+              {
+                "role": "S",
+                "offset": 432
+              }
+            ],
+            "initialRoleExplicit": true,
+            "requiresLeadingRoleReview": false
+          },
+          {
+            "line": 87,
+            "lengthUtf16": 120,
+            "markers": [
+              {
+                "role": "C",
+                "offset": 43
+              },
+              {
+                "role": "J",
+                "offset": 64
+              }
+            ],
+            "initialRoleExplicit": false,
+            "requiresLeadingRoleReview": true
+          },
+          {
+            "line": 88,
+            "lengthUtf16": 305,
+            "markers": [
+              {
+                "role": "C",
+                "offset": 0
+              },
+              {
+                "role": "J",
+                "offset": 196
+              },
+              {
+                "role": "C",
+                "offset": 238
+              }
+            ],
+            "initialRoleExplicit": true,
+            "requiresLeadingRoleReview": false
+          },
+          {
+            "line": 89,
+            "lengthUtf16": 95,
+            "markers": [
+              {
+                "role": "S",
+                "offset": 55
+              }
+            ],
+            "initialRoleExplicit": false,
+            "requiresLeadingRoleReview": true
+          },
+          {
+            "line": 90,
+            "lengthUtf16": 232,
+            "markers": [
+              {
+                "role": "C",
+                "offset": 0
+              }
+            ],
+            "initialRoleExplicit": true,
+            "requiresLeadingRoleReview": false
+          },
+          {
+            "line": 99,
+            "lengthUtf16": 326,
+            "markers": [],
+            "initialRoleExplicit": false,
+            "requiresLeadingRoleReview": true
+          }
+        ],
+        "pause": {
+          "line": 88,
+          "startUtf16": 264,
+          "endUtf16": 305,
+          "duplicateLine": null
+        },
+        "counts": {
+          "markers": 76,
+          "lines": 18,
+          "leadingRoleReview": 9,
+          "roles": {
+            "C": 38,
+            "J": 12,
+            "S": 26
+          }
+        },
+        "checks": 121
+      },
+      "markerSequenceEqual": false,
+      "alignmentStatus": "BLOCKED_PENDING_SEMANTIC_ROLE_AND_VERSE_REVIEW"
+    },
+    {
+      "id": "JN",
+      "day": "Good Friday",
+      "date": "2027-03-26",
+      "refs": "Jn 18:1–40; 19:1–42",
+      "death": "Jn 19:30",
+      "la": {
+        "path": "Tempora/Quad6-5r.txt",
+        "sha": "42304b04375b189a573eba0dc0dd1cfc985864a0",
+        "lines": [
+          76,
+          78
+        ],
+        "pauseLine": 77,
+        "headingLine": 75,
+        "rows": [
+          {
+            "line": 76,
+            "lengthUtf16": 8052,
+            "markers": [
+              {
+                "role": "J",
+                "offset": 456
+              },
+              {
+                "role": "C",
+                "offset": 474
+              },
+              {
+                "role": "S",
+                "offset": 494
+              },
+              {
+                "role": "C",
+                "offset": 514
+              },
+              {
+                "role": "J",
+                "offset": 534
+              },
+              {
+                "role": "C",
+                "offset": 546
+              },
+              {
+                "role": "J",
+                "offset": 704
+              },
+              {
+                "role": "C",
+                "offset": 722
+              },
+              {
+                "role": "S",
+                "offset": 746
+              },
+              {
+                "role": "C",
+                "offset": 766
+              },
+              {
+                "role": "J",
+                "offset": 786
+              },
+              {
+                "role": "C",
+                "offset": 854
+              },
+              {
+                "role": "J",
+                "offset": 1113
+              },
+              {
+                "role": "C",
+                "offset": 1196
+              },
+              {
+                "role": "S",
+                "offset": 1786
+              },
+              {
+                "role": "C",
+                "offset": 1836
+              },
+              {
+                "role": "S",
+                "offset": 1851
+              },
+              {
+                "role": "C",
+                "offset": 1863
+              },
+              {
+                "role": "J",
+                "offset": 2097
+              },
+              {
+                "role": "C",
+                "offset": 2339
+              },
+              {
+                "role": "S",
+                "offset": 2420
+              },
+              {
+                "role": "C",
+                "offset": 2448
+              },
+              {
+                "role": "J",
+                "offset": 2471
+              },
+              {
+                "role": "C",
+                "offset": 2554
+              },
+              {
+                "role": "S",
+                "offset": 2675
+              },
+              {
+                "role": "C",
+                "offset": 2715
+              },
+              {
+                "role": "S",
+                "offset": 2742
+              },
+              {
+                "role": "C",
+                "offset": 2754
+              },
+              {
+                "role": "S",
+                "offset": 2841
+              },
+              {
+                "role": "C",
+                "offset": 2881
+              },
+              {
+                "role": "S",
+                "offset": 3132
+              },
+              {
+                "role": "C",
+                "offset": 3185
+              },
+              {
+                "role": "S",
+                "offset": 3217
+              },
+              {
+                "role": "C",
+                "offset": 3277
+              },
+              {
+                "role": "S",
+                "offset": 3304
+              },
+              {
+                "role": "C",
+                "offset": 3365
+              },
+              {
+                "role": "S",
+                "offset": 3392
+              },
+              {
+                "role": "C",
+                "offset": 3433
+              },
+              {
+                "role": "S",
+                "offset": 3588
+              },
+              {
+                "role": "C",
+                "offset": 3611
+              },
+              {
+                "role": "J",
+                "offset": 3631
+              },
+              {
+                "role": "C",
+                "offset": 3686
+              },
+              {
+                "role": "S",
+                "offset": 3708
+              },
+              {
+                "role": "C",
+                "offset": 3794
+              },
+              {
+                "role": "J",
+                "offset": 3814
+              },
+              {
+                "role": "C",
+                "offset": 3979
+              },
+              {
+                "role": "S",
+                "offset": 4007
+              },
+              {
+                "role": "C",
+                "offset": 4026
+              },
+              {
+                "role": "J",
+                "offset": 4046
+              },
+              {
+                "role": "C",
+                "offset": 4205
+              },
+              {
+                "role": "S",
+                "offset": 4226
+              },
+              {
+                "role": "C",
+                "offset": 4247
+              },
+              {
+                "role": "S",
+                "offset": 4310
+              },
+              {
+                "role": "C",
+                "offset": 4450
+              },
+              {
+                "role": "S",
+                "offset": 4494
+              },
+              {
+                "role": "C",
+                "offset": 4521
+              },
+              {
+                "role": "S",
+                "offset": 4742
+              },
+              {
+                "role": "C",
+                "offset": 4763
+              },
+              {
+                "role": "S",
+                "offset": 4835
+              },
+              {
+                "role": "C",
+                "offset": 4917
+              },
+              {
+                "role": "S",
+                "offset": 5003
+              },
+              {
+                "role": "C",
+                "offset": 5017
+              },
+              {
+                "role": "S",
+                "offset": 5088
+              },
+              {
+                "role": "C",
+                "offset": 5117
+              },
+              {
+                "role": "S",
+                "offset": 5139
+              },
+              {
+                "role": "C",
+                "offset": 5211
+              },
+              {
+                "role": "S",
+                "offset": 5237
+              },
+              {
+                "role": "C",
+                "offset": 5315
+              },
+              {
+                "role": "S",
+                "offset": 5427
+              },
+              {
+                "role": "C",
+                "offset": 5442
+              },
+              {
+                "role": "S",
+                "offset": 5504
+              },
+              {
+                "role": "C",
+                "offset": 5605
+              },
+              {
+                "role": "J",
+                "offset": 5625
+              },
+              {
+                "role": "C",
+                "offset": 5756
+              },
+              {
+                "role": "S",
+                "offset": 5833
+              },
+              {
+                "role": "C",
+                "offset": 5929
+              },
+              {
+                "role": "S",
+                "offset": 6142
+              },
+              {
+                "role": "C",
+                "offset": 6162
+              },
+              {
+                "role": "S",
+                "offset": 6187
+              },
+              {
+                "role": "C",
+                "offset": 6219
+              },
+              {
+                "role": "S",
+                "offset": 6241
+              },
+              {
+                "role": "C",
+                "offset": 6270
+              },
+              {
+                "role": "S",
+                "offset": 6298
+              },
+              {
+                "role": "C",
+                "offset": 6334
+              },
+              {
+                "role": "S",
+                "offset": 6896
+              },
+              {
+                "role": "C",
+                "offset": 6967
+              },
+              {
+                "role": "S",
+                "offset": 6989
+              },
+              {
+                "role": "C",
+                "offset": 7015
+              },
+              {
+                "role": "S",
+                "offset": 7233
+              },
+              {
+                "role": "C",
+                "offset": 7288
+              },
+              {
+                "role": "J",
+                "offset": 7614
+              },
+              {
+                "role": "C",
+                "offset": 7643
+              },
+              {
+                "role": "J",
+                "offset": 7670
+              },
+              {
+                "role": "C",
+                "offset": 7689
+              },
+              {
+                "role": "J",
+                "offset": 7822
+              },
+              {
+                "role": "C",
+                "offset": 7832
+              },
+              {
+                "role": "J",
+                "offset": 7991
+              },
+              {
+                "role": "C",
+                "offset": 8011
+              }
+            ],
+            "initialRoleExplicit": false,
+            "requiresLeadingRoleReview": true
+          },
+          {
+            "line": 78,
+            "lengthUtf16": 1318,
+            "markers": [],
+            "initialRoleExplicit": false,
+            "requiresLeadingRoleReview": true
+          }
+        ],
+        "pause": {
+          "line": 77,
+          "startUtf16": 0,
+          "endUtf16": 45,
+          "duplicateLine": null
+        },
+        "counts": {
+          "markers": 98,
+          "lines": 2,
+          "leadingRoleReview": 2,
+          "roles": {
+            "C": 49,
+            "J": 15,
+            "S": 34
+          }
+        },
+        "checks": 106
+      },
+      "pl": {
+        "path": "Tempora/Quad6-5r.txt",
+        "sha": "c81f650af48062bed979c1f6f7e59cdd7e0e70c3",
+        "lines": [
+          83,
+          84,
+          85,
+          86,
+          87,
+          88,
+          89,
+          90,
+          91,
+          92,
+          93,
+          94,
+          95,
+          96,
+          97,
+          98,
+          99,
+          100
+        ],
+        "pauseLine": 97,
+        "headingLine": 81,
+        "rows": [
+          {
+            "line": 83,
+            "lengthUtf16": 946,
+            "markers": [
+              {
+                "role": "J",
+                "offset": 434
+              },
+              {
+                "role": "C",
+                "offset": 452
+              },
+              {
+                "role": "S",
+                "offset": 473
+              },
+              {
+                "role": "C",
+                "offset": 498
+              },
+              {
+                "role": "J",
+                "offset": 518
+              },
+              {
+                "role": "C",
+                "offset": 531
+              },
+              {
+                "role": "J",
+                "offset": 672
+              },
+              {
+                "role": "C",
+                "offset": 690
+              },
+              {
+                "role": "S",
+                "offset": 712
+              },
+              {
+                "role": "C",
+                "offset": 737
+              },
+              {
+                "role": "J",
+                "offset": 760
+              },
+              {
+                "role": "C",
+                "offset": 846
+              }
+            ],
+            "initialRoleExplicit": false,
+            "requiresLeadingRoleReview": true
+          },
+          {
+            "line": 84,
+            "lengthUtf16": 316,
+            "markers": [
+              {
+                "role": "J",
+                "offset": 164
+              },
+              {
+                "role": "C",
+                "offset": 245
+              }
+            ],
+            "initialRoleExplicit": false,
+            "requiresLeadingRoleReview": true
+          },
+          {
+            "line": 85,
+            "lengthUtf16": 731,
+            "markers": [
+              {
+                "role": "S",
+                "offset": 524
+              },
+              {
+                "role": "C",
+                "offset": 575
+              },
+              {
+                "role": "S",
+                "offset": 589
+              },
+              {
+                "role": "C",
+                "offset": 604
+              }
+            ],
+            "initialRoleExplicit": false,
+            "requiresLeadingRoleReview": true
+          },
+          {
+            "line": 86,
+            "lengthUtf16": 552,
+            "markers": [
+              {
+                "role": "J",
+                "offset": 82
+              },
+              {
+                "role": "C",
+                "offset": 311
+              },
+              {
+                "role": "S",
+                "offset": 401
+              },
+              {
+                "role": "C",
+                "offset": 443
+              },
+              {
+                "role": "J",
+                "offset": 469
+              }
+            ],
+            "initialRoleExplicit": false,
+            "requiresLeadingRoleReview": true
+          },
+          {
+            "line": 87,
+            "lengthUtf16": 391,
+            "markers": [
+              {
+                "role": "C",
+                "offset": 0
+              },
+              {
+                "role": "S",
+                "offset": 116
+              },
+              {
+                "role": "C",
+                "offset": 158
+              },
+              {
+                "role": "S",
+                "offset": 186
+              },
+              {
+                "role": "C",
+                "offset": 201
+              },
+              {
+                "role": "S",
+                "offset": 291
+              },
+              {
+                "role": "C",
+                "offset": 341
+              }
+            ],
+            "initialRoleExplicit": true,
+            "requiresLeadingRoleReview": false
+          },
+          {
+            "line": 88,
+            "lengthUtf16": 549,
+            "markers": [
+              {
+                "role": "S",
+                "offset": 181
+              },
+              {
+                "role": "C",
+                "offset": 236
+              },
+              {
+                "role": "S",
+                "offset": 265
+              },
+              {
+                "role": "C",
+                "offset": 322
+              },
+              {
+                "role": "S",
+                "offset": 346
+              },
+              {
+                "role": "C",
+                "offset": 398
+              },
+              {
+                "role": "S",
+                "offset": 423
+              },
+              {
+                "role": "C",
+                "offset": 456
+              }
+            ],
+            "initialRoleExplicit": false,
+            "requiresLeadingRoleReview": true
+          },
+          {
+            "line": 89,
+            "lengthUtf16": 1092,
+            "markers": [
+              {
+                "role": "S",
+                "offset": 67
+              },
+              {
+                "role": "C",
+                "offset": 99
+              },
+              {
+                "role": "J",
+                "offset": 122
+              },
+              {
+                "role": "C",
+                "offset": 186
+              },
+              {
+                "role": "S",
+                "offset": 209
+              },
+              {
+                "role": "C",
+                "offset": 297
+              },
+              {
+                "role": "J",
+                "offset": 320
+              },
+              {
+                "role": "C",
+                "offset": 505
+              },
+              {
+                "role": "S",
+                "offset": 529
+              },
+              {
+                "role": "C",
+                "offset": 553
+              },
+              {
+                "role": "J",
+                "offset": 576
+              },
+              {
+                "role": "C",
+                "offset": 741
+              },
+              {
+                "role": "S",
+                "offset": 765
+              },
+              {
+                "role": "C",
+                "offset": 788
+              },
+              {
+                "role": "S",
+                "offset": 846
+              },
+              {
+                "role": "C",
+                "offset": 1001
+              },
+              {
+                "role": "S",
+                "offset": 1036
+              },
+              {
+                "role": "C",
+                "offset": 1064
+              }
+            ],
+            "initialRoleExplicit": false,
+            "requiresLeadingRoleReview": true
+          },
+          {
+            "line": 90,
+            "lengthUtf16": 804,
+            "markers": [
+              {
+                "role": "S",
+                "offset": 168
+              },
+              {
+                "role": "C",
+                "offset": 196
+              },
+              {
+                "role": "S",
+                "offset": 271
+              },
+              {
+                "role": "C",
+                "offset": 360
+              },
+              {
+                "role": "S",
+                "offset": 443
+              },
+              {
+                "role": "C",
+                "offset": 460
+              },
+              {
+                "role": "S",
+                "offset": 528
+              },
+              {
+                "role": "C",
+                "offset": 554
+              },
+              {
+                "role": "S",
+                "offset": 574
+              },
+              {
+                "role": "C",
+                "offset": 636
+              },
+              {
+                "role": "S",
+                "offset": 663
+              },
+              {
+                "role": "C",
+                "offset": 745
+              }
+            ],
+            "initialRoleExplicit": false,
+            "requiresLeadingRoleReview": true
+          },
+          {
+            "line": 91,
+            "lengthUtf16": 168,
+            "markers": [
+              {
+                "role": "S",
+                "offset": 48
+              },
+              {
+                "role": "C",
+                "offset": 64
+              },
+              {
+                "role": "S",
+                "offset": 121
+              }
+            ],
+            "initialRoleExplicit": false,
+            "requiresLeadingRoleReview": true
+          },
+          {
+            "line": 92,
+            "lengthUtf16": 866,
+            "markers": [
+              {
+                "role": "C",
+                "offset": 45
+              },
+              {
+                "role": "J",
+                "offset": 68
+              },
+              {
+                "role": "C",
+                "offset": 209
+              },
+              {
+                "role": "S",
+                "offset": 274
+              },
+              {
+                "role": "C",
+                "offset": 396
+              },
+              {
+                "role": "S",
+                "offset": 624
+              },
+              {
+                "role": "C",
+                "offset": 642
+              },
+              {
+                "role": "S",
+                "offset": 661
+              },
+              {
+                "role": "C",
+                "offset": 697
+              },
+              {
+                "role": "S",
+                "offset": 717
+              },
+              {
+                "role": "C",
+                "offset": 750
+              },
+              {
+                "role": "S",
+                "offset": 788
+              },
+              {
+                "role": "C",
+                "offset": 821
+              }
+            ],
+            "initialRoleExplicit": false,
+            "requiresLeadingRoleReview": true
+          },
+          {
+            "line": 93,
+            "lengthUtf16": 229,
+            "markers": [],
+            "initialRoleExplicit": false,
+            "requiresLeadingRoleReview": true
+          },
+          {
+            "line": 94,
+            "lengthUtf16": 418,
+            "markers": [
+              {
+                "role": "S",
+                "offset": 296
+              },
+              {
+                "role": "C",
+                "offset": 369
+              },
+              {
+                "role": "S",
+                "offset": 392
+              }
+            ],
+            "initialRoleExplicit": false,
+            "requiresLeadingRoleReview": true
+          },
+          {
+            "line": 95,
+            "lengthUtf16": 394,
+            "markers": [
+              {
+                "role": "C",
+                "offset": 0
+              },
+              {
+                "role": "S",
+                "offset": 201
+              },
+              {
+                "role": "C",
+                "offset": 258
+              }
+            ],
+            "initialRoleExplicit": true,
+            "requiresLeadingRoleReview": false
+          },
+          {
+            "line": 96,
+            "lengthUtf16": 328,
+            "markers": [
+              {
+                "role": "J",
+                "offset": 202
+              },
+              {
+                "role": "C",
+                "offset": 230
+              },
+              {
+                "role": "J",
+                "offset": 255
+              },
+              {
+                "role": "C",
+                "offset": 275
+              }
+            ],
+            "initialRoleExplicit": false,
+            "requiresLeadingRoleReview": true
+          },
+          {
+            "line": 97,
+            "lengthUtf16": 348,
+            "markers": [
+              {
+                "role": "J",
+                "offset": 83
+              },
+              {
+                "role": "C",
+                "offset": 94
+              },
+              {
+                "role": "J",
+                "offset": 255
+              },
+              {
+                "role": "C",
+                "offset": 272
+              }
+            ],
+            "initialRoleExplicit": false,
+            "requiresLeadingRoleReview": true
+          },
+          {
+            "line": 98,
+            "lengthUtf16": 636,
+            "markers": [],
+            "initialRoleExplicit": false,
+            "requiresLeadingRoleReview": true
+          },
+          {
+            "line": 99,
+            "lengthUtf16": 66,
+            "markers": [],
+            "initialRoleExplicit": false,
+            "requiresLeadingRoleReview": true
+          },
+          {
+            "line": 100,
+            "lengthUtf16": 643,
+            "markers": [],
+            "initialRoleExplicit": false,
+            "requiresLeadingRoleReview": true
+          }
+        ],
+        "pause": {
+          "line": 97,
+          "startUtf16": 307,
+          "endUtf16": 348,
+          "duplicateLine": null
+        },
+        "counts": {
+          "markers": 98,
+          "lines": 18,
+          "leadingRoleReview": 16,
+          "roles": {
+            "C": 49,
+            "J": 15,
+            "S": 34
+          }
+        },
+        "checks": 138
+      },
+      "markerSequenceEqual": true,
+      "alignmentStatus": "BLOCKED_PENDING_SEMANTIC_ROLE_AND_VERSE_REVIEW"
+    }
+  ]
+}
