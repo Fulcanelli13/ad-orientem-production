@@ -64,7 +64,7 @@ export function buildNativePTEditorialReader({model,capture,readerPackage,cardMa
    if(id&&AGNUS.has(id)&&selection.requiem){
       const v=variantByKey.get(AGNUS.get(id)),expected="Agnus Dei qui tollis peccata mundi dona eis requiem"+(id.endsWith("224")?" sempiternam":"");
       if(latin!==normalize(expected)||v?.status!=="PORTUGUESE_VARIANT_CANDIDATE"||v.cueIds[0]!==id||v.lines.length!==1)return hold("REQUIEM_VARIANT_REVIEW");
-      return {status:"PROVISIONAL_VARIANT_EVIDENCE",candidate:v.lines[0].raw.replace(/^[vV]\.s*/,""),source:v.source+":"+v.lines[0].line,variant:v.key};
+      return {status:"PROVISIONAL_VARIANT_EVIDENCE",candidate:v.lines[0].raw.replace(/^[vV]\.\s*/,""),source:v.source+":"+v.lines[0].line,variant:v.key};
    }
    if(id&&FIXED.has(id)){
       if(latin!==normalize(FIXED.get(id)))return hold("FIXED_RESPONSE_LATIN_MISMATCH");
