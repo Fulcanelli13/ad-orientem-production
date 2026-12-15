@@ -1,0 +1,91 @@
+{
+  "schema": "AO_ES_COMPLETE_LITANIES_ROYAL_PRAISES_INDEX_V1",
+  "productionApproved": false,
+  "releaseAuthorized": false,
+  "baselineArchiveSha256": "f1b7f13ea35006174f833a3ac7c527a3be209047b0e8adc4ada55fdceb64b739",
+  "candidateArchiveSha256": "9792007413776aedc1ce239d773e04c41892d72759e1ed0bd918b94995657146",
+  "litanyLedgerSha256": "1a8e7119fdc53c69124a6c3350bb5b202a2d390d50aacd1c0103688d101665b3",
+  "benedictionLedgerSha256": "392f56dc4990a605169405bcdab29200a0a1f369e940e4daeb883b6fef3f3b30",
+  "litanies": [
+    {
+      "id": "litany_loreto_1962",
+      "rows": 69,
+      "sourceLang": "la",
+      "method": "E23 retained",
+      "runtimeAllowed": false
+    },
+    {
+      "id": "litany_sacred_heart",
+      "rows": 54,
+      "sourceLang": "la",
+      "method": "E23 retained",
+      "runtimeAllowed": false
+    },
+    {
+      "id": "adoration_litany_blessed_sacrament",
+      "rows": 57,
+      "sourceLang": "la",
+      "method": "new",
+      "runtimeAllowed": false
+    },
+    {
+      "id": "devotion_litany_st_joseph",
+      "rows": 53,
+      "sourceLang": "la",
+      "method": "new; native recension requires historical collation",
+      "runtimeAllowed": false
+    },
+    {
+      "id": "holy_name_litany",
+      "rows": 84,
+      "sourceLang": "la",
+      "method": "new",
+      "runtimeAllowed": false
+    },
+    {
+      "id": "holy_spirit_litany",
+      "rows": 51,
+      "sourceLang": "en",
+      "method": "new; native English witness, historical identity unverified",
+      "runtimeAllowed": false
+    },
+    {
+      "id": "litany_saints_1962",
+      "rows": 178,
+      "sourceLang": "la",
+      "method": "new; repeated James identities and all concluding prayers retained",
+      "runtimeAllowed": false
+    }
+  ],
+  "royalPraises": {
+    "stage": "cv",
+    "path": "christKingRoyalPraises2012",
+    "rows": 76,
+    "sections": 4,
+    "sourceLang": "la",
+    "method": "NEW_EDITORIAL_TRANSLATION",
+    "runtimeAllowed": false,
+    "recension": "native 2012; not certified 1962"
+  },
+  "qualification": {
+    "a3Compline": 2231,
+    "benediction": 1128,
+    "total": 3359,
+    "a3Visits": 132,
+    "complineVisits": 360,
+    "benedictionVisits": 50,
+    "dialogCycles": 30,
+    "offlineVerified": 469,
+    "unchangedArchiveEntries": 559,
+    "replayIdentical": true,
+    "actualBrowser": false
+  },
+  "remaining": [
+    "Harmonise overlapping prayer forms and Spanish variants",
+    "Historical recension audit for St Joseph and Royal Praises",
+    "Ave Regina native frame availability",
+    "Bible corpus",
+    "Annual Proper expansion and canonical reconciliation",
+    "Approval/rights/browser acceptance"
+  ]
+}
