@@ -1,0 +1,60 @@
+{
+  "phase": "008E3",
+  "productionApproved": false,
+  "baselineSha256": "6c7ddec6614b72fc164a7e8548430b848659b5943af3ad8eade4cfdc35d563f5",
+  "candidate": {
+    "name": "Ad-Orientem-AO-I18N-008E3-review.zip",
+    "sha256": "3dd8078c4d3cc6a908da529929931486163186aedc8ade41358b63b8d0a28c1a"
+  },
+  "kit": {
+    "name": "AO-I18N-008E3-propers-kit.zip",
+    "sha256": "ea6b4fd1115d765444c9a3432d1407bc8c5edf9ac261649a22a03d19de9bdb83",
+    "ledgerSha256": "84a8f8e0c6a4b98795768452348732e294e79a293b71b9cd648854f11d19f00e",
+    "deltaSha256": "6492c5afbfc1d639c33ce1b2aa1f2cb1bcf968a7ab6b8540dba7da6096cce68e",
+    "resultsSha256": "b39b001164a19c3754b4813abc8d78d4f19bbed1aadfcabb64f1b036e2dfa2fc"
+  },
+  "coverage": {
+    "previous": 1398,
+    "newDistinctPrayerPayloadDrafts": 41,
+    "newEpiphanyChantsAndReadings": 6,
+    "newFormSpecificRows": 144,
+    "exactReuseRows": 52,
+    "total": 1594,
+    "nativeNonPrefaceUnits": 3330,
+    "completeNonemptyFormularies": 12,
+    "formularyCount": 105
+  },
+  "qualification": {
+    "static": 14372,
+    "composition": 199518,
+    "total": 213890,
+    "failed": 0,
+    "polishScenarios": 420,
+    "ENFRRegressionScenarios": 210,
+    "offlineInventory": 470,
+    "runtime": "Node 22.16.0 minimal DOM shim",
+    "browser": "not executed",
+    "serviceWorker": "not executed"
+  },
+  "changedFiles": {
+    "app/offline-worker.js": "1b8143659512984924c48202f442e1e49f060a421f4b5a1791a4a27c4a076201",
+    "app/src/mass/pl-propers-preview.mjs": "2c82bb5cf42b1e1fa449c78570c64c9cc377c2765fff5ba1eee0a47a703f7a12"
+  },
+  "unchangedArchiveFiles": 525,
+  "withheldCollects": [
+    {
+      "date": "2026-12-31",
+      "reason": "Unresolved martyr parenthesis in Sylvester Collect"
+    },
+    {
+      "date": "2027-01-05",
+      "reason": "Literal N. placeholder"
+    },
+    {
+      "date": "2027-01-11",
+      "reason": "Literal N. placeholder"
+    }
+  ],
+  "scope": "Original provisional editorial drafts. Exact native boundaries preserved, including existing truncated Secret conclusions. St Stephen inventio wording flagged for edition review. Ember Wednesday/Saturday and Dawn commemoration gaps re-inspected but not corrected. No canonical payload change. Complete patch and executable tests in downloadable kit; GitHub records manifest only.",
+  "next": "Separate canonical correction of missing lesson and commemoration sequences; expand remaining Christmastide readings/chants and distinct prayers, native editorial and rights gates."
+}
