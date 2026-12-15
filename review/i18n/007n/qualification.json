@@ -1,0 +1,256 @@
+{
+  "schema": "AO_IT_CHRISTMAS_NATIVE_REPLAY_V1",
+  "base": "5f9596da4737615c0b3de3fba001b16cbcb54564",
+  "productionApproved": false,
+  "readerLaunchAllowed": false,
+  "execution": "Two isolated V8 replays of actual native plan compilation, direct LIVE and granular Missal construction with extracted original visibility closure. No browser.",
+  "initialChecks": 117,
+  "expandedChecks": 3982,
+  "configurationFaults": [],
+  "rows": [
+    {
+      "id": "tempora:Adv4-0:1:v",
+      "form": "LOW",
+      "live": 60,
+      "missal": 65,
+      "lastGospel": true,
+      "canon": null,
+      "commemoration": false,
+      "gesture": null
+    },
+    {
+      "id": "tempora:Adv4-0:1:v",
+      "form": "MISSA_CANTATA_INCENSE",
+      "live": 61,
+      "missal": 66,
+      "lastGospel": true,
+      "canon": null,
+      "commemoration": false,
+      "gesture": null
+    },
+    {
+      "id": "tempora:Adv4-0:1:v",
+      "form": "SOLEMN",
+      "live": 61,
+      "missal": 66,
+      "lastGospel": true,
+      "canon": null,
+      "commemoration": false,
+      "gesture": null
+    },
+    {
+      "id": "sancti:12-24:1:v",
+      "form": "LOW",
+      "live": 56,
+      "missal": 64,
+      "lastGospel": true,
+      "canon": null,
+      "commemoration": false,
+      "gesture": null
+    },
+    {
+      "id": "sancti:12-24:1:v",
+      "form": "MISSA_CANTATA_INCENSE",
+      "live": 57,
+      "missal": 65,
+      "lastGospel": true,
+      "canon": null,
+      "commemoration": false,
+      "gesture": null
+    },
+    {
+      "id": "sancti:12-24:1:v",
+      "form": "SOLEMN",
+      "live": 57,
+      "missal": 65,
+      "lastGospel": true,
+      "canon": null,
+      "commemoration": false,
+      "gesture": null
+    },
+    {
+      "id": "sancti:12-25m1:1:w",
+      "form": "LOW",
+      "live": 63,
+      "missal": 66,
+      "lastGospel": true,
+      "canon": "NIGHT",
+      "commemoration": false,
+      "gesture": null
+    },
+    {
+      "id": "sancti:12-25m1:1:w",
+      "form": "MISSA_CANTATA_INCENSE",
+      "live": 64,
+      "missal": 67,
+      "lastGospel": true,
+      "canon": "NIGHT",
+      "commemoration": false,
+      "gesture": null
+    },
+    {
+      "id": "sancti:12-25m1:1:w",
+      "form": "SOLEMN",
+      "live": 64,
+      "missal": 67,
+      "lastGospel": true,
+      "canon": "NIGHT",
+      "commemoration": false,
+      "gesture": null
+    },
+    {
+      "id": "sancti:12-25m2:1:w",
+      "form": "LOW",
+      "live": 63,
+      "missal": 66,
+      "lastGospel": true,
+      "canon": "DAY",
+      "commemoration": true,
+      "gesture": null
+    },
+    {
+      "id": "sancti:12-25m2:1:w",
+      "form": "MISSA_CANTATA_INCENSE",
+      "live": 64,
+      "missal": 67,
+      "lastGospel": true,
+      "canon": "DAY",
+      "commemoration": true,
+      "gesture": null
+    },
+    {
+      "id": "sancti:12-25m2:1:w",
+      "form": "SOLEMN",
+      "live": 64,
+      "missal": 67,
+      "lastGospel": true,
+      "canon": "DAY",
+      "commemoration": true,
+      "gesture": null
+    },
+    {
+      "id": "sancti:12-25m3:1:w",
+      "form": "LOW",
+      "live": 61,
+      "missal": 64,
+      "lastGospel": false,
+      "canon": "DAY",
+      "commemoration": false,
+      "gesture": {
+        "liveGospelParagraphs": [
+          {
+            "id": "GOSPEL.1",
+            "kind": "TEXT",
+            "gesture": null
+          }
+        ],
+        "missalGospelParagraphs": [
+          {
+            "id": "GOSPEL.1",
+            "kind": "TEXT",
+            "gesture": null
+          }
+        ],
+        "status": "TEXT_PRESENT_NO_DEDICATED_GESTURE_CUE_QUALIFIED"
+      }
+    },
+    {
+      "id": "sancti:12-25m3:1:w",
+      "form": "MISSA_CANTATA_INCENSE",
+      "live": 62,
+      "missal": 65,
+      "lastGospel": false,
+      "canon": "DAY",
+      "commemoration": false,
+      "gesture": {
+        "liveGospelParagraphs": [
+          {
+            "id": "GOSPEL.1",
+            "kind": "TEXT",
+            "gesture": null
+          }
+        ],
+        "missalGospelParagraphs": [
+          {
+            "id": "GOSPEL.1",
+            "kind": "TEXT",
+            "gesture": null
+          }
+        ],
+        "status": "TEXT_PRESENT_NO_DEDICATED_GESTURE_CUE_QUALIFIED"
+      }
+    },
+    {
+      "id": "sancti:12-25m3:1:w",
+      "form": "SOLEMN",
+      "live": 62,
+      "missal": 65,
+      "lastGospel": false,
+      "canon": "DAY",
+      "commemoration": false,
+      "gesture": {
+        "liveGospelParagraphs": [
+          {
+            "id": "GOSPEL.1",
+            "kind": "TEXT",
+            "gesture": null
+          }
+        ],
+        "missalGospelParagraphs": [
+          {
+            "id": "GOSPEL.1",
+            "kind": "TEXT",
+            "gesture": null
+          }
+        ],
+        "status": "TEXT_PRESENT_NO_DEDICATED_GESTURE_CUE_QUALIFIED"
+      }
+    }
+  ],
+  "inputs": {
+    "italianRef": "5f9596da4737615c0b3de3fba001b16cbcb54564",
+    "integrationRef": "review/ao-integration-006u-unified-sessions",
+    "nativeRef": "14cd9d3ac11a6f27856f4740ae7c81e1b073bf1a",
+    "nativeBundles": [
+      "2096bc6a95e3fc9ecb760c87c9dc51515463328e",
+      "b398e8f0ddb89949ae685dea415e62894ece55ba",
+      "ea70bb314ec7d0a5dfc42f81c516a13c9f2f07ab",
+      "55e23cc9f7c02cf308112a51e39397a890048847",
+      "2aa77e87d568c1726e56580848fdbcf67c85267e"
+    ],
+    "dependencyMapSize": 60,
+    "reviewInputs": [
+      "007i/it-native-reader-review.mjs",
+      "007m/it-christmas-repair-review.mjs",
+      "007j/it-visible-session-review.mjs",
+      "007k/mode-session-donor.json",
+      "007d/it-ordinary-editorial.v1.json",
+      "007d/it-ordinary-variants.v1.json",
+      "007l/it-dawn-commemoration-review.v1.json",
+      "007l/it-christmas-communicantes-cue-witness.v1.json",
+      "007l/it-christmas-principal-review.v1.json",
+      "007l/christmas-resolver-batch-c.json",
+      "007l/christmas-options-batch-b.json",
+      "007l/it-advent-iv-preface-repair.v1.json"
+    ]
+  },
+  "checksCovered": [
+    "Original Canon cue text matches before replacement for LOW and SUNG",
+    "Native compileMassPlan yields expected normalLastGospel and blessingAllowed",
+    "LIVE Gloria and Credo visibility matches selected formulary",
+    "LIVE and Missal Last Gospel visibility matches compiled plan",
+    "Correct night/day Communicantes in both modes",
+    "All three Dawn commemoration second paragraphs present in both modes",
+    "Intermediate Amen and Italian Oremus in correct order for Collect and Postcommunion; no inserted public Secret response",
+    "Forward/back navigation for every visible card in both modes"
+  ],
+  "holds": [
+    "No separate Christmas Day Gospel gesture cue certified; GOSPEL.1 remains one TEXT paragraph.",
+    "Christmas Credo kneeling unqualified.",
+    "Italian seasonal Canon cloned corpus projection only; no shared production English/French selector installed.",
+    "Vigil Preface rubric and Italian editorial authority pending.",
+    "Missal second Confiteor policy remains unchanged.",
+    "No mounted browser, offline, device or trination tests.",
+    "Standalone replay runner was not retained in this increment: tool-call budget exhausted after successful expanded replay. Report and reconstruction inputs retained."
+  ]
+}
