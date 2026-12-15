@@ -1,0 +1,989 @@
+{
+  "schema": "AO_PT_SEMANTIC_DRAFTS_V1",
+  "status": "REVIEW_ONLY",
+  "productionApproved": false,
+  "sourcePath": "Tempora/Quadp3-0",
+  "selection": {
+    "sourcePath": "Tempora/Quadp3-0",
+    "requiem": false,
+    "holyThursday": false,
+    "dismissalKey": "DISMISSAL_ORDINARY"
+  },
+  "pins": {
+    "live": "a297f160f8b365285fdbe2ce3debf609e4c00def",
+    "missal": "7734ddfabd142a257d66c5bc8364a962f27a5c11",
+    "priorManifest": "4154d1e9bbd18793727c464a833da5b5de131477",
+    "priorAdapter": "3c7d71c0f47bfc52299343e59d359fae93409fc3",
+    "ordinaryPackage": "045430ddea372f70f471ab70b61b332b52fd06cb"
+  },
+  "entries": [
+    {
+      "id": "AO.SM.C0039",
+      "draft": "cujas relíquias aqui se encontram, e de todos os Santos, para que Vos digneis perdoar todos os meus pecados. Ámen.",
+      "collation": [
+        {
+          "latin": "omnia peccata mea",
+          "pt": "todos os meus pecados"
+        }
+      ],
+      "expected": {
+        "LIVE": {
+          "id": "AO.SM.C0039",
+          "sourceCueIds": [
+            "AO.SM.C0039"
+          ],
+          "speakerRole": "PRIEST",
+          "displayLanguage": "VERNACULAR",
+          "sourceBlockId": "AO.SM.B012",
+          "kind": "TEXT",
+          "reviewStatus": "SEMANTIC_RESERVATION",
+          "latinEvidence": "quorum relíquiæ hic sunt, et ómnium Sanctórum: ut indulgére dignéris ómnia peccáta mea. Amen.",
+          "portugueseEvidence": null,
+          "source": null,
+          "note": "Source says our sins; Latin says my sins.",
+          "variant": null,
+          "reviewLayout": "VERNACULAR_REVIEW",
+          "authoritative": false
+        },
+        "MISSAL": {
+          "id": "AO.SM.C0039",
+          "sourceCueIds": [
+            "AO.SM.C0039"
+          ],
+          "speakerRole": "PRIEST",
+          "displayLanguage": "VERNACULAR",
+          "sourceBlockId": "AO.SM.B012",
+          "kind": "TEXT",
+          "reviewStatus": "SEMANTIC_RESERVATION",
+          "latinEvidence": "quorum relíquiæ hic sunt, et ómnium Sanctórum: ut indulgére dignéris ómnia peccáta mea. Amen.",
+          "portugueseEvidence": null,
+          "source": null,
+          "note": "Source says our sins; Latin says my sins.",
+          "variant": null,
+          "reviewLayout": "PARALLEL",
+          "authoritative": false
+        }
+      },
+      "previousWitness": {
+        "text": "cujas relíquias estão aqui e de todos os Santos, que Vos digneis perdoar os nossos pecados. Amém.",
+        "status": "PROVISIONAL",
+        "canonicalId": "ao.sm.c0039",
+        "editionId": "mr1962",
+        "provenance": {
+          "source": "AO-I18N-006H exact fragment manifest 37e0d646ecb900ee59289fd030b29f02e1534073",
+          "edition": "1962 Roman Missal Portuguese witness candidate",
+          "revision": "006l-review",
+          "rights": "UNVERIFIED"
+        },
+        "sourceCueIds": [
+          "AO.SM.C0039"
+        ],
+        "reviewKind": "SINGLE_CUE_CANDIDATE"
+      },
+      "editorialNote": null,
+      "provenance": {
+        "method": "NEW_TRANSLATION_FROM_PINNED_NATIVE_LATIN",
+        "approval": "PENDING_INDEPENDENT_REVIEW",
+        "rights": "NO_HISTORICAL_SOURCE_CLEARANCE_ASSERTED"
+      }
+    },
+    {
+      "id": "AO.SM.C0116",
+      "draft": "Em espírito de humildade e com coração contrito, sejamos acolhidos por Vós, Senhor; e assim se faça hoje o nosso sacrifício na vossa presença, de modo que Vos seja agradável, Senhor Deus.",
+      "collation": [
+        {
+          "latin": "sacrificium nostrum",
+          "pt": "o nosso sacrifício"
+        },
+        {
+          "latin": "hodie",
+          "pt": "hoje"
+        }
+      ],
+      "expected": {
+        "LIVE": {
+          "id": "AO.SM.C0116",
+          "sourceCueIds": [
+            "AO.SM.C0116"
+          ],
+          "speakerRole": "PRIEST",
+          "displayLanguage": "VERNACULAR",
+          "sourceBlockId": "AO.SM.B034",
+          "kind": "TEXT",
+          "reviewStatus": "SEMANTIC_RESERVATION",
+          "latinEvidence": "In spíritu humilitátis et in ánimo contríto suscipiámur a te, Dómine: et sic fiat sacrifícium nostrum in conspéctu tuo hódie, ut pláceat tibi, Dómine Deus.",
+          "portugueseEvidence": null,
+          "source": null,
+          "note": "Source lacks explicit today and our sacrifice in the corresponding clause.",
+          "variant": null,
+          "reviewLayout": "VERNACULAR_REVIEW",
+          "authoritative": false
+        },
+        "MISSAL": {
+          "id": "AO.SM.C0116",
+          "sourceCueIds": [
+            "AO.SM.C0116"
+          ],
+          "speakerRole": "PRIEST",
+          "displayLanguage": "VERNACULAR",
+          "sourceBlockId": "AO.SM.B034",
+          "kind": "TEXT",
+          "reviewStatus": "SEMANTIC_RESERVATION",
+          "latinEvidence": "In spíritu humilitátis et in ánimo contríto suscipiámur a te, Dómine: et sic fiat sacrifícium nostrum in conspéctu tuo hódie, ut pláceat tibi, Dómine Deus.",
+          "portugueseEvidence": null,
+          "source": null,
+          "note": "Source lacks explicit today and our sacrifice in the corresponding clause.",
+          "variant": null,
+          "reviewLayout": "PARALLEL",
+          "authoritative": false
+        }
+      },
+      "previousWitness": {
+        "text": "Em humildade e contrição, sejamos recebidos por Vós, Senhor; e assim este sacrifício, ó Deus, se torne agradável aos vossos olhos.",
+        "status": "PROVISIONAL",
+        "canonicalId": "ao.sm.c0116",
+        "editionId": "mr1962",
+        "provenance": {
+          "source": "AO-I18N-006F pinned individual candidate map 5b2bb5e2321836cca97eeadf9f715ee4d11453f9",
+          "edition": "1962 Roman Missal Portuguese witness candidate",
+          "revision": "006l-review",
+          "rights": "UNVERIFIED"
+        },
+        "sourceCueIds": [
+          "AO.SM.C0116"
+        ],
+        "reviewKind": "ORDINARY"
+      },
+      "editorialNote": null,
+      "provenance": {
+        "method": "NEW_TRANSLATION_FROM_PINNED_NATIVE_LATIN",
+        "approval": "PENDING_INDEPENDENT_REVIEW",
+        "rights": "NO_HISTORICAL_SOURCE_CLEARANCE_ASSERTED"
+      }
+    },
+    {
+      "id": "AO.SM.C0145",
+      "draft": "Santo, Santo, Santo, Senhor, Deus dos exércitos.",
+      "collation": [
+        {
+          "latin": "Deus Sabaoth",
+          "pt": "Deus dos exércitos"
+        }
+      ],
+      "expected": {
+        "LIVE": {
+          "id": "AO.SM.C0145",
+          "sourceCueIds": [
+            "AO.SM.C0145"
+          ],
+          "speakerRole": "SCHOLA",
+          "displayLanguage": "LATIN",
+          "sourceBlockId": "AO.SM.B046",
+          "kind": "TEXT",
+          "reviewStatus": "SEMANTIC_RESERVATION",
+          "latinEvidence": "Sanctus, Sanctus, Sanctus Dóminus, Deus Sábaoth.",
+          "portugueseEvidence": null,
+          "source": null,
+          "note": "Sabaoth rendered Universo; historical translation choice needs review.",
+          "variant": null,
+          "reviewLayout": "SUNG_LATIN",
+          "authoritative": false
+        },
+        "MISSAL": {
+          "id": "AO.SM.C0145",
+          "sourceCueIds": [
+            "AO.SM.C0145"
+          ],
+          "speakerRole": "SCHOLA",
+          "displayLanguage": "LATIN",
+          "sourceBlockId": "AO.SM.B046",
+          "kind": "TEXT",
+          "reviewStatus": "SEMANTIC_RESERVATION",
+          "latinEvidence": "Sanctus, Sanctus, Sanctus Dóminus, Deus Sábaoth.",
+          "portugueseEvidence": null,
+          "source": null,
+          "note": "Sabaoth rendered Universo; historical translation choice needs review.",
+          "variant": null,
+          "reviewLayout": "PARALLEL",
+          "authoritative": false
+        }
+      },
+      "previousWitness": {
+        "text": "Santo, Santo, Santo, Senhor Deus do Universo.",
+        "status": "PROVISIONAL",
+        "canonicalId": "ao.sm.c0145",
+        "editionId": "mr1962",
+        "provenance": {
+          "source": "AO-I18N-006F pinned individual candidate map 5b2bb5e2321836cca97eeadf9f715ee4d11453f9",
+          "edition": "1962 Roman Missal Portuguese witness candidate",
+          "revision": "006l-review",
+          "rights": "UNVERIFIED"
+        },
+        "sourceCueIds": [
+          "AO.SM.C0145"
+        ],
+        "reviewKind": "ORDINARY"
+      },
+      "editorialNote": "Literal Sabaoth candidate, customary usage pending.",
+      "provenance": {
+        "method": "NEW_TRANSLATION_FROM_PINNED_NATIVE_LATIN",
+        "approval": "PENDING_INDEPENDENT_REVIEW",
+        "rights": "NO_HISTORICAL_SOURCE_CLEARANCE_ASSERTED"
+      }
+    },
+    {
+      "id": "AO.SM.C0146",
+      "draft": "Os céus e a terra estão cheios da vossa glória.",
+      "collation": [
+        {
+          "latin": "Pleni sunt caeli et terra",
+          "pt": "Os céus e a terra estão cheios"
+        }
+      ],
+      "expected": {
+        "LIVE": {
+          "id": "AO.SM.C0146",
+          "sourceCueIds": [
+            "AO.SM.C0146"
+          ],
+          "speakerRole": "SCHOLA",
+          "displayLanguage": "LATIN",
+          "sourceBlockId": "AO.SM.B046",
+          "kind": "TEXT",
+          "reviewStatus": "SEMANTIC_RESERVATION",
+          "latinEvidence": "Pleni sunt cæli et terra glória tua.",
+          "portugueseEvidence": null,
+          "source": null,
+          "note": "Source renders fullness as proclamation; semantic review required.",
+          "variant": null,
+          "reviewLayout": "SUNG_LATIN",
+          "authoritative": false
+        },
+        "MISSAL": {
+          "id": "AO.SM.C0146",
+          "sourceCueIds": [
+            "AO.SM.C0146"
+          ],
+          "speakerRole": "SCHOLA",
+          "displayLanguage": "LATIN",
+          "sourceBlockId": "AO.SM.B046",
+          "kind": "TEXT",
+          "reviewStatus": "SEMANTIC_RESERVATION",
+          "latinEvidence": "Pleni sunt cæli et terra glória tua.",
+          "portugueseEvidence": null,
+          "source": null,
+          "note": "Source renders fullness as proclamation; semantic review required.",
+          "variant": null,
+          "reviewLayout": "PARALLEL",
+          "authoritative": false
+        }
+      },
+      "previousWitness": {
+        "text": "O céu e a terra proclamam a vossa glória.",
+        "status": "PROVISIONAL",
+        "canonicalId": "ao.sm.c0146",
+        "editionId": "mr1962",
+        "provenance": {
+          "source": "AO-I18N-006F pinned individual candidate map 5b2bb5e2321836cca97eeadf9f715ee4d11453f9",
+          "edition": "1962 Roman Missal Portuguese witness candidate",
+          "revision": "006l-review",
+          "rights": "UNVERIFIED"
+        },
+        "sourceCueIds": [
+          "AO.SM.C0146"
+        ],
+        "reviewKind": "ORDINARY"
+      },
+      "editorialNote": null,
+      "provenance": {
+        "method": "NEW_TRANSLATION_FROM_PINNED_NATIVE_LATIN",
+        "approval": "PENDING_INDEPENDENT_REVIEW",
+        "rights": "NO_HISTORICAL_SOURCE_CLEARANCE_ASSERTED"
+      }
+    },
+    {
+      "id": "AO.SM.C0156",
+      "draft": "e de todos os que estão aqui presentes, cuja fé Vos é conhecida e cuja devoção Vos é manifesta, pelos quais Vos oferecemos, ou que Vos oferecem, este sacrifício de louvor, por si e por todos os seus, pela redenção das suas almas, pela esperança da sua salvação e da sua preservação; e que Vos cumprem os seus votos, a Vós, Deus eterno, vivo e verdadeiro.",
+      "collation": [
+        {
+          "latin": "pro spe salutis et incolumitatis suae",
+          "pt": "pela esperança da sua salvação e da sua preservação"
+        }
+      ],
+      "expected": {
+        "LIVE": {
+          "id": "AO.SM.C0156",
+          "sourceCueIds": [
+            "AO.SM.C0156"
+          ],
+          "speakerRole": "PRIEST",
+          "displayLanguage": "VERNACULAR",
+          "sourceBlockId": "AO.SM.B048",
+          "kind": "TEXT",
+          "reviewStatus": "SEMANTIC_RESERVATION",
+          "latinEvidence": "et ómnium circumstántium, quorum tibi fides cógnita est et nota devótio, pro quibus tibi offérimus: vel qui tibi ófferunt hoc sacrifícium laudis, pro se suísque ómnibus: pro redemptióne animárum suárum, pro spe salútis et incolumitátis suæ: tibíque reddunt vota sua ætérno Deo, vivo et vero.",
+          "portugueseEvidence": null,
+          "source": null,
+          "note": "Source compresses the hope of salvation and preservation.",
+          "variant": null,
+          "reviewLayout": "VERNACULAR_REVIEW",
+          "authoritative": false
+        },
+        "MISSAL": {
+          "id": "AO.SM.C0156",
+          "sourceCueIds": [
+            "AO.SM.C0156"
+          ],
+          "speakerRole": "PRIEST",
+          "displayLanguage": "VERNACULAR",
+          "sourceBlockId": "AO.SM.B048",
+          "kind": "TEXT",
+          "reviewStatus": "SEMANTIC_RESERVATION",
+          "latinEvidence": "et ómnium circumstántium, quorum tibi fides cógnita est et nota devótio, pro quibus tibi offérimus: vel qui tibi ófferunt hoc sacrifícium laudis, pro se suísque ómnibus: pro redemptióne animárum suárum, pro spe salútis et incolumitátis suæ: tibíque reddunt vota sua ætérno Deo, vivo et vero.",
+          "portugueseEvidence": null,
+          "source": null,
+          "note": "Source compresses the hope of salvation and preservation.",
+          "variant": null,
+          "reviewLayout": "PARALLEL",
+          "authoritative": false
+        }
+      },
+      "previousWitness": {
+        "text": "e de todos os que aqui estão presentes, cuja fé Vos é conhecida e a piedade é notória: pelos quais Vos oferecemos, ou eles Vos oferecem, este sacrifício de louvor por si próprios e por todos os seus, pela redenção das suas almas, pela esperança da sua salvação: é a Vós que oferecem as homenagens, como Deus eterno, vivo e verdadeiro, que sois.",
+        "status": "PROVISIONAL",
+        "canonicalId": "ao.sm.c0156",
+        "editionId": "mr1962",
+        "provenance": {
+          "source": "AO-I18N-006H exact fragment manifest 37e0d646ecb900ee59289fd030b29f02e1534073",
+          "edition": "1962 Roman Missal Portuguese witness candidate",
+          "revision": "006l-review",
+          "rights": "UNVERIFIED"
+        },
+        "sourceCueIds": [
+          "AO.SM.C0156"
+        ],
+        "reviewKind": "SINGLE_CUE_CANDIDATE"
+      },
+      "editorialNote": "Incolumitas register requires independent review.",
+      "provenance": {
+        "method": "NEW_TRANSLATION_FROM_PINNED_NATIVE_LATIN",
+        "approval": "PENDING_INDEPENDENT_REVIEW",
+        "rights": "NO_HISTORICAL_SOURCE_CLEARANCE_ASSERTED"
+      }
+    },
+    {
+      "id": "AO.SM.C0226",
+      "draft": "Senhor Jesus Cristo, Filho do Deus vivo, que, pela vontade do Pai, com a cooperação do Espírito Santo, pela vossa morte destes vida ao mundo: livrai-me, por este vosso sacrossanto Corpo e Sangue, de todas as minhas iniquidades e de todos os males; fazei que eu permaneça sempre fiel aos vossos mandamentos e não permitais que jamais me separe de Vós. Vós que, com o mesmo Deus Pai e o Espírito Santo, viveis e reinais, Deus, pelos séculos dos séculos. Ámen.",
+      "collation": [
+        {
+          "latin": "libera me",
+          "pt": "livrai-me"
+        },
+        {
+          "latin": "ab omnibus iniquitatibus meis",
+          "pt": "de todas as minhas iniquidades"
+        }
+      ],
+      "expected": {
+        "LIVE": {
+          "id": "AO.SM.C0226",
+          "sourceCueIds": [
+            "AO.SM.C0226"
+          ],
+          "speakerRole": "PRIEST",
+          "displayLanguage": "VERNACULAR",
+          "sourceBlockId": "AO.SM.B070",
+          "kind": "TEXT",
+          "reviewStatus": "SEMANTIC_RESERVATION",
+          "latinEvidence": "Dómine Iesu Christe, Fili Dei vivi, qui ex voluntáte Patris, cooperánte Spíritu Sancto, per mortem tuam mundum vivificásti: líbera me per hoc sacrosánctum Corpus et Sánguinem tuum ab ómnibus iniquitátibus meis, et univérsis malis: et fac me tuis semper inhærére mandátis, et a te numquam separári permíttas: Qui cum eódem Deo Patre et Spíritu Sancto vivis et regnas Deus in saecula sæculórum. Amen.",
+          "portugueseEvidence": null,
+          "source": null,
+          "note": "Source changes singular to plural and compresses the iniquities clause.",
+          "variant": null,
+          "reviewLayout": "VERNACULAR_REVIEW",
+          "authoritative": false
+        },
+        "MISSAL": {
+          "id": "AO.SM.C0226",
+          "sourceCueIds": [
+            "AO.SM.C0226"
+          ],
+          "speakerRole": "PRIEST",
+          "displayLanguage": "VERNACULAR",
+          "sourceBlockId": "AO.SM.B070",
+          "kind": "TEXT",
+          "reviewStatus": "SEMANTIC_RESERVATION",
+          "latinEvidence": "Dómine Iesu Christe, Fili Dei vivi, qui ex voluntáte Patris, cooperánte Spíritu Sancto, per mortem tuam mundum vivificásti: líbera me per hoc sacrosánctum Corpus et Sánguinem tuum ab ómnibus iniquitátibus meis, et univérsis malis: et fac me tuis semper inhærére mandátis, et a te numquam separári permíttas: Qui cum eódem Deo Patre et Spíritu Sancto vivis et regnas Deus in saecula sæculórum. Amen.",
+          "portugueseEvidence": null,
+          "source": null,
+          "note": "Source changes singular to plural and compresses the iniquities clause.",
+          "variant": null,
+          "reviewLayout": "PARALLEL",
+          "authoritative": false
+        }
+      },
+      "previousWitness": {
+        "text": "Senhor Jesus Cristo, Filho do Deus vivo, que, por vontade do Pai, cooperando o Espírito Santo, pela vossa morte destes a vida ao mundo: livrai-nos de todos os males por este vosso sacrossanto Corpo e Sangue. Permiti que cumpra sempre os vossos preceitos e nunca me afaste de Vós, que sendo Deus, viveis e reinais com o mesmo Deus Pai e Espírito Santo por todos os séculos dos séculos. Amém.",
+        "status": "PROVISIONAL",
+        "canonicalId": "ao.sm.c0226",
+        "editionId": "mr1962",
+        "provenance": {
+          "source": "AO-I18N-006F pinned individual candidate map 5b2bb5e2321836cca97eeadf9f715ee4d11453f9",
+          "edition": "1962 Roman Missal Portuguese witness candidate",
+          "revision": "006l-review",
+          "rights": "UNVERIFIED"
+        },
+        "sourceCueIds": [
+          "AO.SM.C0226"
+        ],
+        "reviewKind": "ORDINARY"
+      },
+      "editorialNote": null,
+      "provenance": {
+        "method": "NEW_TRANSLATION_FROM_PINNED_NATIVE_LATIN",
+        "approval": "PENDING_INDEPENDENT_REVIEW",
+        "rights": "NO_HISTORICAL_SOURCE_CLEARANCE_ASSERTED"
+      }
+    },
+    {
+      "id": "AO.SM.C0153",
+      "draft": "Em primeiro lugar, nós Vo-los oferecemos pela vossa santa Igreja Católica: dignai-Vos dar-lhe a paz, guardá-la, uni-la e governá-la em toda a terra, juntamente com o vosso servo, o nosso Papa N., e o nosso Bispo N., e com todos os ortodoxos e os que professam a fé católica e apostólica.",
+      "collation": [
+        {
+          "latin": "pacificare custodire adunare et regere",
+          "pt": "dar-lhe a paz, guardá-la, uni-la e governá-la"
+        },
+        {
+          "latin": "Papa nostro N",
+          "pt": "o nosso Papa N."
+        },
+        {
+          "latin": "Antistite nostro N",
+          "pt": "o nosso Bispo N."
+        }
+      ],
+      "expected": {
+        "LIVE": {
+          "id": "AO.SM.C0153",
+          "sourceCueIds": [
+            "AO.SM.C0153"
+          ],
+          "speakerRole": "PRIEST",
+          "displayLanguage": "VERNACULAR",
+          "sourceBlockId": "AO.SM.B047",
+          "kind": "TEXT",
+          "reviewStatus": "NATIVE_LATIN_DIFFERENCE",
+          "latinEvidence": "In primis, quæ tibi offérimus pro Ecclésia tua sancta cathólica: quam pacificáre, custodíre, adunáre et régere dignéris toto orbe terrárum: una cum fámulo tuo Papa nostro N. et Antístite nostro N. et ómnibus orthodóxis, atque cathólicæ et apostólicae fídei cultóribus.",
+          "portugueseEvidence": null,
+          "source": null,
+          "note": "Do not apply an ordinary witness to corrected or selected Latin automatically.",
+          "variant": null,
+          "reviewLayout": "VERNACULAR_REVIEW",
+          "authoritative": false
+        },
+        "MISSAL": {
+          "id": "AO.SM.C0153",
+          "sourceCueIds": [
+            "AO.SM.C0153"
+          ],
+          "speakerRole": "PRIEST",
+          "displayLanguage": "VERNACULAR",
+          "sourceBlockId": "AO.SM.B047",
+          "kind": "TEXT",
+          "reviewStatus": "NATIVE_LATIN_DIFFERENCE",
+          "latinEvidence": "In primis, quæ tibi offérimus pro Ecclésia tua sancta cathólica: quam pacificáre, custodíre, adunáre et régere dignéris toto orbe terrárum: una cum fámulo tuo Papa nostro N. et Antístite nostro N. et ómnibus orthodóxis, atque cathólicæ et apostólicae fídei cultóribus.",
+          "portugueseEvidence": null,
+          "source": null,
+          "note": "Do not apply an ordinary witness to corrected or selected Latin automatically.",
+          "variant": null,
+          "reviewLayout": "PARALLEL",
+          "authoritative": false
+        }
+      },
+      "previousWitness": null,
+      "editorialNote": "Verify antecedent and historical meaning of orthodoxos in liturgical context.",
+      "provenance": {
+        "method": "NEW_TRANSLATION_FROM_PINNED_NATIVE_LATIN",
+        "approval": "PENDING_INDEPENDENT_REVIEW",
+        "rights": "NO_HISTORICAL_SOURCE_CLEARANCE_ASSERTED"
+      }
+    },
+    {
+      "id": "AO.SM.C0194",
+      "draft": "A estes, Senhor, e a todos os que descansam em Cristo, suplicamos que concedais um lugar de refrigério, de luz e de paz.",
+      "collation": [
+        {
+          "latin": "locum refrigerii lucis et pacis",
+          "pt": "um lugar de refrigério, de luz e de paz"
+        }
+      ],
+      "expected": {
+        "LIVE": {
+          "id": "AO.SM.C0194",
+          "sourceCueIds": [
+            "AO.SM.C0194"
+          ],
+          "speakerRole": "PRIEST",
+          "displayLanguage": "VERNACULAR",
+          "sourceBlockId": "AO.SM.B057",
+          "kind": "TEXT",
+          "reviewStatus": "NATIVE_LATIN_DIFFERENCE",
+          "latinEvidence": "Ipsis, Dómine, et ómnibus in Christo quiescéntibus locum refrigérii, lucis et pacis ut indúlgeas, deprecámur.",
+          "portugueseEvidence": null,
+          "source": null,
+          "note": "Do not apply an ordinary witness to corrected or selected Latin automatically.",
+          "variant": null,
+          "reviewLayout": "VERNACULAR_REVIEW",
+          "authoritative": false
+        },
+        "MISSAL": {
+          "id": "AO.SM.C0194",
+          "sourceCueIds": [
+            "AO.SM.C0194"
+          ],
+          "speakerRole": "PRIEST",
+          "displayLanguage": "VERNACULAR",
+          "sourceBlockId": "AO.SM.B057",
+          "kind": "TEXT",
+          "reviewStatus": "NATIVE_LATIN_DIFFERENCE",
+          "latinEvidence": "Ipsis, Dómine, et ómnibus in Christo quiescéntibus locum refrigérii, lucis et pacis ut indúlgeas, deprecámur.",
+          "portugueseEvidence": null,
+          "source": null,
+          "note": "Do not apply an ordinary witness to corrected or selected Latin automatically.",
+          "variant": null,
+          "reviewLayout": "PARALLEL",
+          "authoritative": false
+        }
+      },
+      "previousWitness": {
+        "text": "Nós Vos suplicamos, Senhor, dignai-Vos conceder a estes, assim como a todos os que descansam em Cristo, um lugar de consolação, de luz e de paz.",
+        "status": "PROVISIONAL",
+        "canonicalId": "ao.sm.c0194",
+        "editionId": "mr1962",
+        "provenance": {
+          "source": "AO-I18N-006H exact fragment manifest 37e0d646ecb900ee59289fd030b29f02e1534073",
+          "edition": "1962 Roman Missal Portuguese witness candidate",
+          "revision": "006l-review",
+          "rights": "UNVERIFIED"
+        },
+        "sourceCueIds": [
+          "AO.SM.C0194"
+        ],
+        "reviewKind": "SINGLE_CUE_CANDIDATE"
+      },
+      "editorialNote": null,
+      "provenance": {
+        "method": "NEW_TRANSLATION_FROM_PINNED_NATIVE_LATIN",
+        "approval": "PENDING_INDEPENDENT_REVIEW",
+        "rights": "NO_HISTORICAL_SOURCE_CLEARANCE_ASSERTED"
+      }
+    },
+    {
+      "id": "EPISTLE_OR_LESSON.1",
+      "draft": "Leitura da Epístola do bem-aventurado Apóstolo Paulo aos Coríntios\n1 Cor 13:1-13\nIrmãos: Se eu falar as línguas dos homens e dos Anjos, mas não tiver caridade, tornei-me como bronze que ressoa ou címbalo que retine. E se tiver o dom da profecia, conhecer todos os mistérios e toda a ciência, e tiver toda a fé, a ponto de transportar montanhas, mas não tiver caridade, nada sou. E se distribuir todos os meus bens para alimento dos pobres e entregar o meu corpo para ser queimado, mas não tiver caridade, de nada me aproveita. A caridade é paciente, é benigna; a caridade não é invejosa, não procede temerariamente, não se ensoberbece, não é ambiciosa, não procura os seus próprios interesses, não se irrita, não pensa o mal, não se alegra com a iniquidade, mas alegra-se com a verdade: tudo sofre, tudo crê, tudo espera, tudo suporta. A caridade nunca acaba: quer as profecias desapareçam, quer as línguas cessem, quer a ciência seja abolida. Pois conhecemos em parte e profetizamos em parte. Quando, porém, vier o que é perfeito, desaparecerá o que é parcial. Quando era menino, falava como menino, pensava como menino, raciocinava como menino. Quando me tornei homem, abandonei as coisas de menino. Agora vemos por um espelho, em enigma; então, porém, face a face. Agora conheço em parte; então conhecerei, assim como sou conhecido. Agora permanecem a fé, a esperança e a caridade, estas três; mas a maior delas é a caridade.",
+      "collation": [
+        {
+          "latin": "non cogitat malum",
+          "pt": "não pensa o mal"
+        },
+        {
+          "latin": "Ex parte enim cognoscimus et ex parte prophetamus",
+          "pt": "Pois conhecemos em parte e profetizamos em parte"
+        },
+        {
+          "latin": "velut aes sonans aut cymbalum tinniens",
+          "pt": "como bronze que ressoa ou címbalo que retine"
+        }
+      ],
+      "expected": {
+        "LIVE": {
+          "id": "EPISTLE_OR_LESSON.1",
+          "sourceCueIds": [
+            "EPISTLE_OR_LESSON.1"
+          ],
+          "speakerRole": "SUBDEACON",
+          "displayLanguage": "VERNACULAR",
+          "sourceBlockId": null,
+          "kind": "TEXT",
+          "reviewStatus": "PROPER_SEMANTIC_RESERVATION",
+          "latinEvidence": "Léctio Epístolæ beáti Pauli Apóstoli ad Corinthios\n1 Cor 13:1-13\nFratres: Si linguis hóminum loquar et Angelórum, caritátem autem non hábeam, factus sum velut æs sonans aut cýmbalum tínniens. Et si habúero prophetíam, et nóverim mystéria ómnia et omnem sciéntiam: et si habúero omnem fidem, ita ut montes tránsferam, caritátem autem non habúero, nihil sum. Et si distribúero in cibos páuperum omnes facultátes meas, et si tradídero corpus meum, ita ut árdeam, caritátem autem non habuero, nihil mihi prodest. Cáritas patiens est, benígna est: cáritas non æmulátur, non agit pérperam, non inflátur, non est ambitiósa, non quærit quæ sua sunt, non irritátur, non cógitat malum, non gaudet super iniquitáte, congáudet autem veritáti: ómnia suffert, ómnia credit, ómnia sperat, ómnia sústinet. Cáritas numquam éxcidit: sive prophétiæ evacuabúntur, sive linguæ cessábunt, sive sciéntia destruétur. Ex parte enim cognóscimus, et ex parte prophetámus. Cum autem vénerit quod perféctum est, evacuábitur quod ex parte est. Cum essem párvulus, loquébar ut párvulus, sapiébam ut párvulus, cogitábam ut párvulus. Quando autem factus sum vir, evacuávi quæ erant párvuli. Vidémus nunc per spéculum in ænígmate: tunc autem fácie ad fáciem. Nunc cognósco ex parte: tunc autem cognóscam, sicut et cógnitus sum. Nunc autem manent fides, spes, cáritas, tria hæc: major autem horum est cáritas.",
+          "portugueseEvidence": null,
+          "source": null,
+          "note": "Historical witness compresses or loosens several expressions (e.g. non cogitat malum as não julga mal); verse-level editorial collation required.",
+          "variant": null,
+          "reviewLayout": "VERNACULAR_REVIEW",
+          "authoritative": false
+        },
+        "MISSAL": {
+          "id": "EPISTLE_OR_LESSON.1",
+          "sourceCueIds": [
+            "EPISTLE_OR_LESSON.1"
+          ],
+          "speakerRole": "SUBDEACON",
+          "displayLanguage": "VERNACULAR",
+          "sourceBlockId": null,
+          "kind": "TEXT",
+          "reviewStatus": "PROPER_SEMANTIC_RESERVATION",
+          "latinEvidence": "Léctio Epístolæ beáti Pauli Apóstoli ad Corinthios\n1 Cor 13:1-13\nFratres: Si linguis hóminum loquar et Angelórum, caritátem autem non hábeam, factus sum velut æs sonans aut cýmbalum tínniens. Et si habúero prophetíam, et nóverim mystéria ómnia et omnem sciéntiam: et si habúero omnem fidem, ita ut montes tránsferam, caritátem autem non habúero, nihil sum. Et si distribúero in cibos páuperum omnes facultátes meas, et si tradídero corpus meum, ita ut árdeam, caritátem autem non habuero, nihil mihi prodest. Cáritas patiens est, benígna est: cáritas non æmulátur, non agit pérperam, non inflátur, non est ambitiósa, non quærit quæ sua sunt, non irritátur, non cógitat malum, non gaudet super iniquitáte, congáudet autem veritáti: ómnia suffert, ómnia credit, ómnia sperat, ómnia sústinet. Cáritas numquam éxcidit: sive prophétiæ evacuabúntur, sive linguæ cessábunt, sive sciéntia destruétur. Ex parte enim cognóscimus, et ex parte prophetámus. Cum autem vénerit quod perféctum est, evacuábitur quod ex parte est. Cum essem párvulus, loquébar ut párvulus, sapiébam ut párvulus, cogitábam ut párvulus. Quando autem factus sum vir, evacuávi quæ erant párvuli. Vidémus nunc per spéculum in ænígmate: tunc autem fácie ad fáciem. Nunc cognósco ex parte: tunc autem cognóscam, sicut et cógnitus sum. Nunc autem manent fides, spes, cáritas, tria hæc: major autem horum est cáritas.",
+          "portugueseEvidence": null,
+          "source": null,
+          "note": "Historical witness compresses or loosens several expressions (e.g. non cogitat malum as não julga mal); verse-level editorial collation required.",
+          "variant": null,
+          "reviewLayout": "PARALLEL",
+          "authoritative": false
+        }
+      },
+      "previousWitness": {
+        "sourceBlob": "8853c57828e9ead088dfd70279ca5f309a7cf964",
+        "sourceKey": "Lectio",
+        "rows": [
+          {
+            "kind": "TEXT",
+            "source": "proper",
+            "line": 17,
+            "raw": "Lição da Ep.ª do B. Ap.º Paulo aos Coríntios",
+            "text": "Lição da Ep.ª do B. Ap.º Paulo aos Coríntios",
+            "roleMarker": null,
+            "display": "Lição da Ep.ª do B. Ap.º Paulo aos Coríntios"
+          },
+          {
+            "kind": "ANNOTATION_REVIEW",
+            "source": "proper",
+            "line": 18,
+            "raw": "!1 Cor. 13:1-13",
+            "display": "1 Cor. 13:1-13"
+          },
+          {
+            "kind": "TEXT",
+            "source": "proper",
+            "line": 19,
+            "raw": "Meus irmãos: Se eu falar as línguas dos homens e dos Anjos, mas não tiver caridade, sou como o metal, que tine, ou como o sino, que soa. E se eu tiver o dom de profecia, conhecer todos os mystérios e possuir toda a ciência; e se tiver toda a fé, até ser capaz de transportar montanhas, mas não tiver caridade, nada sou. E se eu distribuir todos meus bens, para sustento dos pobres, e se entregar o meu corpo, para ser queimado, mas não tiver caridade, de nada me aproveitará. A caridade é paciente e benigna; não é invejosa, não é leviana, não é soberba, não é ambiciosa, não procura o próprio interesse, não se irrita, não julga mal, não se alegra com a injustiça; antes regozija-se com a verdade, sofre tudo, acredita em tudo, tudo espera, tudo suporta. A caridade nunca perecerá, ainda que não houvesse mais profecias, ainda que as línguas acabassem, ainda que a ciência desaparecesse; pois estes dons da ciência e da profecia são incompletos. Ora, quando vier o que é perfeito, acabará o que é imperfeito. Quando eu era menino, falava como menino, pensava como menino e discorria como menino; mas, quando me tornei homem, desapareceu o que tinha de menino. Agora vemos em enigmas, como em um espelho; mais tarde veremos face a face. Agora conheço as coisas imperfeitamente; mais tarde conhecê-las-ei, como sou conhecido. Agora permanecem estas três coisas: a fé, a esperança e a caridade; mas a maior das três é a caridade.",
+            "text": "Meus irmãos: Se eu falar as línguas dos homens e dos Anjos, mas não tiver caridade, sou como o metal, que tine, ou como o sino, que soa. E se eu tiver o dom de profecia, conhecer todos os mystérios e possuir toda a ciência; e se tiver toda a fé, até ser capaz de transportar montanhas, mas não tiver caridade, nada sou. E se eu distribuir todos meus bens, para sustento dos pobres, e se entregar o meu corpo, para ser queimado, mas não tiver caridade, de nada me aproveitará. A caridade é paciente e benigna; não é invejosa, não é leviana, não é soberba, não é ambiciosa, não procura o próprio interesse, não se irrita, não julga mal, não se alegra com a injustiça; antes regozija-se com a verdade, sofre tudo, acredita em tudo, tudo espera, tudo suporta. A caridade nunca perecerá, ainda que não houvesse mais profecias, ainda que as línguas acabassem, ainda que a ciência desaparecesse; pois estes dons da ciência e da profecia são incompletos. Ora, quando vier o que é perfeito, acabará o que é imperfeito. Quando eu era menino, falava como menino, pensava como menino e discorria como menino; mas, quando me tornei homem, desapareceu o que tinha de menino. Agora vemos em enigmas, como em um espelho; mais tarde veremos face a face. Agora conheço as coisas imperfeitamente; mais tarde conhecê-las-ei, como sou conhecido. Agora permanecem estas três coisas: a fé, a esperança e a caridade; mas a maior das três é a caridade.",
+            "roleMarker": null,
+            "display": "Meus irmãos: Se eu falar as línguas dos homens e dos Anjos, mas não tiver caridade, sou como o metal, que tine, ou como o sino, que soa. E se eu tiver o dom de profecia, conhecer todos os mystérios e possuir toda a ciência; e se tiver toda a fé, até ser capaz de transportar montanhas, mas não tiver caridade, nada sou. E se eu distribuir todos meus bens, para sustento dos pobres, e se entregar o meu corpo, para ser queimado, mas não tiver caridade, de nada me aproveitará. A caridade é paciente e benigna; não é invejosa, não é leviana, não é soberba, não é ambiciosa, não procura o próprio interesse, não se irrita, não julga mal, não se alegra com a injustiça; antes regozija-se com a verdade, sofre tudo, acredita em tudo, tudo espera, tudo suporta. A caridade nunca perecerá, ainda que não houvesse mais profecias, ainda que as línguas acabassem, ainda que a ciência desaparecesse; pois estes dons da ciência e da profecia são incompletos. Ora, quando vier o que é perfeito, acabará o que é imperfeito. Quando eu era menino, falava como menino, pensava como menino e discorria como menino; mas, quando me tornei homem, desapareceu o que tinha de menino. Agora vemos em enigmas, como em um espelho; mais tarde veremos face a face. Agora conheço as coisas imperfeitamente; mais tarde conhecê-las-ei, como sou conhecido. Agora permanecem estas três coisas: a fé, a esperança e a caridade; mas a maior das três é a caridade."
+          }
+        ]
+      },
+      "editorialNote": "New translation from retained Latin, not an approved Bible quotation; verse-level review pending.",
+      "provenance": {
+        "method": "NEW_TRANSLATION_FROM_PINNED_NATIVE_LATIN",
+        "approval": "PENDING_INDEPENDENT_REVIEW",
+        "rights": "NO_HISTORICAL_SOURCE_CLEARANCE_ASSERTED"
+      }
+    },
+    {
+      "id": "GRADUAL.1",
+      "draft": "Sl 76:15-16\nVós sois o Deus que, só Vós, operais maravilhas: destes a conhecer entre as nações o vosso poder.\n℣. Com o vosso braço libertastes o vosso povo, os filhos de Israel e de José.\n_\nTracto\nSl 99:1-2\nAclamai a Deus com júbilo, toda a terra: servi o Senhor com alegria.\n℣. Entrai na sua presença com júbilo: sabei que o Senhor é Deus.\n℣. Foi Ele quem nos fez, e não nós a nós mesmos: somos o seu povo e as ovelhas do seu pasto.",
+      "collation": [
+        {
+          "latin": "servite Domino in laetitia",
+          "pt": "servi o Senhor com alegria"
+        }
+      ],
+      "expected": {
+        "LIVE": {
+          "id": "GRADUAL.1",
+          "sourceCueIds": [
+            "GRADUAL.1"
+          ],
+          "speakerRole": null,
+          "displayLanguage": "VERNACULAR",
+          "sourceBlockId": null,
+          "kind": "TEXT",
+          "reviewStatus": "PROPER_SEMANTIC_RESERVATION",
+          "latinEvidence": "Ps 76:15; 76:16\nTu es Deus qui facis mirabília solus: notam fecísti in géntibus virtútem tuam.\n℣. Liberásti in bráchio tuo pópulum tuum, fílios Israël et Joseph.\n_\nTractus\nPs 99:1-2\nJubiláte Deo, omnis terra: servíte Dómino in lætítia,\n℣. Intráte in conspéctu ejus in exsultatióne: scitóte, quod Dóminus ipse est Deus.\n℣. Ipse fecit nos, et non ipsi nos: nos autem pópulus ejus, et oves páscuæ ejus.",
+          "portugueseEvidence": null,
+          "source": null,
+          "note": "Tract witness omits servite Domino in laetitia; retain Gradual/Tract boundary and hold entire combined native paragraph.",
+          "variant": null,
+          "reviewLayout": "VERNACULAR_REVIEW",
+          "authoritative": false
+        },
+        "MISSAL": {
+          "id": "GRADUAL.1",
+          "sourceCueIds": [
+            "GRADUAL.1"
+          ],
+          "speakerRole": null,
+          "displayLanguage": "VERNACULAR",
+          "sourceBlockId": null,
+          "kind": "TEXT",
+          "reviewStatus": "PROPER_SEMANTIC_RESERVATION",
+          "latinEvidence": "Ps 76:15; 76:16\nTu es Deus qui facis mirabília solus: notam fecísti in géntibus virtútem tuam.\n℣. Liberásti in bráchio tuo pópulum tuum, fílios Israël et Joseph.\n_\nTractus\nPs 99:1-2\nJubiláte Deo, omnis terra: servíte Dómino in lætítia,\n℣. Intráte in conspéctu ejus in exsultatióne: scitóte, quod Dóminus ipse est Deus.\n℣. Ipse fecit nos, et non ipsi nos: nos autem pópulus ejus, et oves páscuæ ejus.",
+          "portugueseEvidence": null,
+          "source": null,
+          "note": "Tract witness omits servite Domino in laetitia; retain Gradual/Tract boundary and hold entire combined native paragraph.",
+          "variant": null,
+          "reviewLayout": "PARALLEL",
+          "authoritative": false
+        }
+      },
+      "previousWitness": {
+        "sourceBlob": "8853c57828e9ead088dfd70279ca5f309a7cf964",
+        "sourceKey": "Graduale",
+        "rows": [
+          {
+            "kind": "ANNOTATION_REVIEW",
+            "source": "proper",
+            "line": 22,
+            "raw": "!Sl 76:15-16",
+            "display": "Sl 76:15-16"
+          },
+          {
+            "kind": "TEXT",
+            "source": "proper",
+            "line": 23,
+            "raw": "Ó Deus, só Vós praticais maravilhas! Fizestes conhecer aos povos o vosso poder.",
+            "text": "Ó Deus, só Vós praticais maravilhas! Fizestes conhecer aos povos o vosso poder.",
+            "roleMarker": null,
+            "display": "Ó Deus, só Vós praticais maravilhas! Fizestes conhecer aos povos o vosso poder."
+          },
+          {
+            "kind": "TEXT",
+            "source": "proper",
+            "line": 24,
+            "raw": "V. Com o vosso braço forte livrastes o vosso povo os filhos de Israel e de José.",
+            "text": "Com o vosso braço forte livrastes o vosso povo os filhos de Israel e de José.",
+            "roleMarker": "V.",
+            "display": "Com o vosso braço forte livrastes o vosso povo os filhos de Israel e de José."
+          },
+          {
+            "kind": "SEPARATOR",
+            "source": "proper",
+            "line": 25,
+            "raw": "_",
+            "display": "_"
+          },
+          {
+            "kind": "ANNOTATION_REVIEW",
+            "source": "proper",
+            "line": 26,
+            "raw": "!Tractus",
+            "display": "Tracto"
+          },
+          {
+            "kind": "ANNOTATION_REVIEW",
+            "source": "proper",
+            "line": 27,
+            "raw": "!Sl 99:1-2",
+            "display": "Sl 99:1-2"
+          },
+          {
+            "kind": "TEXT",
+            "source": "proper",
+            "line": 28,
+            "raw": "Ó povos de toda a terra, louvai a Deus com júbilo.",
+            "text": "Ó povos de toda a terra, louvai a Deus com júbilo.",
+            "roleMarker": null,
+            "display": "Ó povos de toda a terra, louvai a Deus com júbilo."
+          },
+          {
+            "kind": "TEXT",
+            "source": "proper",
+            "line": 29,
+            "raw": "V. Vinde à sua presença com transportes de alegria; pois sabeis que o Senhor é verdadeiro Deus.",
+            "text": "Vinde à sua presença com transportes de alegria; pois sabeis que o Senhor é verdadeiro Deus.",
+            "roleMarker": "V.",
+            "display": "Vinde à sua presença com transportes de alegria; pois sabeis que o Senhor é verdadeiro Deus."
+          },
+          {
+            "kind": "TEXT",
+            "source": "proper",
+            "line": 30,
+            "raw": "V. Foi Ele quem nos criou, e não nós a nós mesmos. Somos, pois, o seu povo, e as ovelhas de que Ele é o pastor.",
+            "text": "Foi Ele quem nos criou, e não nós a nós mesmos. Somos, pois, o seu povo, e as ovelhas de que Ele é o pastor.",
+            "roleMarker": "V.",
+            "display": "Foi Ele quem nos criou, e não nós a nós mesmos. Somos, pois, o seu povo, e as ovelhas de que Ele é o pastor."
+          }
+        ]
+      },
+      "editorialNote": null,
+      "provenance": {
+        "method": "NEW_TRANSLATION_FROM_PINNED_NATIVE_LATIN",
+        "approval": "PENDING_INDEPENDENT_REVIEW",
+        "rights": "NO_HISTORICAL_SOURCE_CLEARANCE_ASSERTED"
+      }
+    },
+    {
+      "id": "GOSPEL.1",
+      "draft": "Continuação ✠ do santo Evangelho segundo S. Lucas\nLc 18:31-43\nNaquele tempo, Jesus tomou consigo os Doze e disse-lhes: Eis que subimos a Jerusalém, e cumprir-se-á tudo o que foi escrito pelos Profetas acerca do Filho do homem. Pois será entregue aos gentios, escarnecido, flagelado e coberto de escarros; e, depois de O flagelarem, matá-lo-ão, e ao terceiro dia ressuscitará. Eles nada compreenderam destas coisas; esta palavra estava-lhes oculta, e não entendiam o que se dizia. Aconteceu que, ao aproximar-se de Jericó, um cego estava sentado à beira do caminho, mendigando. Ouvindo passar a multidão, perguntou o que era aquilo. Disseram-lhe que Jesus Nazareno passava. E clamou, dizendo: Jesus, Filho de David, tende piedade de mim! Os que iam à frente repreendiam-no para que se calasse. Mas ele clamava ainda mais: Filho de David, tende piedade de mim! Jesus parou e mandou que o trouxessem à sua presença. Quando se aproximou, perguntou-lhe: Que queres que te faça? Ele respondeu: Senhor, que eu veja! Jesus disse-lhe: Vê; a tua fé te salvou. E imediatamente viu e seguia-O, glorificando a Deus. E todo o povo, ao ver isto, deu louvor a Deus.",
+      "collation": [
+        {
+          "latin": "illudetur et flagellabitur et conspuetur",
+          "pt": "escarnecido, flagelado e coberto de escarros"
+        },
+        {
+          "latin": "postquam flagellaverint occident eum",
+          "pt": "depois de O flagelarem, matá-lo-ão"
+        }
+      ],
+      "expected": {
+        "LIVE": {
+          "id": "GOSPEL.1",
+          "sourceCueIds": [
+            "GOSPEL.1"
+          ],
+          "speakerRole": "DEACON",
+          "displayLanguage": "VERNACULAR",
+          "sourceBlockId": null,
+          "kind": "TEXT",
+          "reviewStatus": "PROPER_SEMANTIC_RESERVATION",
+          "latinEvidence": "Sequéntia ✠ sancti Evangélii secúndum Lucam\nLuc 18:31-43\nIn illo témpore: Assúmpsit Jesus duódecim, et ait illis: Ecce, ascéndimus Jerosólymam, et consummabúntur ómnia, quæ scripta sunt per Prophétas de Fílio hominis. Tradétur enim Géntibus, et illudétur, et flagellábitur, et conspuétur: et postquam flagelláverint, occídent eum, et tértia die resúrget. Et ipsi nihil horum intellexérunt, et erat verbum istud abscónditum ab eis, et non intellegébant quæ dicebántur. Factum est autem, cum appropinquáret Jéricho, cæcus quidam sedébat secus viam, mendícans. Et cum audíret turbam prætereúntem, interrogábat, quid hoc esset. Dixérunt autem ei, quod Jesus Nazarénus transíret. Et clamávit, dicens: Jesu, fili David, miserére mei. Et qui præíbant, increpábant eum, ut tacéret. Ipse vero multo magis clamábat: Fili David, miserére mei. Stans autem Jesus, jussit illum addúci ad se. Et cum appropinquásset, interrogávit illum, dicens: Quid tibi vis fáciam? At ille dixit: Dómine, ut vídeam. Et Jesus dixit illi: Réspice, fides tua te salvum fecit. Et conféstim vidit, et sequebátur illum, magníficans Deum. Et omnis plebs ut vidit, dedit laudem Deo.",
+          "portugueseEvidence": null,
+          "source": null,
+          "note": "Historical witness renders flagellabitur as injuriado in the prediction, and later uses flagelado. Hold for verse-level collation; preserve native combined heading and body.",
+          "variant": null,
+          "reviewLayout": "VERNACULAR_REVIEW",
+          "authoritative": false
+        },
+        "MISSAL": {
+          "id": "GOSPEL.1",
+          "sourceCueIds": [
+            "GOSPEL.1"
+          ],
+          "speakerRole": "DEACON",
+          "displayLanguage": "VERNACULAR",
+          "sourceBlockId": null,
+          "kind": "TEXT",
+          "reviewStatus": "PROPER_SEMANTIC_RESERVATION",
+          "latinEvidence": "Sequéntia ✠ sancti Evangélii secúndum Lucam\nLuc 18:31-43\nIn illo témpore: Assúmpsit Jesus duódecim, et ait illis: Ecce, ascéndimus Jerosólymam, et consummabúntur ómnia, quæ scripta sunt per Prophétas de Fílio hominis. Tradétur enim Géntibus, et illudétur, et flagellábitur, et conspuétur: et postquam flagelláverint, occídent eum, et tértia die resúrget. Et ipsi nihil horum intellexérunt, et erat verbum istud abscónditum ab eis, et non intellegébant quæ dicebántur. Factum est autem, cum appropinquáret Jéricho, cæcus quidam sedébat secus viam, mendícans. Et cum audíret turbam prætereúntem, interrogábat, quid hoc esset. Dixérunt autem ei, quod Jesus Nazarénus transíret. Et clamávit, dicens: Jesu, fili David, miserére mei. Et qui præíbant, increpábant eum, ut tacéret. Ipse vero multo magis clamábat: Fili David, miserére mei. Stans autem Jesus, jussit illum addúci ad se. Et cum appropinquásset, interrogávit illum, dicens: Quid tibi vis fáciam? At ille dixit: Dómine, ut vídeam. Et Jesus dixit illi: Réspice, fides tua te salvum fecit. Et conféstim vidit, et sequebátur illum, magníficans Deum. Et omnis plebs ut vidit, dedit laudem Deo.",
+          "portugueseEvidence": null,
+          "source": null,
+          "note": "Historical witness renders flagellabitur as injuriado in the prediction, and later uses flagelado. Hold for verse-level collation; preserve native combined heading and body.",
+          "variant": null,
+          "reviewLayout": "PARALLEL",
+          "authoritative": false
+        }
+      },
+      "previousWitness": {
+        "sourceBlob": "8853c57828e9ead088dfd70279ca5f309a7cf964",
+        "sourceKey": "Evangelium",
+        "rows": [
+          {
+            "kind": "TEXT",
+            "source": "proper",
+            "line": 38,
+            "raw": "Continuação ++ do santo Evangelho segundo S. Lucas",
+            "text": "Continuação ++ do santo Evangelho segundo S. Lucas",
+            "roleMarker": null,
+            "display": "Continuação ✠ do santo Evangelho segundo S. Lucas"
+          },
+          {
+            "kind": "ANNOTATION_REVIEW",
+            "source": "proper",
+            "line": 39,
+            "raw": "!Lc 18:31-43",
+            "display": "Lc 18:31-43"
+          },
+          {
+            "kind": "TEXT",
+            "source": "proper",
+            "line": 40,
+            "raw": "Naquele tempo, levou Jesus consigo os Doze e disse-lhes: «Eis que subimos para Jerusalém, onde se vai cumprir o que os Profetas escreveram a respeito do Filho do homem, pois será entregue aos gentios, será escarnecido, injuriado e cuspido; e, depois de O haverem flagelado, será morto; mas ressuscitará ao terceiro dia». Porém eles não compreenderam estas palavras (pois o sentido delas era-lhes oculto) e não entendiam a sua significação. Chegou, então, Jesus perto de Jericó, onde estava um cego à beira do caminho a pedir esmola. Ouvindo este o rumor das turbas, perguntou o que era aquilo. E disseram-lhe: «É Jesus de Nazaré que passa». Logo, ele começou a gritar: «Jesus, filho de David, tende piedade de mim!». Aqueles que iam adiante repreenderam-no rudemente, dizendo-lhe que se calasse. Mas ele gritava ainda com mais força: «Jesus, filho de David, tende piedade de mim!». Então Jesus, parando, mandou que Lhe levassem o cego. Quando este já estava ao pé, interrogou-o Jesus: «Que queres que faça?». Ele respondeu: «Senhor, fazei que eu veja!». Jesus disse-lhe: «Pois vê! A tua fé salvou-te!». Logo, começou a ver. E, acompanhando Jesus, glorificava Deus. E todo o povo que presenciou isto louvou a Deus.",
+            "text": "Naquele tempo, levou Jesus consigo os Doze e disse-lhes: «Eis que subimos para Jerusalém, onde se vai cumprir o que os Profetas escreveram a respeito do Filho do homem, pois será entregue aos gentios, será escarnecido, injuriado e cuspido; e, depois de O haverem flagelado, será morto; mas ressuscitará ao terceiro dia». Porém eles não compreenderam estas palavras (pois o sentido delas era-lhes oculto) e não entendiam a sua significação. Chegou, então, Jesus perto de Jericó, onde estava um cego à beira do caminho a pedir esmola. Ouvindo este o rumor das turbas, perguntou o que era aquilo. E disseram-lhe: «É Jesus de Nazaré que passa». Logo, ele começou a gritar: «Jesus, filho de David, tende piedade de mim!». Aqueles que iam adiante repreenderam-no rudemente, dizendo-lhe que se calasse. Mas ele gritava ainda com mais força: «Jesus, filho de David, tende piedade de mim!». Então Jesus, parando, mandou que Lhe levassem o cego. Quando este já estava ao pé, interrogou-o Jesus: «Que queres que faça?». Ele respondeu: «Senhor, fazei que eu veja!». Jesus disse-lhe: «Pois vê! A tua fé salvou-te!». Logo, começou a ver. E, acompanhando Jesus, glorificava Deus. E todo o povo que presenciou isto louvou a Deus.",
+            "roleMarker": null,
+            "display": "Naquele tempo, levou Jesus consigo os Doze e disse-lhes: «Eis que subimos para Jerusalém, onde se vai cumprir o que os Profetas escreveram a respeito do Filho do homem, pois será entregue aos gentios, será escarnecido, injuriado e cuspido; e, depois de O haverem flagelado, será morto; mas ressuscitará ao terceiro dia». Porém eles não compreenderam estas palavras (pois o sentido delas era-lhes oculto) e não entendiam a sua significação. Chegou, então, Jesus perto de Jericó, onde estava um cego à beira do caminho a pedir esmola. Ouvindo este o rumor das turbas, perguntou o que era aquilo. E disseram-lhe: «É Jesus de Nazaré que passa». Logo, ele começou a gritar: «Jesus, filho de David, tende piedade de mim!». Aqueles que iam adiante repreenderam-no rudemente, dizendo-lhe que se calasse. Mas ele gritava ainda com mais força: «Jesus, filho de David, tende piedade de mim!». Então Jesus, parando, mandou que Lhe levassem o cego. Quando este já estava ao pé, interrogou-o Jesus: «Que queres que faça?». Ele respondeu: «Senhor, fazei que eu veja!». Jesus disse-lhe: «Pois vê! A tua fé salvou-te!». Logo, começou a ver. E, acompanhando Jesus, glorificava Deus. E todo o povo que presenciou isto louvou a Deus."
+          }
+        ]
+      },
+      "editorialNote": "New translation from retained Latin, not an approved Bible quotation; verse-level review pending.",
+      "provenance": {
+        "method": "NEW_TRANSLATION_FROM_PINNED_NATIVE_LATIN",
+        "approval": "PENDING_INDEPENDENT_REVIEW",
+        "rights": "NO_HISTORICAL_SOURCE_CLEARANCE_ASSERTED"
+      }
+    },
+    {
+      "id": "POSTCOMMUNION_SET.1",
+      "draft": "Suplicamo-Vos, Deus omnipotente, que nós, que recebemos os alimentos celestes, sejamos por eles fortalecidos contra todas as adversidades.\nPor Nosso Senhor Jesus Cristo, vosso Filho, que convosco vive e reina na unidade do Espírito Santo, Deus, por todos os séculos dos séculos.",
+      "collation": [
+        {
+          "latin": "omnipotens Deus",
+          "pt": "Deus omnipotente"
+        },
+        {
+          "latin": "coelestia alimenta percepimus",
+          "pt": "recebemos os alimentos celestes"
+        }
+      ],
+      "expected": {
+        "LIVE": {
+          "id": "POSTCOMMUNION_SET.1",
+          "sourceCueIds": [
+            "POSTCOMMUNION_SET.1"
+          ],
+          "speakerRole": "PRIEST",
+          "displayLanguage": "VERNACULAR",
+          "sourceBlockId": null,
+          "kind": "TEXT",
+          "reviewStatus": "PROPER_SEMANTIC_RESERVATION",
+          "latinEvidence": "Quǽsumus, omnípotens Deus: ut, qui coeléstia aliménta percépimus, per hæc contra ómnia adversa muniámur.\nPer Dóminum nostrum Iesum Christum, Fílium tuum: Qui tecum vivit et regnat in unitáte Spíritus Sancti, Deus, per ómnia sǽcula sæculórum.",
+          "portugueseEvidence": null,
+          "source": null,
+          "note": "Witness omits omnipotens in the invocation and compresses plural alimenta; hold pending correction.",
+          "variant": null,
+          "reviewLayout": "VERNACULAR_REVIEW",
+          "authoritative": false
+        },
+        "MISSAL": {
+          "id": "POSTCOMMUNION_SET.1",
+          "sourceCueIds": [
+            "POSTCOMMUNION_SET.1"
+          ],
+          "speakerRole": "PRIEST",
+          "displayLanguage": "VERNACULAR",
+          "sourceBlockId": null,
+          "kind": "TEXT",
+          "reviewStatus": "PROPER_SEMANTIC_RESERVATION",
+          "latinEvidence": "Quǽsumus, omnípotens Deus: ut, qui coeléstia aliménta percépimus, per hæc contra ómnia adversa muniámur.\nPer Dóminum nostrum Iesum Christum, Fílium tuum: Qui tecum vivit et regnat in unitáte Spíritus Sancti, Deus, per ómnia sǽcula sæculórum.",
+          "portugueseEvidence": null,
+          "source": null,
+          "note": "Witness omits omnipotens in the invocation and compresses plural alimenta; hold pending correction.",
+          "variant": null,
+          "reviewLayout": "PARALLEL",
+          "authoritative": false
+        }
+      },
+      "previousWitness": {
+        "sourceBlob": "8853c57828e9ead088dfd70279ca5f309a7cf964",
+        "sourceKey": "Postcommunio",
+        "rows": [
+          {
+            "kind": "TEXT",
+            "source": "proper",
+            "line": 55,
+            "raw": "Vos pedimos, ó Deus, que este alimento celestial que recebemos nos fortifique contra todas as adversidades.",
+            "text": "Vos pedimos, ó Deus, que este alimento celestial que recebemos nos fortifique contra todas as adversidades.",
+            "roleMarker": null,
+            "display": "Vos pedimos, ó Deus, que este alimento celestial que recebemos nos fortifique contra todas as adversidades."
+          },
+          {
+            "kind": "TEXT",
+            "source": "prayers",
+            "line": 137,
+            "raw": "r. Por Nosso Senhor Jesus Cristo, vosso Filho que, sendo Deus, vive e reina convosco na unidade do Espírito Santo, ~",
+            "text": "Por Nosso Senhor Jesus Cristo, vosso Filho que, sendo Deus, vive e reina convosco na unidade do Espírito Santo,",
+            "roleMarker": "r.",
+            "display": "Por Nosso Senhor Jesus Cristo, vosso Filho que, sendo Deus, vive e reina convosco na unidade do Espírito Santo,"
+          },
+          {
+            "kind": "TEXT",
+            "source": "prayers",
+            "line": 138,
+            "raw": "por todos os séculos dos séculos.",
+            "text": "por todos os séculos dos séculos.",
+            "roleMarker": null,
+            "display": "por todos os séculos dos séculos."
+          }
+        ]
+      },
+      "editorialNote": null,
+      "provenance": {
+        "method": "NEW_TRANSLATION_FROM_PINNED_NATIVE_LATIN",
+        "approval": "PENDING_INDEPENDENT_REVIEW",
+        "rights": "NO_HISTORICAL_SOURCE_CLEARANCE_ASSERTED"
+      }
+    }
+  ],
+  "languageRegister": "Traditional formal Portuguese; European spellings provisionally."
+}
