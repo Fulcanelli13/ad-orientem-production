@@ -1,0 +1,70 @@
+{
+  "schema": "AO_ES_DAILY_REVIEW_INDEX_V1",
+  "productionApproved": false,
+  "releaseAuthorized": false,
+  "source": "src/pray/journey-book.data.js",
+  "baseline": "c627a2795441390866e6abba804ade03ec5a0cae6a0888c7f8b1312e5b8439fe",
+  "reviewLedgerSha256": "ca6e5103482a765099412b8792815705dc05e1f262b65a4f11c652107fb6362b",
+  "newDraftsSha256": "286c7047ef195d66d8c4c7f77c3a0b608f767202516a46eace4f9935f481a381",
+  "stageDraftsSha256": "cbc969eb9f3f524b7b16c44b6dbfa7e8fb5a2025ff4b660d4fa283eb780e5db3",
+  "newLatinDrafts": [
+    "dead_de_profundis",
+    "foundations_apostles_creed",
+    "foundations_glory_be",
+    "foundations_guardian_angel",
+    "foundations_hail_mary",
+    "foundations_our_father",
+    "foundations_sign_of_cross",
+    "marian_hail_holy_queen"
+  ],
+  "reusedExactLatin": [
+    "sacrament_come_holy_spirit",
+    "foundations_act_of_faith",
+    "foundations_act_of_hope",
+    "foundations_act_of_love",
+    "sacrament_act_of_contrition"
+  ],
+  "journeys": [
+    {
+      "id": "pray.morning_evening",
+      "stages": [
+        [
+          "Oración de la mañana",
+          11
+        ],
+        [
+          "Oración de la noche",
+          13
+        ]
+      ]
+    },
+    {
+      "id": "pray.nightly_examen",
+      "stages": [
+        [
+          "Recogimiento y acción de gracias",
+          1
+        ],
+        [
+          "Deberes para con Dios",
+          1
+        ],
+        [
+          "Deberes para con el prójimo",
+          1
+        ],
+        [
+          "Tu propia conducta",
+          1
+        ],
+        [
+          "Contrición y propósito de enmienda",
+          2
+        ]
+      ]
+    }
+  ],
+  "binding": "Spanish review only; exact stage, source title, stage word, source metadata and full native Latin anchors; stage withheld on any witness drift",
+  "guidance": "six notes translated separately from prayers; preserves non-consented temptation distinction, stopping rule and sacramental Confession disclaimer",
+  "remaining": "historical verification, terminology reconciliation across core and daily readers, separate morning offering, wider devotions, Bible rights and coverage"
+}
