@@ -1,0 +1,1955 @@
+{
+  "schema": "AO_ES_ORDINARY_SEGMENTS_V2",
+  "productionApproved": false,
+  "spans": [
+    {
+      "block": "AO.SM.B007",
+      "source": {
+        "path": "Ordo/Ordo.txt",
+        "blobSha": "650a580717a7eea84b66d152a7324acb3ed58e68",
+        "start": 37,
+        "end": 37,
+        "raw": "M. Yo pecador me confieso a Dios todopoderoso, a la bienaventurada siempre Virgen María, al bienaventurado San Miguel Arcángel, al bienaventurado San Juan Bautista, a los santos Apóstoles San Pedro y San Pablo, a todos los Santos y a vos, Padre, que pequé mucho con el pensamiento, palabra y obra; (dándose en el pecho tres veces) por mi culpa, por mi culpa, por mi grandísima culpa. Por tanto, ruego a la bienaventurada siempre Virgen María, al bienaventurado San Miguel Arcángel, al bienaventurado San Juan Bautista, a los Santos Apóstoles San Pedro y San Pablo, a todos los Santos y a vos, Padre, que roguéis por mí a Dios Nuestro Señor. \t"
+      },
+      "removed": [
+        "(dándose en el pecho tres veces)"
+      ],
+      "normalized": "Yo pecador me confieso a Dios todopoderoso, a la bienaventurada siempre Virgen María, al bienaventurado San Miguel Arcángel, al bienaventurado San Juan Bautista, a los santos Apóstoles San Pedro y San Pablo, a todos los Santos y a vos, Padre, que pequé mucho con el pensamiento, palabra y obra; por mi culpa, por mi culpa, por mi grandísima culpa. Por tanto, ruego a la bienaventurada siempre Virgen María, al bienaventurado San Miguel Arcángel, al bienaventurado San Juan Bautista, a los Santos Apóstoles San Pedro y San Pablo, a todos los Santos y a vos, Padre, que roguéis por mí a Dios Nuestro Señor.",
+      "rows": [
+        {
+          "cueIds": [
+            "AO.SM.C0021"
+          ],
+          "start": 0,
+          "end": 295,
+          "text": "Yo pecador me confieso a Dios todopoderoso, a la bienaventurada siempre Virgen María, al bienaventurado San Miguel Arcángel, al bienaventurado San Juan Bautista, a los santos Apóstoles San Pedro y San Pablo, a todos los Santos y a vos, Padre, que pequé mucho con el pensamiento, palabra y obra;",
+          "status": "SEGMENT_CANDIDATE",
+          "issue": null,
+          "runtimeAllowed": false
+        },
+        {
+          "cueIds": [
+            "AO.SM.C0022"
+          ],
+          "start": 295,
+          "end": 348,
+          "text": "por mi culpa, por mi culpa, por mi grandísima culpa.",
+          "status": "SEGMENT_CANDIDATE",
+          "issue": null,
+          "runtimeAllowed": false
+        },
+        {
+          "cueIds": [
+            "AO.SM.C0023"
+          ],
+          "start": 348,
+          "end": 604,
+          "text": "Por tanto, ruego a la bienaventurada siempre Virgen María, al bienaventurado San Miguel Arcángel, al bienaventurado San Juan Bautista, a los Santos Apóstoles San Pedro y San Pablo, a todos los Santos y a vos, Padre, que roguéis por mí a Dios Nuestro Señor.",
+          "status": "SEGMENT_CANDIDATE",
+          "issue": null,
+          "runtimeAllowed": false
+        }
+      ],
+      "runtimeAllowed": false
+    },
+    {
+      "block": "AO.SM.B012",
+      "source": {
+        "path": "Ordo/Ordo.txt",
+        "blobSha": "650a580717a7eea84b66d152a7324acb3ed58e68",
+        "start": 58,
+        "end": 58,
+        "raw": "v. Señor, os suplicamos por los méritos de vuestros Santos cuyas reliquias están aquí (besa el altar) y de todos los Santos, que os dignéis perdonarme todos mis pecados. Amén."
+      },
+      "removed": [
+        "(besa el altar)"
+      ],
+      "normalized": "Señor, os suplicamos por los méritos de vuestros Santos cuyas reliquias están aquí y de todos los Santos, que os dignéis perdonarme todos mis pecados. Amén.",
+      "rows": [
+        {
+          "cueIds": [
+            "AO.SM.C0038"
+          ],
+          "start": 0,
+          "end": 56,
+          "text": "Señor, os suplicamos por los méritos de vuestros Santos",
+          "status": "SEGMENT_CANDIDATE",
+          "issue": null,
+          "runtimeAllowed": false
+        },
+        {
+          "cueIds": [
+            "AO.SM.C0039"
+          ],
+          "start": 56,
+          "end": 156,
+          "text": "cuyas reliquias están aquí y de todos los Santos, que os dignéis perdonarme todos mis pecados. Amén.",
+          "status": "SEGMENT_CANDIDATE",
+          "issue": null,
+          "runtimeAllowed": false
+        }
+      ],
+      "runtimeAllowed": false
+    },
+    {
+      "block": "AO.SM.B031",
+      "source": {
+        "path": "Ordo/Ordo.txt",
+        "blobSha": "650a580717a7eea84b66d152a7324acb3ed58e68",
+        "start": 164,
+        "end": 164,
+        "raw": "v. Recibid, oh Padre santo, omnipotente Dios, esta inmaculada Hostia que yo, indigno sacerdote vuestro, os ofrezco a Vos, mi Dios vivo y verdadero, por mis innumerables pecados, ofensas y negligencias, por todos los que están presentes, y también por todos los fieles cristianos, vivos y difuntos, para que a mí y a ellos nos sea causa de salud para la vida eterna. Amén.\t"
+      },
+      "removed": [],
+      "normalized": "Recibid, oh Padre santo, omnipotente Dios, esta inmaculada Hostia que yo, indigno sacerdote vuestro, os ofrezco a Vos, mi Dios vivo y verdadero, por mis innumerables pecados, ofensas y negligencias, por todos los que están presentes, y también por todos los fieles cristianos, vivos y difuntos, para que a mí y a ellos nos sea causa de salud para la vida eterna. Amén.",
+      "rows": [
+        {
+          "cueIds": [
+            "AO.SM.C0110"
+          ],
+          "start": 0,
+          "end": 368,
+          "text": "Recibid, oh Padre santo, omnipotente Dios, esta inmaculada Hostia que yo, indigno sacerdote vuestro, os ofrezco a Vos, mi Dios vivo y verdadero, por mis innumerables pecados, ofensas y negligencias, por todos los que están presentes, y también por todos los fieles cristianos, vivos y difuntos, para que a mí y a ellos nos sea causa de salud para la vida eterna. Amén.",
+          "status": "HELD_TEXTUAL",
+          "issue": "Latin aeternus not explicit in Spanish opening.",
+          "runtimeAllowed": false
+        }
+      ],
+      "runtimeAllowed": false
+    },
+    {
+      "block": "AO.SM.B032",
+      "source": {
+        "path": "Ordo/Ordo.txt",
+        "blobSha": "650a580717a7eea84b66d152a7324acb3ed58e68",
+        "start": 167,
+        "end": 167,
+        "raw": "v. Oh Dios, que creasteis maravillosamente la dignidad de la naturaleza humana y más maravillosamente aún la habéis reformado por el misterio que representa la mezcla de esta agua y vino, hacednos participar de la divinidad de vuestro Hijo, Señor Nuestro Jesucristo, que se dignó hacerse partícipe de nuestra humanidad: El cual, siendo Dios, vive y reina con Vos en unidad del Espíritu Santo, por todos los siglos de los siglos. Amén.\t"
+      },
+      "removed": [],
+      "normalized": "Oh Dios, que creasteis maravillosamente la dignidad de la naturaleza humana y más maravillosamente aún la habéis reformado por el misterio que representa la mezcla de esta agua y vino, hacednos participar de la divinidad de vuestro Hijo, Señor Nuestro Jesucristo, que se dignó hacerse partícipe de nuestra humanidad: El cual, siendo Dios, vive y reina con Vos en unidad del Espíritu Santo, por todos los siglos de los siglos. Amén.",
+      "rows": [
+        {
+          "cueIds": [
+            "AO.SM.C0112"
+          ],
+          "start": 0,
+          "end": 123,
+          "text": "Oh Dios, que creasteis maravillosamente la dignidad de la naturaleza humana y más maravillosamente aún la habéis reformado",
+          "status": "SEGMENT_CANDIDATE",
+          "issue": null,
+          "runtimeAllowed": false
+        },
+        {
+          "cueIds": [
+            "AO.SM.C0113"
+          ],
+          "start": 123,
+          "end": 431,
+          "text": "por el misterio que representa la mezcla de esta agua y vino, hacednos participar de la divinidad de vuestro Hijo, Señor Nuestro Jesucristo, que se dignó hacerse partícipe de nuestra humanidad: El cual, siendo Dios, vive y reina con Vos en unidad del Espíritu Santo, por todos los siglos de los siglos. Amén.",
+          "status": "HELD_TEXTUAL",
+          "issue": "Spanish order differs; Son's title and doxology require textual comparison.",
+          "runtimeAllowed": false
+        }
+      ],
+      "runtimeAllowed": false
+    },
+    {
+      "block": "AO.SM.B033",
+      "source": {
+        "path": "Ordo/Ordo.txt",
+        "blobSha": "650a580717a7eea84b66d152a7324acb3ed58e68",
+        "start": 173,
+        "end": 173,
+        "raw": "v. Os ofrecemos, Señor, el Cáliz de Salvación, suplicando a vuestra clemencia que en suave olor ascienda a la presencia de vuestra divina Majestad, por nuestra salvación y la de todo el mundo. Amén."
+      },
+      "removed": [],
+      "normalized": "Os ofrecemos, Señor, el Cáliz de Salvación, suplicando a vuestra clemencia que en suave olor ascienda a la presencia de vuestra divina Majestad, por nuestra salvación y la de todo el mundo. Amén.",
+      "rows": [
+        {
+          "cueIds": [
+            "AO.SM.C0114"
+          ],
+          "start": 0,
+          "end": 195,
+          "text": "Os ofrecemos, Señor, el Cáliz de Salvación, suplicando a vuestra clemencia que en suave olor ascienda a la presencia de vuestra divina Majestad, por nuestra salvación y la de todo el mundo. Amén.",
+          "status": "SEGMENT_CANDIDATE",
+          "issue": null,
+          "runtimeAllowed": false
+        }
+      ],
+      "runtimeAllowed": false
+    },
+    {
+      "block": "AO.SM.B035",
+      "source": {
+        "path": "Ordo/Ordo.txt",
+        "blobSha": "650a580717a7eea84b66d152a7324acb3ed58e68",
+        "start": 177,
+        "end": 177,
+        "raw": "v. Venid, Santificador omnipotente, eterno Dios, y bendecid + este Sacrificio, preparado a honra de vuestro santo Nombre."
+      },
+      "removed": [],
+      "normalized": "Venid, Santificador omnipotente, eterno Dios, y bendecid + este Sacrificio, preparado a honra de vuestro santo Nombre.",
+      "rows": [
+        {
+          "cueIds": [
+            "AO.SM.C0118"
+          ],
+          "start": 0,
+          "end": 46,
+          "text": "Venid, Santificador omnipotente, eterno Dios,",
+          "status": "SEGMENT_CANDIDATE",
+          "issue": null,
+          "runtimeAllowed": false
+        },
+        {
+          "cueIds": [
+            "AO.SM.C0119"
+          ],
+          "start": 46,
+          "end": 118,
+          "text": "y bendecid + este Sacrificio, preparado a honra de vuestro santo Nombre.",
+          "status": "SEGMENT_CANDIDATE",
+          "issue": null,
+          "runtimeAllowed": false
+        }
+      ],
+      "runtimeAllowed": false
+    },
+    {
+      "block": "AO.SM.B037",
+      "source": {
+        "path": "Ordo/Ordo.txt",
+        "blobSha": "650a580717a7eea84b66d152a7324acb3ed58e68",
+        "start": 194,
+        "end": 194,
+        "raw": "v. Lavaré mis manos entre los inocentes y estaré, oh Señor, alrededor de vuestro altar. Para escuchar vuestras alabanzas y publicar todas vuestras maravillas. Señor, yo he amado el decoro de vuestra casa y el lugar donde reside vuestra gloria. No perdáis, Señor, mi alma con los impíos, ni mi vida con los hombres sanguinarios. En cuyas manos no hay más que crimer y cuya diestra está llena de sobornos. En cambio yo he amado la inocencia; salvadme y tened piedad de mí. Mis pies han procurado seguir siempre el camino recto; y os bendeciré en vuestras iglesias, Señor."
+      },
+      "removed": [],
+      "normalized": "Lavaré mis manos entre los inocentes y estaré, oh Señor, alrededor de vuestro altar. Para escuchar vuestras alabanzas y publicar todas vuestras maravillas. Señor, yo he amado el decoro de vuestra casa y el lugar donde reside vuestra gloria. No perdáis, Señor, mi alma con los impíos, ni mi vida con los hombres sanguinarios. En cuyas manos no hay más que crimer y cuya diestra está llena de sobornos. En cambio yo he amado la inocencia; salvadme y tened piedad de mí. Mis pies han procurado seguir siempre el camino recto; y os bendeciré en vuestras iglesias, Señor.",
+      "rows": [
+        {
+          "cueIds": [
+            "AO.SM.C0125"
+          ],
+          "start": 0,
+          "end": 566,
+          "text": "Lavaré mis manos entre los inocentes y estaré, oh Señor, alrededor de vuestro altar. Para escuchar vuestras alabanzas y publicar todas vuestras maravillas. Señor, yo he amado el decoro de vuestra casa y el lugar donde reside vuestra gloria. No perdáis, Señor, mi alma con los impíos, ni mi vida con los hombres sanguinarios. En cuyas manos no hay más que crimer y cuya diestra está llena de sobornos. En cambio yo he amado la inocencia; salvadme y tened piedad de mí. Mis pies han procurado seguir siempre el camino recto; y os bendeciré en vuestras iglesias, Señor.",
+          "status": "HELD_TEXTUAL",
+          "issue": "Source crimer typo; Psalm heading belongs to separate reference metadata.",
+          "runtimeAllowed": false
+        }
+      ],
+      "runtimeAllowed": false
+    },
+    {
+      "block": "AO.SM.B037",
+      "source": {
+        "path": "Ordo/Prayers.txt",
+        "blobSha": "3809acbf1dfc81df9b73ae9eb06083a8e6e1eead",
+        "start": 21,
+        "end": 22,
+        "raw": "V. Gloria al Padre, al Hijo, y al Espíritu Santo.\nR. Como era en el principio, ahora y siempre, por los siglos de los siglos. Amén."
+      },
+      "removed": [],
+      "normalized": "Gloria al Padre, al Hijo, y al Espíritu Santo. Como era en el principio, ahora y siempre, por los siglos de los siglos. Amén.",
+      "rows": [
+        {
+          "cueIds": [
+            "AO.SM.C0126"
+          ],
+          "start": 0,
+          "end": 47,
+          "text": "Gloria al Padre, al Hijo, y al Espíritu Santo.",
+          "status": "SEGMENT_CANDIDATE",
+          "issue": null,
+          "runtimeAllowed": false
+        },
+        {
+          "cueIds": [
+            "AO.SM.C0127"
+          ],
+          "start": 47,
+          "end": 125,
+          "text": "Como era en el principio, ahora y siempre, por los siglos de los siglos. Amén.",
+          "status": "SEGMENT_CANDIDATE",
+          "issue": null,
+          "runtimeAllowed": false
+        }
+      ],
+      "runtimeAllowed": false
+    },
+    {
+      "block": "AO.SM.B038",
+      "source": {
+        "path": "Ordo/Ordo.txt",
+        "blobSha": "650a580717a7eea84b66d152a7324acb3ed58e68",
+        "start": 199,
+        "end": 199,
+        "raw": "v. Recibid, oh Santa Trinidad, esta oblación que os ofrecemos en memoria de la Pasión, Resurrección y Ascensión de nuestro Señor Jesucristo; y en honor de la Bienaventurada siempre Virgen María y de San Juan Bautista y de los Santos Apóstoles Pedro y pablo, y de éstos y de todos los Santos, para que a ellos les ceda en honor y a nosotros en salud, y ellos en los cielos se dignen interceder por nosotros que celebramos su memoria en la tierra. Por el mismo Jesucristo nuestro Señor. Amén."
+      },
+      "removed": [],
+      "normalized": "Recibid, oh Santa Trinidad, esta oblación que os ofrecemos en memoria de la Pasión, Resurrección y Ascensión de nuestro Señor Jesucristo; y en honor de la Bienaventurada siempre Virgen María y de San Juan Bautista y de los Santos Apóstoles Pedro y pablo, y de éstos y de todos los Santos, para que a ellos les ceda en honor y a nosotros en salud, y ellos en los cielos se dignen interceder por nosotros que celebramos su memoria en la tierra. Por el mismo Jesucristo nuestro Señor. Amén.",
+      "rows": [
+        {
+          "cueIds": [
+            "AO.SM.C0128"
+          ],
+          "start": 0,
+          "end": 487,
+          "text": "Recibid, oh Santa Trinidad, esta oblación que os ofrecemos en memoria de la Pasión, Resurrección y Ascensión de nuestro Señor Jesucristo; y en honor de la Bienaventurada siempre Virgen María y de San Juan Bautista y de los Santos Apóstoles Pedro y pablo, y de éstos y de todos los Santos, para que a ellos les ceda en honor y a nosotros en salud, y ellos en los cielos se dignen interceder por nosotros que celebramos su memoria en la tierra. Por el mismo Jesucristo nuestro Señor. Amén.",
+          "status": "HELD_TEXTUAL",
+          "issue": "Check original names and capitalization (Pedro y pablo).",
+          "runtimeAllowed": false
+        }
+      ],
+      "runtimeAllowed": false
+    },
+    {
+      "block": "AO.SM.B039",
+      "source": {
+        "path": "Ordo/Ordo.txt",
+        "blobSha": "650a580717a7eea84b66d152a7324acb3ed58e68",
+        "start": 202,
+        "end": 202,
+        "raw": "S. Orad, hermanos, para que este Sacrificio, mío y vuestro, sea aceptable a Dios Padre Omnipotente."
+      },
+      "removed": [],
+      "normalized": "Orad, hermanos, para que este Sacrificio, mío y vuestro, sea aceptable a Dios Padre Omnipotente.",
+      "rows": [
+        {
+          "cueIds": [
+            "AO.SM.C0130"
+          ],
+          "start": 0,
+          "end": 16,
+          "text": "Orad, hermanos,",
+          "status": "SEGMENT_CANDIDATE",
+          "issue": null,
+          "runtimeAllowed": false
+        },
+        {
+          "cueIds": [
+            "AO.SM.C0131"
+          ],
+          "start": 16,
+          "end": 96,
+          "text": "para que este Sacrificio, mío y vuestro, sea aceptable a Dios Padre Omnipotente.",
+          "status": "SEGMENT_CANDIDATE",
+          "issue": null,
+          "runtimeAllowed": false
+        }
+      ],
+      "runtimeAllowed": false
+    },
+    {
+      "block": "AO.SM.B039",
+      "source": {
+        "path": "Ordo/Ordo.txt",
+        "blobSha": "650a580717a7eea84b66d152a7324acb3ed58e68",
+        "start": 204,
+        "end": 204,
+        "raw": "M. El Señor reciba de tus manos este Sacrificio, para alabanza y gloria de su Nombre, y también para utilidad nuestra y de toda su santa Iglesia."
+      },
+      "removed": [],
+      "normalized": "El Señor reciba de tus manos este Sacrificio, para alabanza y gloria de su Nombre, y también para utilidad nuestra y de toda su santa Iglesia.",
+      "rows": [
+        {
+          "cueIds": [
+            "AO.SM.C0132"
+          ],
+          "start": 0,
+          "end": 142,
+          "text": "El Señor reciba de tus manos este Sacrificio, para alabanza y gloria de su Nombre, y también para utilidad nuestra y de toda su santa Iglesia.",
+          "status": "SEGMENT_CANDIDATE",
+          "issue": null,
+          "runtimeAllowed": false
+        }
+      ],
+      "runtimeAllowed": false
+    },
+    {
+      "block": "AO.SM.B044",
+      "source": {
+        "path": "Ordo/Ordo.txt",
+        "blobSha": "650a580717a7eea84b66d152a7324acb3ed58e68",
+        "start": 218,
+        "end": 218,
+        "raw": "S. Demos gracias al Señor, Dios nuestro. \t"
+      },
+      "removed": [],
+      "normalized": "Demos gracias al Señor, Dios nuestro.",
+      "rows": [
+        {
+          "cueIds": [
+            "AO.SM.C0141"
+          ],
+          "start": 0,
+          "end": 24,
+          "text": "Demos gracias al Señor,",
+          "status": "SEGMENT_CANDIDATE",
+          "issue": null,
+          "runtimeAllowed": false
+        },
+        {
+          "cueIds": [
+            "AO.SM.C0142"
+          ],
+          "start": 24,
+          "end": 37,
+          "text": "Dios nuestro.",
+          "status": "SEGMENT_CANDIDATE",
+          "issue": null,
+          "runtimeAllowed": false
+        }
+      ],
+      "runtimeAllowed": false
+    },
+    {
+      "block": "AO.SM.B047",
+      "source": {
+        "path": "Ordo/Ordo.txt",
+        "blobSha": "650a580717a7eea84b66d152a7324acb3ed58e68",
+        "start": 227,
+        "end": 227,
+        "raw": "v. Os rogamos, pues, humildemente, clementísimo Padre, por Jesucristo vuestro Hijo, nuestro Señor, que aceptéis y bendigáis (besa el altar y une sus manos) estos + dones, estos + presentes, estos santos + sacrificios, (aquí, extiende las manos y prosigue:) que os ofrecemos en primer lugar, por vuestra santa Iglesia Católica para que os dignéis darle la paz, guardarla, unirla y gobernarla en toda la redondez de la tierra, juntamente con vuestro siervo nuestro Papa N., nuestro Obispo N., y con todos los ortodoxos que profesan la fe católica y apostólica. \t"
+      },
+      "removed": [
+        "(besa el altar y une sus manos)",
+        "(aquí, extiende las manos y prosigue:)"
+      ],
+      "normalized": "Os rogamos, pues, humildemente, clementísimo Padre, por Jesucristo vuestro Hijo, nuestro Señor, que aceptéis y bendigáis estos + dones, estos + presentes, estos santos + sacrificios, que os ofrecemos en primer lugar, por vuestra santa Iglesia Católica para que os dignéis darle la paz, guardarla, unirla y gobernarla en toda la redondez de la tierra, juntamente con vuestro siervo nuestro Papa N., nuestro Obispo N., y con todos los ortodoxos que profesan la fe católica y apostólica.",
+      "rows": [
+        {
+          "cueIds": [
+            "AO.SM.C0150",
+            "AO.SM.C0151"
+          ],
+          "start": 0,
+          "end": 121,
+          "text": "Os rogamos, pues, humildemente, clementísimo Padre, por Jesucristo vuestro Hijo, nuestro Señor, que aceptéis y bendigáis",
+          "status": "HELD_GROUP",
+          "issue": "Group held: Spanish que aceptéis y bendigáis belongs to the same syntax; no independent timing assumed.",
+          "runtimeAllowed": false
+        },
+        {
+          "cueIds": [
+            "AO.SM.C0152"
+          ],
+          "start": 121,
+          "end": 183,
+          "text": "estos + dones, estos + presentes, estos santos + sacrificios,",
+          "status": "HELD_TEXTUAL",
+          "issue": "Latin illibata not explicit.",
+          "runtimeAllowed": false
+        },
+        {
+          "cueIds": [
+            "AO.SM.C0153"
+          ],
+          "start": 183,
+          "end": 484,
+          "text": "que os ofrecemos en primer lugar, por vuestra santa Iglesia Católica para que os dignéis darle la paz, guardarla, unirla y gobernarla en toda la redondez de la tierra, juntamente con vuestro siervo nuestro Papa N., nuestro Obispo N., y con todos los ortodoxos que profesan la fe católica y apostólica.",
+          "status": "HELD_TEXTUAL",
+          "issue": "Source N. placeholders differ; preserve donor authority.",
+          "runtimeAllowed": false
+        }
+      ],
+      "runtimeAllowed": false
+    },
+    {
+      "block": "AO.SM.B048",
+      "source": {
+        "path": "Ordo/Ordo.txt",
+        "blobSha": "650a580717a7eea84b66d152a7324acb3ed58e68",
+        "start": 230,
+        "end": 230,
+        "raw": "v. Acordáos, Señor, de vuestros siervos y siervas N. y N. (Aquí el sacerdote ruega por aquella intención, persona o familiar, etc., por la cual aplica la Misa. Únanse los fieles a la oración rogando por sus particulares intenciones) y de todos los aquí presentes, cuya fe y devota entrega os son bien conocidas; por quienes os ofrezco y también ellos os ofrecen este sacrificio de alabanza por sí y por todos los suyos, por la redención de sus almas, por la esperanza de su salud espiritual y corporal; y os cumplen sus promesas, Dios eterno, vivo y verdadero."
+      },
+      "removed": [
+        "(Aquí el sacerdote ruega por aquella intención, persona o familiar, etc., por la cual aplica la Misa. Únanse los fieles a la oración rogando por sus particulares intenciones)"
+      ],
+      "normalized": "Acordáos, Señor, de vuestros siervos y siervas N. y N. y de todos los aquí presentes, cuya fe y devota entrega os son bien conocidas; por quienes os ofrezco y también ellos os ofrecen este sacrificio de alabanza por sí y por todos los suyos, por la redención de sus almas, por la esperanza de su salud espiritual y corporal; y os cumplen sus promesas, Dios eterno, vivo y verdadero.",
+      "rows": [
+        {
+          "cueIds": [
+            "AO.SM.C0154"
+          ],
+          "start": 0,
+          "end": 55,
+          "text": "Acordáos, Señor, de vuestros siervos y siervas N. y N.",
+          "status": "SEGMENT_CANDIDATE",
+          "issue": null,
+          "runtimeAllowed": false
+        },
+        {
+          "cueIds": [
+            "AO.SM.C0156"
+          ],
+          "start": 55,
+          "end": 382,
+          "text": "y de todos los aquí presentes, cuya fe y devota entrega os son bien conocidas; por quienes os ofrezco y también ellos os ofrecen este sacrificio de alabanza por sí y por todos los suyos, por la redención de sus almas, por la esperanza de su salud espiritual y corporal; y os cumplen sus promesas, Dios eterno, vivo y verdadero.",
+          "status": "SEGMENT_CANDIDATE",
+          "issue": null,
+          "runtimeAllowed": false
+        }
+      ],
+      "runtimeAllowed": false
+    },
+    {
+      "block": "AO.SM.B051",
+      "source": {
+        "path": "Ordo/Ordo.txt",
+        "blobSha": "650a580717a7eea84b66d152a7324acb3ed58e68",
+        "start": 240,
+        "end": 240,
+        "raw": "v. Rogamos, oh Dios, que esta ofrenda sea en todo (el celebrante hace la señal de la cruz sobre la oblata tres veces:) bendita + , reconocida + , valedera + , espiritual y aceptable a vuestra Majestad,(signa la hostia y después el cáliz:) para que se nos convierta en el Cuerpo + y Sangre + de vuestro muy amado Hijo, nuestro Señor Jesucristo.\t"
+      },
+      "removed": [
+        "(el celebrante hace la señal de la cruz sobre la oblata tres veces:)",
+        "(signa la hostia y después el cáliz:)"
+      ],
+      "normalized": "Rogamos, oh Dios, que esta ofrenda sea en todo bendita + , reconocida + , valedera + , espiritual y aceptable a vuestra Majestad, para que se nos convierta en el Cuerpo + y Sangre + de vuestro muy amado Hijo, nuestro Señor Jesucristo.",
+      "rows": [
+        {
+          "cueIds": [
+            "AO.SM.C0163"
+          ],
+          "start": 0,
+          "end": 47,
+          "text": "Rogamos, oh Dios, que esta ofrenda sea en todo",
+          "status": "SEGMENT_CANDIDATE",
+          "issue": null,
+          "runtimeAllowed": false
+        },
+        {
+          "cueIds": [
+            "AO.SM.C0164"
+          ],
+          "start": 47,
+          "end": 130,
+          "text": "bendita + , reconocida + , valedera + , espiritual y aceptable a vuestra Majestad,",
+          "status": "SEGMENT_CANDIDATE",
+          "issue": null,
+          "runtimeAllowed": false
+        },
+        {
+          "cueIds": [
+            "AO.SM.C0165",
+            "AO.SM.C0166",
+            "AO.SM.C0167"
+          ],
+          "start": 130,
+          "end": 234,
+          "text": "para que se nos convierta en el Cuerpo + y Sangre + de vuestro muy amado Hijo, nuestro Señor Jesucristo.",
+          "status": "HELD_GROUP",
+          "issue": "Group held: Spanish verb and object order differs from the donor's separate Corpus and Sanguis cues.",
+          "runtimeAllowed": false
+        }
+      ],
+      "runtimeAllowed": false
+    },
+    {
+      "block": "AO.SM.B056",
+      "source": {
+        "path": "Ordo/Ordo.txt",
+        "blobSha": "650a580717a7eea84b66d152a7324acb3ed58e68",
+        "start": 271,
+        "end": 271,
+        "raw": "v. Os lo pedimos suplicantes, oh Dios omnipotente: hacedlos llevar por manos de vuestro santo ángel hasta vuestro sublime altar, ante vuestra divina Majestad, (besa el altar) para que cuantos recibiéremos el sacrosanto Cuerpo + y Sangre + de vuestro Hijo, participando de este altar, seamos colmados de todas las bendiciones + y gracias celestiales. Por el mismo Cristo nuestro Señor. Amén."
+      },
+      "removed": [
+        "(besa el altar)"
+      ],
+      "normalized": "Os lo pedimos suplicantes, oh Dios omnipotente: hacedlos llevar por manos de vuestro santo ángel hasta vuestro sublime altar, ante vuestra divina Majestad, para que cuantos recibiéremos el sacrosanto Cuerpo + y Sangre + de vuestro Hijo, participando de este altar, seamos colmados de todas las bendiciones + y gracias celestiales. Por el mismo Cristo nuestro Señor. Amén.",
+      "rows": [
+        {
+          "cueIds": [
+            "AO.SM.C0187"
+          ],
+          "start": 0,
+          "end": 156,
+          "text": "Os lo pedimos suplicantes, oh Dios omnipotente: hacedlos llevar por manos de vuestro santo ángel hasta vuestro sublime altar, ante vuestra divina Majestad,",
+          "status": "SEGMENT_CANDIDATE",
+          "issue": null,
+          "runtimeAllowed": false
+        },
+        {
+          "cueIds": [
+            "AO.SM.C0188",
+            "AO.SM.C0189"
+          ],
+          "start": 156,
+          "end": 265,
+          "text": "para que cuantos recibiéremos el sacrosanto Cuerpo + y Sangre + de vuestro Hijo, participando de este altar,",
+          "status": "HELD_GROUP",
+          "issue": "Group held: the Spanish phrase places the Son after Body and Blood.",
+          "runtimeAllowed": false
+        },
+        {
+          "cueIds": [
+            "AO.SM.C0190"
+          ],
+          "start": 265,
+          "end": 331,
+          "text": "seamos colmados de todas las bendiciones + y gracias celestiales.",
+          "status": "SEGMENT_CANDIDATE",
+          "issue": null,
+          "runtimeAllowed": false
+        },
+        {
+          "cueIds": [
+            "AO.SM.C0191"
+          ],
+          "start": 331,
+          "end": 371,
+          "text": "Por el mismo Cristo nuestro Señor. Amén.",
+          "status": "SEGMENT_CANDIDATE",
+          "issue": null,
+          "runtimeAllowed": false
+        }
+      ],
+      "runtimeAllowed": false
+    },
+    {
+      "block": "AO.SM.B057",
+      "source": {
+        "path": "Ordo/Ordo.txt",
+        "blobSha": "650a580717a7eea84b66d152a7324acb3ed58e68",
+        "start": 274,
+        "end": 274,
+        "raw": "v. Acordaos también, Señor, de vuestros siervos y siervas N. y N., que, sellados con el sello dela fe, nos precedieron y duermen el sueño de paz.wait10 (Une las manos y ruega por ellos, las extiende y continúa:) A éstos, Señor, y a todos cuantos en Cristo descansan, os rogamos les concedáis el lugar del refrigerio de la luz y de la paz. (Une las manos e inclina la cabeza:) Por el mismo Cristo Nuestro Señor. Amén."
+      },
+      "removed": [
+        "wait10",
+        "(Une las manos y ruega por ellos, las extiende y continúa:)",
+        "(Une las manos e inclina la cabeza:)"
+      ],
+      "normalized": "Acordaos también, Señor, de vuestros siervos y siervas N. y N., que, sellados con el sello dela fe, nos precedieron y duermen el sueño de paz. A éstos, Señor, y a todos cuantos en Cristo descansan, os rogamos les concedáis el lugar del refrigerio de la luz y de la paz. Por el mismo Cristo Nuestro Señor. Amén.",
+      "rows": [
+        {
+          "cueIds": [
+            "AO.SM.C0192"
+          ],
+          "start": 0,
+          "end": 143,
+          "text": "Acordaos también, Señor, de vuestros siervos y siervas N. y N., que, sellados con el sello dela fe, nos precedieron y duermen el sueño de paz.",
+          "status": "HELD_TEXTUAL",
+          "issue": "Source spelling dela fe retained.",
+          "runtimeAllowed": false
+        },
+        {
+          "cueIds": [
+            "AO.SM.C0194"
+          ],
+          "start": 143,
+          "end": 270,
+          "text": "A éstos, Señor, y a todos cuantos en Cristo descansan, os rogamos les concedáis el lugar del refrigerio de la luz y de la paz.",
+          "status": "SEGMENT_CANDIDATE",
+          "issue": null,
+          "runtimeAllowed": false
+        },
+        {
+          "cueIds": [
+            "AO.SM.C0195"
+          ],
+          "start": 270,
+          "end": 310,
+          "text": "Por el mismo Cristo Nuestro Señor. Amén.",
+          "status": "SEGMENT_CANDIDATE",
+          "issue": null,
+          "runtimeAllowed": false
+        }
+      ],
+      "runtimeAllowed": false
+    },
+    {
+      "block": "AO.SM.B058",
+      "source": {
+        "path": "Ordo/Ordo.txt",
+        "blobSha": "650a580717a7eea84b66d152a7324acb3ed58e68",
+        "start": 277,
+        "end": 277,
+        "raw": "v. También a nosotros, pecadores, a vuestros siervos, que confiamos en la muchedumbre de vuestras misericordias, dignaos darnos alguna parte y consorcio con vuestros santos Apóstoles y Mártires Juan, Esteban, Matías, Bernabé, Ignacio, Alejandro, Marcelino, Pedro, Felicidad, Perpetua, Águeda, Lucía, Inés, Cecilia, Anastasia y de todos vuestros Santos: os rogamos nos admitáis en su compañía no por nuestros méritos, sino por vuestra gracia. (Une las manos.) Por Cristo Nuestro Señor."
+      },
+      "removed": [
+        "(Une las manos.)"
+      ],
+      "normalized": "También a nosotros, pecadores, a vuestros siervos, que confiamos en la muchedumbre de vuestras misericordias, dignaos darnos alguna parte y consorcio con vuestros santos Apóstoles y Mártires Juan, Esteban, Matías, Bernabé, Ignacio, Alejandro, Marcelino, Pedro, Felicidad, Perpetua, Águeda, Lucía, Inés, Cecilia, Anastasia y de todos vuestros Santos: os rogamos nos admitáis en su compañía no por nuestros méritos, sino por vuestra gracia. Por Cristo Nuestro Señor.",
+      "rows": [
+        {
+          "cueIds": [
+            "AO.SM.C0196"
+          ],
+          "start": 0,
+          "end": 31,
+          "text": "También a nosotros, pecadores,",
+          "status": "SEGMENT_CANDIDATE",
+          "issue": null,
+          "runtimeAllowed": false
+        },
+        {
+          "cueIds": [
+            "AO.SM.C0197"
+          ],
+          "start": 31,
+          "end": 439,
+          "text": "a vuestros siervos, que confiamos en la muchedumbre de vuestras misericordias, dignaos darnos alguna parte y consorcio con vuestros santos Apóstoles y Mártires Juan, Esteban, Matías, Bernabé, Ignacio, Alejandro, Marcelino, Pedro, Felicidad, Perpetua, Águeda, Lucía, Inés, Cecilia, Anastasia y de todos vuestros Santos: os rogamos nos admitáis en su compañía no por nuestros méritos, sino por vuestra gracia.",
+          "status": "SEGMENT_CANDIDATE",
+          "issue": null,
+          "runtimeAllowed": false
+        },
+        {
+          "cueIds": [
+            "AO.SM.C0198"
+          ],
+          "start": 439,
+          "end": 464,
+          "text": "Por Cristo Nuestro Señor.",
+          "status": "SEGMENT_CANDIDATE",
+          "issue": null,
+          "runtimeAllowed": false
+        }
+      ],
+      "runtimeAllowed": false
+    },
+    {
+      "block": "AO.SM.B062",
+      "source": {
+        "path": "Ordo/Ordo.txt",
+        "blobSha": "650a580717a7eea84b66d152a7324acb3ed58e68",
+        "start": 289,
+        "end": 289,
+        "raw": "v. Oremos. Aleccionados por los saludables preceptos del Señor y según sus instrucciones, nos atrevemos a decir:"
+      },
+      "removed": [],
+      "normalized": "Oremos. Aleccionados por los saludables preceptos del Señor y según sus instrucciones, nos atrevemos a decir:",
+      "rows": [
+        {
+          "cueIds": [
+            "AO.SM.C0208"
+          ],
+          "start": 0,
+          "end": 109,
+          "text": "Oremos. Aleccionados por los saludables preceptos del Señor y según sus instrucciones, nos atrevemos a decir:",
+          "status": "SEGMENT_CANDIDATE",
+          "issue": null,
+          "runtimeAllowed": false
+        }
+      ],
+      "runtimeAllowed": false
+    },
+    {
+      "block": "AO.SM.B063",
+      "source": {
+        "path": "Ordo/Ordo.txt",
+        "blobSha": "650a580717a7eea84b66d152a7324acb3ed58e68",
+        "start": 290,
+        "end": 290,
+        "raw": "v. Padre nuestro, que estás en los cielos, santificado sea tu nombre; venga a nosotros tu Reino; hágase tu voluntad, así en la tierra como en el cielo. El pan nuestro de cada día dánosle hoy; perdónanos nuestras deudas, así como nosotros perdonamos a nuestros deudores; y no nos dejes caer en la tentación.\t"
+      },
+      "removed": [],
+      "normalized": "Padre nuestro, que estás en los cielos, santificado sea tu nombre; venga a nosotros tu Reino; hágase tu voluntad, así en la tierra como en el cielo. El pan nuestro de cada día dánosle hoy; perdónanos nuestras deudas, así como nosotros perdonamos a nuestros deudores; y no nos dejes caer en la tentación.",
+      "rows": [
+        {
+          "cueIds": [
+            "AO.SM.C0209"
+          ],
+          "start": 0,
+          "end": 303,
+          "text": "Padre nuestro, que estás en los cielos, santificado sea tu nombre; venga a nosotros tu Reino; hágase tu voluntad, así en la tierra como en el cielo. El pan nuestro de cada día dánosle hoy; perdónanos nuestras deudas, así como nosotros perdonamos a nuestros deudores; y no nos dejes caer en la tentación.",
+          "status": "SEGMENT_CANDIDATE",
+          "issue": null,
+          "runtimeAllowed": false
+        }
+      ],
+      "runtimeAllowed": false
+    },
+    {
+      "block": "AO.SM.B063",
+      "source": {
+        "path": "Ordo/Ordo.txt",
+        "blobSha": "650a580717a7eea84b66d152a7324acb3ed58e68",
+        "start": 292,
+        "end": 292,
+        "raw": "S. Amén."
+      },
+      "removed": [],
+      "normalized": "Amén.",
+      "rows": [
+        {
+          "cueIds": [
+            "AO.SM.C0211"
+          ],
+          "start": 0,
+          "end": 5,
+          "text": "Amén.",
+          "status": "SEGMENT_CANDIDATE",
+          "issue": null,
+          "runtimeAllowed": false
+        }
+      ],
+      "runtimeAllowed": false
+    },
+    {
+      "block": "AO.SM.B064",
+      "source": {
+        "path": "Ordo/Ordo.txt",
+        "blobSha": "650a580717a7eea84b66d152a7324acb3ed58e68",
+        "start": 295,
+        "end": 295,
+        "raw": "v. Libradnos, Señor, os rogamos, de todos los males pasados, presentes y futuros, y por la intercesión de la santa y gloriosa siempre Virgen María, Madre de Dios, con vuestros santos Apóstoles Pedro y Pablo, Andrés y todos los Santos (se signa con la patena), concedednos propicio la paz en nuestros días; para que ayudados con el auxilio de vuestra misericordia, seamos libres de pecados y seguros de toda perturbación."
+      },
+      "removed": [
+        "(se signa con la patena)"
+      ],
+      "normalized": "Libradnos, Señor, os rogamos, de todos los males pasados, presentes y futuros, y por la intercesión de la santa y gloriosa siempre Virgen María, Madre de Dios, con vuestros santos Apóstoles Pedro y Pablo, Andrés y todos los Santos , concedednos propicio la paz en nuestros días; para que ayudados con el auxilio de vuestra misericordia, seamos libres de pecados y seguros de toda perturbación.",
+      "rows": [
+        {
+          "cueIds": [
+            "AO.SM.C0212"
+          ],
+          "start": 0,
+          "end": 233,
+          "text": "Libradnos, Señor, os rogamos, de todos los males pasados, presentes y futuros, y por la intercesión de la santa y gloriosa siempre Virgen María, Madre de Dios, con vuestros santos Apóstoles Pedro y Pablo, Andrés y todos los Santos ,",
+          "status": "SEGMENT_CANDIDATE",
+          "issue": null,
+          "runtimeAllowed": false
+        },
+        {
+          "cueIds": [
+            "AO.SM.C0213"
+          ],
+          "start": 233,
+          "end": 279,
+          "text": "concedednos propicio la paz en nuestros días;",
+          "status": "SEGMENT_CANDIDATE",
+          "issue": null,
+          "runtimeAllowed": false
+        },
+        {
+          "cueIds": [
+            "AO.SM.C0214"
+          ],
+          "start": 279,
+          "end": 393,
+          "text": "para que ayudados con el auxilio de vuestra misericordia, seamos libres de pecados y seguros de toda perturbación.",
+          "status": "SEGMENT_CANDIDATE",
+          "issue": null,
+          "runtimeAllowed": false
+        }
+      ],
+      "runtimeAllowed": false
+    },
+    {
+      "block": "AO.SM.B064",
+      "source": {
+        "path": "Ordo/Ordo.txt",
+        "blobSha": "650a580717a7eea84b66d152a7324acb3ed58e68",
+        "start": 297,
+        "end": 297,
+        "raw": "v. Por el mismo Señor nuestro Jesucristo, vuestro Hijo,"
+      },
+      "removed": [],
+      "normalized": "Por el mismo Señor nuestro Jesucristo, vuestro Hijo,",
+      "rows": [
+        {
+          "cueIds": [
+            "AO.SM.C0215"
+          ],
+          "start": 0,
+          "end": 52,
+          "text": "Por el mismo Señor nuestro Jesucristo, vuestro Hijo,",
+          "status": "SEGMENT_CANDIDATE",
+          "issue": null,
+          "runtimeAllowed": false
+        }
+      ],
+      "runtimeAllowed": false
+    },
+    {
+      "block": "AO.SM.B064",
+      "source": {
+        "path": "Ordo/Ordo.txt",
+        "blobSha": "650a580717a7eea84b66d152a7324acb3ed58e68",
+        "start": 299,
+        "end": 299,
+        "raw": "que con Vos vive y reina en unidad del Espíritu Santo, Dios."
+      },
+      "removed": [],
+      "normalized": "que con Vos vive y reina en unidad del Espíritu Santo, Dios.",
+      "rows": [
+        {
+          "cueIds": [
+            "AO.SM.C0216"
+          ],
+          "start": 0,
+          "end": 60,
+          "text": "que con Vos vive y reina en unidad del Espíritu Santo, Dios.",
+          "status": "SEGMENT_CANDIDATE",
+          "issue": null,
+          "runtimeAllowed": false
+        }
+      ],
+      "runtimeAllowed": false
+    },
+    {
+      "block": "AO.SM.B073",
+      "source": {
+        "path": "Ordo/Ordo.txt",
+        "blobSha": "650a580717a7eea84b66d152a7324acb3ed58e68",
+        "start": 343,
+        "end": 343,
+        "raw": "V. Señor, yo no soy digno de que entréis dentro de mi techo; mas decidlo tan sólo de palabra, y mi alma será sana."
+      },
+      "removed": [],
+      "normalized": "Señor, yo no soy digno de que entréis dentro de mi techo; mas decidlo tan sólo de palabra, y mi alma será sana.",
+      "rows": [
+        {
+          "cueIds": [
+            "AO.SM.C0229"
+          ],
+          "start": 0,
+          "end": 111,
+          "text": "Señor, yo no soy digno de que entréis dentro de mi techo; mas decidlo tan sólo de palabra, y mi alma será sana.",
+          "status": "SEGMENT_CANDIDATE",
+          "issue": null,
+          "runtimeAllowed": false
+        }
+      ],
+      "runtimeAllowed": false
+    },
+    {
+      "block": "AO.SM.B073",
+      "source": {
+        "path": "Ordo/Ordo.txt",
+        "blobSha": "650a580717a7eea84b66d152a7324acb3ed58e68",
+        "start": 344,
+        "end": 344,
+        "raw": "V. Señor, yo no soy digno de que entréis dentro de mi techo; mas decidlo tan sólo de palabra, y mi alma será sana."
+      },
+      "removed": [],
+      "normalized": "Señor, yo no soy digno de que entréis dentro de mi techo; mas decidlo tan sólo de palabra, y mi alma será sana.",
+      "rows": [
+        {
+          "cueIds": [
+            "AO.SM.C0230"
+          ],
+          "start": 0,
+          "end": 111,
+          "text": "Señor, yo no soy digno de que entréis dentro de mi techo; mas decidlo tan sólo de palabra, y mi alma será sana.",
+          "status": "SEGMENT_CANDIDATE",
+          "issue": null,
+          "runtimeAllowed": false
+        }
+      ],
+      "runtimeAllowed": false
+    },
+    {
+      "block": "AO.SM.B073",
+      "source": {
+        "path": "Ordo/Ordo.txt",
+        "blobSha": "650a580717a7eea84b66d152a7324acb3ed58e68",
+        "start": 345,
+        "end": 345,
+        "raw": "V. Señor, yo no soy digno de que entréis dentro de mi techo; mas decidlo tan sólo de palabra, y mi alma será sana."
+      },
+      "removed": [],
+      "normalized": "Señor, yo no soy digno de que entréis dentro de mi techo; mas decidlo tan sólo de palabra, y mi alma será sana.",
+      "rows": [
+        {
+          "cueIds": [
+            "AO.SM.C0231"
+          ],
+          "start": 0,
+          "end": 111,
+          "text": "Señor, yo no soy digno de que entréis dentro de mi techo; mas decidlo tan sólo de palabra, y mi alma será sana.",
+          "status": "SEGMENT_CANDIDATE",
+          "issue": null,
+          "runtimeAllowed": false
+        }
+      ],
+      "runtimeAllowed": false
+    },
+    {
+      "block": "AO.SM.B077",
+      "source": {
+        "path": "Ordo/Communio.txt",
+        "blobSha": "c81b34b3d195264c8183fbda47d94da0bac33147",
+        "start": 2,
+        "end": 2,
+        "raw": "M. Yo, pecador, me confieso a Dios todopoderoso, a la bienaventurada siempre Virgen María, al bienaventurado San Miguel Arcángel, al bienaventurado San Juan Bautista, a los santos Apóstoles San Pedro y San Pablo, a todos los Santos y a vos, Padre; que pequé gravemente con el pensamiento, palabra, y obra, (dándose tres golpes de pecho) por mi culpa, por mi culpa, por mi grandísima culpa. Por tanto, ruego a la bienaventurada siempre Virgen María, al bienaventurado San Miguel Arcángel, al bienaventurado San Juan Bautista, a los Santos Apóstoles San Pedro y San Pablo, a todos los Santos, y a vos, Padre, que roguéis por mí a Dios Nuestro Señor.\t"
+      },
+      "removed": [
+        "(dándose tres golpes de pecho)"
+      ],
+      "normalized": "Yo, pecador, me confieso a Dios todopoderoso, a la bienaventurada siempre Virgen María, al bienaventurado San Miguel Arcángel, al bienaventurado San Juan Bautista, a los santos Apóstoles San Pedro y San Pablo, a todos los Santos y a vos, Padre; que pequé gravemente con el pensamiento, palabra, y obra, por mi culpa, por mi culpa, por mi grandísima culpa. Por tanto, ruego a la bienaventurada siempre Virgen María, al bienaventurado San Miguel Arcángel, al bienaventurado San Juan Bautista, a los Santos Apóstoles San Pedro y San Pablo, a todos los Santos, y a vos, Padre, que roguéis por mí a Dios Nuestro Señor.",
+      "rows": [
+        {
+          "cueIds": [
+            "AO.SM.C0235"
+          ],
+          "start": 0,
+          "end": 303,
+          "text": "Yo, pecador, me confieso a Dios todopoderoso, a la bienaventurada siempre Virgen María, al bienaventurado San Miguel Arcángel, al bienaventurado San Juan Bautista, a los santos Apóstoles San Pedro y San Pablo, a todos los Santos y a vos, Padre; que pequé gravemente con el pensamiento, palabra, y obra,",
+          "status": "SEGMENT_CANDIDATE",
+          "issue": null,
+          "runtimeAllowed": false
+        },
+        {
+          "cueIds": [
+            "AO.SM.C0236"
+          ],
+          "start": 303,
+          "end": 356,
+          "text": "por mi culpa, por mi culpa, por mi grandísima culpa.",
+          "status": "SEGMENT_CANDIDATE",
+          "issue": null,
+          "runtimeAllowed": false
+        },
+        {
+          "cueIds": [
+            "AO.SM.C0237"
+          ],
+          "start": 356,
+          "end": 613,
+          "text": "Por tanto, ruego a la bienaventurada siempre Virgen María, al bienaventurado San Miguel Arcángel, al bienaventurado San Juan Bautista, a los Santos Apóstoles San Pedro y San Pablo, a todos los Santos, y a vos, Padre, que roguéis por mí a Dios Nuestro Señor.",
+          "status": "SEGMENT_CANDIDATE",
+          "issue": null,
+          "runtimeAllowed": false
+        }
+      ],
+      "runtimeAllowed": false
+    },
+    {
+      "block": "AO.SM.B078",
+      "source": {
+        "path": "Ordo/Communio.txt",
+        "blobSha": "c81b34b3d195264c8183fbda47d94da0bac33147",
+        "start": 4,
+        "end": 5,
+        "raw": "S. Dios todopoderoso tenga misericordia de vosotros y perdonados vuestros pecados, os lleve a la vida eterna.\nM. Amen. \t"
+      },
+      "removed": [],
+      "normalized": "Dios todopoderoso tenga misericordia de vosotros y perdonados vuestros pecados, os lleve a la vida eterna. Amen.",
+      "rows": [
+        {
+          "cueIds": [
+            "AO.SM.C0238"
+          ],
+          "start": 0,
+          "end": 107,
+          "text": "Dios todopoderoso tenga misericordia de vosotros y perdonados vuestros pecados, os lleve a la vida eterna.",
+          "status": "SEGMENT_CANDIDATE",
+          "issue": null,
+          "runtimeAllowed": false
+        },
+        {
+          "cueIds": [
+            "AO.SM.C0239"
+          ],
+          "start": 107,
+          "end": 112,
+          "text": "Amen.",
+          "status": "SEGMENT_CANDIDATE",
+          "issue": null,
+          "runtimeAllowed": false
+        }
+      ],
+      "runtimeAllowed": false
+    },
+    {
+      "block": "AO.SM.B079",
+      "source": {
+        "path": "Ordo/Communio.txt",
+        "blobSha": "c81b34b3d195264c8183fbda47d94da0bac33147",
+        "start": 7,
+        "end": 8,
+        "raw": "S. El Señor todopoderoso y misericordioso os conceda la indulgencia, + la absolución y la remisión de vuestros pecados.\nM. Amén. \t"
+      },
+      "removed": [],
+      "normalized": "El Señor todopoderoso y misericordioso os conceda la indulgencia, + la absolución y la remisión de vuestros pecados. Amén.",
+      "rows": [
+        {
+          "cueIds": [
+            "AO.SM.C0240"
+          ],
+          "start": 0,
+          "end": 117,
+          "text": "El Señor todopoderoso y misericordioso os conceda la indulgencia, + la absolución y la remisión de vuestros pecados.",
+          "status": "HELD_TEXTUAL",
+          "issue": "Source os/vuestros differs from donor nobis/nostrorum.",
+          "runtimeAllowed": false
+        },
+        {
+          "cueIds": [
+            "AO.SM.C0241"
+          ],
+          "start": 117,
+          "end": 122,
+          "text": "Amén.",
+          "status": "SEGMENT_CANDIDATE",
+          "issue": null,
+          "runtimeAllowed": false
+        }
+      ],
+      "runtimeAllowed": false
+    },
+    {
+      "block": "AO.SM.B080",
+      "source": {
+        "path": "Ordo/Communio.txt",
+        "blobSha": "c81b34b3d195264c8183fbda47d94da0bac33147",
+        "start": 10,
+        "end": 10,
+        "raw": "S. He aquí el Cordero de Dios, el que quita los pecados del mundo."
+      },
+      "removed": [],
+      "normalized": "He aquí el Cordero de Dios, el que quita los pecados del mundo.",
+      "rows": [
+        {
+          "cueIds": [
+            "AO.SM.C0242"
+          ],
+          "start": 0,
+          "end": 63,
+          "text": "He aquí el Cordero de Dios, el que quita los pecados del mundo.",
+          "status": "SEGMENT_CANDIDATE",
+          "issue": null,
+          "runtimeAllowed": false
+        }
+      ],
+      "runtimeAllowed": false
+    },
+    {
+      "block": "AO.SM.B081",
+      "source": {
+        "path": "Ordo/Communio.txt",
+        "blobSha": "c81b34b3d195264c8183fbda47d94da0bac33147",
+        "start": 12,
+        "end": 12,
+        "raw": "M. Señor, yo no soy digno de que entres en mi pobre morada, mas di una sola palabra y mi alma se salvará.\t"
+      },
+      "removed": [],
+      "normalized": "Señor, yo no soy digno de que entres en mi pobre morada, mas di una sola palabra y mi alma se salvará.",
+      "rows": [
+        {
+          "cueIds": [
+            "AO.SM.C0243"
+          ],
+          "start": 0,
+          "end": 102,
+          "text": "Señor, yo no soy digno de que entres en mi pobre morada, mas di una sola palabra y mi alma se salvará.",
+          "status": "HELD_TEXTUAL",
+          "issue": "Faithful wording differs from literal Latin sub tectum and sanabitur.",
+          "runtimeAllowed": false
+        }
+      ],
+      "runtimeAllowed": false
+    },
+    {
+      "block": "AO.SM.B081",
+      "source": {
+        "path": "Ordo/Communio.txt",
+        "blobSha": "c81b34b3d195264c8183fbda47d94da0bac33147",
+        "start": 13,
+        "end": 13,
+        "raw": "M. Señor, yo no soy digno de que entres en mi pobre morada, mas di una sola palabra y mi alma se salvará."
+      },
+      "removed": [],
+      "normalized": "Señor, yo no soy digno de que entres en mi pobre morada, mas di una sola palabra y mi alma se salvará.",
+      "rows": [
+        {
+          "cueIds": [
+            "AO.SM.C0244"
+          ],
+          "start": 0,
+          "end": 102,
+          "text": "Señor, yo no soy digno de que entres en mi pobre morada, mas di una sola palabra y mi alma se salvará.",
+          "status": "HELD_TEXTUAL",
+          "issue": "Same faithful source variant.",
+          "runtimeAllowed": false
+        }
+      ],
+      "runtimeAllowed": false
+    },
+    {
+      "block": "AO.SM.B081",
+      "source": {
+        "path": "Ordo/Communio.txt",
+        "blobSha": "c81b34b3d195264c8183fbda47d94da0bac33147",
+        "start": 14,
+        "end": 14,
+        "raw": "M. Señor, yo no soy digno de que entres en mi pobre morada, mas di una sola palabra y mi alma se salvará.\t"
+      },
+      "removed": [],
+      "normalized": "Señor, yo no soy digno de que entres en mi pobre morada, mas di una sola palabra y mi alma se salvará.",
+      "rows": [
+        {
+          "cueIds": [
+            "AO.SM.C0245"
+          ],
+          "start": 0,
+          "end": 102,
+          "text": "Señor, yo no soy digno de que entres en mi pobre morada, mas di una sola palabra y mi alma se salvará.",
+          "status": "HELD_TEXTUAL",
+          "issue": "Same faithful source variant.",
+          "runtimeAllowed": false
+        }
+      ],
+      "runtimeAllowed": false
+    },
+    {
+      "block": "AO.SM.B082",
+      "source": {
+        "path": "Ordo/Communio.txt",
+        "blobSha": "c81b34b3d195264c8183fbda47d94da0bac33147",
+        "start": 16,
+        "end": 16,
+        "raw": "S. El Cuerpo de Nuestro Señor Jesucristo guarde tu alma para la vida eterna. Amén."
+      },
+      "removed": [],
+      "normalized": "El Cuerpo de Nuestro Señor Jesucristo guarde tu alma para la vida eterna. Amén.",
+      "rows": [
+        {
+          "cueIds": [
+            "AO.SM.C0246"
+          ],
+          "start": 0,
+          "end": 79,
+          "text": "El Cuerpo de Nuestro Señor Jesucristo guarde tu alma para la vida eterna. Amén.",
+          "status": "SEGMENT_CANDIDATE",
+          "issue": null,
+          "runtimeAllowed": false
+        }
+      ],
+      "runtimeAllowed": false
+    },
+    {
+      "block": "AO.SM.B091",
+      "source": {
+        "path": "Ordo/Ordo.txt",
+        "blobSha": "650a580717a7eea84b66d152a7324acb3ed58e68",
+        "start": 383,
+        "end": 383,
+        "raw": "v. Que os sea agradable, oh Trinidad Santísima, el tributo de vuestro sacerdote, y haced que el sacrificio que yo, aunque indigno, he ofrecido a vuestra Majestad, merezca vuestra aceptación, y os pido, por vuestra misericordia, que sea de perdón para mí y para todos aquellos por quienes lo he ofrecido. Por Cristo nuestro Señor. Amén."
+      },
+      "removed": [],
+      "normalized": "Que os sea agradable, oh Trinidad Santísima, el tributo de vuestro sacerdote, y haced que el sacrificio que yo, aunque indigno, he ofrecido a vuestra Majestad, merezca vuestra aceptación, y os pido, por vuestra misericordia, que sea de perdón para mí y para todos aquellos por quienes lo he ofrecido. Por Cristo nuestro Señor. Amén.",
+      "rows": [
+        {
+          "cueIds": [
+            "AO.SM.C0261"
+          ],
+          "start": 0,
+          "end": 332,
+          "text": "Que os sea agradable, oh Trinidad Santísima, el tributo de vuestro sacerdote, y haced que el sacrificio que yo, aunque indigno, he ofrecido a vuestra Majestad, merezca vuestra aceptación, y os pido, por vuestra misericordia, que sea de perdón para mí y para todos aquellos por quienes lo he ofrecido. Por Cristo nuestro Señor. Amén.",
+          "status": "SEGMENT_CANDIDATE",
+          "issue": null,
+          "runtimeAllowed": false
+        }
+      ],
+      "runtimeAllowed": false
+    },
+    {
+      "block": "AO.SM.B094",
+      "source": {
+        "path": "Ordo/Prayers.txt",
+        "blobSha": "3809acbf1dfc81df9b73ae9eb06083a8e6e1eead",
+        "start": 262,
+        "end": 262,
+        "raw": "v. El comienzo ++ del santo Evangelio según San Juan."
+      },
+      "removed": [],
+      "normalized": "El comienzo ++ del santo Evangelio según San Juan.",
+      "rows": [
+        {
+          "cueIds": [
+            "AO.SM.C0269"
+          ],
+          "start": 0,
+          "end": 50,
+          "text": "El comienzo ++ del santo Evangelio según San Juan.",
+          "status": "SEGMENT_CANDIDATE",
+          "issue": null,
+          "runtimeAllowed": false
+        }
+      ],
+      "runtimeAllowed": false
+    },
+    {
+      "block": "AO.SM.B094",
+      "source": {
+        "path": "Ordo/Prayers.txt",
+        "blobSha": "3809acbf1dfc81df9b73ae9eb06083a8e6e1eead",
+        "start": 93,
+        "end": 93,
+        "raw": "R. Gloria a Ti, Señor."
+      },
+      "removed": [],
+      "normalized": "Gloria a Ti, Señor.",
+      "rows": [
+        {
+          "cueIds": [
+            "AO.SM.C0270"
+          ],
+          "start": 0,
+          "end": 19,
+          "text": "Gloria a Ti, Señor.",
+          "status": "SEGMENT_CANDIDATE",
+          "issue": null,
+          "runtimeAllowed": false
+        }
+      ],
+      "runtimeAllowed": false
+    },
+    {
+      "block": "AO.SM.B095",
+      "source": {
+        "path": "Ordo/Prayers.txt",
+        "blobSha": "3809acbf1dfc81df9b73ae9eb06083a8e6e1eead",
+        "start": 265,
+        "end": 267,
+        "raw": "v. En el principio era el Verbo, y el Verbo estaba en Dios, y el Verbo era Dios. Él estaba en el principio en Dios. Por Él fueron hechas todas las cosas: y sin Él no se ha hecho cosa alguna de cuantas han sido hechas. En él estaba la vida, y la vida era la luz de los hombres: Y esta luz resplandece en las tinieblas, y las tinieblas no la han recibido. \nHubo un hombre enviado de Dios, que se llamaba Juan. Éste vino como testigo, para dar testimonio de la luz, a fin de que por medio de él todos creyesen: No era él la luz, sino enviado para dar testimonio de aquel que era la luz. \nEra la luz verdadera, que alumbra a todo hombre que viene a este mundo. En el mundo estaba, y el mundo fué por él hecho, y con todo el mundo no le conoció. Vino a su propia casa, y los suyos no le recibieron. Pero a todos los que le recibieron, que son los que creen en su nombre, dióles poder de llegar a ser hijos de Dios: Los cuales no nacen de la sangre, ni de la voluntad de la carne, ni de querer de hombre, sino que nacen de Dios. (Prosternarse) Y el Verbo se hizo carne, y habitó en medio de nosotros: y nosotros hemos visto su gloria, gloria cual el Unigénito debía recibir del Padre, lleno de gracia y de verdad."
+      },
+      "removed": [
+        "(Prosternarse)"
+      ],
+      "normalized": "En el principio era el Verbo, y el Verbo estaba en Dios, y el Verbo era Dios. Él estaba en el principio en Dios. Por Él fueron hechas todas las cosas: y sin Él no se ha hecho cosa alguna de cuantas han sido hechas. En él estaba la vida, y la vida era la luz de los hombres: Y esta luz resplandece en las tinieblas, y las tinieblas no la han recibido. Hubo un hombre enviado de Dios, que se llamaba Juan. Éste vino como testigo, para dar testimonio de la luz, a fin de que por medio de él todos creyesen: No era él la luz, sino enviado para dar testimonio de aquel que era la luz. Era la luz verdadera, que alumbra a todo hombre que viene a este mundo. En el mundo estaba, y el mundo fué por él hecho, y con todo el mundo no le conoció. Vino a su propia casa, y los suyos no le recibieron. Pero a todos los que le recibieron, que son los que creen en su nombre, dióles poder de llegar a ser hijos de Dios: Los cuales no nacen de la sangre, ni de la voluntad de la carne, ni de querer de hombre, sino que nacen de Dios. Y el Verbo se hizo carne, y habitó en medio de nosotros: y nosotros hemos visto su gloria, gloria cual el Unigénito debía recibir del Padre, lleno de gracia y de verdad.",
+      "rows": [
+        {
+          "cueIds": [
+            "AO.SM.C0271"
+          ],
+          "start": 0,
+          "end": 351,
+          "text": "En el principio era el Verbo, y el Verbo estaba en Dios, y el Verbo era Dios. Él estaba en el principio en Dios. Por Él fueron hechas todas las cosas: y sin Él no se ha hecho cosa alguna de cuantas han sido hechas. En él estaba la vida, y la vida era la luz de los hombres: Y esta luz resplandece en las tinieblas, y las tinieblas no la han recibido.",
+          "status": "SEGMENT_CANDIDATE",
+          "issue": null,
+          "runtimeAllowed": false
+        },
+        {
+          "cueIds": [
+            "AO.SM.C0272"
+          ],
+          "start": 351,
+          "end": 1018,
+          "text": "Hubo un hombre enviado de Dios, que se llamaba Juan. Éste vino como testigo, para dar testimonio de la luz, a fin de que por medio de él todos creyesen: No era él la luz, sino enviado para dar testimonio de aquel que era la luz. Era la luz verdadera, que alumbra a todo hombre que viene a este mundo. En el mundo estaba, y el mundo fué por él hecho, y con todo el mundo no le conoció. Vino a su propia casa, y los suyos no le recibieron. Pero a todos los que le recibieron, que son los que creen en su nombre, dióles poder de llegar a ser hijos de Dios: Los cuales no nacen de la sangre, ni de la voluntad de la carne, ni de querer de hombre, sino que nacen de Dios.",
+          "status": "SEGMENT_CANDIDATE",
+          "issue": null,
+          "runtimeAllowed": false
+        },
+        {
+          "cueIds": [
+            "AO.SM.C0273"
+          ],
+          "start": 1018,
+          "end": 1044,
+          "text": "Y el Verbo se hizo carne,",
+          "status": "SEGMENT_CANDIDATE",
+          "issue": null,
+          "runtimeAllowed": false
+        },
+        {
+          "cueIds": [
+            "AO.SM.C0274"
+          ],
+          "start": 1044,
+          "end": 1187,
+          "text": "y habitó en medio de nosotros: y nosotros hemos visto su gloria, gloria cual el Unigénito debía recibir del Padre, lleno de gracia y de verdad.",
+          "status": "SEGMENT_CANDIDATE",
+          "issue": null,
+          "runtimeAllowed": false
+        }
+      ],
+      "runtimeAllowed": false
+    },
+    {
+      "block": "AO.SM.B095",
+      "source": {
+        "path": "Ordo/Prayers.txt",
+        "blobSha": "3809acbf1dfc81df9b73ae9eb06083a8e6e1eead",
+        "start": 90,
+        "end": 90,
+        "raw": "R. Demos gracias a Dios."
+      },
+      "removed": [],
+      "normalized": "Demos gracias a Dios.",
+      "rows": [
+        {
+          "cueIds": [
+            "AO.SM.C0275"
+          ],
+          "start": 0,
+          "end": 21,
+          "text": "Demos gracias a Dios.",
+          "status": "SEGMENT_CANDIDATE",
+          "issue": null,
+          "runtimeAllowed": false
+        }
+      ],
+      "runtimeAllowed": false
+    }
+  ],
+  "summary": {
+    "sourceSpans": 40,
+    "blocks": 29,
+    "coveredCues": 73,
+    "candidateCues": 55,
+    "heldCues": 18,
+    "approved": 0
+  },
+  "donorSha256": "176b7e447e4a4643a303a2c8d0204f90ee141d43c7f00bf5cc975700011a0058",
+  "donorBindings": [
+    [
+      21,
+      7
+    ],
+    [
+      22,
+      7
+    ],
+    [
+      23,
+      7
+    ],
+    [
+      38,
+      12
+    ],
+    [
+      39,
+      12
+    ],
+    [
+      110,
+      31
+    ],
+    [
+      112,
+      32
+    ],
+    [
+      113,
+      32
+    ],
+    [
+      114,
+      33
+    ],
+    [
+      118,
+      35
+    ],
+    [
+      119,
+      35
+    ],
+    [
+      125,
+      37
+    ],
+    [
+      126,
+      37
+    ],
+    [
+      127,
+      37
+    ],
+    [
+      128,
+      38
+    ],
+    [
+      130,
+      39
+    ],
+    [
+      131,
+      39
+    ],
+    [
+      132,
+      39
+    ],
+    [
+      141,
+      44
+    ],
+    [
+      142,
+      44
+    ],
+    [
+      150,
+      47
+    ],
+    [
+      151,
+      47
+    ],
+    [
+      152,
+      47
+    ],
+    [
+      153,
+      47
+    ],
+    [
+      154,
+      48
+    ],
+    [
+      156,
+      48
+    ],
+    [
+      163,
+      51
+    ],
+    [
+      164,
+      51
+    ],
+    [
+      165,
+      51
+    ],
+    [
+      166,
+      51
+    ],
+    [
+      167,
+      51
+    ],
+    [
+      187,
+      56
+    ],
+    [
+      188,
+      56
+    ],
+    [
+      189,
+      56
+    ],
+    [
+      190,
+      56
+    ],
+    [
+      191,
+      56
+    ],
+    [
+      192,
+      57
+    ],
+    [
+      194,
+      57
+    ],
+    [
+      195,
+      57
+    ],
+    [
+      196,
+      58
+    ],
+    [
+      197,
+      58
+    ],
+    [
+      198,
+      58
+    ],
+    [
+      208,
+      62
+    ],
+    [
+      209,
+      63
+    ],
+    [
+      211,
+      63
+    ],
+    [
+      212,
+      64
+    ],
+    [
+      213,
+      64
+    ],
+    [
+      214,
+      64
+    ],
+    [
+      215,
+      64
+    ],
+    [
+      216,
+      64
+    ],
+    [
+      229,
+      73
+    ],
+    [
+      230,
+      73
+    ],
+    [
+      231,
+      73
+    ],
+    [
+      235,
+      77
+    ],
+    [
+      236,
+      77
+    ],
+    [
+      237,
+      77
+    ],
+    [
+      238,
+      78
+    ],
+    [
+      239,
+      78
+    ],
+    [
+      240,
+      79
+    ],
+    [
+      241,
+      79
+    ],
+    [
+      242,
+      80
+    ],
+    [
+      243,
+      81
+    ],
+    [
+      244,
+      81
+    ],
+    [
+      245,
+      81
+    ],
+    [
+      246,
+      82
+    ],
+    [
+      261,
+      91
+    ],
+    [
+      269,
+      94
+    ],
+    [
+      270,
+      94
+    ],
+    [
+      271,
+      95
+    ],
+    [
+      272,
+      95
+    ],
+    [
+      273,
+      95
+    ],
+    [
+      274,
+      95
+    ],
+    [
+      275,
+      95
+    ]
+  ],
+  "donorTextCueNumbers": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20,
+    21,
+    22,
+    23,
+    24,
+    25,
+    26,
+    27,
+    28,
+    29,
+    30,
+    31,
+    32,
+    33,
+    34,
+    35,
+    36,
+    37,
+    38,
+    39,
+    40,
+    44,
+    45,
+    46,
+    47,
+    48,
+    49,
+    50,
+    51,
+    52,
+    53,
+    54,
+    55,
+    56,
+    57,
+    58,
+    59,
+    60,
+    61,
+    62,
+    63,
+    64,
+    65,
+    66,
+    67,
+    68,
+    69,
+    70,
+    71,
+    72,
+    79,
+    80,
+    82,
+    83,
+    84,
+    85,
+    89,
+    90,
+    91,
+    92,
+    93,
+    94,
+    95,
+    96,
+    97,
+    98,
+    99,
+    100,
+    101,
+    102,
+    103,
+    104,
+    105,
+    106,
+    107,
+    108,
+    110,
+    112,
+    113,
+    114,
+    116,
+    118,
+    119,
+    120,
+    121,
+    122,
+    123,
+    125,
+    126,
+    127,
+    128,
+    130,
+    131,
+    132,
+    133,
+    135,
+    136,
+    137,
+    138,
+    139,
+    140,
+    141,
+    142,
+    143,
+    145,
+    146,
+    147,
+    148,
+    149,
+    150,
+    151,
+    152,
+    153,
+    154,
+    156,
+    157,
+    158,
+    159,
+    160,
+    161,
+    162,
+    163,
+    164,
+    165,
+    166,
+    167,
+    168,
+    169,
+    170,
+    171,
+    172,
+    173,
+    175,
+    176,
+    177,
+    178,
+    179,
+    180,
+    182,
+    183,
+    184,
+    185,
+    186,
+    187,
+    188,
+    189,
+    190,
+    191,
+    192,
+    194,
+    195,
+    196,
+    197,
+    198,
+    199,
+    200,
+    202,
+    203,
+    204,
+    206,
+    207,
+    208,
+    209,
+    210,
+    211,
+    212,
+    213,
+    214,
+    215,
+    216,
+    217,
+    218,
+    219,
+    220,
+    221,
+    222,
+    223,
+    224,
+    225,
+    226,
+    227,
+    228,
+    229,
+    230,
+    231,
+    232,
+    233,
+    234,
+    235,
+    236,
+    237,
+    238,
+    239,
+    240,
+    241,
+    242,
+    243,
+    244,
+    245,
+    246,
+    247,
+    248,
+    251,
+    252,
+    253,
+    257,
+    258,
+    259,
+    260,
+    261,
+    264,
+    265,
+    266,
+    267,
+    268,
+    269,
+    270,
+    271,
+    272,
+    273,
+    274,
+    275
+  ],
+  "inputBlobs": {
+    "review/i18n/005e7/segment-ordinary.mjs": "aa1b237867085be8160a745845ba646178b6ad09",
+    "review/i18n/005e7/ordinary-segmentation-plan.json": "d56ded37ccb13d11bd0c9dd269599ec94e441dbe",
+    "review/i18n/005e/witness/es-Ordo.txt.json": "656b110a976eadf8ac327875113c6de420b693ab",
+    "review/i18n/005e/witness/es-Prayers.txt.json": "207edb20c7713da91301cdb0e49152a382c3be1c",
+    "review/i18n/005e/witness/es-Communio.txt.json": "4f1e995fce59cb634fe5badfc4ecfa658b122e3b",
+    "review/i18n/005e/es-ordinary-cue-anchors.v1.json": "57a0b84b352919cccf22295996755430415bfcd7",
+    "review/i18n/005e2/es-ordinary-segments.v1.json": "bcdecee00bbac5305535db83784f97e97626ad8d"
+  },
+  "qualification": {
+    "passed": 513,
+    "total": 513,
+    "failed": []
+  }
+}
