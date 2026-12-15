@@ -1,0 +1,90 @@
+{
+  "phase": "008E5",
+  "productionApproved": false,
+  "baselineSha256": "ec4ee5948e7f3dcb0d3e7471cfda58ac66426d2e34bd3629eec972603943fc0a",
+  "candidate": {
+    "name": "Ad-Orientem-AO-I18N-008E5-review.zip",
+    "sha256": "1c1f9383b636bdeb8357de931a2929a320d4ea9c813e80652fc29b235eb6a3b3"
+  },
+  "kit": {
+    "name": "AO-I18N-008E5-propers-kit.zip",
+    "sha256": "1e9f7acfc802aece25eacccf1584212defa8784bf2e078a41f1b3eef5f6beff2",
+    "ledgerSha256": "ce31ec53b5e01d58114b546a53605664bfefe957b0ff3681baba8f1a4db37ad8",
+    "deltaSha256": "1d9bc06b26217ca73fe15e9fd15a60fca76a383618176427d6bd1c8d4e4d6ba9",
+    "resultsSha256": "672ec22e4a3749703f9a131670d8f931c23bec2a523d069433eec3b03ff8bb55",
+    "coverageSha256": "b0dcd3d4ab5782d808b3a0d6d3d63c4152a14d545e89d60aa2c6b246fff6abfb",
+    "draftsSha256": "2acebc22acdcbf17ae19d30721a23b652bf4ac63056c563d65f5291cf765ed88"
+  },
+  "coverage": {
+    "previous": 2114,
+    "newDistinctChantDrafts": 62,
+    "newUnits": 408,
+    "total": 2522,
+    "allNativeUnits": 3330,
+    "eligibleUnits": 3324,
+    "blockedUnits": 6,
+    "completeNonemptyFormularies": 24,
+    "formularyCount": 105,
+    "slotEligibleCoverage": {
+      "INTROIT": [
+        154,
+        196
+      ],
+      "GRADUAL": [
+        138,
+        202
+      ],
+      "OFFERTORY": [
+        168,
+        202
+      ],
+      "COMMUNION": [
+        152,
+        198
+      ],
+      "COLLECT_SET": [
+        502,
+        624
+      ],
+      "SECRET_SET": [
+        176,
+        270
+      ],
+      "POSTCOMMUNION_SET": [
+        518,
+        620
+      ],
+      "EPISTLE_OR_LESSON": [
+        262,
+        404
+      ],
+      "GOSPEL": [
+        452,
+        600
+      ],
+      "ALLELUIA_TRACT_SEQUENCE": [
+        0,
+        8
+      ]
+    }
+  },
+  "qualification": {
+    "static": 21796,
+    "composition": 203230,
+    "total": 225026,
+    "failed": 0,
+    "polishScenarios": 420,
+    "ENFRRegressionScenarios": 210,
+    "offlineInventory": 470,
+    "runtime": "Node v22.16.0 minimal DOM shim",
+    "browser": "not executed",
+    "serviceWorker": "not executed"
+  },
+  "changedFiles": {
+    "app/src/mass/pl-propers-preview.mjs": "17e51017134eb7af8befd1e05f2f822f4ddaa79334bac902ab2dd8bb0f2bb3bb",
+    "app/offline-worker.js": "a91669c1cbd580d55b5d600ae131713cee5f2c0937c8cd67eb20f9d99ca9f175"
+  },
+  "unchangedArchiveFiles": 525,
+  "scope": "Original provisional Polish chant drafts grouped by exact native Latin and slot, then expanded to exact runtime identities. Vulgate numbering, liturgical repetitions, line counts, markers and Alleluia counts preserved. Six Introit units have English MISSING and French READY, dates 2026-11-10, 2026-11-26, 2027-01-23; not translated or gate-bypassed. Previous 12 held source payloads and missing Ember/Dawn sequences not repaired. Full patch and tests in downloadable kit; GitHub retains manifest. No source rights or native editorial signoff.",
+  "next": "Translate remaining distinct prayer and chant payloads, readings, separate sequences; resolve shared source defects independently."
+}
