@@ -1,0 +1,58 @@
+{
+  "phase": "008F2C",
+  "productionApproved": false,
+  "applicationChanged": false,
+  "baseline": "008F1",
+  "coverage": {
+    "narrativeBoundaryLedgers": 4,
+    "narrativesWithFirstPassSemanticReview": 1,
+    "synoptic": {
+      "MT": {
+        "textTurns": 94,
+        "correctionBoundaries": 4,
+        "flaggedTurns": 8
+      },
+      "MK": {
+        "textTurns": 70,
+        "correctionBoundaries": 4,
+        "flaggedTurns": 6
+      },
+      "LK": {
+        "textTurns": 78,
+        "correctionBoundaries": 2,
+        "flaggedTurns": 4
+      }
+    },
+    "JN": {
+      "textTurns": 100,
+      "priorFlaggedTurns": 6
+    },
+    "totalTextTurns": 342,
+    "deathPauses": 4,
+    "totalCursorPositions": 346
+  },
+  "qualification": {
+    "sourcePartitionChecks": 2009,
+    "modelChecks": {
+      "MT": 3235,
+      "MK": 2419,
+      "LK": 2691,
+      "JN": 3439
+    },
+    "inputGuardChecks": 3,
+    "total": 13796,
+    "failed": 0,
+    "runtime": "JavaScript connector execution; Node replay test committed but not separately executed",
+    "browser": "not executed",
+    "nativeReader": "not integrated"
+  },
+  "decisions": [
+    "Ten proposed role-boundary adjustments are review metadata only; pinned source remains unchanged.",
+    "Complete character accounting is checked only across selected source lines; 1962 edition macro resolution and verse completeness remain unqualified.",
+    "Matthew duplicate pause becomes one logical event; Mark and Luke inline pause spans are isolated.",
+    "All 242 Synoptic text turns still require full semantic comparison. John prior first-pass status unchanged.",
+    "Compatibility adapter uses the existing John-model schema envelope internally; it is not a claim that the source is John.",
+    "No inferred Schola allocation or source text redistribution; rights unqualified."
+  ],
+  "next": "008F2D semantic review of all Synoptic turns, edition boundary resolution and correction adjudication; then native Passion reader and Mass handoff integration. Existing cinematic timer unchanged."
+}
