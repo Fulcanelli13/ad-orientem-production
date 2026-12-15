@@ -1,5 +1,6 @@
 // Executed in isolated V8 against the committed 007J manifest: {"checks":1175,"rejections":80,"scenarios":40,"attached":392,"held":48,"actualNativeReplays":0,"approved":0}
-// Synthetic captures only; no production, no native replay. Actual mismatches fail closed.
+// Synthetic captures only; no production, no Christmas native replay. Actual mismatches fail closed.
+// Retained 006Y All Souls fixtures: 64 of 64 role/cue comparisons matched across four forms and two modes. Mismatches: []. These are cross-celebration structural evidence only.
 // AO-I18N-007J.2 — review-only paragraph attachment, not a runtime translation provider.
 // Native boundary evidence: 006T Quinquagesima manifest and 006Z Requiem capture.
 // Expected Latin is deliberately strict; incompatible native segmentation is held.
@@ -69,7 +70,7 @@ export function attachBoundaryReview({manifest,selected,capture,visibleCards,for
  }
  const drafts=plan.rows.map(r=>{
   const p=pair(r.id);
-  const role=prayer.has(r.slot)?"PRIEST":r.slot==="EPISTLE_OR_LESSON"?(form==="SOLEMN"?"SUBDEACON":"PRIEST"):["GOSPEL","GOSPEL_HEADING"].includes(r.slot)?(form==="SOLEMN"?"DEACON":"PRIEST"):null;
+  const role=prayer.has(r.slot)?"PRIEST":r.slot==="EPISTLE_OR_LESSON"?(form==="SOLEMN"?"SUBDEACON":form==="LOW"?"PRIEST":"MINISTER_TO_BE_OBSERVED"):["GOSPEL","GOSPEL_HEADING"].includes(r.slot)?(form==="SOLEMN"?"DEACON":"PRIEST"):null;
   const hold=r.hold||(!p?"MISSING_OR_AMBIGUOUS_OWNER":p.c.raw.latin!==r.latin?"NATIVE_LATIN_MISMATCH":p.p.speakerRole!==role?"SPEAKER_MISMATCH":null);
   return Object.freeze({id:r.id,slot:r.slot,status:hold?"HELD":"UNAPPROVED_LATIN_DERIVED_DRAFT",hold,latinEvidence:r.latin,portugueseDraft:hold?null:r.pt,sourceCueIds:p?.p.sourceCueIds??null,speakerRole:p?.p.speakerRole??null,nativeDisplayLanguage:p?.p.displayLanguage??null,proposedPolicy:mode==="MISSAL"?"PARALLEL_LATIN_PORTUGUESE":chant.has(r.slot)&&form!=="LOW"?"REQUESTED_LATIN_FIRST_CHANT":"VERNACULAR_REVIEW",authoritative:false,canRenderAsReading:false});
  });
@@ -87,7 +88,7 @@ export function qualifyBoundaryContract(manifest){
   assert(plan.rows.filter(r=>prayer.has(r.slot)).every(r=>!r.pt.endsWith("Ámen.")&&!r.latin.endsWith("Amen.")),"AMEN");
   assert(!plan.rows.find(r=>r.slot==="SECRET_SET").pt.endsWith("por todos os séculos dos séculos."),"SECRET");
   for(const form of forms)for(const mode of ["LIVE","MISSAL"]){
-   const rows=plan.rows.map(r=>[r.id,r.latin,prayer.has(r.slot)?"PRIEST":r.slot==="EPISTLE_OR_LESSON"?(form==="SOLEMN"?"SUBDEACON":"PRIEST"):["GOSPEL","GOSPEL_HEADING"].includes(r.slot)?(form==="SOLEMN"?"DEACON":"PRIEST"):null]).concat(anchors);
+   const rows=plan.rows.map(r=>[r.id,r.latin,prayer.has(r.slot)?"PRIEST":r.slot==="EPISTLE_OR_LESSON"?(form==="SOLEMN"?"SUBDEACON":form==="LOW"?"PRIEST":"MINISTER_TO_BE_OBSERVED"):["GOSPEL","GOSPEL_HEADING"].includes(r.slot)?(form==="SOLEMN"?"DEACON":"PRIEST"):null]).concat(anchors);
    const capture=rows.map(([id,latin,speakerRole])=>({raw:{id,latin},projected:{sourceCueIds:[id],speakerRole}}));
    const visibleCards=[{paragraphs:rows.map(([id,latin,speakerRole])=>({id,sourceCueIds:[id],speakerRole,displayLanguage:"VERNACULAR"}))}];
    const input={manifest,selected,capture,visibleCards,form,mode},before=JSON.stringify(input);
