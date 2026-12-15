@@ -1,0 +1,34 @@
+{
+  "phase": "008C2",
+  "productionApproved": false,
+  "baselineSha256": "d824071dd42015d063f8f1299a97bf7c158fb68c176fe64034310f610ec1872b",
+  "candidate": "Ad-Orientem-AO-I18N-008C2-review.zip",
+  "candidateSha256": "8f2e6579354e630364e6238d10a006dcb0b113ea77b5153a49e3fbf3438012a8",
+  "changedFiles": {
+    "app/index.html": "d7d35aa3cbb0efa1b31cd7a81938d97d420b85a675481d9c66206a46a48b0d1a",
+    "app/offline-worker.js": "7e21489f29611c1660a5219e412957c4998263cb16f3b1b556a7c17e68308045",
+    "app/home.html": "edce93ee78ee7320320af37f0607ed116b9b9c176456a3cdae5ca474f4b3dfb9",
+    "app/assets/ao-i18n-shell-review.js": "799251194c4f3547b8bcc093ee2756da60ed95ec1e4a48a07d51dec2c1fd8cb4"
+  },
+  "unchangedFiles": 520,
+  "archiveRoot": "Ad-Orientem-Polski",
+  "qualification": {
+    "calendar": 2264,
+    "shell": 1026,
+    "failed": 0,
+    "primaryTitlesMatched": 735,
+    "uniqueTitleTuples": 347,
+    "offlineInventoryFiles": 467,
+    "browser": "not executed",
+    "serviceWorker": "not executed"
+  },
+  "scope": "Original provisional editorial labels mapped by exact English title/class/colour tuple in the frozen native calendar; primary titles only, not authoritative source-text coverage or commemorations. No canonical data changed.",
+  "gaps": {
+    "unresolved": 21,
+    "withCandidatePath": 11,
+    "approvedSubstitutions": 0
+  },
+  "archiveNote": "ASCII root normalizes extraction names; prior archive displayed mixed names in Info-ZIP despite a single root in Python ZIP metadata.",
+  "artifacts": "Full application and patch kit supplied in chat. GitHub retains this manifest and source gap audit; the exact title dictionary and patch are in the downloadable kit.",
+  "next": "Native Mass Ordinary inventory, alignment and source rights verification; continue calendar commemoration and native editorial review."
+}
