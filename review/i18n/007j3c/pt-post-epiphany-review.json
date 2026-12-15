@@ -1,0 +1,648 @@
+{
+  "schema": "AO_PT_POST_EPIPHANY_REVIEW_V1",
+  "status": "REVIEW_ONLY",
+  "productionApproved": false,
+  "canOpenLiveSession": false,
+  "pins": {
+    "resolver": "4cc28cda4511c0260ecce849f5d4369d908ef4c1",
+    "epiphanyPortuguese": "baa69a1891abdf90569843644cee454584964b10",
+    "christmasPortuguese": "c4ea8bc44e1c724eeccf7fc321dbd59b9ff1a69c",
+    "latinCollation": "139d54b793bc0b6435b8468cc7d2e4ad2fc70580",
+    "priorItalianNativeQualification": "d1393e4ef98706647f8b902199ee0b4c2ffa60f9"
+  },
+  "method": "Independent drafts from retained Latin; reuse Portuguese only on exact Latin match. Prior Italian replay metadata is a structural witness only, not Portuguese qualification.",
+  "days": [
+    {
+      "date": "2027-01-13",
+      "id": "sancti:01-13:2:w",
+      "sourcePath": "Sancti/01-13",
+      "formularyIndex": 0,
+      "flags": [
+        true,
+        true
+      ],
+      "rules": "ex Sancti/01-06;\nGloria\nCredo\nPrefatio=Epi",
+      "canonCandidate": "ORDINARY",
+      "prefaceOwner": "Epi",
+      "slots": [
+        {
+          "slot": "INTROIT",
+          "latin": "Malach 3:1; 1 Par 29:12\n℣. Ecce, advénit dominátor Dóminus: et regnum in manu ejus et potéstas et impérium.\nPs 71:1\nDeus, judícium tuum Regi da: et justítiam tuam Fílio Regis.\nGlória Patri, et Fílio, et Spirítui Sancto. Sicut erat in princípio, et nunc, et semper, et in sǽcula sæculórum. Amen.\n℣. Ecce, advénit dominátor Dóminus: et regnum in manu ejus et potéstas et impérium.",
+          "latinBody": "Malach 3:1; 1 Par 29:12\n℣. Ecce, advénit dominátor Dóminus: et regnum in manu ejus et potéstas et impérium.\nPs 71:1\nDeus, judícium tuum Regi da: et justítiam tuam Fílio Regis.\nGlória Patri, et Fílio, et Spirítui Sancto. Sicut erat in princípio, et nunc, et semper, et in sǽcula sæculórum. Amen.\n℣. Ecce, advénit dominátor Dóminus: et regnum in manu ejus et potéstas et impérium.",
+          "portugueseDraft": "Eis que vem o Senhor dominador: na sua mão estão o reino, o poder e o império.\nÓ Deus, dai ao Rei o vosso juízo e ao Filho do Rei a vossa justiça.\nGlória ao Pai, e ao Filho, e ao Espírito Santo. Como era no princípio, agora e sempre, e por todos os séculos dos séculos. Ámen.\nEis que vem o Senhor dominador: na sua mão estão o reino, o poder e o império.",
+          "conclusion": null,
+          "source": {
+            "path": "Sancti/01-06.txt",
+            "blob": "14ecd813980527a8e8180d51153b16e1c115d1d7",
+            "ref": null,
+            "key": "Introitus",
+            "startLine": 9,
+            "endLine": 16
+          },
+          "sourceStatus": "LATIN_MATCH_EDITORIAL_DRAFT",
+          "reuseFrom": "sancti:01-06:1:w",
+          "status": "UNAPPROVED_LATIN_DERIVED_DRAFT",
+          "canRenderAsReading": false
+        },
+        {
+          "slot": "COLLECT_SET",
+          "latin": "Deus, cujus Unigénitus in substántia nostræ carnis appáruit: præsta, quǽsumus; ut per eum, quem símilem nobis foris agnóvimus, intus reformári mereámur:\nQui tecum vivit et regnat in unitáte Spíritus Sancti, Deus, per ómnia sǽcula sæculórum. Amen.",
+          "latinBody": "Deus, cujus Unigénitus in substántia nostræ carnis appáruit: præsta, quǽsumus; ut per eum, quem símilem nobis foris agnóvimus, intus reformári mereámur:",
+          "portugueseDraft": "Ó Deus, cujo Unigénito apareceu na substância da nossa carne, concedei-nos, Vos suplicamos, que, por Aquele que exteriormente reconhecemos semelhante a nós, mereçamos ser interiormente renovados:",
+          "conclusion": {
+            "key": "QUI_TECUM",
+            "latin": "Qui tecum vivit et regnat in unitáte Spíritus Sancti, Deus, per ómnia sǽcula sæculórum. Amen.",
+            "pt": "Que convosco vive e reina na unidade do Espírito Santo, Deus, por todos os séculos dos séculos.",
+            "amen": "Ámen."
+          },
+          "source": {
+            "path": "Sancti/01-13.txt",
+            "blob": "2ececa235173d9de9a53e86fdfb4044ccf639003",
+            "ref": null,
+            "key": "Oratio",
+            "startLine": 16,
+            "endLine": 19
+          },
+          "sourceStatus": "LATIN_MATCH_EDITORIAL_DRAFT",
+          "reuseFrom": null,
+          "status": "UNAPPROVED_LATIN_DERIVED_DRAFT",
+          "canRenderAsReading": false
+        },
+        {
+          "slot": "EPISTLE_OR_LESSON",
+          "latin": "Léctio Isaíæ Prophétæ\nIs 60:1-6\nSurge, illumináre, Jerúsalem: quia venit lumen tuum, et glória Dómini super te orta est. Quia ecce, ténebræ opérient terram et calígo pópulos: super te autem oriétur Dóminus, et glória ejus in te vidébitur. Et ambulábunt gentes in lúmine tuo, et reges in splendóre ortus tui. Leva in circúitu óculos tuos, et vide: omnes isti congregáti sunt, venérunt tibi: fílii tui de longe vénient, et fíliæ tuæ de látere surgent. Tunc vidébis et áfflues, mirábitur et dilatábitur cor tuum, quando convérsa fúerit ad te multitúdo maris, fortitúdo géntium vénerit tibi. Inundátio camelórum opériet te, dromedárii Mádian et Epha: omnes de Saba vénient, aurum et thus deferéntes, et laudem Dómino annuntiántes.",
+          "latinBody": "Léctio Isaíæ Prophétæ\nIs 60:1-6\nSurge, illumináre, Jerúsalem: quia venit lumen tuum, et glória Dómini super te orta est. Quia ecce, ténebræ opérient terram et calígo pópulos: super te autem oriétur Dóminus, et glória ejus in te vidébitur. Et ambulábunt gentes in lúmine tuo, et reges in splendóre ortus tui. Leva in circúitu óculos tuos, et vide: omnes isti congregáti sunt, venérunt tibi: fílii tui de longe vénient, et fíliæ tuæ de látere surgent. Tunc vidébis et áfflues, mirábitur et dilatábitur cor tuum, quando convérsa fúerit ad te multitúdo maris, fortitúdo géntium vénerit tibi. Inundátio camelórum opériet te, dromedárii Mádian et Epha: omnes de Saba vénient, aurum et thus deferéntes, et laudem Dómino annuntiántes.",
+          "portugueseDraft": "Lição do profeta Isaías.\nLevanta-te, resplandece, Jerusalém, porque chegou a tua luz e a glória do Senhor nasceu sobre ti. Pois eis que as trevas cobrirão a terra e a obscuridade os povos; sobre ti, porém, nascerá o Senhor, e a sua glória será vista em ti. As nações caminharão à tua luz e os reis ao esplendor da tua aurora. Levanta os olhos em redor e vê: todos estes se reuniram e vieram a ti; os teus filhos virão de longe e as tuas filhas se levantarão ao teu lado. Então verás e transbordarás de alegria; o teu coração admirar-se-á e dilatar-se-á, quando para ti se voltar a multidão do mar e a riqueza das nações vier a ti. Uma multidão de camelos te cobrirá, os dromedários de Madiã e de Efa; todos virão de Sabá, trazendo ouro e incenso e anunciando o louvor do Senhor.",
+          "conclusion": null,
+          "source": {
+            "path": "Sancti/01-06.txt",
+            "blob": "14ecd813980527a8e8180d51153b16e1c115d1d7",
+            "ref": null,
+            "key": "Lectio",
+            "startLine": 21,
+            "endLine": 25
+          },
+          "sourceStatus": "LATIN_MATCH_EDITORIAL_DRAFT",
+          "reuseFrom": "sancti:01-06:1:w",
+          "status": "UNAPPROVED_LATIN_DERIVED_DRAFT",
+          "canRenderAsReading": false
+        },
+        {
+          "slot": "GRADUAL",
+          "latin": "Isa 60:6; 60:1\nOmnes de Saba vénient, aurum et thus deferéntes, et laudem Dómino annuntiántes.\n℣. Surge et illumináre, Jerúsalem: quia glória Dómini super te orta est. Allelúja, allelúja\nMatt 2:2.\nVídimus stellam ejus in Oriénte, et vénimus cum munéribus adoráre Dóminum. Allelúja.",
+          "latinBody": "Isa 60:6; 60:1\nOmnes de Saba vénient, aurum et thus deferéntes, et laudem Dómino annuntiántes.\n℣. Surge et illumináre, Jerúsalem: quia glória Dómini super te orta est. Allelúja, allelúja\nMatt 2:2.\nVídimus stellam ejus in Oriénte, et vénimus cum munéribus adoráre Dóminum. Allelúja.",
+          "portugueseDraft": "Todos virão de Sabá, trazendo ouro e incenso e anunciando o louvor do Senhor.\n℣. Levanta-te e resplandece, Jerusalém, porque a glória do Senhor nasceu sobre ti. Aleluia, aleluia.\nVimos a sua estrela no Oriente e viemos com dons adorar o Senhor. Aleluia.",
+          "conclusion": null,
+          "source": {
+            "path": "Sancti/01-06.txt",
+            "blob": "14ecd813980527a8e8180d51153b16e1c115d1d7",
+            "ref": null,
+            "key": "Graduale",
+            "startLine": 26,
+            "endLine": 32
+          },
+          "sourceStatus": "LATIN_MATCH_EDITORIAL_DRAFT",
+          "reuseFrom": "sancti:01-06:1:w",
+          "status": "UNAPPROVED_LATIN_DERIVED_DRAFT",
+          "canRenderAsReading": false
+        },
+        {
+          "slot": "GOSPEL",
+          "latin": "Sequéntia ✠ sancti Evangélii secúndum Joánnem\nJoann 1:29-34\nIn illo témpore: Vidit Joánnes Jesum veniéntem ad se, et ait: Ecce Agnus Dei, ecce, qui tollit peccátum mundi. Hic est, de quo dixi: Post me venit vir, qui ante me factus est: quia prior me erat. Et ego nesciébam eum, sed ut manifestétur in Israël, proptérea veni ego in aqua baptízans. Et testimónium perhíbuit Joánnes, dicens: Quia vidi Spíritum descendéntem quasi colúmbam de coelo, et mansit super eum. Et ego nesciébam eum: sed qui misit me baptizáre in aqua, ille mihi dixit: Super quem víderis Spíritum descendéntem, et manéntem super eum, hic est, qui baptízat in Spíritu Sancto. Et ego vidi: et testimónium perhíbui, quia hic est Fílius Dei.",
+          "latinBody": "Sequéntia ✠ sancti Evangélii secúndum Joánnem\nJoann 1:29-34\nIn illo témpore: Vidit Joánnes Jesum veniéntem ad se, et ait: Ecce Agnus Dei, ecce, qui tollit peccátum mundi. Hic est, de quo dixi: Post me venit vir, qui ante me factus est: quia prior me erat. Et ego nesciébam eum, sed ut manifestétur in Israël, proptérea veni ego in aqua baptízans. Et testimónium perhíbuit Joánnes, dicens: Quia vidi Spíritum descendéntem quasi colúmbam de coelo, et mansit super eum. Et ego nesciébam eum: sed qui misit me baptizáre in aqua, ille mihi dixit: Super quem víderis Spíritum descendéntem, et manéntem super eum, hic est, qui baptízat in Spíritu Sancto. Et ego vidi: et testimónium perhíbui, quia hic est Fílius Dei.",
+          "portugueseDraft": "Continuação ✠ do santo Evangelho segundo São João.\nNaquele tempo, João viu Jesus que vinha ter com ele e disse: Eis o Cordeiro de Deus, eis Aquele que tira o pecado do mundo. Este é Aquele de quem eu disse: Depois de mim vem um homem que me precedeu, porque existia antes de mim. Eu não O conhecia, mas, para que Ele fosse manifestado em Israel, por isso vim eu baptizar em água. E João deu testemunho, dizendo: Vi o Espírito descer do céu como uma pomba e permanecer sobre Ele. Eu não O conhecia; mas Aquele que me enviou a baptizar em água disse-me: Aquele sobre quem vires descer o Espírito e permanecer sobre Ele é quem baptiza no Espírito Santo. E eu vi e dei testemunho de que Este é o Filho de Deus.",
+          "conclusion": null,
+          "source": {
+            "path": "Sancti/01-13.txt",
+            "blob": "2ececa235173d9de9a53e86fdfb4044ccf639003",
+            "ref": null,
+            "key": "Evangelium",
+            "startLine": 26,
+            "endLine": 30
+          },
+          "sourceStatus": "LATIN_MATCH_EDITORIAL_DRAFT",
+          "reuseFrom": null,
+          "status": "UNAPPROVED_LATIN_DERIVED_DRAFT",
+          "canRenderAsReading": false
+        },
+        {
+          "slot": "OFFERTORY",
+          "latin": "Ps 71:10-11\nReges Tharsis, et ínsulæ múnera ófferent: reges Arabum et Saba dona addúcent: et adorábunt eum omnes reges terræ, omnes gentes sérvient ei.",
+          "latinBody": "Ps 71:10-11\nReges Tharsis, et ínsulæ múnera ófferent: reges Arabum et Saba dona addúcent: et adorábunt eum omnes reges terræ, omnes gentes sérvient ei.",
+          "portugueseDraft": "Os reis de Társis e das ilhas oferecerão presentes; os reis dos Árabes e de Sabá trarão dons; todos os reis da terra O adorarão e todas as nações O servirão.",
+          "conclusion": null,
+          "source": {
+            "path": "Sancti/01-06.txt",
+            "blob": "14ecd813980527a8e8180d51153b16e1c115d1d7",
+            "ref": null,
+            "key": "Offertorium",
+            "startLine": 38,
+            "endLine": 41
+          },
+          "sourceStatus": "LATIN_MATCH_EDITORIAL_DRAFT",
+          "reuseFrom": "sancti:01-06:1:w",
+          "status": "UNAPPROVED_LATIN_DERIVED_DRAFT",
+          "canRenderAsReading": false
+        },
+        {
+          "slot": "SECRET_SET",
+          "latin": "Hóstias tibi, Dómine, pro nati Fílii tui apparitióne deférimus, supplíciter exorántes: ut, sicut ipse nostrórum auctor est múnerum, ita sit ipse miséricors et suscéptor, Jesus Christus, Dóminus noster:\nQui tecum vivit et regnat in unitáte Spíritus Sancti, Deus, per ómnia sǽcula sæculórum. Amen.",
+          "latinBody": "Hóstias tibi, Dómine, pro nati Fílii tui apparitióne deférimus, supplíciter exorántes: ut, sicut ipse nostrórum auctor est múnerum, ita sit ipse miséricors et suscéptor, Jesus Christus, Dóminus noster:",
+          "portugueseDraft": "Oferecemos-Vos, Senhor, estas hóstias pela manifestação do vosso Filho nascido, suplicando humildemente que, assim como Ele é o autor dos nossos dons, seja também Aquele que misericordiosamente os recebe, Jesus Cristo, Nosso Senhor:",
+          "conclusion": {
+            "key": "QUI_TECUM",
+            "latin": "Qui tecum vivit et regnat in unitáte Spíritus Sancti, Deus, per ómnia sǽcula sæculórum. Amen.",
+            "pt": "Que convosco vive e reina na unidade do Espírito Santo, Deus, por todos os séculos dos séculos.",
+            "amen": "Ámen."
+          },
+          "source": {
+            "path": "Sancti/01-13.txt",
+            "blob": "2ececa235173d9de9a53e86fdfb4044ccf639003",
+            "ref": null,
+            "key": "Secreta",
+            "startLine": 34,
+            "endLine": 37
+          },
+          "sourceStatus": "LATIN_MATCH_EDITORIAL_DRAFT",
+          "reuseFrom": null,
+          "status": "UNAPPROVED_LATIN_DERIVED_DRAFT",
+          "canRenderAsReading": false
+        },
+        {
+          "slot": "COMMUNION",
+          "latin": "Matt 2:2\nVídimus stellam ejus in Oriénte, et vénimus cum munéribus adoráre Dóminum.",
+          "latinBody": "Matt 2:2\nVídimus stellam ejus in Oriénte, et vénimus cum munéribus adoráre Dóminum.",
+          "portugueseDraft": "Vimos a sua estrela no Oriente e viemos com dons adorar o Senhor.",
+          "conclusion": null,
+          "source": {
+            "path": "Sancti/01-06.txt",
+            "blob": "14ecd813980527a8e8180d51153b16e1c115d1d7",
+            "ref": null,
+            "key": "Communio",
+            "startLine": 46,
+            "endLine": 49
+          },
+          "sourceStatus": "LATIN_MATCH_EDITORIAL_DRAFT",
+          "reuseFrom": "sancti:01-06:1:w",
+          "status": "UNAPPROVED_LATIN_DERIVED_DRAFT",
+          "canRenderAsReading": false
+        },
+        {
+          "slot": "POSTCOMMUNION_SET",
+          "latin": "Cœlésti lúmine, quǽsumus, Dómine, semper et ubíque nos præveni: ut mystérium, cujus nos partícipes esse voluísti, et puro cernámus intúitu, et digno percipiámus affectu.\nPer Dóminum nostrum Iesum Christum, Fílium tuum: Qui tecum vivit et regnat in unitáte Spíritus Sancti, Deus, per ómnia sǽcula sæculórum. Amen.",
+          "latinBody": "Cœlésti lúmine, quǽsumus, Dómine, semper et ubíque nos præveni: ut mystérium, cujus nos partícipes esse voluísti, et puro cernámus intúitu, et digno percipiámus affectu.",
+          "portugueseDraft": "Precedei-nos, Vos suplicamos, Senhor, sempre e em toda a parte com a luz celeste, para que contemplemos com olhar puro e recebamos com digno afecto o mistério de que nos quisestes fazer participantes.",
+          "conclusion": {
+            "key": "PER_DOMINUM",
+            "latin": "Per Dóminum nostrum Iesum Christum, Fílium tuum: Qui tecum vivit et regnat in unitáte Spíritus Sancti, Deus, per ómnia sǽcula sæculórum. Amen.",
+            "pt": "Por Nosso Senhor Jesus Cristo, vosso Filho, que convosco vive e reina na unidade do Espírito Santo, Deus, por todos os séculos dos séculos.",
+            "amen": "Ámen."
+          },
+          "source": {
+            "path": "Sancti/01-13.txt",
+            "blob": "2ececa235173d9de9a53e86fdfb4044ccf639003",
+            "ref": null,
+            "key": "Postcommunio",
+            "startLine": 41,
+            "endLine": 44
+          },
+          "sourceStatus": "LATIN_MATCH_EDITORIAL_DRAFT",
+          "reuseFrom": null,
+          "status": "UNAPPROVED_LATIN_DERIVED_DRAFT",
+          "canRenderAsReading": false
+        },
+        {
+          "slot": "PREFACE",
+          "latin": "de Epiphania Domini\n℣. Vere dignum et justum est, æquum et salutáre, nos tibi semper et ubíque grátias ágere: Dómine sancte, Pater omnípotens, ætérne Deus: Quia, cum Unigénitus tuus in substántia nostræ mortalitátis appáruit, nova nos immortalitátis suæ luce reparávit. Et ídeo cum Angelis et Archángelis, cum Thronis et Dominatiónibus cumque omni milítia cœléstis exércitus hymnum glóriæ tuæ cánimus, sine fine dicéntes:",
+          "latinBody": "de Epiphania Domini\n℣. Vere dignum et justum est, æquum et salutáre, nos tibi semper et ubíque grátias ágere: Dómine sancte, Pater omnípotens, ætérne Deus: Quia, cum Unigénitus tuus in substántia nostræ mortalitátis appáruit, nova nos immortalitátis suæ luce reparávit. Et ídeo cum Angelis et Archángelis, cum Thronis et Dominatiónibus cumque omni milítia cœléstis exércitus hymnum glóriæ tuæ cánimus, sine fine dicéntes:",
+          "portugueseDraft": "É verdadeiramente digno e justo, equitativo e salutar dar-Vos graças sempre e em toda a parte, Senhor santo, Pai omnipotente, Deus eterno: porque, quando o vosso Unigénito apareceu na substância da nossa natureza mortal, restaurou-nos com a nova luz da sua imortalidade. E por isso, com os Anjos e os Arcanjos, com os Tronos e as Dominações e com toda a milícia do exército celeste, cantamos o hino da vossa glória, dizendo sem cessar:",
+          "conclusion": null,
+          "source": null,
+          "sourceStatus": "EXACT_REUSED_DRAFT",
+          "reuseFrom": "sancti:01-06:1:w",
+          "status": "UNAPPROVED_LATIN_DERIVED_DRAFT",
+          "canRenderAsReading": false
+        }
+      ],
+      "holds": [
+        "NATIVE_PORTUGUESE_REPLAY_PENDING",
+        "HISTORICAL_PORTUGUESE_COLLATION_PENDING",
+        "SCRIPTURE_AUTHORITY_PENDING",
+        "EDITORIAL_AND_RIGHTS_APPROVAL_PENDING"
+      ]
+    },
+    {
+      "date": "2027-01-17",
+      "id": "tempora:Epi2-0:2:g",
+      "sourcePath": "Tempora/Epi2-0",
+      "formularyIndex": 0,
+      "flags": [
+        true,
+        true
+      ],
+      "rules": "Gloria\nCredo\nPrefatio=Trinitate",
+      "canonCandidate": "ORDINARY",
+      "prefaceOwner": "Trinitate",
+      "slots": [
+        {
+          "slot": "INTROIT",
+          "latin": "Ps 65:4\n℣. Omnis terra adóret te, Deus, et psallat tibi: psalmum dicat nómini tuo, Altíssime.\nPs 65:1-2\nJubiláte Deo, omnis terra, psalmum dícite nómini ejus: date glóriam laudi ejus.\nGlória Patri, et Fílio, et Spirítui Sancto. Sicut erat in princípio, et nunc, et semper, et in sǽcula sæculórum. Amen.\n℣. Omnis terra adóret te, Deus, et psallat tibi: psalmum dicat nómini tuo, Altíssime.",
+          "latinBody": "Ps 65:4\n℣. Omnis terra adóret te, Deus, et psallat tibi: psalmum dicat nómini tuo, Altíssime.\nPs 65:1-2\nJubiláte Deo, omnis terra, psalmum dícite nómini ejus: date glóriam laudi ejus.\nGlória Patri, et Fílio, et Spirítui Sancto. Sicut erat in princípio, et nunc, et semper, et in sǽcula sæculórum. Amen.\n℣. Omnis terra adóret te, Deus, et psallat tibi: psalmum dicat nómini tuo, Altíssime.",
+          "portugueseDraft": "Toda a terra Vos adore, ó Deus, e Vos cante salmos; cante salmos ao vosso nome, ó Altíssimo.\nAclamai a Deus, ó terra inteira, cantai salmos ao seu nome; dai glória ao seu louvor.\nGlória ao Pai, e ao Filho, e ao Espírito Santo. Como era no princípio, agora e sempre, e por todos os séculos dos séculos. Ámen.\nToda a terra Vos adore, ó Deus, e Vos cante salmos; cante salmos ao vosso nome, ó Altíssimo.",
+          "conclusion": null,
+          "source": null,
+          "sourceStatus": "NEW_EDITORIAL_DRAFT_REQUIRED",
+          "reuseFrom": null,
+          "status": "UNAPPROVED_LATIN_DERIVED_DRAFT",
+          "canRenderAsReading": false
+        },
+        {
+          "slot": "COLLECT_SET",
+          "latin": "Omnípotens sempitérne Deus, qui cœléstia simul et terréna moderáris: supplicatiónes pópuli tui cleménter exáudi; et pacem tuam nostris concéde tempóribus.\nPer Dóminum nostrum Iesum Christum, Fílium tuum: Qui tecum vivit et regnat in unitáte Spíritus Sancti, Deus, per ómnia sǽcula sæculórum. Amen.",
+          "latinBody": "Omnípotens sempitérne Deus, qui cœléstia simul et terréna moderáris: supplicatiónes pópuli tui cleménter exáudi; et pacem tuam nostris concéde tempóribus.",
+          "portugueseDraft": "Ó Deus omnipotente e eterno, que governais tanto as coisas celestes como as terrenas, ouvi clementemente as súplicas do vosso povo e concedei a vossa paz aos nossos tempos.",
+          "conclusion": {
+            "key": "PER_DOMINUM",
+            "latin": "Per Dóminum nostrum Iesum Christum, Fílium tuum: Qui tecum vivit et regnat in unitáte Spíritus Sancti, Deus, per ómnia sǽcula sæculórum. Amen.",
+            "pt": "Por Nosso Senhor Jesus Cristo, vosso Filho, que convosco vive e reina na unidade do Espírito Santo, Deus, por todos os séculos dos séculos.",
+            "amen": "Ámen."
+          },
+          "source": null,
+          "sourceStatus": "NEW_EDITORIAL_DRAFT_REQUIRED",
+          "reuseFrom": null,
+          "status": "UNAPPROVED_LATIN_DERIVED_DRAFT",
+          "canRenderAsReading": false
+        },
+        {
+          "slot": "EPISTLE_OR_LESSON",
+          "latin": "Léctio Epístolæ beáti Pauli Apóstoli ad Romános.\nRom 12:6-16\nFratres: Habéntes donatiónes secúndum grátiam, quæ data est nobis, differéntes: sive prophetíam secúndum ratiónem fídei, sive ministérium in ministrándo, sive qui docet in doctrína, qui exhortátur in exhortándo, qui tríbuit in simplicitáte, qui præest in sollicitúdine, qui miserétur in hilaritáte. Diléctio sine simulatióne. Odiéntes malum, adhæréntes bono: Caritáte fraternitátis ínvicem diligéntes: Honóre ínvicem præveniéntes: Sollicitúdine non pigri: Spíritu fervéntes: Dómino serviéntes: Spe gaudéntes: In tribulatióne patiéntes: Oratióni instántes: Necessitátibus sanctórum communicántes: Hospitalitátem sectántes. Benedícite persequéntibus vos: benedícite, et nolíte maledícere. Gaudére cum gaudéntibus, flere cum fléntibus: Idípsum ínvicem sentiéntes: Non alta sapiéntes, sed humílibus consentiéntes.",
+          "latinBody": "Léctio Epístolæ beáti Pauli Apóstoli ad Romános.\nRom 12:6-16\nFratres: Habéntes donatiónes secúndum grátiam, quæ data est nobis, differéntes: sive prophetíam secúndum ratiónem fídei, sive ministérium in ministrándo, sive qui docet in doctrína, qui exhortátur in exhortándo, qui tríbuit in simplicitáte, qui præest in sollicitúdine, qui miserétur in hilaritáte. Diléctio sine simulatióne. Odiéntes malum, adhæréntes bono: Caritáte fraternitátis ínvicem diligéntes: Honóre ínvicem præveniéntes: Sollicitúdine non pigri: Spíritu fervéntes: Dómino serviéntes: Spe gaudéntes: In tribulatióne patiéntes: Oratióni instántes: Necessitátibus sanctórum communicántes: Hospitalitátem sectántes. Benedícite persequéntibus vos: benedícite, et nolíte maledícere. Gaudére cum gaudéntibus, flere cum fléntibus: Idípsum ínvicem sentiéntes: Non alta sapiéntes, sed humílibus consentiéntes.",
+          "portugueseDraft": "Lição da Epístola do bem-aventurado Apóstolo São Paulo aos Romanos.\nIrmãos: Temos dons diferentes segundo a graça que nos foi dada: seja a profecia segundo a regra da fé, seja o ministério no exercício do ministério; quem ensina, dedique-se ao ensino; quem exorta, à exortação; quem dá, dê com simplicidade; quem preside, faça-o com solicitude; quem exerce a misericórdia, faça-o com alegria. Seja o amor sem fingimento. Aborrecei o mal, apegai-vos ao bem. Amai-vos uns aos outros com caridade fraterna, adiantando-vos uns aos outros nas honras. Não sejais negligentes na solicitude; sede fervorosos no espírito, servindo o Senhor; alegres na esperança, pacientes na tribulação, perseverantes na oração; participai nas necessidades dos santos, praticai a hospitalidade. Bendizei os que vos perseguem; bendizei e não amaldiçoeis. Alegrai-vos com os que se alegram, chorai com os que choram. Tende os mesmos sentimentos uns para com os outros; não aspireis a coisas elevadas, mas acomodai-vos às humildes.",
+          "conclusion": null,
+          "source": null,
+          "sourceStatus": "NEW_EDITORIAL_DRAFT_REQUIRED",
+          "reuseFrom": null,
+          "status": "UNAPPROVED_LATIN_DERIVED_DRAFT",
+          "canRenderAsReading": false
+        },
+        {
+          "slot": "GRADUAL",
+          "latin": "Ps 106:20-21\nMisit Dóminus verbum suum, et sanávit eos: et erípuit eos de intéritu eórum.\n℣. Confiteántur Dómino misericórdiæ ejus: et mirabília ejus fíliis hóminum. Allelúja, allelúja.\nPs 148:2\nLaudáte Dóminum, omnes Angeli ejus: laudáte eum, omnes virtútes ejus. Allelúja.",
+          "latinBody": "Ps 106:20-21\nMisit Dóminus verbum suum, et sanávit eos: et erípuit eos de intéritu eórum.\n℣. Confiteántur Dómino misericórdiæ ejus: et mirabília ejus fíliis hóminum. Allelúja, allelúja.\nPs 148:2\nLaudáte Dóminum, omnes Angeli ejus: laudáte eum, omnes virtútes ejus. Allelúja.",
+          "portugueseDraft": "O Senhor enviou a sua palavra e curou-os, e livrou-os da sua ruína.\n℣. Dêem graças ao Senhor pelas suas misericórdias e pelas suas maravilhas em favor dos filhos dos homens. Aleluia, aleluia.\nLouvai o Senhor, todos os seus Anjos; louvai-O, todas as suas potestades. Aleluia.",
+          "conclusion": null,
+          "source": null,
+          "sourceStatus": "NEW_EDITORIAL_DRAFT_REQUIRED",
+          "reuseFrom": null,
+          "status": "UNAPPROVED_LATIN_DERIVED_DRAFT",
+          "canRenderAsReading": false
+        },
+        {
+          "slot": "GOSPEL",
+          "latin": "Sequéntia ✠ sancti Evangélii secúndum Joánnem.\nJoann 2:1-11\nIn illo témpore: Núptiæ factæ sunt in Cana Galilǽæ: et erat Mater Jesu ibi. Vocátus est autem et Jesus, et discípuli ejus ad núptias. Et deficiénte vino, dicit Mater Jesu ad eum: Vinum non habent. Et dicit ei Jesus: Quid mihi et tibi est, mulier? nondum venit hora mea. Dicit Mater ejus minístris: Quodcúmque díxerit vobis, fácite. Erant autem ibi lapídeæ hýdriæ sex pósitæ secúndum purificatiónem Judæórum, capiéntes síngulæ metrétas binas vel ternas. Dicit eis Jesus: Implete hýdrias aqua. Et implevérunt eas usque ad summum. Et dicit eis Jesus: Hauríte nunc, et ferte architriclíno. Et tulérunt. Ut autem gustávit architriclínus aquam vinum fáctam, et non sciébat unde esset, minístri autem sciébant, qui háuserant aquam: vocat sponsum architriclínus, et dicit ei: Omnis homo primum bonum vinum ponit: et cum inebriáti fúerint, tunc id, quod detérius est. Tu autem servásti bonum vinum usque adhuc. Hoc fecit inítium signórum Jesus in Cana Galilǽæ: et manifestávit glóriam suam, et credidérunt in eum discípuli ejus.",
+          "latinBody": "Sequéntia ✠ sancti Evangélii secúndum Joánnem.\nJoann 2:1-11\nIn illo témpore: Núptiæ factæ sunt in Cana Galilǽæ: et erat Mater Jesu ibi. Vocátus est autem et Jesus, et discípuli ejus ad núptias. Et deficiénte vino, dicit Mater Jesu ad eum: Vinum non habent. Et dicit ei Jesus: Quid mihi et tibi est, mulier? nondum venit hora mea. Dicit Mater ejus minístris: Quodcúmque díxerit vobis, fácite. Erant autem ibi lapídeæ hýdriæ sex pósitæ secúndum purificatiónem Judæórum, capiéntes síngulæ metrétas binas vel ternas. Dicit eis Jesus: Implete hýdrias aqua. Et implevérunt eas usque ad summum. Et dicit eis Jesus: Hauríte nunc, et ferte architriclíno. Et tulérunt. Ut autem gustávit architriclínus aquam vinum fáctam, et non sciébat unde esset, minístri autem sciébant, qui háuserant aquam: vocat sponsum architriclínus, et dicit ei: Omnis homo primum bonum vinum ponit: et cum inebriáti fúerint, tunc id, quod detérius est. Tu autem servásti bonum vinum usque adhuc. Hoc fecit inítium signórum Jesus in Cana Galilǽæ: et manifestávit glóriam suam, et credidérunt in eum discípuli ejus.",
+          "portugueseDraft": "Continuação ✠ do santo Evangelho segundo São João.\nNaquele tempo, celebraram-se bodas em Caná da Galileia, e estava ali a Mãe de Jesus. Jesus e os seus discípulos foram também convidados para as bodas. Faltando o vinho, a Mãe de Jesus disse-Lhe: Não têm vinho. Jesus disse-lhe: Que há entre Mim e ti, mulher? Ainda não chegou a minha hora. Sua Mãe disse aos serventes: Fazei tudo o que Ele vos disser. Havia ali seis talhas de pedra, postas para a purificação dos judeus, contendo cada uma duas ou três metretas. Jesus disse-lhes: Enchei de água as talhas. E encheram-nas até acima. Jesus disse-lhes: Tirai agora e levai ao mestre-sala. E levaram. Logo que o mestre-sala provou a água transformada em vinho, sem saber de onde viera (os serventes, porém, que tinham tirado a água, sabiam-no), chamou o esposo e disse-lhe: Todos servem primeiro o bom vinho e, quando já beberam abundantemente, então o inferior; tu, porém, guardaste o bom vinho até agora. Este foi o princípio dos sinais que Jesus fez em Caná da Galileia; manifestou a sua glória e os seus discípulos creram n’Ele.",
+          "conclusion": null,
+          "source": null,
+          "sourceStatus": "NEW_EDITORIAL_DRAFT_REQUIRED",
+          "reuseFrom": null,
+          "status": "UNAPPROVED_LATIN_DERIVED_DRAFT",
+          "canRenderAsReading": false
+        },
+        {
+          "slot": "OFFERTORY",
+          "latin": "Ps 65:1-2; 65:16\nJubiláte Deo, univérsa terra: psalmum dícite nómini ejus: veníte et audíte, et narrábo vobis, omnes qui timétis Deum, quanta fecit Dóminus ánimæ meæ, allelúja.",
+          "latinBody": "Ps 65:1-2; 65:16\nJubiláte Deo, univérsa terra: psalmum dícite nómini ejus: veníte et audíte, et narrábo vobis, omnes qui timétis Deum, quanta fecit Dóminus ánimæ meæ, allelúja.",
+          "portugueseDraft": "Aclamai a Deus, ó terra inteira; cantai salmos ao seu nome; vinde e ouvi, todos os que temeis a Deus, e contar-vos-ei quanto fez o Senhor à minha alma. Aleluia.",
+          "conclusion": null,
+          "source": null,
+          "sourceStatus": "NEW_EDITORIAL_DRAFT_REQUIRED",
+          "reuseFrom": null,
+          "status": "UNAPPROVED_LATIN_DERIVED_DRAFT",
+          "canRenderAsReading": false
+        },
+        {
+          "slot": "SECRET_SET",
+          "latin": "Oblata, Dómine, múnera sanctífica: nosque a peccatórum nostrórum máculis emúnda.\nPer Dóminum nostrum Iesum Christum, Fílium tuum: Qui tecum vivit et regnat in unitáte Spíritus Sancti, Deus, per ómnia sǽcula sæculórum. Amen.",
+          "latinBody": "Oblata, Dómine, múnera sanctífica: nosque a peccatórum nostrórum máculis emúnda.",
+          "portugueseDraft": "Santificai, Senhor, os dons oferecidos e purificai-nos das manchas dos nossos pecados.",
+          "conclusion": {
+            "key": "PER_DOMINUM",
+            "latin": "Per Dóminum nostrum Iesum Christum, Fílium tuum: Qui tecum vivit et regnat in unitáte Spíritus Sancti, Deus, per ómnia sǽcula sæculórum. Amen.",
+            "pt": "Por Nosso Senhor Jesus Cristo, vosso Filho, que convosco vive e reina na unidade do Espírito Santo, Deus, por todos os séculos dos séculos.",
+            "amen": "Ámen."
+          },
+          "source": null,
+          "sourceStatus": "NEW_EDITORIAL_DRAFT_REQUIRED",
+          "reuseFrom": null,
+          "status": "UNAPPROVED_LATIN_DERIVED_DRAFT",
+          "canRenderAsReading": false
+        },
+        {
+          "slot": "COMMUNION",
+          "latin": "Joann 2:7; 2:8; 2:9; 2:10-11\nDicit Dóminus: Implete hýdrias aqua et ferte architriclíno. Cum gustásset architriclínus aquam vinum factam, dicit sponso: Servásti bonum vinum usque adhuc. Hoc signum fecit Jesus primum coram discípulis suis.",
+          "latinBody": "Joann 2:7; 2:8; 2:9; 2:10-11\nDicit Dóminus: Implete hýdrias aqua et ferte architriclíno. Cum gustásset architriclínus aquam vinum factam, dicit sponso: Servásti bonum vinum usque adhuc. Hoc signum fecit Jesus primum coram discípulis suis.",
+          "portugueseDraft": "Diz o Senhor: Enchei de água as talhas e levai ao mestre-sala. Tendo o mestre-sala provado a água transformada em vinho, disse ao esposo: Guardaste o bom vinho até agora. Este foi o primeiro sinal que Jesus fez diante dos seus discípulos.",
+          "conclusion": null,
+          "source": null,
+          "sourceStatus": "NEW_EDITORIAL_DRAFT_REQUIRED",
+          "reuseFrom": null,
+          "status": "UNAPPROVED_LATIN_DERIVED_DRAFT",
+          "canRenderAsReading": false
+        },
+        {
+          "slot": "POSTCOMMUNION_SET",
+          "latin": "Augeátur in nobis, quǽsumus, Dómine, tuæ virtútis operatio: ut divínis vegetáti sacraméntis, ad eórum promíssa capiénda, tuo múnere præparémur.\nPer Dóminum nostrum Iesum Christum, Fílium tuum: Qui tecum vivit et regnat in unitáte Spíritus Sancti, Deus, per ómnia sǽcula sæculórum. Amen.",
+          "latinBody": "Augeátur in nobis, quǽsumus, Dómine, tuæ virtútis operatio: ut divínis vegetáti sacraméntis, ad eórum promíssa capiénda, tuo múnere præparémur.",
+          "portugueseDraft": "Aumente em nós, Vos suplicamos, Senhor, a operação do vosso poder, para que, fortalecidos pelos divinos sacramentos, sejamos preparados, por vosso dom, para receber o que eles prometem.",
+          "conclusion": {
+            "key": "PER_DOMINUM",
+            "latin": "Per Dóminum nostrum Iesum Christum, Fílium tuum: Qui tecum vivit et regnat in unitáte Spíritus Sancti, Deus, per ómnia sǽcula sæculórum. Amen.",
+            "pt": "Por Nosso Senhor Jesus Cristo, vosso Filho, que convosco vive e reina na unidade do Espírito Santo, Deus, por todos os séculos dos séculos.",
+            "amen": "Ámen."
+          },
+          "source": null,
+          "sourceStatus": "NEW_EDITORIAL_DRAFT_REQUIRED",
+          "reuseFrom": null,
+          "status": "UNAPPROVED_LATIN_DERIVED_DRAFT",
+          "canRenderAsReading": false
+        },
+        {
+          "slot": "PREFACE",
+          "latin": "de sanctissima Trinitate\n℣. Vere dignum et justum est, æquum et salutáre, nos tibi semper et ubíque grátias ágere: Dómine sancte, Pater omnípotens, ætérne Deus: Qui cum unigénito Fílio tuo et Spíritu Sancto unus es Deus, unus es Dóminus: non in uníus singularitáte persónæ, sed in uníus Trinitáte substántiæ. Quod enim de tua glória, revelánte te, crédimus, hoc de Fílio tuo, hoc de Spíritu Sancto sine differéntia discretiónis sentímus. Ut in confessióne veræ sempiternǽque Deitátis, et in persónis propríetas, et in esséntia únitas, et in majestáte adorétur æquálitas. Quam laudant Angeli atque Archángeli, Chérubim quoque ac Séraphim: qui non cessant clamáre cotídie, una voce dicéntes:",
+          "latinBody": "de sanctissima Trinitate\n℣. Vere dignum et justum est, æquum et salutáre, nos tibi semper et ubíque grátias ágere: Dómine sancte, Pater omnípotens, ætérne Deus: Qui cum unigénito Fílio tuo et Spíritu Sancto unus es Deus, unus es Dóminus: non in uníus singularitáte persónæ, sed in uníus Trinitáte substántiæ. Quod enim de tua glória, revelánte te, crédimus, hoc de Fílio tuo, hoc de Spíritu Sancto sine differéntia discretiónis sentímus. Ut in confessióne veræ sempiternǽque Deitátis, et in persónis propríetas, et in esséntia únitas, et in majestáte adorétur æquálitas. Quam laudant Angeli atque Archángeli, Chérubim quoque ac Séraphim: qui non cessant clamáre cotídie, una voce dicéntes:",
+          "portugueseDraft": "É verdadeiramente digno e justo, equitativo e salutar dar-Vos graças sempre e em toda a parte, Senhor santo, Pai omnipotente, Deus eterno: Vós que, com o vosso Filho Unigénito e o Espírito Santo, sois um só Deus e um só Senhor, não na singularidade de uma só pessoa, mas na Trindade de uma só substância. Pois aquilo que, por vossa revelação, cremos acerca da vossa glória, o mesmo sentimos acerca do vosso Filho e do Espírito Santo, sem diferença de distinção. De modo que, na confissão da verdadeira e eterna Divindade, se adore a propriedade das pessoas, a unidade da essência e a igualdade da majestade. A qual louvam os Anjos e os Arcanjos, os Querubins e os Serafins, que não cessam de clamar todos os dias, dizendo a uma só voz:",
+          "conclusion": null,
+          "source": null,
+          "sourceStatus": "EXACT_REUSED_DRAFT",
+          "reuseFrom": "tempora:Adv4-0:1:v",
+          "status": "UNAPPROVED_LATIN_DERIVED_DRAFT",
+          "canRenderAsReading": false
+        }
+      ],
+      "holds": [
+        "NATIVE_PORTUGUESE_REPLAY_PENDING",
+        "HISTORICAL_PORTUGUESE_COLLATION_PENDING",
+        "SCRIPTURE_AUTHORITY_PENDING",
+        "EDITORIAL_AND_RIGHTS_APPROVAL_PENDING"
+      ]
+    }
+  ],
+  "priorNativeStructuralWitness": [
+    {
+      "date": "2027-01-13",
+      "id": "sancti:01-13:2:w",
+      "form": "LOW",
+      "conventual": false,
+      "commemoration": false,
+      "models": [
+        {
+          "mode": "LIVE",
+          "visibleCards": 63,
+          "canon": "ORDINARY",
+          "tract": [],
+          "prayerParagraphs": [
+            "COLLECT_SET.1",
+            "SECRET_SET.1",
+            "POSTCOMMUNION_SET.1"
+          ]
+        },
+        {
+          "mode": "MISSAL",
+          "visibleCards": 66,
+          "canon": "ORDINARY",
+          "tract": [],
+          "prayerParagraphs": [
+            "COLLECT_SET.1",
+            "SECRET_SET.1",
+            "POSTCOMMUNION_SET.1"
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2027-01-13",
+      "id": "sancti:01-13:2:w",
+      "form": "MISSA_CANTATA_SIMPLE",
+      "conventual": false,
+      "commemoration": false,
+      "models": [
+        {
+          "mode": "LIVE",
+          "visibleCards": 63,
+          "canon": "ORDINARY",
+          "tract": [],
+          "prayerParagraphs": [
+            "COLLECT_SET.1",
+            "SECRET_SET.1",
+            "POSTCOMMUNION_SET.1"
+          ]
+        },
+        {
+          "mode": "MISSAL",
+          "visibleCards": 66,
+          "canon": "ORDINARY",
+          "tract": [],
+          "prayerParagraphs": [
+            "COLLECT_SET.1",
+            "SECRET_SET.1",
+            "POSTCOMMUNION_SET.1"
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2027-01-13",
+      "id": "sancti:01-13:2:w",
+      "form": "MISSA_CANTATA_INCENSE",
+      "conventual": false,
+      "commemoration": false,
+      "models": [
+        {
+          "mode": "LIVE",
+          "visibleCards": 64,
+          "canon": "ORDINARY",
+          "tract": [],
+          "prayerParagraphs": [
+            "COLLECT_SET.1",
+            "SECRET_SET.1",
+            "POSTCOMMUNION_SET.1"
+          ]
+        },
+        {
+          "mode": "MISSAL",
+          "visibleCards": 67,
+          "canon": "ORDINARY",
+          "tract": [],
+          "prayerParagraphs": [
+            "COLLECT_SET.1",
+            "SECRET_SET.1",
+            "POSTCOMMUNION_SET.1"
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2027-01-13",
+      "id": "sancti:01-13:2:w",
+      "form": "SOLEMN",
+      "conventual": false,
+      "commemoration": false,
+      "models": [
+        {
+          "mode": "LIVE",
+          "visibleCards": 64,
+          "canon": "ORDINARY",
+          "tract": [],
+          "prayerParagraphs": [
+            "COLLECT_SET.1",
+            "SECRET_SET.1",
+            "POSTCOMMUNION_SET.1"
+          ]
+        },
+        {
+          "mode": "MISSAL",
+          "visibleCards": 67,
+          "canon": "ORDINARY",
+          "tract": [],
+          "prayerParagraphs": [
+            "COLLECT_SET.1",
+            "SECRET_SET.1",
+            "POSTCOMMUNION_SET.1"
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2027-01-17",
+      "id": "tempora:Epi2-0:2:g",
+      "form": "LOW",
+      "conventual": false,
+      "commemoration": false,
+      "models": [
+        {
+          "mode": "LIVE",
+          "visibleCards": 63,
+          "canon": "ORDINARY",
+          "tract": [],
+          "prayerParagraphs": [
+            "COLLECT_SET.1",
+            "SECRET_SET.1",
+            "POSTCOMMUNION_SET.1"
+          ]
+        },
+        {
+          "mode": "MISSAL",
+          "visibleCards": 66,
+          "canon": "ORDINARY",
+          "tract": [],
+          "prayerParagraphs": [
+            "COLLECT_SET.1",
+            "SECRET_SET.1",
+            "POSTCOMMUNION_SET.1"
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2027-01-17",
+      "id": "tempora:Epi2-0:2:g",
+      "form": "MISSA_CANTATA_SIMPLE",
+      "conventual": false,
+      "commemoration": false,
+      "models": [
+        {
+          "mode": "LIVE",
+          "visibleCards": 63,
+          "canon": "ORDINARY",
+          "tract": [],
+          "prayerParagraphs": [
+            "COLLECT_SET.1",
+            "SECRET_SET.1",
+            "POSTCOMMUNION_SET.1"
+          ]
+        },
+        {
+          "mode": "MISSAL",
+          "visibleCards": 66,
+          "canon": "ORDINARY",
+          "tract": [],
+          "prayerParagraphs": [
+            "COLLECT_SET.1",
+            "SECRET_SET.1",
+            "POSTCOMMUNION_SET.1"
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2027-01-17",
+      "id": "tempora:Epi2-0:2:g",
+      "form": "MISSA_CANTATA_INCENSE",
+      "conventual": false,
+      "commemoration": false,
+      "models": [
+        {
+          "mode": "LIVE",
+          "visibleCards": 64,
+          "canon": "ORDINARY",
+          "tract": [],
+          "prayerParagraphs": [
+            "COLLECT_SET.1",
+            "SECRET_SET.1",
+            "POSTCOMMUNION_SET.1"
+          ]
+        },
+        {
+          "mode": "MISSAL",
+          "visibleCards": 67,
+          "canon": "ORDINARY",
+          "tract": [],
+          "prayerParagraphs": [
+            "COLLECT_SET.1",
+            "SECRET_SET.1",
+            "POSTCOMMUNION_SET.1"
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2027-01-17",
+      "id": "tempora:Epi2-0:2:g",
+      "form": "SOLEMN",
+      "conventual": false,
+      "commemoration": false,
+      "models": [
+        {
+          "mode": "LIVE",
+          "visibleCards": 64,
+          "canon": "ORDINARY",
+          "tract": [],
+          "prayerParagraphs": [
+            "COLLECT_SET.1",
+            "SECRET_SET.1",
+            "POSTCOMMUNION_SET.1"
+          ]
+        },
+        {
+          "mode": "MISSAL",
+          "visibleCards": 67,
+          "canon": "ORDINARY",
+          "tract": [],
+          "prayerParagraphs": [
+            "COLLECT_SET.1",
+            "SECRET_SET.1",
+            "POSTCOMMUNION_SET.1"
+          ]
+        }
+      ]
+    }
+  ],
+  "remainingUniversalFormularies": [
+    "Tempora/Epi3-0",
+    "Tempora/Epi4-0",
+    "Tempora/Epi5-0",
+    "Tempora/Epi6-0"
+  ],
+  "remainingPolicy": "Not scheduled before Septuagesima in the selected 2027 sequence; recover independent formularies and possible resumed Sundays later."
+}
