@@ -1,0 +1,279 @@
+{
+  "schema": "AO_PT_DEVOTIONAL_DRAFT_EXTENSION_V1",
+  "status": "REVIEW_ONLY",
+  "productionApproved": false,
+  "canOpenLiveSession": false,
+  "baseBlob": "9d8e9859555fa9a2250ec25b781dc94ec3102b33",
+  "nativeBlob": "a30677dcfe4539faec6861fc31a057173effd533",
+  "register": "Traditional formal Portuguese, European spelling provisional; preserve prior witnesses without harmonisation.",
+  "records": [
+    {
+      "id": "rosary.fatima",
+      "owner": "rosaryPrayers.la.fatima[1]",
+      "latin": [
+        "O mi Iesu, dimitte nobis debita nostra, libera nos ab igne inferni, conduc in cælum omnes animas, præsertim eas quæ misericordiæ tuæ maxime indigent."
+      ],
+      "pt": [
+        "Ó meu Jesus, perdoai-nos as nossas dívidas, livrai-nos do fogo do inferno, conduzi ao céu todas as almas, especialmente as que mais necessitam da vossa misericórdia."
+      ],
+      "roles": [
+        "TEXT"
+      ],
+      "note": "Independent literal draft from native Latin; historical Portuguese original and product English differ (sins versus debts); preserve variant reservation. Do not attribute this wording to the Sanctuary.",
+      "original": {
+        "id": "rosary.fatima",
+        "status": "REFERENCE_ONLY",
+        "witnesses": [],
+        "note": "Official Sanctuary reference; wording and reuse approval pending.",
+        "reference": "https://www.fatima.pt/pt/pages/narrativa-das-aparicoes",
+        "runtimeAllowed": false
+      },
+      "status": "UNAPPROVED_LATIN_DERIVED_DRAFT",
+      "runtimeAllowed": false,
+      "canRenderAsReading": false,
+      "source": {
+        "repo": "Fulcanelli13/ad-orientem",
+        "ref": "14cd9d3ac11a6f27856f4740ae7c81e1b073bf1a",
+        "path": "src/pray/canonical-data.js",
+        "blob": "a30677dcfe4539faec6861fc31a057173effd533"
+      },
+      "rows": [
+        {
+          "role": "TEXT",
+          "latin": "O mi Iesu, dimitte nobis debita nostra, libera nos ab igne inferni, conduc in cælum omnes animas, præsertim eas quæ misericordiæ tuæ maxime indigent.",
+          "portugueseDraft": "Ó meu Jesus, perdoai-nos as nossas dívidas, livrai-nos do fogo do inferno, conduzi ao céu todas as almas, especialmente as que mais necessitam da vossa misericórdia."
+        }
+      ]
+    },
+    {
+      "id": "rosary.collect",
+      "owner": "rosaryCollect.la",
+      "latin": [
+        "Oremus. Deus, cuius Unigenitus per vitam, mortem et resurrectionem suam nobis salutis æternæ præmia comparavit: concede, quæsumus; ut hæc mysteria sacratissimo beatæ Mariæ Virginis Rosario recolentes, et imitemur quod continent, et quod promittunt assequamur. Per eundem Christum Dominum nostrum. Amen."
+      ],
+      "pt": [
+        "Oremos. Ó Deus, cujo Filho Unigénito, pela sua vida, morte e ressurreição, nos alcançou os prémios da salvação eterna, concedei-nos, Vos suplicamos, que, meditando estes mistérios do santíssimo Rosário da bem-aventurada Virgem Maria, imitemos o que contêm e alcancemos o que prometem. Pelo mesmo Cristo, Nosso Senhor. Ámen."
+      ],
+      "roles": [
+        "TEXT"
+      ],
+      "note": "Native devotional short conclusion, not the longer Mass macro; invitation and conclusion each once. Historical feast collect retained separately.",
+      "original": {
+        "id": "rosary.collect",
+        "status": "FORMULA_COMPOSITION_REVIEW",
+        "witnesses": [
+          {
+            "key": "rosaryFeast",
+            "startLine": 17,
+            "endLine": 18,
+            "lines": [
+              "Ó Deus, cujo Filho Unigénito, pela sua vida, morte e ressurreição, nos alcançou os prémios da salvação eterna, fazei, Vos rogamos, que, honrando nós estes mystérios pelo SS. Rosário da B. V. Maria, imitemos o que contêm e obtenhamos o que prometem.",
+              "$Per eundem"
+            ]
+          },
+          {
+            "key": "massPrayers",
+            "startLine": 155,
+            "endLine": 157,
+            "lines": [
+              "r. Pelo mesmo Jesus Cristo vosso Filho, Nosso Senhor que convosco vive e reina na unidade do Espírito Santo, ~",
+              "por todos os séculos dos séculos.",
+              "R. Amen."
+            ]
+          },
+          {
+            "key": "latinRosaryFeast",
+            "startLine": 24,
+            "endLine": 25,
+            "lines": [
+              "Deus, cujus Unigénitus per vitam, mortem et resurrectiónem suam nobis salútis ætérnæ præmia comparávit: concéde, quǽsumus; ut, hæc mystéria sacratíssimo beátæ Maríæ Vírginis Rosário recoléntes, et imitémur, quod cóntinent, et quod promíttunt, assequámur.",
+              "$Per eundem"
+            ]
+          }
+        ],
+        "note": "Traditional collect from Our Lady of the Rosary feast. Resolve $Per eundem by explicit concluding formula; review expansion of SS. and B. V. before devotional display. Latin body matches traditional closing prayer.",
+        "reference": null,
+        "runtimeAllowed": false
+      },
+      "status": "UNAPPROVED_LATIN_DERIVED_DRAFT",
+      "runtimeAllowed": false,
+      "canRenderAsReading": false,
+      "source": {
+        "repo": "Fulcanelli13/ad-orientem",
+        "ref": "14cd9d3ac11a6f27856f4740ae7c81e1b073bf1a",
+        "path": "src/pray/canonical-data.js",
+        "blob": "a30677dcfe4539faec6861fc31a057173effd533"
+      },
+      "rows": [
+        {
+          "role": "TEXT",
+          "latin": "Oremus. Deus, cuius Unigenitus per vitam, mortem et resurrectionem suam nobis salutis æternæ præmia comparavit: concede, quæsumus; ut hæc mysteria sacratissimo beatæ Mariæ Virginis Rosario recolentes, et imitemur quod continent, et quod promittunt assequamur. Per eundem Christum Dominum nostrum. Amen.",
+          "portugueseDraft": "Oremos. Ó Deus, cujo Filho Unigénito, pela sua vida, morte e ressurreição, nos alcançou os prémios da salvação eterna, concedei-nos, Vos suplicamos, que, meditando estes mistérios do santíssimo Rosário da bem-aventurada Virgem Maria, imitemos o que contêm e alcancemos o que prometem. Pelo mesmo Cristo, Nosso Senhor. Ámen."
+        }
+      ]
+    },
+    {
+      "id": "angelus.ecce",
+      "owner": "angelus.la",
+      "latin": [
+        "V. Ecce ancilla Domini.",
+        "R. Fiat mihi secundum verbum tuum."
+      ],
+      "pt": [
+        "Eis a serva do Senhor.",
+        "Faça-se em mim segundo a vossa palavra."
+      ],
+      "roles": [
+        "VERSICLE",
+        "RESPONSE"
+      ],
+      "note": "Independent draft; separate second versicle and response.",
+      "original": {
+        "id": "angelus.ecce",
+        "status": "REFERENCE_ONLY",
+        "witnesses": [],
+        "note": "Complete second pair in official Compendium; independent historical wording/rights pending.",
+        "reference": "https://www.vatican.va/archive/compendium_ccc/documents/archive_2005_compendium-ccc_po.html#A)_ORAÇÕES_COMUNS",
+        "runtimeAllowed": false
+      },
+      "status": "UNAPPROVED_LATIN_DERIVED_DRAFT",
+      "runtimeAllowed": false,
+      "canRenderAsReading": false,
+      "source": {
+        "repo": "Fulcanelli13/ad-orientem",
+        "ref": "14cd9d3ac11a6f27856f4740ae7c81e1b073bf1a",
+        "path": "src/pray/canonical-data.js",
+        "blob": "a30677dcfe4539faec6861fc31a057173effd533"
+      },
+      "rows": [
+        {
+          "role": "VERSICLE",
+          "latin": "V. Ecce ancilla Domini.",
+          "portugueseDraft": "Eis a serva do Senhor."
+        },
+        {
+          "role": "RESPONSE",
+          "latin": "R. Fiat mihi secundum verbum tuum.",
+          "portugueseDraft": "Faça-se em mim segundo a vossa palavra."
+        }
+      ]
+    },
+    {
+      "id": "angelus.verbum",
+      "owner": "angelus.la",
+      "latin": [
+        "V. Et Verbum caro factum est.",
+        "R. Et habitavit in nobis."
+      ],
+      "pt": [
+        "E o Verbo fez-se carne.",
+        "E habitou entre nós."
+      ],
+      "roles": [
+        "VERSICLE",
+        "RESPONSE"
+      ],
+      "note": "No added Johannine clause or spoken genuflection rubric. Native ceremony owns posture and cinematic.",
+      "original": {
+        "id": "angelus.verbum",
+        "status": "REFERENCE_ONLY",
+        "witnesses": [
+          {
+            "key": "massPrayers",
+            "startLine": 319,
+            "endLine": 320,
+            "lines": [
+              "E o Verbo fez-se carne (genuflecte-se) e habitou entre nós; ~",
+              "e nós vimos a sua glória, glória como a do Unigénito do Pai, cheio de graça e de verdade."
+            ]
+          }
+        ],
+        "note": "Parallel Johannine witness with inline genuflection instruction; complete devotional pair attested by official Compendium but not imported.",
+        "reference": "https://www.vatican.va/archive/compendium_ccc/documents/archive_2005_compendium-ccc_po.html",
+        "runtimeAllowed": false
+      },
+      "status": "UNAPPROVED_LATIN_DERIVED_DRAFT",
+      "runtimeAllowed": false,
+      "canRenderAsReading": false,
+      "source": {
+        "repo": "Fulcanelli13/ad-orientem",
+        "ref": "14cd9d3ac11a6f27856f4740ae7c81e1b073bf1a",
+        "path": "src/pray/canonical-data.js",
+        "blob": "a30677dcfe4539faec6861fc31a057173effd533"
+      },
+      "rows": [
+        {
+          "role": "VERSICLE",
+          "latin": "V. Et Verbum caro factum est.",
+          "portugueseDraft": "E o Verbo fez-se carne."
+        },
+        {
+          "role": "RESPONSE",
+          "latin": "R. Et habitavit in nobis.",
+          "portugueseDraft": "E habitou entre nós."
+        }
+      ]
+    },
+    {
+      "id": "angelus.divinum",
+      "owner": "angelusAppendix.la",
+      "latin": [
+        "℣. Divinum auxilium maneat semper nobiscum.",
+        "℟. Amen."
+      ],
+      "pt": [
+        "Que o auxílio divino permaneça sempre connosco.",
+        "Ámen."
+      ],
+      "roles": [
+        "VERSICLE",
+        "RESPONSE"
+      ],
+      "note": "Retain native Amen-only response, not the historical Office's absent-brethren addition.",
+      "original": {
+        "id": "angelus.divinum",
+        "status": "CONFLICT_REVIEW",
+        "witnesses": [
+          {
+            "key": "office",
+            "startLine": 222,
+            "endLine": 223,
+            "lines": [
+              "O auxílio divino + permaneça sempre connosco.",
+              "E com os nossos irmãos ausentes. Amém."
+            ]
+          }
+        ],
+        "note": "Office response adds absent brethren; does not match the product’s Amen-only response.",
+        "reference": null,
+        "runtimeAllowed": false
+      },
+      "status": "UNAPPROVED_LATIN_DERIVED_DRAFT",
+      "runtimeAllowed": false,
+      "canRenderAsReading": false,
+      "source": {
+        "repo": "Fulcanelli13/ad-orientem",
+        "ref": "14cd9d3ac11a6f27856f4740ae7c81e1b073bf1a",
+        "path": "src/pray/canonical-data.js",
+        "blob": "a30677dcfe4539faec6861fc31a057173effd533"
+      },
+      "rows": [
+        {
+          "role": "VERSICLE",
+          "latin": "℣. Divinum auxilium maneat semper nobiscum.",
+          "portugueseDraft": "Que o auxílio divino permaneça sempre connosco."
+        },
+        {
+          "role": "RESPONSE",
+          "latin": "℟. Amen.",
+          "portugueseDraft": "Ámen."
+        }
+      ]
+    }
+  ],
+  "summary": {
+    "totalStages": 23,
+    "existingWitnesses": 18,
+    "newDrafts": 5
+  }
+}
