@@ -1,0 +1,65 @@
+{
+  "phase": "008F3A",
+  "productionApproved": false,
+  "baselineSha256": "bc7b067e0d04df8fb5a202fe52d6ebb7430f9878fcb7042f3e3ffdec213ce6d4",
+  "candidate": {
+    "name": "Ad-Orientem-AO-I18N-008F3A-review.zip",
+    "sha256": "81679fa203a0a0ed2b95efb009da16957797ba7b0f9925a377c6335f0c921b30",
+    "bytes": 43915461
+  },
+  "kit": {
+    "name": "AO-I18N-008F3A-holy-thursday-review-kit.zip",
+    "sha256": "3e7302c1acdd041e561e2a71307217b73f184dd0326768e53e11845d560b133c",
+    "bytes": 14539
+  },
+  "sourceWitnesses": {
+    "latinProper": "80f978d8e5986991beb14024c9035952ce2caba9",
+    "latinRevised": "3141a6f6297dce272cb0d80234166dac59d5ba9a",
+    "latinSelector": "aa9271d8ec04b50120814dd3453174a519427fef",
+    "polishContext": [
+      "d594999a98dc0f91a27a4ffa943fe75eee3d0b8e",
+      "cf7e4fc513840e10ed2baf8126eb8e84e9daa752"
+    ]
+  },
+  "coverage": {
+    "properTextGroups": 9,
+    "seasonalCanonGroups": 3,
+    "canonIncipitsOnly": 2,
+    "reviewRuleAnnotations": 10,
+    "reviewNavigationPositions": 12,
+    "scripture": [
+      "1 Cor 11:20–32",
+      "Jn 13:1–15"
+    ],
+    "nativeProperAvailable": false,
+    "nativeDate": "2027-03-25"
+  },
+  "qualification": {
+    "nodeVersion": "22.16.0",
+    "modelAndTextChecks": 372,
+    "inventoryAndHookChecks": 967,
+    "total": 1339,
+    "failed": 0,
+    "offlineInventory": 479,
+    "browser": "not executed",
+    "serviceWorkerRuntime": "not executed",
+    "resolver": "not executed",
+    "archiveZipIntegrity": "passed"
+  },
+  "archive": {
+    "unchangedArchiveFiles": 529,
+    "modified": 3,
+    "added": 4,
+    "hashes": {
+      "devotions.html": "b3c8345f4904a254cb61054d74bf333b6641038f97bfb52a5589ed7d5b2cb9f3",
+      "index.html": "95d3ad71b37ccd4bdfbd0ff63abebb7e67f9349ea00829cfac3b3ae2d398c28f",
+      "offline-worker.js": "a86c3f7e3bfb367c4463814a329a2568d3060dec83759d2bb849c621f7fb76e9",
+      "holy-thursday-review.html": "ac1b3fc5edf8fd589449e4eb5d335f4b076cf045732f230581b91df5b28ec6dc",
+      "src/pray/holy-thursday-review-data.mjs": "e4bfe9573dfa18f5179e533fb9294118a75920c5c5908c2a6693b85d7859e184",
+      "src/pray/holy-thursday-review-ui.mjs": "e51cbd0c7e015a80eb2054509272d5ab8c43ef5632b7c8f4abd4f0fab88e6a20",
+      "src/pray/holy-thursday-review.mjs": "0356ca13c8417d6571af8e10d0b33cedf22c13ab3efe58990de806c70058089e"
+    }
+  },
+  "scope": "Application-linked standalone Holy Thursday review, gated by Polish preview query; original Polish editorial translations and manually expanded prayer conclusions. Not an actual native Mass session or resolved 1962 formulary. Ten rule annotations are not active rules. Preface selection and dismissal macro unqualified; two Canon incipits incomplete. No substitute Mass for missing March 25 native data. Existing Mass, Passion, and Holy Thursday cinematic engines untouched. No source-rights or independent linguistic approval.",
+  "next": "008F3B: qualify Mandatum source antiphons, prayers and ceremonial placement; preserve conditional pastoral applicability. Then procession to altar of repose and stripping."
+}
