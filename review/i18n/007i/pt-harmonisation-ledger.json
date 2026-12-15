@@ -1,0 +1,849 @@
+{
+  "schema": "AO_PT_HARMONISATION_CHANGE_LEDGER_V1",
+  "status": "REVIEW_ONLY",
+  "productionApproved": false,
+  "sourcePreviewBlob": "3d073fc828c12dc5756ed57376eaa48304a157ff",
+  "profile": {
+    "profile": "PT_PT_PROVISIONAL_TRADITIONAL",
+    "approved": false,
+    "scope": "Presentation spelling, selected UI terms, selected name forms and devotional evidence-language correction only.",
+    "rules": {
+      "ui": [
+        [
+          "Configurações",
+          "Definições"
+        ],
+        [
+          "Carregando o dia litúrgico…",
+          "A carregar o dia litúrgico…"
+        ],
+        [
+          "Missa em andamento",
+          "Missa em curso"
+        ],
+        [
+          "Português · prévia",
+          "Português · pré-visualização"
+        ],
+        [
+          "Sair da prévia em português",
+          "Sair da pré-visualização em português"
+        ],
+        [
+          "Auditoria bilíngue do conteúdo",
+          "Auditoria bilingue do conteúdo"
+        ],
+        [
+          "Introito",
+          "Intróito"
+        ],
+        [
+          "Cânon",
+          "Cânone"
+        ],
+        [
+          "exibição",
+          "apresentação"
+        ]
+      ],
+      "names": [
+        [
+          "João Batista",
+          "João Baptista"
+        ],
+        [
+          "Antônio",
+          "António"
+        ],
+        [
+          "Jerônimo",
+          "Jerónimo"
+        ],
+        [
+          "Mônica",
+          "Mónica"
+        ],
+        [
+          "Apolônia",
+          "Apolónia"
+        ],
+        [
+          "Gorgônio",
+          "Gorgónio"
+        ],
+        [
+          "Irineu",
+          "Ireneu"
+        ]
+      ],
+      "prayer": "Amém/Amen → Ámen in Portuguese display only"
+    },
+    "changeCount": 109,
+    "sourceWitnessesUnchanged": true
+  },
+  "changes": [
+    {
+      "path": "labels.morehint",
+      "key": "morehint",
+      "before": "Pesquisa · Calendário · Formação · Configurações",
+      "after": "Pesquisa · Calendário · Formação · Definições",
+      "reason": "UI_REGISTER"
+    },
+    {
+      "path": "labels.loading",
+      "key": "loading",
+      "before": "Carregando o dia litúrgico…",
+      "after": "A carregar o dia litúrgico…",
+      "reason": "UI_REGISTER"
+    },
+    {
+      "path": "labels.settings",
+      "key": "settings",
+      "before": "Configurações",
+      "after": "Definições",
+      "reason": "UI_REGISTER"
+    },
+    {
+      "path": "labels.audit",
+      "key": "audit",
+      "before": "Auditoria bilíngue do conteúdo",
+      "after": "Auditoria bilingue do conteúdo",
+      "reason": "UI_REGISTER"
+    },
+    {
+      "path": "labels.resumemass",
+      "key": "resumemass",
+      "before": "Missa em andamento",
+      "after": "Missa em curso",
+      "reason": "UI_REGISTER"
+    },
+    {
+      "path": "labels.ribbonsettings",
+      "key": "ribbonsettings",
+      "before": "Configurações",
+      "after": "Definições",
+      "reason": "UI_REGISTER"
+    },
+    {
+      "path": "labels.previewenable",
+      "key": "previewenable",
+      "before": "Português · prévia",
+      "after": "Português · pré-visualização",
+      "reason": "UI_REGISTER"
+    },
+    {
+      "path": "labels.previewdisable",
+      "key": "previewdisable",
+      "before": "Sair da prévia em português",
+      "after": "Sair da pré-visualização em português",
+      "reason": "UI_REGISTER"
+    },
+    {
+      "path": "labels.settingshint",
+      "key": "settingshint",
+      "before": "Missa, idioma, participação, exibição e posturas locais.",
+      "after": "Missa, idioma, participação, apresentação e posturas locais.",
+      "reason": "UI_REGISTER"
+    },
+    {
+      "path": "labels.introit",
+      "key": "introit",
+      "before": "Introito",
+      "after": "Intróito",
+      "reason": "UI_REGISTER"
+    },
+    {
+      "path": "calendar.sancti:06-23:2:v",
+      "key": "sancti:06-23:2:v",
+      "before": "Vigília da Natividade de São João Batista",
+      "after": "Vigília da Natividade de São João Baptista",
+      "reason": "PROVISIONAL_NAME_SPELLING"
+    },
+    {
+      "path": "calendar.sancti:06-24:1:w",
+      "key": "sancti:06-24:1:w",
+      "before": "Natividade de São João Batista",
+      "after": "Natividade de São João Baptista",
+      "reason": "PROVISIONAL_NAME_SPELLING"
+    },
+    {
+      "path": "calendar.sancti:02-09o:4:r",
+      "key": "sancti:02-09o:4:r",
+      "before": "Santa Apolônia",
+      "after": "Santa Apolónia",
+      "reason": "PROVISIONAL_NAME_SPELLING"
+    },
+    {
+      "path": "calendar.sancti:05-04:3:w",
+      "key": "sancti:05-04:3:w",
+      "before": "Santa Mônica",
+      "after": "Santa Mónica",
+      "reason": "PROVISIONAL_NAME_SPELLING"
+    },
+    {
+      "path": "calendar.sancti:05-15:3:w",
+      "key": "sancti:05-15:3:w",
+      "before": "São João Batista de La Salle",
+      "after": "São João Baptista de La Salle",
+      "reason": "PROVISIONAL_NAME_SPELLING"
+    },
+    {
+      "path": "calendar.sancti:06-13:3:w",
+      "key": "sancti:06-13:3:w",
+      "before": "Santo Antônio de Pádua",
+      "after": "Santo António de Pádua",
+      "reason": "PROVISIONAL_NAME_SPELLING"
+    },
+    {
+      "path": "calendar.sancti:07-03r:3:r",
+      "key": "sancti:07-03r:3:r",
+      "before": "Santo Irineu",
+      "after": "Santo Ireneu",
+      "reason": "PROVISIONAL_NAME_SPELLING"
+    },
+    {
+      "path": "calendar.sancti:07-20:3:w",
+      "key": "sancti:07-20:3:w",
+      "before": "São Jerônimo Emiliano",
+      "after": "São Jerónimo Emiliano",
+      "reason": "PROVISIONAL_NAME_SPELLING"
+    },
+    {
+      "path": "calendar.sancti:08-29:3:r",
+      "key": "sancti:08-29:3:r",
+      "before": "Degolação de São João Batista",
+      "after": "Degolação de São João Baptista",
+      "reason": "PROVISIONAL_NAME_SPELLING"
+    },
+    {
+      "path": "calendar.sancti:09-09:4:r",
+      "key": "sancti:09-09:4:r",
+      "before": "São Gorgônio",
+      "after": "São Gorgónio",
+      "reason": "PROVISIONAL_NAME_SPELLING"
+    },
+    {
+      "path": "calendar.sancti:09-30:3:w",
+      "key": "sancti:09-30:3:w",
+      "before": "São Jerônimo",
+      "after": "São Jerónimo",
+      "reason": "PROVISIONAL_NAME_SPELLING"
+    },
+    {
+      "path": "calendar.sancti:10-23r:3:w",
+      "key": "sancti:10-23r:3:w",
+      "before": "Santo Antônio Maria Claret",
+      "after": "Santo António Maria Claret",
+      "reason": "PROVISIONAL_NAME_SPELLING"
+    },
+    {
+      "path": "calendar.sancti:07-05:3:w",
+      "key": "sancti:07-05:3:w",
+      "before": "Santo Antônio Maria Zaccaria",
+      "after": "Santo António Maria Zaccaria",
+      "reason": "PROVISIONAL_NAME_SPELLING"
+    },
+    {
+      "path": "LIVE.AO.LIVECURATED.AO.CARD.001.1.AO.SM.C0001",
+      "key": "pt",
+      "before": "Em nome do Pai, + e do Filho, e do Espírito Santo. Amém.",
+      "after": "Em nome do Pai, + e do Filho, e do Espírito Santo. Ámen.",
+      "reason": "AMEN_PRESENTATION_SPELLING"
+    },
+    {
+      "path": "LIVE.AO.LIVECURATED.AO.CARD.001.1.AO.SM.C0011",
+      "key": "pt",
+      "before": "Como era no princípio, agora e sempre, e por todos os séculos dos séculos. Amém.",
+      "after": "Como era no princípio, agora e sempre, e por todos os séculos dos séculos. Ámen.",
+      "reason": "AMEN_PRESENTATION_SPELLING"
+    },
+    {
+      "path": "LIVE.AO.LIVECURATED.AO.CARD.001.2",
+      "key": "title",
+      "before": "Confiteor do celebrante",
+      "after": "Confiteor do Celebrante",
+      "reason": "CARD_TERMINOLOGY"
+    },
+    {
+      "path": "LIVE.AO.LIVECURATED.AO.CARD.001.2.AO.SM.C0020",
+      "key": "pt",
+      "before": "Amém.",
+      "after": "Ámen.",
+      "reason": "AMEN_PRESENTATION_SPELLING"
+    },
+    {
+      "path": "LIVE.AO.LIVECURATED.AO.CARD.001.3",
+      "key": "title",
+      "before": "Confiteor dos acólitos",
+      "after": "Confiteor dos Acólitos",
+      "reason": "CARD_TERMINOLOGY"
+    },
+    {
+      "path": "LIVE.AO.LIVECURATED.AO.CARD.001.3.AO.SM.C0025",
+      "key": "pt",
+      "before": "Amém.",
+      "after": "Ámen.",
+      "reason": "AMEN_PRESENTATION_SPELLING"
+    },
+    {
+      "path": "LIVE.AO.LIVECURATED.AO.CARD.001.3.AO.SM.C0027",
+      "key": "pt",
+      "before": "Amém.",
+      "after": "Ámen.",
+      "reason": "AMEN_PRESENTATION_SPELLING"
+    },
+    {
+      "path": "LIVE.AO.LIVECURATED.AO.CARD.001.4.AO.SM.C0037",
+      "key": "pt",
+      "before": "Afastai de nós, Senhor, Vos imploramos, as nossas iniquidades, para que mereçamos entrar no santuário com as almas purificadas. Por Cristo, Nosso Senhor. Amém.",
+      "after": "Afastai de nós, Senhor, Vos imploramos, as nossas iniquidades, para que mereçamos entrar no santuário com as almas purificadas. Por Cristo, Nosso Senhor. Ámen.",
+      "reason": "AMEN_PRESENTATION_SPELLING"
+    },
+    {
+      "path": "LIVE.AO.LIVECURATED.AO.CARD.001.4.AO.SM.C0040",
+      "key": "pt",
+      "before": "Sê abençoado + por Aquele por cuja honra és queimado. Amém.",
+      "after": "Sê abençoado + por Aquele por cuja honra és queimado. Ámen.",
+      "reason": "AMEN_PRESENTATION_SPELLING"
+    },
+    {
+      "path": "LIVE.AO.LIVECURATED.AO.CARD.001.5.INTROIT.1",
+      "key": "pt",
+      "before": "Sl 30:3-4\nSede, ó Deus, o meu protector e o lugar de refúgio, onde encontre a salvação; pois sois o meu sustentáculo e o meu refúgio, e, pela glória do vosso nome, me conduzireis e sustentareis.\nSl 30:2\nEm Vós, Senhor, pus a minha confiança; não serei confundido para sempre. Segundo a vossa justiça, livrai-me, salvai-me.\nGlória ao Pai, e ao Filho e ao Espírito Santo.\nComo era no princípio, agora e sempre, e por todos os séculos dos séculos. Amen.\nSede, ó Deus, o meu protector e o lugar de refúgio, onde encontre a salvação; pois sois o meu sustentáculo e o meu refúgio, e, pela glória do vosso nome, me conduzireis e sustentareis.",
+      "after": "Sl 30:3-4\nSede, ó Deus, o meu protector e o lugar de refúgio, onde encontre a salvação; pois sois o meu sustentáculo e o meu refúgio, e, pela glória do vosso nome, me conduzireis e sustentareis.\nSl 30:2\nEm Vós, Senhor, pus a minha confiança; não serei confundido para sempre. Segundo a vossa justiça, livrai-me, salvai-me.\nGlória ao Pai, e ao Filho e ao Espírito Santo.\nComo era no princípio, agora e sempre, e por todos os séculos dos séculos. Ámen.\nSede, ó Deus, o meu protector e o lugar de refúgio, onde encontre a salvação; pois sois o meu sustentáculo e o meu refúgio, e, pela glória do vosso nome, me conduzireis e sustentareis.",
+      "reason": "AMEN_PRESENTATION_SPELLING"
+    },
+    {
+      "path": "LIVE.AO.LIVECURATED.AO.CARD.003.3.AO.SM.C0069",
+      "key": "pt",
+      "before": "na glória de Deus Pai. Amém.",
+      "after": "na glória de Deus Pai. Ámen.",
+      "reason": "AMEN_PRESENTATION_SPELLING"
+    },
+    {
+      "path": "LIVE.AO.LIVECURATED.AO.CARD.004.1.AO.SM.C0074",
+      "key": "pt",
+      "before": "Amen.",
+      "after": "Ámen.",
+      "reason": "AMEN_PRESENTATION_SPELLING"
+    },
+    {
+      "path": "LIVE.AO.LIVECURATED.AO.CARD.009.4.AO.SM.C0105",
+      "key": "pt",
+      "before": "do mundo que há-de vir. Amém.",
+      "after": "do mundo que há-de vir. Ámen.",
+      "reason": "AMEN_PRESENTATION_SPELLING"
+    },
+    {
+      "path": "LIVE.AO.LIVECURATED.AO.CARD.010.2.AO.SM.C0110",
+      "key": "pt",
+      "before": "Recebei, ó Pai santo, Deus omnipotente e eterno, esta hóstia imaculada, que eu, vosso indigno servo, Vos ofereço, ó meu Deus vivo e verdadeiro, pelos meus inumeráveis pecados, ofensas e negligências, por todos os assistentes e por todos os cristãos vivos e mortos, a fim de que sirva de proveito para a minha salvação, para a deles e para a vida eterna. Amém.",
+      "after": "Recebei, ó Pai santo, Deus omnipotente e eterno, esta hóstia imaculada, que eu, vosso indigno servo, Vos ofereço, ó meu Deus vivo e verdadeiro, pelos meus inumeráveis pecados, ofensas e negligências, por todos os assistentes e por todos os cristãos vivos e mortos, a fim de que sirva de proveito para a minha salvação, para a deles e para a vida eterna. Ámen.",
+      "reason": "AMEN_PRESENTATION_SPELLING"
+    },
+    {
+      "path": "LIVE.AO.LIVECURATED.AO.CARD.010.3.AO.SM.C0113",
+      "key": "pt",
+      "before": "permiti que pela mistura simbólica desta água e deste vinho sejamos participantes da divindade daquele que quis assumir a nossa humanidade, Jesus Cristo, vosso Filho, Nosso Senhor, que, sendo Deus, vive e reina convosco na unidade do Espírito Santo, por todos os séculos dos séculos. Amém.",
+      "after": "permiti que pela mistura simbólica desta água e deste vinho sejamos participantes da divindade daquele que quis assumir a nossa humanidade, Jesus Cristo, vosso Filho, Nosso Senhor, que, sendo Deus, vive e reina convosco na unidade do Espírito Santo, por todos os séculos dos séculos. Ámen.",
+      "reason": "AMEN_PRESENTATION_SPELLING"
+    },
+    {
+      "path": "LIVE.AO.LIVECURATED.AO.CARD.010.3.AO.SM.C0114",
+      "key": "pt",
+      "before": "Nós Vos oferecemos, Senhor, o Cálice da salvação; e Vos suplicamos que misericordiosamente o façais subir, como suave perfume, diante da vossa divina majestade, para a nossa salvação e de todo o mundo. Amém.",
+      "after": "Nós Vos oferecemos, Senhor, o Cálice da salvação; e Vos suplicamos que misericordiosamente o façais subir, como suave perfume, diante da vossa divina majestade, para a nossa salvação e de todo o mundo. Ámen.",
+      "reason": "AMEN_PRESENTATION_SPELLING"
+    },
+    {
+      "path": "LIVE.AO.LIVECURATED.AO.CARD.010.5.AO.SM.C0120",
+      "key": "pt",
+      "before": "Dignai-Vos Senhor, pela intercessão do bem-aventurado Arcanjo Miguel, que está de pé à direita do altar do incenso, e de todos os vossos eleitos, abençoar + este incenso e aceitá-lo como odor de suavidade. Por Cristo, Senhor nosso. Amém.",
+      "after": "Dignai-Vos Senhor, pela intercessão do bem-aventurado Arcanjo Miguel, que está de pé à direita do altar do incenso, e de todos os vossos eleitos, abençoar + este incenso e aceitá-lo como odor de suavidade. Por Cristo, Senhor nosso. Ámen.",
+      "reason": "AMEN_PRESENTATION_SPELLING"
+    },
+    {
+      "path": "LIVE.AO.LIVECURATED.AO.CARD.010.5.AO.SM.C0123",
+      "key": "pt",
+      "before": "Que o Senhor acenda em nós o fogo do seu amor e a chama da eterna caridade. Amém.",
+      "after": "Que o Senhor acenda em nós o fogo do seu amor e a chama da eterna caridade. Ámen.",
+      "reason": "AMEN_PRESENTATION_SPELLING"
+    },
+    {
+      "path": "LIVE.AO.LIVECURATED.AO.CARD.010.6.AO.SM.C0127",
+      "key": "pt",
+      "before": "Como era no princípio, agora e sempre, e por todos os séculos dos séculos. Amém.",
+      "after": "Como era no princípio, agora e sempre, e por todos os séculos dos séculos. Ámen.",
+      "reason": "AMEN_PRESENTATION_SPELLING"
+    },
+    {
+      "path": "LIVE.AO.LIVECURATED.AO.CARD.010.6.AO.SM.C0128",
+      "key": "pt",
+      "before": "Recebei, ó Santíssima Trindade, esta oblação, que Vos oferecemos em memória da Paixão, da Ressurreição e da Ascensão de Nosso Senhor Jesus Cristo: e em honra da bem-aventurada sempre Virgem Maria, do bem-aventurado João Baptista e dos Santos Apóstolos Pedro e Paulo, e destes, que estão aqui, e de todos os Santos: para que esta oblação lhes sirva de glória e a nós de salvação: e aqueles, cuja memória honramos na terra, se dignem interceder por nós no céu. Pelo mesmo Jesus Cristo, Nosso Senhor. Amém.",
+      "after": "Recebei, ó Santíssima Trindade, esta oblação, que Vos oferecemos em memória da Paixão, da Ressurreição e da Ascensão de Nosso Senhor Jesus Cristo: e em honra da bem-aventurada sempre Virgem Maria, do bem-aventurado João Baptista e dos Santos Apóstolos Pedro e Paulo, e destes, que estão aqui, e de todos os Santos: para que esta oblação lhes sirva de glória e a nós de salvação: e aqueles, cuja memória honramos na terra, se dignem interceder por nós no céu. Pelo mesmo Jesus Cristo, Nosso Senhor. Ámen.",
+      "reason": "AMEN_PRESENTATION_SPELLING"
+    },
+    {
+      "path": "LIVE.AO.LIVECURATED.AO.CARD.011.1.AO.SM.C0133",
+      "key": "pt",
+      "before": "Amém.",
+      "after": "Ámen.",
+      "reason": "AMEN_PRESENTATION_SPELLING"
+    },
+    {
+      "path": "LIVE.AO.LIVECURATED.AO.CARD.011.2.AO.SM.C0136",
+      "key": "pt",
+      "before": "Amém.",
+      "after": "Ámen.",
+      "reason": "AMEN_PRESENTATION_SPELLING"
+    },
+    {
+      "path": "LIVE.AO.LIVECURATED.AO.CANON.10.1.AO.SM.C0191",
+      "key": "pt",
+      "before": "Pelo mesmo Cristo, Nosso Senhor. Amém.",
+      "after": "Pelo mesmo Cristo, Nosso Senhor. Ámen.",
+      "reason": "AMEN_PRESENTATION_SPELLING"
+    },
+    {
+      "path": "LIVE.AO.LIVECURATED.AO.CANON.11.1.AO.SM.C0195",
+      "key": "pt",
+      "before": "Pelo mesmo Cristo, Nosso Senhor. Amém.",
+      "after": "Pelo mesmo Cristo, Nosso Senhor. Ámen.",
+      "reason": "AMEN_PRESENTATION_SPELLING"
+    },
+    {
+      "path": "LIVE.AO.LIVECURATED.AO.CANON.14.1.AO.SM.C0207",
+      "key": "pt",
+      "before": "Amém.",
+      "after": "Ámen.",
+      "reason": "AMEN_PRESENTATION_SPELLING"
+    },
+    {
+      "path": "LIVE.AO.LIVECURATED.AO.CARD.019.1.AO.SM.C0211",
+      "key": "pt",
+      "before": "Amém.",
+      "after": "Ámen.",
+      "reason": "AMEN_PRESENTATION_SPELLING"
+    },
+    {
+      "path": "LIVE.AO.LIVECURATED.AO.CARD.020.1.AO.SM.C0218",
+      "key": "pt",
+      "before": "Amém.",
+      "after": "Ámen.",
+      "reason": "AMEN_PRESENTATION_SPELLING"
+    },
+    {
+      "path": "LIVE.AO.LIVECURATED.AO.CARD.020.3.AO.SM.C0221",
+      "key": "pt",
+      "before": "Que esta mistura e esta consagração do Corpo e do Sangue de Nosso Senhor Jesus Cristo sejam penhor de vida eterna para nós que a receberemos. Amém.",
+      "after": "Que esta mistura e esta consagração do Corpo e do Sangue de Nosso Senhor Jesus Cristo sejam penhor de vida eterna para nós que a receberemos. Ámen.",
+      "reason": "AMEN_PRESENTATION_SPELLING"
+    },
+    {
+      "path": "LIVE.AO.LIVECURATED.AO.CARD.022.1.AO.SM.C0227",
+      "key": "pt",
+      "before": "Senhor Jesus Cristo, que este vosso Corpo, que eu, ainda que indigno, vou receber, não seja para o meu juízo e condenação, mas que, pela vossa misericórdia, sirva à minha alma e ao meu corpo de defesa e de remédio salutar: Vós que, sendo Deus, viveis e reinais com Deus Pai na unidade do Espírito Santo por todos os séculos dos séculos. Amém.",
+      "after": "Senhor Jesus Cristo, que este vosso Corpo, que eu, ainda que indigno, vou receber, não seja para o meu juízo e condenação, mas que, pela vossa misericórdia, sirva à minha alma e ao meu corpo de defesa e de remédio salutar: Vós que, sendo Deus, viveis e reinais com Deus Pai na unidade do Espírito Santo por todos os séculos dos séculos. Ámen.",
+      "reason": "AMEN_PRESENTATION_SPELLING"
+    },
+    {
+      "path": "LIVE.AO.LIVECURATED.AO.CARD.023.1.AO.SM.C0232",
+      "key": "pt",
+      "before": "Que o Corpo de Nosso Senhor Jesus Cristo guarde a minha alma para a vida eterna. Amém.",
+      "after": "Que o Corpo de Nosso Senhor Jesus Cristo guarde a minha alma para a vida eterna. Ámen.",
+      "reason": "AMEN_PRESENTATION_SPELLING"
+    },
+    {
+      "path": "LIVE.AO.LIVECURATED.AO.CARD.023.2.AO.SM.C0234",
+      "key": "pt",
+      "before": "Que o Sangue de Nosso Senhor Jesus Cristo guarde a minha alma para a vida eterna. Amém.",
+      "after": "Que o Sangue de Nosso Senhor Jesus Cristo guarde a minha alma para a vida eterna. Ámen.",
+      "reason": "AMEN_PRESENTATION_SPELLING"
+    },
+    {
+      "path": "LIVE.AO.LIVECURATED.AO.CARD.025.1.AO.SM.C0246",
+      "key": "pt",
+      "before": "Que o Corpo de Nosso Senhor Jesus Cristo guarde a tua alma para a vida eterna. Amen.",
+      "after": "Que o Corpo de Nosso Senhor Jesus Cristo guarde a tua alma para a vida eterna. Ámen.",
+      "reason": "AMEN_PRESENTATION_SPELLING"
+    },
+    {
+      "path": "LIVE.AO.LIVECURATED.AO.CARD.026.1.AO.SM.C0248",
+      "key": "pt",
+      "before": "Senhor, que o vosso Corpo, que recebi, e o vosso sangue, que bebi, se unam intimamente às minhas entranhas; dignai-Vos permitir, Senhor, que não fique em mim mancha alguma de pecado, agora que estou confortado com sacramentos tão puros e santos: Vós, que viveis e reinais em todos os séculos. Amém.",
+      "after": "Senhor, que o vosso Corpo, que recebi, e o vosso sangue, que bebi, se unam intimamente às minhas entranhas; dignai-Vos permitir, Senhor, que não fique em mim mancha alguma de pecado, agora que estou confortado com sacramentos tão puros e santos: Vós, que viveis e reinais em todos os séculos. Ámen.",
+      "reason": "AMEN_PRESENTATION_SPELLING"
+    },
+    {
+      "path": "LIVE.AO.LIVECURATED.AO.CARD.027.1.AO.SM.C0255",
+      "key": "pt",
+      "before": "Amen.",
+      "after": "Ámen.",
+      "reason": "AMEN_PRESENTATION_SPELLING"
+    },
+    {
+      "path": "LIVE.AO.LIVECURATED.AO.CARD.029.1.AO.SM.C0261",
+      "key": "pt",
+      "before": "Santíssima Trindade, seja-Vos agradável a homenagem da minha escravidão, a fim de que este sacrifício, que, ainda indignamente, ofereci à vossa divina majestade, seja aceite por Vós, e, pela vossa misericórdia, se torne propiciatório para mim e para todos aqueles por quem o ofereci. Por Cristo, Nosso Senhor. Amém.",
+      "after": "Santíssima Trindade, seja-Vos agradável a homenagem da minha escravidão, a fim de que este sacrifício, que, ainda indignamente, ofereci à vossa divina majestade, seja aceite por Vós, e, pela vossa misericórdia, se torne propiciatório para mim e para todos aqueles por quem o ofereci. Por Cristo, Nosso Senhor. Ámen.",
+      "reason": "AMEN_PRESENTATION_SPELLING"
+    },
+    {
+      "path": "LIVE.AO.LIVECURATED.AO.CARD.029.2.AO.SM.C0266",
+      "key": "pt",
+      "before": "Amém.",
+      "after": "Ámen.",
+      "reason": "AMEN_PRESENTATION_SPELLING"
+    },
+    {
+      "path": "LIVE.AO.LIVECURATED.AO.CARD.030.2",
+      "key": "title",
+      "before": "Último Evangelho · O Verbo se fez carne",
+      "after": "Último Evangelho · O Verbo fez-se carne",
+      "reason": "CARD_TERMINOLOGY"
+    },
+    {
+      "path": "MISSAL.AO.MISSAL.001.1.AO.SM.C0001",
+      "key": "pt",
+      "before": "Em nome do Pai, + e do Filho, e do Espírito Santo. Amém.",
+      "after": "Em nome do Pai, + e do Filho, e do Espírito Santo. Ámen.",
+      "reason": "AMEN_PRESENTATION_SPELLING"
+    },
+    {
+      "path": "MISSAL.AO.MISSAL.001.1.AO.SM.C0011",
+      "key": "pt",
+      "before": "Como era no princípio, agora e sempre, e por todos os séculos dos séculos. Amém.",
+      "after": "Como era no princípio, agora e sempre, e por todos os séculos dos séculos. Ámen.",
+      "reason": "AMEN_PRESENTATION_SPELLING"
+    },
+    {
+      "path": "MISSAL.AO.MISSAL.001.2.AO.SM.C0020",
+      "key": "pt",
+      "before": "Amém.",
+      "after": "Ámen.",
+      "reason": "AMEN_PRESENTATION_SPELLING"
+    },
+    {
+      "path": "MISSAL.AO.MISSAL.001.3.AO.SM.C0025",
+      "key": "pt",
+      "before": "Amém.",
+      "after": "Ámen.",
+      "reason": "AMEN_PRESENTATION_SPELLING"
+    },
+    {
+      "path": "MISSAL.AO.MISSAL.001.3.AO.SM.C0027",
+      "key": "pt",
+      "before": "Amém.",
+      "after": "Ámen.",
+      "reason": "AMEN_PRESENTATION_SPELLING"
+    },
+    {
+      "path": "MISSAL.AO.MISSAL.001.4.AO.SM.C0037",
+      "key": "pt",
+      "before": "Afastai de nós, Senhor, Vos imploramos, as nossas iniquidades, para que mereçamos entrar no santuário com as almas purificadas. Por Cristo, Nosso Senhor. Amém.",
+      "after": "Afastai de nós, Senhor, Vos imploramos, as nossas iniquidades, para que mereçamos entrar no santuário com as almas purificadas. Por Cristo, Nosso Senhor. Ámen.",
+      "reason": "AMEN_PRESENTATION_SPELLING"
+    },
+    {
+      "path": "MISSAL.AO.MISSAL.001.5.AO.SM.C0040",
+      "key": "pt",
+      "before": "Sê abençoado + por Aquele por cuja honra és queimado. Amém.",
+      "after": "Sê abençoado + por Aquele por cuja honra és queimado. Ámen.",
+      "reason": "AMEN_PRESENTATION_SPELLING"
+    },
+    {
+      "path": "MISSAL.AO.MISSAL.001.5.INTROIT.1",
+      "key": "pt",
+      "before": "Sl 30:3-4\nSede, ó Deus, o meu protector e o lugar de refúgio, onde encontre a salvação; pois sois o meu sustentáculo e o meu refúgio, e, pela glória do vosso nome, me conduzireis e sustentareis.\nSl 30:2\nEm Vós, Senhor, pus a minha confiança; não serei confundido para sempre. Segundo a vossa justiça, livrai-me, salvai-me.\nGlória ao Pai, e ao Filho e ao Espírito Santo.\nComo era no princípio, agora e sempre, e por todos os séculos dos séculos. Amen.\nSede, ó Deus, o meu protector e o lugar de refúgio, onde encontre a salvação; pois sois o meu sustentáculo e o meu refúgio, e, pela glória do vosso nome, me conduzireis e sustentareis.",
+      "after": "Sl 30:3-4\nSede, ó Deus, o meu protector e o lugar de refúgio, onde encontre a salvação; pois sois o meu sustentáculo e o meu refúgio, e, pela glória do vosso nome, me conduzireis e sustentareis.\nSl 30:2\nEm Vós, Senhor, pus a minha confiança; não serei confundido para sempre. Segundo a vossa justiça, livrai-me, salvai-me.\nGlória ao Pai, e ao Filho e ao Espírito Santo.\nComo era no princípio, agora e sempre, e por todos os séculos dos séculos. Ámen.\nSede, ó Deus, o meu protector e o lugar de refúgio, onde encontre a salvação; pois sois o meu sustentáculo e o meu refúgio, e, pela glória do vosso nome, me conduzireis e sustentareis.",
+      "reason": "AMEN_PRESENTATION_SPELLING"
+    },
+    {
+      "path": "MISSAL.AO.CARD.003.AO.SM.C0069",
+      "key": "pt",
+      "before": "na glória de Deus Pai. Amém.",
+      "after": "na glória de Deus Pai. Ámen.",
+      "reason": "AMEN_PRESENTATION_SPELLING"
+    },
+    {
+      "path": "MISSAL.AO.MISSAL.004.2.AO.SM.C0074",
+      "key": "pt",
+      "before": "Amen.",
+      "after": "Ámen.",
+      "reason": "AMEN_PRESENTATION_SPELLING"
+    },
+    {
+      "path": "MISSAL.AO.CARD.009.AO.SM.C0105",
+      "key": "pt",
+      "before": "do mundo que há-de vir. Amém.",
+      "after": "do mundo que há-de vir. Ámen.",
+      "reason": "AMEN_PRESENTATION_SPELLING"
+    },
+    {
+      "path": "MISSAL.AO.MISSAL.010.2.AO.SM.C0110",
+      "key": "pt",
+      "before": "Recebei, ó Pai santo, Deus omnipotente e eterno, esta hóstia imaculada, que eu, vosso indigno servo, Vos ofereço, ó meu Deus vivo e verdadeiro, pelos meus inumeráveis pecados, ofensas e negligências, por todos os assistentes e por todos os cristãos vivos e mortos, a fim de que sirva de proveito para a minha salvação, para a deles e para a vida eterna. Amém.",
+      "after": "Recebei, ó Pai santo, Deus omnipotente e eterno, esta hóstia imaculada, que eu, vosso indigno servo, Vos ofereço, ó meu Deus vivo e verdadeiro, pelos meus inumeráveis pecados, ofensas e negligências, por todos os assistentes e por todos os cristãos vivos e mortos, a fim de que sirva de proveito para a minha salvação, para a deles e para a vida eterna. Ámen.",
+      "reason": "AMEN_PRESENTATION_SPELLING"
+    },
+    {
+      "path": "MISSAL.AO.MISSAL.010.3.AO.SM.C0113",
+      "key": "pt",
+      "before": "permiti que pela mistura simbólica desta água e deste vinho sejamos participantes da divindade daquele que quis assumir a nossa humanidade, Jesus Cristo, vosso Filho, Nosso Senhor, que, sendo Deus, vive e reina convosco na unidade do Espírito Santo, por todos os séculos dos séculos. Amém.",
+      "after": "permiti que pela mistura simbólica desta água e deste vinho sejamos participantes da divindade daquele que quis assumir a nossa humanidade, Jesus Cristo, vosso Filho, Nosso Senhor, que, sendo Deus, vive e reina convosco na unidade do Espírito Santo, por todos os séculos dos séculos. Ámen.",
+      "reason": "AMEN_PRESENTATION_SPELLING"
+    },
+    {
+      "path": "MISSAL.AO.MISSAL.010.4.AO.SM.C0114",
+      "key": "pt",
+      "before": "Nós Vos oferecemos, Senhor, o Cálice da salvação; e Vos suplicamos que misericordiosamente o façais subir, como suave perfume, diante da vossa divina majestade, para a nossa salvação e de todo o mundo. Amém.",
+      "after": "Nós Vos oferecemos, Senhor, o Cálice da salvação; e Vos suplicamos que misericordiosamente o façais subir, como suave perfume, diante da vossa divina majestade, para a nossa salvação e de todo o mundo. Ámen.",
+      "reason": "AMEN_PRESENTATION_SPELLING"
+    },
+    {
+      "path": "MISSAL.AO.MISSAL.010.6.AO.SM.C0120",
+      "key": "pt",
+      "before": "Dignai-Vos Senhor, pela intercessão do bem-aventurado Arcanjo Miguel, que está de pé à direita do altar do incenso, e de todos os vossos eleitos, abençoar + este incenso e aceitá-lo como odor de suavidade. Por Cristo, Senhor nosso. Amém.",
+      "after": "Dignai-Vos Senhor, pela intercessão do bem-aventurado Arcanjo Miguel, que está de pé à direita do altar do incenso, e de todos os vossos eleitos, abençoar + este incenso e aceitá-lo como odor de suavidade. Por Cristo, Senhor nosso. Ámen.",
+      "reason": "AMEN_PRESENTATION_SPELLING"
+    },
+    {
+      "path": "MISSAL.AO.MISSAL.010.6.AO.SM.C0123",
+      "key": "pt",
+      "before": "Que o Senhor acenda em nós o fogo do seu amor e a chama da eterna caridade. Amém.",
+      "after": "Que o Senhor acenda em nós o fogo do seu amor e a chama da eterna caridade. Ámen.",
+      "reason": "AMEN_PRESENTATION_SPELLING"
+    },
+    {
+      "path": "MISSAL.AO.MISSAL.010.7.AO.SM.C0127",
+      "key": "pt",
+      "before": "Como era no princípio, agora e sempre, e por todos os séculos dos séculos. Amém.",
+      "after": "Como era no princípio, agora e sempre, e por todos os séculos dos séculos. Ámen.",
+      "reason": "AMEN_PRESENTATION_SPELLING"
+    },
+    {
+      "path": "MISSAL.AO.MISSAL.010.8.AO.SM.C0128",
+      "key": "pt",
+      "before": "Recebei, ó Santíssima Trindade, esta oblação, que Vos oferecemos em memória da Paixão, da Ressurreição e da Ascensão de Nosso Senhor Jesus Cristo: e em honra da bem-aventurada sempre Virgem Maria, do bem-aventurado João Baptista e dos Santos Apóstolos Pedro e Paulo, e destes, que estão aqui, e de todos os Santos: para que esta oblação lhes sirva de glória e a nós de salvação: e aqueles, cuja memória honramos na terra, se dignem interceder por nós no céu. Pelo mesmo Jesus Cristo, Nosso Senhor. Amém.",
+      "after": "Recebei, ó Santíssima Trindade, esta oblação, que Vos oferecemos em memória da Paixão, da Ressurreição e da Ascensão de Nosso Senhor Jesus Cristo: e em honra da bem-aventurada sempre Virgem Maria, do bem-aventurado João Baptista e dos Santos Apóstolos Pedro e Paulo, e destes, que estão aqui, e de todos os Santos: para que esta oblação lhes sirva de glória e a nós de salvação: e aqueles, cuja memória honramos na terra, se dignem interceder por nós no céu. Pelo mesmo Jesus Cristo, Nosso Senhor. Ámen.",
+      "reason": "AMEN_PRESENTATION_SPELLING"
+    },
+    {
+      "path": "MISSAL.AO.MISSAL.011.1.AO.SM.C0133",
+      "key": "pt",
+      "before": "Amém.",
+      "after": "Ámen.",
+      "reason": "AMEN_PRESENTATION_SPELLING"
+    },
+    {
+      "path": "MISSAL.AO.MISSAL.011.2.AO.SM.C0136",
+      "key": "pt",
+      "before": "Amém.",
+      "after": "Ámen.",
+      "reason": "AMEN_PRESENTATION_SPELLING"
+    },
+    {
+      "path": "MISSAL.AO.MISSAL.017.3.AO.SM.C0191",
+      "key": "pt",
+      "before": "Pelo mesmo Cristo, Nosso Senhor. Amém.",
+      "after": "Pelo mesmo Cristo, Nosso Senhor. Ámen.",
+      "reason": "AMEN_PRESENTATION_SPELLING"
+    },
+    {
+      "path": "MISSAL.AO.MISSAL.017.4.AO.SM.C0195",
+      "key": "pt",
+      "before": "Pelo mesmo Cristo, Nosso Senhor. Amém.",
+      "after": "Pelo mesmo Cristo, Nosso Senhor. Ámen.",
+      "reason": "AMEN_PRESENTATION_SPELLING"
+    },
+    {
+      "path": "MISSAL.AO.MISSAL.018.2",
+      "key": "title",
+      "before": "Per omnia saecula saeculorum — Conclusão do Cânon",
+      "after": "Per omnia saecula saeculorum — Conclusão do Cânone",
+      "reason": "CARD_TERMINOLOGY"
+    },
+    {
+      "path": "MISSAL.AO.MISSAL.018.2.AO.SM.C0207",
+      "key": "pt",
+      "before": "Amém.",
+      "after": "Ámen.",
+      "reason": "AMEN_PRESENTATION_SPELLING"
+    },
+    {
+      "path": "MISSAL.AO.MISSAL.019.2.AO.SM.C0211",
+      "key": "pt",
+      "before": "Amém.",
+      "after": "Ámen.",
+      "reason": "AMEN_PRESENTATION_SPELLING"
+    },
+    {
+      "path": "MISSAL.AO.MISSAL.020.2.AO.SM.C0218",
+      "key": "pt",
+      "before": "Amém.",
+      "after": "Ámen.",
+      "reason": "AMEN_PRESENTATION_SPELLING"
+    },
+    {
+      "path": "MISSAL.AO.MISSAL.020.3.AO.SM.C0221",
+      "key": "pt",
+      "before": "Que esta mistura e esta consagração do Corpo e do Sangue de Nosso Senhor Jesus Cristo sejam penhor de vida eterna para nós que a receberemos. Amém.",
+      "after": "Que esta mistura e esta consagração do Corpo e do Sangue de Nosso Senhor Jesus Cristo sejam penhor de vida eterna para nós que a receberemos. Ámen.",
+      "reason": "AMEN_PRESENTATION_SPELLING"
+    },
+    {
+      "path": "MISSAL.AO.MISSAL.022.1.AO.SM.C0227",
+      "key": "pt",
+      "before": "Senhor Jesus Cristo, que este vosso Corpo, que eu, ainda que indigno, vou receber, não seja para o meu juízo e condenação, mas que, pela vossa misericórdia, sirva à minha alma e ao meu corpo de defesa e de remédio salutar: Vós que, sendo Deus, viveis e reinais com Deus Pai na unidade do Espírito Santo por todos os séculos dos séculos. Amém.",
+      "after": "Senhor Jesus Cristo, que este vosso Corpo, que eu, ainda que indigno, vou receber, não seja para o meu juízo e condenação, mas que, pela vossa misericórdia, sirva à minha alma e ao meu corpo de defesa e de remédio salutar: Vós que, sendo Deus, viveis e reinais com Deus Pai na unidade do Espírito Santo por todos os séculos dos séculos. Ámen.",
+      "reason": "AMEN_PRESENTATION_SPELLING"
+    },
+    {
+      "path": "MISSAL.AO.MISSAL.023.1.AO.SM.C0232",
+      "key": "pt",
+      "before": "Que o Corpo de Nosso Senhor Jesus Cristo guarde a minha alma para a vida eterna. Amém.",
+      "after": "Que o Corpo de Nosso Senhor Jesus Cristo guarde a minha alma para a vida eterna. Ámen.",
+      "reason": "AMEN_PRESENTATION_SPELLING"
+    },
+    {
+      "path": "MISSAL.AO.MISSAL.023.3.AO.SM.C0234",
+      "key": "pt",
+      "before": "Que o Sangue de Nosso Senhor Jesus Cristo guarde a minha alma para a vida eterna. Amém.",
+      "after": "Que o Sangue de Nosso Senhor Jesus Cristo guarde a minha alma para a vida eterna. Ámen.",
+      "reason": "AMEN_PRESENTATION_SPELLING"
+    },
+    {
+      "path": "MISSAL.AO.CARD.025.AO.SM.C0246",
+      "key": "pt",
+      "before": "Que o Corpo de Nosso Senhor Jesus Cristo guarde a tua alma para a vida eterna. Amen.",
+      "after": "Que o Corpo de Nosso Senhor Jesus Cristo guarde a tua alma para a vida eterna. Ámen.",
+      "reason": "AMEN_PRESENTATION_SPELLING"
+    },
+    {
+      "path": "MISSAL.AO.MISSAL.026.1.AO.SM.C0248",
+      "key": "pt",
+      "before": "Senhor, que o vosso Corpo, que recebi, e o vosso sangue, que bebi, se unam intimamente às minhas entranhas; dignai-Vos permitir, Senhor, que não fique em mim mancha alguma de pecado, agora que estou confortado com sacramentos tão puros e santos: Vós, que viveis e reinais em todos os séculos. Amém.",
+      "after": "Senhor, que o vosso Corpo, que recebi, e o vosso sangue, que bebi, se unam intimamente às minhas entranhas; dignai-Vos permitir, Senhor, que não fique em mim mancha alguma de pecado, agora que estou confortado com sacramentos tão puros e santos: Vós, que viveis e reinais em todos os séculos. Ámen.",
+      "reason": "AMEN_PRESENTATION_SPELLING"
+    },
+    {
+      "path": "MISSAL.AO.MISSAL.027.2.AO.SM.C0255",
+      "key": "pt",
+      "before": "Amen.",
+      "after": "Ámen.",
+      "reason": "AMEN_PRESENTATION_SPELLING"
+    },
+    {
+      "path": "MISSAL.AO.MISSAL.029.1.AO.SM.C0261",
+      "key": "pt",
+      "before": "Santíssima Trindade, seja-Vos agradável a homenagem da minha escravidão, a fim de que este sacrifício, que, ainda indignamente, ofereci à vossa divina majestade, seja aceite por Vós, e, pela vossa misericórdia, se torne propiciatório para mim e para todos aqueles por quem o ofereci. Por Cristo, Nosso Senhor. Amém.",
+      "after": "Santíssima Trindade, seja-Vos agradável a homenagem da minha escravidão, a fim de que este sacrifício, que, ainda indignamente, ofereci à vossa divina majestade, seja aceite por Vós, e, pela vossa misericórdia, se torne propiciatório para mim e para todos aqueles por quem o ofereci. Por Cristo, Nosso Senhor. Ámen.",
+      "reason": "AMEN_PRESENTATION_SPELLING"
+    },
+    {
+      "path": "MISSAL.AO.MISSAL.029.2.AO.SM.C0266",
+      "key": "pt",
+      "before": "Amém.",
+      "after": "Ámen.",
+      "reason": "AMEN_PRESENTATION_SPELLING"
+    },
+    {
+      "path": "dev.rosary.sign.0",
+      "key": "pt",
+      "before": "v. Em nome do Pai, + e do Filho, e do Espírito Santo. Amém.",
+      "after": "v. Em nome do Pai, + e do Filho, e do Espírito Santo. Ámen.",
+      "reason": "AMEN_PRESENTATION_SPELLING"
+    },
+    {
+      "path": "dev.rosary.pater.0",
+      "key": "pt",
+      "before": "v. Pai Nosso, que estais nos céus, santificado seja o vosso Nome, venha a nós o vosso Reino; seja feita a vossa vontade assim na terra como no Céu. O pão nosso de cada dia nos dai hoje; perdoai-nos as nossas dívidas, assim como nós perdoamos aos nossos devedores; e não nos deixeis cair em tentação; mas livrai-nos do mal. Amém.",
+      "after": "v. Pai Nosso, que estais nos céus, santificado seja o vosso Nome, venha a nós o vosso Reino; seja feita a vossa vontade assim na terra como no Céu. O pão nosso de cada dia nos dai hoje; perdoai-nos as nossas dívidas, assim como nós perdoamos aos nossos devedores; e não nos deixeis cair em tentação; mas livrai-nos do mal. Ámen.",
+      "reason": "AMEN_PRESENTATION_SPELLING"
+    },
+    {
+      "path": "dev.rosary.ave.0",
+      "key": "pt",
+      "before": "v. Ave, Maria, Cheia de graça, o Senhor é convosco; bendita sois Vós entre as mulheres, e bendito é o fruto do vosso ventre, Jesus. Santa Maria, Mãe de Deus, rogai por nós, pecadores, agora e na hora da nossa morte. Amém.",
+      "after": "v. Ave, Maria, Cheia de graça, o Senhor é convosco; bendita sois Vós entre as mulheres, e bendito é o fruto do vosso ventre, Jesus. Santa Maria, Mãe de Deus, rogai por nós, pecadores, agora e na hora da nossa morte. Ámen.",
+      "reason": "AMEN_PRESENTATION_SPELLING"
+    },
+    {
+      "path": "dev.rosary.credo.0",
+      "key": "pt",
+      "before": "v. Creio em Deus, Pai todo-poderoso, Criador do Céu e da Terra; e em Jesus Cristo, seu único Filho, Nosso Senhor, que foi concebido pelo poder do Espírito Santo; nasceu da Virgem Maria; padeceu sob Pôncio Pilatos, foi crucificado, morto e sepultado; desceu à mansão dos mortos; ressuscitou ao terceiro dia; subiu aos Céus, onde está sentado à direita de Deus Pai todo-poderoso, de onde há-de vir a julgar os vivos e os mortos. Creio no Espírito Santo, na santa Igreja Católica; na comunhão dos Santos; na remissão dos pecados; na ressurreição da carne; na vida eterna. Amém.",
+      "after": "v. Creio em Deus, Pai todo-poderoso, Criador do Céu e da Terra; e em Jesus Cristo, seu único Filho, Nosso Senhor, que foi concebido pelo poder do Espírito Santo; nasceu da Virgem Maria; padeceu sob Pôncio Pilatos, foi crucificado, morto e sepultado; desceu à mansão dos mortos; ressuscitou ao terceiro dia; subiu aos Céus, onde está sentado à direita de Deus Pai todo-poderoso, de onde há-de vir a julgar os vivos e os mortos. Creio no Espírito Santo, na santa Igreja Católica; na comunhão dos Santos; na remissão dos pecados; na ressurreição da carne; na vida eterna. Ámen.",
+      "reason": "AMEN_PRESENTATION_SPELLING"
+    },
+    {
+      "path": "dev.rosary.gloria.0",
+      "key": "pt",
+      "before": "V. Glória ao Pai, e ao Filho, * e ao Espírito Santo.\nR. Como era no princípio, agora e sempre, * e por todos os séculos dos séculos. Amém.",
+      "after": "V. Glória ao Pai, e ao Filho, * e ao Espírito Santo.\nR. Como era no princípio, agora e sempre, * e por todos os séculos dos séculos. Ámen.",
+      "reason": "AMEN_PRESENTATION_SPELLING"
+    },
+    {
+      "path": "dev.angelus.ave.0",
+      "key": "pt",
+      "before": "v. Ave, Maria, Cheia de graça, o Senhor é convosco; bendita sois Vós entre as mulheres, e bendito é o fruto do vosso ventre, Jesus. Santa Maria, Mãe de Deus, rogai por nós, pecadores, agora e na hora da nossa morte. Amém.",
+      "after": "v. Ave, Maria, Cheia de graça, o Senhor é convosco; bendita sois Vós entre as mulheres, e bendito é o fruto do vosso ventre, Jesus. Santa Maria, Mãe de Deus, rogai por nós, pecadores, agora e na hora da nossa morte. Ámen.",
+      "reason": "AMEN_PRESENTATION_SPELLING"
+    },
+    {
+      "path": "dev.angelus.collect.0",
+      "key": "pt",
+      "before": "v. Infundi, Senhor, Vos pedimos, a vossa graça em nossas almas, para que nós, que pela anunciação do Anjo conhecemos a encarnação de Cristo, vosso Filho, pela sua paixão e cruz sejamos conduzidos à glória da ressurreição. Pelo mesmo Cristo Nosso Senhor. Amém.",
+      "after": "v. Infundi, Senhor, Vos pedimos, a vossa graça em nossas almas, para que nós, que pela anunciação do Anjo conhecemos a encarnação de Cristo, vosso Filho, pela sua paixão e cruz sejamos conduzidos à glória da ressurreição. Pelo mesmo Cristo Nosso Senhor. Ámen.",
+      "reason": "AMEN_PRESENTATION_SPELLING"
+    },
+    {
+      "path": "dev.angelus.collect.1",
+      "key": "evidenceType",
+      "before": null,
+      "after": "UNEXPANDED_SOURCE_FORMULA",
+      "reason": "WITNESS_CLASSIFICATION"
+    },
+    {
+      "path": "dev.angelus.collect.2",
+      "key": "latin",
+      "before": null,
+      "after": "Grátiam tuam, quǽsumus, Dómine, méntibus nostris infúnde: ut qui, Angelo nuntiánte, Christi Fílii tui incarnatiónem cognóvimus; per passiónem ejus et crucem, ad resurrectiónis glóriam perducámur.\n$Per eundem",
+      "reason": "CORRECT_WITNESS_LANGUAGE"
+    },
+    {
+      "path": "dev.angelus.collect.2",
+      "key": "pt",
+      "before": "Grátiam tuam, quǽsumus, Dómine, méntibus nostris infúnde: ut qui, Angelo nuntiánte, Christi Fílii tui incarnatiónem cognóvimus; per passiónem ejus et crucem, ad resurrectiónis glóriam perducámur.\n$Per eundem",
+      "after": null,
+      "reason": "REMOVE_LATIN_FROM_PORTUGUESE_FIELD"
+    },
+    {
+      "path": "dev.angelus.collect.2",
+      "key": "evidenceType",
+      "before": null,
+      "after": "LATIN_SOURCE_WITNESS",
+      "reason": "WITNESS_CLASSIFICATION"
+    },
+    {
+      "path": "dev.angelus.gloria.0",
+      "key": "pt",
+      "before": "V. Glória ao Pai, e ao Filho, * e ao Espírito Santo.\nR. Como era no princípio, agora e sempre, * e por todos os séculos dos séculos. Amém.",
+      "after": "V. Glória ao Pai, e ao Filho, * e ao Espírito Santo.\nR. Como era no princípio, agora e sempre, * e por todos os séculos dos séculos. Ámen.",
+      "reason": "AMEN_PRESENTATION_SPELLING"
+    },
+    {
+      "path": "dev.angelus.fidelium.0",
+      "key": "pt",
+      "before": "V. E que as almas dos fiéis, pela misericórdia de Deus, descansem em paz.\nR. Amém.",
+      "after": "V. E que as almas dos fiéis, pela misericórdia de Deus, descansem em paz.\nR. Ámen.",
+      "reason": "AMEN_PRESENTATION_SPELLING"
+    },
+    {
+      "path": "dev.regina.collect.0",
+      "key": "pt",
+      "before": "v. Ó Deus, que Vos dignastes alegrar o mundo pela ressurreição do vosso Filho, Nosso Senhor Jesus Cristo, concedei-nos, Vos pedimos, que, por sua Mãe, a Virgem Maria, alcancemos as alegrias da vida eterna. Pelo mesmo Cristo Nosso Senhor. Amém.",
+      "after": "v. Ó Deus, que Vos dignastes alegrar o mundo pela ressurreição do vosso Filho, Nosso Senhor Jesus Cristo, concedei-nos, Vos pedimos, que, por sua Mãe, a Virgem Maria, alcancemos as alegrias da vida eterna. Pelo mesmo Cristo Nosso Senhor. Ámen.",
+      "reason": "AMEN_PRESENTATION_SPELLING"
+    }
+  ]
+}
