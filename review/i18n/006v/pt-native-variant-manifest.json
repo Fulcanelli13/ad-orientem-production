@@ -1,0 +1,368 @@
+{
+  "schema": "AO_PT_NATIVE_VARIANT_REVIEW_V1",
+  "status": "REVIEW_ONLY",
+  "productionApproved": false,
+  "pins": {
+    "nativeRepo": "Fulcanelli13/ad-orientem",
+    "nativeRef": "14cd9d3ac11a6f27856f4740ae7c81e1b073bf1a",
+    "requiemModule": "5070fd33e8324e74aa9f88f3a056cc19617b02cb",
+    "allSoulsModule": "82dffc850bc3bd05b4f2e7c3bfec07083614f0f3",
+    "holyThursdayModule": "7700b12e80f86e7a4238822f21172fb27048a944",
+    "holyThursdayPrepared": "88fee943bab458bb10098d956217a1b3bdf9c267",
+    "priorVariantWitnesses": "cca72bc869536bb95dff7f3bbc95c0bab2198cb1",
+    "donorPack": "2096bc6a95e3fc9ecb760c87c9dc51515463328e"
+  },
+  "records": [
+    {
+      "cueId": "AO.SM.C0222",
+      "latin": "Agnus Dei, qui tollis peccáta mundi: dona eis réquiem.",
+      "pt": "Cordeiro de Deus, que tirais os pecados do mundo, dai-lhes o descanso.",
+      "status": "UNAPPROVED_LATIN_DERIVED_DRAFT",
+      "source": {
+        "nativeBlob": "5070fd33e8324e74aa9f88f3a056cc19617b02cb",
+        "priorWitness": {
+          "key": "REQUIEM_AGNUS_1",
+          "cueIds": [
+            "AO.SM.C0222"
+          ],
+          "source": "ordinary",
+          "lines": [
+            {
+              "line": 422,
+              "raw": "v. Cordeiro de Deus, que tirais o pecado do mundo, dai-lhes o descanso."
+            }
+          ],
+          "status": "PORTUGUESE_VARIANT_CANDIDATE",
+          "note": "No chest strike rule is imported.",
+          "runtimeAllowed": false
+        }
+      },
+      "note": "Historical witness uses singular pecado; draft restores plural peccata. No chest strike inferred.",
+      "authoritative": false,
+      "canRenderAsReading": false
+    },
+    {
+      "cueId": "AO.SM.C0223",
+      "latin": "Agnus Dei, qui tollis peccáta mundi: dona eis réquiem.",
+      "pt": "Cordeiro de Deus, que tirais os pecados do mundo, dai-lhes o descanso.",
+      "status": "UNAPPROVED_LATIN_DERIVED_DRAFT",
+      "source": {
+        "nativeBlob": "5070fd33e8324e74aa9f88f3a056cc19617b02cb",
+        "priorWitness": {
+          "key": "REQUIEM_AGNUS_2",
+          "cueIds": [
+            "AO.SM.C0223"
+          ],
+          "source": "ordinary",
+          "lines": [
+            {
+              "line": 423,
+              "raw": "v. Cordeiro de Deus, que tirais o pecado do mundo, dai-lhes o descanso."
+            }
+          ],
+          "status": "PORTUGUESE_VARIANT_CANDIDATE",
+          "note": "No chest strike rule is imported.",
+          "runtimeAllowed": false
+        }
+      },
+      "note": "Historical witness uses singular pecado; draft restores plural peccata. No chest strike inferred.",
+      "authoritative": false,
+      "canRenderAsReading": false
+    },
+    {
+      "cueId": "AO.SM.C0224",
+      "latin": "Agnus Dei, qui tollis peccáta mundi: dona eis réquiem sempitérnam.",
+      "pt": "Cordeiro de Deus, que tirais os pecados do mundo, dai-lhes o descanso eterno.",
+      "status": "UNAPPROVED_LATIN_DERIVED_DRAFT",
+      "source": {
+        "nativeBlob": "5070fd33e8324e74aa9f88f3a056cc19617b02cb",
+        "priorWitness": {
+          "key": "REQUIEM_AGNUS_3",
+          "cueIds": [
+            "AO.SM.C0224"
+          ],
+          "source": "ordinary",
+          "lines": [
+            {
+              "line": 424,
+              "raw": "v. Cordeiro de Deus, que tirais o pecado do mundo, dai-lhes o descanso eterno."
+            }
+          ],
+          "status": "PORTUGUESE_VARIANT_CANDIDATE",
+          "note": "Eternal rest invocation.",
+          "runtimeAllowed": false
+        }
+      },
+      "note": "Historical witness uses singular pecado; draft restores plural peccata. No chest strike inferred.",
+      "authoritative": false,
+      "canRenderAsReading": false
+    },
+    {
+      "cueId": "AO.SM.C0259",
+      "latin": "℣. Requiéscant in pace.",
+      "pt": "Que descansem em paz.",
+      "status": "PROVISIONAL_VARIANT_WITNESS",
+      "source": {
+        "nativeBlob": "5070fd33e8324e74aa9f88f3a056cc19617b02cb",
+        "priorWitness": {
+          "key": "DISMISSAL_REQUIEM",
+          "cueIds": [
+            "AO.SM.C0259",
+            "AO.SM.C0260"
+          ],
+          "source": "prayers",
+          "lines": [
+            {
+              "line": 75,
+              "raw": "V. Que descansem em paz."
+            },
+            {
+              "line": 76,
+              "raw": "R. Amen."
+            }
+          ],
+          "status": "PORTUGUESE_VARIANT_CANDIDATE",
+          "note": "Canonical dismissal selection required.",
+          "runtimeAllowed": false
+        },
+        "sourceLine": 75
+      },
+      "note": "Only for native Requiem dismissal pair.",
+      "authoritative": false,
+      "canRenderAsReading": false
+    },
+    {
+      "cueId": "AO.SM.C0260",
+      "latin": "℟. Amen.",
+      "pt": "Amen.",
+      "status": "PROVISIONAL_VARIANT_WITNESS",
+      "source": {
+        "nativeBlob": "5070fd33e8324e74aa9f88f3a056cc19617b02cb",
+        "priorWitness": {
+          "key": "DISMISSAL_REQUIEM",
+          "cueIds": [
+            "AO.SM.C0259",
+            "AO.SM.C0260"
+          ],
+          "source": "prayers",
+          "lines": [
+            {
+              "line": 75,
+              "raw": "V. Que descansem em paz."
+            },
+            {
+              "line": 76,
+              "raw": "R. Amen."
+            }
+          ],
+          "status": "PORTUGUESE_VARIANT_CANDIDATE",
+          "note": "Canonical dismissal selection required.",
+          "runtimeAllowed": false
+        },
+        "sourceLine": 76
+      },
+      "note": "Only for native Requiem dismissal pair.",
+      "authoritative": false,
+      "canRenderAsReading": false
+    },
+    {
+      "cueId": "AO.SM.C0157",
+      "latin": "Communicántes, et diem sacratíssimum celebrántes, quo Dóminus noster Iesus Christus pro nobis est tráditus: sed et memóriam venerántes, in primis gloriósæ semper Vírginis Maríæ, Genetrícis eiúsdem Dei et Dómini nostri",
+      "pt": "Unidos numa mesma comunhão e celebrando o dia sacratíssimo em que Nosso Senhor Jesus Cristo foi entregue por nós, veneramos também a memória, em primeiro lugar, da gloriosa sempre Virgem Maria, Mãe do mesmo Deus e Senhor nosso",
+      "status": "UNAPPROVED_LATIN_DERIVED_DRAFT",
+      "source": {
+        "nativeBlob": "7700b12e80f86e7a4238822f21172fb27048a944",
+        "preparedBlob": "88fee943bab458bb10098d956217a1b3bdf9c267"
+      },
+      "note": "1962 native substitution. Historical Portuguese file has wrong-language or non-equivalent witnesses; no reuse. Original cue boundary preserved.",
+      "authoritative": false,
+      "canRenderAsReading": false
+    },
+    {
+      "cueId": "AO.SM.C0161",
+      "latin": "Hanc ígitur oblatiónem servitútis nostræ, sed et cunctæ famíliæ tuæ, quam tibi offérimus ob diem, in qua Dóminus noster Iesus Christus trádidit discípulis suis Córporis et Sánguinis sui mystéria celebránda: quǽsumus, Dómine, ut placátus accípias: diésque nostros in tua pace dispónas, atque ab ætérna damnatióne nos éripi, et in electórum tuórum iúbeas grege numerári.",
+      "pt": "Esta oblação da nossa servidão e também de toda a vossa família, que Vos oferecemos neste dia em que Nosso Senhor Jesus Cristo confiou aos seus discípulos a celebração dos mistérios do seu Corpo e Sangue, suplicamo-Vos, Senhor, que a aceiteis propício; disponde os nossos dias na vossa paz, livrai-nos da condenação eterna e dignai-Vos contar-nos no número dos vossos eleitos.",
+      "status": "UNAPPROVED_LATIN_DERIVED_DRAFT",
+      "source": {
+        "nativeBlob": "7700b12e80f86e7a4238822f21172fb27048a944",
+        "preparedBlob": "88fee943bab458bb10098d956217a1b3bdf9c267"
+      },
+      "note": "1962 native substitution. Historical Portuguese file has wrong-language or non-equivalent witnesses; no reuse. Original cue boundary preserved.",
+      "authoritative": false,
+      "canRenderAsReading": false
+    },
+    {
+      "cueId": "AO.SM.C0162",
+      "latin": "Per eúndem Christum Dóminum nostrum. Amen.",
+      "pt": "Pelo mesmo Cristo, Nosso Senhor. Ámen.",
+      "status": "UNAPPROVED_LATIN_DERIVED_DRAFT",
+      "source": {
+        "nativeBlob": "7700b12e80f86e7a4238822f21172fb27048a944",
+        "preparedBlob": "88fee943bab458bb10098d956217a1b3bdf9c267"
+      },
+      "note": "1962 native substitution. Historical Portuguese file has wrong-language or non-equivalent witnesses; no reuse. Original cue boundary preserved.",
+      "authoritative": false,
+      "canRenderAsReading": false
+    },
+    {
+      "cueId": "AO.SM.C0168",
+      "latin": "Qui prídie, quam pro nostra omniúmque salúte paterétur, hoc est, hódie, accépit panem in sanctas ac venerábiles manus suas,",
+      "pt": "O qual, na véspera de padecer pela nossa salvação e pela de todos, isto é, hoje, tomou o pão nas suas santas e veneráveis mãos,",
+      "status": "UNAPPROVED_LATIN_DERIVED_DRAFT",
+      "source": {
+        "nativeBlob": "7700b12e80f86e7a4238822f21172fb27048a944",
+        "preparedBlob": "88fee943bab458bb10098d956217a1b3bdf9c267"
+      },
+      "note": "1962 native substitution. Historical Portuguese file has wrong-language or non-equivalent witnesses; no reuse. Original cue boundary preserved.",
+      "authoritative": false,
+      "canRenderAsReading": false
+    }
+  ],
+  "seasonal": [
+    {
+      "key": "COMMUNICANTES_COMMON",
+      "cueIds": [
+        "AO.SM.C0157",
+        "AO.SM.C0158",
+        "AO.SM.C0159",
+        "AO.SM.C0160"
+      ],
+      "source": "prefaces",
+      "lines": [
+        {
+          "line": 108,
+          "raw": "v. Unidos na mesma comunhão, honramos a memória, em primeiro lugar, da gloriosa sempre Virgem Maria, Mãe de Deus e Senhor nosso Jesus Cristo, e também de S. José, o Esposo da mesma Virgem,"
+        }
+      ],
+      "status": "PARTIAL_VARIANT_WITNESS",
+      "note": "Combine with Ordinary 295–299 only after alignment; terminal Amen unresolved; canonical selector owns applicability.",
+      "runtimeAllowed": false,
+      "reviewStatus": "HELD_CANON_SELECTION_AND_BOUNDARY"
+    },
+    {
+      "key": "COMMUNICANTES_NATIVITY",
+      "cueIds": [
+        "AO.SM.C0157",
+        "AO.SM.C0158",
+        "AO.SM.C0159",
+        "AO.SM.C0160"
+      ],
+      "source": "prefaces",
+      "lines": [
+        {
+          "line": 111,
+          "raw": "v. Unidos na mesma comunhão, e celebrando o dia sacratíssimo em que a intemerata virgindade da bem-aventurada Maria deu à luz deste mundo o Salvador, veneramos a memória, em primeiro lugar, da mesma gloriosa sempre Virgem, Mãe de Deus e Senhor nosso Jesus Cristo, e também de S. José, o Esposo da mesma Virgem,"
+        }
+      ],
+      "status": "PARTIAL_VARIANT_WITNESS",
+      "note": "Combine with Ordinary 295–299 only after alignment; terminal Amen unresolved; canonical selector owns applicability.",
+      "runtimeAllowed": false,
+      "reviewStatus": "HELD_CANON_SELECTION_AND_BOUNDARY"
+    },
+    {
+      "key": "COMMUNICANTES_EPIPHANY",
+      "cueIds": [
+        "AO.SM.C0157",
+        "AO.SM.C0158",
+        "AO.SM.C0159",
+        "AO.SM.C0160"
+      ],
+      "source": "prefaces",
+      "lines": [
+        {
+          "line": 115,
+          "raw": "v. Unidos na mesma comunhão e celebando o dia sacratíssimo em que o vosso Filho Unigénito, co-eterno convosco na vossa glória, apareceu de modo visível na realidade do nosso corpo de carne, veneramos a memória, em primeiro lugar, da gloriosa sempre Virgem Maria, Mãe de Deus e Senhor nosso Jesus Cristo, e também de S. José, o Esposo da mesma Virgem,"
+        }
+      ],
+      "status": "PARTIAL_VARIANT_WITNESS",
+      "note": "Combine with Ordinary 295–299 only after alignment; terminal Amen unresolved; canonical selector owns applicability.",
+      "runtimeAllowed": false,
+      "reviewStatus": "HELD_CANON_SELECTION_AND_BOUNDARY"
+    },
+    {
+      "key": "COMMUNICANTES_EASTER",
+      "cueIds": [
+        "AO.SM.C0157",
+        "AO.SM.C0158",
+        "AO.SM.C0159",
+        "AO.SM.C0160"
+      ],
+      "source": "prefaces",
+      "lines": [
+        {
+          "line": 118,
+          "raw": "v. Unidos na mesma comunhão e celebrando o dia sacratíssimo da ressurreição de Nosso Senhor Jesus Cristo segundo a carne, veneramos a memória, em primeiro lugar, da gloriosa sempre Virgem Maria, Mãe de Deus e Senhor nosso Jesus Cristo, e também de S. José, o Esposo da mesma Virgem,"
+        }
+      ],
+      "status": "PARTIAL_VARIANT_WITNESS",
+      "note": "Combine with Ordinary 295–299 only after alignment; terminal Amen unresolved; canonical selector owns applicability.",
+      "runtimeAllowed": false,
+      "reviewStatus": "HELD_CANON_SELECTION_AND_BOUNDARY"
+    },
+    {
+      "key": "COMMUNICANTES_ASCENSION",
+      "cueIds": [
+        "AO.SM.C0157",
+        "AO.SM.C0158",
+        "AO.SM.C0159",
+        "AO.SM.C0160"
+      ],
+      "source": "prefaces",
+      "lines": [
+        {
+          "line": 122,
+          "raw": "v. Unidos na mesma comunhão e celebrando o dia sacratíssimo em que o vosso Filho Unigénito colocou à vossa direita, na glória, a nossa frágil natureza humana unida à sua Divindade, veneramos a memória, em primeiro lugar, da gloriosa sempre Virgem Maria, Mãe de Deus e Senhor nosso Jesus Cristo, e também de S. José, o Esposo da mesma Virgem,"
+        }
+      ],
+      "status": "PARTIAL_VARIANT_WITNESS",
+      "note": "Combine with Ordinary 295–299 only after alignment; terminal Amen unresolved; canonical selector owns applicability.",
+      "runtimeAllowed": false,
+      "reviewStatus": "HELD_CANON_SELECTION_AND_BOUNDARY"
+    },
+    {
+      "key": "COMMUNICANTES_PENTECOST",
+      "cueIds": [
+        "AO.SM.C0157",
+        "AO.SM.C0158",
+        "AO.SM.C0159",
+        "AO.SM.C0160"
+      ],
+      "source": "prefaces",
+      "lines": [
+        {
+          "line": 125,
+          "raw": "v. Unidos na mesma comunhão e celebrando o dia sacratíssimo em que o Espírito Santo apareceu aos Apóstolos em inumeráveis línguas de fogo, veneramos a memória, em primeiro lugar, da gloriosa sempre Virgem Maria, Mãe de Deus e Senhor nosso Jesus Cristo, e também de S. José, o Esposo da mesma Virgem,"
+        }
+      ],
+      "status": "PARTIAL_VARIANT_WITNESS",
+      "note": "Combine with Ordinary 295–299 only after alignment; terminal Amen unresolved; canonical selector owns applicability.",
+      "runtimeAllowed": false,
+      "reviewStatus": "HELD_CANON_SELECTION_AND_BOUNDARY"
+    },
+    {
+      "key": "HANC_IGITUR_REGENERATED",
+      "cueIds": [
+        "AO.SM.C0161"
+      ],
+      "source": "prefaces",
+      "lines": [
+        {
+          "line": 105,
+          "raw": "também por aqueles que Vos dignastes regenerar pela água e pelo Espírito Santo, concedendo-lhes a remissão de todos os pecados,"
+        }
+      ],
+      "status": "INSERTION_WITNESS",
+      "note": "Selection from existing resolved Mass; never infer dates from source rubrics.",
+      "runtimeAllowed": false,
+      "reviewStatus": "HELD_CANON_SELECTION_AND_BOUNDARY"
+    }
+  ],
+  "holyThursdayDismissal": "HELD_FOLLOWING_RITE_SELECTION",
+  "releaseHolds": [
+    "NO_FULL_REQUIEM_READER_REPLAY",
+    "SEASONAL_CANON_SELECTOR_NOT_RECOVERED",
+    "INDEPENDENT_EDITORIAL_REVIEW",
+    "SOURCE_RIGHTS_UNVERIFIED",
+    "BROWSER_NOT_QUALIFIED"
+  ]
+}

@@ -1,0 +1,371 @@
+{
+  "schema": "AO_PT_006V_QUALIFICATION_V1",
+  "status": "REVIEW_ONLY",
+  "execution": "Isolated execution of exact retained native Requiem and Holy Thursday selectors and the native All Souls identity/overlay prefix (not its async Proper resolver); All Souls inputs reproduce pinned original test contracts; Holy Thursday uses retained prepared Proper/date.",
+  "assertionsPassed": 386,
+  "assertionsFailed": 0,
+  "scenarios": 44,
+  "expectedRejections": 10,
+  "scenarioCounts": {
+    "REQUIEM": 16,
+    "HOLY_THURSDAY": 4,
+    "NO_VARIANT_SELECTED": 24
+  },
+  "uniquePortugueseDrafts": 7,
+  "provisionalDismissalWitnesses": 2,
+  "seasonalHeld": 7,
+  "results": [
+    {
+      "label": "all-souls-1",
+      "form": "LOW",
+      "rite": "REQUIEM",
+      "sourcePath": "Sancti/11-02m1",
+      "textCount": 5,
+      "omittedCueCount": 21
+    },
+    {
+      "label": "wrong-all-souls-source-1",
+      "form": "LOW",
+      "rite": "NO_VARIANT_SELECTED",
+      "sourcePath": "Sancti/11-02m2",
+      "textCount": 0,
+      "omittedCueCount": 0
+    },
+    {
+      "label": "all-souls-2",
+      "form": "LOW",
+      "rite": "REQUIEM",
+      "sourcePath": "Sancti/11-02m2",
+      "textCount": 5,
+      "omittedCueCount": 21
+    },
+    {
+      "label": "wrong-all-souls-source-2",
+      "form": "LOW",
+      "rite": "NO_VARIANT_SELECTED",
+      "sourcePath": "Sancti/11-02m3",
+      "textCount": 0,
+      "omittedCueCount": 0
+    },
+    {
+      "label": "all-souls-3",
+      "form": "LOW",
+      "rite": "REQUIEM",
+      "sourcePath": "Sancti/11-02m3",
+      "textCount": 5,
+      "omittedCueCount": 21
+    },
+    {
+      "label": "wrong-all-souls-source-3",
+      "form": "LOW",
+      "rite": "NO_VARIANT_SELECTED",
+      "sourcePath": "Sancti/11-02m1",
+      "textCount": 0,
+      "omittedCueCount": 0
+    },
+    {
+      "label": "explicit-requiem",
+      "form": "LOW",
+      "rite": "REQUIEM",
+      "sourcePath": null,
+      "textCount": 5,
+      "omittedCueCount": 21
+    },
+    {
+      "label": "date-alone",
+      "form": "LOW",
+      "rite": "NO_VARIANT_SELECTED",
+      "sourcePath": "Tempora/Pent23-0",
+      "textCount": 0,
+      "omittedCueCount": 0
+    },
+    {
+      "label": "path-alone",
+      "form": "LOW",
+      "rite": "NO_VARIANT_SELECTED",
+      "sourcePath": "Sancti/11-02m1",
+      "textCount": 0,
+      "omittedCueCount": 0
+    },
+    {
+      "label": "retained-holy-thursday",
+      "form": "LOW",
+      "rite": "HOLY_THURSDAY",
+      "sourcePath": "Tempora/Quad6-4r",
+      "textCount": 4,
+      "omittedCueCount": 0
+    },
+    {
+      "label": "older-holy-thursday-source",
+      "form": "LOW",
+      "rite": "NO_VARIANT_SELECTED",
+      "sourcePath": "Tempora/Quad6-4",
+      "textCount": 0,
+      "omittedCueCount": 0
+    },
+    {
+      "label": "all-souls-1",
+      "form": "MISSA_CANTATA_SIMPLE",
+      "rite": "REQUIEM",
+      "sourcePath": "Sancti/11-02m1",
+      "textCount": 5,
+      "omittedCueCount": 21
+    },
+    {
+      "label": "wrong-all-souls-source-1",
+      "form": "MISSA_CANTATA_SIMPLE",
+      "rite": "NO_VARIANT_SELECTED",
+      "sourcePath": "Sancti/11-02m2",
+      "textCount": 0,
+      "omittedCueCount": 0
+    },
+    {
+      "label": "all-souls-2",
+      "form": "MISSA_CANTATA_SIMPLE",
+      "rite": "REQUIEM",
+      "sourcePath": "Sancti/11-02m2",
+      "textCount": 5,
+      "omittedCueCount": 21
+    },
+    {
+      "label": "wrong-all-souls-source-2",
+      "form": "MISSA_CANTATA_SIMPLE",
+      "rite": "NO_VARIANT_SELECTED",
+      "sourcePath": "Sancti/11-02m3",
+      "textCount": 0,
+      "omittedCueCount": 0
+    },
+    {
+      "label": "all-souls-3",
+      "form": "MISSA_CANTATA_SIMPLE",
+      "rite": "REQUIEM",
+      "sourcePath": "Sancti/11-02m3",
+      "textCount": 5,
+      "omittedCueCount": 21
+    },
+    {
+      "label": "wrong-all-souls-source-3",
+      "form": "MISSA_CANTATA_SIMPLE",
+      "rite": "NO_VARIANT_SELECTED",
+      "sourcePath": "Sancti/11-02m1",
+      "textCount": 0,
+      "omittedCueCount": 0
+    },
+    {
+      "label": "explicit-requiem",
+      "form": "MISSA_CANTATA_SIMPLE",
+      "rite": "REQUIEM",
+      "sourcePath": null,
+      "textCount": 5,
+      "omittedCueCount": 21
+    },
+    {
+      "label": "date-alone",
+      "form": "MISSA_CANTATA_SIMPLE",
+      "rite": "NO_VARIANT_SELECTED",
+      "sourcePath": "Tempora/Pent23-0",
+      "textCount": 0,
+      "omittedCueCount": 0
+    },
+    {
+      "label": "path-alone",
+      "form": "MISSA_CANTATA_SIMPLE",
+      "rite": "NO_VARIANT_SELECTED",
+      "sourcePath": "Sancti/11-02m1",
+      "textCount": 0,
+      "omittedCueCount": 0
+    },
+    {
+      "label": "retained-holy-thursday",
+      "form": "MISSA_CANTATA_SIMPLE",
+      "rite": "HOLY_THURSDAY",
+      "sourcePath": "Tempora/Quad6-4r",
+      "textCount": 4,
+      "omittedCueCount": 0
+    },
+    {
+      "label": "older-holy-thursday-source",
+      "form": "MISSA_CANTATA_SIMPLE",
+      "rite": "NO_VARIANT_SELECTED",
+      "sourcePath": "Tempora/Quad6-4",
+      "textCount": 0,
+      "omittedCueCount": 0
+    },
+    {
+      "label": "all-souls-1",
+      "form": "MISSA_CANTATA_INCENSE",
+      "rite": "REQUIEM",
+      "sourcePath": "Sancti/11-02m1",
+      "textCount": 5,
+      "omittedCueCount": 21
+    },
+    {
+      "label": "wrong-all-souls-source-1",
+      "form": "MISSA_CANTATA_INCENSE",
+      "rite": "NO_VARIANT_SELECTED",
+      "sourcePath": "Sancti/11-02m2",
+      "textCount": 0,
+      "omittedCueCount": 0
+    },
+    {
+      "label": "all-souls-2",
+      "form": "MISSA_CANTATA_INCENSE",
+      "rite": "REQUIEM",
+      "sourcePath": "Sancti/11-02m2",
+      "textCount": 5,
+      "omittedCueCount": 21
+    },
+    {
+      "label": "wrong-all-souls-source-2",
+      "form": "MISSA_CANTATA_INCENSE",
+      "rite": "NO_VARIANT_SELECTED",
+      "sourcePath": "Sancti/11-02m3",
+      "textCount": 0,
+      "omittedCueCount": 0
+    },
+    {
+      "label": "all-souls-3",
+      "form": "MISSA_CANTATA_INCENSE",
+      "rite": "REQUIEM",
+      "sourcePath": "Sancti/11-02m3",
+      "textCount": 5,
+      "omittedCueCount": 21
+    },
+    {
+      "label": "wrong-all-souls-source-3",
+      "form": "MISSA_CANTATA_INCENSE",
+      "rite": "NO_VARIANT_SELECTED",
+      "sourcePath": "Sancti/11-02m1",
+      "textCount": 0,
+      "omittedCueCount": 0
+    },
+    {
+      "label": "explicit-requiem",
+      "form": "MISSA_CANTATA_INCENSE",
+      "rite": "REQUIEM",
+      "sourcePath": null,
+      "textCount": 5,
+      "omittedCueCount": 21
+    },
+    {
+      "label": "date-alone",
+      "form": "MISSA_CANTATA_INCENSE",
+      "rite": "NO_VARIANT_SELECTED",
+      "sourcePath": "Tempora/Pent23-0",
+      "textCount": 0,
+      "omittedCueCount": 0
+    },
+    {
+      "label": "path-alone",
+      "form": "MISSA_CANTATA_INCENSE",
+      "rite": "NO_VARIANT_SELECTED",
+      "sourcePath": "Sancti/11-02m1",
+      "textCount": 0,
+      "omittedCueCount": 0
+    },
+    {
+      "label": "retained-holy-thursday",
+      "form": "MISSA_CANTATA_INCENSE",
+      "rite": "HOLY_THURSDAY",
+      "sourcePath": "Tempora/Quad6-4r",
+      "textCount": 4,
+      "omittedCueCount": 0
+    },
+    {
+      "label": "older-holy-thursday-source",
+      "form": "MISSA_CANTATA_INCENSE",
+      "rite": "NO_VARIANT_SELECTED",
+      "sourcePath": "Tempora/Quad6-4",
+      "textCount": 0,
+      "omittedCueCount": 0
+    },
+    {
+      "label": "all-souls-1",
+      "form": "SOLEMN",
+      "rite": "REQUIEM",
+      "sourcePath": "Sancti/11-02m1",
+      "textCount": 5,
+      "omittedCueCount": 21
+    },
+    {
+      "label": "wrong-all-souls-source-1",
+      "form": "SOLEMN",
+      "rite": "NO_VARIANT_SELECTED",
+      "sourcePath": "Sancti/11-02m2",
+      "textCount": 0,
+      "omittedCueCount": 0
+    },
+    {
+      "label": "all-souls-2",
+      "form": "SOLEMN",
+      "rite": "REQUIEM",
+      "sourcePath": "Sancti/11-02m2",
+      "textCount": 5,
+      "omittedCueCount": 21
+    },
+    {
+      "label": "wrong-all-souls-source-2",
+      "form": "SOLEMN",
+      "rite": "NO_VARIANT_SELECTED",
+      "sourcePath": "Sancti/11-02m3",
+      "textCount": 0,
+      "omittedCueCount": 0
+    },
+    {
+      "label": "all-souls-3",
+      "form": "SOLEMN",
+      "rite": "REQUIEM",
+      "sourcePath": "Sancti/11-02m3",
+      "textCount": 5,
+      "omittedCueCount": 21
+    },
+    {
+      "label": "wrong-all-souls-source-3",
+      "form": "SOLEMN",
+      "rite": "NO_VARIANT_SELECTED",
+      "sourcePath": "Sancti/11-02m1",
+      "textCount": 0,
+      "omittedCueCount": 0
+    },
+    {
+      "label": "explicit-requiem",
+      "form": "SOLEMN",
+      "rite": "REQUIEM",
+      "sourcePath": null,
+      "textCount": 5,
+      "omittedCueCount": 21
+    },
+    {
+      "label": "date-alone",
+      "form": "SOLEMN",
+      "rite": "NO_VARIANT_SELECTED",
+      "sourcePath": "Tempora/Pent23-0",
+      "textCount": 0,
+      "omittedCueCount": 0
+    },
+    {
+      "label": "path-alone",
+      "form": "SOLEMN",
+      "rite": "NO_VARIANT_SELECTED",
+      "sourcePath": "Sancti/11-02m1",
+      "textCount": 0,
+      "omittedCueCount": 0
+    },
+    {
+      "label": "retained-holy-thursday",
+      "form": "SOLEMN",
+      "rite": "HOLY_THURSDAY",
+      "sourcePath": "Tempora/Quad6-4r",
+      "textCount": 4,
+      "omittedCueCount": 0
+    },
+    {
+      "label": "older-holy-thursday-source",
+      "form": "SOLEMN",
+      "rite": "NO_VARIANT_SELECTED",
+      "sourcePath": "Tempora/Quad6-4",
+      "textCount": 0,
+      "omittedCueCount": 0
+    }
+  ]
+}

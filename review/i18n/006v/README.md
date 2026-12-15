@@ -1,0 +1,7 @@
+# AO-I18N-006V — Native variant selection review
+
+Executed retained native Requiem and Holy Thursday source selectors plus the exact All Souls identity/overlay function prefix. All Souls scenarios reproduce the original pinned tests' three Mass identities; they are selector fixtures, not recovered complete Propers or native rendered cards. Holy Thursday uses the retained prepared 2027-03-25 Proper/date. Native actions are evidence of source rules, not observed events; incensation substitution applies only if the native reader selects the incensed form. No following-action or complete reader execution. No production activation.
+
+Three Agnus Dei drafts restore plural peccata (historic witness uses singular pecado); two Requiem dismissal witnesses retained; four Holy Thursday Latin-derived drafts preserve native cue boundaries, including C0157 ending and C0168 comma. Seven partial seasonal witnesses remain held: the native seasonal selection and segmentation were not recovered. Paschal/Benedicamus dismissal and Holy Thursday following-rite selection not qualified here. All drafts and witnesses remain unapproved. Trusted committed manifests only, no arbitrary manifest authentication.
+
+Qualification: 386 assertions, 44 selector scenarios and 10 expected rejections. Native original source files unchanged; no full Requiem reader replay, browser or textual approval. Next: recover native all-three All Souls Propers, execute full LIVE/Missal model, and qualify seasonal Canon authority.
