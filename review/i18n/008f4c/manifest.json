@@ -1,0 +1,71 @@
+{
+  "phase": "008F4C",
+  "productionApproved": false,
+  "baselineSha256": "97c3e3e9e5572f2f2fec461b4a7cce845873762ce10149a863239fb8ca85c00c",
+  "candidate": {
+    "name": "Ad-Orientem-AO-I18N-008F4C-review.zip",
+    "sha256": "c3ad6494b24a5cc714cd988eb46d87ce16cf00ecaf303e270efa01ab68ee7ebe",
+    "bytes": 43965505
+  },
+  "kit": {
+    "name": "AO-I18N-008F4C-intercessions-kit.zip",
+    "sha256": "be1ba43a2b2f3b572b2c76a8ccd7e6a45ba03259897ba4f474b34c7caac491e4",
+    "bytes": 10758
+  },
+  "coverage": {
+    "intentions": 9,
+    "invitationAndCollectTexts": 18,
+    "intercessionCards": 27,
+    "intercessionPauses": 9,
+    "openingPositions": 12,
+    "passionPositions": 101,
+    "crossBoundary": 1,
+    "totalPositions": 141
+  },
+  "source": {
+    "latinBlob": "42304b04375b189a573eba0dc0dd1cfc985864a0",
+    "lines": [
+      81,
+      158
+    ],
+    "selectedVariantLines": [
+      143,
+      149
+    ],
+    "excludedOlderVariantLines": [
+      141,
+      147
+    ],
+    "lineChecks": 18,
+    "method": "FNV-1a UTF-16 comparison after stripping V. marker and trimming; not cryptographic equality or edition resolver certification."
+  },
+  "qualification": {
+    "nodeVersion": "22.16.0",
+    "modelAndText": 11718,
+    "integrityAndUI": 1025,
+    "total": 12743,
+    "failed": 0,
+    "scenarios": 4,
+    "visits": 564,
+    "offlineInventory": 502,
+    "archiveZipIntegrity": "passed",
+    "browser": "not executed",
+    "serviceWorkerRuntime": "not executed",
+    "resolver": "not executed"
+  },
+  "archive": {
+    "unchanged": 554,
+    "modified": 4,
+    "added": 1,
+    "removed": 0,
+    "hashes": {
+      "good-friday-opening.html": "0861f84718ec3388a5c9802dd38f00e343b36244e289718fac4b9232d185a8ed",
+      "offline-worker.js": "dda876ddc982f1f37ae405ceb0ac6fb24d25519bd0d8c2a9c654cdcf9e02058c",
+      "src/pray/good-friday-sequence-ui.mjs": "c93f9e7243a6c980b793ec282dcce3d14afc74ccd2b589cee339c988de9b20c1",
+      "src/pray/good-friday-sequence.mjs": "448707143166499c9c50e5daaa12bcee5182aaa6667c4674ac7e37a37132ad78",
+      "src/pray/intercessions-data.mjs": "cc4ed6203794914ae5a7773fb87b01f427d225faf8362b5824cd9b1690d04c9a"
+    }
+  },
+  "scope": "Continuous review-only opening, John Passion and solemn intercessions. Original provisional Polish drafts. Nine explicit manual pauses and 27 posture-based cards; no timer. Manually selected rubrica 1960 variant, not independent edition approval. N. papal token and vacancy branch unresolved. Role and vestment instructions documented, not active native cues. John local-source import remains required. Four end-to-end model scenarios with fixture readiness, no actual browser sessions. Cross boundary placeholder only. Native engine, active Schola, rights and independent linguistic approval remain outstanding. GitHub manifest only; full patch and tests in kit.",
+  "next": "008F4D: unveiling and adoration of Cross, three Ecce lignum invitations and distinct manual kneeling intervals, then Improperia and conditional communal adoration."
+}
