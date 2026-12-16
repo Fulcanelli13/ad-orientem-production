@@ -1,0 +1,47 @@
+{
+  "schema": "AO_E34_GF_INTERCESSION_RECENSION_V1",
+  "sourceBlob": "42304b04375b189a573eba0dc0dd1cfc985864a0",
+  "sourceRevision": "126a07f91ede04664108abb6fb20ace3f4de14b9",
+  "productionApproved": false,
+  "releaseAuthorized": false,
+  "nativeSelection": null,
+  "status": "HOLD_ORIGINAL_1962_PRINTED_COLLATION_AND_DEPLOYMENT_POLICY",
+  "witnesses": [
+    {
+      "lines": [
+        141,
+        147
+      ],
+      "classification": "OLDER_FORM_CONTAINING_PREFORM_1959_WORDING",
+      "note": "Not the original printed 1962 invitation as-is; retain historical source without alteration."
+    },
+    {
+      "lines": [
+        143,
+        149
+      ],
+      "classification": "2008_SUBSTITUTED_FORM",
+      "note": "Matches the formula promulgated under Benedict XVI, not original printed 1962 text; upstream label 'rubrica 1960' is misleading."
+    }
+  ],
+  "commonLines": [
+    144,
+    145,
+    146,
+    150
+  ],
+  "evidence": [
+    {
+      "url": "https://press.vatican.va/roman_curia/secretariat_state/2008/documents/rc_seg-st_20080204_nota-missale-romanum_en.html",
+      "date": "2008-02-04",
+      "authority": "Holy See Secretariat of State",
+      "finding": "Orders substitution of the prayer in the 1962 Roman Missal; confirms the later variant is 2008."
+    },
+    {
+      "url": "https://laportelatine.org/?p=17843",
+      "authority": "Secondary historical comparison",
+      "finding": "Distinguishes John XXIII's 1959 correction and the 1962 form from the earlier form and the 2008 substitution; does not replace collation with a printed Missal."
+    }
+  ],
+  "action": "Keep E33's eight held records unchanged. Obtain printed 1962 witness and record the original historical formula separately from the later authoritative substitution; decide liturgical-use profile explicitly before runtime admission."
+}
