@@ -1,0 +1,18 @@
+{
+  "schema": "AO_ES_REVIEW_PATCH_V1",
+  "readerBlob": "75dfd2e4f446c32f0a7534ab8499f15a4997e9b3",
+  "readerPath": "app/src/mass/mass-reader.js",
+  "modulePath": "app/src/mass/es-stabilization-review.mjs",
+  "replacements": [
+    {
+      "from": "import {gospelRefFromLatin, catenaCovers} from \"../scripture/catena-coverage.js\"; /* v1.3A */",
+      "to": "import {gospelRefFromLatin, catenaCovers} from \"../scripture/catena-coverage.js\"; /* v1.3A */\nimport {spanishStabilizationReview} from \"./es-stabilization-review.mjs\";"
+    },
+    {
+      "from": "${x.units.map(u=>simple?simpleUnitHTML(u,pm,gm):unitHTML(u,pm,gm)).join(\"\")}${simple?\"\":cat}</section>",
+      "to": "${x.units.map(u=>simple?simpleUnitHTML(u,pm,gm):unitHTML(u,pm,gm)).join(\"\")}${spanishStabilizationReview({proper:P,block:x,enabled:Q.aoMassPreview===\"es\",lang:S.lang,printing:S.print,schola:!!S.scholaFocus,votive:!!S.votive})}${simple?\"\":cat}</section>"
+    }
+  ],
+  "reviewFlag": "aoMassPreview=es",
+  "productionApproved": false
+}
