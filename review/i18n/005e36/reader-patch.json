@@ -1,0 +1,45 @@
+{
+  "schema": "AO_ES_REVIEW_PATCH_V5",
+  "readerBlob": "f68e8fe93cab28e6528376a186d0bbf1d65c6e0e",
+  "previousReaderBlob": "fa6c9e07739aa899341f67d901c3199f3fdafeaa",
+  "readerPath": "app/src/mass/mass-reader.js",
+  "modules": [
+    {
+      "source": "review/i18n/005e29/es-stabilization-review.mjs",
+      "target": "app/src/mass/es-stabilization-review.mjs",
+      "blob": "45e56abb15144e47446c32531f88336f4dd2e2b4"
+    },
+    {
+      "source": "review/i18n/005e30/es-lent-review.mjs",
+      "target": "app/src/mass/es-lent-review.mjs",
+      "blob": "1eacc5ca57f867941afd707801fc3108d081218d"
+    },
+    {
+      "source": "review/i18n/005e31/es-palm-review.mjs",
+      "target": "app/src/mass/es-palm-review.mjs",
+      "blob": "c99fb1946978d261fddb3ed6e79028806343a966"
+    },
+    {
+      "source": "review/i18n/005e32/es-palm-supplement.mjs",
+      "target": "app/src/mass/es-palm-supplement.mjs",
+      "blob": "fcef521c5984d7b5e9e37adef85d3a52f794d52f"
+    },
+    {
+      "source": "review/i18n/005e36/es-easter-review.mjs",
+      "target": "app/src/mass/es-easter-review.mjs",
+      "blob": "4c39ed9cc29f9af7ecea82df31275c5bbc09cc24"
+    }
+  ],
+  "replacements": [
+    {
+      "from": "import {gospelRefFromLatin, catenaCovers} from \"../scripture/catena-coverage.js\"; /* v1.3A */",
+      "to": "import {gospelRefFromLatin, catenaCovers} from \"../scripture/catena-coverage.js\"; /* v1.3A */\nimport {spanishEasterReview} from \"./es-easter-review.mjs\";"
+    },
+    {
+      "from": "${x.units.map(u=>simple?simpleUnitHTML(u,pm,gm):unitHTML(u,pm,gm)).join(\"\")}${simple?\"\":cat}</section>",
+      "to": "${x.units.map(u=>simple?simpleUnitHTML(u,pm,gm):unitHTML(u,pm,gm)).join(\"\")}${spanishEasterReview({proper:P,block:x,enabled:Q.aoMassPreview===\"es\",lang:S.lang,printing:S.print,schola:!!S.scholaFocus,votive:!!S.votive})}${simple?\"\":cat}</section>"
+    }
+  ],
+  "reviewFlag": "aoMassPreview=es",
+  "productionApproved": false
+}
