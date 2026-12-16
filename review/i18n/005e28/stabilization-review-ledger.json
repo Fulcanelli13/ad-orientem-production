@@ -1,0 +1,2610 @@
+{
+  "schema": "AO_ES_STABILIZATION_REVIEW_V1",
+  "productionApproved": false,
+  "releaseAuthorized": false,
+  "sourceWitnessBlob": "211dad14cc22b904c7b20fe78cf25688d64a23b5",
+  "sourceRevision": "126a07f91ede04664108abb6fb20ace3f4de14b9",
+  "nativeRepo": "Fulcanelli13/ad-orientem",
+  "nativeRef": "fix/v1.3.1-stabilization-20261215",
+  "contexts": [
+    {
+      "date": "2027-02-07",
+      "blob": "f6690538b849272287a0bc74756564801ae60c70",
+      "path": "app/src/mass/propers/2027-02-07.json",
+      "sourcePath": "Tempora/Quadp3-0",
+      "fi": 0,
+      "showGloria": false,
+      "showCredo": true,
+      "riteProfile": "ordinary_mass"
+    },
+    {
+      "date": "2027-02-10",
+      "blob": "3360320ba4c19af3ab4e756b3e519cdf6dd51e7d",
+      "path": "app/src/mass/propers/2027-02-10.json",
+      "sourcePath": "Tempora/Quadp3-3",
+      "fi": 0,
+      "showGloria": false,
+      "showCredo": false,
+      "riteProfile": "ordinary_mass"
+    },
+    {
+      "date": "2027-02-14",
+      "blob": "a11adc84dd5f7f6ab75c38949f5aef25e107bc8d",
+      "path": "app/src/mass/propers/2027-02-14.json",
+      "sourcePath": "Tempora/Quad1-0",
+      "fi": 0,
+      "showGloria": false,
+      "showCredo": true,
+      "riteProfile": "ordinary_mass"
+    }
+  ],
+  "rows": [
+    {
+      "date": "2027-02-07",
+      "sourcePath": "Tempora/Quadp3-0",
+      "slot": "INTROIT",
+      "id": "INTROIT.1",
+      "la": "Ps 30:3-4\n℣. Esto mihi in Deum protectórem, et in locum refúgii, ut salvum me fácias: quóniam firmaméntum meum et refúgium meum es tu: et propter nomen tuum dux mihi eris, et enútries me.\nPs 30:2\nIn te, Dómine, sperávi, non confúndar in ætérnum: in justítia tua líbera me et éripe me.\nGlória Patri, et Fílio, et Spirítui Sancto. Sicut erat in princípio, et nunc, et semper, et in sǽcula sæculórum. Amen.\n℣. Esto mihi in Deum protectórem, et in locum refúgii, ut salvum me fácias: quóniam firmaméntum meum et refúgium meum es tu: et propter nomen tuum dux mihi eris, et enútries me.",
+      "forms": {
+        "LOW": {
+          "kind": "TEXT",
+          "speaker": null,
+          "group": null
+        },
+        "SUNG": {
+          "kind": "TEXT",
+          "speaker": null,
+          "group": null
+        }
+      },
+      "laSource": {
+        "path": "web/www/missa/Latin/Tempora/Quadp3-0.txt",
+        "blob": "ba4351128591379e04108d4a32d16ccc7ce15bb1",
+        "key": "Introitus",
+        "lines": [
+          20,
+          21,
+          22,
+          23,
+          24,
+          25
+        ],
+        "text": "Ps 30:3-4\n℣. Esto mihi in Deum protectórem, et in locum refúgii, ut salvum me fácias: quóniam firmaméntum meum et refúgium meum es tu: et propter nomen tuum dux mihi eris, et enútries me.\nPs 30:2\nIn te, Dómine, sperávi, non confúndar in ætérnum: in justítia tua líbera me et éripe me.\nGlória Patri, et Fílio, et Spirítui Sancto. Sicut erat in princípio, et nunc, et semper, et in sǽcula sæculórum. Amen.\n℣. Esto mihi in Deum protectórem, et in locum refúgii, ut salvum me fácias: quóniam firmaméntum meum et refúgium meum es tu: et propter nomen tuum dux mihi eris, et enútries me."
+      },
+      "esSource": {
+        "path": "web/www/missa/Espanol/Tempora/Quadp3-0.txt",
+        "blob": "4f2c7feb408cf42b72a85d313771c1a3e291674b",
+        "key": "Introitus",
+        "lines": [
+          5,
+          6,
+          7,
+          8,
+          9,
+          10
+        ]
+      },
+      "es": "Ps 30:3-4\n℣. Sé para mí un Dios protector y un lugar de refugio, para salvarme; porque Tú eres mi fortaleza y mi asilo; y por Tu Nombre me guiarás y me sustentaré.\nPs 30:2\nOh Señor, en Ti tengo puesta mi esperanza: no quede yo para siempre confundido: sálvame, pues eres justo, y líbrame.\nGloria al Padre, al Hijo, y al Espíritu Santo. Como era en el principio, ahora y siempre, por los siglos de los siglos. Amén.\n℣. Sé para mí un Dios protector y un lugar de refugio, para salvarme; porque Tú eres mi fortaleza y mi asilo; y por Tu Nombre me guiarás y me sustentaré.",
+      "status": "SOURCE_CANDIDATE",
+      "latinMatch": true,
+      "runtimeAllowed": false
+    },
+    {
+      "date": "2027-02-07",
+      "sourcePath": "Tempora/Quadp3-0",
+      "slot": "COLLECT_SET",
+      "id": "COLLECT_SET.1",
+      "la": "Preces nostras, quǽsumus, Dómine, cleménter exáudi: atque, a peccatórum vínculis absolútos, ab omni nos adversitáte custódi.\nPer Dóminum nostrum Iesum Christum, Fílium tuum: Qui tecum vivit et regnat in unitáte Spíritus Sancti, Deus, per ómnia sǽcula sæculórum.",
+      "forms": {
+        "LOW": {
+          "kind": "TEXT",
+          "speaker": "PRIEST",
+          "group": 1
+        },
+        "SUNG": {
+          "kind": "TEXT",
+          "speaker": "PRIEST",
+          "group": 1
+        }
+      },
+      "laSource": {
+        "path": "web/www/missa/Latin/Tempora/Quadp3-0.txt",
+        "blob": "ba4351128591379e04108d4a32d16ccc7ce15bb1",
+        "key": "Oratio",
+        "lines": [
+          28,
+          29
+        ],
+        "text": "Preces nostras, quǽsumus, Dómine, cleménter exáudi: atque, a peccatórum vínculis absolútos, ab omni nos adversitáte custódi.\nPer Dóminum nostrum Jesum Christum, Fílium tuum: qui tecum vivit et regnat in unitáte Spíritus Sancti Deus, per ómnia sǽcula sæculórum."
+      },
+      "esSource": {
+        "path": "web/www/missa/Espanol/Tempora/Quadp3-0.txt",
+        "blob": "4f2c7feb408cf42b72a85d313771c1a3e291674b",
+        "key": "Oratio",
+        "lines": [
+          13,
+          14
+        ]
+      },
+      "es": "Escucha, te rogamos, Señor, nuestras súplicas según tu misericordia, y, libres de los lazos de nuestros pecados, presérvanos de toda adversidad.\nPor nuestro Señor Jesucristo, tu Hijo, que vive y reina contigo en la unidad del Espíritu Santo, Dios, por todos los siglos de los siglos.",
+      "status": "SOURCE_CANDIDATE",
+      "latinMatch": true,
+      "runtimeAllowed": false
+    },
+    {
+      "date": "2027-02-07",
+      "sourcePath": "Tempora/Quadp3-0",
+      "slot": "EPISTLE_OR_LESSON",
+      "id": "EPISTLE_OR_LESSON.1",
+      "la": "Léctio Epístolæ beáti Pauli Apóstoli ad Corinthios\n1 Cor 13:1-13\nFratres: Si linguis hóminum loquar et Angelórum, caritátem autem non hábeam, factus sum velut æs sonans aut cýmbalum tínniens. Et si habúero prophetíam, et nóverim mystéria ómnia et omnem sciéntiam: et si habúero omnem fidem, ita ut montes tránsferam, caritátem autem non habúero, nihil sum. Et si distribúero in cibos páuperum omnes facultátes meas, et si tradídero corpus meum, ita ut árdeam, caritátem autem non habuero, nihil mihi prodest. Cáritas patiens est, benígna est: cáritas non æmulátur, non agit pérperam, non inflátur, non est ambitiósa, non quærit quæ sua sunt, non irritátur, non cógitat malum, non gaudet super iniquitáte, congáudet autem veritáti: ómnia suffert, ómnia credit, ómnia sperat, ómnia sústinet. Cáritas numquam éxcidit: sive prophétiæ evacuabúntur, sive linguæ cessábunt, sive sciéntia destruétur. Ex parte enim cognóscimus, et ex parte prophetámus. Cum autem vénerit quod perféctum est, evacuábitur quod ex parte est. Cum essem párvulus, loquébar ut párvulus, sapiébam ut párvulus, cogitábam ut párvulus. Quando autem factus sum vir, evacuávi quæ erant párvuli. Vidémus nunc per spéculum in ænígmate: tunc autem fácie ad fáciem. Nunc cognósco ex parte: tunc autem cognóscam, sicut et cógnitus sum. Nunc autem manent fides, spes, cáritas, tria hæc: major autem horum est cáritas.",
+      "forms": {
+        "LOW": {
+          "kind": "TEXT",
+          "speaker": null,
+          "group": null
+        },
+        "SUNG": {
+          "kind": "TEXT",
+          "speaker": null,
+          "group": null
+        }
+      },
+      "laSource": {
+        "path": "web/www/missa/Latin/Tempora/Quadp3-0.txt",
+        "blob": "ba4351128591379e04108d4a32d16ccc7ce15bb1",
+        "key": "Lectio",
+        "lines": [
+          32,
+          33,
+          34
+        ],
+        "text": "Léctio Epístolæ beáti Pauli Apóstoli ad Corinthios\n1 Cor 13:1-13\nFratres: Si linguis hóminum loquar et Angelórum, caritátem autem non hábeam, factus sum velut æs sonans aut cýmbalum tínniens. Et si habúero prophetíam, et nóverim mystéria ómnia et omnem sciéntiam: et si habúero omnem fidem, ita ut montes tránsferam, caritátem autem non habúero, nihil sum. Et si distribúero in cibos páuperum omnes facultátes meas, et si tradídero corpus meum, ita ut árdeam, caritátem autem non habuero, nihil mihi prodest. Cáritas patiens est, benígna est: cáritas non æmulátur, non agit pérperam, non inflátur, non est ambitiósa, non quærit quæ sua sunt, non irritátur, non cógitat malum, non gaudet super iniquitáte, congáudet autem veritáti: ómnia suffert, ómnia credit, ómnia sperat, ómnia sústinet. Cáritas numquam éxcidit: sive prophétiæ evacuabúntur, sive linguæ cessábunt, sive sciéntia destruétur. Ex parte enim cognóscimus, et ex parte prophetámus. Cum autem vénerit quod perféctum est, evacuábitur quod ex parte est. Cum essem párvulus, loquébar ut párvulus, sapiébam ut párvulus, cogitábam ut párvulus. Quando autem factus sum vir, evacuávi quæ erant párvuli. Vidémus nunc per spéculum in ænígmate: tunc autem fácie ad fáciem. Nunc cognósco ex parte: tunc autem cognóscam, sicut et cógnitus sum. Nunc autem manent fides, spes, cáritas, tria hæc: major autem horum est cáritas."
+      },
+      "esSource": {
+        "path": "web/www/missa/Espanol/Tempora/Quadp3-0.txt",
+        "blob": "4f2c7feb408cf42b72a85d313771c1a3e291674b",
+        "key": "Lectio",
+        "lines": [
+          17,
+          18,
+          19
+        ]
+      },
+      "es": null,
+      "status": "READING_EDITION_HELD",
+      "latinMatch": true,
+      "runtimeAllowed": false
+    },
+    {
+      "date": "2027-02-07",
+      "sourcePath": "Tempora/Quadp3-0",
+      "slot": "GRADUAL",
+      "id": "GRADUAL.1",
+      "la": "Ps 76:15; 76:16\nTu es Deus qui facis mirabília solus: notam fecísti in géntibus virtútem tuam.\n℣. Liberásti in bráchio tuo pópulum tuum, fílios Israël et Joseph.",
+      "forms": {
+        "LOW": {
+          "kind": "TEXT",
+          "speaker": null,
+          "group": null
+        },
+        "SUNG": {
+          "kind": "TEXT",
+          "speaker": null,
+          "group": null
+        }
+      },
+      "laSource": {
+        "path": "web/www/missa/Latin/Tempora/Quadp3-0.txt",
+        "blob": "ba4351128591379e04108d4a32d16ccc7ce15bb1",
+        "key": "Graduale",
+        "lines": [
+          37,
+          38,
+          39
+        ],
+        "text": "Ps 76:15; 76:16\nTu es Deus qui facis mirabília solus: notam fecísti in géntibus virtútem tuam.\n℣. Liberásti in bráchio tuo pópulum tuum, fílios Israël et Joseph."
+      },
+      "esSource": {
+        "path": "web/www/missa/Espanol/Tempora/Quadp3-0.txt",
+        "blob": "4f2c7feb408cf42b72a85d313771c1a3e291674b",
+        "key": "Graduale",
+        "lines": [
+          22,
+          23,
+          24
+        ]
+      },
+      "es": "Ps 76:15-16\nTú eres el Dios que obra prodigios; hiciste conocer a los pueblos tu poder.\n℣. Con tu brazo libraste a tu pueblo, a los hijos de Jacob y José.",
+      "status": "SOURCE_CANDIDATE",
+      "latinMatch": true,
+      "runtimeAllowed": false
+    },
+    {
+      "date": "2027-02-07",
+      "sourcePath": "Tempora/Quadp3-0",
+      "slot": "ALLELUIA_TRACT_SEQUENCE",
+      "id": "ALLELUIA_TRACT_SEQUENCE.1",
+      "la": "Ps 99:1-2\nJubiláte Deo, omnis terra: servíte Dómino in lætítia,\n℣. Intráte in conspéctu ejus in exsultatióne: scitóte, quod Dóminus ipse est Deus.\n℣. Ipse fecit nos, et non ipsi nos: nos autem pópulus ejus, et oves páscuæ ejus.",
+      "forms": {
+        "LOW": {
+          "kind": "TEXT",
+          "speaker": null,
+          "group": null
+        },
+        "SUNG": {
+          "kind": "TEXT",
+          "speaker": null,
+          "group": null
+        }
+      },
+      "laSource": {
+        "path": "web/www/missa/Latin/Tempora/Quadp3-0.txt",
+        "blob": "ba4351128591379e04108d4a32d16ccc7ce15bb1",
+        "key": "Graduale",
+        "lines": [
+          42,
+          43,
+          44,
+          45
+        ],
+        "text": "Ps 99:1-2\nJubiláte Deo, omnis terra: servíte Dómino in lætítia,\n℣. Intráte in conspéctu ejus in exsultatióne: scitóte, quod Dóminus ipse est Deus.\n℣. Ipse fecit nos, et non ipsi nos: nos autem pópulus ejus, et oves páscuæ ejus."
+      },
+      "esSource": {
+        "path": "web/www/missa/Espanol/Tempora/Quadp3-0.txt",
+        "blob": "4f2c7feb408cf42b72a85d313771c1a3e291674b",
+        "key": "Graduale",
+        "lines": [
+          27,
+          28,
+          29,
+          30
+        ]
+      },
+      "es": "Ps 99:1-2\nMoradores todos de la tierra, canten con júbilo las alabanzas de Dios: sirvan al Señor con alegría.\n℣. Vengan llenos de alborozo a presentarse ante su acatamiento. Tengan entendido que el Señor es el único Dios.\n℣. Él es el que nos hizo, y no nosotros mismos. Pueblo suyo somos, y ovejas de su aprisco.",
+      "status": "SOURCE_CANDIDATE",
+      "latinMatch": true,
+      "runtimeAllowed": false
+    },
+    {
+      "date": "2027-02-07",
+      "sourcePath": "Tempora/Quadp3-0",
+      "slot": "GOSPEL",
+      "id": "GOSPEL.1",
+      "la": "Sequéntia ✠ sancti Evangélii secúndum Lucam\nLuc 18:31-43\nIn illo témpore: Assúmpsit Jesus duódecim, et ait illis: Ecce, ascéndimus Jerosólymam, et consummabúntur ómnia, quæ scripta sunt per Prophétas de Fílio hominis. Tradétur enim Géntibus, et illudétur, et flagellábitur, et conspuétur: et postquam flagelláverint, occídent eum, et tértia die resúrget. Et ipsi nihil horum intellexérunt, et erat verbum istud abscónditum ab eis, et non intellegébant quæ dicebántur. Factum est autem, cum appropinquáret Jéricho, cæcus quidam sedébat secus viam, mendícans. Et cum audíret turbam prætereúntem, interrogábat, quid hoc esset. Dixérunt autem ei, quod Jesus Nazarénus transíret. Et clamávit, dicens: Jesu, fili David, miserére mei. Et qui præíbant, increpábant eum, ut tacéret. Ipse vero multo magis clamábat: Fili David, miserére mei. Stans autem Jesus, jussit illum addúci ad se. Et cum appropinquásset, interrogávit illum, dicens: Quid tibi vis fáciam? At ille dixit: Dómine, ut vídeam. Et Jesus dixit illi: Réspice, fides tua te salvum fecit. Et conféstim vidit, et sequebátur illum, magníficans Deum. Et omnis plebs ut vidit, dedit laudem Deo.",
+      "forms": {
+        "LOW": {
+          "kind": "TEXT",
+          "speaker": null,
+          "group": null
+        },
+        "SUNG": {
+          "kind": "TEXT",
+          "speaker": null,
+          "group": null
+        }
+      },
+      "laSource": {
+        "path": "web/www/missa/Latin/Tempora/Quadp3-0.txt",
+        "blob": "ba4351128591379e04108d4a32d16ccc7ce15bb1",
+        "key": "Evangelium",
+        "lines": [
+          53,
+          54,
+          55
+        ],
+        "text": "Sequéntia ✠ sancti Evangélii secúndum Lucam\nLuc 18:31-43\nIn illo témpore: Assúmpsit Jesus duódecim, et ait illis: Ecce, ascéndimus Jerosólymam, et consummabúntur ómnia, quæ scripta sunt per Prophétas de Fílio hominis. Tradétur enim Géntibus, et illudétur, et flagellábitur, et conspuétur: et postquam flagelláverint, occídent eum, et tértia die resúrget. Et ipsi nihil horum intellexérunt, et erat verbum istud abscónditum ab eis, et non intellegébant quæ dicebántur. Factum est autem, cum appropinquáret Jéricho, cæcus quidam sedébat secus viam, mendícans. Et cum audíret turbam prætereúntem, interrogábat, quid hoc esset. Dixérunt autem ei, quod Jesus Nazarénus transíret. Et clamávit, dicens: Jesu, fili David, miserére mei. Et qui præíbant, increpábant eum, ut tacéret. Ipse vero multo magis clamábat: Fili David, miserére mei. Stans autem Jesus, jussit illum addúci ad se. Et cum appropinquásset, interrogávit illum, dicens: Quid tibi vis fáciam? At ille dixit: Dómine, ut vídeam. Et Jesus dixit illi: Réspice, fides tua te salvum fecit. Et conféstim vidit, et sequebátur illum, magníficans Deum. Et omnis plebs ut vidit, dedit laudem Deo."
+      },
+      "esSource": {
+        "path": "web/www/missa/Espanol/Tempora/Quadp3-0.txt",
+        "blob": "4f2c7feb408cf42b72a85d313771c1a3e291674b",
+        "key": "Evangelium",
+        "lines": [
+          38,
+          39,
+          40
+        ]
+      },
+      "es": null,
+      "status": "READING_EDITION_HELD",
+      "latinMatch": true,
+      "runtimeAllowed": false
+    },
+    {
+      "date": "2027-02-07",
+      "sourcePath": "Tempora/Quadp3-0",
+      "slot": "OFFERTORY",
+      "id": "OFFERTORY.1",
+      "la": "Ps 118:12-13\nBenedíctus es, Dómine, doce me justificatiónes tuas: in lábiis meis pronuntiávi ómnia judícia oris tui.",
+      "forms": {
+        "LOW": {
+          "kind": "TEXT",
+          "speaker": null,
+          "group": null
+        },
+        "SUNG": {
+          "kind": "TEXT",
+          "speaker": null,
+          "group": null
+        }
+      },
+      "laSource": {
+        "path": "web/www/missa/Latin/Tempora/Quadp3-0.txt",
+        "blob": "ba4351128591379e04108d4a32d16ccc7ce15bb1",
+        "key": "Offertorium",
+        "lines": [
+          58,
+          59
+        ],
+        "text": "Ps 118:12-13\nBenedíctus es, Dómine, doce me justificatiónes tuas: in lábiis meis pronuntiávi ómnia judícia oris tui."
+      },
+      "esSource": {
+        "path": "web/www/missa/Espanol/Tempora/Quadp3-0.txt",
+        "blob": "4f2c7feb408cf42b72a85d313771c1a3e291674b",
+        "key": "Offertorium",
+        "lines": [
+          43,
+          44
+        ]
+      },
+      "es": "Ps 118:12-13\nBendito eres Tú, Señor; enséñame tus preceptos: con mis labios he pronunciado todos los oráculos que han salido de tu boca.",
+      "status": "SOURCE_CANDIDATE",
+      "latinMatch": true,
+      "runtimeAllowed": false
+    },
+    {
+      "date": "2027-02-07",
+      "sourcePath": "Tempora/Quadp3-0",
+      "slot": "SECRET_SET",
+      "id": "SECRET_SET.1",
+      "la": "Hæc hóstia, Dómine, quǽsumus, emúndet nostra delícta: et, ad sacrifícium celebrándum, subditórum tibi córpora mentésque sanctíficet.\nPer Dóminum nostrum Iesum Christum, Fílium tuum: Qui tecum vivit et regnat in unitáte Spíritus Sancti, Deus,",
+      "forms": {
+        "LOW": {
+          "kind": "TEXT",
+          "speaker": "PRIEST",
+          "group": 1
+        },
+        "SUNG": {
+          "kind": "TEXT",
+          "speaker": "PRIEST",
+          "group": 1
+        }
+      },
+      "laSource": {
+        "path": "web/www/missa/Latin/Tempora/Epi3-0.txt",
+        "blob": "a1c27338ee6b8678f1bdb3bc956857723c3e7e29",
+        "key": "Secreta",
+        "lines": [
+          46,
+          47
+        ],
+        "text": "Hæc hóstia, Dómine, quǽsumus, emúndet nostra delícta: et, ad sacrifícium celebrándum, subditórum tibi córpora mentésque sanctíficet.\nPer Dóminum nostrum Jesum Christum, Fílium tuum: qui tecum vivit et regnat in unitáte Spíritus Sancti Deus,"
+      },
+      "esSource": {
+        "path": "web/www/missa/Espanol/Tempora/Quadp3-0.txt",
+        "blob": "4f2c7feb408cf42b72a85d313771c1a3e291674b",
+        "key": "Secreta",
+        "lines": [
+          47,
+          48
+        ]
+      },
+      "es": "Haz, Señor, que esta Hostia borre nuestros pecados, y santifique los cuerpos y espíritus de tus servidores para celebrar dignamente este sacrificio.\nPor nuestro Señor Jesucristo, tu Hijo, que vive y reina contigo en la unidad del Espíritu Santo, Dios,",
+      "status": "SOURCE_CANDIDATE",
+      "latinMatch": true,
+      "runtimeAllowed": false
+    },
+    {
+      "date": "2027-02-07",
+      "sourcePath": "Tempora/Quadp3-0",
+      "slot": "PREFACE",
+      "id": "PREFACE.1",
+      "la": "Vere dignum et justum est, æquum et salutáre, nos tibi semper et ubíque grátias ágere: Dómine sancte, Pater omnípotens, ætérne Deus: Qui cum unigénito Fílio tuo et Spíritu Sancto unus es Deus, unus es Dóminus: non in uníus singularitáte persónæ, sed in uníus Trinitáte substántiæ. Quod enim de tua glória, revelánte te, crédimus, hoc de Fílio tuo, hoc de Spíritu Sancto sine differéntia discretiónis sentímus. Ut in confessióne veræ sempiternǽque Deitátis, et in persónis propríetas, et in esséntia únitas, et in majestáte adorétur æquálitas. Quam laudant Angeli atque Archángeli, Chérubim quoque ac Séraphim: qui non cessant clamáre cotídie, una voce dicéntes:",
+      "forms": {
+        "LOW": {
+          "kind": "TEXT",
+          "speaker": null,
+          "group": null
+        },
+        "SUNG": {
+          "kind": "TEXT",
+          "speaker": null,
+          "group": null
+        }
+      },
+      "laSource": {
+        "path": "web/www/missa/Latin/Ordo/Prefationes.txt",
+        "blob": "607d4f170d72a889c1cdf329a6c501ff8b38b380",
+        "key": "Trinitate",
+        "lines": [
+          53
+        ],
+        "text": "℣. Vere dignum et justum est, æquum et salutáre, nos tibi semper et ubíque grátias ágere: Dómine sancte, Pater omnípotens, ætérne Deus: Qui cum unigénito Fílio tuo et Spíritu Sancto unus es Deus, unus es Dóminus: non in uníus singularitáte persónæ, sed in uníus Trinitáte substántiæ. Quod enim de tua glória, revelánte te, crédimus, hoc de Fílio tuo, hoc de Spíritu Sancto sine differéntia discretiónis sentímus. Ut in confessióne veræ sempiternǽque Deitátis, et in persónis propríetas, et in esséntia únitas, et in majestáte adorétur æquálitas. Quam laudant Angeli atque Archángeli, Chérubim quoque ac Séraphim: qui non cessant clamáre cotídie, una voce dicéntes:"
+      },
+      "esSource": {
+        "path": "web/www/missa/Espanol/Ordo/Prefationes.txt",
+        "blob": "2eb82176943fb95ee054bff5e2a992ea5d6c31d6",
+        "key": "Trinitate",
+        "lines": [
+          49
+        ]
+      },
+      "es": "℣. Verdaderamente es digno, justo, equitativo y saludable que, en todo tiempo y lugar, os demos gracias, Señor Santo, Padre Todopoderoso, Dios Eterno. A Vos que, con vuestro Hijo Unigénito y con el Espíritu Santo, sois un solo Dios, un solo Señor; no que haya en Vos una sola Persona, sino tres Personas en una sola substancia. Porque todo lo que, por haberlo Vos revelado, creemos de vuestra gloria, lo creemos igualmente de vuestro Hijo y del Espíritu Santo, sin diferencia ni distinción alguna. Pues creyendo y confesando una sola, eterna y verdadera Divinidad, adoramos también la propiedad de las Personas, la unidad en la esencia y la igualdad en la Majestad. A la cual alaban los Ángeles y los Arcángeles, los Querubines y los Serafines, que no cesan de cantar, diciendo todos a una voz:",
+      "status": "SOURCE_CANDIDATE",
+      "latinMatch": true,
+      "runtimeAllowed": false
+    },
+    {
+      "date": "2027-02-07",
+      "sourcePath": "Tempora/Quadp3-0",
+      "slot": "COMMUNION",
+      "id": "COMMUNION.1",
+      "la": "Ps 77:29-30\nManducavérunt, et saturári sunt nimis, et desidérium eórum áttulit eis Dóminus: non sunt fraudáti a desidério suo.",
+      "forms": {
+        "LOW": {
+          "kind": "TEXT",
+          "speaker": null,
+          "group": null
+        },
+        "SUNG": {
+          "kind": "TEXT",
+          "speaker": null,
+          "group": null
+        }
+      },
+      "laSource": {
+        "path": "web/www/missa/Latin/Tempora/Quadp3-0.txt",
+        "blob": "ba4351128591379e04108d4a32d16ccc7ce15bb1",
+        "key": "Communio",
+        "lines": [
+          65,
+          66
+        ],
+        "text": "Ps 77:29-30\nManducavérunt, et saturári sunt nimis, et desidérium eórum áttulit eis Dóminus: non sunt fraudáti a desidério suo."
+      },
+      "esSource": {
+        "path": "web/www/missa/Espanol/Tempora/Quadp3-0.txt",
+        "blob": "4f2c7feb408cf42b72a85d313771c1a3e291674b",
+        "key": "Communio",
+        "lines": [
+          51,
+          52
+        ]
+      },
+      "es": "Ps 77:29-30\nComieron y se hartaron; les concedió el Señor su deseo; no quedaron frustrados sus anhelos.",
+      "status": "SOURCE_CANDIDATE",
+      "latinMatch": true,
+      "runtimeAllowed": false
+    },
+    {
+      "date": "2027-02-07",
+      "sourcePath": "Tempora/Quadp3-0",
+      "slot": "POSTCOMMUNION_SET",
+      "id": "POSTCOMMUNION_SET.1",
+      "la": "Quǽsumus, omnípotens Deus: ut, qui coeléstia aliménta percépimus, per hæc contra ómnia adversa muniámur.\nPer Dóminum nostrum Iesum Christum, Fílium tuum: Qui tecum vivit et regnat in unitáte Spíritus Sancti, Deus, per ómnia sǽcula sæculórum.",
+      "forms": {
+        "LOW": {
+          "kind": "TEXT",
+          "speaker": "PRIEST",
+          "group": 1
+        },
+        "SUNG": {
+          "kind": "TEXT",
+          "speaker": "PRIEST",
+          "group": 1
+        }
+      },
+      "laSource": {
+        "path": "web/www/missa/Latin/Tempora/Quadp3-0.txt",
+        "blob": "ba4351128591379e04108d4a32d16ccc7ce15bb1",
+        "key": "Postcommunio",
+        "lines": [
+          69,
+          70
+        ],
+        "text": "Quǽsumus, omnípotens Deus: ut, qui coeléstia aliménta percépimus, per hæc contra ómnia adversa muniámur.\nPer Dóminum nostrum Jesum Christum, Fílium tuum: qui tecum vivit et regnat in unitáte Spíritus Sancti Deus, per ómnia sǽcula sæculórum."
+      },
+      "esSource": {
+        "path": "web/www/missa/Espanol/Tempora/Quadp3-0.txt",
+        "blob": "4f2c7feb408cf42b72a85d313771c1a3e291674b",
+        "key": "Postcommunio",
+        "lines": [
+          55,
+          56
+        ]
+      },
+      "es": "Te rogamos, Dios Todopoderoso, hagas que, habiendo recibido el alimento celestial, éste nos fortifique contra toda adversidad.\nPor nuestro Señor Jesucristo, tu Hijo, que vive y reina contigo en la unidad del Espíritu Santo, Dios, por todos los siglos de los siglos.",
+      "status": "SOURCE_CANDIDATE",
+      "latinMatch": true,
+      "runtimeAllowed": false
+    },
+    {
+      "date": "2027-02-10",
+      "sourcePath": "Tempora/Quadp3-3",
+      "slot": "INTROIT",
+      "id": "INTROIT.1",
+      "la": "Sap 11:24 11:25; 11:27\n℣. Miseréris ómnium, Dómine, et nihil odísti eórum quæ fecísti, dissímulans peccáta hóminum propter pæniténtiam et parcens illis: quia tu es Dóminus, Deus noster\nPs 56:2\nMiserére mei, Deus, miserére mei: quóniam in te confídit ánima mea.\nGlória Patri, et Fílio, et Spirítui Sancto. Sicut erat in princípio, et nunc, et semper, et in sǽcula sæculórum. Amen.\n℣. Miseréris ómnium, Dómine, et nihil odísti eórum quæ fecísti, dissímulans peccáta hóminum propter pæniténtiam et parcens illis: quia tu es Dóminus, Deus noster",
+      "forms": {
+        "LOW": {
+          "kind": "TEXT",
+          "speaker": null,
+          "group": null
+        },
+        "SUNG": {
+          "kind": "TEXT",
+          "speaker": null,
+          "group": null
+        }
+      },
+      "laSource": {
+        "path": "web/www/missa/Latin/Tempora/Quadp3-3.txt",
+        "blob": "b011e027b3c96e8b6e94fc75d545b06ee24a78c2",
+        "key": "Introitus",
+        "lines": [
+          85,
+          86,
+          87,
+          88,
+          89,
+          90
+        ],
+        "text": "Sap 11:24 11:25; 11:27\n℣. Miseréris ómnium, Dómine, et nihil odísti eórum quæ fecísti, dissímulans peccáta hóminum propter pæniténtiam et parcens illis: quia tu es Dóminus, Deus noster\nPs 56:2\nMiserére mei, Deus, miserére mei: quóniam in te confídit ánima mea.\nGlória Patri, et Fílio, et Spirítui Sancto. Sicut erat in princípio, et nunc, et semper, et in sǽcula sæculórum. Amen.\n℣. Miseréris ómnium, Dómine, et nihil odísti eórum quæ fecísti, dissímulans peccáta hóminum propter pæniténtiam et parcens illis: quia tu es Dóminus, Deus noster"
+      },
+      "esSource": {
+        "path": "web/www/missa/Espanol/Tempora/Quadp3-3.txt",
+        "blob": "1f605645f781eee566d0d2b091bd664deb9e7f91",
+        "key": "Introitus",
+        "lines": [
+          67,
+          68,
+          69,
+          70,
+          71,
+          72
+        ]
+      },
+      "es": "Sab 11:24-25, 27\n℣. De todos, Señor, te compadeces, y nada aborreces de lo que creaste, disimulando los pecados de los hombres y perdonándoselos en atención a su penitencia; porque Tú eres el Señor, Dios nuestro.\nPs 56:2\nCompadécete de mí, oh Dios, compadécete de mí: porque en Ti confía mi alma.\nGloria al Padre, al Hijo, y al Espíritu Santo. Como era en el principio, ahora y siempre, por los siglos de los siglos. Amén.\n℣. De todos, Señor, te compadeces, y nada aborreces de lo que creaste, disimulando los pecados de los hombres y perdonándoselos en atención a su penitencia; porque Tú eres el Señor, Dios nuestro.",
+      "status": "SOURCE_CANDIDATE",
+      "latinMatch": true,
+      "runtimeAllowed": false
+    },
+    {
+      "date": "2027-02-10",
+      "sourcePath": "Tempora/Quadp3-3",
+      "slot": "COLLECT_SET",
+      "id": "COLLECT_SET.1",
+      "la": "Præsta, Dómine, fidélibus tuis: ut jejuniórum veneránda sollémnia, et cóngrua pietáte suscípiant, et secúra devotióne percúrrant.\nPer Dóminum nostrum Iesum Christum, Fílium tuum: Qui tecum vivit et regnat in unitáte Spíritus Sancti, Deus, per ómnia sǽcula sæculórum.",
+      "forms": {
+        "LOW": {
+          "kind": "TEXT",
+          "speaker": "PRIEST",
+          "group": 1
+        },
+        "SUNG": {
+          "kind": "TEXT",
+          "speaker": "PRIEST",
+          "group": 1
+        }
+      },
+      "laSource": {
+        "path": "web/www/missa/Latin/Tempora/Quadp3-3.txt",
+        "blob": "b011e027b3c96e8b6e94fc75d545b06ee24a78c2",
+        "key": "Oratio",
+        "lines": [
+          93,
+          94
+        ],
+        "text": "Præsta, Dómine, fidélibus tuis: ut jejuniórum veneránda sollémnia, et cóngrua pietáte suscípiant, et secúra devotióne percúrrant.\nPer Dóminum nostrum Jesum Christum, Fílium tuum: qui tecum vivit et regnat in unitáte Spíritus Sancti Deus, per ómnia sǽcula sæculórum."
+      },
+      "esSource": {
+        "path": "web/www/missa/Espanol/Tempora/Quadp3-3.txt",
+        "blob": "1f605645f781eee566d0d2b091bd664deb9e7f91",
+        "key": "Oratio",
+        "lines": [
+          75,
+          76
+        ]
+      },
+      "es": "Concede, Señor, a tus fieles, la gracia de empezar con piedad sincera la venerable solemnidad de los santos ayunos y de observarlos hasta el fin con una constante devoción.\nPor nuestro Señor Jesucristo, tu Hijo, que vive y reina contigo en la unidad del Espíritu Santo, Dios, por todos los siglos de los siglos.",
+      "status": "SOURCE_CANDIDATE",
+      "latinMatch": true,
+      "runtimeAllowed": false
+    },
+    {
+      "date": "2027-02-10",
+      "sourcePath": "Tempora/Quadp3-3",
+      "slot": "EPISTLE_OR_LESSON",
+      "id": "EPISTLE_OR_LESSON.1",
+      "la": "Léctio Joélis Prophétæ\nJoël 2:12-19\nHæc dicit Dóminus: Convertímini ad me in toto corde vestro, in jejúnio, et in fletu, et in planctu. Et scíndite corda vestra, et non vestiménta vestra, et convertímini ad Dóminum, Deum vestrum: quia benígnus et miséricors est, pátiens, et multæ misericórdiæ, et præstábilis super malítia. Quis scit, si convertátur, et ignóscat, et relínquat post se benedictiónem, sacrifícium et libámen Dómino, Deo vestro? Cánite tuba in Sion, sanctificáte jejúnium, vocáte coetum, congregáte pópulum, sanctificáte ecclésiam, coadunáte senes, congregáte parvulos et sugéntes úbera: egrediátur sponsus de cubíli suo, et sponsa de thálamo suo. Inter vestíbulum et altare plorábunt sacerdótes minístri Dómini, et dicent: Parce, Dómine, parce pópulo tuo: et ne des hereditátem tuam in oppróbrium, ut dominéntur eis natiónes. Quare dicunt in pópulis: Ubi est Deus eórum? Zelátus est Dóminus terram suam, et pepércit pópulo suo. Et respóndit Dóminus, et dixit populo suo: Ecce, ego mittam vobis fruméntum et vinum et óleum, et replebímini eis: et non dabo vos ultra oppróbrium in géntibus: dicit Dóminus omnípotens.",
+      "forms": {
+        "LOW": {
+          "kind": "TEXT",
+          "speaker": null,
+          "group": null
+        },
+        "SUNG": {
+          "kind": "TEXT",
+          "speaker": null,
+          "group": null
+        }
+      },
+      "laSource": {
+        "path": "web/www/missa/Latin/Tempora/Quadp3-3.txt",
+        "blob": "b011e027b3c96e8b6e94fc75d545b06ee24a78c2",
+        "key": "Lectio",
+        "lines": [
+          97,
+          98,
+          99
+        ],
+        "text": "Léctio Joélis Prophétæ\nJoël 2:12-19\nHæc dicit Dóminus: Convertímini ad me in toto corde vestro, in jejúnio, et in fletu, et in planctu. Et scíndite corda vestra, et non vestiménta vestra, et convertímini ad Dóminum, Deum vestrum: quia benígnus et miséricors est, pátiens, et multæ misericórdiæ, et præstábilis super malítia. Quis scit, si convertátur, et ignóscat, et relínquat post se benedictiónem, sacrifícium et libámen Dómino, Deo vestro? Cánite tuba in Sion, sanctificáte jejúnium, vocáte coetum, congregáte pópulum, sanctificáte ecclésiam, coadunáte senes, congregáte parvulos et sugéntes úbera: egrediátur sponsus de cubíli suo, et sponsa de thálamo suo. Inter vestíbulum et altare plorábunt sacerdótes minístri Dómini, et dicent: Parce, Dómine, parce pópulo tuo: et ne des hereditátem tuam in oppróbrium, ut dominéntur eis natiónes. Quare dicunt in pópulis: Ubi est Deus eórum? Zelátus est Dóminus terram suam, et pepércit pópulo suo. Et respóndit Dóminus, et dixit populo suo: Ecce, ego mittam vobis fruméntum et vinum et óleum, et replebímini eis: et non dabo vos ultra oppróbrium in géntibus: dicit Dóminus omnípotens."
+      },
+      "esSource": {
+        "path": "web/www/missa/Espanol/Tempora/Quadp3-3.txt",
+        "blob": "1f605645f781eee566d0d2b091bd664deb9e7f91",
+        "key": "Lectio",
+        "lines": [
+          79,
+          80,
+          81
+        ]
+      },
+      "es": null,
+      "status": "READING_EDITION_HELD",
+      "latinMatch": true,
+      "runtimeAllowed": false
+    },
+    {
+      "date": "2027-02-10",
+      "sourcePath": "Tempora/Quadp3-3",
+      "slot": "GRADUAL",
+      "id": "GRADUAL.1",
+      "la": "Ps 56:2; 56:4\nMiserére mei, Deus, miserére mei: quóniam in te confídit ánima mea.\n℣. Misit de coelo, et liberávit me, dedit in oppróbrium conculcántes me.",
+      "forms": {
+        "LOW": {
+          "kind": "TEXT",
+          "speaker": null,
+          "group": null
+        },
+        "SUNG": {
+          "kind": "TEXT",
+          "speaker": null,
+          "group": null
+        }
+      },
+      "laSource": {
+        "path": "web/www/missa/Latin/Tempora/Quadp3-3.txt",
+        "blob": "b011e027b3c96e8b6e94fc75d545b06ee24a78c2",
+        "key": "Graduale",
+        "lines": [
+          102,
+          103,
+          104
+        ],
+        "text": "Ps 56:2; 56:4\nMiserére mei, Deus, miserére mei: quóniam in te confídit ánima mea.\n℣. Misit de coelo, et liberávit me, dedit in oppróbrium conculcántes me."
+      },
+      "esSource": {
+        "path": "web/www/missa/Espanol/Tempora/Quadp3-3.txt",
+        "blob": "1f605645f781eee566d0d2b091bd664deb9e7f91",
+        "key": "Graduale",
+        "lines": [
+          84,
+          85,
+          86
+        ]
+      },
+      "es": "Ps 56:2, 4\nCompadécete de mi, oh Dios, compadécete de mí; porque en Ti confía mi alma.\n℣. Envió del cielo su socorro y me libró: cubrió de oprobio a los que me pisoteaban.",
+      "status": "SOURCE_CANDIDATE",
+      "latinMatch": true,
+      "runtimeAllowed": false
+    },
+    {
+      "date": "2027-02-10",
+      "sourcePath": "Tempora/Quadp3-3",
+      "slot": "ALLELUIA_TRACT_SEQUENCE",
+      "id": "ALLELUIA_TRACT_SEQUENCE.1",
+      "la": "Ps 102:10\nDómine, non secúndum peccáta nostra, quæ fécimus nos: neque secúndum iniquitátes nostras retríbuas nobis.\nPs 78:8-9\nDómine, ne memíneris iniquitátum nostrarum antiquarum: cito antícipent nos misericórdiæ tuæ, quia páuperes facti sumus nimis.",
+      "forms": {
+        "LOW": {
+          "kind": "TEXT",
+          "speaker": null,
+          "group": null
+        },
+        "SUNG": {
+          "kind": "TEXT",
+          "speaker": null,
+          "group": null
+        }
+      },
+      "laSource": {
+        "path": "web/www/missa/Latin/Tempora/Quadp3-3.txt",
+        "blob": "b011e027b3c96e8b6e94fc75d545b06ee24a78c2",
+        "key": "Graduale",
+        "lines": [
+          107,
+          108,
+          109,
+          110
+        ],
+        "text": "Ps 102:10\nDómine, non secúndum peccáta nostra, quæ fécimus nos: neque secúndum iniquitátes nostras retríbuas nobis.\nPs 78:8-9\nDómine, ne memíneris iniquitátum nostrarum antiquarum: cito antícipent nos misericórdiæ tuæ, quia páuperes facti sumus nimis."
+      },
+      "esSource": {
+        "path": "web/www/missa/Espanol/Tempora/Quadp3-3.txt",
+        "blob": "1f605645f781eee566d0d2b091bd664deb9e7f91",
+        "key": "Graduale",
+        "lines": [
+          89,
+          90,
+          91,
+          92
+        ]
+      },
+      "es": "Ps 102:10\nNo nos trates, Señor, como lo merecemos por los pecados que hemos cometido, ni nos castigues con arreglo a nuestras iniquidades.\nPs 78:8-9\nNo te acuerdes, Señor, de nuestras culpas pasadas, sino adelántate Tú en seguida con tu misericordia, por que hemos quedado empobrecidos hasta el extremo.",
+      "status": "SOURCE_CANDIDATE",
+      "latinMatch": true,
+      "runtimeAllowed": false
+    },
+    {
+      "date": "2027-02-10",
+      "sourcePath": "Tempora/Quadp3-3",
+      "slot": "GOSPEL",
+      "id": "GOSPEL.1",
+      "la": "Sequéntia ✠ sancti Evangélii secúndum Matthǽum.\nMatt 6:16-21\nIn illo témpore: Dixit Jesus discípulis suis: Cum jejunátis, nolíte fíeri, sicut hypócritæ, tristes. Extérminant enim fácies suas, ut appáreant homínibus jejunántes. Amen, dico vobis, quia recepérunt mercédem suam. Tu autem, cum jejúnas, unge caput tuum, et fáciem tuam lava, ne videáris homínibus jejúnans, sed Patri tuo, qui est in abscóndito: et Pater tuus, qui videt in abscóndito, reddet tibi. Nolíte thesaurizáre vobis thesáuros in terra: ubi ærúgo et tínea demolítur: et ubi fures effódiunt et furántur. Thesaurizáte autem vobis thesáuros in coelo: ubi neque ærúgo neque tínea demolítur; et ubi fures non effódiunt nec furántur. Ubi enim est thesáurus tuus, ibi est et cor tuum.",
+      "forms": {
+        "LOW": {
+          "kind": "TEXT",
+          "speaker": null,
+          "group": null
+        },
+        "SUNG": {
+          "kind": "TEXT",
+          "speaker": null,
+          "group": null
+        }
+      },
+      "laSource": {
+        "path": "web/www/missa/Latin/Tempora/Quadp3-3.txt",
+        "blob": "b011e027b3c96e8b6e94fc75d545b06ee24a78c2",
+        "key": "Evangelium",
+        "lines": [
+          114,
+          115,
+          116
+        ],
+        "text": "Sequéntia ✠ sancti Evangélii secúndum Matthǽum.\nMatt 6:16-21\nIn illo témpore: Dixit Jesus discípulis suis: Cum jejunátis, nolíte fíeri, sicut hypócritæ, tristes. Extérminant enim fácies suas, ut appáreant homínibus jejunántes. Amen, dico vobis, quia recepérunt mercédem suam. Tu autem, cum jejúnas, unge caput tuum, et fáciem tuam lava, ne videáris homínibus jejúnans, sed Patri tuo, qui est in abscóndito: et Pater tuus, qui videt in abscóndito, reddet tibi. Nolíte thesaurizáre vobis thesáuros in terra: ubi ærúgo et tínea demolítur: et ubi fures effódiunt et furántur. Thesaurizáte autem vobis thesáuros in coelo: ubi neque ærúgo neque tínea demolítur; et ubi fures non effódiunt nec furántur. Ubi enim est thesáurus tuus, ibi est et cor tuum."
+      },
+      "esSource": {
+        "path": "web/www/missa/Espanol/Tempora/Quadp3-3.txt",
+        "blob": "1f605645f781eee566d0d2b091bd664deb9e7f91",
+        "key": "Evangelium",
+        "lines": [
+          96,
+          97,
+          98
+        ]
+      },
+      "es": null,
+      "status": "READING_EDITION_HELD",
+      "latinMatch": true,
+      "runtimeAllowed": false
+    },
+    {
+      "date": "2027-02-10",
+      "sourcePath": "Tempora/Quadp3-3",
+      "slot": "OFFERTORY",
+      "id": "OFFERTORY.1",
+      "la": "Ps 29:2-3\nExaltábo te, Dómine, quóniam suscepísti me, nec delectásti inimícos meos super me: Dómine, clamávi ad te, et sanásti me.",
+      "forms": {
+        "LOW": {
+          "kind": "TEXT",
+          "speaker": null,
+          "group": null
+        },
+        "SUNG": {
+          "kind": "TEXT",
+          "speaker": null,
+          "group": null
+        }
+      },
+      "laSource": {
+        "path": "web/www/missa/Latin/Tempora/Quadp3-3.txt",
+        "blob": "b011e027b3c96e8b6e94fc75d545b06ee24a78c2",
+        "key": "Offertorium",
+        "lines": [
+          119,
+          120
+        ],
+        "text": "Ps 29:2-3\nExaltábo te, Dómine, quóniam suscepísti me, nec delectásti inimícos meos super me: Dómine, clamávi ad te, et sanásti me."
+      },
+      "esSource": {
+        "path": "web/www/missa/Espanol/Tempora/Quadp3-3.txt",
+        "blob": "1f605645f781eee566d0d2b091bd664deb9e7f91",
+        "key": "Offertorium",
+        "lines": [
+          101,
+          102
+        ]
+      },
+      "es": "Ps 29:2-3\nYo te ensalzaré, Señor, porque me has amparado, y no has permitido se burlen de mí mis enemigos: Señor, a Ti clamé y me sanaste.",
+      "status": "SOURCE_CANDIDATE",
+      "latinMatch": true,
+      "runtimeAllowed": false
+    },
+    {
+      "date": "2027-02-10",
+      "sourcePath": "Tempora/Quadp3-3",
+      "slot": "SECRET_SET",
+      "id": "SECRET_SET.1",
+      "la": "Fac nos, quǽsumus, Dómine, his munéribus offeréndis conveniénter aptári: quibus ipsíus venerábilis sacraménti celebrámus exórdium.\nPer Dóminum nostrum Iesum Christum, Fílium tuum: Qui tecum vivit et regnat in unitáte Spíritus Sancti, Deus,",
+      "forms": {
+        "LOW": {
+          "kind": "TEXT",
+          "speaker": "PRIEST",
+          "group": 1
+        },
+        "SUNG": {
+          "kind": "TEXT",
+          "speaker": "PRIEST",
+          "group": 1
+        }
+      },
+      "laSource": {
+        "path": "web/www/missa/Latin/Tempora/Quadp3-3.txt",
+        "blob": "b011e027b3c96e8b6e94fc75d545b06ee24a78c2",
+        "key": "Secreta",
+        "lines": [
+          123,
+          124
+        ],
+        "text": "Fac nos, quǽsumus, Dómine, his munéribus offeréndis conveniénter aptári: quibus ipsíus venerábilis sacraménti celebrámus exórdium.\nPer Dóminum nostrum Jesum Christum, Fílium tuum: qui tecum vivit et regnat in unitáte Spíritus Sancti Deus,"
+      },
+      "esSource": {
+        "path": "web/www/missa/Espanol/Tempora/Quadp3-3.txt",
+        "blob": "1f605645f781eee566d0d2b091bd664deb9e7f91",
+        "key": "Secreta",
+        "lines": [
+          105,
+          106
+        ]
+      },
+      "es": "Haz, oh Señor, te rogamos, que nos preparemos debidamente para ofrecer estos dones, con los que damos principio a la celebración del venerable sacramental de la cuaresma.\nPor nuestro Señor Jesucristo, tu Hijo, que vive y reina contigo en la unidad del Espíritu Santo, Dios,",
+      "status": "SOURCE_CANDIDATE",
+      "latinMatch": true,
+      "runtimeAllowed": false
+    },
+    {
+      "date": "2027-02-10",
+      "sourcePath": "Tempora/Quadp3-3",
+      "slot": "PREFACE",
+      "id": "PREFACE.1",
+      "la": "Vere dignum et justum est, æquum et salutáre, nos tibi semper et ubíque grátias ágere: Dómine, sancte Pater, omnípotens ætérne Deus: Qui corporáli ieiúnio vítia cómprimis, mentem élevas, virtútem largíris et prǽmia: per Christum Dóminum nostrum. Per quem majestátem tuam laudant Angeli, adórant Dominatiónes, tremunt Potestátes. Cæli cælorúmque Virtútes, ac beáta Séraphim, sócia exsultatióne concélebrant. Cum quibus et nostras voces, ut admítti iúbeas, deprecámur, súpplici confessióne dicéntes:",
+      "forms": {
+        "LOW": {
+          "kind": "TEXT",
+          "speaker": null,
+          "group": null
+        },
+        "SUNG": {
+          "kind": "TEXT",
+          "speaker": null,
+          "group": null
+        }
+      },
+      "laSource": {
+        "path": "web/www/missa/Latin/Ordo/Prefationes.txt",
+        "blob": "607d4f170d72a889c1cdf329a6c501ff8b38b380",
+        "key": "Quad",
+        "lines": [
+          15
+        ],
+        "text": "℣. Vere dignum et justum est, æquum et salutáre, nos tibi semper et ubíque grátias ágere: Dómine, sancte Pater, omnípotens ætérne Deus: Qui corporáli ieiúnio vítia cómprimis, mentem élevas, virtútem largíris et prǽmia: per Christum Dóminum nostrum. Per quem majestátem tuam laudant Angeli, adórant Dominatiónes, tremunt Potestátes. Cæli cælorúmque Virtútes, ac beáta Séraphim, sócia exsultatióne concélebrant. Cum quibus et nostras voces, ut admítti iúbeas, deprecámur, súpplici confessióne dicéntes:"
+      },
+      "esSource": {
+        "path": "web/www/missa/Espanol/Ordo/Prefationes.txt",
+        "blob": "2eb82176943fb95ee054bff5e2a992ea5d6c31d6",
+        "key": "Quad",
+        "lines": [
+          15
+        ]
+      },
+      "es": "℣. Verdaderamente es digno y justo, equitativo y saludable que en todo tiempo y lugar os demos gracias, Señor, Padre Santo, Todopoderoso Eterno Dios, que por medio del ayuno corporal reprimís nuestros vicios, eleváis nuestras almas y nos otorgáis virtud y premios, por Cristo nuestro Señor. Por quien alaban vuestra Majestad los Ángeles, la adoran las Dominaciones y la temen las Potestades. Los Cielos y las Virtudes de los cielos y los bienaventurados Serafines la celebran con común exultación. Con los cuales os rogamos admitáis nuestras voces, que cantan en humilde confesión:",
+      "status": "SOURCE_CANDIDATE",
+      "latinMatch": true,
+      "runtimeAllowed": false
+    },
+    {
+      "date": "2027-02-10",
+      "sourcePath": "Tempora/Quadp3-3",
+      "slot": "COMMUNION",
+      "id": "COMMUNION.1",
+      "la": "Ps 1:2 et 3.\nQui meditábitur in lege Dómini die ac nocte, dabit fructum suum in témpore suo.",
+      "forms": {
+        "LOW": {
+          "kind": "TEXT",
+          "speaker": null,
+          "group": null
+        },
+        "SUNG": {
+          "kind": "TEXT",
+          "speaker": null,
+          "group": null
+        }
+      },
+      "laSource": {
+        "path": "web/www/missa/Latin/Tempora/Quadp3-3.txt",
+        "blob": "b011e027b3c96e8b6e94fc75d545b06ee24a78c2",
+        "key": "Communio",
+        "lines": [
+          127,
+          128
+        ],
+        "text": "Ps 1:2 et 3.\nQui meditábitur in lege Dómini die ac nocte, dabit fructum suum in témpore suo."
+      },
+      "esSource": {
+        "path": "web/www/missa/Espanol/Tempora/Quadp3-3.txt",
+        "blob": "1f605645f781eee566d0d2b091bd664deb9e7f91",
+        "key": "Communio",
+        "lines": [
+          109,
+          110
+        ]
+      },
+      "es": "Ps 1:2-3\nEl que medita la ley del Señor día y noche, dará su fruto a su tiempo.",
+      "status": "SOURCE_CANDIDATE",
+      "latinMatch": true,
+      "runtimeAllowed": false
+    },
+    {
+      "date": "2027-02-10",
+      "sourcePath": "Tempora/Quadp3-3",
+      "slot": "POSTCOMMUNION_SET",
+      "id": "POSTCOMMUNION_SET.1",
+      "la": "Percépta nobis, Dómine, prǽbeant sacraménta subsídium: ut tibi grata sint nostra jejúnia, et nobis profíciant ad medélam.\nPer Dóminum nostrum Iesum Christum, Fílium tuum: Qui tecum vivit et regnat in unitáte Spíritus Sancti, Deus, per ómnia sǽcula sæculórum.",
+      "forms": {
+        "LOW": {
+          "kind": "TEXT",
+          "speaker": "PRIEST",
+          "group": 1
+        },
+        "SUNG": {
+          "kind": "TEXT",
+          "speaker": "PRIEST",
+          "group": 1
+        }
+      },
+      "laSource": {
+        "path": "web/www/missa/Latin/Tempora/Quadp3-3.txt",
+        "blob": "b011e027b3c96e8b6e94fc75d545b06ee24a78c2",
+        "key": "Postcommunio",
+        "lines": [
+          131,
+          132
+        ],
+        "text": "Percépta nobis, Dómine, prǽbeant sacraménta subsídium: ut tibi grata sint nostra jejúnia, et nobis profíciant ad medélam.\nPer Dóminum nostrum Jesum Christum, Fílium tuum: qui tecum vivit et regnat in unitáte Spíritus Sancti Deus, per ómnia sǽcula sæculórum."
+      },
+      "esSource": {
+        "path": "web/www/missa/Espanol/Tempora/Quadp3-3.txt",
+        "blob": "1f605645f781eee566d0d2b091bd664deb9e7f91",
+        "key": "Postcommunio",
+        "lines": [
+          113,
+          114
+        ]
+      },
+      "es": "Haz, oh Señor, que el sacramento que acabamos de recibir nos fortalezca: a fin de que nuestros ayunos cuaresmales te sean a Ti gratos y a nosotros nos sirvan de medicina saludable.\nPor nuestro Señor Jesucristo, tu Hijo, que vive y reina contigo en la unidad del Espíritu Santo, Dios, por todos los siglos de los siglos.",
+      "status": "SOURCE_CANDIDATE",
+      "latinMatch": true,
+      "runtimeAllowed": false
+    },
+    {
+      "date": "2027-02-14",
+      "sourcePath": "Tempora/Quad1-0",
+      "slot": "INTROIT",
+      "id": "INTROIT.1",
+      "la": "Ps 90:15; 90:16\n℣. Invocábit me, et ego exáudiam eum: erípiam eum, et glorificábo eum: longitúdine diérum adimplébo eum.\nPs 90:1\nQui hábitat in adjutório Altíssimi, in protectióne Dei cœli commorábitur.\nGlória Patri, et Fílio, et Spirítui Sancto. Sicut erat in princípio, et nunc, et semper, et in sǽcula sæculórum. Amen.\n℣. Invocábit me, et ego exáudiam eum: erípiam eum, et glorificábo eum: longitúdine diérum adimplébo eum.",
+      "forms": {
+        "LOW": {
+          "kind": "TEXT",
+          "speaker": null,
+          "group": null
+        },
+        "SUNG": {
+          "kind": "TEXT",
+          "speaker": null,
+          "group": null
+        }
+      },
+      "laSource": {
+        "path": "web/www/missa/Latin/Tempora/Quad1-0.txt",
+        "blob": "8c1bfcc7a7ccb926f810c1d3ca41ac84f8573599",
+        "key": "Introitus",
+        "lines": [
+          14,
+          15,
+          16,
+          17,
+          18,
+          19
+        ],
+        "text": "Ps 90:15; 90:16\n℣. Invocábit me, et ego exáudiam eum: erípiam eum, et glorificábo eum: longitúdine diérum adimplébo eum.\nPs 90:1\nQui hábitat in adjutório Altíssimi, in protectióne Dei cœli commorábitur.\nGlória Patri, et Fílio, et Spirítui Sancto. Sicut erat in princípio, et nunc, et semper, et in sǽcula sæculórum. Amen.\n℣. Invocábit me, et ego exáudiam eum: erípiam eum, et glorificábo eum: longitúdine diérum adimplébo eum."
+      },
+      "esSource": {
+        "path": "web/www/missa/Espanol/Tempora/Quad1-0.txt",
+        "blob": "0e6bc2e6a828a82e04c10f992014ed756ddde122",
+        "key": "Introitus",
+        "lines": [
+          5,
+          6,
+          7,
+          8,
+          9,
+          10
+        ]
+      },
+      "es": "Ps 90:15-16\n℣. Si me invoca, yo le escucharé; le libraré y le glorificaré; le llenaré de dilatados días.\nPs 90:1\nDichoso el que mora al abrigo del Altísimo, el que descansa a la sombra del Omnipotente.\nGloria al Padre, al Hijo, y al Espíritu Santo. Como era en el principio, ahora y siempre, por los siglos de los siglos. Amén.\n℣. Si me invoca, yo le escucharé; le libraré y le glorificaré; le llenaré de dilatados días.",
+      "status": "SOURCE_CANDIDATE",
+      "latinMatch": true,
+      "runtimeAllowed": false
+    },
+    {
+      "date": "2027-02-14",
+      "sourcePath": "Tempora/Quad1-0",
+      "slot": "COLLECT_SET",
+      "id": "COLLECT_SET.1",
+      "la": "Deus, qui Ecclésiam tuam ánnua quadragesimáli observatióne puríficas: præsta famíliæ tuæ; ut, quod a te obtinére abstinéndo nítitur, hoc bonis opéribus exsequátur.\nPer Dóminum nostrum Iesum Christum, Fílium tuum: Qui tecum vivit et regnat in unitáte Spíritus Sancti, Deus, per ómnia sǽcula sæculórum.",
+      "forms": {
+        "LOW": {
+          "kind": "TEXT",
+          "speaker": "PRIEST",
+          "group": 1
+        },
+        "SUNG": {
+          "kind": "TEXT",
+          "speaker": "PRIEST",
+          "group": 1
+        }
+      },
+      "laSource": {
+        "path": "web/www/missa/Latin/Tempora/Quad1-0.txt",
+        "blob": "8c1bfcc7a7ccb926f810c1d3ca41ac84f8573599",
+        "key": "Oratio",
+        "lines": [
+          22,
+          23
+        ],
+        "text": "Deus, qui Ecclésiam tuam ánnua quadragesimáli observatióne puríficas: præsta famíliæ tuæ; ut, quod a te obtinére abstinéndo nítitur, hoc bonis opéribus exsequátur.\nPer Dóminum nostrum Jesum Christum, Fílium tuum: qui tecum vivit et regnat in unitáte Spíritus Sancti Deus, per ómnia sǽcula sæculórum."
+      },
+      "esSource": {
+        "path": "web/www/missa/Espanol/Tempora/Quad1-0.txt",
+        "blob": "0e6bc2e6a828a82e04c10f992014ed756ddde122",
+        "key": "Oratio",
+        "lines": [
+          13,
+          14
+        ]
+      },
+      "es": "Oh Dios, que purificas a tu Iglesia por la observancia anual de la cuaresma: concede a tu familia que cuanto desea obtener de ti por la abstinencia, lo consiga con las buenas obras.\nPor nuestro Señor Jesucristo, tu Hijo, que vive y reina contigo en la unidad del Espíritu Santo, Dios, por todos los siglos de los siglos.",
+      "status": "SOURCE_CANDIDATE",
+      "latinMatch": true,
+      "runtimeAllowed": false
+    },
+    {
+      "date": "2027-02-14",
+      "sourcePath": "Tempora/Quad1-0",
+      "slot": "EPISTLE_OR_LESSON",
+      "id": "EPISTLE_OR_LESSON.1",
+      "la": "Léctio Epístolæ beáti Pauli Apóstoli ad Corínthios\n2 Cor 6:1-10.\nFratres: Exhortámur vos, ne in vácuum grátiam Dei recipiátis. Ait enim: Témpore accépto exaudívi te, et in die salútis adjúvi te. Ecce, nunc tempus acceptábile, ecce, nunc dies salútis. Némini dantes ullam offensiónem, ut non vituperétur ministérium nostrum: sed in ómnibus exhibeámus nosmetípsos sicut Dei minístros, in multa patiéntia, in tribulatiónibus, in necessitátibus, in angústiis, in plagis, in carcéribus, in seditiónibus, in labóribus, in vigíliis, in jejúniis, in castitáte, in sciéntia, in longanimitáte, in suavitáte, in Spíritu Sancto, in caritáte non ficta, in verbo veritátis, in virtúte Dei, per arma justítiæ a dextris et a sinístris: per glóriam et ignobilitátem: per infámiam et bonam famam: ut seductóres et veráces: sicut qui ignóti et cógniti: quasi moriéntes et ecce, vívimus: ut castigáti et non mortificáti: quasi tristes, semper autem gaudéntes: sicut egéntes, multos autem locupletántes: tamquam nihil habéntes et ómnia possidéntes.",
+      "forms": {
+        "LOW": {
+          "kind": "TEXT",
+          "speaker": null,
+          "group": null
+        },
+        "SUNG": {
+          "kind": "TEXT",
+          "speaker": null,
+          "group": null
+        }
+      },
+      "laSource": {
+        "path": "web/www/missa/Latin/Tempora/Quad1-0.txt",
+        "blob": "8c1bfcc7a7ccb926f810c1d3ca41ac84f8573599",
+        "key": "Lectio",
+        "lines": [
+          26,
+          27,
+          28
+        ],
+        "text": "Léctio Epístolæ beáti Pauli Apóstoli ad Corínthios\n2 Cor 6:1-10.\nFratres: Exhortámur vos, ne in vácuum grátiam Dei recipiátis. Ait enim: Témpore accépto exaudívi te, et in die salútis adjúvi te. Ecce, nunc tempus acceptábile, ecce, nunc dies salútis. Némini dantes ullam offensiónem, ut non vituperétur ministérium nostrum: sed in ómnibus exhibeámus nosmetípsos sicut Dei minístros, in multa patiéntia, in tribulatiónibus, in necessitátibus, in angústiis, in plagis, in carcéribus, in seditiónibus, in labóribus, in vigíliis, in jejúniis, in castitáte, in sciéntia, in longanimitáte, in suavitáte, in Spíritu Sancto, in caritáte non ficta, in verbo veritátis, in virtúte Dei, per arma justítiæ a dextris et a sinístris: per glóriam et ignobilitátem: per infámiam et bonam famam: ut seductóres et veráces: sicut qui ignóti et cógniti: quasi moriéntes et ecce, vívimus: ut castigáti et non mortificáti: quasi tristes, semper autem gaudéntes: sicut egéntes, multos autem locupletántes: tamquam nihil habéntes et ómnia possidéntes."
+      },
+      "esSource": {
+        "path": "web/www/missa/Espanol/Tempora/Quad1-0.txt",
+        "blob": "0e6bc2e6a828a82e04c10f992014ed756ddde122",
+        "key": "Lectio",
+        "lines": [
+          17,
+          18,
+          19
+        ]
+      },
+      "es": null,
+      "status": "READING_EDITION_HELD",
+      "latinMatch": true,
+      "runtimeAllowed": false
+    },
+    {
+      "date": "2027-02-14",
+      "sourcePath": "Tempora/Quad1-0",
+      "slot": "GRADUAL",
+      "id": "GRADUAL.1",
+      "la": "Ps 90:11-12\nAngelis suis Deus mandávit de te, ut custódiant te in ómnibus viis tuis.\n℣. In mánibus portábunt te, ne umquam offéndas ad lápidem pedem tuum.",
+      "forms": {
+        "LOW": {
+          "kind": "TEXT",
+          "speaker": null,
+          "group": null
+        },
+        "SUNG": {
+          "kind": "TEXT",
+          "speaker": null,
+          "group": null
+        }
+      },
+      "laSource": {
+        "path": "web/www/missa/Latin/Tempora/Quad1-0.txt",
+        "blob": "8c1bfcc7a7ccb926f810c1d3ca41ac84f8573599",
+        "key": "Graduale",
+        "lines": [
+          31,
+          32,
+          33
+        ],
+        "text": "Ps 90:11-12\nAngelis suis Deus mandávit de te, ut custódiant te in ómnibus viis tuis.\n℣. In mánibus portábunt te, ne umquam offéndas ad lápidem pedem tuum."
+      },
+      "esSource": {
+        "path": "web/www/missa/Espanol/Tempora/Quad1-0.txt",
+        "blob": "0e6bc2e6a828a82e04c10f992014ed756ddde122",
+        "key": "Graduale",
+        "lines": [
+          22,
+          23,
+          24
+        ]
+      },
+      "es": "Ps 90:11-12\nDios mandó a sus ángeles que te guarden en todos tus caminos.\n℣. Te llevarán en sus manos, no sea que tropiece tu pie en alguna piedra.",
+      "status": "SOURCE_CANDIDATE",
+      "latinMatch": true,
+      "runtimeAllowed": false
+    },
+    {
+      "date": "2027-02-14",
+      "sourcePath": "Tempora/Quad1-0",
+      "slot": "ALLELUIA_TRACT_SEQUENCE",
+      "id": "ALLELUIA_TRACT_SEQUENCE.1",
+      "la": "Ps 90:1-7; 90:11-16\nQui hábitat in adjutório Altíssimi, in protectióne Dei cœli commorántur.\n℣. Dicet Dómino: Suscéptor meus es tu et refúgium meum: Deus meus, sperábo in eum.\n℣. Quóniam ipse liberávit me de láqueo venántium et a verbo áspero.\n℣. Scápulis suis obumbrábit tibi, et sub pennis ejus sperábis.\n℣. Scuto circúmdabit te véritas ejus: non timébis a timóre noctúrno.\n℣. A sagítta volánte per diem, a negótio perambulánte in ténebris, a ruína et dæmónio meridiáno.\n℣. Cadent a látere tuo mille, et decem mília a dextris tuis: tibi autem non appropinquábit.\n℣. Quóniam Angelis suis mandávit de te, ut custódiant te in ómnibus viis tuis.\n℣. In mánibus portábunt te, ne umquam offéndas ad lápidem pedem tuum,\n℣. Super áspidem et basilíscum ambulábis, et conculcábis leónem et dracónem.\n℣. Quóniam in me sperávit, liberábo eum: prótegam eum, quóniam cognóvit nomen meum,\n℣. Invocábit me, et ego exáudiam eum: cum ipso sum in tribulatióne,\n℣. Erípiam eum et glorificábo eum: longitúdine diérum adimplébo eum, et osténdam illi salutáre meum.",
+      "forms": {
+        "LOW": {
+          "kind": "TEXT",
+          "speaker": null,
+          "group": null
+        },
+        "SUNG": {
+          "kind": "TEXT",
+          "speaker": null,
+          "group": null
+        }
+      },
+      "laSource": {
+        "path": "web/www/missa/Latin/Tempora/Quad1-0.txt",
+        "blob": "8c1bfcc7a7ccb926f810c1d3ca41ac84f8573599",
+        "key": "Graduale",
+        "lines": [
+          36,
+          37,
+          38,
+          39,
+          40,
+          41,
+          42,
+          43,
+          44,
+          45,
+          46,
+          47,
+          48,
+          49
+        ],
+        "text": "Ps 90:1-7; 90:11-16\nQui hábitat in adjutório Altíssimi, in protectióne Dei cœli commorántur.\n℣. Dicet Dómino: Suscéptor meus es tu et refúgium meum: Deus meus, sperábo in eum.\n℣. Quóniam ipse liberávit me de láqueo venántium et a verbo áspero.\n℣. Scápulis suis obumbrábit tibi, et sub pennis ejus sperábis.\n℣. Scuto circúmdabit te véritas ejus: non timébis a timóre noctúrno.\n℣. A sagítta volánte per diem, a negótio perambulánte in ténebris, a ruína et dæmónio meridiáno.\n℣. Cadent a látere tuo mille, et decem mília a dextris tuis: tibi autem non appropinquábit.\n℣. Quóniam Angelis suis mandávit de te, ut custódiant te in ómnibus viis tuis.\n℣. In mánibus portábunt te, ne umquam offéndas ad lápidem pedem tuum,\n℣. Super áspidem et basilíscum ambulábis, et conculcábis leónem et dracónem.\n℣. Quóniam in me sperávit, liberábo eum: prótegam eum, quóniam cognóvit nomen meum,\n℣. Invocábit me, et ego exáudiam eum: cum ipso sum in tribulatióne,\n℣. Erípiam eum et glorificábo eum: longitúdine diérum adimplébo eum, et osténdam illi salutáre meum."
+      },
+      "esSource": {
+        "path": "web/www/missa/Espanol/Tempora/Quad1-0.txt",
+        "blob": "0e6bc2e6a828a82e04c10f992014ed756ddde122",
+        "key": "Graduale",
+        "lines": [
+          27,
+          28,
+          29,
+          30,
+          31,
+          32,
+          33,
+          34,
+          35,
+          36,
+          37,
+          38,
+          39,
+          40
+        ]
+      },
+      "es": "Ps 90:1-7, 11-16.\nEl que mora al abrigo del Altísimo, el que descansa a la sombra del Omnipotente.\n℣. Ése dice al Señor: Tú eres mi refugio, mi fortaleza, mi Dios, en quien confío.\n℣. Sí, es  él  quien te  librará  del lazo del cazador y de las palabras mortíferas.\n℣. Bajo sus alas te cubrirá y bajo sus plumas hallarás cobijo.\n℣. Su fidelidad es un escudo, una coraza. No temerás los terrores de la noche.\n℣. Ni la flecha que vuela de día, ni la peste que camina en las tinieblas o el contagio que hiere a plena luz.\n℣. Caerán mil a tu lado, y a tu derecha diez mil; nada llegará hasta ti.\n℣. Porque el Señor ha dado a sus Ángeles la misión de  guardarte en todos  tus caminos.\n℣. Ellos te llevarán en sus manos, no sea que tu pie tropiece en alguna piedra.\n℣. Caminarás sobre áspides y víboras, hollarás con tus pies al león y al dragón.\n℣. Porque se ha acogido a mí, yo le libraré; le protegeré puesto que conoce mi nombre.\n℣. Si me llega a invocar, le escucharé; en la desgracia me encontraré junto a él.\n℣. Le libraré y le glorificaré, le saciaré de largos días, le haré ver mi salvación.",
+      "status": "SOURCE_CANDIDATE",
+      "latinMatch": true,
+      "runtimeAllowed": false
+    },
+    {
+      "date": "2027-02-14",
+      "sourcePath": "Tempora/Quad1-0",
+      "slot": "GOSPEL",
+      "id": "GOSPEL.1",
+      "la": "Sequéntia ✠ sancti Evangélii secúndum Matthǽum\nMatt 4:1-11\nIn illo témpore: Ductus est Jesus in desértum a Spíritu, ut tentarétur a diábolo. Et cum jejunásset quadragínta diébus et quadragínta nóctibus, postea esúriit. Et accédens tentátor, dixit ei: Si Fílius Dei es, dic, ut lápides isti panes fiant. Qui respóndens, dixit: Scriptum est: Non in solo pane vivit homo, sed in omni verbo, quod procédit de ore Dei. Tunc assúmpsit eum diábolus in sanctam civitátem, et státuit eum super pinnáculum templi, et dixit ei: Si Fílius Dei es, mitte te deórsum. Scriptum est enim: Quia Angelis suis mandávit de te, et in mánibus tollent te, ne forte offéndas ad lápidem pedem tuum. Ait illi Jesus: Rursum scriptum est: Non tentábis Dóminum, Deum tuum. Iterum assúmpsit eum diábolus in montem excélsum valde: et ostendit ei ómnia regna mundi et glóriam eórum, et dixit ei: Hæc ómnia tibi dabo, si cadens adoráveris me. Tunc dicit ei Jesus: Vade, Sátana; scriptum est enim: Dóminum, Deum tuum, adorábis, et illi soli sérvies. Tunc relíquit eum diábolus: et ecce, Angeli accessérunt et ministrábant ei.",
+      "forms": {
+        "LOW": {
+          "kind": "TEXT",
+          "speaker": null,
+          "group": null
+        },
+        "SUNG": {
+          "kind": "TEXT",
+          "speaker": null,
+          "group": null
+        }
+      },
+      "laSource": {
+        "path": "web/www/missa/Latin/Tempora/Quad1-0.txt",
+        "blob": "8c1bfcc7a7ccb926f810c1d3ca41ac84f8573599",
+        "key": "Evangelium",
+        "lines": [
+          52,
+          53,
+          54
+        ],
+        "text": "Sequéntia ✠ sancti Evangélii secúndum Matthǽum\nMatt 4:1-11\nIn illo témpore: Ductus est Jesus in desértum a Spíritu, ut tentarétur a diábolo. Et cum jejunásset quadragínta diébus et quadragínta nóctibus, postea esúriit. Et accédens tentátor, dixit ei: Si Fílius Dei es, dic, ut lápides isti panes fiant. Qui respóndens, dixit: Scriptum est: Non in solo pane vivit homo, sed in omni verbo, quod procédit de ore Dei. Tunc assúmpsit eum diábolus in sanctam civitátem, et státuit eum super pinnáculum templi, et dixit ei: Si Fílius Dei es, mitte te deórsum. Scriptum est enim: Quia Angelis suis mandávit de te, et in mánibus tollent te, ne forte offéndas ad lápidem pedem tuum. Ait illi Jesus: Rursum scriptum est: Non tentábis Dóminum, Deum tuum. Iterum assúmpsit eum diábolus in montem excélsum valde: et ostendit ei ómnia regna mundi et glóriam eórum, et dixit ei: Hæc ómnia tibi dabo, si cadens adoráveris me. Tunc dicit ei Jesus: Vade, Sátana; scriptum est enim: Dóminum, Deum tuum, adorábis, et illi soli sérvies. Tunc relíquit eum diábolus: et ecce, Angeli accessérunt et ministrábant ei."
+      },
+      "esSource": {
+        "path": "web/www/missa/Espanol/Tempora/Quad1-0.txt",
+        "blob": "0e6bc2e6a828a82e04c10f992014ed756ddde122",
+        "key": "Evangelium",
+        "lines": [
+          43,
+          44,
+          45
+        ]
+      },
+      "es": null,
+      "status": "READING_EDITION_HELD",
+      "latinMatch": true,
+      "runtimeAllowed": false
+    },
+    {
+      "date": "2027-02-14",
+      "sourcePath": "Tempora/Quad1-0",
+      "slot": "OFFERTORY",
+      "id": "OFFERTORY.1",
+      "la": "Ps 90:4-5\nScápulis suis obumbrábit tibi Dóminus, et sub pennis ejus sperábis: scuto circúmdabit te véritas ejus.",
+      "forms": {
+        "LOW": {
+          "kind": "TEXT",
+          "speaker": null,
+          "group": null
+        },
+        "SUNG": {
+          "kind": "TEXT",
+          "speaker": null,
+          "group": null
+        }
+      },
+      "laSource": {
+        "path": "web/www/missa/Latin/Tempora/Quad1-0.txt",
+        "blob": "8c1bfcc7a7ccb926f810c1d3ca41ac84f8573599",
+        "key": "Offertorium",
+        "lines": [
+          57,
+          58
+        ],
+        "text": "Ps 90:4-5\nScápulis suis obumbrábit tibi Dóminus, et sub pennis ejus sperábis: scuto circúmdabit te véritas ejus."
+      },
+      "esSource": {
+        "path": "web/www/missa/Espanol/Tempora/Quad1-0.txt",
+        "blob": "0e6bc2e6a828a82e04c10f992014ed756ddde122",
+        "key": "Offertorium",
+        "lines": [
+          48,
+          49
+        ]
+      },
+      "es": "Ps 90:4-5\nCon sus alas te cubrirá el Señor, y bajo sus plumas hallarás cobijo; su fidelidad es un escudo.",
+      "status": "SOURCE_CANDIDATE",
+      "latinMatch": true,
+      "runtimeAllowed": false
+    },
+    {
+      "date": "2027-02-14",
+      "sourcePath": "Tempora/Quad1-0",
+      "slot": "SECRET_SET",
+      "id": "SECRET_SET.1",
+      "la": "Sacrifícium quadragesimális inítii sollémniter immolámus, te, Dómine, deprecántes: ut, cum epulárum restrictióne carnálium, a noxiis quoque voluptátibus temperémus.\nPer Dóminum nostrum Iesum Christum, Fílium tuum: Qui tecum vivit et regnat in unitáte Spíritus Sancti, Deus,",
+      "forms": {
+        "LOW": {
+          "kind": "TEXT",
+          "speaker": "PRIEST",
+          "group": 1
+        },
+        "SUNG": {
+          "kind": "TEXT",
+          "speaker": "PRIEST",
+          "group": 1
+        }
+      },
+      "laSource": {
+        "path": "web/www/missa/Latin/Tempora/Quad1-0.txt",
+        "blob": "8c1bfcc7a7ccb926f810c1d3ca41ac84f8573599",
+        "key": "Secreta",
+        "lines": [
+          61,
+          62
+        ],
+        "text": "Sacrifícium quadragesimális inítii sollémniter immolámus, te, Dómine, deprecántes: ut, cum epulárum restrictióne carnálium, a noxiis quoque voluptátibus temperémus.\nPer Dóminum nostrum Jesum Christum, Fílium tuum: qui tecum vivit et regnat in unitáte Spíritus Sancti Deus,"
+      },
+      "esSource": {
+        "path": "web/www/missa/Espanol/Tempora/Quad1-0.txt",
+        "blob": "0e6bc2e6a828a82e04c10f992014ed756ddde122",
+        "key": "Secreta",
+        "lines": [
+          52,
+          53
+        ]
+      },
+      "es": "Te ofrecemos solemnemente, Señor, este sacrificio en el umbral de la cuaresma, suplicándote que, con la abstinencia de carnes, hagas nos privemos también de los placeres nocivos.\nPor nuestro Señor Jesucristo, tu Hijo, que vive y reina contigo en la unidad del Espíritu Santo, Dios,",
+      "status": "SOURCE_CANDIDATE",
+      "latinMatch": true,
+      "runtimeAllowed": false
+    },
+    {
+      "date": "2027-02-14",
+      "sourcePath": "Tempora/Quad1-0",
+      "slot": "PREFACE",
+      "id": "PREFACE.1",
+      "la": "Vere dignum et justum est, æquum et salutáre, nos tibi semper et ubíque grátias ágere: Dómine, sancte Pater, omnípotens ætérne Deus: Qui corporáli ieiúnio vítia cómprimis, mentem élevas, virtútem largíris et prǽmia: per Christum Dóminum nostrum. Per quem majestátem tuam laudant Angeli, adórant Dominatiónes, tremunt Potestátes. Cæli cælorúmque Virtútes, ac beáta Séraphim, sócia exsultatióne concélebrant. Cum quibus et nostras voces, ut admítti iúbeas, deprecámur, súpplici confessióne dicéntes:",
+      "forms": {
+        "LOW": {
+          "kind": "TEXT",
+          "speaker": null,
+          "group": null
+        },
+        "SUNG": {
+          "kind": "TEXT",
+          "speaker": null,
+          "group": null
+        }
+      },
+      "laSource": {
+        "path": "web/www/missa/Latin/Ordo/Prefationes.txt",
+        "blob": "607d4f170d72a889c1cdf329a6c501ff8b38b380",
+        "key": "Quad",
+        "lines": [
+          15
+        ],
+        "text": "℣. Vere dignum et justum est, æquum et salutáre, nos tibi semper et ubíque grátias ágere: Dómine, sancte Pater, omnípotens ætérne Deus: Qui corporáli ieiúnio vítia cómprimis, mentem élevas, virtútem largíris et prǽmia: per Christum Dóminum nostrum. Per quem majestátem tuam laudant Angeli, adórant Dominatiónes, tremunt Potestátes. Cæli cælorúmque Virtútes, ac beáta Séraphim, sócia exsultatióne concélebrant. Cum quibus et nostras voces, ut admítti iúbeas, deprecámur, súpplici confessióne dicéntes:"
+      },
+      "esSource": {
+        "path": "web/www/missa/Espanol/Ordo/Prefationes.txt",
+        "blob": "2eb82176943fb95ee054bff5e2a992ea5d6c31d6",
+        "key": "Quad",
+        "lines": [
+          15
+        ]
+      },
+      "es": "℣. Verdaderamente es digno y justo, equitativo y saludable que en todo tiempo y lugar os demos gracias, Señor, Padre Santo, Todopoderoso Eterno Dios, que por medio del ayuno corporal reprimís nuestros vicios, eleváis nuestras almas y nos otorgáis virtud y premios, por Cristo nuestro Señor. Por quien alaban vuestra Majestad los Ángeles, la adoran las Dominaciones y la temen las Potestades. Los Cielos y las Virtudes de los cielos y los bienaventurados Serafines la celebran con común exultación. Con los cuales os rogamos admitáis nuestras voces, que cantan en humilde confesión:",
+      "status": "SOURCE_CANDIDATE",
+      "latinMatch": true,
+      "runtimeAllowed": false
+    },
+    {
+      "date": "2027-02-14",
+      "sourcePath": "Tempora/Quad1-0",
+      "slot": "COMMUNION",
+      "id": "COMMUNION.1",
+      "la": "Ps 90:4-5\nScápulis suis obumbrábit tibi Dóminus, et sub pennis ejus sperábis: scuto circúmdabit te véritas ejus.",
+      "forms": {
+        "LOW": {
+          "kind": "TEXT",
+          "speaker": null,
+          "group": null
+        },
+        "SUNG": {
+          "kind": "TEXT",
+          "speaker": null,
+          "group": null
+        }
+      },
+      "laSource": {
+        "path": "web/www/missa/Latin/Tempora/Quad1-0.txt",
+        "blob": "8c1bfcc7a7ccb926f810c1d3ca41ac84f8573599",
+        "key": "Communio",
+        "lines": [
+          65,
+          66
+        ],
+        "text": "Ps 90:4-5\nScápulis suis obumbrábit tibi Dóminus, et sub pennis ejus sperábis: scuto circúmdabit te véritas ejus."
+      },
+      "esSource": {
+        "path": "web/www/missa/Espanol/Tempora/Quad1-0.txt",
+        "blob": "0e6bc2e6a828a82e04c10f992014ed756ddde122",
+        "key": "Communio",
+        "lines": [
+          56,
+          57
+        ]
+      },
+      "es": "Ps 90:4-5\nCon sus alas te cubrirá el Señor y bajo sus plumas hallarás cobijo; su fidelidad es un escudo.",
+      "status": "SOURCE_CANDIDATE",
+      "latinMatch": true,
+      "runtimeAllowed": false
+    },
+    {
+      "date": "2027-02-14",
+      "sourcePath": "Tempora/Quad1-0",
+      "slot": "POSTCOMMUNION_SET",
+      "id": "POSTCOMMUNION_SET.1",
+      "la": "Tui nos, Dómine, sacraménti libátio sancta restáuret: et a vetustáte purgátos, in mystérii salutáris fáciat transíre consórtium.\nPer Dóminum nostrum Iesum Christum, Fílium tuum: Qui tecum vivit et regnat in unitáte Spíritus Sancti, Deus, per ómnia sǽcula sæculórum.",
+      "forms": {
+        "LOW": {
+          "kind": "TEXT",
+          "speaker": "PRIEST",
+          "group": 1
+        },
+        "SUNG": {
+          "kind": "TEXT",
+          "speaker": "PRIEST",
+          "group": 1
+        }
+      },
+      "laSource": {
+        "path": "web/www/missa/Latin/Tempora/Quad1-0.txt",
+        "blob": "8c1bfcc7a7ccb926f810c1d3ca41ac84f8573599",
+        "key": "Postcommunio",
+        "lines": [
+          69,
+          70
+        ],
+        "text": "Tui nos, Dómine, sacraménti libátio sancta restáuret: et a vetustáte purgátos, in mystérii salutáris fáciat transíre consórtium.\nPer Dóminum nostrum Jesum Christum, Fílium tuum: qui tecum vivit et regnat in unitáte Spíritus Sancti Deus, per ómnia sǽcula sæculórum."
+      },
+      "esSource": {
+        "path": "web/www/missa/Espanol/Tempora/Quad1-0.txt",
+        "blob": "0e6bc2e6a828a82e04c10f992014ed756ddde122",
+        "key": "Postcommunio",
+        "lines": [
+          60,
+          61
+        ]
+      },
+      "es": "Restáurenos, Señor, la santa libación de tu sacramento; y, purificados de los antiguos vicios, nos haga participantes del misterio de salvación.\nPor nuestro Señor Jesucristo, tu Hijo, que vive y reina contigo en la unidad del Espíritu Santo, Dios, por todos los siglos de los siglos.",
+      "status": "SOURCE_CANDIDATE",
+      "latinMatch": true,
+      "runtimeAllowed": false
+    }
+  ],
+  "special": [
+    {
+      "date": "2027-02-10",
+      "card": "tractLast",
+      "id": "tractLast",
+      "kind": "TEXT",
+      "speaker": null,
+      "speakerByForm": null,
+      "la": "℣. Adjuva nos, Deus, salutáris noster: et propter glóriam nóminis tui, Dómine, libera nos: et propítius esto peccátis nostris, propter nomen tuum.",
+      "laSource": [
+        {
+          "path": "web/www/missa/Latin/Tempora/Quadp3-3.txt",
+          "blob": "b011e027b3c96e8b6e94fc75d545b06ee24a78c2",
+          "key": "Graduale",
+          "lines": [
+            111
+          ]
+        }
+      ],
+      "esSource": [
+        {
+          "path": "web/www/missa/Espanol/Tempora/Quadp3-3.txt",
+          "blob": "1f605645f781eee566d0d2b091bd664deb9e7f91",
+          "key": "Graduale",
+          "lines": [
+            93
+          ]
+        }
+      ],
+      "expandedLatin": "℣. Adjuva nos, Deus, salutáris noster: et propter glóriam nóminis tui, Dómine, libera nos: et propítius esto peccátis nostris, propter nomen tuum.",
+      "es": "℣. Ayúdanos, oh Dios, Salvador nuestro; y, por la gloria de tu nombre, líbranos, y perdona nuestros pecados, por causa de tu nombre.",
+      "status": "SOURCE_CANDIDATE",
+      "latinMatch": true,
+      "runtimeAllowed": false
+    },
+    {
+      "date": "2027-02-10",
+      "card": "superPopulum",
+      "id": "X.ASH.SUP.0",
+      "kind": "VERSICLE",
+      "speaker": "PRIEST",
+      "speakerByForm": null,
+      "la": "℣. Orémus.",
+      "laSource": [
+        {
+          "path": "web/www/missa/Latin/Tempora/Quadp3-3.txt",
+          "blob": "b011e027b3c96e8b6e94fc75d545b06ee24a78c2",
+          "key": "Super populum",
+          "lines": [
+            137
+          ]
+        }
+      ],
+      "esSource": [
+        {
+          "path": "web/www/missa/Espanol/Tempora/Quadp3-3.txt",
+          "blob": "1f605645f781eee566d0d2b091bd664deb9e7f91",
+          "key": "Super populum",
+          "lines": [
+            118
+          ]
+        }
+      ],
+      "expandedLatin": "℣. Orémus.",
+      "es": "℣. Oremos.",
+      "status": "SOURCE_CANDIDATE",
+      "latinMatch": true,
+      "runtimeAllowed": false
+    },
+    {
+      "date": "2027-02-10",
+      "card": "superPopulum",
+      "id": "X.ASH.SUP.1",
+      "kind": "INVITATION",
+      "speaker": null,
+      "speakerByForm": {
+        "solemn": "DEACON",
+        "low": "PRIEST",
+        "cantata": "PRIEST"
+      },
+      "la": "℣. Humiliáte cápita vestra Deo.",
+      "laSource": [
+        {
+          "path": "web/www/missa/Latin/Tempora/Quadp3-3.txt",
+          "blob": "b011e027b3c96e8b6e94fc75d545b06ee24a78c2",
+          "key": "Super populum",
+          "lines": [
+            139
+          ]
+        }
+      ],
+      "esSource": [
+        {
+          "path": "web/www/missa/Espanol/Tempora/Quadp3-3.txt",
+          "blob": "1f605645f781eee566d0d2b091bd664deb9e7f91",
+          "key": "Super populum",
+          "lines": [
+            119
+          ]
+        }
+      ],
+      "expandedLatin": "℣. Humiliáte cápita vestra Deo.",
+      "es": "℣. Humillad vuestras cabezas ante Dios.",
+      "status": "SOURCE_CANDIDATE",
+      "latinMatch": true,
+      "runtimeAllowed": false
+    },
+    {
+      "date": "2027-02-10",
+      "card": "superPopulum",
+      "id": "X.ASH.SUP.2",
+      "kind": "TEXT",
+      "speaker": "PRIEST",
+      "speakerByForm": null,
+      "la": "Inclinántes se, Dómine, majestáti tuæ, propitiátus inténde: ut, qui divíno múnere sunt refécti, coeléstibus semper nutriántur auxíliis.\nPer Dóminum nostrum Iesum Christum, Fílium tuum: Qui tecum vivit et regnat in unitáte Spíritus Sancti, Deus, per ómnia sǽcula sæculórum.",
+      "laSource": [
+        {
+          "path": "web/www/missa/Latin/Tempora/Quadp3-3.txt",
+          "blob": "b011e027b3c96e8b6e94fc75d545b06ee24a78c2",
+          "key": "Super populum",
+          "lines": [
+            141
+          ]
+        },
+        {
+          "path": "web/www/missa/Latin/Tempora/Quadp3-3.txt",
+          "blob": "b011e027b3c96e8b6e94fc75d545b06ee24a78c2",
+          "key": "Super populum",
+          "lines": [
+            142
+          ]
+        }
+      ],
+      "esSource": [
+        {
+          "path": "web/www/missa/Espanol/Tempora/Quadp3-3.txt",
+          "blob": "1f605645f781eee566d0d2b091bd664deb9e7f91",
+          "key": "Super populum",
+          "lines": [
+            120
+          ]
+        },
+        {
+          "path": "web/www/missa/Espanol/Tempora/Quadp3-3.txt",
+          "blob": "1f605645f781eee566d0d2b091bd664deb9e7f91",
+          "key": "Super populum",
+          "lines": [
+            121
+          ]
+        }
+      ],
+      "expandedLatin": "℣. Inclinántes se, Dómine, majestáti tuæ, propitiátus inténde: ut, qui divíno múnere sunt refécti, coeléstibus semper nutriántur auxíliis.\nPer Dóminum nostrum Jesum Christum, Fílium tuum: qui tecum vivit et regnat in unitáte Spíritus Sancti Deus, per ómnia sǽcula sæculórum.",
+      "es": "℣. Atiende, Señor, propicio, a los que se inclinan ante tu Majestad, para que los que han sido alimentados con el don divino, sean siempre fortalecidos con auxilios celestiales.\nPor nuestro Señor Jesucristo, tu Hijo, que vive y reina contigo en la unidad del Espíritu Santo, Dios, por todos los siglos de los siglos.",
+      "status": "SOURCE_CANDIDATE",
+      "latinMatch": true,
+      "runtimeAllowed": false
+    },
+    {
+      "date": "2027-02-10",
+      "card": "X.ASH.RITE.OPEN",
+      "id": "X.ASH.RITE.OPEN.02",
+      "kind": "TEXT",
+      "speaker": "RITE_CHANT",
+      "speakerByForm": null,
+      "la": "Exáudi nos, Dómine, quóniam benígna est misericórdia tua: secúndum multitúdinem miseratiónum tuárum réspice nos, Dómine.",
+      "laSource": [
+        {
+          "path": "web/www/missa/Latin/Tempora/Quadp3-3.txt",
+          "blob": "b011e027b3c96e8b6e94fc75d545b06ee24a78c2",
+          "key": "Prelude",
+          "lines": [
+            22
+          ]
+        }
+      ],
+      "esSource": [
+        {
+          "path": "web/www/missa/Espanol/Tempora/Quadp3-3.txt",
+          "blob": "1f605645f781eee566d0d2b091bd664deb9e7f91",
+          "key": "Prelude",
+          "lines": [
+            8
+          ]
+        }
+      ],
+      "expandedLatin": "℣. Exáudi nos, Dómine, quóniam benígna est misericórdia tua: secúndum multitúdinem miseratiónum tuárum réspice nos, Dómine.",
+      "es": null,
+      "status": "SPANISH_WITNESS_CONTAMINATED",
+      "latinMatch": true,
+      "runtimeAllowed": false
+    },
+    {
+      "date": "2027-02-10",
+      "card": "X.ASH.RITE.OPEN",
+      "id": "X.ASH.RITE.OPEN.03",
+      "kind": "TEXT",
+      "speaker": "RITE_CHANT",
+      "speakerByForm": null,
+      "la": "Salvum me fac, Deus: quóniam intravérunt aquæ usque ad ánimam meam.",
+      "laSource": [
+        {
+          "path": "web/www/missa/Latin/Tempora/Quadp3-3.txt",
+          "blob": "b011e027b3c96e8b6e94fc75d545b06ee24a78c2",
+          "key": "Prelude",
+          "lines": [
+            24
+          ]
+        }
+      ],
+      "esSource": [
+        {
+          "path": "web/www/missa/Espanol/Tempora/Quadp3-3.txt",
+          "blob": "1f605645f781eee566d0d2b091bd664deb9e7f91",
+          "key": "Prelude",
+          "lines": [
+            10
+          ]
+        }
+      ],
+      "expandedLatin": "Salvum me fac, Deus: quóniam intravérunt aquæ usque ad ánimam meam.",
+      "es": "Sálvame, Dios mío: Porque las aguas han anegado mi alma.",
+      "status": "SOURCE_CANDIDATE",
+      "latinMatch": true,
+      "runtimeAllowed": false
+    },
+    {
+      "date": "2027-02-10",
+      "card": "X.ASH.RITE.OPEN",
+      "id": "X.ASH.RITE.OPEN.05",
+      "kind": "TEXT",
+      "speaker": "RITE_CHANT",
+      "speakerByForm": null,
+      "la": "Exáudi nos, Dómine, quóniam benígna est misericórdia tua: secúndum multitúdinem miseratiónum tuárum réspice nos, Dómine.",
+      "laSource": [
+        {
+          "path": "web/www/missa/Latin/Tempora/Quadp3-3.txt",
+          "blob": "b011e027b3c96e8b6e94fc75d545b06ee24a78c2",
+          "key": "Prelude",
+          "lines": [
+            26
+          ]
+        }
+      ],
+      "esSource": [
+        {
+          "path": "web/www/missa/Espanol/Tempora/Quadp3-3.txt",
+          "blob": "1f605645f781eee566d0d2b091bd664deb9e7f91",
+          "key": "Prelude",
+          "lines": [
+            12
+          ]
+        }
+      ],
+      "expandedLatin": "℣. Exáudi nos, Dómine, quóniam benígna est misericórdia tua: secúndum multitúdinem miseratiónum tuárum réspice nos, Dómine.",
+      "es": "℣. Escúchanos, Señor, ya que tu misericordia es benigna: vuelve a nosotros, Señor, tus ojos, inmensamente compasivo como eres y bondadoso.",
+      "status": "SOURCE_CANDIDATE",
+      "latinMatch": true,
+      "runtimeAllowed": false
+    },
+    {
+      "date": "2027-02-10",
+      "card": "X.ASH.RITE.OR1",
+      "id": "X.ASH.RITE.OR1.02",
+      "kind": "VERSICLE",
+      "speaker": "PRIEST",
+      "speakerByForm": null,
+      "la": "℣. Dóminus vobíscum.",
+      "laSource": [
+        {
+          "path": "web/www/missa/Latin/Tempora/Quadp3-3.txt",
+          "blob": "b011e027b3c96e8b6e94fc75d545b06ee24a78c2",
+          "key": "Prelude",
+          "lines": [
+            30
+          ]
+        }
+      ],
+      "esSource": [
+        {
+          "path": "web/www/missa/Espanol/Tempora/Quadp3-3.txt",
+          "blob": "1f605645f781eee566d0d2b091bd664deb9e7f91",
+          "key": "Prelude",
+          "lines": [
+            15
+          ]
+        }
+      ],
+      "expandedLatin": "℣. Dóminus vobíscum.",
+      "es": "℣. El Señor esté con vosotros.",
+      "status": "SOURCE_CANDIDATE",
+      "latinMatch": true,
+      "runtimeAllowed": false
+    },
+    {
+      "date": "2027-02-10",
+      "card": "X.ASH.RITE.OR1",
+      "id": "X.ASH.RITE.OR1.03",
+      "kind": "RESPONSE",
+      "speaker": "ALL",
+      "speakerByForm": null,
+      "la": "℟. Et cum spíritu tuo.",
+      "laSource": [
+        {
+          "path": "web/www/missa/Latin/Tempora/Quadp3-3.txt",
+          "blob": "b011e027b3c96e8b6e94fc75d545b06ee24a78c2",
+          "key": "Prelude",
+          "lines": [
+            31
+          ]
+        }
+      ],
+      "esSource": [
+        {
+          "path": "web/www/missa/Espanol/Tempora/Quadp3-3.txt",
+          "blob": "1f605645f781eee566d0d2b091bd664deb9e7f91",
+          "key": "Prelude",
+          "lines": [
+            16
+          ]
+        }
+      ],
+      "expandedLatin": "℟. Et cum spíritu tuo.",
+      "es": "℟. Y con tu espíritu.",
+      "status": "SOURCE_CANDIDATE",
+      "latinMatch": true,
+      "runtimeAllowed": false
+    },
+    {
+      "date": "2027-02-10",
+      "card": "X.ASH.RITE.OR1",
+      "id": "X.ASH.RITE.OR1.04",
+      "kind": "VERSICLE",
+      "speaker": "PRIEST",
+      "speakerByForm": null,
+      "la": "℣. Orémus.",
+      "laSource": [
+        {
+          "path": "web/www/missa/Latin/Tempora/Quadp3-3.txt",
+          "blob": "b011e027b3c96e8b6e94fc75d545b06ee24a78c2",
+          "key": "Prelude",
+          "lines": [
+            32
+          ]
+        }
+      ],
+      "esSource": [
+        {
+          "path": "web/www/missa/Espanol/Tempora/Quadp3-3.txt",
+          "blob": "1f605645f781eee566d0d2b091bd664deb9e7f91",
+          "key": "Prelude",
+          "lines": [
+            17
+          ]
+        }
+      ],
+      "expandedLatin": "℣. Orémus.",
+      "es": "℣. Oremos.",
+      "status": "SOURCE_CANDIDATE",
+      "latinMatch": true,
+      "runtimeAllowed": false
+    },
+    {
+      "date": "2027-02-10",
+      "card": "X.ASH.RITE.OR1",
+      "id": "X.ASH.RITE.OR1.05",
+      "kind": "TEXT",
+      "speaker": "PRIEST",
+      "speakerByForm": null,
+      "la": "Omnípotens sempitérne Deus, parce pæniténtibus, propitiáre supplicántibus: et míttere dignéris sanctum Angelum tuum de coelis, qui bene + dícat et sanctí + ficet hos cíneres, ut sint remédium salúbre ómnibus nomen sanctum tuum humilíter implorántibus, ac semetípsos pro consciéntia delictórum suórum accusántibus, ante conspéctum divínæ cleméntiæ tuæ facínora sua deplorántibus, vel sereníssimam pietátem tuam supplíciter obnixéque flagitántibus: et præsta per invocatiónem sanctíssimi nóminis tui; ut, quicúmque per eos aspérsi fúerint, pro redemptióne peccatórum suórum, córporis sanitátem et ánimæ tutélam percípiant. Per Christum, Dóminum nostrum.",
+      "laSource": [
+        {
+          "path": "web/www/missa/Latin/Tempora/Quadp3-3.txt",
+          "blob": "b011e027b3c96e8b6e94fc75d545b06ee24a78c2",
+          "key": "Prelude",
+          "lines": [
+            33
+          ]
+        }
+      ],
+      "esSource": [
+        {
+          "path": "web/www/missa/Espanol/Tempora/Quadp3-3.txt",
+          "blob": "1f605645f781eee566d0d2b091bd664deb9e7f91",
+          "key": "Prelude",
+          "lines": [
+            18
+          ]
+        },
+        {
+          "path": "web/www/missa/Espanol/Tempora/Quadp3-3.txt",
+          "blob": "1f605645f781eee566d0d2b091bd664deb9e7f91",
+          "key": "Prelude",
+          "lines": [
+            19
+          ]
+        }
+      ],
+      "expandedLatin": "Omnípotens sempitérne Deus, parce pæniténtibus, propitiáre supplicántibus: et míttere dignéris sanctum Angelum tuum de coelis, qui bene + dícat et sanctí + ficet hos cíneres, ut sint remédium salúbre ómnibus nomen sanctum tuum humilíter implorántibus, ac semetípsos pro consciéntia delictórum suórum accusántibus, ante conspéctum divínæ cleméntiæ tuæ facínora sua deplorántibus, vel sereníssimam pietátem tuam supplíciter obnixéque flagitántibus: et præsta per invocatiónem sanctíssimi nóminis tui; ut, quicúmque per eos aspérsi fúerint, pro redemptióne peccatórum suórum, córporis sanitátem et ánimæ tutélam percípiant. Per Christum, Dóminum nostrum.",
+      "es": "Oh Dios eterno y todopoderoso, sé propicio a los que te ruegan, perdona a los pecadores arrepentidos: y dígnate enviar del cielo a tu santo Ángel, que ben + diga y santi + fique estas cenizas, para que sean remedio saludable para todos aquellos que humildemente invocan tu santo nombre, confiesan que son pecadores, y, arrepentidos de sus faltas, se postran delante de Ti implorando tu misericordia: concédeles, por la invocación de tu santísimo nombre, que todos los que fueren espolvoreados con estas cenizas, en remisión de sus pecados, consigan la salud del cuerpo y la protección\ndel alma. Por Cristo nuestro Señor.",
+      "status": "SOURCE_CANDIDATE",
+      "latinMatch": true,
+      "runtimeAllowed": false
+    },
+    {
+      "date": "2027-02-10",
+      "card": "X.ASH.RITE.OR2",
+      "id": "X.ASH.RITE.OR2.01",
+      "kind": "VERSICLE",
+      "speaker": "PRIEST",
+      "speakerByForm": null,
+      "la": "℣. Orémus.",
+      "laSource": [
+        {
+          "path": "web/www/missa/Latin/Tempora/Quadp3-3.txt",
+          "blob": "b011e027b3c96e8b6e94fc75d545b06ee24a78c2",
+          "key": "Prelude",
+          "lines": [
+            37
+          ]
+        }
+      ],
+      "esSource": [
+        {
+          "path": "web/www/missa/Espanol/Tempora/Quadp3-3.txt",
+          "blob": "1f605645f781eee566d0d2b091bd664deb9e7f91",
+          "key": "Prelude",
+          "lines": [
+            22
+          ]
+        }
+      ],
+      "expandedLatin": "℣. Orémus.",
+      "es": "℣. Oremos.",
+      "status": "SOURCE_CANDIDATE",
+      "latinMatch": true,
+      "runtimeAllowed": false
+    },
+    {
+      "date": "2027-02-10",
+      "card": "X.ASH.RITE.OR2",
+      "id": "X.ASH.RITE.OR2.02",
+      "kind": "TEXT",
+      "speaker": "PRIEST",
+      "speakerByForm": null,
+      "la": "Deus, qui non mortem, sed pæniténtiam desíderas peccatórum: fragilitátem condiciónis humánæ benigníssime réspice; et hos cíneres, quos, causa proferéndæ humilitátis atque promeréndæ véniæ, capítibus nostris impóni decérnimus, bene + dícere pro tua pietáte dignáre: ut, qui nos cínerem esse, et ob pravitátis nostræ deméritum in púlverem reversúros cognóscimus; peccatórum ómnium véniam, et præmia pæniténtibus repromíssa, misericórditer cónsequi mereámur. Per Christum, Dóminum nostrum.",
+      "laSource": [
+        {
+          "path": "web/www/missa/Latin/Tempora/Quadp3-3.txt",
+          "blob": "b011e027b3c96e8b6e94fc75d545b06ee24a78c2",
+          "key": "Prelude",
+          "lines": [
+            38
+          ]
+        }
+      ],
+      "esSource": [
+        {
+          "path": "web/www/missa/Espanol/Tempora/Quadp3-3.txt",
+          "blob": "1f605645f781eee566d0d2b091bd664deb9e7f91",
+          "key": "Prelude",
+          "lines": [
+            23
+          ]
+        }
+      ],
+      "expandedLatin": "Deus, qui non mortem, sed pæniténtiam desíderas peccatórum: fragilitátem condiciónis humánæ benigníssime réspice; et hos cíneres, quos, causa proferéndæ humilitátis atque promeréndæ véniæ, capítibus nostris impóni decérnimus, bene + dícere pro tua pietáte dignáre: ut, qui nos cínerem esse, et ob pravitátis nostræ deméritum in púlverem reversúros cognóscimus; peccatórum ómnium véniam, et præmia pæniténtibus repromíssa, misericórditer cónsequi mereámur. Per Christum, Dóminum nostrum.",
+      "es": "Oh Dios, que no quieres la muerte, sino la conversión de los pecadores: mira con suma compasión la condición de la humana flaqueza, y dígnate, misericordioso, ben + decir Tú mismo estas cenizas, que vamos a recibir sobre nuestras cabezas en señal de la humildad cristiana y prenda del perdón que esperamos para que, reconociendo que somos polvo y en polvo debemos convertirnos, merezcamos alcanzar de tu misericordia el perdón de todos los pecados y el galardón prometido a los que hacen penitencia. Por Cristo nuestro Señor.",
+      "status": "SOURCE_CANDIDATE",
+      "latinMatch": true,
+      "runtimeAllowed": false
+    },
+    {
+      "date": "2027-02-10",
+      "card": "X.ASH.RITE.OR3",
+      "id": "X.ASH.RITE.OR3.01",
+      "kind": "VERSICLE",
+      "speaker": "PRIEST",
+      "speakerByForm": null,
+      "la": "℣. Orémus.",
+      "laSource": [
+        {
+          "path": "web/www/missa/Latin/Tempora/Quadp3-3.txt",
+          "blob": "b011e027b3c96e8b6e94fc75d545b06ee24a78c2",
+          "key": "Prelude",
+          "lines": [
+            42
+          ]
+        }
+      ],
+      "esSource": [
+        {
+          "path": "web/www/missa/Espanol/Tempora/Quadp3-3.txt",
+          "blob": "1f605645f781eee566d0d2b091bd664deb9e7f91",
+          "key": "Prelude",
+          "lines": [
+            26
+          ]
+        }
+      ],
+      "expandedLatin": "℣. Orémus.",
+      "es": "℣. Oremos.",
+      "status": "SOURCE_CANDIDATE",
+      "latinMatch": true,
+      "runtimeAllowed": false
+    },
+    {
+      "date": "2027-02-10",
+      "card": "X.ASH.RITE.OR3",
+      "id": "X.ASH.RITE.OR3.02",
+      "kind": "TEXT",
+      "speaker": "PRIEST",
+      "speakerByForm": null,
+      "la": "Deus, qui humiliatióne flécteris, et satisfactióne placáris: aurem tuæ pietátis inclína précibus nostris; et capítibus servórum tuórum, horum cínerum aspersióne contáctis, effúnde propítius grátiam tuæ benedictiónis: ut eos et spíritu compunctiónis répleas et, quæ juste postuláverint, efficáciter tríbuas; et concéssa perpétuo stabilíta et intácta manére decérnas. Per Christum, Dóminum nostrum.",
+      "laSource": [
+        {
+          "path": "web/www/missa/Latin/Tempora/Quadp3-3.txt",
+          "blob": "b011e027b3c96e8b6e94fc75d545b06ee24a78c2",
+          "key": "Prelude",
+          "lines": [
+            43
+          ]
+        }
+      ],
+      "esSource": [
+        {
+          "path": "web/www/missa/Espanol/Tempora/Quadp3-3.txt",
+          "blob": "1f605645f781eee566d0d2b091bd664deb9e7f91",
+          "key": "Prelude",
+          "lines": [
+            27
+          ]
+        }
+      ],
+      "expandedLatin": "Deus, qui humiliatióne flécteris, et satisfactióne placáris: aurem tuæ pietátis inclína précibus nostris; et capítibus servórum tuórum, horum cínerum aspersióne contáctis, effúnde propítius grátiam tuæ benedictiónis: ut eos et spíritu compunctiónis répleas et, quæ juste postuláverint, efficáciter tríbuas; et concéssa perpétuo stabilíta et intácta manére decérnas. Per Christum, Dóminum nostrum.",
+      "es": "Oh Dios, que te dejas vencer por la humillación y te aplacas por la penitencia: escucha misericordiosamente nuestros ruegos y derrama generoso la gracia de tu bendición sobre las cabezas espolvoreadas de ceniza de tus siervos; de suerte que los llenes del espíritu de compunción y a la vez atiendas eficazmente sus justas peticiones, disponiendo, además, que duren para siempre, firmes e intactas, las gracias. Por Cristo nuestro Señor.",
+      "status": "SOURCE_CANDIDATE",
+      "latinMatch": true,
+      "runtimeAllowed": false
+    },
+    {
+      "date": "2027-02-10",
+      "card": "X.ASH.RITE.OR4",
+      "id": "X.ASH.RITE.OR4.01",
+      "kind": "VERSICLE",
+      "speaker": "PRIEST",
+      "speakerByForm": null,
+      "la": "℣. Orémus.",
+      "laSource": [
+        {
+          "path": "web/www/missa/Latin/Tempora/Quadp3-3.txt",
+          "blob": "b011e027b3c96e8b6e94fc75d545b06ee24a78c2",
+          "key": "Prelude",
+          "lines": [
+            47
+          ]
+        }
+      ],
+      "esSource": [
+        {
+          "path": "web/www/missa/Espanol/Tempora/Quadp3-3.txt",
+          "blob": "1f605645f781eee566d0d2b091bd664deb9e7f91",
+          "key": "Prelude",
+          "lines": [
+            30
+          ]
+        }
+      ],
+      "expandedLatin": "℣. Orémus.",
+      "es": "℣. Oremos.",
+      "status": "SOURCE_CANDIDATE",
+      "latinMatch": true,
+      "runtimeAllowed": false
+    },
+    {
+      "date": "2027-02-10",
+      "card": "X.ASH.RITE.OR4",
+      "id": "X.ASH.RITE.OR4.02",
+      "kind": "TEXT",
+      "speaker": "PRIEST",
+      "speakerByForm": null,
+      "la": "Omnípotens sempitérne Deus, qui Ninivítis, in cínere et cilício pæniténtibus, indulgéntiæ tuæ remédia præstitísti: concéde propítius; ut sic eos imitémur hábitu, quaténus véniæ prosequámur obténtu. Per Christum, Dóminum nostrum.",
+      "laSource": [
+        {
+          "path": "web/www/missa/Latin/Tempora/Quadp3-3.txt",
+          "blob": "b011e027b3c96e8b6e94fc75d545b06ee24a78c2",
+          "key": "Prelude",
+          "lines": [
+            48
+          ]
+        },
+        {
+          "path": "web/www/missa/Latin/Tempora/Quadp3-3.txt",
+          "blob": "b011e027b3c96e8b6e94fc75d545b06ee24a78c2",
+          "key": "Prelude",
+          "lines": [
+            51
+          ]
+        }
+      ],
+      "esSource": [
+        {
+          "path": "web/www/missa/Espanol/Tempora/Quadp3-3.txt",
+          "blob": "1f605645f781eee566d0d2b091bd664deb9e7f91",
+          "key": "Prelude",
+          "lines": [
+            31
+          ]
+        },
+        {
+          "path": "web/www/missa/Espanol/Tempora/Quadp3-3.txt",
+          "blob": "1f605645f781eee566d0d2b091bd664deb9e7f91",
+          "key": "Prelude",
+          "lines": [
+            34
+          ]
+        }
+      ],
+      "expandedLatin": "Omnípotens sempitérne Deus, qui Ninivítis, in cínere et cilício pæniténtibus, indulgéntiæ tuæ remédia præstitísti: concéde propítius; ut sic eos imitémur hábitu, quaténus véniæ prosequámur obténtu.\nPer Christum, Dóminum nostrum.",
+      "es": "Oh Dios omnipotente y eterno, que concediste los remedios de tu perdón a los ninivitas mientras hacían penitencia en la ceniza y el cilicio: haz de modo que nosotros tan fielmente les imitemos en la penitencia, que alcancemos también la gracia de tu perdón.\nPor Cristo nuestro Señor.",
+      "status": "SOURCE_CANDIDATE",
+      "latinMatch": true,
+      "runtimeAllowed": false
+    },
+    {
+      "date": "2027-02-10",
+      "card": "X.ASH.RITE.OR4",
+      "id": "X.ASH.RITE.OR4.03",
+      "kind": "RESPONSE",
+      "speaker": "ALL",
+      "speakerByForm": null,
+      "la": "℟. Amen.",
+      "laSource": [
+        {
+          "path": "web/www/missa/Latin/Tempora/Quadp3-3.txt",
+          "blob": "b011e027b3c96e8b6e94fc75d545b06ee24a78c2",
+          "key": "Prelude",
+          "lines": [
+            52
+          ]
+        }
+      ],
+      "esSource": [
+        {
+          "path": "web/www/missa/Espanol/Tempora/Quadp3-3.txt",
+          "blob": "1f605645f781eee566d0d2b091bd664deb9e7f91",
+          "key": "Prelude",
+          "lines": [
+            35
+          ]
+        }
+      ],
+      "expandedLatin": "℟. Amen.",
+      "es": "℟. Amén.",
+      "status": "SOURCE_CANDIDATE",
+      "latinMatch": true,
+      "runtimeAllowed": false
+    },
+    {
+      "date": "2027-02-10",
+      "card": "X.ASH.RITE.RECIPIENT",
+      "id": "X.ASH.RITE.RECIPIENT.02",
+      "kind": "TEXT",
+      "speaker": "PRIEST",
+      "speakerByForm": null,
+      "la": "Memento, homo, quia pulvis es, et in púlverem revertéris.",
+      "laSource": [
+        {
+          "path": "web/www/missa/Latin/Tempora/Quadp3-3.txt",
+          "blob": "b011e027b3c96e8b6e94fc75d545b06ee24a78c2",
+          "key": "Prelude",
+          "lines": [
+            74
+          ]
+        }
+      ],
+      "esSource": [
+        {
+          "path": "web/www/missa/Espanol/Tempora/Quadp3-3.txt",
+          "blob": "1f605645f781eee566d0d2b091bd664deb9e7f91",
+          "key": "Prelude",
+          "lines": [
+            58
+          ]
+        }
+      ],
+      "expandedLatin": "Memento, homo, quia pulvis es, et in púlverem revertéris.",
+      "es": "Acuérdate, hombre, que eres polvo, y que en polvo has de convertirte.",
+      "status": "SOURCE_CANDIDATE",
+      "latinMatch": true,
+      "runtimeAllowed": false
+    },
+    {
+      "date": "2027-02-10",
+      "card": "X.ASH.RITE.CHANT1",
+      "id": "X.ASH.RITE.CHANT1.01",
+      "kind": "TEXT",
+      "speaker": "RITE_CHANT",
+      "speakerByForm": null,
+      "la": "Immutémur habitu, in cínere et cilício: jejunémus, et plorémus ante Dóminum: quia multum miséricors est dimíttere peccáta nostra Deus noster.",
+      "laSource": [
+        {
+          "path": "web/www/missa/Latin/Tempora/Quadp3-3.txt",
+          "blob": "b011e027b3c96e8b6e94fc75d545b06ee24a78c2",
+          "key": "Prelude",
+          "lines": [
+            58
+          ]
+        }
+      ],
+      "esSource": [
+        {
+          "path": "web/www/missa/Espanol/Tempora/Quadp3-3.txt",
+          "blob": "1f605645f781eee566d0d2b091bd664deb9e7f91",
+          "key": "Prelude",
+          "lines": [
+            41
+          ]
+        }
+      ],
+      "expandedLatin": "Immutémur habitu, in cínere et cilício: jejunémus, et plorémus ante Dóminum: quia multum miséricors est dimíttere peccáta nostra Deus noster.",
+      "es": "Cambiemos nuestro vestido por la ceniza y el cilicio: ayunemos y lloremos en la presencia del Señor; pues es nuestro Dios inmensamente misericordioso para perdonarnos los pecados.",
+      "status": "SOURCE_CANDIDATE",
+      "latinMatch": true,
+      "runtimeAllowed": false
+    },
+    {
+      "date": "2027-02-10",
+      "card": "X.ASH.RITE.CHANT2",
+      "id": "X.ASH.RITE.CHANT2.01",
+      "kind": "TEXT",
+      "speaker": "RITE_CHANT",
+      "speakerByForm": null,
+      "la": "Inter vestíbulum et altáre plorábunt sacerdótes minístri Dómini, et dicent: Parce, Dómine, parce pópulo tuo: et ne claudas ora canéntium te, Dómine.",
+      "laSource": [
+        {
+          "path": "web/www/missa/Latin/Tempora/Quadp3-3.txt",
+          "blob": "b011e027b3c96e8b6e94fc75d545b06ee24a78c2",
+          "key": "Prelude",
+          "lines": [
+            63
+          ]
+        }
+      ],
+      "esSource": [
+        {
+          "path": "web/www/missa/Espanol/Tempora/Quadp3-3.txt",
+          "blob": "1f605645f781eee566d0d2b091bd664deb9e7f91",
+          "key": "Prelude",
+          "lines": [
+            46
+          ]
+        }
+      ],
+      "expandedLatin": "Inter vestíbulum et altáre plorábunt sacerdótes minístri Dómini, et dicent: Parce, Dómine, parce pópulo tuo: et ne claudas ora canéntium te, Dómine.",
+      "es": "Entre el vestíbulo y el altar, llorarán los sacerdotes, ministros del Señor, diciendo: Perdona, Señor, perdona a tu pueblo; y no cierres la boca de los que a Ti claman, oh Señor.",
+      "status": "SOURCE_CANDIDATE",
+      "latinMatch": true,
+      "runtimeAllowed": false
+    },
+    {
+      "date": "2027-02-10",
+      "card": "X.ASH.RITE.RESP",
+      "id": "X.ASH.RITE.RESP.01",
+      "kind": "TEXT",
+      "speaker": "RITE_CHANT",
+      "speakerByForm": null,
+      "la": "Emendémus in mélius, quæ ignoránter peccávimus: ne, subito præoccupáti die mortis, quærámus spátium pæniténtiæ, et inveníre non possímus. Atténde, Dómine, et miserére: quia peccávimus tibi.",
+      "laSource": [
+        {
+          "path": "web/www/missa/Latin/Tempora/Quadp3-3.txt",
+          "blob": "b011e027b3c96e8b6e94fc75d545b06ee24a78c2",
+          "key": "Prelude",
+          "lines": [
+            68
+          ]
+        }
+      ],
+      "esSource": [
+        {
+          "path": "web/www/missa/Espanol/Tempora/Quadp3-3.txt",
+          "blob": "1f605645f781eee566d0d2b091bd664deb9e7f91",
+          "key": "Prelude",
+          "lines": [
+            51
+          ]
+        }
+      ],
+      "expandedLatin": "Emendémus in mélius, quæ ignoránter peccávimus: ne, subito præoccupáti die mortis, quærámus spátium pæniténtiæ, et inveníre non possímus. Atténde, Dómine, et miserére: quia peccávimus tibi.",
+      "es": null,
+      "status": "SPANISH_REFRAIN_OMITTED",
+      "latinMatch": true,
+      "runtimeAllowed": false
+    },
+    {
+      "date": "2027-02-10",
+      "card": "X.ASH.RITE.RESP",
+      "id": "X.ASH.RITE.RESP.02",
+      "kind": "TEXT",
+      "speaker": "RITE_CHANT",
+      "speakerByForm": null,
+      "la": "Adjuva nos, Deus, salutáris noster: et propter honórem nóminis tui, Dómine, líbera nos. Atténde, Dómine, et miserére: quia peccávimus tibi.",
+      "laSource": [
+        {
+          "path": "web/www/missa/Latin/Tempora/Quadp3-3.txt",
+          "blob": "b011e027b3c96e8b6e94fc75d545b06ee24a78c2",
+          "key": "Prelude",
+          "lines": [
+            70
+          ]
+        }
+      ],
+      "esSource": [
+        {
+          "path": "web/www/missa/Espanol/Tempora/Quadp3-3.txt",
+          "blob": "1f605645f781eee566d0d2b091bd664deb9e7f91",
+          "key": "Prelude",
+          "lines": [
+            53
+          ]
+        }
+      ],
+      "expandedLatin": "℣. Adjuva nos, Deus, salutáris noster: et propter honórem nóminis tui, Dómine, líbera nos. Atténde, Dómine, et miserére: quia peccávimus tibi.",
+      "es": null,
+      "status": "SPANISH_REFRAIN_DIVERGENCE",
+      "latinMatch": true,
+      "runtimeAllowed": false
+    },
+    {
+      "date": "2027-02-10",
+      "card": "X.ASH.RITE.RESP",
+      "id": "X.ASH.RITE.RESP.03",
+      "kind": "TEXT",
+      "speaker": "RITE_CHANT",
+      "speakerByForm": null,
+      "la": "Glória Patri, et Fílio, et Spirítui Sancto. Atténde, Dómine, et miserére: quia peccávimus tibi.",
+      "laSource": [
+        {
+          "path": "web/www/missa/Latin/Tempora/Quadp3-3.txt",
+          "blob": "b011e027b3c96e8b6e94fc75d545b06ee24a78c2",
+          "key": "Prelude",
+          "lines": [
+            71
+          ]
+        }
+      ],
+      "esSource": [
+        {
+          "path": "web/www/missa/Espanol/Tempora/Quadp3-3.txt",
+          "blob": "1f605645f781eee566d0d2b091bd664deb9e7f91",
+          "key": "Prelude",
+          "lines": [
+            54
+          ]
+        }
+      ],
+      "expandedLatin": "℣. Glória Patri, et Fílio, et Spirítui Sancto. Atténde, Dómine, et miserére: quia peccávimus tibi.",
+      "es": null,
+      "status": "SPANISH_REFRAIN_DIVERGENCE",
+      "latinMatch": true,
+      "runtimeAllowed": false
+    },
+    {
+      "date": "2027-02-10",
+      "card": "X.ASH.RITE.END",
+      "id": "X.ASH.RITE.END.02",
+      "kind": "VERSICLE",
+      "speaker": "PRIEST",
+      "speakerByForm": null,
+      "la": "℣. Dóminus vobíscum.",
+      "laSource": [
+        {
+          "path": "web/www/missa/Latin/Tempora/Quadp3-3.txt",
+          "blob": "b011e027b3c96e8b6e94fc75d545b06ee24a78c2",
+          "key": "Prelude",
+          "lines": [
+            78
+          ]
+        }
+      ],
+      "esSource": [
+        {
+          "path": "web/www/missa/Espanol/Tempora/Quadp3-3.txt",
+          "blob": "1f605645f781eee566d0d2b091bd664deb9e7f91",
+          "key": "Prelude",
+          "lines": [
+            61
+          ]
+        }
+      ],
+      "expandedLatin": "℣. Dóminus vobíscum.",
+      "es": "P. El Señor esté con vosotros.",
+      "status": "SOURCE_CANDIDATE",
+      "latinMatch": true,
+      "runtimeAllowed": false
+    },
+    {
+      "date": "2027-02-10",
+      "card": "X.ASH.RITE.END",
+      "id": "X.ASH.RITE.END.03",
+      "kind": "RESPONSE",
+      "speaker": "ALL",
+      "speakerByForm": null,
+      "la": "℟. Et cum spíritu tuo.",
+      "laSource": [
+        {
+          "path": "web/www/missa/Latin/Tempora/Quadp3-3.txt",
+          "blob": "b011e027b3c96e8b6e94fc75d545b06ee24a78c2",
+          "key": "Prelude",
+          "lines": [
+            79
+          ]
+        }
+      ],
+      "esSource": [
+        {
+          "path": "web/www/missa/Espanol/Tempora/Quadp3-3.txt",
+          "blob": "1f605645f781eee566d0d2b091bd664deb9e7f91",
+          "key": "Prelude",
+          "lines": [
+            62
+          ]
+        }
+      ],
+      "expandedLatin": "℟. Et cum spíritu tuo.",
+      "es": "℟. Y con tu espíritu.",
+      "status": "SOURCE_CANDIDATE",
+      "latinMatch": true,
+      "runtimeAllowed": false
+    },
+    {
+      "date": "2027-02-10",
+      "card": "X.ASH.RITE.END",
+      "id": "X.ASH.RITE.END.04",
+      "kind": "VERSICLE",
+      "speaker": "PRIEST",
+      "speakerByForm": null,
+      "la": "℣. Orémus.",
+      "laSource": [
+        {
+          "path": "web/www/missa/Latin/Tempora/Quadp3-3.txt",
+          "blob": "b011e027b3c96e8b6e94fc75d545b06ee24a78c2",
+          "key": "Prelude",
+          "lines": [
+            80
+          ]
+        }
+      ],
+      "esSource": [
+        {
+          "path": "web/www/missa/Espanol/Tempora/Quadp3-3.txt",
+          "blob": "1f605645f781eee566d0d2b091bd664deb9e7f91",
+          "key": "Prelude",
+          "lines": [
+            63
+          ]
+        }
+      ],
+      "expandedLatin": "℣. Orémus.",
+      "es": "℣. Oremos.",
+      "status": "SOURCE_CANDIDATE",
+      "latinMatch": true,
+      "runtimeAllowed": false
+    },
+    {
+      "date": "2027-02-10",
+      "card": "X.ASH.RITE.END",
+      "id": "X.ASH.RITE.END.05",
+      "kind": "TEXT",
+      "speaker": "PRIEST",
+      "speakerByForm": null,
+      "la": "Concéde nobis, Dómine, præsídia milítiæ christiánæ sanctis inchoáre jejúniis: ut, contra spiritáles nequítias pugnatúri, continéntiæ muniámur auxíliis. Per Christum, Dóminum nostrum.",
+      "laSource": [
+        {
+          "path": "web/www/missa/Latin/Tempora/Quadp3-3.txt",
+          "blob": "b011e027b3c96e8b6e94fc75d545b06ee24a78c2",
+          "key": "Prelude",
+          "lines": [
+            81
+          ]
+        }
+      ],
+      "esSource": [
+        {
+          "path": "web/www/missa/Espanol/Tempora/Quadp3-3.txt",
+          "blob": "1f605645f781eee566d0d2b091bd664deb9e7f91",
+          "key": "Prelude",
+          "lines": [
+            64
+          ]
+        }
+      ],
+      "expandedLatin": "Concéde nobis, Dómine, præsídia milítiæ christiánæ sanctis inchoáre jejúniis: ut, contra spiritáles nequítias pugnatúri, continéntiæ muniámur auxíliis. Per Christum, Dóminum nostrum.",
+      "es": "Concédenos, Señor, la gracia de comenzar, con los santos ayunos, la carrera de la milicia cristiana: a fin de que, luchando contra la perversidad de los espíritus malignos, seamos protegidos por las armas de la continencia. Por Cristo nuestro Señor.",
+      "status": "SOURCE_CANDIDATE",
+      "latinMatch": true,
+      "runtimeAllowed": false
+    }
+  ],
+  "unmapped": [
+    {
+      "card": "X.ASH.RITE.OPEN",
+      "id": "X.ASH.RITE.OPEN.01",
+      "kind": "RUBRIC",
+      "la": null,
+      "status": "NO_EXACT_PAIR_IN_THIS_INCREMENT",
+      "runtimeAllowed": false
+    },
+    {
+      "card": "X.ASH.RITE.OPEN",
+      "id": "X.ASH.RITE.OPEN.04",
+      "kind": "TEXT",
+      "la": "Glória Patri, et Fílio, et Spirítui Sancto. Sicut erat in princípio, et nunc, et semper, et in sǽcula sæculórum. Amen.",
+      "status": "NO_EXACT_PAIR_IN_THIS_INCREMENT",
+      "runtimeAllowed": false
+    },
+    {
+      "card": "X.ASH.RITE.OR1",
+      "id": "X.ASH.RITE.OR1.01",
+      "kind": "RUBRIC",
+      "la": null,
+      "status": "NO_EXACT_PAIR_IN_THIS_INCREMENT",
+      "runtimeAllowed": false
+    },
+    {
+      "card": "X.ASH.RITE.OR1",
+      "id": "X.ASH.RITE.OR1.06",
+      "kind": "RESPONSE",
+      "la": "℟. Amen.",
+      "status": "NO_EXACT_PAIR_IN_THIS_INCREMENT",
+      "runtimeAllowed": false
+    },
+    {
+      "card": "X.ASH.RITE.OR2",
+      "id": "X.ASH.RITE.OR2.03",
+      "kind": "RESPONSE",
+      "la": "℟. Amen.",
+      "status": "NO_EXACT_PAIR_IN_THIS_INCREMENT",
+      "runtimeAllowed": false
+    },
+    {
+      "card": "X.ASH.RITE.OR3",
+      "id": "X.ASH.RITE.OR3.03",
+      "kind": "RESPONSE",
+      "la": "℟. Amen.",
+      "status": "NO_EXACT_PAIR_IN_THIS_INCREMENT",
+      "runtimeAllowed": false
+    },
+    {
+      "card": "X.ASH.RITE.SPRINKLE",
+      "id": "X.ASH.RITE.SPRINKLE.01",
+      "kind": "RUBRIC",
+      "la": null,
+      "status": "NO_EXACT_PAIR_IN_THIS_INCREMENT",
+      "runtimeAllowed": false
+    },
+    {
+      "card": "X.ASH.RITE.SPRINKLE",
+      "id": "X.ASH.RITE.SPRINKLE.02",
+      "kind": "PRIVATE",
+      "la": "Asperges me, Dómine, hyssópo, et mundábor: lavábis me, et super nivem dealbábor.",
+      "status": "NO_EXACT_PAIR_IN_THIS_INCREMENT",
+      "runtimeAllowed": false
+    },
+    {
+      "card": "X.ASH.RITE.INCENSE",
+      "id": "X.ASH.RITE.INCENSE.01",
+      "kind": "RUBRIC",
+      "la": null,
+      "status": "NO_EXACT_PAIR_IN_THIS_INCREMENT",
+      "runtimeAllowed": false
+    },
+    {
+      "card": "X.ASH.RITE.CELEBRANT",
+      "id": "X.ASH.RITE.CELEBRANT.01",
+      "kind": "RUBRIC",
+      "la": null,
+      "status": "NO_EXACT_PAIR_IN_THIS_INCREMENT",
+      "runtimeAllowed": false
+    },
+    {
+      "card": "X.ASH.RITE.RECIPIENT",
+      "id": "X.ASH.RITE.RECIPIENT.01",
+      "kind": "RUBRIC",
+      "la": null,
+      "status": "NO_EXACT_PAIR_IN_THIS_INCREMENT",
+      "runtimeAllowed": false
+    },
+    {
+      "card": "X.ASH.RITE.END",
+      "id": "X.ASH.RITE.END.01",
+      "kind": "RUBRIC",
+      "la": null,
+      "status": "NO_EXACT_PAIR_IN_THIS_INCREMENT",
+      "runtimeAllowed": false
+    },
+    {
+      "card": "X.ASH.RITE.END",
+      "id": "X.ASH.RITE.END.06",
+      "kind": "RESPONSE",
+      "la": "℟. Amen.",
+      "status": "NO_EXACT_PAIR_IN_THIS_INCREMENT",
+      "runtimeAllowed": false
+    },
+    {
+      "card": "X.ASH.RITE.HANDOFF",
+      "id": "X.ASH.RITE.HANDOFF.01",
+      "kind": "RUBRIC",
+      "la": null,
+      "status": "NO_EXACT_PAIR_IN_THIS_INCREMENT",
+      "runtimeAllowed": false
+    }
+  ],
+  "policy": "Review-only native snapshot binding. Normalization preserves all letters and digits and removes punctuation, diacritics, leading roles, ligatures and i/j distinctions. No active runtime admission; source rights pending. Ash rite split and roles retained; no silent rewriting."
+}
