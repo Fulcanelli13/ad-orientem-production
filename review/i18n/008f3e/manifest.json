@@ -1,0 +1,71 @@
+{
+  "phase": "008F3E",
+  "productionApproved": false,
+  "baselineSha256": "628c1beaf5e774abcf653e7b6fdc1a89d84caf3cd7cc6cbe30de6f42374fdcbc",
+  "candidate": {
+    "name": "Ad-Orientem-AO-I18N-008F3E-review.zip",
+    "sha256": "158d089a819a6212e58b010932fb75f06d8cf1e216ec226d370231ea121ccff1",
+    "bytes": 43971863
+  },
+  "kit": {
+    "name": "AO-I18N-008F3E-holy-thursday-qualification-kit.zip",
+    "sha256": "2acdba42264cf6dcfa5195a74b1814ddc3d42f2fc9ce220b09f5102aeb68a48f",
+    "bytes": 21032
+  },
+  "coverage": {
+    "reviewModules": 4,
+    "properGroupsPreserved": 9,
+    "seasonalCanonDrafts": 3,
+    "completedPreviouslyAbbreviatedTexts": [
+      "Communicantes",
+      "Qui pridie through invitation before consecration formula"
+    ],
+    "reviewNotes": 10,
+    "source": {
+      "latinBlob": "3141a6f6297dce272cb0d80234166dac59d5ba9a",
+      "lines": [
+        157,
+        170
+      ],
+      "selection": "manual, includes St Joseph, edition verification pending"
+    }
+  },
+  "qualification": {
+    "nodeVersion": "22.16.0",
+    "endToEndModelScenarios": 150,
+    "stateVisits": 9620,
+    "sequenceModelChecks": 214680,
+    "inventoryAndHookChecks": 998,
+    "regressionChecks": {
+      "mass": 372,
+      "mandatum": 1969,
+      "repose": 755,
+      "stripping": 1751
+    },
+    "total": 220525,
+    "failed": 0,
+    "browserAssertions": 0,
+    "browser": "ERR_BLOCKED_BY_ADMINISTRATOR before navigation",
+    "serviceWorkerRuntime": "not executed",
+    "offlineInventory": 495,
+    "archiveZipIntegrity": "passed"
+  },
+  "archive": {
+    "unchangedAppFiles": 492,
+    "unchangedArchiveFiles": 545,
+    "modified": 3,
+    "added": 4,
+    "removed": 0,
+    "hashes": {
+      "holy-thursday-review.html": "1cd89796e62d15fe0bd932bf727aa64760b672be4d2a6a87c47e11791de420b8",
+      "offline-worker.js": "b3e7fb5082780a314df0df0bd5d4c96e146cb7710ff9f83b5d11f36bda8022f0",
+      "src/pray/holy-thursday-review-data.mjs": "eecc81c6f6fffd8bf1fa0fd9f3b218a05e73266fdda5805d7bb3fd5ae8bea611",
+      "holy-thursday-sequence.html": "1ff72b3a530992b4012c4104bfd465c504bf51af4d9896dc0d644e5808fcae2a",
+      "src/pray/holy-thursday-sequence-notes.mjs": "9c5abc87b4cb1fb570f367e39ea19abb6723b37808eb3bfc7ae707357717963b",
+      "src/pray/holy-thursday-sequence-ui.mjs": "f235ff3a3d897dd314472b66d7365d9372a7f8fc5c5fc1bdb7bd79f10d051710",
+      "src/pray/holy-thursday-sequence.mjs": "011d4e824ecc9c766668d1651743c17592a2a39a102e4a063f4e72ce57100024"
+    }
+  },
+  "scope": "Consolidated standalone review linked from Holy Thursday page. Explicit manual transitions at homily, after Mass, after repose, and completion. Optional Mandatum, repeats, silent adoration, clergy-dependent stripping. Session not persisted. Original draft Polish translations; full Communicantes and Qui pridie to pre-consecration invitation only, not full Canon. No real ceremony inference, no native Mass session, no cinematic update, no bell timeline or Schola ticker. Missing native March 25 formulary and edition resolver, rights, independent linguistic and browser qualification remain blockers. Regression A changes two fragment assertions to completed text; earlier module-specific archive audits replaced by current inventory audit. GitHub manifest only; complete patch and replay tests in downloadable kit.",
+  "next": "008F4A: Good Friday native/source inventory and opening rites, lessons and Passion review handoff. Then solemn intercessions, adoration of Cross and Communion."
+}
