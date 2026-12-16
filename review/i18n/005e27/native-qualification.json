@@ -1,0 +1,84 @@
+{
+  "schema": "AO_ES_PRELENT_NATIVE_QUALIFICATION_V1",
+  "productionApproved": false,
+  "releaseAuthorized": false,
+  "baselineArchiveSha256": "890b7a99da8ef0dfbd90e8f1f45d4bd2ea6393fe8a3ddec96b08cd10f762958e",
+  "candidateArchiveSha256": "e90490f7a1cc52c9e99c0c6e8384212915b6e1d30aed772b709779d6d52de8ab",
+  "boundLedgerSha256": "223da365940b8540ca073ece8e3384e7d82e402410eaa9d21d8430f564c12e80",
+  "sourceInputSha256": "a19433cf2c70d49b057a6169875b8cecd353d5500943e31957205c1cb5de1b1c",
+  "inputBlob": "ffd898335745d74ee42c8ac22c7b66874c07baba",
+  "inputFingerprint": "2f8a2948",
+  "dates": [
+    {
+      "date": "2027-01-24",
+      "path": "Tempora/Quadp1-0",
+      "fi": 0,
+      "candidates": 7,
+      "held": [
+        "EPISTLE_OR_LESSON.1",
+        "GOSPEL.1",
+        "SECRET_SET.1"
+      ]
+    },
+    {
+      "date": "2027-01-31",
+      "path": "Tempora/Quadp2-0",
+      "fi": 0,
+      "candidates": 8,
+      "held": [
+        "EPISTLE_OR_LESSON.1",
+        "GOSPEL.1"
+      ]
+    }
+  ],
+  "nativeLatinMatches": 19,
+  "aliasConflict": {
+    "date": "2027-01-24",
+    "slot": "SECRET_SET.1",
+    "nativeDigest": "a790df839027307cf690bcb0f817e12a1a1357f7c5243ba34f02d9b23aeac0e6",
+    "sourceDigest": "739d346352c803442375bb1f60302dd32dfda7c49238740dccc008ba21deb264",
+    "nativeIncipit": "Accepta sit in conspectu tuo",
+    "upstreamIncipit": "Muneribus nostris",
+    "action": "hold, do not change native text"
+  },
+  "normalization": "Input Latin digest equality followed by exact native Latin, sourcePath, identity, LOW/SUNG metadata, active sequence uniqueness and Gloria/Credo guards. Native POSTCOMMUNION_SET replaces source inventory slot POSTCOMMUNION. Editorial v. marker omitted from Preface display only; original retained. Four reading witnesses held; other Scriptural text candidates not approved for redistribution.",
+  "remaining": [
+    {
+      "date": "2027-02-07",
+      "key": "Quadp3-0",
+      "sourceRecovered": true,
+      "nativeSnapshotInE25": false,
+      "status": "RECONCILE_V1_3_1"
+    },
+    {
+      "date": "2027-02-10",
+      "key": "Quadp3-3",
+      "sourceRecovered": true,
+      "nativeSnapshotInE25": false,
+      "status": "RECONCILE_V1_3_1"
+    },
+    {
+      "date": "2027-02-14",
+      "key": "Quad1-0",
+      "sourceRecovered": true,
+      "nativeSnapshotInE25": false,
+      "status": "RECONCILE_V1_3_1"
+    }
+  ],
+  "qualification": {
+    "passed": 892,
+    "total": 892,
+    "contexts": 12,
+    "priorPacketRegressionContexts": 24,
+    "recordsReached": 20,
+    "offlineVerified": 470,
+    "unchangedArchiveEntries": 561,
+    "byteIdenticalReplay": true,
+    "actualBrowser": false
+  },
+  "filesChanged": [
+    "src/mass/es-source-review.mjs",
+    "offline-worker.js"
+  ],
+  "delivery": "Full executable archive, source input, bound ledger, builder and native-module synthetic tests in conversation package. GitHub retains source witnesses, comparison input and this qualification index."
+}
