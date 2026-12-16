@@ -1,0 +1,1423 @@
+{
+  "schema": "AO_PT_POST_PENTECOST_II_VIII_REVIEW_V1",
+  "status": "REVIEW_ONLY",
+  "productionApproved": false,
+  "canOpenLiveSession": false,
+  "pins": {
+    "trinity": {
+      "ref": "f789f64e4bfce7de06631c42797b0d7609d11788",
+      "path": "review/i18n/007j7a1/pt-trinity-sunday-review.json",
+      "blob": "35144e90babb1d46826ebcb3faa58b1374e2c7dd"
+    },
+    "secretDonor": {
+      "ref": "1766e470e44d124eca3079e84709862ee8dfc7e0",
+      "path": "web/www/missa/Latin/Tempora/Quad4-6.txt",
+      "blob": "6c5e5b85ae78b6fc82a720fe064e00b528016676"
+    },
+    "olderThirdLatin": {
+      "ref": "1766e470e44d124eca3079e84709862ee8dfc7e0",
+      "path": "web/www/missa/Latin/Tempora/Pent03-0.txt",
+      "blob": "acf8760a8cbd9bdedc21a9da0251d3f06fd82fb9"
+    },
+    "olderThirdPortuguese": {
+      "ref": "1766e470e44d124eca3079e84709862ee8dfc7e0",
+      "path": "web/www/missa/Portugues/Tempora/Pent03-0.txt",
+      "blob": "6ce07bcc045c1e55515222971dbce78a5bae407f"
+    }
+  },
+  "days": [
+    {
+      "sunday": 2,
+      "date": "2027-05-30",
+      "sourcePath": "Tempora/Pent02-0",
+      "sourcePins": [
+        {
+          "ref": "1766e470e44d124eca3079e84709862ee8dfc7e0",
+          "path": "web/www/missa/Latin/Tempora/Pent02-0.txt",
+          "blob": "934264dad5ea530084fc8dfe15eed79edf07c607"
+        },
+        {
+          "ref": "1766e470e44d124eca3079e84709862ee8dfc7e0",
+          "path": "web/www/missa/Portugues/Tempora/Pent02-0.txt",
+          "blob": "aadeb4462c5eb225102c19300700a75c46f9a2a1"
+        }
+      ],
+      "rule": "ex Tempora/Pent01-4\nGloria\nCredo\nPrefatio=Nat\nPrefatio1960=Trinitate",
+      "records": [
+        {
+          "section": "Introitus",
+          "rawLatin": "!Ps 17:19-20\nv. Factus est Dóminus protéctor meus, et edúxit me in latitúdinem: salvum me fecit, quóniam vóluit me.\n!Ps 17:2-3\nDíligam te. Dómine, virtus mea: Dóminus firmaméntum meum et refúgium meum et liberátor meus.\n&Gloria\nv. Factus est Dóminus protéctor meus, et edúxit me in latitúdinem: salvum me fecit, quóniam vóluit me.",
+          "latin": "!Ps 17:19-20\nv. Factus est Dóminus protéctor meus, et edúxit me in latitúdinem: salvum me fecit, quóniam vóluit me.\n!Ps 17:2-3\nDíligam te. Dómine, virtus mea: Dóminus firmaméntum meum et refúgium meum et liberátor meus.\n&Gloria\nv. Factus est Dóminus protéctor meus, et edúxit me in latitúdinem: salvum me fecit, quóniam vóluit me.",
+          "historicalPortuguese": "!Sl. 17:19-20.\nv. O Senhor fez-se o meu protector e conduziu-me para o largo: E, porque me amava, salvou-me.\n!Sl 17:2-3\nAmar-Vos-ei, Senhor, pois sois a minha fortaleza. Sim, o Senhor é o meu sustentáculo, refúgio e libertador.\n&Gloria\nv. O Senhor fez-se o meu protector e conduziu-me para o largo: E, porque me amava, salvou-me.",
+          "ptDraft": "O Senhor fez-se o meu protector e conduziu-me para o largo: E, porque me amava, salvou-me.\nAmar-Vos-ei, Senhor, pois sois a minha fortaleza. Sim, o Senhor é o meu sustentáculo, refúgio e libertador.\nGlória ao Pai, e ao Filho, e ao Espírito Santo. Como era no princípio, agora e sempre, e por todos os séculos dos séculos. Ámen.\nO Senhor fez-se o meu protector e conduziu-me para o largo: E, porque me amava, salvou-me.",
+          "origin": "HISTORICAL_WITNESS_REVIEW",
+          "edits": [],
+          "conclusion": null,
+          "chant": null,
+          "reference": null,
+          "renderAllowed": false
+        },
+        {
+          "section": "Oratio",
+          "rawLatin": "Sancti nóminis tui, Dómine, timórem páriter et amórem fac nos habére perpétuum: quia numquam tua gubernatióne destítuis, quos in soliditáte tuæ dilectiónis instítuis.\n$Per Dominum",
+          "latin": "Sancti nóminis tui, Dómine, timórem páriter et amórem fac nos habére perpétuum: quia numquam tua gubernatióne destítuis, quos in soliditáte tuæ dilectiónis instítuis.\n$Per Dominum",
+          "historicalPortuguese": "Fazei, Senhor, que possuamos perpetuamente o temor e o amor do vosso santo nome, porquanto nunca cessais de inspirar e dirigir aqueles em quem infundistes solidamente o vosso amor.\n$Per Dominum",
+          "ptDraft": "Fazei, Senhor, que tenhamos perpetuamente o temor e o amor do vosso santo nome, porque nunca privais do vosso governo aqueles que estabeleceis na firmeza do vosso amor.",
+          "origin": "LATIN_DERIVED_DRAFT",
+          "edits": [],
+          "conclusion": {
+            "bodyLatin": "Sancti nóminis tui, Dómine, timórem páriter et amórem fac nos habére perpétuum: quia numquam tua gubernatióne destítuis, quos in soliditáte tuæ dilectiónis instítuis.",
+            "macro": "$Per Dominum",
+            "pt": "Por Nosso Senhor Jesus Cristo, vosso Filho, que convosco vive e reina na unidade do Espírito Santo, Deus, por todos os séculos dos séculos.",
+            "amen": "Ámen.",
+            "audibleTailHeld": false
+          },
+          "chant": null,
+          "reference": null,
+          "renderAllowed": false
+        },
+        {
+          "section": "Lectio",
+          "rawLatin": "Léctio Epístolæ beáti Joánnis Apóstoli\n!1 John 3:13-18\nCaríssimi: Nolíte mirári, si odit vos mundus. Nos scimus, quóniam transláti sumus de morte ad vitam, quóniam dilígimus fratres. Qui non díligit, manet in morte: omnis, qui odit fratrem suum, homicída est. Et scitis, quóniam omnis homicída non habet vitam ætérnam in semetípso manéntem. In hoc cognóvimus caritátem Dei, quóniam ille ánimam suam pro nobis pósuit: et nos debémus pro frátribus ánimas pónere. Qui habúerit substántiam hujus mundi, et víderit fratrem suum necessitátem habére, et cláuserit víscera sua ab eo: quómodo cáritas Dei manet in eo? Filíoli mei, non diligámus verbo neque lingua, sed ópere et veritáte.",
+          "latin": "Léctio Epístolæ beáti Joánnis Apóstoli\n!1 John 3:13-18\nCaríssimi: Nolíte mirári, si odit vos mundus. Nos scimus, quóniam transláti sumus de morte ad vitam, quóniam dilígimus fratres. Qui non díligit, manet in morte: omnis, qui odit fratrem suum, homicída est. Et scitis, quóniam omnis homicída non habet vitam ætérnam in semetípso manéntem. In hoc cognóvimus caritátem Dei, quóniam ille ánimam suam pro nobis pósuit: et nos debémus pro frátribus ánimas pónere. Qui habúerit substántiam hujus mundi, et víderit fratrem suum necessitátem habére, et cláuserit víscera sua ab eo: quómodo cáritas Dei manet in eo? Filíoli mei, non diligámus verbo neque lingua, sed ópere et veritáte.",
+          "historicalPortuguese": "Lição da Ep.ª do B. Ap.º João.\n!1 Jo 3:13-18.\nCaríssimos: Não vos admireis se porventura o mundo vos odeia. Sabemos que passámos da morte à vida, porque amamos os nossos irmãos. Aquele que não ama, permanece na morte. Aquele que odiar o seu irmão, é homicida; e bem sabeis que em nenhum homicida permanece a vida eterna. Por este sinal conhecemos o amor de Deus: É que, assim como Ele deu a vida por nós, assim também devemos dar a vida pelos nossos irmãos. Se alguém, tendo bens neste mundo e vendo seu irmão com necessidade, lhe fecha o coração, porventura permanece nele o amor de Deus? Meus filhinhos: Não amemos somente com palavras e com desejos, mas com obras e verdade.",
+          "ptDraft": "Lição da Ep.ª do B. Ap.º João.\nCaríssimos: Não vos admireis se porventura o mundo vos odeia. Sabemos que passámos da morte à vida, porque amamos os nossos irmãos. Aquele que não ama, permanece na morte. Aquele que odiar o seu irmão, é homicida; e bem sabeis que em nenhum homicida permanece a vida eterna. Por este sinal conhecemos o amor de Deus: É que, assim como Ele deu a vida por nós, assim também devemos dar a vida pelos nossos irmãos. Se alguém, tendo bens neste mundo e vendo seu irmão com necessidade, lhe fecha o coração, porventura permanece nele o amor de Deus? Meus filhinhos: Não amemos somente de palavra nem de língua, mas com obras e verdade.",
+          "origin": "HISTORICAL_WITNESS_REVIEW",
+          "edits": [
+            {
+              "from": "com palavras e com desejos",
+              "to": "de palavra nem de língua"
+            }
+          ],
+          "conclusion": null,
+          "chant": null,
+          "reference": null,
+          "renderAllowed": false
+        },
+        {
+          "section": "Graduale",
+          "rawLatin": "!Ps 119:1-2\nAd Dóminum, cum tribulárer, clamávi, et exaudívit me.\nV. Dómine, libera ánimam meam a lábiis iníquis, et a lingua dolósa. Allelúja, allelúja.\n!Ps 7:2\nDómine, Deus meus, in te sperávi: salvum me fac ex ómnibus persequéntibus me et líbera me. Allelúja.",
+          "latin": "!Ps 119:1-2\nAd Dóminum, cum tribulárer, clamávi, et exaudívit me.\nV. Dómine, libera ánimam meam a lábiis iníquis, et a lingua dolósa. Allelúja, allelúja.\n!Ps 7:2\nDómine, Deus meus, in te sperávi: salvum me fac ex ómnibus persequéntibus me et líbera me. Allelúja.",
+          "historicalPortuguese": "!Sl. 119:1-2.\nQuando estava na tribulação, clamei pelo Senhor, que me ouviu.\nV. Livrai, Senhor, a minha alma dos lábios mentirosos e da língua traiçoeira. Aleluia, aleluia.\n!Sl 7:2\nV. Senhor, meu Deus, refugio-me em Vós: salvai-me das mãos dos meus perseguidores: livrai-me. Aleluia.",
+          "ptDraft": "Quando estava na tribulação, clamei pelo Senhor, que me ouviu.\nV. Livrai, Senhor, a minha alma dos lábios mentirosos e da língua traiçoeira.\nAleluia, aleluia.\nV. Senhor, meu Deus, refugio-me em Vós: salvai-me das mãos dos meus perseguidores: livrai-me. Aleluia.",
+          "origin": "HISTORICAL_WITNESS_REVIEW",
+          "edits": [],
+          "conclusion": null,
+          "chant": {
+            "parts": [
+              {
+                "kind": "GRADUAL",
+                "latin": "!Ps 119:1-2\nAd Dóminum, cum tribulárer, clamávi, et exaudívit me.\nV. Dómine, libera ánimam meam a lábiis iníquis, et a lingua dolósa. ",
+                "pt": "Quando estava na tribulação, clamei pelo Senhor, que me ouviu.\nV. Livrai, Senhor, a minha alma dos lábios mentirosos e da língua traiçoeira."
+              },
+              {
+                "kind": "ALLELUIA",
+                "latin": "Allelúja, allelúja.\n!Ps 7:2\nDómine, Deus meus, in te sperávi: salvum me fac ex ómnibus persequéntibus me et líbera me. Allelúja.",
+                "pt": "Aleluia, aleluia.\nV. Senhor, meu Deus, refugio-me em Vós: salvai-me das mãos dos meus perseguidores: livrai-me. Aleluia."
+              }
+            ]
+          },
+          "reference": null,
+          "renderAllowed": false
+        },
+        {
+          "section": "Evangelium",
+          "rawLatin": "Sequéntia ++ sancti Evangélii secúndum Lucam\n!Luc 14:16-24\nIn illo témpore: Dixit Jesus pharisǽis parábolam hanc: Homo quidam fecit cœnam magnam, et vocávit multos. Et misit servum suum hora cœnæ dícere invitátis, ut venírent, quia jam paráta sunt ómnia. Et cœpérunt simul omnes excusáre. Primus dixit ei: Villam emi, et necésse hábeo exíre et vidére illam: rogo te, habe me excusátum. Et alter dixit: Juga boum emi quinque et eo probáre illa: rogo te, habe me excusátum. Et álius dixit: Uxórem duxi, et ídeo non possum veníre. Et revérsus servus nuntiávit hæc dómino suo. Tunc irátus paterfamílias, dixit servo suo: Exi cito in pláteas et vicos civitátis: et páuperes ac débiles et cæcos et claudos íntroduc huc. Et ait servus: Dómine, factum est, ut imperásti, et adhuc locus est. Et ait dóminus servo: Exi in vias et sepes: et compélle intrare, ut impleátur domus mea. Dico autem vobis, quod nemo virórum illórum, qui vocáti sunt, gustábit cœnam meam.",
+          "latin": "Sequéntia ++ sancti Evangélii secúndum Lucam\n!Luc 14:16-24\nIn illo témpore: Dixit Jesus pharisǽis parábolam hanc: Homo quidam fecit cœnam magnam, et vocávit multos. Et misit servum suum hora cœnæ dícere invitátis, ut venírent, quia jam paráta sunt ómnia. Et cœpérunt simul omnes excusáre. Primus dixit ei: Villam emi, et necésse hábeo exíre et vidére illam: rogo te, habe me excusátum. Et alter dixit: Juga boum emi quinque et eo probáre illa: rogo te, habe me excusátum. Et álius dixit: Uxórem duxi, et ídeo non possum veníre. Et revérsus servus nuntiávit hæc dómino suo. Tunc irátus paterfamílias, dixit servo suo: Exi cito in pláteas et vicos civitátis: et páuperes ac débiles et cæcos et claudos íntroduc huc. Et ait servus: Dómine, factum est, ut imperásti, et adhuc locus est. Et ait dóminus servo: Exi in vias et sepes: et compélle intrare, ut impleátur domus mea. Dico autem vobis, quod nemo virórum illórum, qui vocáti sunt, gustábit cœnam meam.",
+          "historicalPortuguese": "Continuação ++ do Santo Evangelho segundo S. Lucas.\n!Lc 14:16-24.\nNaquele tempo, disse Jesus aos fariseus esta parábola: «Um homem fez uma lauta ceia, convidando para assistir muitas pessoas. À hora da comida, mandou um servo dizer aos convidados que viessem, porque estava tudo preparado. Então, todos, unanimemente, se escusaram. O primeiro disse-lhe: Comprei um campo e tenho necessidade de ir vê-lo; rogo-te, pois, me dês como escusado, segundo disse: Comprei cinco juntas de bois, e vou experimentá-las; peço-te, pois, me escuses. Um outro disse: Eu casei-me; portanto, não posso assistir. Voltando o servo, contou ao senhor todas estas coisas. Então este indignou-se e disse ao servo: Vai depressa por essas praças e ruas da cidade, e conduz para aqui os pobres, os aleijados, os cegos e os coxos. Depois disse o servo: Senhor, fiz o que me mandastes e ainda há lugar. Respondeu ele ao servo: «Vai pelos caminhos e valados e obriga-os a entrar, porque quero que minha casa fique cheia. Eu vos afirmo que nenhum do que haviam sido convidados provará a minha ceia».",
+          "ptDraft": "Continuação ✠ do Santo Evangelho segundo S. Lucas.\nNaquele tempo, disse Jesus aos fariseus esta parábola: «Um homem fez uma lauta ceia, convidando para assistir muitas pessoas. À hora da comida, mandou um servo dizer aos convidados que viessem, porque estava tudo preparado. Então, todos, unanimemente, se escusaram. O primeiro disse-lhe: Comprei um campo e tenho necessidade de ir vê-lo; rogo-te, pois, me dês como escusado. O segundo disse: Comprei cinco juntas de bois, e vou experimentá-las; peço-te, pois, me escuses. Um outro disse: Eu casei-me; portanto, não posso assistir. Voltando o servo, contou ao senhor todas estas coisas. Então este indignou-se e disse ao servo: Vai depressa por essas praças e ruas da cidade, e conduz para aqui os pobres, os aleijados, os cegos e os coxos. Depois disse o servo: Senhor, fiz o que me mandastes e ainda há lugar. Respondeu ele ao servo: «Vai pelos caminhos e valados e obriga-os a entrar, porque quero que minha casa fique cheia. Eu vos afirmo que nenhum do que haviam sido convidados provará a minha ceia».",
+          "origin": "HISTORICAL_WITNESS_REVIEW",
+          "edits": [
+            {
+              "from": "me dês como escusado, segundo disse",
+              "to": "me dês como escusado. O segundo disse"
+            }
+          ],
+          "conclusion": null,
+          "chant": null,
+          "reference": null,
+          "renderAllowed": false
+        },
+        {
+          "section": "Offertorium",
+          "rawLatin": "!Ps 6:5\nDómine, convértere, et éripe ánimam meam: salvum me fac propter misericórdiam tuam.",
+          "latin": "!Ps 6:5\nDómine, convértere, et éripe ánimam meam: salvum me fac propter misericórdiam tuam.",
+          "historicalPortuguese": "!Sl. 6:5.\nSenhor, volvei para mim a vossa face: e livrai a minha alma: salvai-me pela vossa misericórdia.",
+          "ptDraft": "Senhor, volvei para mim a vossa face: e livrai a minha alma: salvai-me pela vossa misericórdia.",
+          "origin": "HISTORICAL_WITNESS_REVIEW",
+          "edits": [],
+          "conclusion": null,
+          "chant": null,
+          "reference": null,
+          "renderAllowed": false
+        },
+        {
+          "section": "Secreta",
+          "rawLatin": "Oblátio nos, Dómine, tuo nómini dicánda puríficet: et de die in diem ad cœléstis vitæ tránsferat actiónem.\n$Per Dominum.",
+          "latin": "Oblátio nos, Dómine, tuo nómini dicánda puríficet: et de die in diem ad cœléstis vitæ tránsferat actiónem.\n$Per Dominum.",
+          "historicalPortuguese": "Senhor, que a oblação que vai ser consagrada ao vosso nome nos purifique; e que dia a dia nos aperfeiçoe na prática de uma vida toda celestial.\n$Per Dominum",
+          "ptDraft": "Purifique-nos, Senhor, a oblação que vai ser consagrada ao vosso nome e nos conduza, de dia para dia, à prática da vida celeste.",
+          "origin": "LATIN_DERIVED_DRAFT",
+          "edits": [],
+          "conclusion": {
+            "bodyLatin": "Oblátio nos, Dómine, tuo nómini dicánda puríficet: et de die in diem ad cœléstis vitæ tránsferat actiónem.",
+            "macro": "$Per Dominum.",
+            "pt": "Por Nosso Senhor Jesus Cristo, vosso Filho, que convosco vive e reina na unidade do Espírito Santo, Deus, por todos os séculos dos séculos.",
+            "amen": "Ámen.",
+            "audibleTailHeld": true
+          },
+          "chant": null,
+          "reference": null,
+          "renderAllowed": false
+        },
+        {
+          "section": "Communio",
+          "rawLatin": "!Ps 12:6\nCantábo Dómino, qui bona tríbuit mihi: et psallam nómini Dómini altíssimi.",
+          "latin": "!Ps 12:6\nCantábo Dómino, qui bona tríbuit mihi: et psallam nómini Dómini altíssimi.",
+          "historicalPortuguese": "!Sl. 12:6.\nCantarei hinos ao Senhor, porque me cumulou de benefícios. Cantarei salmos ao nome do altíssimo Senhor.",
+          "ptDraft": "Cantarei hinos ao Senhor, porque me cumulou de benefícios. Cantarei salmos ao nome do altíssimo Senhor.",
+          "origin": "HISTORICAL_WITNESS_REVIEW",
+          "edits": [],
+          "conclusion": null,
+          "chant": null,
+          "reference": null,
+          "renderAllowed": false
+        },
+        {
+          "section": "Postcommunio",
+          "rawLatin": "Sumptis munéribus sacris, quǽsumus, Dómine: ut cum frequentatióne mystérii, crescat nostræ salútis efféctus.\n$Per Dominum",
+          "latin": "Sumptis munéribus sacris, quǽsumus, Dómine: ut cum frequentatióne mystérii, crescat nostræ salútis efféctus.\n$Per Dominum",
+          "historicalPortuguese": "Havendo recebido estes dons sacratíssimos. Vos imploramos, Senhor, fazei que pela recepção frequente deste mystério nos sejam aumentados os frutos da salvação.\n$Per Dominum",
+          "ptDraft": "Recebidos os dons sagrados, Vos suplicamos, Senhor, que, pela frequente recepção do mistério, cresça o efeito da nossa salvação.",
+          "origin": "LATIN_DERIVED_DRAFT",
+          "edits": [],
+          "conclusion": {
+            "bodyLatin": "Sumptis munéribus sacris, quǽsumus, Dómine: ut cum frequentatióne mystérii, crescat nostræ salútis efféctus.",
+            "macro": "$Per Dominum",
+            "pt": "Por Nosso Senhor Jesus Cristo, vosso Filho, que convosco vive e reina na unidade do Espírito Santo, Deus, por todos os séculos dos séculos.",
+            "amen": "Ámen.",
+            "audibleTailHeld": false
+          },
+          "chant": null,
+          "reference": null,
+          "renderAllowed": false
+        }
+      ],
+      "excludedHistorical": [
+        {
+          "section": "Commemoratio Oratio",
+          "latin": "!Pro Octava SSmi. Corporis Christi\nDeus, qui nobis sub Sacraménto mirábili passiónis tuæ memóriam reliquísti: tríbue, quǽsumus, ita nos Córporis et Sánguinis tui sacra mystéria venerári; ut redemptiónis tuæ fructum in nobis júgiter sentiámus:\n$Qui vivis",
+          "portuguese": "! Oitava do Corpo de Cristo\n@Tempora/Pent01-4:Oratio",
+          "selected": false,
+          "renderAllowed": false
+        },
+        {
+          "section": "Commemoratio Secreta",
+          "latin": "!Pro Octava Ssmi Corporis Christi\nEcclésiæ tuæ, quǽsumus, Dómine, unitátis et pacis propítius dona concéde: quæ sub oblátis munéribus mýstice designántur. \n$Per Dominum",
+          "portuguese": "! Oitava do Corpo de Cristo\n@Tempora/Pent01-4:Secreta",
+          "selected": false,
+          "renderAllowed": false
+        },
+        {
+          "section": "Commemoratio Postcommunio",
+          "latin": "!Pro Octava Ssmi Corporis Christi\nFac nos, quǽsumus, Dómine, divinitátis tuæ sempitérna fruitióne repléri: quam pretiósi Córporis et Sánguinis tui temporális percéptio præfigúrat:\n$Qui vivis",
+          "portuguese": "! Oitava do Corpo de Cristo\n@Tempora/Pent01-4:Postcommunio",
+          "selected": false,
+          "renderAllowed": false
+        }
+      ],
+      "flags": {
+        "gloria": true,
+        "credo": true,
+        "color": "GREEN",
+        "rank": "II_CLASS_CANDIDATE",
+        "chant": "GRADUAL_ALLELUIA",
+        "sequence": false,
+        "canon": "ORDINARY",
+        "preface": "TRINITY",
+        "nativeResolved": false
+      },
+      "holds": [
+        "Older octave commemorations and historical white vestments not selected. Actual date precedence, local feast and external solemnity must be resolved independently."
+      ]
+    },
+    {
+      "sunday": 3,
+      "date": "2027-06-06",
+      "sourcePath": "Tempora/Pent03-0r",
+      "sourcePins": [
+        {
+          "ref": "1766e470e44d124eca3079e84709862ee8dfc7e0",
+          "path": "web/www/missa/Latin/Tempora/Pent03-0r.txt",
+          "blob": "5628953fcc4824127c76690438af1c43493fb6b1"
+        },
+        {
+          "ref": "1766e470e44d124eca3079e84709862ee8dfc7e0",
+          "path": "web/www/missa/Portugues/Tempora/Pent03-0r.txt",
+          "blob": "f21d80c30fb08ab68ac9f97b10aeb990a689f226"
+        }
+      ],
+      "rule": "Gloria\nCredo\nPrefatio=Cord (rubrica divino)\nPrefatio1960=Trinitate",
+      "records": [
+        {
+          "section": "Introitus",
+          "rawLatin": "!Ps. 24:16; 24:18\nv. Réspice in me et miserére mei, Dómine: quóniam únicus et pauper sum ego: vide humilitátem meam et labórem meum: et dimítte ómnia peccáta mea, Deus meus.\n!Ps. 24:1-2\nAd te, Dómine, levávi ánimam meam: Deus meus, in te confído, non erubéscam.\n&Gloria\nv. Réspice in me et miserére mei, Dómine: quóniam únicus et pauper sum ego: vide humilitátem meam et labórem meum: et dimítte ómnia peccáta mea, Deus meus.",
+          "latin": "!Ps. 24:16; 24:18\nv. Réspice in me et miserére mei, Dómine: quóniam únicus et pauper sum ego: vide humilitátem meam et labórem meum: et dimítte ómnia peccáta mea, Deus meus.\n!Ps. 24:1-2\nAd te, Dómine, levávi ánimam meam: Deus meus, in te confído, non erubéscam.\n&Gloria\nv. Réspice in me et miserére mei, Dómine: quóniam únicus et pauper sum ego: vide humilitátem meam et labórem meum: et dimítte ómnia peccáta mea, Deus meus.",
+          "historicalPortuguese": "!Sl. 24:16, 18.\nv. Volvei propício vossos olhos para mim e tende compaixão de mim, pois estou só e sou pobre. Vede a minha miséria e as minhas dores, ó meu Deus, e perdoai-me todos os pecados.\n!Sl 24:1-2\nA Vós, Senhor, elevei a minha alma. Ó meu Deus, confio em Vós: não permitireis que fique envergonhado.\n&Gloria\nv. Volvei propício vossos olhos para mim e tende compaixão de mim, pois estou só e sou pobre. Vede a minha miséria e as minhas dores, ó meu Deus, e perdoai-me todos os pecados.",
+          "ptDraft": "Volvei propício vossos olhos para mim e tende compaixão de mim, pois estou só e sou pobre. Vede a minha miséria e as minhas dores, ó meu Deus, e perdoai-me todos os pecados.\nA Vós, Senhor, elevei a minha alma. Ó meu Deus, confio em Vós: não permitireis que fique envergonhado.\nGlória ao Pai, e ao Filho, e ao Espírito Santo. Como era no princípio, agora e sempre, e por todos os séculos dos séculos. Ámen.\nVolvei propício vossos olhos para mim e tende compaixão de mim, pois estou só e sou pobre. Vede a minha miséria e as minhas dores, ó meu Deus, e perdoai-me todos os pecados.",
+          "origin": "HISTORICAL_WITNESS_REVIEW",
+          "edits": [],
+          "conclusion": null,
+          "chant": null,
+          "reference": null,
+          "renderAllowed": false
+        },
+        {
+          "section": "Oratio",
+          "rawLatin": "Protéctor in te sperántium, Deus, sine quo nihil est válidum, nihil sanctum: multíplica super nos misericórdiam tuam; ut, te rectóre, te duce, sic transeámus per bona temporália, ut non amittámus ætérna.\n$Per Dominum",
+          "latin": "Protéctor in te sperántium, Deus, sine quo nihil est válidum, nihil sanctum: multíplica super nos misericórdiam tuam; ut, te rectóre, te duce, sic transeámus per bona temporália, ut non amittámus ætérna.\n$Per Dominum",
+          "historicalPortuguese": "Ó Deus, protector daqueles que esperam em Vós, e sem o qual nada existe, nem sólido nem santo, multiplicai a vossa misericórdia sobre nós, de maneira que, sendo sempre governados e guiados por Vós, transitemos de tal modo pelos bens terrenos que não deixemos de gozar os eternos.\n$Per Dominum",
+          "ptDraft": "Ó Deus, protector dos que em Vós esperam, sem o qual nada é forte, nada é santo, multiplicai sobre nós a vossa misericórdia, para que, sendo Vós o nosso guia e condutor, passemos de tal modo pelos bens temporais que não percamos os eternos.",
+          "origin": "LATIN_DERIVED_DRAFT",
+          "edits": [],
+          "conclusion": {
+            "bodyLatin": "Protéctor in te sperántium, Deus, sine quo nihil est válidum, nihil sanctum: multíplica super nos misericórdiam tuam; ut, te rectóre, te duce, sic transeámus per bona temporália, ut non amittámus ætérna.",
+            "macro": "$Per Dominum",
+            "pt": "Por Nosso Senhor Jesus Cristo, vosso Filho, que convosco vive e reina na unidade do Espírito Santo, Deus, por todos os séculos dos séculos.",
+            "amen": "Ámen.",
+            "audibleTailHeld": false
+          },
+          "chant": null,
+          "reference": null,
+          "renderAllowed": false
+        },
+        {
+          "section": "Lectio",
+          "rawLatin": "Léctio Epístolæ beáti Petri Apóstoli\n!1 Pet. 5:6-11\nCaríssimi: Humiliámini sub poténti manu Dei, ut vos exáltet in témpore visitatiónis: omnem sollicitúdinem vestram projiciéntes in eum, quóniam ipsi cura est de vobis. Sóbrii estote et vigiláte: quia adversárius vester diábolus tamquam leo rúgiens circuit, quærens, quem dévoret: cui resístite fortes in fide: sciéntes eándem passiónem ei, quæ in mundo est, vestræ fraternitáti fíeri. Deus autem omnis grátiæ, qui vocávit nos in ætérnam suam glóriam in Christo Jesu, módicum passos ipse perfíciet, confirmábit solidabítque. Ipsi glória et impérium in sǽcula sæculórum. Amen.",
+          "latin": "Léctio Epístolæ beáti Petri Apóstoli\n!1 Pet. 5:6-11\nCaríssimi: Humiliámini sub poténti manu Dei, ut vos exáltet in témpore visitatiónis: omnem sollicitúdinem vestram projiciéntes in eum, quóniam ipsi cura est de vobis. Sóbrii estote et vigiláte: quia adversárius vester diábolus tamquam leo rúgiens circuit, quærens, quem dévoret: cui resístite fortes in fide: sciéntes eándem passiónem ei, quæ in mundo est, vestræ fraternitáti fíeri. Deus autem omnis grátiæ, qui vocávit nos in ætérnam suam glóriam in Christo Jesu, módicum passos ipse perfíciet, confirmábit solidabítque. Ipsi glória et impérium in sǽcula sæculórum. Amen.",
+          "historicalPortuguese": "Lição da Ep.ª do B. Ap.º Pedro.\n!1 Pe 5:6-11.\nCaríssimos: Humilhai-vos sob a mão poderosa de Deus, para que Ele vos exalte no tempo da sua visita. Confiai a Deus todas as inquietações, porque tomará cuidado delas. Sede sóbrios e vigilantes, pois o vosso adversário, que é o demónio, andará em torno de vós, como um leão, procurando a quem devorar. Resisti-lhe, sendo sempre firmes na fé e sabendo que os vossos irmãos, que estão dispersos pelo mundo, sofrem as mesmas aflições. Deus de toda a graça (que nos chamou à sua glória por meio de Jesus Cristo) depois de haverdes padecido alguns sofrimentos vos aperfeiçoará, confirmará e fortificará. A Ele seja dada glória e soberania em todos os séculos dos séculos! Amen.",
+          "ptDraft": "Lição da Ep.ª do B. Ap.º Pedro.\nCaríssimos: Humilhai-vos sob a mão poderosa de Deus, para que Ele vos exalte no tempo da sua visita. Confiai a Deus todas as inquietações, porque Ele cuida de vós. Sede sóbrios e vigilantes, pois o vosso adversário, que é o demónio, andará em torno de vós, como um leão, procurando a quem devorar. Resisti-lhe, sendo sempre firmes na fé e sabendo que os vossos irmãos, que estão dispersos pelo mundo, sofrem as mesmas aflições. Deus de toda a graça (que nos chamou à sua glória por meio de Jesus Cristo) depois de haverdes padecido alguns sofrimentos vos aperfeiçoará, confirmará e fortificará. A Ele seja dada glória e soberania em todos os séculos dos séculos! Amen.",
+          "origin": "HISTORICAL_WITNESS_REVIEW",
+          "edits": [
+            {
+              "from": "tomará cuidado delas",
+              "to": "Ele cuida de vós"
+            }
+          ],
+          "conclusion": null,
+          "chant": null,
+          "reference": null,
+          "renderAllowed": false
+        },
+        {
+          "section": "Graduale",
+          "rawLatin": "!Ps. 54:23; 54:17; 54:19\nJacta cogitátum tuum in Dómino: et ipse te enútriet.\nV. Dum clamárem ad Dóminum, exaudívit vocem meam ab his, qui appropínquant mihi. Allelúja, allelúja.\n!Ps. 7:12\nDeus judex justus, fortis et pátiens, numquid iráscitur per síngulos dies? Allelúja.",
+          "latin": "!Ps. 54:23; 54:17; 54:19\nJacta cogitátum tuum in Dómino: et ipse te enútriet.\nV. Dum clamárem ad Dóminum, exaudívit vocem meam ab his, qui appropínquant mihi. Allelúja, allelúja.\n!Ps. 7:12\nDeus judex justus, fortis et pátiens, numquid iráscitur per síngulos dies? Allelúja.",
+          "historicalPortuguese": "!Sl. 54:23, 17, 19.\nConfiai ao Senhor vossas inquietações: Ele vos sustentará.\nV. Logo que invoquei o Senhor, ouviu Ele a minha voz, livrando-me daqueles que me cercavam. Aleluia, aleluia.\nV. Sl. 7:12. eus é juiz justo, forte e paciente: sua ira manifesta-se, porventura, todos os dias? Aleluia.",
+          "ptDraft": "Confiai ao Senhor vossas inquietações: Ele vos sustentará.\nV. Logo que invoquei o Senhor, ouviu Ele a minha voz, livrando-me daqueles que me cercavam.\nAleluia, aleluia.\nV. Deus é juiz justo, forte e paciente: sua ira manifesta-se, porventura, todos os dias? Aleluia.",
+          "origin": "HISTORICAL_WITNESS_REVIEW",
+          "edits": [
+            {
+              "from": "V. Sl. 7:12. eus é juiz",
+              "to": "V. Deus é juiz"
+            }
+          ],
+          "conclusion": null,
+          "chant": {
+            "parts": [
+              {
+                "kind": "GRADUAL",
+                "latin": "!Ps. 54:23; 54:17; 54:19\nJacta cogitátum tuum in Dómino: et ipse te enútriet.\nV. Dum clamárem ad Dóminum, exaudívit vocem meam ab his, qui appropínquant mihi. ",
+                "pt": "Confiai ao Senhor vossas inquietações: Ele vos sustentará.\nV. Logo que invoquei o Senhor, ouviu Ele a minha voz, livrando-me daqueles que me cercavam."
+              },
+              {
+                "kind": "ALLELUIA",
+                "latin": "Allelúja, allelúja.\n!Ps. 7:12\nDeus judex justus, fortis et pátiens, numquid iráscitur per síngulos dies? Allelúja.",
+                "pt": "Aleluia, aleluia.\nV. Deus é juiz justo, forte e paciente: sua ira manifesta-se, porventura, todos os dias? Aleluia."
+              }
+            ]
+          },
+          "reference": null,
+          "renderAllowed": false
+        },
+        {
+          "section": "Evangelium",
+          "rawLatin": "Sequéntia ++ sancti Evangélii secúndum Lucam\n!Luc 15:1-10\nIn illo témpore: Erant appropinquántes ad Jesum publicáni et peccatóres, ut audírent illum. Et murmurábant pharisǽi et scribæ, dicéntes: Quia hic peccatóres recipit et mandúcat cum illis. Et ait ad illos parábolam istam, dicens: Quis ex vobis homo, qui habet centum oves: et si perdíderit unam ex illis, nonne dimíttit nonagínta novem in desérto, et vadit ad illam, quæ períerat, donec invéniat eam? Et cum invénerit eam, impónit in húmeros suos gaudens: et véniens domum, cónvocat amícos et vicínos, dicens illis: Congratulámini mihi, quia invéni ovem meam, quæ períerat? Dico vobis, quod ita gáudium erit in cœlo super uno peccatóre pœniténtiam agénte, quam super nonagínta novem justis, qui non índigent pœniténtia. Aut quæ múlier habens drachmas decem, si perdíderit drachmam unam, nonne accéndit lucérnam, et evérrit domum, et quærit diligénter, donec invéniat? Et cum invénerit, cónvocat amícas et vicínas, dicens: Congratulámini mihi, quia invéni drachmam, quam perdíderam? Ita dico vobis: gáudium erit coram Angelis Dei super uno peccatóre pœniténtiam agénte.",
+          "latin": "Sequéntia ++ sancti Evangélii secúndum Lucam\n!Luc 15:1-10\nIn illo témpore: Erant appropinquántes ad Jesum publicáni et peccatóres, ut audírent illum. Et murmurábant pharisǽi et scribæ, dicéntes: Quia hic peccatóres recipit et mandúcat cum illis. Et ait ad illos parábolam istam, dicens: Quis ex vobis homo, qui habet centum oves: et si perdíderit unam ex illis, nonne dimíttit nonagínta novem in desérto, et vadit ad illam, quæ períerat, donec invéniat eam? Et cum invénerit eam, impónit in húmeros suos gaudens: et véniens domum, cónvocat amícos et vicínos, dicens illis: Congratulámini mihi, quia invéni ovem meam, quæ períerat? Dico vobis, quod ita gáudium erit in cœlo super uno peccatóre pœniténtiam agénte, quam super nonagínta novem justis, qui non índigent pœniténtia. Aut quæ múlier habens drachmas decem, si perdíderit drachmam unam, nonne accéndit lucérnam, et evérrit domum, et quærit diligénter, donec invéniat? Et cum invénerit, cónvocat amícas et vicínas, dicens: Congratulámini mihi, quia invéni drachmam, quam perdíderam? Ita dico vobis: gáudium erit coram Angelis Dei super uno peccatóre pœniténtiam agénte.",
+          "historicalPortuguese": "Continuação ++ do Santo Evangelho segundo S. Lucas.\n!Lc 15:1-10.\nNaquele tempo, aproximaram-se de Jesus os publicanos e os pecadores para O ouvirem. E os fariseus e os escribas murmuravam, dizendo: «Este homem recebe os pecadores e come com eles». E Jesus propôs-lhes esta parábola e disse-lhes: «Qual é de vós o que, possuindo cem ovelhas, e, perdendo uma, não deixa as noventa e nove no deserto e não vai em procura da que se perdera até achá-la? E, achando-a, a não põe aos ombros com alegria, e, vindo para a sua casa, não reúne os amigos e vizinhos, dizendo-lhes: «congratulai-vos comigo, pois achei a minha ovelha, que se perdera»? Digo-vos que do mesmo modo haverá mais alegria no céu por um pecador que faça penitência do que por noventa e nove justos que não necessitem de fazer penitência. Ou, ainda, que mulher haverá que, possuindo dez dracmas, e, perdendo uma, não acende a candeia, varre a casa e procura a dracma com cuidado até achá-la? E, encontrando-a, não reúne as amigas e vizinhas, dizendo-lhes: «congratulai-vos comigo, pois encontrei a dracma que perdera?». Assim, vos digo: «Haverá muita alegria perante os Anjos de Deus por um só pecador que faça penitência».",
+          "ptDraft": "Continuação ✠ do Santo Evangelho segundo S. Lucas.\nNaquele tempo, aproximaram-se de Jesus os publicanos e os pecadores para O ouvirem. E os fariseus e os escribas murmuravam, dizendo: «Este homem recebe os pecadores e come com eles». E Jesus propôs-lhes esta parábola e disse-lhes: «Qual é de vós o que, possuindo cem ovelhas, e, perdendo uma, não deixa as noventa e nove no deserto e não vai em procura da que se perdera até achá-la? E, achando-a, a não põe aos ombros com alegria, e, vindo para a sua casa, não reúne os amigos e vizinhos, dizendo-lhes: «congratulai-vos comigo, pois achei a minha ovelha, que se perdera»? Digo-vos que do mesmo modo haverá mais alegria no céu por um pecador que faça penitência do que por noventa e nove justos que não necessitem de fazer penitência. Ou, ainda, que mulher haverá que, possuindo dez dracmas, e, perdendo uma, não acende a candeia, varre a casa e procura a dracma com cuidado até achá-la? E, encontrando-a, não reúne as amigas e vizinhas, dizendo-lhes: «congratulai-vos comigo, pois encontrei a dracma que perdera?». Assim, vos digo: «Haverá muita alegria perante os Anjos de Deus por um só pecador que faça penitência».",
+          "origin": "HISTORICAL_WITNESS_REVIEW",
+          "edits": [],
+          "conclusion": null,
+          "chant": null,
+          "reference": null,
+          "renderAllowed": false
+        },
+        {
+          "section": "Offertorium",
+          "rawLatin": "!Ps. 9:11-12 9:13\nSperent in te omnes, qui novérunt nomen tuum, Dómine: quóniam non derelínquis quæréntes te: psállite Dómino, qui hábitat in Sion: quóniam non est oblítus oratiónem páuperum.",
+          "latin": "!Ps. 9:11-12 9:13\nSperent in te omnes, qui novérunt nomen tuum, Dómine: quóniam non derelínquis quæréntes te: psállite Dómino, qui hábitat in Sion: quóniam non est oblítus oratiónem páuperum.",
+          "historicalPortuguese": "!Sl. 9:11-13.\nConfiem em Vós, Senhor, aqueles que conhecem o vosso nome; porque nunca abandonais os que a Vós recorrem. Cantai hinos ao Senhor, que habita em Sião. Ele se não esqueceu da oração dos pobres.",
+          "ptDraft": "Confiem em Vós, Senhor, aqueles que conhecem o vosso nome; porque nunca abandonais os que a Vós recorrem. Cantai hinos ao Senhor, que habita em Sião. Ele se não esqueceu da oração dos pobres.",
+          "origin": "HISTORICAL_WITNESS_REVIEW",
+          "edits": [],
+          "conclusion": null,
+          "chant": null,
+          "reference": null,
+          "renderAllowed": false
+        },
+        {
+          "section": "Secreta",
+          "rawLatin": "Réspice, Dómine, múnera supplicántis Ecclésiæ: et salúti credéntium perpétua sanctificatióne suménda concéde.\n$Per Dominum",
+          "latin": "Réspice, Dómine, múnera supplicántis Ecclésiæ: et salúti credéntium perpétua sanctificatióne suménda concéde.\n$Per Dominum",
+          "historicalPortuguese": "Olhai benignamente, Senhor, para estas ofertas da Igreja suplicante, e concedei aos fiéis a graça de as receberem sempre santamente, e com fruto para a sua santificação.\n$Per Dominum",
+          "ptDraft": "Olhai, Senhor, para os dons da Igreja suplicante e concedei que sejam recebidos com perpétua santificação para a salvação dos fiéis.",
+          "origin": "LATIN_DERIVED_DRAFT",
+          "edits": [],
+          "conclusion": {
+            "bodyLatin": "Réspice, Dómine, múnera supplicántis Ecclésiæ: et salúti credéntium perpétua sanctificatióne suménda concéde.",
+            "macro": "$Per Dominum",
+            "pt": "Por Nosso Senhor Jesus Cristo, vosso Filho, que convosco vive e reina na unidade do Espírito Santo, Deus, por todos os séculos dos séculos.",
+            "amen": "Ámen.",
+            "audibleTailHeld": true
+          },
+          "chant": null,
+          "reference": null,
+          "renderAllowed": false
+        },
+        {
+          "section": "Communio",
+          "rawLatin": "!Luc 15:10.\nDico vobis: gáudium est Angelis Dei super uno peccatóre pœniténtiam agénte.",
+          "latin": "!Luc 15:10.\nDico vobis: gáudium est Angelis Dei super uno peccatóre pœniténtiam agénte.",
+          "historicalPortuguese": "!Lc 15:10.\nVos digo: há muita alegria perante os Anjos de Deus por um só pecador que faça penitência.",
+          "ptDraft": "Vos digo: há muita alegria perante os Anjos de Deus por um só pecador que faça penitência.",
+          "origin": "HISTORICAL_WITNESS_REVIEW",
+          "edits": [],
+          "conclusion": null,
+          "chant": null,
+          "reference": null,
+          "renderAllowed": false
+        },
+        {
+          "section": "Postcommunio",
+          "rawLatin": "Sancta tua nos, Dómine, sumpta vivíficent: et misericórdiæ sempitérnæ prǽparent expiátos.\n$Per Dominum",
+          "latin": "Sancta tua nos, Dómine, sumpta vivíficent: et misericórdiæ sempitérnæ prǽparent expiátos.\n$Per Dominum",
+          "historicalPortuguese": "Senhor, que a recepção dos vossos sacramentos nos vivifique, e que, servindo de expiação dos nossos pecados, nos torne dignos da misericórdia eterna.\n$Per Dominum",
+          "ptDraft": "Vivifiquem-nos, Senhor, os vossos dons santos que recebemos, e, purificados, nos preparem para a misericórdia eterna.",
+          "origin": "LATIN_DERIVED_DRAFT",
+          "edits": [],
+          "conclusion": {
+            "bodyLatin": "Sancta tua nos, Dómine, sumpta vivíficent: et misericórdiæ sempitérnæ prǽparent expiátos.",
+            "macro": "$Per Dominum",
+            "pt": "Por Nosso Senhor Jesus Cristo, vosso Filho, que convosco vive e reina na unidade do Espírito Santo, Deus, por todos os séculos dos séculos.",
+            "amen": "Ámen.",
+            "audibleTailHeld": false
+          },
+          "chant": null,
+          "reference": null,
+          "renderAllowed": false
+        }
+      ],
+      "excludedHistorical": [
+        {
+          "section": "Commemoratio Oratio",
+          "latin": "!Pro Octava sacratissimi Cordis Jesu\n@Tempora/Pent02-5:Oratio",
+          "portuguese": "! Sagrado Coração de Jesus\n@Tempora/Pent02-5:Oratio",
+          "selected": false,
+          "renderAllowed": false
+        },
+        {
+          "section": "Commemoratio Secreta",
+          "latin": "!Pro Octava sacratissimi Cordis Jesu\n@Tempora/Pent02-5:Secreta",
+          "portuguese": "! Sagrado Coração de Jesus\n@Tempora/Pent02-5:Secreta",
+          "selected": false,
+          "renderAllowed": false
+        },
+        {
+          "section": "Commemoratio Postcommunio",
+          "latin": "!Pro Octava sacratissimi Cordis Jesu\n@Tempora/Pent02-5:Postcommunio",
+          "portuguese": "! Sagrado Coração de Jesus\n@Tempora/Pent02-5:Postcommunio",
+          "selected": false,
+          "renderAllowed": false
+        }
+      ],
+      "flags": {
+        "gloria": true,
+        "credo": true,
+        "color": "GREEN",
+        "rank": "II_CLASS_CANDIDATE",
+        "chant": "GRADUAL_ALLELUIA",
+        "sequence": false,
+        "canon": "ORDINARY",
+        "preface": "TRINITY",
+        "nativeResolved": false
+      },
+      "holds": [
+        "Older octave commemorations and historical white vestments not selected. Actual date precedence, local feast and external solemnity must be resolved independently."
+      ]
+    },
+    {
+      "sunday": 4,
+      "date": "2027-06-13",
+      "sourcePath": "Tempora/Pent04-0",
+      "sourcePins": [
+        {
+          "ref": "1766e470e44d124eca3079e84709862ee8dfc7e0",
+          "path": "web/www/missa/Latin/Tempora/Pent04-0.txt",
+          "blob": "bb3f6bc65d635934faf7cf20092d1bfb38a2db86"
+        },
+        {
+          "ref": "1766e470e44d124eca3079e84709862ee8dfc7e0",
+          "path": "web/www/missa/Portugues/Tempora/Pent04-0.txt",
+          "blob": "8815ba5da9ea13372bbb4022f94b08c057e1ffb4"
+        }
+      ],
+      "rule": "Gloria\nCredo\nPrefatio=Trinitate\nSuffr=Sanctorum;Maria3,Ecclesiæ,Papa;;",
+      "records": [
+        {
+          "section": "Introitus",
+          "rawLatin": "!Ps 26:1; 26:2\nv. Dóminus illuminátio mea et salus mea, quem timebo? Dóminus defensor vitæ meæ, a quo trepidábo? qui tríbulant me inimíci mei, ipsi infirmáti sunt, et cecidérunt.\n!Ps 26:3\nSi consístant advérsum me castra: non timébit cor meum.\n&Gloria\nv. Dóminus illuminátio mea et salus mea, quem timebo? Dóminus defensor vitæ meæ, a quo trepidábo? qui tríbulant me inimíci mei, ipsi infirmáti sunt, et cecidérunt.",
+          "latin": "!Ps 26:1; 26:2\nv. Dóminus illuminátio mea et salus mea, quem timebo? Dóminus defensor vitæ meæ, a quo trepidábo? qui tríbulant me inimíci mei, ipsi infirmáti sunt, et cecidérunt.\n!Ps 26:3\nSi consístant advérsum me castra: non timébit cor meum.\n&Gloria\nv. Dóminus illuminátio mea et salus mea, quem timebo? Dóminus defensor vitæ meæ, a quo trepidábo? qui tríbulant me inimíci mei, ipsi infirmáti sunt, et cecidérunt.",
+          "historicalPortuguese": "!Sl. 26:1-2\nv. O Senhor é a minha luz e a minha salvação: a quem, pois, temerei? O Senhor é o defensor da minha vida: quem poderá intimidar-me? Meus inimigos, que me atribulam, enfraqueceram e caíram.\n!Sl 26:3\nAinda que um exército me cercasse, o meu coração não temeria.\n&Gloria\nv. O Senhor é a minha luz e a minha salvação: a quem, pois, temerei? O Senhor é o defensor da minha vida: quem poderá intimidar-me? Meus inimigos, que me atribulam, enfraqueceram e caíram.",
+          "ptDraft": "O Senhor é a minha luz e a minha salvação: a quem, pois, temerei? O Senhor é o defensor da minha vida: quem poderá intimidar-me? Meus inimigos, que me atribulam, enfraqueceram e caíram.\nAinda que um exército me cercasse, o meu coração não temeria.\nGlória ao Pai, e ao Filho, e ao Espírito Santo. Como era no princípio, agora e sempre, e por todos os séculos dos séculos. Ámen.\nO Senhor é a minha luz e a minha salvação: a quem, pois, temerei? O Senhor é o defensor da minha vida: quem poderá intimidar-me? Meus inimigos, que me atribulam, enfraqueceram e caíram.",
+          "origin": "HISTORICAL_WITNESS_REVIEW",
+          "edits": [],
+          "conclusion": null,
+          "chant": null,
+          "reference": null,
+          "renderAllowed": false
+        },
+        {
+          "section": "Oratio",
+          "rawLatin": "Da nobis, quǽsumus, Dómine: ut et mundi cursus pacífice nobis tuo órdine dirigátur; et Ecclésia tua tranquílla devotióne lætétur.\n$Per Dominum.",
+          "latin": "Da nobis, quǽsumus, Dómine: ut et mundi cursus pacífice nobis tuo órdine dirigátur; et Ecclésia tua tranquílla devotióne lætétur.\n$Per Dominum.",
+          "historicalPortuguese": "Concedei-nos, Senhor, Vos suplicamos, que, sob a conduta da vossa providência, os acontecimentos do mundo decorram pacificamente; e que a vossa Igreja goze a alegria de Vos servir com tranquilidade.\n$Per Dominum",
+          "ptDraft": "Concedei-nos, Vos suplicamos, Senhor, que o curso do mundo seja para nós pacificamente dirigido pela vossa ordem, e que a vossa Igreja se alegre em tranquila devoção.",
+          "origin": "LATIN_DERIVED_DRAFT",
+          "edits": [],
+          "conclusion": {
+            "bodyLatin": "Da nobis, quǽsumus, Dómine: ut et mundi cursus pacífice nobis tuo órdine dirigátur; et Ecclésia tua tranquílla devotióne lætétur.",
+            "macro": "$Per Dominum.",
+            "pt": "Por Nosso Senhor Jesus Cristo, vosso Filho, que convosco vive e reina na unidade do Espírito Santo, Deus, por todos os séculos dos séculos.",
+            "amen": "Ámen.",
+            "audibleTailHeld": false
+          },
+          "chant": null,
+          "reference": null,
+          "renderAllowed": false
+        },
+        {
+          "section": "Lectio",
+          "rawLatin": "Léctio Epístolæ beáti Pauli Apóstoli ad Romános\n!Rom 8:18-23\nFratres: Exístimo, quod non sunt condígnæ passiónes hujus témporis ad futúram glóriam, quæ revelábitur in nobis. Nam exspectátio creatúræ revelatiónem filiórum Dei exspéctat. Vanitáti enim creatúra subjécta est, non volens, sed propter eum, qui subjécit eam in spe: quia et ipsa creatúra liberábitur a servitúte corruptiónis, in libertátem glóriæ filiórum Dei. Scimus enim, quod omnis creatúra ingemíscit et párturit usque adhuc. Non solum autem illa, sed et nos ipsi primítias spíritus habéntes: et ipsi intra nos gémimus, adoptiónem filiórum Dei exspectántes, redemptiónem córporis nostri: in Christo Jesu, Dómino nostro.",
+          "latin": "Léctio Epístolæ beáti Pauli Apóstoli ad Romános\n!Rom 8:18-23\nFratres: Exístimo, quod non sunt condígnæ passiónes hujus témporis ad futúram glóriam, quæ revelábitur in nobis. Nam exspectátio creatúræ revelatiónem filiórum Dei exspéctat. Vanitáti enim creatúra subjécta est, non volens, sed propter eum, qui subjécit eam in spe: quia et ipsa creatúra liberábitur a servitúte corruptiónis, in libertátem glóriæ filiórum Dei. Scimus enim, quod omnis creatúra ingemíscit et párturit usque adhuc. Non solum autem illa, sed et nos ipsi primítias spíritus habéntes: et ipsi intra nos gémimus, adoptiónem filiórum Dei exspectántes, redemptiónem córporis nostri: in Christo Jesu, Dómino nostro.",
+          "historicalPortuguese": "Lição da Ep.ª do B. Ap.º Paulo aos Romanos.\n!Rm. 8:18-23\nMeus irmãos: Estou persuadido de que os sofrimentos da vida presente não têm proporção alguma com a glória que nos há-de ser manifestada. Com efeito, as criaturas esperam com viva impaciência a manifestação dos filhos de Deus; pois elas, agora, estão sujeitas à vaidade, não voluntariamente, mas pela vontade daquele que as sujeitou, com a esperança de que seriam livres da servidão da corrupção para participar da liberdade da glória dos filhos de Deus. Na verdade, sabemos que todas as criaturas gemem e estão como que com as dores da maternidade até ao presente. Também nós, que possuímos as primícias do Espírito (que não somente essas), gememos no nosso coração, desejando ardentemente a adopção, como filhos de Deus, e a redenção do corpo, em Nosso Senhor Jesus Cristo.",
+          "ptDraft": "Lição da Ep.ª do B. Ap.º Paulo aos Romanos.\nMeus irmãos: Estou persuadido de que os sofrimentos da vida presente não têm proporção alguma com a glória que nos há-de ser manifestada. Com efeito, as criaturas esperam com viva impaciência a manifestação dos filhos de Deus; pois elas, agora, estão sujeitas à vaidade, não voluntariamente, mas pela vontade daquele que as sujeitou, com a esperança de que seriam livres da servidão da corrupção para participar da liberdade da glória dos filhos de Deus. Na verdade, sabemos que todas as criaturas gemem e estão como que com as dores da maternidade até ao presente. E não só ela, mas também nós, que possuímos as primícias do Espírito, gememos no nosso coração, desejando ardentemente a adopção, como filhos de Deus, e a redenção do corpo, em Nosso Senhor Jesus Cristo.",
+          "origin": "HISTORICAL_WITNESS_REVIEW",
+          "edits": [
+            {
+              "from": "Também nós, que possuímos as primícias do Espírito (que não somente essas)",
+              "to": "E não só ela, mas também nós, que possuímos as primícias do Espírito"
+            }
+          ],
+          "conclusion": null,
+          "chant": null,
+          "reference": null,
+          "renderAllowed": false
+        },
+        {
+          "section": "Graduale",
+          "rawLatin": "!Ps 78:9; 78:10\nPropítius esto, Dómine, peccátis nostris: ne quando dicant gentes: Ubi est Deus eórum?\nV. Adjuva nos, Deus, salutáris noster: et propter honórem nóminis tui, Dómine, líbera nos. \nAllelúja, allelúja.\n!Ps 9:5; 9:10\nDeus, qui sedes super thronum, et júdicas æquitátem: esto refúgium páuperum in tribulatióne. Allelúja.",
+          "latin": "!Ps 78:9; 78:10\nPropítius esto, Dómine, peccátis nostris: ne quando dicant gentes: Ubi est Deus eórum?\nV. Adjuva nos, Deus, salutáris noster: et propter honórem nóminis tui, Dómine, líbera nos. \nAllelúja, allelúja.\n!Ps 9:5; 9:10\nDeus, qui sedes super thronum, et júdicas æquitátem: esto refúgium páuperum in tribulatióne. Allelúja.",
+          "historicalPortuguese": "!Sl. 78:9-10\nPerdoai os nossos pecados, Senhor, para que os povos não digam: Onde está o seu Deus?\nV. Auxiliai-nos, ó Senhor, nosso Salvador: e, pela glória do vosso nome, livrai-nos, Senhor. Aleluia, aleluia.\n!Sl. 9:5; 9:10\nDeus, que estais sentado no vosso trono e julgais com justiça, sede o refúgio dos pobres na tribulação. Aleluia.",
+          "ptDraft": "Perdoai os nossos pecados, Senhor, para que os povos não digam: Onde está o seu Deus?\nV. Auxiliai-nos, ó Senhor, nosso Salvador: e, pela glória do vosso nome, livrai-nos, Senhor.\nAleluia, aleluia.\nDeus, que estais sentado no vosso trono e julgais com justiça, sede o refúgio dos pobres na tribulação. Aleluia.",
+          "origin": "HISTORICAL_WITNESS_REVIEW",
+          "edits": [],
+          "conclusion": null,
+          "chant": {
+            "parts": [
+              {
+                "kind": "GRADUAL",
+                "latin": "!Ps 78:9; 78:10\nPropítius esto, Dómine, peccátis nostris: ne quando dicant gentes: Ubi est Deus eórum?\nV. Adjuva nos, Deus, salutáris noster: et propter honórem nóminis tui, Dómine, líbera nos. \n",
+                "pt": "Perdoai os nossos pecados, Senhor, para que os povos não digam: Onde está o seu Deus?\nV. Auxiliai-nos, ó Senhor, nosso Salvador: e, pela glória do vosso nome, livrai-nos, Senhor."
+              },
+              {
+                "kind": "ALLELUIA",
+                "latin": "Allelúja, allelúja.\n!Ps 9:5; 9:10\nDeus, qui sedes super thronum, et júdicas æquitátem: esto refúgium páuperum in tribulatióne. Allelúja.",
+                "pt": "Aleluia, aleluia.\nDeus, que estais sentado no vosso trono e julgais com justiça, sede o refúgio dos pobres na tribulação. Aleluia."
+              }
+            ]
+          },
+          "reference": null,
+          "renderAllowed": false
+        },
+        {
+          "section": "Evangelium",
+          "rawLatin": "Sequéntia ++ sancti Evangélii secúndum Lucam\n!Luc 5:1-11\nIn illo témpore: Cum turbæ irrúerent in Jesum, ut audírent verbum Dei, et ipse stabat secus stagnum Genésareth. Et vidit duas naves stantes secus stagnum: piscatóres autem descénderant et lavábant rétia. Ascéndens autem in unam navim, quæ erat Simónis, rogávit eum a terra redúcere pusíllum. Et sedens docébat de navícula turbas. Ut cessávit autem loqui, dixit ad Simónem: Duc in altum, et laxáte rétia vestra in captúram. Et respóndens Simon, dixit illi: Præcéptor, per totam noctem laborántes, nihil cépimus: in verbo autem tuo laxábo rete. Et cum hoc fecíssent, conclusérunt píscium multitúdinem copiósam: rumpebátur autem rete eórum. Et annuérunt sóciis, qui erant in ália navi, ut venírent et adjuvárent eos. Et venérunt, et implevérunt ambas navículas, ita ut pæne mergeréntur. Quod cum vidéret Simon Petrus, prócidit ad génua Jesu, dicens: Exi a me, quia homo peccátor sum, Dómine. Stupor enim circumdéderat eum et omnes, qui cum illo erant, in captúra píscium, quam céperant: simíliter autem Jacóbum et Joánnem, fílios Zebedǽi, qui erant sócii Simónis. Et ait ad Simónem Jesus: Noli timére: ex hoc jam hómines eris cápiens. Et subdúctis ad terram návibus, relictis ómnibus, secuti sunt eum.",
+          "latin": "Sequéntia ++ sancti Evangélii secúndum Lucam\n!Luc 5:1-11\nIn illo témpore: Cum turbæ irrúerent in Jesum, ut audírent verbum Dei, et ipse stabat secus stagnum Genésareth. Et vidit duas naves stantes secus stagnum: piscatóres autem descénderant et lavábant rétia. Ascéndens autem in unam navim, quæ erat Simónis, rogávit eum a terra redúcere pusíllum. Et sedens docébat de navícula turbas. Ut cessávit autem loqui, dixit ad Simónem: Duc in altum, et laxáte rétia vestra in captúram. Et respóndens Simon, dixit illi: Præcéptor, per totam noctem laborántes, nihil cépimus: in verbo autem tuo laxábo rete. Et cum hoc fecíssent, conclusérunt píscium multitúdinem copiósam: rumpebátur autem rete eórum. Et annuérunt sóciis, qui erant in ália navi, ut venírent et adjuvárent eos. Et venérunt, et implevérunt ambas navículas, ita ut pæne mergeréntur. Quod cum vidéret Simon Petrus, prócidit ad génua Jesu, dicens: Exi a me, quia homo peccátor sum, Dómine. Stupor enim circumdéderat eum et omnes, qui cum illo erant, in captúra píscium, quam céperant: simíliter autem Jacóbum et Joánnem, fílios Zebedǽi, qui erant sócii Simónis. Et ait ad Simónem Jesus: Noli timére: ex hoc jam hómines eris cápiens. Et subdúctis ad terram návibus, relictis ómnibus, secuti sunt eum.",
+          "historicalPortuguese": "Continuação ++ do Santo Evangelho segundo S. Lucas.\n!Lc 5:1-11\nNaquele tempo encontrando-se Jesus, nas margens do lago Genesaré, rodeado pela multidão que queria ouvir a sua palavra, viu duas barcas à beira do lago, havendo os pescadores saído delas para lavar as redes. Então, entrou Jesus em uma das barcas, a qual pertencia a Simão, pedindo-lhe que a desviasse um pouco da terra. Depois assentou-se na barca e começou a doutrinar o povo. Quando Jesus acabou de falar, disse a Simão: «Afasta-te para o largo e lança as redes para pescares». Simão respondeu-Lhe: «Mestre, trabalhámos toda a noite e não pescámos nada; mas, obedecendo à vossa palavra, lançarei a rede». E, lançando-a, pescaram tão grande quantidade de peixes, que a rede se rompia! Logo fizeram sinal aos companheiros, que estavam na outra barca, para que fossem auxiliá-los. Foram eles e encheram ambas as barcas; e de tal sorte que quase se afundavam! Simão-Pedro, vendo isto, caiu de joelhos aos pés de Jesus e disse: «Afastai-Vos de mim, Senhor, pois sou um homem pecador!». Simão estava atónito, assim como os companheiros, por causa da pesca que haviam feito! O mesmo acontecia a Tiago e a João, filhos de Zebedeu, que estavam com Simão. Então, Jesus disse a Simão: «Não tenhas receio; doravante serás pescador de homens». E eles, tendo conduzido as barcas para terra, deixaram tudo e seguiram-n’O.",
+          "ptDraft": "Continuação ✠ do Santo Evangelho segundo S. Lucas.\nNaquele tempo encontrando-se Jesus, nas margens do lago Genesaré, rodeado pela multidão que queria ouvir a palavra de Deus, viu duas barcas à beira do lago, havendo os pescadores saído delas para lavar as redes. Então, entrou Jesus em uma das barcas, a qual pertencia a Simão, pedindo-lhe que a desviasse um pouco da terra. Depois assentou-se na barca e começou a doutrinar o povo. Quando Jesus acabou de falar, disse a Simão: «Afasta-te para o largo e lançai as vossas redes para a pesca». Simão respondeu-Lhe: «Mestre, trabalhámos toda a noite e não pescámos nada; mas, obedecendo à vossa palavra, lançarei a rede». E, lançando-a, pescaram tão grande quantidade de peixes, que a rede se rompia! Logo fizeram sinal aos companheiros, que estavam na outra barca, para que fossem auxiliá-los. Foram eles e encheram ambas as barcas; e de tal sorte que quase se afundavam! Simão-Pedro, vendo isto, caiu de joelhos aos pés de Jesus e disse: «Afastai-Vos de mim, Senhor, pois sou um homem pecador!». Simão estava atónito, assim como os companheiros, por causa da pesca que haviam feito! O mesmo acontecia a Tiago e a João, filhos de Zebedeu, que estavam com Simão. Então, Jesus disse a Simão: «Não tenhas receio; doravante serás pescador de homens». E eles, tendo conduzido as barcas para terra, deixaram tudo e seguiram-n’O.",
+          "origin": "HISTORICAL_WITNESS_REVIEW",
+          "edits": [
+            {
+              "from": "a sua palavra",
+              "to": "a palavra de Deus"
+            },
+            {
+              "from": "lança as redes para pescares",
+              "to": "lançai as vossas redes para a pesca"
+            }
+          ],
+          "conclusion": null,
+          "chant": null,
+          "reference": null,
+          "renderAllowed": false
+        },
+        {
+          "section": "Offertorium",
+          "rawLatin": "!Ps 12:4-5\nIllúmina óculos meos, ne umquam obdórmiam in morte: ne quando dicat inimícus meus: Præválui advérsus eum.",
+          "latin": "!Ps 12:4-5\nIllúmina óculos meos, ne umquam obdórmiam in morte: ne quando dicat inimícus meus: Præválui advérsus eum.",
+          "historicalPortuguese": "!Sl. 12:4-5\nIluminai os meus olhos, para que não adormeça na morte e o meu inimigo não diga mais tarde: prevaleci contra ele.",
+          "ptDraft": "Iluminai os meus olhos, para que não adormeça na morte e o meu inimigo não diga mais tarde: prevaleci contra ele.",
+          "origin": "HISTORICAL_WITNESS_REVIEW",
+          "edits": [],
+          "conclusion": null,
+          "chant": null,
+          "reference": null,
+          "renderAllowed": false
+        },
+        {
+          "section": "Secreta",
+          "rawLatin": "@Tempora/Quad4-6:Secreta",
+          "latin": "Oblatiónibus nostris, quǽsumus, Dómine, placáre suscéptis: et ad te nostras étiam rebélles compélle propítius voluntátes.\n$Per Dominum",
+          "historicalPortuguese": "Deixai-Vos aplacar, Senhor, recebendo as nossas oblações; e dignai-Vos propiciamente compelir a nossa vontade rebelde a submeter-se a Vós.\n$Per Dominum",
+          "ptDraft": "Aplacai-Vos, Vos suplicamos, Senhor, ao receberdes as nossas oblações, e propício constrangei a voltar para Vós até as nossas vontades rebeldes.",
+          "origin": "LATIN_DERIVED_DRAFT",
+          "edits": [],
+          "conclusion": {
+            "bodyLatin": "Oblatiónibus nostris, quǽsumus, Dómine, placáre suscéptis: et ad te nostras étiam rebélles compélle propítius voluntátes.",
+            "macro": "$Per Dominum",
+            "pt": "Por Nosso Senhor Jesus Cristo, vosso Filho, que convosco vive e reina na unidade do Espírito Santo, Deus, por todos os séculos dos séculos.",
+            "amen": "Ámen.",
+            "audibleTailHeld": true
+          },
+          "chant": null,
+          "reference": {
+            "path": "web/www/missa/Latin/Tempora/Quad4-6.txt",
+            "blob": "6c5e5b85ae78b6fc82a720fe064e00b528016676",
+            "section": "Secreta"
+          },
+          "renderAllowed": false
+        },
+        {
+          "section": "Communio",
+          "rawLatin": "!Ps 17:3\nDóminus firmaméntum meum, et refúgium meum, et liberátor meus: Deus meus, adjútor meus.",
+          "latin": "!Ps 17:3\nDóminus firmaméntum meum, et refúgium meum, et liberátor meus: Deus meus, adjútor meus.",
+          "historicalPortuguese": "!Sl. 17:3\nO Senhor é o meu sustentáculo, o meu refúgio e o meu libertador: Ele é o meu Deus e auxílio!",
+          "ptDraft": "O Senhor é o meu sustentáculo, o meu refúgio e o meu libertador: Ele é o meu Deus e auxílio!",
+          "origin": "HISTORICAL_WITNESS_REVIEW",
+          "edits": [],
+          "conclusion": null,
+          "chant": null,
+          "reference": null,
+          "renderAllowed": false
+        },
+        {
+          "section": "Postcommunio",
+          "rawLatin": "Mystéria nos, Dómine, quǽsumus, sumpta puríficent: et suo múnere tueántur.\n$Per Dominum",
+          "latin": "Mystéria nos, Dómine, quǽsumus, sumpta puríficent: et suo múnere tueántur.\n$Per Dominum",
+          "historicalPortuguese": "Vos imploramos, Senhor, que estes mystérios, que recebemos, nos purifiquem; e que pela sua virtude nos sirvam de protecção.\n$Per Dominum",
+          "ptDraft": "Purifiquem-nos, Vos suplicamos, Senhor, os mistérios recebidos e nos protejam pelo seu dom.",
+          "origin": "LATIN_DERIVED_DRAFT",
+          "edits": [],
+          "conclusion": {
+            "bodyLatin": "Mystéria nos, Dómine, quǽsumus, sumpta puríficent: et suo múnere tueántur.",
+            "macro": "$Per Dominum",
+            "pt": "Por Nosso Senhor Jesus Cristo, vosso Filho, que convosco vive e reina na unidade do Espírito Santo, Deus, por todos os séculos dos séculos.",
+            "amen": "Ámen.",
+            "audibleTailHeld": false
+          },
+          "chant": null,
+          "reference": null,
+          "renderAllowed": false
+        }
+      ],
+      "excludedHistorical": [],
+      "flags": {
+        "gloria": true,
+        "credo": true,
+        "color": "GREEN",
+        "rank": "II_CLASS_CANDIDATE",
+        "chant": "GRADUAL_ALLELUIA",
+        "sequence": false,
+        "canon": "ORDINARY",
+        "preface": "TRINITY",
+        "nativeResolved": false
+      },
+      "holds": []
+    },
+    {
+      "sunday": 5,
+      "date": "2027-06-20",
+      "sourcePath": "Tempora/Pent05-0",
+      "sourcePins": [
+        {
+          "ref": "1766e470e44d124eca3079e84709862ee8dfc7e0",
+          "path": "web/www/missa/Latin/Tempora/Pent05-0.txt",
+          "blob": "2cc7d77d47defc63e10812988aa49bb5be0b953b"
+        },
+        {
+          "ref": "1766e470e44d124eca3079e84709862ee8dfc7e0",
+          "path": "web/www/missa/Portugues/Tempora/Pent05-0.txt",
+          "blob": "ca23590962e0c279377b4f3080c0192090377282"
+        }
+      ],
+      "rule": "Gloria\nCredo\nPrefatio=Trinitate\nSuffr=Sanctorum;Maria3,Ecclesiæ,Papa;;",
+      "records": [
+        {
+          "section": "Introitus",
+          "rawLatin": "!Ps 26:7; 26:9\nv. Exáudi, Dómine, vocem meam, qua clamávi ad te: adjútor meus esto, ne derelínquas me neque despícias me, Deus, salutáris meus.\n!Ps 26:1\nDóminus illuminátio mea et salus mea, quem timébo?\n&Gloria\nv. Exáudi, Dómine, vocem meam, qua clamávi ad te: adjútor meus esto, ne derelínquas me neque despícias me, Deus, salutáris meus.",
+          "latin": "!Ps 26:7; 26:9\nv. Exáudi, Dómine, vocem meam, qua clamávi ad te: adjútor meus esto, ne derelínquas me neque despícias me, Deus, salutáris meus.\n!Ps 26:1\nDóminus illuminátio mea et salus mea, quem timébo?\n&Gloria\nv. Exáudi, Dómine, vocem meam, qua clamávi ad te: adjútor meus esto, ne derelínquas me neque despícias me, Deus, salutáris meus.",
+          "historicalPortuguese": "!Sl. 26:7, 9.\nv. Ouvi, Senhor, a oração com que Vos imploro. Sede o meu auxílio: me não abandoneis, nem me desprezeis, ó meu Deus e meu Salvador!\n!Sl 26:1\nO Senhor é a minha luz e a minha salvação: a quem, pois, temerei?\n&Gloria\nv. Ouvi, Senhor, a oração com que Vos imploro. Sede o meu auxílio: me não abandoneis, nem me desprezeis, ó meu Deus e meu Salvador!",
+          "ptDraft": "Ouvi, Senhor, a oração com que Vos imploro. Sede o meu auxílio: me não abandoneis, nem me desprezeis, ó meu Deus e meu Salvador!\nO Senhor é a minha luz e a minha salvação: a quem, pois, temerei?\nGlória ao Pai, e ao Filho, e ao Espírito Santo. Como era no princípio, agora e sempre, e por todos os séculos dos séculos. Ámen.\nOuvi, Senhor, a oração com que Vos imploro. Sede o meu auxílio: me não abandoneis, nem me desprezeis, ó meu Deus e meu Salvador!",
+          "origin": "HISTORICAL_WITNESS_REVIEW",
+          "edits": [],
+          "conclusion": null,
+          "chant": null,
+          "reference": null,
+          "renderAllowed": false
+        },
+        {
+          "section": "Oratio",
+          "rawLatin": "Deus, qui diligéntibus te bona invisibília præparásti: infúnde córdibus nostris tui amóris afféctum; ut te in ómnibus et super ómnia diligéntes, promissiónes tuas, quæ omne desidérium súperant, consequámur.\n$Per Dominum",
+          "latin": "Deus, qui diligéntibus te bona invisibília præparásti: infúnde córdibus nostris tui amóris afféctum; ut te in ómnibus et super ómnia diligéntes, promissiónes tuas, quæ omne desidérium súperant, consequámur.\n$Per Dominum",
+          "historicalPortuguese": "Ó Deus, que preparastes os bens invisíveis para aqueles que Vos amam, infundi nos nossos corações os afectos do vosso amor, a fim de que, amando-Vos em todas as coisas e acima de todas elas, consigamos alcançar os bens prometidos, os quais ultrapassam todos nossos desejos.\n$Per Dominum",
+          "ptDraft": "Ó Deus, que preparastes bens invisíveis para os que Vos amam, infundi nos nossos corações o afecto do vosso amor, para que, amando-Vos em todas as coisas e acima de todas elas, alcancemos as vossas promessas, que excedem todo o desejo.",
+          "origin": "LATIN_DERIVED_DRAFT",
+          "edits": [],
+          "conclusion": {
+            "bodyLatin": "Deus, qui diligéntibus te bona invisibília præparásti: infúnde córdibus nostris tui amóris afféctum; ut te in ómnibus et super ómnia diligéntes, promissiónes tuas, quæ omne desidérium súperant, consequámur.",
+            "macro": "$Per Dominum",
+            "pt": "Por Nosso Senhor Jesus Cristo, vosso Filho, que convosco vive e reina na unidade do Espírito Santo, Deus, por todos os séculos dos séculos.",
+            "amen": "Ámen.",
+            "audibleTailHeld": false
+          },
+          "chant": null,
+          "reference": null,
+          "renderAllowed": false
+        },
+        {
+          "section": "Lectio",
+          "rawLatin": "Léctio Epístolæ beáti Petri Apóstoli\n!1 Pet 3:8-15\nCaríssimi: Omnes unánimes in oratióne estóte, compatiéntes, fraternitátis amatóres, misericórdes, modésti, húmiles: non reddéntes malum pro malo, nec maledíctum pro maledícto, sed e contrário benedicéntes: quia in hoc vocáti estis, ut benedictiónem hereditáte possideátis. Qui enim vult vitam dilígere et dies vidére bonos, coérceat linguam suam a malo, et lábia ejus ne loquántur dolum. Declínet a malo, et fáciat bonum: inquírat pacem, et sequátur eam. Quia óculi Dómini super justos, et aures ejus in preces eórum: vultus autem Dómini super faciéntes mala. Et quis est, qui vobis nóceat, si boni æmulatóres fuéritis? Sed et si quid patímini propter justítiam, beáti. Timórem autem eórum ne timuéritis: et non conturbémini. Dóminum autem Christum sanctificáte in córdibus vestris.",
+          "latin": "Léctio Epístolæ beáti Petri Apóstoli\n!1 Pet 3:8-15\nCaríssimi: Omnes unánimes in oratióne estóte, compatiéntes, fraternitátis amatóres, misericórdes, modésti, húmiles: non reddéntes malum pro malo, nec maledíctum pro maledícto, sed e contrário benedicéntes: quia in hoc vocáti estis, ut benedictiónem hereditáte possideátis. Qui enim vult vitam dilígere et dies vidére bonos, coérceat linguam suam a malo, et lábia ejus ne loquántur dolum. Declínet a malo, et fáciat bonum: inquírat pacem, et sequátur eam. Quia óculi Dómini super justos, et aures ejus in preces eórum: vultus autem Dómini super faciéntes mala. Et quis est, qui vobis nóceat, si boni æmulatóres fuéritis? Sed et si quid patímini propter justítiam, beáti. Timórem autem eórum ne timuéritis: et non conturbémini. Dóminum autem Christum sanctificáte in córdibus vestris.",
+          "historicalPortuguese": "Lição da Ep.ª do B. Ap.º Pedro.\n!1 Pe 3:8-15.\nCaríssimos: Sede todos unidos na oração e igualmente compassivos, amando-vos como irmãos; sede misericordiosos, modestos e humildes, não retribuindo o mal com o mal, nem a injúria com a injúria; mas, pelo contrário, bendizei os que vos amaldiçoam, ficando cientes de que sois chamados a esta grande perfeição, a fim de que sejais herdeiros da bênção. Aquele que ama a vida e quer ter dias felizes deve refrear a língua para que não fale mal de ninguém, nem os lábios profiram mentiras; deve afastar-se do mal e praticar o bem; deve procurar a paz e prosseguir nela. O Senhor tem os olhos abertos para os justos e os ouvidos atentos às suas preces; mas o Senhor tem olhares de ira contra os que praticam más acções. Quem vos fará mal, se fordes zelosos em praticar o bem? Mas se, apesar disso, sofrerdes por amor da justiça, sereis bem-aventurados. Não receeis, pois, os males, nem vos perturbeis; santificai Nosso Senhor Jesus Cristo nos vossos corações.",
+          "ptDraft": "Lição da Ep.ª do B. Ap.º Pedro.\nCaríssimos: Sede todos unidos na oração e igualmente compassivos, amando-vos como irmãos; sede misericordiosos, modestos e humildes, não retribuindo o mal com o mal, nem a injúria com a injúria; mas, pelo contrário, bendizei os que vos amaldiçoam, ficando cientes de que sois chamados a esta grande perfeição, a fim de que sejais herdeiros da bênção. Aquele que ama a vida e quer ter dias felizes deve refrear a língua para que não fale mal de ninguém, nem os lábios profiram mentiras; deve afastar-se do mal e praticar o bem; deve procurar a paz e prosseguir nela. O Senhor tem os olhos abertos para os justos e os ouvidos atentos às suas preces; mas o Senhor tem olhares de ira contra os que praticam más acções. Quem vos fará mal, se fordes zelosos em praticar o bem? Mas se, apesar disso, sofrerdes por amor da justiça, sereis bem-aventurados. Não receeis, pois, os males, nem vos perturbeis; santificai Cristo Senhor nos vossos corações.",
+          "origin": "HISTORICAL_WITNESS_REVIEW",
+          "edits": [
+            {
+              "from": "santificai Nosso Senhor Jesus Cristo",
+              "to": "santificai Cristo Senhor"
+            }
+          ],
+          "conclusion": null,
+          "chant": null,
+          "reference": null,
+          "renderAllowed": false
+        },
+        {
+          "section": "Graduale",
+          "rawLatin": "!Ps 83:10; 83:9\nProtéctor noster, áspice, Deus, et réspice super servos tuos. \nV. Dómine, Deus virtútum, exáudi preces servórum tuórum. \nAllelúja, allelúja.\n!Ps 20:1\nDómine, in virtúte tua lætábitur rex: et super salutáre tuum exsultábit veheménter. Allelúja.",
+          "latin": "!Ps 83:10; 83:9\nProtéctor noster, áspice, Deus, et réspice super servos tuos. \nV. Dómine, Deus virtútum, exáudi preces servórum tuórum. \nAllelúja, allelúja.\n!Ps 20:1\nDómine, in virtúte tua lætábitur rex: et super salutáre tuum exsultábit veheménter. Allelúja.",
+          "historicalPortuguese": "!Sl. 83:10, 9.\nÓ Deus, que sois o nosso protector, fitai-nos; volvei vossos olhos para os vossos servos.\nV. Senhor, Deus dos exércitos, ouvi as preces dos vossos servos. Aleluia, aleluia.\n!Sl. 20:1\nV. Senhor, o rei regozija-se com vosso poder, e, vendo-se salvo por Vós, exultará em transportes de alegria! Aleluia.",
+          "ptDraft": "Ó Deus, que sois o nosso protector, fitai-nos; volvei vossos olhos para os vossos servos.\nV. Senhor, Deus dos exércitos, ouvi as preces dos vossos servos.\nAleluia, aleluia.\nV. Senhor, o rei regozija-se com vosso poder, e, vendo-se salvo por Vós, exultará em transportes de alegria! Aleluia.",
+          "origin": "HISTORICAL_WITNESS_REVIEW",
+          "edits": [],
+          "conclusion": null,
+          "chant": {
+            "parts": [
+              {
+                "kind": "GRADUAL",
+                "latin": "!Ps 83:10; 83:9\nProtéctor noster, áspice, Deus, et réspice super servos tuos. \nV. Dómine, Deus virtútum, exáudi preces servórum tuórum. \n",
+                "pt": "Ó Deus, que sois o nosso protector, fitai-nos; volvei vossos olhos para os vossos servos.\nV. Senhor, Deus dos exércitos, ouvi as preces dos vossos servos."
+              },
+              {
+                "kind": "ALLELUIA",
+                "latin": "Allelúja, allelúja.\n!Ps 20:1\nDómine, in virtúte tua lætábitur rex: et super salutáre tuum exsultábit veheménter. Allelúja.",
+                "pt": "Aleluia, aleluia.\nV. Senhor, o rei regozija-se com vosso poder, e, vendo-se salvo por Vós, exultará em transportes de alegria! Aleluia."
+              }
+            ]
+          },
+          "reference": null,
+          "renderAllowed": false
+        },
+        {
+          "section": "Evangelium",
+          "rawLatin": "Sequéntia ++ sancti Evangélii secúndum Matthǽum\n!Matt 5:20-24\nIn illo témpore: Dixit Jesus discípulis suis: Nisi abundáverit justítia vestra plus quam scribárum et pharisæórum, non intrábitis in regnum cœlórum. Audístis, quia dictum est antíquis: Non occídes: qui autem occíderit, reus erit judício. Ego autem dico vobis: quia omnis, qui iráscitur fratri suo, reus erit judício. Qui autem díxerit fratri suo, raca: reus erit concílio. Qui autem díxerit, fátue: reus erit gehénnæ ignis. Si ergo offers munus tuum ad altáre, et ibi recordátus fúeris, quia frater tuus habet áliquid advérsum te: relínque ibi munus tuum ante altáre et vade prius reconciliári fratri tuo: et tunc véniens ófferes munus tuum.",
+          "latin": "Sequéntia ++ sancti Evangélii secúndum Matthǽum\n!Matt 5:20-24\nIn illo témpore: Dixit Jesus discípulis suis: Nisi abundáverit justítia vestra plus quam scribárum et pharisæórum, non intrábitis in regnum cœlórum. Audístis, quia dictum est antíquis: Non occídes: qui autem occíderit, reus erit judício. Ego autem dico vobis: quia omnis, qui iráscitur fratri suo, reus erit judício. Qui autem díxerit fratri suo, raca: reus erit concílio. Qui autem díxerit, fátue: reus erit gehénnæ ignis. Si ergo offers munus tuum ad altáre, et ibi recordátus fúeris, quia frater tuus habet áliquid advérsum te: relínque ibi munus tuum ante altáre et vade prius reconciliári fratri tuo: et tunc véniens ófferes munus tuum.",
+          "historicalPortuguese": "Continuação ++ do santo Evangelho segundo S. Mateus.\n!Mt. 5:20-24.\nNaquele tempo, Jesus disse aos seus discípulos: Se a vossa justiça não for mais perfeita do que a dos escribas e a dos fariseus, não entrareis no reino dos céus. Sabeis o que foi dito aos antigos: «Não matareis: aquele que matar será réu no juízo»? Pois digo-vos: Aquele que se irar contra seu irmão será réu no juízo; aquele que disser a seu irmão raca será réu no conselho (Sinédrio); e aquele que chamar a outrem louco será réu do fogo do inferno. Se, pois, tu trouxeres a tua oferta ao altar, e aí te recordares de que teu irmão tem alguma coisa contra ti, deixa a tua oferta diante do altar e vai primeiramente reconciliar-te com teu irmão. Depois vem e oferece a tua dádiva.",
+          "ptDraft": "Continuação ✠ do santo Evangelho segundo S. Mateus.\nNaquele tempo, Jesus disse aos seus discípulos: Se a vossa justiça não for mais perfeita do que a dos escribas e a dos fariseus, não entrareis no reino dos céus. Sabeis o que foi dito aos antigos: «Não matareis: aquele que matar será réu no juízo»? Pois digo-vos: Aquele que se irar contra seu irmão será réu no juízo; aquele que disser a seu irmão raca será réu no conselho (Sinédrio); e aquele que chamar a outrem louco será réu do fogo do inferno. Se, pois, tu trouxeres a tua oferta ao altar, e aí te recordares de que teu irmão tem alguma coisa contra ti, deixa a tua oferta diante do altar e vai primeiramente reconciliar-te com teu irmão. Depois vem e oferece a tua dádiva.",
+          "origin": "HISTORICAL_WITNESS_REVIEW",
+          "edits": [],
+          "conclusion": null,
+          "chant": null,
+          "reference": null,
+          "renderAllowed": false
+        },
+        {
+          "section": "Offertorium",
+          "rawLatin": "!Ps 15:7 et 8\nBenedícam Dóminum, qui tríbuit mihi intelléctum: providébam Deum in conspéctu meo semper: quóniam a dextris est mihi, ne commóvear.",
+          "latin": "!Ps 15:7 et 8\nBenedícam Dóminum, qui tríbuit mihi intelléctum: providébam Deum in conspéctu meo semper: quóniam a dextris est mihi, ne commóvear.",
+          "historicalPortuguese": "!Sl. 15:7-8.\nBendirei o Senhor, que me deu a inteligência: tenho sempre o Senhor na minha presença, pois está à minha dextra para que nunca seja abalado.",
+          "ptDraft": "Bendirei o Senhor, que me deu a inteligência: tenho sempre o Senhor na minha presença, pois está à minha dextra para que nunca seja abalado.",
+          "origin": "HISTORICAL_WITNESS_REVIEW",
+          "edits": [],
+          "conclusion": null,
+          "chant": null,
+          "reference": null,
+          "renderAllowed": false
+        },
+        {
+          "section": "Secreta",
+          "rawLatin": "Propitiáre, Dómine, supplicatiónibus nostris: et has oblatiónes famulórum famularúmque tuárum benígnus assúme; ut, quod sínguli obtulérunt ad honórem nóminis tui, cunctis profíciat ad salútem.\n$Per Dominum",
+          "latin": "Propitiáre, Dómine, supplicatiónibus nostris: et has oblatiónes famulórum famularúmque tuárum benígnus assúme; ut, quod sínguli obtulérunt ad honórem nóminis tui, cunctis profíciat ad salútem.\n$Per Dominum",
+          "historicalPortuguese": "Senhor, em virtude das nossas orações, tornai-Vos propício às nossas súplicas e recebei benigno estas oblações dos vossos servos e servas, a fim de que aquilo que Vos é oferecido por cada um de nós em homenagem ao vosso nome seja proveitoso para a salvação de todos.\n$Per Dominum",
+          "ptDraft": "Sede propício, Senhor, às nossas súplicas e acolhei benignamente estas oblações dos vossos servos e servas, para que aquilo que cada um ofereceu em honra do vosso nome aproveite à salvação de todos.",
+          "origin": "LATIN_DERIVED_DRAFT",
+          "edits": [],
+          "conclusion": {
+            "bodyLatin": "Propitiáre, Dómine, supplicatiónibus nostris: et has oblatiónes famulórum famularúmque tuárum benígnus assúme; ut, quod sínguli obtulérunt ad honórem nóminis tui, cunctis profíciat ad salútem.",
+            "macro": "$Per Dominum",
+            "pt": "Por Nosso Senhor Jesus Cristo, vosso Filho, que convosco vive e reina na unidade do Espírito Santo, Deus, por todos os séculos dos séculos.",
+            "amen": "Ámen.",
+            "audibleTailHeld": true
+          },
+          "chant": null,
+          "reference": null,
+          "renderAllowed": false
+        },
+        {
+          "section": "Communio",
+          "rawLatin": "!Ps 26:4\nUnam pétii a Dómino, hanc requíram: ut inhábitem in domo Dómini ómnibus diébus vitæ meæ.",
+          "latin": "!Ps 26:4\nUnam pétii a Dómino, hanc requíram: ut inhábitem in domo Dómini ómnibus diébus vitæ meæ.",
+          "historicalPortuguese": "!Sl. 26:4.\nUma só coisa pedi a Deus e pedi-la-ei sempre: habitar todos os dias da minha vida na casa do Senhor.",
+          "ptDraft": "Uma só coisa pedi a Deus e pedi-la-ei sempre: habitar todos os dias da minha vida na casa do Senhor.",
+          "origin": "HISTORICAL_WITNESS_REVIEW",
+          "edits": [],
+          "conclusion": null,
+          "chant": null,
+          "reference": null,
+          "renderAllowed": false
+        },
+        {
+          "section": "Postcommunio",
+          "rawLatin": "Quos cœlésti, Dómine, dono satiásti: præsta, quǽsumus; ut a nostris mundémur occúltis et ab hóstium liberémur insídiis.\n$Per Dominum",
+          "latin": "Quos cœlésti, Dómine, dono satiásti: præsta, quǽsumus; ut a nostris mundémur occúltis et ab hóstium liberémur insídiis.\n$Per Dominum",
+          "historicalPortuguese": "Vós nos saciastes, Senhor, com os dons celestiais; e permiti, Vos suplicamos, que sejamos purificados das faltas ocultas e livres das ciladas dos inimigos.\n$Per Dominum",
+          "ptDraft": "A nós, que saciastes, Senhor, com o dom celeste, concedei, Vos suplicamos, que sejamos purificados das nossas faltas ocultas e livres das ciladas dos inimigos.",
+          "origin": "LATIN_DERIVED_DRAFT",
+          "edits": [],
+          "conclusion": {
+            "bodyLatin": "Quos cœlésti, Dómine, dono satiásti: præsta, quǽsumus; ut a nostris mundémur occúltis et ab hóstium liberémur insídiis.",
+            "macro": "$Per Dominum",
+            "pt": "Por Nosso Senhor Jesus Cristo, vosso Filho, que convosco vive e reina na unidade do Espírito Santo, Deus, por todos os séculos dos séculos.",
+            "amen": "Ámen.",
+            "audibleTailHeld": false
+          },
+          "chant": null,
+          "reference": null,
+          "renderAllowed": false
+        }
+      ],
+      "excludedHistorical": [],
+      "flags": {
+        "gloria": true,
+        "credo": true,
+        "color": "GREEN",
+        "rank": "II_CLASS_CANDIDATE",
+        "chant": "GRADUAL_ALLELUIA",
+        "sequence": false,
+        "canon": "ORDINARY",
+        "preface": "TRINITY",
+        "nativeResolved": false
+      },
+      "holds": []
+    },
+    {
+      "sunday": 6,
+      "date": "2027-06-27",
+      "sourcePath": "Tempora/Pent06-0",
+      "sourcePins": [
+        {
+          "ref": "1766e470e44d124eca3079e84709862ee8dfc7e0",
+          "path": "web/www/missa/Latin/Tempora/Pent06-0.txt",
+          "blob": "69bee3bc296f2f371b1091967a14c4bb07b12d2b"
+        },
+        {
+          "ref": "1766e470e44d124eca3079e84709862ee8dfc7e0",
+          "path": "web/www/missa/Portugues/Tempora/Pent06-0.txt",
+          "blob": "8efc30ceaf627505e0ceefde382c9cd27358352e"
+        }
+      ],
+      "rule": "Gloria\nCredo\nPrefatio=Trinitate\nSuffr=Sanctorum;Maria3,Ecclesiæ,Papa;;",
+      "records": [
+        {
+          "section": "Introitus",
+          "rawLatin": "!Ps 27:8-9\nv. Dóminus fortitudo plebis suæ, et protéctor salutárium Christi sui est: salvum fac pópulum tuum, Dómine, et benedic hereditáti tuæ, et rege eos usque in sǽculum.\n!Ps 27:1\nAd te, Dómine, clamábo, Deus meus, ne síleas a me: ne quando táceas a me, et assimilábor descendéntibus in lacum.\n&Gloria\nv. Dóminus fortitudo plebis suæ, et protéctor salutárium Christi sui est: salvum fac pópulum tuum, Dómine, et benedic hereditáti tuæ, et rege eos usque in sǽculum.",
+          "latin": "!Ps 27:8-9\nv. Dóminus fortitudo plebis suæ, et protéctor salutárium Christi sui est: salvum fac pópulum tuum, Dómine, et benedic hereditáti tuæ, et rege eos usque in sǽculum.\n!Ps 27:1\nAd te, Dómine, clamábo, Deus meus, ne síleas a me: ne quando táceas a me, et assimilábor descendéntibus in lacum.\n&Gloria\nv. Dóminus fortitudo plebis suæ, et protéctor salutárium Christi sui est: salvum fac pópulum tuum, Dómine, et benedic hereditáti tuæ, et rege eos usque in sǽculum.",
+          "historicalPortuguese": "!Sl. 27:8-9.\nv. O Senhor é a fortaleza do seu povo e o protector e salvador do seu Cristo. Salvai o vosso povo, Senhor: abençoai a vossa herança: e governai-os até à eternidade.\n!Sl 27:1\nClamei por Vós, Senhor: Ó meu Deus, não fecheis os ouvidos, afastando-Vos de mim, pois, se me não escutais, tornar-me-ei semelhante àqueles que caem no abysmo.\n&Gloria\nv. O Senhor é a fortaleza do seu povo e o protector e salvador do seu Cristo. Salvai o vosso povo, Senhor: abençoai a vossa herança: e governai-os até à eternidade.",
+          "ptDraft": "O Senhor é a fortaleza do seu povo e o protector e salvador do seu Cristo. Salvai o vosso povo, Senhor: abençoai a vossa herança: e governai-os até à eternidade.\nClamei por Vós, Senhor: Ó meu Deus, não fecheis os ouvidos, afastando-Vos de mim, pois, se me não escutais, tornar-me-ei semelhante àqueles que caem no abysmo.\nGlória ao Pai, e ao Filho, e ao Espírito Santo. Como era no princípio, agora e sempre, e por todos os séculos dos séculos. Ámen.\nO Senhor é a fortaleza do seu povo e o protector e salvador do seu Cristo. Salvai o vosso povo, Senhor: abençoai a vossa herança: e governai-os até à eternidade.",
+          "origin": "HISTORICAL_WITNESS_REVIEW",
+          "edits": [],
+          "conclusion": null,
+          "chant": null,
+          "reference": null,
+          "renderAllowed": false
+        },
+        {
+          "section": "Oratio",
+          "rawLatin": "Deus virtútum, cujus est totum quod est óptimum: ínsere pectóribus nostris amórem tui nóminis, et præsta in nobis religiónis augméntum; ut, quæ sunt bona, nútrias, ac pietátis stúdio, quæ sunt nutríta, custódias.\n$Per Dominum",
+          "latin": "Deus virtútum, cujus est totum quod est óptimum: ínsere pectóribus nostris amórem tui nóminis, et præsta in nobis religiónis augméntum; ut, quæ sunt bona, nútrias, ac pietátis stúdio, quæ sunt nutríta, custódias.\n$Per Dominum",
+          "historicalPortuguese": "Ó Deus das virtudes, origem de tudo o que é verdadeiramente bom, infundi nos nossos corações o amor ao vosso santo nome e aumentai na nossa alma o espírito da religião, a fim de que avigoreis nas nossas almas aquilo que é bom, e que, pelo fervor da piedade, aquilo que é avigorado seja conservado.\n$Per Dominum",
+          "ptDraft": "Ó Deus das virtudes, de quem procede tudo quanto há de melhor, infundi nos nossos corações o amor do vosso nome e concedei que em nós cresça a religião, para que alimenteis o que é bom e, pelo zelo da piedade, conserveis o que foi alimentado.",
+          "origin": "LATIN_DERIVED_DRAFT",
+          "edits": [],
+          "conclusion": {
+            "bodyLatin": "Deus virtútum, cujus est totum quod est óptimum: ínsere pectóribus nostris amórem tui nóminis, et præsta in nobis religiónis augméntum; ut, quæ sunt bona, nútrias, ac pietátis stúdio, quæ sunt nutríta, custódias.",
+            "macro": "$Per Dominum",
+            "pt": "Por Nosso Senhor Jesus Cristo, vosso Filho, que convosco vive e reina na unidade do Espírito Santo, Deus, por todos os séculos dos séculos.",
+            "amen": "Ámen.",
+            "audibleTailHeld": false
+          },
+          "chant": null,
+          "reference": null,
+          "renderAllowed": false
+        },
+        {
+          "section": "Lectio",
+          "rawLatin": "Léctio Epístolæ beáti Pauli Apóstoli ad Romános\n!Rom 6:3-11\nFratres: Quicúmque baptizáti sumus in Christo Jesu, in morte ipsíus baptizáti sumus. Consepúlti enim sumus cum illo per baptísmum in mortem: ut, quómodo Christus surréxit a mórtuis per glóriam Patris, ita et nos in novitáte vitæ ambulémus. Si enim complantáti facti sumus similitúdini mortis ejus: simul et resurrectiónis érimus. Hoc sciéntes, quia vetus homo noster simul crucifíxus est: ut destruátur corpus peccáti, et ultra non serviámus peccáto. Qui enim mórtuus est, justificátus est a peccáto. Si autem mórtui sumus cum Christo: crédimus, quia simul étiam vivémus cum Christo: sciéntes, quod Christus resurgens ex mórtuis, jam non móritur, mors illi ultra non dominábitur. Quod enim mórtuus est peccáto, mórtuus est semel: quod autem vivit, vivit Deo. Ita et vos existimáte, vos mórtuos quidem esse peccáto, vivéntes autem Deo, in Christo Jesu, Dómino nostro.",
+          "latin": "Léctio Epístolæ beáti Pauli Apóstoli ad Romános\n!Rom 6:3-11\nFratres: Quicúmque baptizáti sumus in Christo Jesu, in morte ipsíus baptizáti sumus. Consepúlti enim sumus cum illo per baptísmum in mortem: ut, quómodo Christus surréxit a mórtuis per glóriam Patris, ita et nos in novitáte vitæ ambulémus. Si enim complantáti facti sumus similitúdini mortis ejus: simul et resurrectiónis érimus. Hoc sciéntes, quia vetus homo noster simul crucifíxus est: ut destruátur corpus peccáti, et ultra non serviámus peccáto. Qui enim mórtuus est, justificátus est a peccáto. Si autem mórtui sumus cum Christo: crédimus, quia simul étiam vivémus cum Christo: sciéntes, quod Christus resurgens ex mórtuis, jam non móritur, mors illi ultra non dominábitur. Quod enim mórtuus est peccáto, mórtuus est semel: quod autem vivit, vivit Deo. Ita et vos existimáte, vos mórtuos quidem esse peccáto, vivéntes autem Deo, in Christo Jesu, Dómino nostro.",
+          "historicalPortuguese": "Lição da Ep.ª do B. Ap.º Paulo aos Romanos.\n!Rm. 6:3-11.\nMeus irmãos: Nós todos, que fomos baptizados em J. Cristo, fomos baptizados na sua morte. Com efeito, fomos sepultados com Ele pelo baptismo para morrermos para o pecado, a fim de que, assim como J. Cristo ressuscitou dos mortos para a glória do Pai, assim também caminhemos para uma vida nova; pois, com efeito, se, sendo plantados n’Ele, somos semelhantes a Ele na morte, também teremos uma ressurreição semelhante à sua, porquanto sabemos que o nosso homem velho foi crucificado com Ele, para que o corpo de pecado seja destruído e doravante não sejamos mais escravos do pecado; visto que aquele que está morto já está livre do pecado. De facto, se morrermos com Cristo, devemos crer que viveremos com Ele, recordando-nos de que Cristo, havendo ressuscitado dos mortos, já não morre, nem a morte terá domínio sobre Ele; pois bastou que morresse uma só vez, para destruir o pecado. Considerai-vos também mortos para sempre para o pecado, e vivos somente para Deus, em Nosso Senhor Jesus Cristo.",
+          "ptDraft": "Lição da Ep.ª do B. Ap.º Paulo aos Romanos.\nMeus irmãos: Nós todos, que fomos baptizados em J. Cristo, fomos baptizados na sua morte. Com efeito, fomos sepultados com Ele pelo baptismo para morrermos para o pecado, a fim de que, assim como J. Cristo ressuscitou dos mortos pela glória do Pai, assim também caminhemos para uma vida nova; pois, com efeito, se, sendo plantados n’Ele, somos semelhantes a Ele na morte, também teremos uma ressurreição semelhante à sua, porquanto sabemos que o nosso homem velho foi crucificado com Ele, para que o corpo de pecado seja destruído e doravante não sejamos mais escravos do pecado; visto que aquele que está morto já está livre do pecado. De facto, se morrermos com Cristo, devemos crer que viveremos com Ele, recordando-nos de que Cristo, havendo ressuscitado dos mortos, já não morre, nem a morte terá domínio sobre Ele; pois quanto morreu, morreu uma só vez ao pecado; mas quanto vive, vive para Deus. Considerai-vos também mortos para sempre para o pecado, e vivos somente para Deus, em Nosso Senhor Jesus Cristo.",
+          "origin": "HISTORICAL_WITNESS_REVIEW",
+          "edits": [
+            {
+              "from": "ressuscitou dos mortos para a glória do Pai",
+              "to": "ressuscitou dos mortos pela glória do Pai"
+            },
+            {
+              "from": "pois bastou que morresse uma só vez, para destruir o pecado.",
+              "to": "pois quanto morreu, morreu uma só vez ao pecado; mas quanto vive, vive para Deus."
+            }
+          ],
+          "conclusion": null,
+          "chant": null,
+          "reference": null,
+          "renderAllowed": false
+        },
+        {
+          "section": "Graduale",
+          "rawLatin": "!Ps 89:13; 89:1\nConvértere, Dómine, aliquántulum, et deprecáre super servos tuos. \nV. Dómine, refúgium factus es nobis, a generatióne et progénie. \nAllelúja, allelúja.\n!Ps 30:2-3\nIn te, Dómine, sperávi, non confúndar in ætérnum: in justítia tua líbera me et éripe me: inclína ad me aurem tuam, accélera, ut erípias me. Allelúja.",
+          "latin": "!Ps 89:13; 89:1\nConvértere, Dómine, aliquántulum, et deprecáre super servos tuos. \nV. Dómine, refúgium factus es nobis, a generatióne et progénie. \nAllelúja, allelúja.\n!Ps 30:2-3\nIn te, Dómine, sperávi, non confúndar in ætérnum: in justítia tua líbera me et éripe me: inclína ad me aurem tuam, accélera, ut erípias me. Allelúja.",
+          "historicalPortuguese": "!Sl. 89:13, 1.\nVolvei-Vos um pouco para nós, Senhor: tende piedade dos vossos servos.\nV. De geração em geração, fostes, ó Senhor, o nosso refúgio. Aleluia, aleluia.\n!Sl. 30:2-3.\nV. Em Vós pus a esperança, e não esperarei em vão: Pela vossa justiça, salvai-me e livrai-me: inclinai vossos ouvidos para mim e apressai-Vos em socorrer-me. Aleluia.",
+          "ptDraft": "Volvei-Vos um pouco para nós, Senhor: tende piedade dos vossos servos.\nV. De geração em geração, fostes, ó Senhor, o nosso refúgio.\nAleluia, aleluia.\nV. Em Vós pus a esperança, e não esperarei em vão: Pela vossa justiça, salvai-me e livrai-me: inclinai vossos ouvidos para mim e apressai-Vos em socorrer-me. Aleluia.",
+          "origin": "HISTORICAL_WITNESS_REVIEW",
+          "edits": [],
+          "conclusion": null,
+          "chant": {
+            "parts": [
+              {
+                "kind": "GRADUAL",
+                "latin": "!Ps 89:13; 89:1\nConvértere, Dómine, aliquántulum, et deprecáre super servos tuos. \nV. Dómine, refúgium factus es nobis, a generatióne et progénie. \n",
+                "pt": "Volvei-Vos um pouco para nós, Senhor: tende piedade dos vossos servos.\nV. De geração em geração, fostes, ó Senhor, o nosso refúgio."
+              },
+              {
+                "kind": "ALLELUIA",
+                "latin": "Allelúja, allelúja.\n!Ps 30:2-3\nIn te, Dómine, sperávi, non confúndar in ætérnum: in justítia tua líbera me et éripe me: inclína ad me aurem tuam, accélera, ut erípias me. Allelúja.",
+                "pt": "Aleluia, aleluia.\nV. Em Vós pus a esperança, e não esperarei em vão: Pela vossa justiça, salvai-me e livrai-me: inclinai vossos ouvidos para mim e apressai-Vos em socorrer-me. Aleluia."
+              }
+            ]
+          },
+          "reference": null,
+          "renderAllowed": false
+        },
+        {
+          "section": "Evangelium",
+          "rawLatin": "Sequéntia ++ sancti Evangélii secúndum Marcum\n!Marc 8:1-9\nIn illo témpore: Cum turba multa esset cum Jesu, nec habérent, quod manducárent, convocátis discípulis, ait illis: Miséreor super turbam: quia ecce jam tríduo sústinent me, nec habent quod mandúcent: et si dimísero eos jejúnos in domum suam, defícient in via: quidam enim ex eis de longe venérunt. Et respondérunt ei discípuli sui: Unde illos quis póterit hic saturáre pánibus in solitúdine? Et interrogávit eos: Quot panes habétis? Qui dixérunt: Septem. Et præcépit turbæ discúmbere super terram. Et accípiens septem panes, grátias agens fregit, et dabat discípulis suis, ut appónerent, et apposuérunt turbæ. Et habébant piscículos paucos: et ipsos benedíxit, et jussit appóni. Et manducavérunt, et saturáti sunt, et sustulérunt quod superáverat de fragméntis, septem sportas. Erant autem qui manducáverant, quasi quátuor mília: et dimísit eos.",
+          "latin": "Sequéntia ++ sancti Evangélii secúndum Marcum\n!Marc 8:1-9\nIn illo témpore: Cum turba multa esset cum Jesu, nec habérent, quod manducárent, convocátis discípulis, ait illis: Miséreor super turbam: quia ecce jam tríduo sústinent me, nec habent quod mandúcent: et si dimísero eos jejúnos in domum suam, defícient in via: quidam enim ex eis de longe venérunt. Et respondérunt ei discípuli sui: Unde illos quis póterit hic saturáre pánibus in solitúdine? Et interrogávit eos: Quot panes habétis? Qui dixérunt: Septem. Et præcépit turbæ discúmbere super terram. Et accípiens septem panes, grátias agens fregit, et dabat discípulis suis, ut appónerent, et apposuérunt turbæ. Et habébant piscículos paucos: et ipsos benedíxit, et jussit appóni. Et manducavérunt, et saturáti sunt, et sustulérunt quod superáverat de fragméntis, septem sportas. Erant autem qui manducáverant, quasi quátuor mília: et dimísit eos.",
+          "historicalPortuguese": "Continuação ++ do santo Evangelho segundo S. Marcos.\n!Mc 8:1-9\nNaquele tempo, estando Jesus acompanhado por grande multidão de povo, que não tinha o que comer, chamou os discípulos e disse-lhes: «Tenho compaixão deste povo, que há três dias, já, está comigo e não tem o que comer. Se os deixo ir em jejum para casa, cairão de fraqueza pelo caminho, porque alguns vieram de longe». Os discípulos responderam: «Como poderemos encontrar neste deserto bastantes pães para os saciar?». Jesus interrogou-os: «Quantos pães tendes vós?». Eles responderam: «Temos sete». Então Jesus ordenou à multidão que se assentasse no chão. Depois recebeu os sete pães em suas mãos, deu graças a Deus, partiu-os e deu-os aos discípulos, para que os distribuíssem pelo povo. Havia ali, também, alguns poucos peixinhos. Ele os abençoou; e mandou que os discípulos os distribuíssem. Então todos comeram, até ficarem saciados; e, sendo recolhidos os sobejos, ficaram cheios sete cestos. Eram cerca de quatro mil aqueles que comeram! Depois Jesus mandou retirá-los.",
+          "ptDraft": "Continuação ✠ do santo Evangelho segundo S. Marcos.\nNaquele tempo, estando Jesus acompanhado por grande multidão de povo, que não tinha o que comer, chamou os discípulos e disse-lhes: «Tenho compaixão deste povo, que há três dias, já, está comigo e não tem o que comer. Se os deixo ir em jejum para casa, cairão de fraqueza pelo caminho, porque alguns vieram de longe». Os discípulos responderam: «Como poderemos encontrar neste deserto bastantes pães para os saciar?». Jesus interrogou-os: «Quantos pães tendes vós?». Eles responderam: «Temos sete». Então Jesus ordenou à multidão que se assentasse no chão. Depois recebeu os sete pães em suas mãos, deu graças a Deus, partiu-os e deu-os aos discípulos, para que os distribuíssem pelo povo; e eles distribuíram-nos à multidão. Havia ali, também, alguns poucos peixinhos. Ele os abençoou; e mandou que os discípulos os distribuíssem. Então todos comeram, até ficarem saciados; e, sendo recolhidos os sobejos, ficaram cheios sete cestos. Eram cerca de quatro mil aqueles que comeram! Depois Jesus mandou retirá-los.",
+          "origin": "HISTORICAL_WITNESS_REVIEW",
+          "edits": [
+            {
+              "from": "para que os distribuíssem pelo povo.",
+              "to": "para que os distribuíssem pelo povo; e eles distribuíram-nos à multidão."
+            }
+          ],
+          "conclusion": null,
+          "chant": null,
+          "reference": null,
+          "renderAllowed": false
+        },
+        {
+          "section": "Offertorium",
+          "rawLatin": "!Ps 16:5; 16:6-7\nPérfice gressus meos in sémitis tuis, ut non moveántur vestígia mea: inclína aurem tuam, et exáudi verba mea: mirífica misericórdias tuas, qui salvos facis sperántes in te, Dómine.",
+          "latin": "!Ps 16:5; 16:6-7\nPérfice gressus meos in sémitis tuis, ut non moveántur vestígia mea: inclína aurem tuam, et exáudi verba mea: mirífica misericórdias tuas, qui salvos facis sperántes in te, Dómine.",
+          "historicalPortuguese": "!Sl. 16:5-7\nFirmai meus passos nos vossos caminhos, a fim de que meus pés não vacilem: Inclinai os ouvidos para mim e ouvi as minhas palavras: Fazei brilhar a vossa misericórdia, ó Senhor, que salvais os que em Vós confiam.",
+          "ptDraft": "Firmai meus passos nos vossos caminhos, a fim de que meus pés não vacilem: Inclinai os ouvidos para mim e ouvi as minhas palavras: Fazei brilhar a vossa misericórdia, ó Senhor, que salvais os que em Vós confiam.",
+          "origin": "HISTORICAL_WITNESS_REVIEW",
+          "edits": [],
+          "conclusion": null,
+          "chant": null,
+          "reference": null,
+          "renderAllowed": false
+        },
+        {
+          "section": "Secreta",
+          "rawLatin": "Propitiáre, Dómine, supplicatiónibus nostris, et has pópuli tui oblatiónes benígnus assúme: et, ut nullíus sit írritum votum, nullíus vácua postulátio, præsta; ut, quod fidéliter pétimus, efficáciter consequámur.\n$Per Dominum.",
+          "latin": "Propitiáre, Dómine, supplicatiónibus nostris, et has pópuli tui oblatiónes benígnus assúme: et, ut nullíus sit írritum votum, nullíus vácua postulátio, præsta; ut, quod fidéliter pétimus, efficáciter consequámur.\n$Per Dominum.",
+          "historicalPortuguese": "Acolhei propício, Senhor, as nossas súplicas e recebei benignamente estas ofertas do vosso povo; e, para que ninguém Vos apresente votos inúteis, nem súplicas vãs, permiti que obtenhamos eficazmente aquilo que Vos pedimos com fé.\n$Per Dominum",
+          "ptDraft": "Sede propício, Senhor, às nossas súplicas e acolhei benignamente estas oblações do vosso povo; e, para que nenhum voto fique frustrado, nenhuma súplica fique vã, concedei que alcancemos eficazmente aquilo que pedimos com fé.",
+          "origin": "LATIN_DERIVED_DRAFT",
+          "edits": [],
+          "conclusion": {
+            "bodyLatin": "Propitiáre, Dómine, supplicatiónibus nostris, et has pópuli tui oblatiónes benígnus assúme: et, ut nullíus sit írritum votum, nullíus vácua postulátio, præsta; ut, quod fidéliter pétimus, efficáciter consequámur.",
+            "macro": "$Per Dominum.",
+            "pt": "Por Nosso Senhor Jesus Cristo, vosso Filho, que convosco vive e reina na unidade do Espírito Santo, Deus, por todos os séculos dos séculos.",
+            "amen": "Ámen.",
+            "audibleTailHeld": true
+          },
+          "chant": null,
+          "reference": null,
+          "renderAllowed": false
+        },
+        {
+          "section": "Communio",
+          "rawLatin": "!Ps 26:6\nCircuíbo et immolábo in tabernáculo ejus hóstiam jubilatiónis: cantábo et psalmum dicam Dómino.",
+          "latin": "!Ps 26:6\nCircuíbo et immolábo in tabernáculo ejus hóstiam jubilatiónis: cantábo et psalmum dicam Dómino.",
+          "historicalPortuguese": "!Sl. 26:6\nAndarei em redor do altar: depositarei diante do seu tabernáculo uma hóstia de júbilo: e cantarei hinos ao Senhor.",
+          "ptDraft": "Andarei em redor do altar: depositarei diante do seu tabernáculo uma hóstia de júbilo: e cantarei hinos ao Senhor.",
+          "origin": "HISTORICAL_WITNESS_REVIEW",
+          "edits": [],
+          "conclusion": null,
+          "chant": null,
+          "reference": null,
+          "renderAllowed": false
+        },
+        {
+          "section": "Postcommunio",
+          "rawLatin": "Repléti sumus, Dómine, munéribus tuis: tríbue, quǽsumus; ut eórum et mundémur efféctu et muniámur auxílio.\n$Per Dominum",
+          "latin": "Repléti sumus, Dómine, munéribus tuis: tríbue, quǽsumus; ut eórum et mundémur efféctu et muniámur auxílio.\n$Per Dominum",
+          "historicalPortuguese": "Havendo nós sido saciados com vossos dons, Vos suplicamos, Senhor, nos façais a graça de, pela sua virtude, sermos purificados, e de, pelo seu socorro, sermos fortalecidos.\n$Per Dominum",
+          "ptDraft": "Fomos saciados, Senhor, com os vossos dons; concedei, Vos suplicamos, que sejamos purificados pelo seu efeito e amparados pelo seu auxílio.",
+          "origin": "LATIN_DERIVED_DRAFT",
+          "edits": [],
+          "conclusion": {
+            "bodyLatin": "Repléti sumus, Dómine, munéribus tuis: tríbue, quǽsumus; ut eórum et mundémur efféctu et muniámur auxílio.",
+            "macro": "$Per Dominum",
+            "pt": "Por Nosso Senhor Jesus Cristo, vosso Filho, que convosco vive e reina na unidade do Espírito Santo, Deus, por todos os séculos dos séculos.",
+            "amen": "Ámen.",
+            "audibleTailHeld": false
+          },
+          "chant": null,
+          "reference": null,
+          "renderAllowed": false
+        }
+      ],
+      "excludedHistorical": [],
+      "flags": {
+        "gloria": true,
+        "credo": true,
+        "color": "GREEN",
+        "rank": "II_CLASS_CANDIDATE",
+        "chant": "GRADUAL_ALLELUIA",
+        "sequence": false,
+        "canon": "ORDINARY",
+        "preface": "TRINITY",
+        "nativeResolved": false
+      },
+      "holds": []
+    },
+    {
+      "sunday": 7,
+      "date": "2027-07-04",
+      "sourcePath": "Tempora/Pent07-0",
+      "sourcePins": [
+        {
+          "ref": "1766e470e44d124eca3079e84709862ee8dfc7e0",
+          "path": "web/www/missa/Latin/Tempora/Pent07-0.txt",
+          "blob": "cd63373d6ad1fac0015b09f084c9634f585066c6"
+        },
+        {
+          "ref": "1766e470e44d124eca3079e84709862ee8dfc7e0",
+          "path": "web/www/missa/Portugues/Tempora/Pent07-0.txt",
+          "blob": "4b8289baaacfc7c66eff1005c81f6ab7833be5d7"
+        }
+      ],
+      "rule": "Gloria\nCredo\nPrefatio=Trinitate\nSuffr=Sanctorum;Maria3,Ecclesiæ,Papa;;",
+      "records": [
+        {
+          "section": "Introitus",
+          "rawLatin": "!Ps 46:2\nv. Omnes gentes, pláudite mánibus: jubiláte Deo in voce exsultatiónis.\n!Ps 46:3\nQuóniam Dóminus excélsus, terríbilis: Rex magnus super omnem terram.\n&Gloria\nv. Omnes gentes, pláudite mánibus: jubiláte Deo in voce exsultatiónis.",
+          "latin": "!Ps 46:2\nv. Omnes gentes, pláudite mánibus: jubiláte Deo in voce exsultatiónis.\n!Ps 46:3\nQuóniam Dóminus excélsus, terríbilis: Rex magnus super omnem terram.\n&Gloria\nv. Omnes gentes, pláudite mánibus: jubiláte Deo in voce exsultatiónis.",
+          "historicalPortuguese": "!Sl 46:2\nv. Que todos os povos aplaudam, batendo palmas; que todos os povos com vozes de júbilo aclamem Deus.\n!Sl 46:3\nPois o altíssimo Senhor é temível: Ele é o supremo Rei que domina toda a terra!\n&Gloria\nv. Que todos os povos aplaudam, batendo palmas; que todos os povos com vozes de júbilo aclamem Deus.",
+          "ptDraft": "Que todos os povos aplaudam, batendo palmas; que todos os povos com vozes de júbilo aclamem Deus.\nPois o altíssimo Senhor é temível: Ele é o supremo Rei que domina toda a terra!\nGlória ao Pai, e ao Filho, e ao Espírito Santo. Como era no princípio, agora e sempre, e por todos os séculos dos séculos. Ámen.\nQue todos os povos aplaudam, batendo palmas; que todos os povos com vozes de júbilo aclamem Deus.",
+          "origin": "HISTORICAL_WITNESS_REVIEW",
+          "edits": [],
+          "conclusion": null,
+          "chant": null,
+          "reference": null,
+          "renderAllowed": false
+        },
+        {
+          "section": "Oratio",
+          "rawLatin": "Deus, cujus providéntia in sui dispositióne non fállitur: te súpplices exorámus; ut nóxia cuncta submóveas, et ómnia nobis profutúra concédas.\n$Per Dominum.",
+          "latin": "Deus, cujus providéntia in sui dispositióne non fállitur: te súpplices exorámus; ut nóxia cuncta submóveas, et ómnia nobis profutúra concédas.\n$Per Dominum.",
+          "historicalPortuguese": "Ó Deus, cuja providência nunca se ilude nos seus desígnios, humildemente Vos suplicamos, afastai de nós tudo o que nos seja prejudicial e concedei-nos tudo o que nos possa ser proveitoso.\n$Per Dominum",
+          "ptDraft": "Ó Deus, cuja providência não se engana nas suas disposições, humildemente Vos suplicamos que afasteis tudo o que é nocivo e nos concedais tudo o que nos há-de aproveitar.",
+          "origin": "LATIN_DERIVED_DRAFT",
+          "edits": [],
+          "conclusion": {
+            "bodyLatin": "Deus, cujus providéntia in sui dispositióne non fállitur: te súpplices exorámus; ut nóxia cuncta submóveas, et ómnia nobis profutúra concédas.",
+            "macro": "$Per Dominum.",
+            "pt": "Por Nosso Senhor Jesus Cristo, vosso Filho, que convosco vive e reina na unidade do Espírito Santo, Deus, por todos os séculos dos séculos.",
+            "amen": "Ámen.",
+            "audibleTailHeld": false
+          },
+          "chant": null,
+          "reference": null,
+          "renderAllowed": false
+        },
+        {
+          "section": "Lectio",
+          "rawLatin": "Léctio Epístolæ beáti Pauli Apóstoli ad Romános\n!Rom 6:19-23\nFratres: Humánum dico, propter infirmitátem carnis vestræ: sicut enim exhibuístis membra vestra servíre immundítiæ et iniquitáti ad iniquitátem, ita nunc exhibéte membra vestra servíre justítiæ in sanctificatiónem. Cum enim servi essétis peccáti, líberi fuístis justítiæ. Quem ergo fructum habuístis tunc in illis, in quibus nunc erubéscitis? Nam finis illórum mors est. Nunc vero liberáti a peccáto, servi autem facti Deo, habétis fructum vestrum in sanctificatiónem, finem vero vitam ætérnam. Stipéndia enim peccáti mors. Grátia autem Dei vita ætérna, in Christo Jesu, Dómino nostro.",
+          "latin": "Léctio Epístolæ beáti Pauli Apóstoli ad Romános\n!Rom 6:19-23\nFratres: Humánum dico, propter infirmitátem carnis vestræ: sicut enim exhibuístis membra vestra servíre immundítiæ et iniquitáti ad iniquitátem, ita nunc exhibéte membra vestra servíre justítiæ in sanctificatiónem. Cum enim servi essétis peccáti, líberi fuístis justítiæ. Quem ergo fructum habuístis tunc in illis, in quibus nunc erubéscitis? Nam finis illórum mors est. Nunc vero liberáti a peccáto, servi autem facti Deo, habétis fructum vestrum in sanctificatiónem, finem vero vitam ætérnam. Stipéndia enim peccáti mors. Grátia autem Dei vita ætérna, in Christo Jesu, Dómino nostro.",
+          "historicalPortuguese": "Lição da Ep.ª do B, Ap.º Paulo aos Romanos.\n!Rm 6:19-23\nMeus irmãos: Falo-vos humanamente, atendendo à fraqueza da vossa carne: Assim como empregastes os vossos membros na imundícia e na impureza para cometerdes iniquidades; assim também agora empregai os vossos membros no serviço da justiça, para a vossa santificação. Quando éreis escravos do pecado, estivestes afastados da justiça. E que fruto tirastes dessas desordens, de que hoje vos envergonhais? Sua finalidade é a morte! Porém, agora, que estais livres do pecado e vos tornastes servos de Deus, tendes, como fruto, a santificação e, como fim, a vida eterna; pois o estipêndio do pecado é a morte, mas a graça de Deus produz a vida eterna, em Nosso Senhor Jesus Cristo.",
+          "ptDraft": "Lição da Ep.ª do B, Ap.º Paulo aos Romanos.\nMeus irmãos: Falo-vos humanamente, atendendo à fraqueza da vossa carne: Assim como empregastes os vossos membros na imundícia e na impureza para cometerdes iniquidades; assim também agora empregai os vossos membros no serviço da justiça, para a vossa santificação. Quando éreis escravos do pecado, estivestes afastados da justiça. E que fruto tirastes dessas desordens, de que hoje vos envergonhais? Sua finalidade é a morte! Porém, agora, que estais livres do pecado e vos tornastes servos de Deus, tendes, como fruto, a santificação e, como fim, a vida eterna; pois o estipêndio do pecado é a morte, mas a graça de Deus produz a vida eterna, em Nosso Senhor Jesus Cristo.",
+          "origin": "HISTORICAL_WITNESS_REVIEW",
+          "edits": [],
+          "conclusion": null,
+          "chant": null,
+          "reference": null,
+          "renderAllowed": false
+        },
+        {
+          "section": "Graduale",
+          "rawLatin": "!Ps 33:12; 33:6\nVeníte, fílii, audíte me: timórem Dómini docébo vos.\nV. Accédite ad eum, et illuminámini: et fácies vestræ non confundéntur. \nAllelúja, allelúja.\n!Ps 46:2\nOmnes gentes, pláudite mánibus: jubiláte Deo in voce exsultatiónis. Allelúja.",
+          "latin": "!Ps 33:12; 33:6\nVeníte, fílii, audíte me: timórem Dómini docébo vos.\nV. Accédite ad eum, et illuminámini: et fácies vestræ non confundéntur. \nAllelúja, allelúja.\n!Ps 46:2\nOmnes gentes, pláudite mánibus: jubiláte Deo in voce exsultatiónis. Allelúja.",
+          "historicalPortuguese": "!Sl 33:12, 6.\nVinde, meus filhos, e escutai-me: Ensinar-vos-ei a temer o Senhor\nV. Aproximai-Vos d’Ele e ficareis iluminados: então a vossa face não ficará envergonhada. Aleluia, aleluia.\n!Sl 46:2\nV. Que todos os povos aplaudam, batendo palmas; que todos os povos com vozes de júbilo aclamem Deus. Aleluia.",
+          "ptDraft": "Vinde, meus filhos, e escutai-me: Ensinar-vos-ei a temer o Senhor\nV. Aproximai-Vos d’Ele e ficareis iluminados: então a vossa face não ficará envergonhada.\nAleluia, aleluia.\nV. Que todos os povos aplaudam, batendo palmas; que todos os povos com vozes de júbilo aclamem Deus. Aleluia.",
+          "origin": "HISTORICAL_WITNESS_REVIEW",
+          "edits": [],
+          "conclusion": null,
+          "chant": {
+            "parts": [
+              {
+                "kind": "GRADUAL",
+                "latin": "!Ps 33:12; 33:6\nVeníte, fílii, audíte me: timórem Dómini docébo vos.\nV. Accédite ad eum, et illuminámini: et fácies vestræ non confundéntur. \n",
+                "pt": "Vinde, meus filhos, e escutai-me: Ensinar-vos-ei a temer o Senhor\nV. Aproximai-Vos d’Ele e ficareis iluminados: então a vossa face não ficará envergonhada."
+              },
+              {
+                "kind": "ALLELUIA",
+                "latin": "Allelúja, allelúja.\n!Ps 46:2\nOmnes gentes, pláudite mánibus: jubiláte Deo in voce exsultatiónis. Allelúja.",
+                "pt": "Aleluia, aleluia.\nV. Que todos os povos aplaudam, batendo palmas; que todos os povos com vozes de júbilo aclamem Deus. Aleluia."
+              }
+            ]
+          },
+          "reference": null,
+          "renderAllowed": false
+        },
+        {
+          "section": "Evangelium",
+          "rawLatin": "Sequéntia ++ sancti Evangélii secúndum Matthǽum\n!Matt 7:15-21\nIn illo témpore: Dixit Jesus discípulis suis: Atténdite a falsis prophétis, qui véniunt ad vos in vestiméntis óvium, intrínsecus autem sunt lupi rapáces: a frúctibus eórum cognoscétis eos. Numquid cólligunt de spinis uvas, aut de tríbulis ficus? Sic omnis arbor bona fructus bonos facit: mala autem arbor malos fructus facit. Non potest arbor bona malos fructus fácere: neque arbor mala bonos fructus fácere. Omnis arbor, quæ non facit fructum bonum, excidétur et in ignem mittétur. Igitur ex frúctibus eórum cognoscétis eos. Non omnis, qui dicit mihi, Dómine, Dómine, intrábit in regnum cœlórum: sed qui facit voluntátem Patris mei, qui in cœlis est, ipse intrábit in regnum cœlórum.~",
+          "latin": "Sequéntia ++ sancti Evangélii secúndum Matthǽum\n!Matt 7:15-21\nIn illo témpore: Dixit Jesus discípulis suis: Atténdite a falsis prophétis, qui véniunt ad vos in vestiméntis óvium, intrínsecus autem sunt lupi rapáces: a frúctibus eórum cognoscétis eos. Numquid cólligunt de spinis uvas, aut de tríbulis ficus? Sic omnis arbor bona fructus bonos facit: mala autem arbor malos fructus facit. Non potest arbor bona malos fructus fácere: neque arbor mala bonos fructus fácere. Omnis arbor, quæ non facit fructum bonum, excidétur et in ignem mittétur. Igitur ex frúctibus eórum cognoscétis eos. Non omnis, qui dicit mihi, Dómine, Dómine, intrábit in regnum cœlórum: sed qui facit voluntátem Patris mei, qui in cœlis est, ipse intrábit in regnum cœlórum.~",
+          "historicalPortuguese": "Continuação ++ do santo Evangelho segundo S. Mateus.\n!Mt. 7:15-21\nNaquele tempo, disse Jesus aos seus discípulos: Tende cuidado com os falsos profetas, que vêm até vós com vestidos de ovelhas, mas que, interiormente, são lobos vorazes. Pelos frutos os conhecereis. Porventura colhem-se uvas nos espinheiros ou figos nos abrolhos? Assim, pois, toda a árvore boa dá frutos bons, e toda a árvore má dá maus frutos. Uma árvore boa não pode dar frutos maus; assim como uma árvore má não pode dar bons frutos. Toda a árvore que não produzir bons frutos será cortada e lançada no fogo. É, pois, pelos frutos que as reconheceis. Nem todo aquele que me diz: «Senhor! Senhor!» entrará no reino dos céus. Só aquele que faz a vontade de meu Pai, que está nos céus, entrará no reino dos céus.",
+          "ptDraft": "Continuação ✠ do santo Evangelho segundo S. Mateus.\nNaquele tempo, disse Jesus aos seus discípulos: Tende cuidado com os falsos profetas, que vêm até vós com vestidos de ovelhas, mas que, interiormente, são lobos vorazes. Pelos frutos os conhecereis. Porventura colhem-se uvas nos espinheiros ou figos nos abrolhos? Assim, pois, toda a árvore boa dá frutos bons, e toda a árvore má dá maus frutos. Uma árvore boa não pode dar frutos maus; assim como uma árvore má não pode dar bons frutos. Toda a árvore que não produzir bons frutos será cortada e lançada no fogo. É, pois, pelos frutos que os conhecereis. Nem todo aquele que me diz: «Senhor! Senhor!» entrará no reino dos céus. Só aquele que faz a vontade de meu Pai, que está nos céus, entrará no reino dos céus.",
+          "origin": "HISTORICAL_WITNESS_REVIEW",
+          "edits": [
+            {
+              "from": "pelos frutos que as reconheceis",
+              "to": "pelos frutos que os conhecereis"
+            }
+          ],
+          "conclusion": null,
+          "chant": null,
+          "reference": null,
+          "renderAllowed": false
+        },
+        {
+          "section": "Offertorium",
+          "rawLatin": "!Dan 3:40\nv. Sicut in holocáustis aríetum et taurórum, et sicut in mílibus agnórum pínguium: sic fiat sacrifícium nostrum in conspéctu tuo hódie, ut pláceat tibi: quia non est confúsio confidéntibus in te, Dómine.",
+          "latin": "!Dan 3:40\nv. Sicut in holocáustis aríetum et taurórum, et sicut in mílibus agnórum pínguium: sic fiat sacrifícium nostrum in conspéctu tuo hódie, ut pláceat tibi: quia non est confúsio confidéntibus in te, Dómine.",
+          "historicalPortuguese": "!Dn 3:40\nQue este nosso sacrifício, que hoje Vos oferecemos, Vos seja agradável, como um holocausto de carneiros e de touros, ou de mil cordeiros gordos; pois para aqueles que confiam em vós, Senhor, não existe a confusão.",
+          "ptDraft": "Que este nosso sacrifício, que hoje Vos oferecemos, Vos seja agradável, como um holocausto de carneiros e de touros, ou de mil cordeiros gordos; pois para aqueles que confiam em vós, Senhor, não existe a confusão.",
+          "origin": "HISTORICAL_WITNESS_REVIEW",
+          "edits": [],
+          "conclusion": null,
+          "chant": null,
+          "reference": null,
+          "renderAllowed": false
+        },
+        {
+          "section": "Secreta",
+          "rawLatin": "Deus, qui legálium differéntiam hostiárum unius sacrifícii perfectione sanxísti: accipe sacrifícium a devótis tibi fámulis, et pari benedictióne, sicut múnera Abel, sanctífica; ut, quod sínguli obtulérunt ad majestátis tuæ honórem, cunctis profíciat ad salútem.\n$Per Dominum",
+          "latin": "Deus, qui legálium differéntiam hostiárum unius sacrifícii perfectione sanxísti: accipe sacrifícium a devótis tibi fámulis, et pari benedictióne, sicut múnera Abel, sanctífica; ut, quod sínguli obtulérunt ad majestátis tuæ honórem, cunctis profíciat ad salútem.\n$Per Dominum",
+          "historicalPortuguese": "Ó Deus, que unistes as diferentes hóstia da antiga lei em um sacrifício único e Perfeito, recebei este sacrifício, que Vos oferecem com devoção os vossos servos, e santificai-o com a mesma bênção que concedestes aos dons de Abel, a fim de que a oferta feita por cada um, em honra da vossa majestade, sirva de proveito para a salvação de todos.\n$Per Dominum",
+          "ptDraft": "Ó Deus, que consagrastes a diversidade das vítimas da Lei pela perfeição de um só sacrifício, recebei o sacrifício dos vossos servos devotos e santificai-o com igual bênção à dos dons de Abel, para que aquilo que cada um ofereceu em honra da vossa majestade aproveite à salvação de todos.",
+          "origin": "LATIN_DERIVED_DRAFT",
+          "edits": [],
+          "conclusion": {
+            "bodyLatin": "Deus, qui legálium differéntiam hostiárum unius sacrifícii perfectione sanxísti: accipe sacrifícium a devótis tibi fámulis, et pari benedictióne, sicut múnera Abel, sanctífica; ut, quod sínguli obtulérunt ad majestátis tuæ honórem, cunctis profíciat ad salútem.",
+            "macro": "$Per Dominum",
+            "pt": "Por Nosso Senhor Jesus Cristo, vosso Filho, que convosco vive e reina na unidade do Espírito Santo, Deus, por todos os séculos dos séculos.",
+            "amen": "Ámen.",
+            "audibleTailHeld": true
+          },
+          "chant": null,
+          "reference": null,
+          "renderAllowed": false
+        },
+        {
+          "section": "Communio",
+          "rawLatin": "!Ps 30:3\nInclína aurem tuam, accélera, ut erípias me.",
+          "latin": "!Ps 30:3\nInclína aurem tuam, accélera, ut erípias me.",
+          "historicalPortuguese": "!Sl 30:3\nInclinai para mim os vossos ouvidos e apressai-Vos em livrar-me.",
+          "ptDraft": "Inclinai para mim os vossos ouvidos e apressai-Vos em livrar-me.",
+          "origin": "HISTORICAL_WITNESS_REVIEW",
+          "edits": [],
+          "conclusion": null,
+          "chant": null,
+          "reference": null,
+          "renderAllowed": false
+        },
+        {
+          "section": "Postcommunio",
+          "rawLatin": "Tua nos, Dómine, medicinális operátio, et a nostris perversitátibus cleménter expédiat, et ad ea, quæ sunt recta, perdúcat.\n$Per Dominum",
+          "latin": "Tua nos, Dómine, medicinális operátio, et a nostris perversitátibus cleménter expédiat, et ad ea, quæ sunt recta, perdúcat.\n$Per Dominum",
+          "historicalPortuguese": "Permiti, Senhor, que a acção medicinal nos afaste, clementemente, das nossas perversidades e nos conduza pelos caminhos da justiça.\n$Per Dominum",
+          "ptDraft": "A vossa acção medicinal, Senhor, livre-nos clementemente das nossas perversidades e conduza-nos ao que é recto.",
+          "origin": "LATIN_DERIVED_DRAFT",
+          "edits": [],
+          "conclusion": {
+            "bodyLatin": "Tua nos, Dómine, medicinális operátio, et a nostris perversitátibus cleménter expédiat, et ad ea, quæ sunt recta, perdúcat.",
+            "macro": "$Per Dominum",
+            "pt": "Por Nosso Senhor Jesus Cristo, vosso Filho, que convosco vive e reina na unidade do Espírito Santo, Deus, por todos os séculos dos séculos.",
+            "amen": "Ámen.",
+            "audibleTailHeld": false
+          },
+          "chant": null,
+          "reference": null,
+          "renderAllowed": false
+        }
+      ],
+      "excludedHistorical": [],
+      "flags": {
+        "gloria": true,
+        "credo": true,
+        "color": "GREEN",
+        "rank": "II_CLASS_CANDIDATE",
+        "chant": "GRADUAL_ALLELUIA",
+        "sequence": false,
+        "canon": "ORDINARY",
+        "preface": "TRINITY",
+        "nativeResolved": false
+      },
+      "holds": []
+    },
+    {
+      "sunday": 8,
+      "date": "2027-07-11",
+      "sourcePath": "Tempora/Pent08-0",
+      "sourcePins": [
+        {
+          "ref": "1766e470e44d124eca3079e84709862ee8dfc7e0",
+          "path": "web/www/missa/Latin/Tempora/Pent08-0.txt",
+          "blob": "383e8b29b153b404136886ee52500f87ca11259f"
+        },
+        {
+          "ref": "1766e470e44d124eca3079e84709862ee8dfc7e0",
+          "path": "web/www/missa/Portugues/Tempora/Pent08-0.txt",
+          "blob": "3600344d075f7c8d6c8bf672960f262ae9a40135"
+        }
+      ],
+      "rule": "Gloria\nCredo\nPrefatio=Trinitate\nSuffr=Sanctorum;Maria3,Ecclesiæ,Papa;;",
+      "records": [
+        {
+          "section": "Introitus",
+          "rawLatin": "!Ps 47:10-11.\nv. Suscépimus, Deus, misericórdiam tuam in médio templi tui: secúndum nomen tuum, Deus, ita et laus tua in fines terræ: justítia plena est déxtera tua.\n!Ps 47:2.\nMagnus Dóminus, et laudábilis nimis: in civitáte Dei nostri, in monte sancto ejus.\n&Gloria\nv. Suscépimus, Deus, misericórdiam tuam in médio templi tui: secúndum nomen tuum, Deus, ita et laus tua in fines terræ: justítia plena est déxtera tua.",
+          "latin": "!Ps 47:10-11.\nv. Suscépimus, Deus, misericórdiam tuam in médio templi tui: secúndum nomen tuum, Deus, ita et laus tua in fines terræ: justítia plena est déxtera tua.\n!Ps 47:2.\nMagnus Dóminus, et laudábilis nimis: in civitáte Dei nostri, in monte sancto ejus.\n&Gloria\nv. Suscépimus, Deus, misericórdiam tuam in médio templi tui: secúndum nomen tuum, Deus, ita et laus tua in fines terræ: justítia plena est déxtera tua.",
+          "historicalPortuguese": "!Sl 47:10-11\nv. Alcançámos, ó Deus, a vossa misericórdia no meio do vosso templo. Como o vosso nome, assim a vossa glória, Senhor, se estende até aos confins da terra: e a vossa dextra está cheia de justiça.\n!Sl 47:2\nO Senhor é grande e digno de todos os louvores, tanto na cidade de Deus, como no seu monte santo.\n&Gloria\nv. Alcançámos, ó Deus, a vossa misericórdia no meio do vosso templo. Como o vosso nome, assim a vossa glória, Senhor, se estende até aos confins da terra: e a vossa dextra está cheia de justiça.",
+          "ptDraft": "Alcançámos, ó Deus, a vossa misericórdia no meio do vosso templo. Como o vosso nome, assim a vossa glória, Senhor, se estende até aos confins da terra: e a vossa dextra está cheia de justiça.\nO Senhor é grande e digno de todos os louvores, tanto na cidade de Deus, como no seu monte santo.\nGlória ao Pai, e ao Filho, e ao Espírito Santo. Como era no princípio, agora e sempre, e por todos os séculos dos séculos. Ámen.\nAlcançámos, ó Deus, a vossa misericórdia no meio do vosso templo. Como o vosso nome, assim a vossa glória, Senhor, se estende até aos confins da terra: e a vossa dextra está cheia de justiça.",
+          "origin": "HISTORICAL_WITNESS_REVIEW",
+          "edits": [],
+          "conclusion": null,
+          "chant": null,
+          "reference": null,
+          "renderAllowed": false
+        },
+        {
+          "section": "Oratio",
+          "rawLatin": "Largíre nobis, quǽsumus, Dómine, semper spíritum cogitándi quæ recta sunt, propítius et agéndi: ut, qui sine te esse non póssumus, secúndum te vívere valeámus.\n$Per Dominum",
+          "latin": "Largíre nobis, quǽsumus, Dómine, semper spíritum cogitándi quæ recta sunt, propítius et agéndi: ut, qui sine te esse non póssumus, secúndum te vívere valeámus.\n$Per Dominum",
+          "historicalPortuguese": "Concedei-nos propício, Senhor, Vos imploramos, a graça de pensar e de praticar sempre segundo a justiça, a fim de que, não podendo nós existir sem Vós, conformemos sempre a nossa vida com vossa vontade.\n$Per Dominum",
+          "ptDraft": "Concedei-nos propício, Vos suplicamos, Senhor, o espírito de pensar sempre o que é recto e de o praticar, para que nós, que sem Vós não podemos existir, possamos viver segundo Vós.",
+          "origin": "LATIN_DERIVED_DRAFT",
+          "edits": [],
+          "conclusion": {
+            "bodyLatin": "Largíre nobis, quǽsumus, Dómine, semper spíritum cogitándi quæ recta sunt, propítius et agéndi: ut, qui sine te esse non póssumus, secúndum te vívere valeámus.",
+            "macro": "$Per Dominum",
+            "pt": "Por Nosso Senhor Jesus Cristo, vosso Filho, que convosco vive e reina na unidade do Espírito Santo, Deus, por todos os séculos dos séculos.",
+            "amen": "Ámen.",
+            "audibleTailHeld": false
+          },
+          "chant": null,
+          "reference": null,
+          "renderAllowed": false
+        },
+        {
+          "section": "Lectio",
+          "rawLatin": "Léctio Epístolæ beáti Pauli Apóstoli ad Romános\n!Rom 8:12-17\nFratres: Debitóres sumus non carni, ut secúndum carnem vivámus. Si enim secúndum carnem vixéritis, moriémini: si autem spíritu facta carnis mortificavéritis, vivétis. Quicúmque enim spíritu Dei aguntur, ii sunt fílii Dei. Non enim accepístis spíritum servitútis íterum in timóre, sed accepístis spíritum adoptiónis filiórum, in quo clamámus: Abba  - Pater. - Ipse enim Spíritus testimónium reddit spirítui nostro, quod sumus fílii Dei. Si autem fílii, et herédes: herédes quidem Dei, coherédes autem Christi.",
+          "latin": "Léctio Epístolæ beáti Pauli Apóstoli ad Romános\n!Rom 8:12-17\nFratres: Debitóres sumus non carni, ut secúndum carnem vivámus. Si enim secúndum carnem vixéritis, moriémini: si autem spíritu facta carnis mortificavéritis, vivétis. Quicúmque enim spíritu Dei aguntur, ii sunt fílii Dei. Non enim accepístis spíritum servitútis íterum in timóre, sed accepístis spíritum adoptiónis filiórum, in quo clamámus: Abba  - Pater. - Ipse enim Spíritus testimónium reddit spirítui nostro, quod sumus fílii Dei. Si autem fílii, et herédes: herédes quidem Dei, coherédes autem Christi.",
+          "historicalPortuguese": "Lição da Ep.ª do B. Ap.º Paulo aos Romanos.\n!Rm 8:12-17\nMeus irmãos: Não somos devedores à carne para vivermos segundo a carne. Se, pois, viverdes segundo a carne, morrereis; mas se, pelo contrário, com o Espírito mortificardes as obras da carne, vivereis; porque todos os que são conduzidos pelo Espírito de Deus, são filhos de Deus. Com efeito, não recebestes o espírito de escravidão para vos conduzir pelo temor; mas o espírito de adopção de filhos, pelo qual chamamos: Abba! (Pai). Ora este Espírito dá testemunho ao nosso espírito de que somos filhos de Deus. Se, pois, somos filhos de Deus, somos também herdeiros: herdeiros verdadeiros de Deus e co-herdeiros de Jesus Cristo.",
+          "ptDraft": "Lição da Ep.ª do B. Ap.º Paulo aos Romanos.\nMeus irmãos: Não somos devedores à carne para vivermos segundo a carne. Se, pois, viverdes segundo a carne, morrereis; mas se, pelo contrário, com o Espírito mortificardes as obras da carne, vivereis; porque todos os que são conduzidos pelo Espírito de Deus, são filhos de Deus. Com efeito, não recebestes o espírito de escravidão para vos conduzir pelo temor; mas o espírito de adopção de filhos, pelo qual chamamos: Abba! (Pai). Ora este Espírito dá testemunho ao nosso espírito de que somos filhos de Deus. Se, pois, somos filhos de Deus, somos também herdeiros: herdeiros verdadeiros de Deus e co-herdeiros de Jesus Cristo.",
+          "origin": "HISTORICAL_WITNESS_REVIEW",
+          "edits": [],
+          "conclusion": null,
+          "chant": null,
+          "reference": null,
+          "renderAllowed": false
+        },
+        {
+          "section": "Graduale",
+          "rawLatin": "!Ps 30:3\nEsto mihi in Deum protectórem, et in locum refúgii, ut salvum me fácias.\n!Ps 70:1\nV. Deus, in te sperávi: Dómine, non confúndar in ætérnum. \nAllelúja, allelúja.\n!Ps 47:2\nMagnus Dóminus, et laudábilis valde, in civitáte Dei nostri, in monte sancto ejus. Allelúja.",
+          "latin": "!Ps 30:3\nEsto mihi in Deum protectórem, et in locum refúgii, ut salvum me fácias.\n!Ps 70:1\nV. Deus, in te sperávi: Dómine, non confúndar in ætérnum. \nAllelúja, allelúja.\n!Ps 47:2\nMagnus Dóminus, et laudábilis valde, in civitáte Dei nostri, in monte sancto ejus. Allelúja.",
+          "historicalPortuguese": "!Sl 30:3\nSede para mim Deus protector: e um lugar de refúgio para me salvar.\n!Sl 70:1\nV. Ó Deus, em Vós pus a minha esperança: não serei para sempre confundido, Senhor. Aleluia, aleluia.\n!Sl 47:2\nV. O Senhor é grande e digno de todos os louvores, tanto na cidade de Deus, como no seu monte santo. Aleluia.",
+          "ptDraft": "Sede para mim Deus protector: e um lugar de refúgio para me salvar.\nV. Ó Deus, em Vós pus a minha esperança: não serei para sempre confundido, Senhor.\nAleluia, aleluia.\nV. O Senhor é grande e digno de todos os louvores, tanto na cidade de Deus, como no seu monte santo. Aleluia.",
+          "origin": "HISTORICAL_WITNESS_REVIEW",
+          "edits": [],
+          "conclusion": null,
+          "chant": {
+            "parts": [
+              {
+                "kind": "GRADUAL",
+                "latin": "!Ps 30:3\nEsto mihi in Deum protectórem, et in locum refúgii, ut salvum me fácias.\n!Ps 70:1\nV. Deus, in te sperávi: Dómine, non confúndar in ætérnum. \n",
+                "pt": "Sede para mim Deus protector: e um lugar de refúgio para me salvar.\nV. Ó Deus, em Vós pus a minha esperança: não serei para sempre confundido, Senhor."
+              },
+              {
+                "kind": "ALLELUIA",
+                "latin": "Allelúja, allelúja.\n!Ps 47:2\nMagnus Dóminus, et laudábilis valde, in civitáte Dei nostri, in monte sancto ejus. Allelúja.",
+                "pt": "Aleluia, aleluia.\nV. O Senhor é grande e digno de todos os louvores, tanto na cidade de Deus, como no seu monte santo. Aleluia."
+              }
+            ]
+          },
+          "reference": null,
+          "renderAllowed": false
+        },
+        {
+          "section": "Evangelium",
+          "rawLatin": "Sequéntia ++ sancti Evangélii secúndum Lucam\n!Luc 16:1-9\nIn illo témpore: Dixit Jesus discípulis suis parábolam hanc: Homo quidam erat dives, qui habébat víllicum: et hic diffamátus est apud illum, quasi dissipásset bona ipsíus. Et vocávit illum et ait illi: Quid hoc audio de te? redde ratiónem villicatiónis tuæ: jam enim non póteris villicáre. Ait autem víllicus intra se: Quid fáciam, quia dóminus meus aufert a me villicatiónem? fódere non váleo, mendicáre erubésco. Scio, quid fáciam, ut, cum amótus fúero a villicatióne, recípiant me in domos suas. Convocátis itaque síngulis debitóribus dómini sui, dicébat primo: Quantum debes dómino meo? At ille dixit: Centum cados ólei. Dixítque illi: Accipe cautiónem tuam: et sede cito, scribe quinquagínta. Deínde álii dixit: Tu vero quantum debes? Qui ait: Centum coros trítici. Ait illi: Accipe lítteras tuas, et scribe octogínta. Et laudávit dóminus víllicum iniquitátis, quia prudénter fecísset: quia fílii hujus sǽculi prudentióres fíliis lucis in generatióne sua sunt. Et ego vobis dico: fácite vobis amicos de mammóna iniquitátis: ut, cum defecéritis, recípiant vos in ætérna tabernácula.",
+          "latin": "Sequéntia ++ sancti Evangélii secúndum Lucam\n!Luc 16:1-9\nIn illo témpore: Dixit Jesus discípulis suis parábolam hanc: Homo quidam erat dives, qui habébat víllicum: et hic diffamátus est apud illum, quasi dissipásset bona ipsíus. Et vocávit illum et ait illi: Quid hoc audio de te? redde ratiónem villicatiónis tuæ: jam enim non póteris villicáre. Ait autem víllicus intra se: Quid fáciam, quia dóminus meus aufert a me villicatiónem? fódere non váleo, mendicáre erubésco. Scio, quid fáciam, ut, cum amótus fúero a villicatióne, recípiant me in domos suas. Convocátis itaque síngulis debitóribus dómini sui, dicébat primo: Quantum debes dómino meo? At ille dixit: Centum cados ólei. Dixítque illi: Accipe cautiónem tuam: et sede cito, scribe quinquagínta. Deínde álii dixit: Tu vero quantum debes? Qui ait: Centum coros trítici. Ait illi: Accipe lítteras tuas, et scribe octogínta. Et laudávit dóminus víllicum iniquitátis, quia prudénter fecísset: quia fílii hujus sǽculi prudentióres fíliis lucis in generatióne sua sunt. Et ego vobis dico: fácite vobis amicos de mammóna iniquitátis: ut, cum defecéritis, recípiant vos in ætérna tabernácula.",
+          "historicalPortuguese": "Continuação ++ do santo Evangelho segundo S. Lucas.\n!Lc 16:1-9\nNaquele tempo, disse Jesus aos seus discípulos esta parábola: Um homem rico tinha um feitor, que foi acusado diante dele de haver dissipado os seus bens. Então, chamou-o, dizendo-lhe: «Que é isto que ouço dizer de ti? Dá-me conta da tua gerência, pois desde hoje não continuarás a ser meu feitor». Este disse no seu íntimo: «Que será de mim, se o senhor me tira a gerência dos bens?! Pois não posso cultivar a terra e tenho vergonha de mendigar! Eu sei, porém, o que hei-de fazer, a fim de que, quando me seja tirado o emprego, encontre quem me receba em sua casa». Chamando, então, os devedores do senhor, disse ao primeiro: «Quanto deves ao meu senhor?». Ele respondeu: «Cem medidas de azeite». O feitor disse: «Aqui tens a tua obrigação; senta-te depressa e escreve cinquenta». Depois disse ao segundo: «E tu quanto deves?». Ele respondeu: «Cem medidas de trigo». «Toma a tua obrigação disse-lhe o feitor e escreve oitenta». E louvou o senhor o feitor infiel, por haver procedido prudentemente, porque os filhos do mundo são mais hábeis na conduta dos seus negócios do que os filhos da luz. Pois Eu vos digo, acrescentou Jesus: «Granjeai amigos com as riquezas da iniquidade, a fim de que, quando vos encontrardes com necessidade, vos recebam nas suas moradas eternas».",
+          "ptDraft": "Continuação ✠ do santo Evangelho segundo S. Lucas.\nNaquele tempo, disse Jesus aos seus discípulos esta parábola: Um homem rico tinha um feitor, que foi acusado diante dele de haver dissipado os seus bens. Então, chamou-o, dizendo-lhe: «Que é isto que ouço dizer de ti? Dá-me conta da tua gerência, pois desde hoje não continuarás a ser meu feitor». Este disse no seu íntimo: «Que será de mim, se o senhor me tira a gerência dos bens?! Pois não posso cultivar a terra e tenho vergonha de mendigar! Eu sei, porém, o que hei-de fazer, a fim de que, quando me seja tirado o emprego, encontre quem me receba em sua casa». Chamando, então, os devedores do senhor, disse ao primeiro: «Quanto deves ao meu senhor?». Ele respondeu: «Cem medidas de azeite». O feitor disse: «Aqui tens a tua obrigação; senta-te depressa e escreve cinquenta». Depois disse ao segundo: «E tu quanto deves?». Ele respondeu: «Cem medidas de trigo». «Toma a tua obrigação disse-lhe o feitor e escreve oitenta». E louvou o senhor o feitor infiel, por haver procedido prudentemente, porque os filhos do mundo são mais hábeis na conduta dos seus negócios do que os filhos da luz. Pois Eu vos digo, acrescentou Jesus: «Granjeai amigos com as riquezas da iniquidade, a fim de que, quando vos encontrardes com necessidade, vos recebam nas suas moradas eternas».",
+          "origin": "HISTORICAL_WITNESS_REVIEW",
+          "edits": [],
+          "conclusion": null,
+          "chant": null,
+          "reference": null,
+          "renderAllowed": false
+        },
+        {
+          "section": "Offertorium",
+          "rawLatin": "!Ps 17:28; 17:32\nPópulum húmilem salvum fácies, Dómine, et óculos superbórum humiliábis: quóniam quis Deus præter te, Dómine?",
+          "latin": "!Ps 17:28; 17:32\nPópulum húmilem salvum fácies, Dómine, et óculos superbórum humiliábis: quóniam quis Deus præter te, Dómine?",
+          "historicalPortuguese": "!Sl 17:28, 32.\nSalvareis, Senhor, o povo humilde, e humilhareis os soberbos, pois quem é Deus senão Vós, Senhor?",
+          "ptDraft": "Salvareis, Senhor, o povo humilde, e humilhareis os olhos dos soberbos, pois quem é Deus senão Vós, Senhor?",
+          "origin": "HISTORICAL_WITNESS_REVIEW",
+          "edits": [
+            {
+              "from": "humilhareis os soberbos",
+              "to": "humilhareis os olhos dos soberbos"
+            }
+          ],
+          "conclusion": null,
+          "chant": null,
+          "reference": null,
+          "renderAllowed": false
+        },
+        {
+          "section": "Secreta",
+          "rawLatin": "Súscipe, quǽsumus, Dómine, múnera, quæ tibi de tua largitáte deférimus: ut hæc sacrosáncta mystéria, grátiæ tuæ operánte virtúte, et præséntis vitæ nos conversatióne sanctíficent, et ad gáudia sempitérna perdúcant.\n$Per Dominum",
+          "latin": "Súscipe, quǽsumus, Dómine, múnera, quæ tibi de tua largitáte deférimus: ut hæc sacrosáncta mystéria, grátiæ tuæ operánte virtúte, et præséntis vitæ nos conversatióne sanctíficent, et ad gáudia sempitérna perdúcant.\n$Per Dominum",
+          "historicalPortuguese": "Aceitai, Senhor, Vos suplicamos, estes dons, que recebemos da vossa liberalidade, a fim de que pela eficácia da vossa graça estes sacrossantos mystérios nos santifiquem durante a vida presente e nos conduzam à posse das alegrias eternas.\n$Per Dominum",
+          "ptDraft": "Recebei, Vos suplicamos, Senhor, os dons que Vos oferecemos da vossa liberalidade, para que estes sacrossantos mistérios, operando a força da vossa graça, nos santifiquem na vida presente e nos conduzam às alegrias eternas.",
+          "origin": "LATIN_DERIVED_DRAFT",
+          "edits": [],
+          "conclusion": {
+            "bodyLatin": "Súscipe, quǽsumus, Dómine, múnera, quæ tibi de tua largitáte deférimus: ut hæc sacrosáncta mystéria, grátiæ tuæ operánte virtúte, et præséntis vitæ nos conversatióne sanctíficent, et ad gáudia sempitérna perdúcant.",
+            "macro": "$Per Dominum",
+            "pt": "Por Nosso Senhor Jesus Cristo, vosso Filho, que convosco vive e reina na unidade do Espírito Santo, Deus, por todos os séculos dos séculos.",
+            "amen": "Ámen.",
+            "audibleTailHeld": true
+          },
+          "chant": null,
+          "reference": null,
+          "renderAllowed": false
+        },
+        {
+          "section": "Communio",
+          "rawLatin": "!Ps 33:9\nGustáte et vidéte, quóniam suávis est Dóminus: beátus vir, qui sperat in eo.",
+          "latin": "!Ps 33:9\nGustáte et vidéte, quóniam suávis est Dóminus: beátus vir, qui sperat in eo.",
+          "historicalPortuguese": "!Sl 33:9\nProvai e vede como o Senhor é suave: Bem-aventurado o varão que confia n’Ele.",
+          "ptDraft": "Provai e vede como o Senhor é suave: Bem-aventurado o varão que confia n’Ele.",
+          "origin": "HISTORICAL_WITNESS_REVIEW",
+          "edits": [],
+          "conclusion": null,
+          "chant": null,
+          "reference": null,
+          "renderAllowed": false
+        },
+        {
+          "section": "Postcommunio",
+          "rawLatin": "Sit nobis, Dómine, reparátio mentis et córporis cæléste mystérium: ut, cujus exséquimur cultum, sentiámus efféctum.\n$Per Dominum",
+          "latin": "Sit nobis, Dómine, reparátio mentis et córporis cæléste mystérium: ut, cujus exséquimur cultum, sentiámus efféctum.\n$Per Dominum",
+          "historicalPortuguese": "Que este celestial mystério, Senhor, renove o nosso espírito e o nosso corpo» a fim de que sintamos os efeitos do sacramento que honrámos.\n$Per Dominum",
+          "ptDraft": "Seja-nos, Senhor, o mistério celeste restauração do espírito e do corpo, para que sintamos o efeito daquele cujo culto celebramos.",
+          "origin": "LATIN_DERIVED_DRAFT",
+          "edits": [],
+          "conclusion": {
+            "bodyLatin": "Sit nobis, Dómine, reparátio mentis et córporis cæléste mystérium: ut, cujus exséquimur cultum, sentiámus efféctum.",
+            "macro": "$Per Dominum",
+            "pt": "Por Nosso Senhor Jesus Cristo, vosso Filho, que convosco vive e reina na unidade do Espírito Santo, Deus, por todos os séculos dos séculos.",
+            "amen": "Ámen.",
+            "audibleTailHeld": false
+          },
+          "chant": null,
+          "reference": null,
+          "renderAllowed": false
+        }
+      ],
+      "excludedHistorical": [],
+      "flags": {
+        "gloria": true,
+        "credo": true,
+        "color": "GREEN",
+        "rank": "II_CLASS_CANDIDATE",
+        "chant": "GRADUAL_ALLELUIA",
+        "sequence": false,
+        "canon": "ORDINARY",
+        "preface": "TRINITY",
+        "nativeResolved": false
+      },
+      "holds": []
+    }
+  ],
+  "preface": {
+    "latin": "de sanctissima Trinitate\n℣. Vere dignum et justum est, æquum et salutáre, nos tibi semper et ubíque grátias ágere: Dómine sancte, Pater omnípotens, ætérne Deus: Qui cum unigénito Fílio tuo et Spíritu Sancto unus es Deus, unus es Dóminus: non in uníus singularitáte persónæ, sed in uníus Trinitáte substántiæ. Quod enim de tua glória, revelánte te, crédimus, hoc de Fílio tuo, hoc de Spíritu Sancto sine differéntia discretiónis sentímus. Ut in confessióne veræ sempiternǽque Deitátis, et in persónis propríetas, et in esséntia únitas, et in majestáte adorétur æquálitas. Quam laudant Angeli atque Archángeli, Chérubim quoque ac Séraphim: qui non cessant clamáre cotídie, una voce dicéntes:",
+    "pt": "É verdadeiramente digno e justo, equitativo e salutar dar-Vos graças sempre e em toda a parte, Senhor santo, Pai omnipotente, Deus eterno: Vós que, com o vosso Filho Unigénito e o Espírito Santo, sois um só Deus e um só Senhor, não na singularidade de uma só pessoa, mas na Trindade de uma só substância. Pois aquilo que, por vossa revelação, cremos acerca da vossa glória, o mesmo sentimos acerca do vosso Filho e do Espírito Santo, sem diferença de distinção. De modo que, na confissão da verdadeira e eterna Divindade, se adore a propriedade das pessoas, a unidade da essência e a igualdade da majestade. A qual louvam os Anjos e os Arcanjos, os Querubins e os Serafins, que não cessam de clamar todos os dias, dizendo a uma só voz:",
+    "rawWitness": "!de sanctissima Trinitate\nv. Vere dignum et justum est, æquum et salutáre, nos tibi semper et ubíque grátias ágere: Dómine sancte, Pater omnípotens, ætérne Deus: Qui cum unigénito Fílio tuo et Spíritu Sancto unus es Deus, unus es Dóminus: non in uníus singularitáte persónæ, sed in uníus Trinitáte substántiæ. Quod enim de tua glória, revelánte te, crédimus, hoc de Fílio tuo, hoc de Spíritu Sancto sine differéntia discretiónis sentímus. Ut in confessióne veræ sempiternǽque Deitátis, et in persónis propríetas, et in esséntia únitas, et in majestáte adorétur æquálitas. Quam laudant Angeli atque Archángeli, Chérubim quoque ac Séraphim: qui non cessant clamáre cotídie, una voce dicéntes:",
+    "origin": "REUSED_PRELENT_TRINITY_PREFACE",
+    "renderAllowed": false
+  },
+  "holds": [
+    "Dates are nominal temporal Sunday dates, not verified principal calendar selections. Historical suffrages, ranks and octaves do not control date selection.",
+    "All Scripture and chant drafts remain historical-witness review with selective edits; 21 orations newly drafted directly from Latin. No native rendering, independent printed Missal collation or rights clearance."
+  ]
+}
