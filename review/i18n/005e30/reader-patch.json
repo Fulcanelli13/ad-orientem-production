@@ -1,0 +1,31 @@
+{
+  "schema": "AO_ES_REVIEW_PATCH_V2",
+  "readerBlob": "9b0e9510aa93ec1f104b968ba004941bb9ddfa2b",
+  "previousReaderBlob": "75dfd2e4f446c32f0a7534ab8499f15a4997e9b3",
+  "readerPath": "app/src/mass/mass-reader.js",
+  "modules": [
+    {
+      "source": "review/i18n/005e29/es-stabilization-review.mjs",
+      "target": "app/src/mass/es-stabilization-review.mjs",
+      "blob": "45e56abb15144e47446c32531f88336f4dd2e2b4"
+    },
+    {
+      "source": "review/i18n/005e30/es-lent-review.mjs",
+      "target": "app/src/mass/es-lent-review.mjs",
+      "blob": "1eacc5ca57f867941afd707801fc3108d081218d"
+    }
+  ],
+  "replacements": [
+    {
+      "from": "import {gospelRefFromLatin, catenaCovers} from \"../scripture/catena-coverage.js\"; /* v1.3A */",
+      "to": "import {gospelRefFromLatin, catenaCovers} from \"../scripture/catena-coverage.js\"; /* v1.3A */\nimport {spanishLentReview} from \"./es-lent-review.mjs\";"
+    },
+    {
+      "from": "${x.units.map(u=>simple?simpleUnitHTML(u,pm,gm):unitHTML(u,pm,gm)).join(\"\")}${simple?\"\":cat}</section>",
+      "to": "${x.units.map(u=>simple?simpleUnitHTML(u,pm,gm):unitHTML(u,pm,gm)).join(\"\")}${spanishLentReview({proper:P,block:x,enabled:Q.aoMassPreview===\"es\",lang:S.lang,printing:S.print,schola:!!S.scholaFocus,votive:!!S.votive})}${simple?\"\":cat}</section>"
+    }
+  ],
+  "reviewFlag": "aoMassPreview=es",
+  "productionApproved": false,
+  "warning": "Reader changed since E29; unique patch anchors and reversibility rechecked on current source, not full reader behavior."
+}
