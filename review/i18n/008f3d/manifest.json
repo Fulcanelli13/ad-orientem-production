@@ -1,0 +1,63 @@
+{
+  "phase": "008F3D",
+  "productionApproved": false,
+  "baselineSha256": "01489406e3004ab292d8955ca3301cec43683036f2386b9c57d5c7133e3f6507",
+  "candidate": {
+    "name": "Ad-Orientem-AO-I18N-008F3D-review.zip",
+    "sha256": "628c1beaf5e774abcf653e7b6fdc1a89d84caf3cd7cc6cbe30de6f42374fdcbc",
+    "bytes": 43938920
+  },
+  "kit": {
+    "name": "AO-I18N-008F3D-stripping-review-kit.zip",
+    "sha256": "0e598091657cb6fcce48043bdf71ba5319fb24747bdbed5b8758ed242abbb5e3",
+    "bytes": 12526
+  },
+  "source": {
+    "latinBlob": "3141a6f6297dce272cb0d80234166dac59d5ba9a",
+    "section": "Post Missam",
+    "lines": [
+      79,
+      127
+    ]
+  },
+  "coverage": {
+    "psalm": "Vulgate Psalm 21:2–32",
+    "sourcePsalmSegments": 34,
+    "distinctAntiphons": 1,
+    "antiphonOccurrences": 2,
+    "clergyReviewPositions": 40,
+    "noClergyReviewPositions": 7,
+    "nativeHandoff": false
+  },
+  "qualification": {
+    "nodeVersion": "22.16.0",
+    "modelAndTextChecks": 1751,
+    "paths": 12,
+    "inventoryAndHookChecks": 992,
+    "total": 2743,
+    "failed": 0,
+    "offlineInventory": 491,
+    "archiveZipIntegrity": "passed",
+    "browser": "not executed",
+    "serviceWorkerRuntime": "not executed",
+    "resolver": "not executed"
+  },
+  "archive": {
+    "unchangedAppFiles": 488,
+    "unchangedArchiveFiles": 541,
+    "modified": 3,
+    "added": 4,
+    "removed": 0,
+    "hashes": {
+      "holy-thursday-review.html": "c17639d53b399453dd75f5eb73c03a5bd2993e5c97d95c27955582c769ce2ef1",
+      "offline-worker.js": "e8e753f887dd9fab42ce64ff5cfe2fe9f89979f85be9c5cb6b0de323879d4bfc",
+      "repose-review.html": "8bb9252722f3d63f355a1e0f859b20cef45b47f34c13dd90e7b1ec7ed63b680c",
+      "src/pray/strip-data.mjs": "d71e5ca85644704c5217743eb278e22b94a98481a14602ea7ad37fcb4ed5aa61",
+      "src/pray/strip-ui.mjs": "345b4ab3c9f62f3c18670bfa9525bb684499f5edba28d96abfa26e8ed5fde495",
+      "src/pray/strip.mjs": "d0efc2221d3396876a7f2b578fc7c929e779e880bd2cc71a87a9693d6b8c5f89",
+      "strip-review.html": "051f8716037f72d570d64918658948845a01c789883b720b2fde5a7a1f955db4"
+    }
+  },
+  "scope": "Separate application-linked review; original provisional literal Polish drafts and manually transcribed Latin. Full Psalm source segments available when clergy recite; without clergy first verse only. Manual completion after displayed verse or at stripping wait state; no timer. Repeated closing antiphon, no added Gloria Patri. Altar of repose excluded; Compline and continuing adoration documented only. Faithful posture not inferred. Native Mass, cinematic, resolver, source rights, independent linguistic approval and browser qualification outstanding. Full patch and tests in downloadable kit, GitHub manifest only.",
+  "next": "008F3E: consolidate and regression-test all four Holy Thursday review modules, address Canon fragments and identify native handoff blockers before Good Friday."
+}
