@@ -1,0 +1,756 @@
+{
+  "schema": "AO_PT_EASTER_OCTAVE_END_REVIEW_V1",
+  "status": "REVIEW_ONLY",
+  "productionApproved": false,
+  "canOpenLiveSession": false,
+  "pins": {
+    "prior": {
+      "ref": "8fd1a580a85f61e0adf50e4a6de301087de4df65",
+      "path": "review/i18n/007j6a1/pt-easter-octave-first-review.json",
+      "blob": "507d0bb8703f2c9547e40802f4aafa6f88963468"
+    }
+  },
+  "days": [
+    {
+      "date": "2027-04-01",
+      "sourcePath": "Tempora/Pasc0-4",
+      "sourcePins": [
+        {
+          "path": "web/www/missa/Latin/Tempora/Pasc0-4.txt",
+          "ref": "1766e470e44d124eca3079e84709862ee8dfc7e0",
+          "blob": "55f8c898c74850200df9b3fffd5fc86b4e520426"
+        },
+        {
+          "path": "web/www/missa/Portugues/Tempora/Pasc0-4.txt",
+          "ref": "1766e470e44d124eca3079e84709862ee8dfc7e0",
+          "blob": "a743ce84b330f6833a410872b4d7743065c4ba46"
+        }
+      ],
+      "records": [
+        {
+          "section": "Introitus",
+          "latin": "!Sap 10:20-21\nv. Victrícem manum tuam, Dómine, laudavérunt páriter, allelúja: quia sapiéntia apéruit os mutum, et linguas infántium fecit disértas, allelúja, allelúja.\n!Ps 97:1\nCantáte Dómino cánticum novum: quia mirabília fecit.\n&Gloria\nv. Victrícem manum tuam, Dómine, laudavérunt páriter, allelúja: quia sapiéntia apéruit os mutum, et linguas infántium fecit disértas, allelúja, allelúja.",
+          "historicalPortuguese": "!Sb 10:20-21\nv. Louvaram juntamente, Senhor, a vossa mão vencedora, aleluia: pois a sabedoria abriu a boca dos mudos e tornou eloquente a língua das crianças, aleluia, aleluia.\n!Sl 97:1\nv. Cantai em honra do Senhor um hino novo, pois Ele operou maravilhas.\n&Gloria\nv. Louvaram juntamente, Senhor, a vossa mão vencedora, aleluia: pois a sabedoria abriu a boca dos mudos e tornou eloquente a língua das crianças, aleluia, aleluia.",
+          "ptDraft": "Louvaram juntamente, Senhor, a vossa mão vitoriosa, aleluia; porque a sabedoria abriu a boca muda e tornou eloquentes as línguas das crianças, aleluia, aleluia.\nCantai ao Senhor um cântico novo, porque fez maravilhas.\nGlória ao Pai, e ao Filho, e ao Espírito Santo. Como era no princípio, agora e sempre, e por todos os séculos dos séculos. Ámen.\nLouvaram juntamente, Senhor, a vossa mão vitoriosa, aleluia; porque a sabedoria abriu a boca muda e tornou eloquentes as línguas das crianças, aleluia, aleluia.",
+          "conclusion": null,
+          "chant": null,
+          "renderAllowed": false,
+          "status": "UNAPPROVED_LATIN_DERIVED_DRAFT"
+        },
+        {
+          "section": "Oratio",
+          "latin": "Deus, qui diversitátem géntium in confessióne tui nóminis adunásti: da, ut renátis fonte baptísmatis una sit fides méntium, et píetas actiónum.\n$Per Dominum",
+          "historicalPortuguese": "Ó Deus, que reunistes os diversos povos na confissão do vosso nome, fazei que aqueles que foram regenerados pela água do baptismo tenham uma só fé no espírito e uma só piedade nas acções.\n$Per Dominum",
+          "ptDraft": "Ó Deus, que unistes a diversidade dos povos na confissão do vosso nome, concedei que os renascidos na fonte do baptismo tenham uma só fé no espírito e uma só piedade nas obras.",
+          "conclusion": {
+            "bodyLatin": "Deus, qui diversitátem géntium in confessióne tui nóminis adunásti: da, ut renátis fonte baptísmatis una sit fides méntium, et píetas actiónum.",
+            "macro": "$Per Dominum",
+            "pt": "Por Nosso Senhor Jesus Cristo, vosso Filho, que convosco vive e reina na unidade do Espírito Santo, Deus, por todos os séculos dos séculos.",
+            "amen": "Ámen.",
+            "audibleTailHeld": false
+          },
+          "chant": null,
+          "renderAllowed": false,
+          "status": "UNAPPROVED_LATIN_DERIVED_DRAFT"
+        },
+        {
+          "section": "Lectio",
+          "latin": "Léctio Actuum Apostolorum\n!Act 8:26-40\nIn diébus illis: Angelus Dómini locútus est ad Philíppum, dicens: Surge et vade contra meridiánum ad viam, quæ descéndit ab Jerúsalem in Gazam: hæc est desérta. Et surgens ábiit. Et ecce vir Æthiops eunúchus, potens Candácis regínæ Æthíopum, qui erat super omnes gazas ejus, vénerat adoráre in Jerúsalem: et revertebátur sedens super currum suum, legénsque Isaíam Prophétam. Dixit autem Spíritus Philíppo: Accéde et adjúnge te ad currum istum. Accúrrens autem Philíppus, audívit eum legéntem Isaíam Prophétam, et dixit: Putásne, intéllegis, quæ legis? Qui ait: Et quómodo possum, si non áliquis osténderit mihi? Rogavítque Philíppum, ut ascénderet et sedéret secum. Locus autem Scriptúræ, quam legébat, erat hic: Tamquam ovis ad occisiónem ductus est: et sicut agnus coram tondénte se, sine voce, sic non apéruit os suum. In humilitáte judícium ejus sublátum est. Generatiónem ejus quis enarrábit, quóniam tollétur de terra vita ejus? Respóndens autem eunúchus Philíppo, dixit: Obsecro te, de quo Prophéta dicit hoc? de se, an de álio áliquo? Apériens autem Philíppus os suum, et incípiens a Scriptúra ista, evangelizávit illi Jesum. Et dum irent per viam, venérunt ad quandam aquam: et ait eunúchus: Ecce aqua, quid próhibet me baptizári? Dixit autem Philíppus: Si credis ex toto corde, licet. Et respóndens, ait: Credo, Fílium Dei esse Jesum Christum. Et jussit stare currum: et descendérunt utérque in aquam, Philíppus et eunúchus, et baptizávit eum. Cum autem ascendíssent de aqua, Spíritus Dómini rápuit Philíppum, et ámplius non vidit eum eunúchus. Ibat autem per viam suam gaudens. Philíppus autem invéntus est in Azóto, et pertránsiens evangelizábat civitátibus cunctis - donec veníret Cæsaréam - nomen Dómini Jesu Christi.",
+          "historicalPortuguese": "Lição dos Actos dos Apóstolos.\n!Act 8:26-40\nv. Naqueles dias, um Anjo do Senhor, dirigindo-se a Filipe, disse-lhe: «Levanta-te e caminha para o lado do sul, na estrada que vai de Jerusalém a Gaza. Este caminho está deserto». E, levantando-se ele, partiu. Ora, eis que um varão etíope, eunuco, ministro de Candácia, rainha da Etiópia, superintendente de todos os tesouros, viera a Jerusalém para adorar e regressava, sentado no seu carro e lendo o Profeta Isaías. Então o Espírito disse a Filipe: «Caminha e aproxima-te do carro». Filipe obedeceu; e, vendo o etíope a ler o Profeta Isaías, disse-lhe: «Acaso compreendes o que estás a ler?». Ele respondeu: «Como poderei compreendê-lo sem ninguém explicar?». E pediu a Filipe para subir e assentar-se a seu lado. A passagem da Escritura que ele lia era esta: «Foi condenado à morte, como uma ovelha; e permaneceu no silêncio sem abrir a boca, como o cordeiro diante daquele que o tosquia. Foi humilhado, mas o julgamento apresentado contra Ele foi-lhe retirado. Quem poderá contar a sua descendência, visto a sua vida ter sido arrancada da terra?». O eunuco perguntou a Filipe: «Diz-me: de quem fala o Profeta nestas palavras? Fala de si próprio ou de outrem?». Então Filipe tomou a palavra, e, começando por esta passagem da Escritura, anunciou-lhe Jesus. Continuando a viagem, encontraram água. Disse então o eunuco: «Eis aqui água. O que impede que seja baptizado?». Filipe respondeu: «Se tu crês com todo teu coração, isso é possível». Ele respondeu: «Creio que Jesus Cristo é o filho de Deus!». E mandou parar o carro. Desceram Filipe e o eunuco até à água; e Filipe baptizou o eunuco. Quando saíram da água, o Espírito do Senhor arrebatou Filipe; e o eunuco não mais o viu! Entretanto este continuou alegre o seu caminho. Porém, Filipe encontrou-se em Azoto; e pregava o nome do Senhor Jesus Cristo em todos os lugares por onde passava, até que chegou a Cesareia.",
+          "ptDraft": "Lição dos Actos dos Apóstolos.\nNaqueles dias, um Anjo do Senhor falou a Filipe, dizendo: Levanta-te e vai para o sul, pelo caminho que desce de Jerusalém a Gaza; é deserto. E, levantando-se, partiu. E eis que um homem etíope, eunuco, poderoso junto de Candácia, rainha dos etíopes, encarregado de todos os seus tesouros, viera adorar a Jerusalém; e voltava, sentado no seu carro, lendo o Profeta Isaías. Disse o Espírito a Filipe: Aproxima-te e junta-te a esse carro. Correndo para lá, Filipe ouviu-o ler o Profeta Isaías e disse: Julgas compreender o que lês? Ele respondeu: E como poderei, se ninguém mo explicar? E rogou a Filipe que subisse e se sentasse com ele. A passagem da Escritura que lia era esta: Foi levado como ovelha ao matadouro; e como cordeiro mudo diante daquele que o tosquia, assim não abriu a sua boca. Na sua humilhação foi-lhe retirado o julgamento. Quem narrará a sua geração? Porque a sua vida será tirada da terra. Respondendo, o eunuco disse a Filipe: Rogo-te, de quem diz isto o Profeta? De si mesmo ou de algum outro? Filipe, abrindo a boca e começando por esta Escritura, anunciou-lhe Jesus. E, seguindo pelo caminho, chegaram a certa água. Disse o eunuco: Eis água; que me impede de ser baptizado? Disse Filipe: Se crês de todo o coração, é permitido. E ele respondeu: Creio que Jesus Cristo é o Filho de Deus. Mandou parar o carro, e ambos desceram à água, Filipe e o eunuco, e baptizou-o. Quando subiram da água, o Espírito do Senhor arrebatou Filipe, e o eunuco não mais o viu; mas seguia o seu caminho alegremente. Filipe encontrou-se em Azoto e, passando, anunciava a todas as cidades o nome do Senhor Jesus Cristo, até chegar a Cesareia.",
+          "conclusion": null,
+          "chant": null,
+          "renderAllowed": false,
+          "status": "UNAPPROVED_LATIN_DERIVED_DRAFT"
+        },
+        {
+          "section": "Graduale",
+          "latin": "!Ps 117:24; 117:22-23.\nHæc dies, quam fecit Dóminus: exsultémus et lætémur in ea.\nV. Lápidem, quem reprobavérunt ædificántes, hic factus est in caput ánguli: a Dómino factum est istud, et est mirábile in óculis nostris.\nAllelúja, allelúja,\nV. Surréxit Christus, qui creávit ómnia: et misértus est humáno géneri.",
+          "historicalPortuguese": "Aleluia, aleluia\n!Sl 117:24; 117:22-23.\nv. Eis o dia que o Senhor fez: exultemos e alegremo-nos nele.\nV. A pedra que os edificadores rejeitaram tornou-se na pedra angular: foi o Senhor quem fez isto; e os nossos olhos viram-no com admiração. Aleluia, aleluia.\nV. Ressuscitou Cristo, que criou todas as coisas: e compadeceu-se do género humano.",
+          "ptDraft": "Este é o dia que fez o Senhor; exultemos e alegremo-nos nele.\n℣. A pedra que os construtores rejeitaram tornou-se a pedra angular; isto foi feito pelo Senhor e é admirável aos nossos olhos.\nAleluia, aleluia.\n℣. Ressuscitou Cristo, que criou todas as coisas e teve misericórdia do género humano.",
+          "conclusion": null,
+          "chant": {
+            "parts": [
+              {
+                "kind": "GRADUAL",
+                "latin": "!Ps 117:24; 117:22-23.\nHæc dies, quam fecit Dóminus: exsultémus et lætémur in ea.\nV. Lápidem, quem reprobavérunt ædificántes, hic factus est in caput ánguli: a Dómino factum est istud, et est mirábile in óculis nostris.",
+                "pt": "Este é o dia que fez o Senhor; exultemos e alegremo-nos nele.\n℣. A pedra que os construtores rejeitaram tornou-se a pedra angular; isto foi feito pelo Senhor e é admirável aos nossos olhos."
+              },
+              {
+                "kind": "ALLELUIA",
+                "latin": "Allelúja, allelúja,\nV. Surréxit Christus, qui creávit ómnia: et misértus est humáno géneri.",
+                "pt": "Aleluia, aleluia.\n℣. Ressuscitou Cristo, que criou todas as coisas e teve misericórdia do género humano."
+              }
+            ],
+            "rubric": null,
+            "rubricSpoken": false
+          },
+          "renderAllowed": false,
+          "status": "UNAPPROVED_LATIN_DERIVED_DRAFT"
+        },
+        {
+          "section": "Evangelium",
+          "latin": "Sequéntia ++ sancti Evangélii secúndum Joánnem\n!Joannes 20:11-18\nIn illo témpore: María stabat ad monuméntum foris, plorans. Dum ergo fleret, inclinávit se et prospéxit in monuméntum: et vidit duos Angelos in albis, sedéntes, unum ad caput et unum ad pedes, ubi pósitum fúerat corpus Jesu. Dicunt ei illi: Múlier, quid ploras? Dicit eis: Quia tulérunt Dóminum meum: et néscio, ubi posuérunt eum. Hæc cum dixísset, convérsa est retrórsum, et vidit Jesum stantem: et non sciébat, quia Jesus est. Dicit ei Jesus: Múlier, quid ploras? quem quæris? Illa exístimans, quia hortulánus esset, dicit ei: Dómine, si tu sustulísti eum, dícito mihi, ubi posuísti eum: et ego eum tollam. Dicit ei Jesus: María. Convérsa illa, dicit ei: Rabbóni - quod dícitur Magíster. - Dicit ei Jesus: Noli me tángere, nondum enim ascéndi ad Patrem meum: vade autem ad fratres meos et dic eis: Ascéndo ad Patrem meum et Patrem vestrum, Deum meum et Deum vestrum. Venit María Magdaléne annúntians discípulis: Quia vidi Dóminum, et hæc dixit mihi.",
+          "historicalPortuguese": "Continuação ++ do santo Evangelho segundo S. João.\n!Jo 20:11-18\nv. Naquele tempo, Maria Madalena estava fora, perto do sepulcro, a chorar. Então, ainda a chorar, inclinou-se para dentro do sepulcro e olhou para lá, vendo dois Anjos, vestidos de branco, assentados no lugar onde haviam sepultado o corpo de Jesus: um à cabeceira e o outro aos pés. E eles disseram-lhe: «Mulher, porque choras?». Ela respondeu: «Porque levaram o meu Senhor e não sei onde O puseram». Havendo dito isto, voltou-se e viu Jesus, de pé, mas O não conheceu. Jesus disse-lhe: «Mulher, porque choras? A quem procuras?». Ela, pensando que aquele que lhe falava era o hortelão, disse-lhe: «Senhor, se foste tu que O levaste, diz-me onde O colocaste: e eu O levarei». Jesus disse-lhe: «Maria!». Então ela, voltando-se, disse: «Raboni!» (que quer dizer: Mestre). E Jesus continuou: «Não me toques, porque ainda não subi a meu Pai. Vai encontrar os meus irmãos e dizei-lhes: eu subi a meu Pai e vosso Pai; ao meu Deus e vosso Deus». Veio Maria Madalena e anunciou aos discípulos: «Eu vi o Senhor e eis o que Ele me disse».",
+          "ptDraft": "Continuação ✠ do santo Evangelho segundo São João.\nNaquele tempo, Maria estava fora, junto do sepulcro, a chorar. Enquanto chorava, inclinou-se e olhou para dentro do sepulcro; e viu dois Anjos vestidos de branco, sentados, um à cabeceira e outro aos pés, onde estivera posto o corpo de Jesus. Disseram-lhe: Mulher, por que choras? Respondeu-lhes: Porque levaram o meu Senhor e não sei onde O puseram. Dito isto, voltou-se para trás e viu Jesus de pé, mas não sabia que era Jesus. Disse-lhe Jesus: Mulher, por que choras? A quem procuras? Ela, julgando que era o hortelão, disse-Lhe: Senhor, se foste tu que O levaste, diz-me onde O puseste, e eu O levarei. Disse-lhe Jesus: Maria! Ela, voltando-se, disse-Lhe: Rabboni, que quer dizer Mestre. Disse-lhe Jesus: Não Me toques, porque ainda não subi para meu Pai; mas vai ter com os meus irmãos e dize-lhes: Subo para meu Pai e vosso Pai, meu Deus e vosso Deus. Veio Maria Madalena anunciar aos discípulos: Vi o Senhor, e Ele disse-me estas coisas.",
+          "conclusion": null,
+          "chant": null,
+          "renderAllowed": false,
+          "status": "UNAPPROVED_LATIN_DERIVED_DRAFT"
+        },
+        {
+          "section": "Offertorium",
+          "latin": "!Exod 13:5\nIn die solemnitátis vestræ, dicit Dóminus, indúcam vos in terram fluéntem lac et mel, allelúja.",
+          "historicalPortuguese": "!Ex 13:5\nv. No dia da vossa solenidade, diz o Senhor, Eu vos conduzirei à terra onde correm leite e mel, aleluia.",
+          "ptDraft": "No dia da vossa solenidade, diz o Senhor, introduzir-vos-ei numa terra que mana leite e mel, aleluia.",
+          "conclusion": null,
+          "chant": null,
+          "renderAllowed": false,
+          "status": "UNAPPROVED_LATIN_DERIVED_DRAFT"
+        },
+        {
+          "section": "Secreta",
+          "latin": "Súscipe, quǽsumus, Dómine, múnera populórum tuórum propítius: ut, confessióne tui nóminis et baptísmate renováti, sempitérnam beatitúdinem consequántur.\n$Per Dominum",
+          "historicalPortuguese": "Recebei benigno, Senhor, Vos suplicamos, as ofertas dos vossos servos, para que, renovados em virtude da profissão de fé e do baptismo, alcancem a bem-aventurança eterna.\n$Per Dominum",
+          "ptDraft": "Recebei propício, Vos suplicamos, Senhor, as ofertas dos vossos povos, para que, renovados pela confissão do vosso nome e pelo baptismo, alcancem a bem-aventurança eterna.",
+          "conclusion": {
+            "bodyLatin": "Súscipe, quǽsumus, Dómine, múnera populórum tuórum propítius: ut, confessióne tui nóminis et baptísmate renováti, sempitérnam beatitúdinem consequántur.",
+            "macro": "$Per Dominum",
+            "pt": "Por Nosso Senhor Jesus Cristo, vosso Filho, que convosco vive e reina na unidade do Espírito Santo, Deus, por todos os séculos dos séculos.",
+            "amen": "Ámen.",
+            "audibleTailHeld": true
+          },
+          "chant": null,
+          "renderAllowed": false,
+          "status": "UNAPPROVED_LATIN_DERIVED_DRAFT"
+        },
+        {
+          "section": "Communio",
+          "latin": "!1 Pet 2:9\nPópulus acquisitiónis, annuntiáte virtútes ejus, allelúja: qui vos de ténebris vocávit in admirábile lumen suum, allelúja.",
+          "historicalPortuguese": "!1 Pe 2:9\nv. Que o povo por Deus adquirido anuncie as grandezas divinas, aleluia, Foi Ele quem vos conduziu das trevas à sua admirável luz, aleluia.",
+          "ptDraft": "Povo adquirido, anunciai as virtudes d'Aquele que vos chamou das trevas para a sua luz admirável, aleluia, aleluia.",
+          "conclusion": null,
+          "chant": null,
+          "renderAllowed": false,
+          "status": "UNAPPROVED_LATIN_DERIVED_DRAFT"
+        },
+        {
+          "section": "Postcommunio",
+          "latin": "Exáudi, Dómine, preces nostras: ut redemptiónis nostræ sacrosáncta commércia, et vitæ nobis cónferant præséntis auxílium, et gáudia sempitérna concílient.\n$Per Dominum.",
+          "historicalPortuguese": "Ouvi, Senhor, as nossas preces, a fim de que os sacrossantos mystérios da nossa redenção nos auxiliem durante esta vida e nos obtenham as alegrias eternas.\n$Per Dominum.",
+          "ptDraft": "Ouvi, Senhor, as nossas preces, para que os sacrossantos mistérios da nossa redenção nos concedam o auxílio da vida presente e nos obtenham as alegrias eternas.",
+          "conclusion": {
+            "bodyLatin": "Exáudi, Dómine, preces nostras: ut redemptiónis nostræ sacrosáncta commércia, et vitæ nobis cónferant præséntis auxílium, et gáudia sempitérna concílient.",
+            "macro": "$Per Dominum.",
+            "pt": "Por Nosso Senhor Jesus Cristo, vosso Filho, que convosco vive e reina na unidade do Espírito Santo, Deus, por todos os séculos dos séculos.",
+            "amen": "Ámen.",
+            "audibleTailHeld": false
+          },
+          "chant": null,
+          "renderAllowed": false,
+          "status": "UNAPPROVED_LATIN_DERIVED_DRAFT"
+        }
+      ],
+      "preface": {
+        "slot": "PREFACE",
+        "key": "preface",
+        "latin": "Paschalis\n℣. Vere dignum et justum est, æquum et salutáre: Te quidem, Dómine, omni témpore, sed in hac potíssimum die gloriósius prædicáre, cum Pascha nostrum immolátus est Christus. Ipse enim verus est Agnus, qui ábstulit peccáta mundi. Qui mortem nostram moriéndo destrúxit et vitam resurgéndo reparávit. Et ídeo cum Angelis et Archángelis, cum Thronis et Dominatiónibus cumque omni milítia cœléstis exércitus hymnum glóriæ tuæ cánimus, sine fine dicéntes:",
+        "pt": "É verdadeiramente digno e justo, equitativo e salutar celebrar-Vos, Senhor, em todo o tempo, mas mais gloriosamente neste dia sobretudo, em que Cristo, nossa Páscoa, foi imolado. Porque Ele é o verdadeiro Cordeiro, que tirou os pecados do mundo; que, morrendo, destruiu a nossa morte e, ressuscitando, restaurou a vida. Por isso, com os Anjos e Arcanjos, com os Tronos e Dominações e com toda a milícia do exército celeste, cantamos o hino da vossa glória, dizendo sem fim:",
+        "conclusion": null,
+        "parts": null,
+        "renderAllowed": false,
+        "status": "UNAPPROVED_LATIN_DERIVED_DRAFT"
+      },
+      "sequence": {
+        "raw": "Víctimæ pascháli laudes ímmolent Christiáni.\nAgnus rédemit oves: Christus ínnocens Patri reconciliávit peccatóres.\nMors et vita duéllo conflixére mirándo: dux vitæ mórtuus regnat vivus.\nDic nobis, María, quid vidísti in via?\nSepúlcrum Christi vivéntis et glóriam vidi resurgéntis.\nAngélicos testes, sudárium et vestes.\nSurréxit Christus, spes mea: præcédet vos in Galilǽam.\nScimus Christum surrexísse a mórtuis vere: tu nobis, victor Rex, miserére. Amen. Allelúja.\nSequentia dicitur usque ad Sabbatum in Albis inclusive.",
+        "stanzas": [
+          {
+            "id": "PASCH.SEQ.1",
+            "latin": "Víctimæ pascháli laudes ímmolent Christiáni.",
+            "pt": "Ofereçam os cristãos louvores à Vítima pascal.",
+            "renderAllowed": false
+          },
+          {
+            "id": "PASCH.SEQ.2",
+            "latin": "Agnus rédemit oves: Christus ínnocens Patri reconciliávit peccatóres.",
+            "pt": "O Cordeiro remiu as ovelhas; Cristo inocente reconciliou os pecadores com o Pai.",
+            "renderAllowed": false
+          },
+          {
+            "id": "PASCH.SEQ.3",
+            "latin": "Mors et vita duéllo conflixére mirándo: dux vitæ mórtuus regnat vivus.",
+            "pt": "A morte e a vida combateram num duelo admirável; o Príncipe da vida, morto, reina vivo.",
+            "renderAllowed": false
+          },
+          {
+            "id": "PASCH.SEQ.4",
+            "latin": "Dic nobis, María, quid vidísti in via?",
+            "pt": "Dizei-nos, Maria, que vistes no caminho?",
+            "renderAllowed": false
+          },
+          {
+            "id": "PASCH.SEQ.5",
+            "latin": "Sepúlcrum Christi vivéntis et glóriam vidi resurgéntis.",
+            "pt": "Vi o sepulcro de Cristo vivo e a glória do Ressuscitado,",
+            "renderAllowed": false
+          },
+          {
+            "id": "PASCH.SEQ.6",
+            "latin": "Angélicos testes, sudárium et vestes.",
+            "pt": "Os Anjos por testemunhas, o sudário e as vestes.",
+            "renderAllowed": false
+          },
+          {
+            "id": "PASCH.SEQ.7",
+            "latin": "Surréxit Christus, spes mea: præcédet vos in Galilǽam.",
+            "pt": "Ressuscitou Cristo, minha esperança; preceder-vos-á na Galileia.",
+            "renderAllowed": false
+          },
+          {
+            "id": "PASCH.SEQ.8",
+            "latin": "Scimus Christum surrexísse a mórtuis vere: tu nobis, victor Rex, miserére. Amen. Allelúja.",
+            "pt": "Sabemos que Cristo verdadeiramente ressuscitou dos mortos; Vós, Rei vencedor, tende piedade de nós. Ámen. Aleluia.",
+            "renderAllowed": false
+          }
+        ],
+        "rubric": {
+          "latin": "Sequentia dicitur usque ad Sabbatum in Albis inclusive.",
+          "pt": "A sequência diz-se até ao Sábado in Albis inclusive.",
+          "spoken": false
+        }
+      },
+      "flags": {
+        "gloria": true,
+        "credo": true,
+        "sequence": true,
+        "canon": "EASTER_DAY",
+        "dismissal": "DOUBLE_ALLELUIA",
+        "chantType": "GRADUAL_ALLELUIA",
+        "nativeResolved": false
+      },
+      "holds": [
+        "Date resolution and commemorations unqualified.",
+        "Historical text retained separately; source controls and reference labels not spoken.",
+        "Portuguese historical Gradual has extra initial Alleluia absent from Latin; excluded from draft. John 20:17 historical eu subi is past tense; Latin Ascéndo requires present Subo."
+      ]
+    },
+    {
+      "date": "2027-04-02",
+      "sourcePath": "Tempora/Pasc0-5",
+      "sourcePins": [
+        {
+          "path": "web/www/missa/Latin/Tempora/Pasc0-5.txt",
+          "ref": "1766e470e44d124eca3079e84709862ee8dfc7e0",
+          "blob": "896a27c6a4877396af03d3712fd2aa6675cffba8"
+        },
+        {
+          "path": "web/www/missa/Portugues/Tempora/Pasc0-5.txt",
+          "ref": "1766e470e44d124eca3079e84709862ee8dfc7e0",
+          "blob": "cc2ac1595a8852a768894d0fa5b86299307f2ca2"
+        }
+      ],
+      "records": [
+        {
+          "section": "Introitus",
+          "latin": "!Ps 77:53\nv. Edúxit eos Dóminus in spe, allelúja: et inimícos eórum opéruit mare, allelúja, allelúja, allelúja.\n!Ps 77:1\nAtténdite, pópule meus, legem meam: inclináte aurem vestram in verba oris mei.\n&Gloria\nv. Edúxit eos Dóminus in spe, allelúja: et inimícos eórum opéruit mare, allelúja, allelúja, allelúja.",
+          "historicalPortuguese": "!Sl 77:53\nv. O Senhor conduziu-os cheios de esperança, aleluia: enquanto que aos seus inimigos submergiu-os no mar, aleluia, aleluia, aleluia.\n!Sl 77:1\nv. Atende à minha lei, ó meu povo: escuta as palavras da minha boca.\n&Gloria\nv. O Senhor conduziu-os cheios de esperança, aleluia: enquanto que aos seus inimigos submergiu-os no mar, aleluia, aleluia, aleluia.",
+          "ptDraft": "O Senhor conduziu-os na esperança, aleluia, e o mar cobriu os seus inimigos, aleluia, aleluia, aleluia.\nAtende, meu povo, à minha lei; inclina o teu ouvido às palavras da minha boca.\nGlória ao Pai, e ao Filho, e ao Espírito Santo. Como era no princípio, agora e sempre, e por todos os séculos dos séculos. Ámen.\nO Senhor conduziu-os na esperança, aleluia, e o mar cobriu os seus inimigos, aleluia, aleluia, aleluia.",
+          "conclusion": null,
+          "chant": null,
+          "renderAllowed": false,
+          "status": "UNAPPROVED_LATIN_DERIVED_DRAFT"
+        },
+        {
+          "section": "Oratio",
+          "latin": "Omnípotens sempitérne Deus, qui paschále sacraméntum in reconciliatiónis humánæ fœ́dere contulísti: da méntibus nostris; ut, quod professióne celebrámus, imitémur efféctu.\n$Per Dominum",
+          "historicalPortuguese": "Deus omnipotente e eterno, que por meio do sacramento pascal estabelecestes uma aliança de reconciliação com a humanidade, concedei às nossas almas a graça de imitarem em suas acções o que confessam durante esta festa.\n$Per Dominum",
+          "ptDraft": "Ó Deus omnipotente e eterno, que concedestes o sacramento pascal na aliança da reconciliação humana, concedei aos nossos espíritos que imitemos em obras aquilo que celebramos pela profissão da fé.",
+          "conclusion": {
+            "bodyLatin": "Omnípotens sempitérne Deus, qui paschále sacraméntum in reconciliatiónis humánæ fœ́dere contulísti: da méntibus nostris; ut, quod professióne celebrámus, imitémur efféctu.",
+            "macro": "$Per Dominum",
+            "pt": "Por Nosso Senhor Jesus Cristo, vosso Filho, que convosco vive e reina na unidade do Espírito Santo, Deus, por todos os séculos dos séculos.",
+            "amen": "Ámen.",
+            "audibleTailHeld": false
+          },
+          "chant": null,
+          "renderAllowed": false,
+          "status": "UNAPPROVED_LATIN_DERIVED_DRAFT"
+        },
+        {
+          "section": "Lectio",
+          "latin": "Léctio Epístolæ beáti Petri Apóstoli\n!1 Petri 3:18-22\nCaríssimi: Christus semel pro peccátis nostris mórtuus est, justus pro injústis, ut nos offérret Deo, mortificátus quidem carne, vivificátus autem spíritu. In quo et his, qui in cárcere erant, spirítibus véniens prædicávit: qui incréduli fúerant aliquándo, quando exspectábant Dei patiéntiam in diébus Noë, cum fabricarétur arca, in qua pauci, id est octo ánimæ salvæ factæ sunt per aquam. Quod et vos nunc símilis formæ salvos facit baptísma: non carnis deposítio sórdium, sed consciéntiæ bonæ interrogátio in Deum per resurrectiónem Jesu Christi, Dómini nostri, qui est in dextera Dei.",
+          "historicalPortuguese": "Lição da Ep.ª do B. Ap.º Pedro.\n!1 Pe 3:18-22\nv. Caríssimos: Cristo morreu uma só vez pelos nossos pecados: Ele, o justo, pelos injustos, a fim de nos oferecer a Deus, depois de haver sido morto na carne, mas voltou à vida pelo Espírito, Foi também com este espírito que pregou aos espíritos, que estavam na prisão, e que outrora haviam sido incrédulos, quando nos dias de Noé esperavam a paciência de Deus, enquanto se construía a arca, na qual poucas pessoas, isto é, somente oito, foram salvas das águas. Isto era a figura do Baptismo, pelo qual deveis ser salvos. Este Baptismo não consiste na purificação das manchas da carne, mas na promessa que fazeis quando vos perguntam se quereis guardar em Deus a vossa consciência pura a qual salvação vos é dada pela ressurreição de Nosso Senhor Jesus Cristo, que está à dextra de Deus.",
+          "ptDraft": "Lição da Epístola do bem-aventurado Apóstolo São Pedro.\nCaríssimos: Cristo morreu uma só vez pelos nossos pecados, o justo pelos injustos, para nos oferecer a Deus, morto segundo a carne, mas vivificado segundo o espírito. Nele também foi pregar aos espíritos que estavam na prisão, os quais outrora foram incrédulos, quando a paciência de Deus esperava nos dias de Noé, enquanto se construía a arca, na qual poucos, isto é, oito almas, foram salvos pela água. O baptismo, de que aquela era figura, salva-vos agora também: não pela remoção das sordidezes da carne, mas pelo compromisso de uma boa consciência para com Deus, pela ressurreição de Jesus Cristo, Nosso Senhor, que está à direita de Deus.",
+          "conclusion": null,
+          "chant": null,
+          "renderAllowed": false,
+          "status": "UNAPPROVED_LATIN_DERIVED_DRAFT"
+        },
+        {
+          "section": "Graduale",
+          "latin": "!Ps 117:24; 117:26-27\nHæc dies, quam fecit Dóminus: exsultémus et lætémur in ea.\nV. Benedíctus, qui venit in nómine Dómini: Deus Dóminus, et illúxit nobis.\nAllelúja, allelúja.\n!Ps 95:10\nDícite in géntibus: quia Dóminus regnávit a ligno.",
+          "historicalPortuguese": "Aleluia, aleluia\n!Sl 117:24; 117:26-27\nv. Eis o dia que o Senhor fez: exultemos e alegremo-nos nele. Bendito seja Aquele que vem em nome do Senhor: o Senhor e Deus fez resplandecer sobre nós a sua luz. Aleluia, aleluia.\n!Sl 95:10\nv. Dizei aos povos: o Senhor reinou pelo madeiro.",
+          "ptDraft": "Este é o dia que fez o Senhor; exultemos e alegremo-nos nele.\n℣. Bendito Aquele que vem em nome do Senhor; o Senhor é Deus e iluminou-nos.\nAleluia, aleluia.\nDizei entre as nações: o Senhor reinou pelo lenho.",
+          "conclusion": null,
+          "chant": {
+            "parts": [
+              {
+                "kind": "GRADUAL",
+                "latin": "!Ps 117:24; 117:26-27\nHæc dies, quam fecit Dóminus: exsultémus et lætémur in ea.\nV. Benedíctus, qui venit in nómine Dómini: Deus Dóminus, et illúxit nobis.",
+                "pt": "Este é o dia que fez o Senhor; exultemos e alegremo-nos nele.\n℣. Bendito Aquele que vem em nome do Senhor; o Senhor é Deus e iluminou-nos."
+              },
+              {
+                "kind": "ALLELUIA",
+                "latin": "Allelúja, allelúja.\n!Ps 95:10\nDícite in géntibus: quia Dóminus regnávit a ligno.",
+                "pt": "Aleluia, aleluia.\nDizei entre as nações: o Senhor reinou pelo lenho."
+              }
+            ],
+            "rubric": null,
+            "rubricSpoken": false
+          },
+          "renderAllowed": false,
+          "status": "UNAPPROVED_LATIN_DERIVED_DRAFT"
+        },
+        {
+          "section": "Evangelium",
+          "latin": "Sequéntia ++ sancti Evangélii secúndum Matthǽum\n!Matt 28:16-20\nIn illo témpore: Undecim discípuli abiérunt in Galilǽam, in montem, ubi constitúerat illis Jesus. Et vidéntes eum adoravérunt: quidam autem dubitavérunt. Et accédens Jesus locútus est eis, dicens: Data est mihi omnis potéstas in cœlo, et in terra. Eúntes ergo, docéte omnes gentes, baptizántes eos in nómine Patris, et Fílii, et Spíritus Sancti: docéntes eos serváre ómnia, quæcúmque mandávi vobis. Et ecce, ego vobíscum sum ómnibus diébus usque ad consummatiónem sǽculi.",
+          "historicalPortuguese": "Continuação ++ do santo Evangelho segundo S. Mateus\n!Mt 28:16-20\nv. Naquele tempo, partiram os Onze discípulos para a Galileia, dirigindo-se ao monte onde o Senhor os havia mandado ir. E, vendo eles Jesus, logo O adoraram; ficando, contudo, alguns deles na dúvida. Entretanto, Jesus foi-se aproximando e falou-lhes, dizendo: «Todo o poder me foi dado no céu e na terra. Ide, pois, ensinai todos os povos e baptizai-os em nome do Pai, e do Filho, e do Espírito Santo, ensinando-os a observar tudo o que vos ordenei. Eu permanecerei convosco todos os dias até à consumação dos séculos».",
+          "ptDraft": "Continuação ✠ do santo Evangelho segundo São Mateus.\nNaquele tempo, os onze discípulos partiram para a Galileia, para o monte que Jesus lhes tinha indicado. E, vendo-O, adoraram-No; alguns, porém, duvidaram. Aproximando-Se, Jesus falou-lhes, dizendo: Foi-Me dado todo o poder no céu e na terra. Ide, pois, ensinai todas as nações, baptizando-as em nome do Pai, e do Filho, e do Espírito Santo; ensinando-as a guardar tudo quanto vos ordenei. E eis que estou convosco todos os dias até à consumação dos séculos.",
+          "conclusion": null,
+          "chant": null,
+          "renderAllowed": false,
+          "status": "UNAPPROVED_LATIN_DERIVED_DRAFT"
+        },
+        {
+          "section": "Offertorium",
+          "latin": "!Exod 12:14\nErit vobis hæc dies memoriális, allelúja: et diem festum celebrábitis solémnem Dómino in progénies vestras: legítimum sempitérnum diem, allelúja, allelúja, allelúja.",
+          "historicalPortuguese": "!Ex 12:14\nv. Este dia ficar-vos-á memorável, aleluia: celebrá-lo-eis de geração em geração com uma festa solene em honra do Senhor: e ficará uma instituição perpétua, aleluia, aleluia, aleluia.",
+          "ptDraft": "Este dia será para vós um memorial, aleluia; celebrareis uma festa solene ao Senhor nas vossas gerações, como instituição perpétua, aleluia, aleluia, aleluia.",
+          "conclusion": null,
+          "chant": null,
+          "renderAllowed": false,
+          "status": "UNAPPROVED_LATIN_DERIVED_DRAFT"
+        },
+        {
+          "section": "Secreta",
+          "latin": "Hóstias, quǽsumus, Dómine, placátus assúme: quas et pro renatórum expiatióne peccáti deférimus, et pro acceleratióne cœléstis auxílii.\n$Per Dominum",
+          "historicalPortuguese": "Vos suplicamos, Senhor, recebei benigno as hóstias, que Vos oferecemos; e que elas sirvam de expiação dos pecados dos recém-nascidos e para alcançarmos o socorro celestial.\n$Per Dominum",
+          "ptDraft": "Recebei propício, Vos suplicamos, Senhor, as hóstias que oferecemos para expiação do pecado dos renascidos e para apressar o auxílio celeste.",
+          "conclusion": {
+            "bodyLatin": "Hóstias, quǽsumus, Dómine, placátus assúme: quas et pro renatórum expiatióne peccáti deférimus, et pro acceleratióne cœléstis auxílii.",
+            "macro": "$Per Dominum",
+            "pt": "Por Nosso Senhor Jesus Cristo, vosso Filho, que convosco vive e reina na unidade do Espírito Santo, Deus, por todos os séculos dos séculos.",
+            "amen": "Ámen.",
+            "audibleTailHeld": true
+          },
+          "chant": null,
+          "renderAllowed": false,
+          "status": "UNAPPROVED_LATIN_DERIVED_DRAFT"
+        },
+        {
+          "section": "Communio",
+          "latin": "!Matt 28:18-19\nData est mihi omnis potéstas in cœlo et in terra, allelúja: eúntes, docéte omnes gentes, baptizántes eos in nómine Patris, et Fílii, et Spíritus Sancti, allelúja, allelúja.",
+          "historicalPortuguese": "!Mt 28:18-19\nv. Todo o poder me foi dado no céu e na terra, aleluia: ide, pois, ensinai todos os povos e baptizai-os em nome do Pai, e do Filho, e do Espírito Santo, aleluia, aleluia.",
+          "ptDraft": "Foi-Me dado todo o poder no céu e na terra, aleluia; ide, ensinai todas as nações, baptizando-as em nome do Pai, e do Filho, e do Espírito Santo, aleluia, aleluia.",
+          "conclusion": null,
+          "chant": null,
+          "renderAllowed": false,
+          "status": "UNAPPROVED_LATIN_DERIVED_DRAFT"
+        },
+        {
+          "section": "Postcommunio",
+          "latin": "Réspice, quǽsumus, Dómine, pópulum tuum: et, quem ætérnis dignátus es renováre mystériis, a temporálibus culpis dignánter absólve.\n$Per Dominum",
+          "historicalPortuguese": "Olhai para o vosso povo, Senhor; e, assim como Vos dignastes renová-lo com os mystérios eternos, assim também Vos digneis absolvê-lo das ofensas cometidas neste mundo.\n$Per Dominum",
+          "ptDraft": "Olhai, Vos suplicamos, Senhor, para o vosso povo, e, tendo-Vos dignado renová-lo pelos mistérios eternos, dignai-Vos absolvê-lo das culpas temporais.",
+          "conclusion": {
+            "bodyLatin": "Réspice, quǽsumus, Dómine, pópulum tuum: et, quem ætérnis dignátus es renováre mystériis, a temporálibus culpis dignánter absólve.",
+            "macro": "$Per Dominum",
+            "pt": "Por Nosso Senhor Jesus Cristo, vosso Filho, que convosco vive e reina na unidade do Espírito Santo, Deus, por todos os séculos dos séculos.",
+            "amen": "Ámen.",
+            "audibleTailHeld": false
+          },
+          "chant": null,
+          "renderAllowed": false,
+          "status": "UNAPPROVED_LATIN_DERIVED_DRAFT"
+        }
+      ],
+      "preface": {
+        "slot": "PREFACE",
+        "key": "preface",
+        "latin": "Paschalis\n℣. Vere dignum et justum est, æquum et salutáre: Te quidem, Dómine, omni témpore, sed in hac potíssimum die gloriósius prædicáre, cum Pascha nostrum immolátus est Christus. Ipse enim verus est Agnus, qui ábstulit peccáta mundi. Qui mortem nostram moriéndo destrúxit et vitam resurgéndo reparávit. Et ídeo cum Angelis et Archángelis, cum Thronis et Dominatiónibus cumque omni milítia cœléstis exércitus hymnum glóriæ tuæ cánimus, sine fine dicéntes:",
+        "pt": "É verdadeiramente digno e justo, equitativo e salutar celebrar-Vos, Senhor, em todo o tempo, mas mais gloriosamente neste dia sobretudo, em que Cristo, nossa Páscoa, foi imolado. Porque Ele é o verdadeiro Cordeiro, que tirou os pecados do mundo; que, morrendo, destruiu a nossa morte e, ressuscitando, restaurou a vida. Por isso, com os Anjos e Arcanjos, com os Tronos e Dominações e com toda a milícia do exército celeste, cantamos o hino da vossa glória, dizendo sem fim:",
+        "conclusion": null,
+        "parts": null,
+        "renderAllowed": false,
+        "status": "UNAPPROVED_LATIN_DERIVED_DRAFT"
+      },
+      "sequence": {
+        "raw": "Víctimæ pascháli laudes ímmolent Christiáni.\nAgnus rédemit oves: Christus ínnocens Patri reconciliávit peccatóres.\nMors et vita duéllo conflixére mirándo: dux vitæ mórtuus regnat vivus.\nDic nobis, María, quid vidísti in via?\nSepúlcrum Christi vivéntis et glóriam vidi resurgéntis.\nAngélicos testes, sudárium et vestes.\nSurréxit Christus, spes mea: præcédet vos in Galilǽam.\nScimus Christum surrexísse a mórtuis vere: tu nobis, victor Rex, miserére. Amen. Allelúja.\nSequentia dicitur usque ad Sabbatum in Albis inclusive.",
+        "stanzas": [
+          {
+            "id": "PASCH.SEQ.1",
+            "latin": "Víctimæ pascháli laudes ímmolent Christiáni.",
+            "pt": "Ofereçam os cristãos louvores à Vítima pascal.",
+            "renderAllowed": false
+          },
+          {
+            "id": "PASCH.SEQ.2",
+            "latin": "Agnus rédemit oves: Christus ínnocens Patri reconciliávit peccatóres.",
+            "pt": "O Cordeiro remiu as ovelhas; Cristo inocente reconciliou os pecadores com o Pai.",
+            "renderAllowed": false
+          },
+          {
+            "id": "PASCH.SEQ.3",
+            "latin": "Mors et vita duéllo conflixére mirándo: dux vitæ mórtuus regnat vivus.",
+            "pt": "A morte e a vida combateram num duelo admirável; o Príncipe da vida, morto, reina vivo.",
+            "renderAllowed": false
+          },
+          {
+            "id": "PASCH.SEQ.4",
+            "latin": "Dic nobis, María, quid vidísti in via?",
+            "pt": "Dizei-nos, Maria, que vistes no caminho?",
+            "renderAllowed": false
+          },
+          {
+            "id": "PASCH.SEQ.5",
+            "latin": "Sepúlcrum Christi vivéntis et glóriam vidi resurgéntis.",
+            "pt": "Vi o sepulcro de Cristo vivo e a glória do Ressuscitado,",
+            "renderAllowed": false
+          },
+          {
+            "id": "PASCH.SEQ.6",
+            "latin": "Angélicos testes, sudárium et vestes.",
+            "pt": "Os Anjos por testemunhas, o sudário e as vestes.",
+            "renderAllowed": false
+          },
+          {
+            "id": "PASCH.SEQ.7",
+            "latin": "Surréxit Christus, spes mea: præcédet vos in Galilǽam.",
+            "pt": "Ressuscitou Cristo, minha esperança; preceder-vos-á na Galileia.",
+            "renderAllowed": false
+          },
+          {
+            "id": "PASCH.SEQ.8",
+            "latin": "Scimus Christum surrexísse a mórtuis vere: tu nobis, victor Rex, miserére. Amen. Allelúja.",
+            "pt": "Sabemos que Cristo verdadeiramente ressuscitou dos mortos; Vós, Rei vencedor, tende piedade de nós. Ámen. Aleluia.",
+            "renderAllowed": false
+          }
+        ],
+        "rubric": {
+          "latin": "Sequentia dicitur usque ad Sabbatum in Albis inclusive.",
+          "pt": "A sequência diz-se até ao Sábado in Albis inclusive.",
+          "spoken": false
+        }
+      },
+      "flags": {
+        "gloria": true,
+        "credo": true,
+        "sequence": true,
+        "canon": "EASTER_DAY",
+        "dismissal": "DOUBLE_ALLELUIA",
+        "chantType": "GRADUAL_ALLELUIA",
+        "nativeResolved": false
+      },
+      "holds": [
+        "Date resolution and commemorations unqualified.",
+        "Historical text retained separately; source controls and reference labels not spoken.",
+        "Portuguese historical Gradual has extra initial Alleluia absent from Latin; excluded from draft. Epistle endpoint retained from liturgical text, not expanded to entire modern Bible verse."
+      ]
+    },
+    {
+      "date": "2027-04-03",
+      "sourcePath": "Tempora/Pasc0-6",
+      "sourcePins": [
+        {
+          "path": "web/www/missa/Latin/Tempora/Pasc0-6.txt",
+          "ref": "1766e470e44d124eca3079e84709862ee8dfc7e0",
+          "blob": "c7681a9a47ea399c6bfe3cdb75af64c6ce6dd59c"
+        },
+        {
+          "path": "web/www/missa/Portugues/Tempora/Pasc0-6.txt",
+          "ref": "1766e470e44d124eca3079e84709862ee8dfc7e0",
+          "blob": "e60e49308bf909d40b911f0d0a75b5bc113d2f48"
+        }
+      ],
+      "records": [
+        {
+          "section": "Introitus",
+          "latin": "!Ps 104:43.\nv. Edúxit Dóminus pópulum suum in exsultatióne, allelúja: et eléctos suos in lætítia, allelúja, allelúja.\n!Ps 104:1\nConfitémini Dómino et invocáte nomen ejus: annuntiáte inter gentes ópera ejus.\n&Gloria\nv. Edúxit Dóminus pópulum suum in exsultatióne, allelúja: et eléctos suos in lætítia, allelúja, allelúja.",
+          "historicalPortuguese": "!Sl 104:43\nv. O Senhor fez sair o seu povo no meio de transportes de alegria, aleluia: e os seus escolhidos com grande júbilo, aleluia, aleluia.\n!Sl 104:1\nv. Louvai o Senhor e aclamai o seu santo nome; anunciai as suas obras a todos os povos.\n&Gloria\nv. O Senhor fez sair o seu povo no meio de transportes de alegria, aleluia: e os seus escolhidos com grande júbilo, aleluia, aleluia.",
+          "ptDraft": "O Senhor fez sair o seu povo em exultação, aleluia, e os seus eleitos em alegria, aleluia, aleluia.\nLouvai o Senhor e invocai o seu nome; anunciai entre as nações as suas obras.\nGlória ao Pai, e ao Filho, e ao Espírito Santo. Como era no princípio, agora e sempre, e por todos os séculos dos séculos. Ámen.\nO Senhor fez sair o seu povo em exultação, aleluia, e os seus eleitos em alegria, aleluia, aleluia.",
+          "conclusion": null,
+          "chant": null,
+          "renderAllowed": false,
+          "status": "UNAPPROVED_LATIN_DERIVED_DRAFT"
+        },
+        {
+          "section": "Oratio",
+          "latin": "Concéde, quǽsumus, omnípotens Deus: ut, qui festa paschália venerándo égimus, per hæc contíngere ad gáudia ætérna mereámur.\n$Per Dominum",
+          "historicalPortuguese": "Havendo celebrado religiosamente as festas pascais, ó Deus omnipotente, Vos suplicamos, concedei-nos a graça de alcançarmos, por virtude delas, os gozos eternos.\n$Per Dominum",
+          "ptDraft": "Concedei, Vos suplicamos, ó Deus omnipotente, que nós, que celebrámos com veneração as festas pascais, mereçamos por elas chegar às alegrias eternas.",
+          "conclusion": {
+            "bodyLatin": "Concéde, quǽsumus, omnípotens Deus: ut, qui festa paschália venerándo égimus, per hæc contíngere ad gáudia ætérna mereámur.",
+            "macro": "$Per Dominum",
+            "pt": "Por Nosso Senhor Jesus Cristo, vosso Filho, que convosco vive e reina na unidade do Espírito Santo, Deus, por todos os séculos dos séculos.",
+            "amen": "Ámen.",
+            "audibleTailHeld": false
+          },
+          "chant": null,
+          "renderAllowed": false,
+          "status": "UNAPPROVED_LATIN_DERIVED_DRAFT"
+        },
+        {
+          "section": "Lectio",
+          "latin": "Léctio Epístolæ beáti Petri Apóstoli\n!1 Pet 2:1-10\nCaríssimi: Deponéntes ígitur omnem malítiam, et omnem dolum, et simulatiónes, et invídias, et omnes detractiónes, sicut modo géniti infántes, rationábile, sine dolo lac concupíscite: ut in eo crescátis in salútem: si tamen gustástis, quóniam dulcis est Dóminus. Ad quem accedéntes lápidem vivum, ab homínibus quidem reprobátum, a Deo autem eléctum et honorificátum: et ipsi tamquam lápides vivi superædificámini, domus spirituális, sacerdótium sanctum, offérre spirituáles hóstias, acceptábiles Deo per Jesum Christum. Propter quod cóntinet Scriptúra: Ecce, pono in Sion lápidem summum angulárem, eléctum, pretiósum: et qui credíderit in eum, non confundátur. Vobis ígitur honor credéntibus: non credéntibus autem lapis, quem reprobavérunt ædificántes, hic factus est in caput ánguli, et lapis offensiónis, et petra scándali his, qui offéndunt verbo, nec credunt in quo et pósiti sunt. Vos autem genus eléctum, regále sacerdótium, gens sancta, pópulus acquisitiónis: ut virtútes annuntiétis ejus, qui de ténebris vos vocávit in admirábile lumen suum. Qui aliquándo non pópulus, nunc autem pópulus Dei: qui non consecúti misericórdiam, nunc autem misericórdiam consecúti.",
+          "historicalPortuguese": "Lição da Ep.ª do B. Ap.º Pedro.\n!1 Pe 2:1-10\nv. Caríssimos: despojando-vos de toda a malícia, engano, dissimulações, invejas e murmurações, desejai, como crianças recém-nascidas, o leite espiritual e sem mistura, a fim de que por meio dele possais crescer na salvação, se é que já sentistes o gozo da bondade do Senhor. Aproximai-vos do Senhor, que é a pedra viva, desprezada pelos homens, mas escolhida e honrada por Deus. E vós, também, oferecei-vos como pedras vivas com que se edifique uma casa espiritual para um sacerdócio santo, para oferecer sacrifícios espirituais agradáveis a Deus, por Jesus Cristo. Porquanto, diz a Escritura: «Eis que ponho em Sião uma pedra angular, escolhida e preciosa: e quem acreditar nela não será confundido». Esta pedra será uma fonte de glória para vós, crentes; porém, para aqueles que não crêem, esta pedra (que foi rejeitada pelos edificadores e se tornou na pedra angular) será uma pedra de tropeço e um rochedo de escândalo para aqueles que contrariam a palavra de Deus e não crêem naquilo para que haviam sido preparados. Contudo, vós constituireis uma raça escolhida, um sacerdócio real, uma nação santa e um povo do seu património, para anunciardes as perfeições d’Aquele que vos chamou das trevas à sua luz admirável: vós, que outrora não éreis o seu povo, mas que o sois agora; vós, que outrora não havíeis alcançado misericórdia, mas a alcançastes agora.",
+          "ptDraft": "Lição da Epístola do bem-aventurado Apóstolo São Pedro.\nCaríssimos: Depostas, pois, toda a malícia e toda a fraude, as dissimulações, as invejas e todas as maledicências, desejai, como crianças recém-nascidas, o leite espiritual sem dolo, para que por ele cresçais para a salvação, se é que provastes que o Senhor é doce. Aproximando-vos d'Ele, pedra viva, rejeitada pelos homens, mas eleita e honrada por Deus, sede também edificados, como pedras vivas, em casa espiritual, sacerdócio santo, para oferecerdes hóstias espirituais, aceitáveis a Deus por Jesus Cristo. Pelo que diz a Escritura: Eis que ponho em Sião uma pedra angular, eleita, preciosa; e quem nela crer não será confundido. Para vós, pois, que credes, é a honra; para os que não crêem, a pedra que os construtores rejeitaram tornou-se a pedra angular, e pedra de tropeço e rochedo de escândalo para aqueles que tropeçam na palavra e não crêem, para o que também foram destinados. Vós, porém, sois geração eleita, sacerdócio real, nação santa, povo adquirido, para que anuncieis as virtudes d'Aquele que vos chamou das trevas para a sua luz admirável. Vós, que outrora não éreis povo, agora sois povo de Deus; vós, que não tínheis alcançado misericórdia, agora alcançastes misericórdia.",
+          "conclusion": null,
+          "chant": null,
+          "renderAllowed": false,
+          "status": "UNAPPROVED_LATIN_DERIVED_DRAFT"
+        },
+        {
+          "section": "Graduale",
+          "latin": "Allelúja, allelúja.\n!Ps 117:24\nHæc dies, quam fecit Dóminus: exsultémus et lætémur in ea. Allelúja.\n!Ps 112:1\nLaudáte, púeri, Dóminum, laudáte nomen Dómini.\n\n! Ab hoc die usque ad Sabbatum Quatuor Temporum Pentecostes inclusive, in omnibus Missis, non dicitur Graduale sed quatuor Allelúja cum duobus Versibus, ordine infrascripto; in Missa tamen Rogationum, in Vigilia Pentecostes et post quamlibet Lectionem in Sabbato Quatuor Temporum ejusdem, unum Allelúja dicitur cum unico Versu.",
+          "historicalPortuguese": "Aleluia, aleluia\n!Sl 117:24\nEis o dia que o Senhor fez: exultemos e alegremo-nos nele. Aleluia.\n!Sl 112:1\nv. Louvai, ó meninos, o Senhor: louvai o nome do Senhor.",
+          "ptDraft": "Aleluia, aleluia.\nEste é o dia que fez o Senhor; exultemos e alegremo-nos nele. Aleluia.\nLouvai, ó servos, o Senhor; louvai o nome do Senhor.",
+          "conclusion": null,
+          "chant": {
+            "parts": [
+              {
+                "kind": "ALLELUIA_1",
+                "latin": "Allelúja, allelúja.\n!Ps 117:24\nHæc dies, quam fecit Dóminus: exsultémus et lætémur in ea. Allelúja.",
+                "pt": "Aleluia, aleluia.\nEste é o dia que fez o Senhor; exultemos e alegremo-nos nele. Aleluia."
+              },
+              {
+                "kind": "ALLELUIA_2",
+                "latin": "!Ps 112:1\nLaudáte, púeri, Dóminum, laudáte nomen Dómini.",
+                "pt": "Louvai, ó servos, o Senhor; louvai o nome do Senhor."
+              }
+            ],
+            "rubric": "! Ab hoc die usque ad Sabbatum Quatuor Temporum Pentecostes inclusive, in omnibus Missis, non dicitur Graduale sed quatuor Allelúja cum duobus Versibus, ordine infrascripto; in Missa tamen Rogationum, in Vigilia Pentecostes et post quamlibet Lectionem in Sabbato Quatuor Temporum ejusdem, unum Allelúja dicitur cum unico Versu.",
+            "rubricSpoken": false
+          },
+          "renderAllowed": false,
+          "status": "UNAPPROVED_LATIN_DERIVED_DRAFT"
+        },
+        {
+          "section": "Evangelium",
+          "latin": "Sequéntia ++ sancti Evangélii secúndum Joánnem.\n!Joannes 20:1-9\nIn illo témpore: Una sábbati, María Magdaléne venit mane, cum adhuc ténebræ essent, ad monuméntum: et vidit lápidem sublátum a monuménto. Cucúrrit ergo, et venit ad Simónem Petrum, et ad álium discípulum, quem amábat Jesus, et dicit illis: Tulérunt Dóminum de monuménto, et nescímus, ubi posuérunt eum. Exiit ergo Petrus et ille álius discípulus, et venérunt ad monuméntum. Currébant autem duo simul, et ille álius discípulus præcucúrrit cítius Petro, et venit primus ad monuméntum. Et cum se inclinásset, vidit pósita linteámina, non tamen introívit. Venit ergo Simon Petrus sequens eum, et introívit in monuméntum, et vidit linteámina pósita, et sudárium, quod fúerat super caput ejus, non cum linteamínibus pósitum, sed separátim involútum in unum locum. Tunc ergo introívit et ille discípulus, qui vénerat primus ad monuméntum: et vidit et crédidit: nondum enim sciébant Scriptúram, quia oportébat eum a mórtuis resúrgere.",
+          "historicalPortuguese": "Continuação ++ do santo Evangelho segundo S. João.\n!Jo 20:1-9\nv. Naquele tempo, no primeiro dia da semana, sendo de madrugada e ainda com escuridão, Maria Madalena veio ao sepulcro e viu que a pedra estava tirada. Logo, a correr, veio ter com Simão-Pedro e com o outro discípulo, que o Senhor preferia, e disse-lhes: «Tiraram do sepulcro o Senhor e não sabemos onde O puseram». Pedro saiu com o outro discípulo, indo a correr ao sepulcro. Corriam os dois ao mesmo tempo, mas o outro discípulo corria mais veloz do que Pedro, chegando primeiro ao sepulcro. Inclinando-se ele, então, para dentro, viu Ia os lençóis no chão; todavia não entrou. Veio depois Simão-Pedro, que o seguia, o qual entrou no sepulcro e viu lá os lençóis no chão e o sudário, que havia sido colocado em cima da sua cabeça, o qual estava separado dos lençóis, em outro lugar. Depois entrou também o outro discípulo, que havia chegado primeiro ao sepulcro, e viu e acreditou: pois não sabiam ainda que, segundo a Escritura, Ele devia ressuscitar dos mortos.",
+          "ptDraft": "Continuação ✠ do santo Evangelho segundo São João.\nNaquele tempo, no primeiro dia da semana, Maria Madalena veio de manhã ao sepulcro, quando ainda estava escuro, e viu a pedra removida do sepulcro. Correu, pois, e veio ter com Simão Pedro e com o outro discípulo que Jesus amava, e disse-lhes: Tiraram o Senhor do sepulcro e não sabemos onde O puseram. Saiu então Pedro com o outro discípulo, e vieram ao sepulcro. Corriam ambos juntos, mas o outro discípulo correu mais depressa do que Pedro e chegou primeiro ao sepulcro. E, inclinando-se, viu os lençóis depostos, mas não entrou. Veio, pois, Simão Pedro, que o seguia, e entrou no sepulcro; viu os lençóis depostos e o sudário, que estivera sobre a sua cabeça, não colocado com os lençóis, mas enrolado separadamente num lugar. Então entrou também o outro discípulo, que chegara primeiro ao sepulcro; e viu e acreditou, porque ainda não conheciam a Escritura, segundo a qual era necessário que Ele ressuscitasse dos mortos.",
+          "conclusion": null,
+          "chant": null,
+          "renderAllowed": false,
+          "status": "UNAPPROVED_LATIN_DERIVED_DRAFT"
+        },
+        {
+          "section": "Offertorium",
+          "latin": "!Ps 7:26-27\nBenedíctus, qui venit in nómine Dómini: benedíximus vobis de domo Dómini: Deus Dóminus, et illúxit nobis, allelúja, allelúja.",
+          "historicalPortuguese": "!Sl 117:26-27\nv. Bendito seja aquele que vem em nome do Senhor. Do íntimo da casa do Senhor Vos bendizemos. O Senhor é verdadeiramente Deus e fez brilhar diante de nós a sua luz, aleluia, aleluia.",
+          "ptDraft": "Bendito Aquele que vem em nome do Senhor; abençoámos-vos da casa do Senhor; o Senhor é Deus e iluminou-nos, aleluia, aleluia.",
+          "conclusion": null,
+          "chant": null,
+          "renderAllowed": false,
+          "status": "UNAPPROVED_LATIN_DERIVED_DRAFT"
+        },
+        {
+          "section": "Secreta",
+          "latin": "Concéde, quǽsumus, Dómine, semper nos per hæc mystéria paschália gratulári: ut contínua nostræ reparatiónis operátio perpétuæ nobis fiat causa lætítiæ.\n$Per Dominum",
+          "historicalPortuguese": "Fazei, Senhor, Vos suplicamos, que nos alegremos sempre com estes mystérios pascais, a fim de que os trabalhos da nossa reparação sejam causa perpétua da nossa alegria.\n$Per Dominum",
+          "ptDraft": "Concedei, Vos suplicamos, Senhor, que sempre nos alegremos por estes mistérios pascais, para que a operação contínua da nossa reparação seja para nós causa de perpétua alegria.",
+          "conclusion": {
+            "bodyLatin": "Concéde, quǽsumus, Dómine, semper nos per hæc mystéria paschália gratulári: ut contínua nostræ reparatiónis operátio perpétuæ nobis fiat causa lætítiæ.",
+            "macro": "$Per Dominum",
+            "pt": "Por Nosso Senhor Jesus Cristo, vosso Filho, que convosco vive e reina na unidade do Espírito Santo, Deus, por todos os séculos dos séculos.",
+            "amen": "Ámen.",
+            "audibleTailHeld": true
+          },
+          "chant": null,
+          "renderAllowed": false,
+          "status": "UNAPPROVED_LATIN_DERIVED_DRAFT"
+        },
+        {
+          "section": "Communio",
+          "latin": "!Gal 3:27\nOmnes, qui in Christo baptizáti estis, Christum induístis, allelúja.",
+          "historicalPortuguese": "!Gl 3:27\nv. Vós todos, baptizados no nome de Cristo, fostes revestidos de Cristo, aleluia.",
+          "ptDraft": "Todos vós que fostes baptizados em Cristo vos revestistes de Cristo, aleluia.",
+          "conclusion": null,
+          "chant": null,
+          "renderAllowed": false,
+          "status": "UNAPPROVED_LATIN_DERIVED_DRAFT"
+        },
+        {
+          "section": "Postcommunio",
+          "latin": "Redemptiónis nostræ múnere vegetáti, quǽsumus, Dómine: ut, hoc perpétuæ salútis auxílio, fides semper vera profíciat.\n$Per Dominum",
+          "historicalPortuguese": "Estando nós fortalecidos com a graça da nossa redenção, Vos suplicamos, Senhor, que este auxílio da salvação eterna aumente em nós sempre o dom da verdadeira fé.\n$Per Dominum",
+          "ptDraft": "Fortalecidos pelo dom da nossa redenção, Vos suplicamos, Senhor, que por este auxílio da salvação perpétua progrida sempre a verdadeira fé.",
+          "conclusion": {
+            "bodyLatin": "Redemptiónis nostræ múnere vegetáti, quǽsumus, Dómine: ut, hoc perpétuæ salútis auxílio, fides semper vera profíciat.",
+            "macro": "$Per Dominum",
+            "pt": "Por Nosso Senhor Jesus Cristo, vosso Filho, que convosco vive e reina na unidade do Espírito Santo, Deus, por todos os séculos dos séculos.",
+            "amen": "Ámen.",
+            "audibleTailHeld": false
+          },
+          "chant": null,
+          "renderAllowed": false,
+          "status": "UNAPPROVED_LATIN_DERIVED_DRAFT"
+        }
+      ],
+      "preface": {
+        "slot": "PREFACE",
+        "key": "preface",
+        "latin": "Paschalis\n℣. Vere dignum et justum est, æquum et salutáre: Te quidem, Dómine, omni témpore, sed in hac potíssimum die gloriósius prædicáre, cum Pascha nostrum immolátus est Christus. Ipse enim verus est Agnus, qui ábstulit peccáta mundi. Qui mortem nostram moriéndo destrúxit et vitam resurgéndo reparávit. Et ídeo cum Angelis et Archángelis, cum Thronis et Dominatiónibus cumque omni milítia cœléstis exércitus hymnum glóriæ tuæ cánimus, sine fine dicéntes:",
+        "pt": "É verdadeiramente digno e justo, equitativo e salutar celebrar-Vos, Senhor, em todo o tempo, mas mais gloriosamente neste dia sobretudo, em que Cristo, nossa Páscoa, foi imolado. Porque Ele é o verdadeiro Cordeiro, que tirou os pecados do mundo; que, morrendo, destruiu a nossa morte e, ressuscitando, restaurou a vida. Por isso, com os Anjos e Arcanjos, com os Tronos e Dominações e com toda a milícia do exército celeste, cantamos o hino da vossa glória, dizendo sem fim:",
+        "conclusion": null,
+        "parts": null,
+        "renderAllowed": false,
+        "status": "UNAPPROVED_LATIN_DERIVED_DRAFT"
+      },
+      "sequence": {
+        "raw": "Víctimæ pascháli laudes ímmolent Christiáni.\nAgnus rédemit oves: Christus ínnocens Patri reconciliávit peccatóres.\nMors et vita duéllo conflixére mirándo: dux vitæ mórtuus regnat vivus.\nDic nobis, María, quid vidísti in via?\nSepúlcrum Christi vivéntis et glóriam vidi resurgéntis.\nAngélicos testes, sudárium et vestes.\nSurréxit Christus, spes mea: præcédet vos in Galilǽam.\nScimus Christum surrexísse a mórtuis vere: tu nobis, victor Rex, miserére. Amen. Allelúja.\nSequentia dicitur usque ad Sabbatum in Albis inclusive.",
+        "stanzas": [
+          {
+            "id": "PASCH.SEQ.1",
+            "latin": "Víctimæ pascháli laudes ímmolent Christiáni.",
+            "pt": "Ofereçam os cristãos louvores à Vítima pascal.",
+            "renderAllowed": false
+          },
+          {
+            "id": "PASCH.SEQ.2",
+            "latin": "Agnus rédemit oves: Christus ínnocens Patri reconciliávit peccatóres.",
+            "pt": "O Cordeiro remiu as ovelhas; Cristo inocente reconciliou os pecadores com o Pai.",
+            "renderAllowed": false
+          },
+          {
+            "id": "PASCH.SEQ.3",
+            "latin": "Mors et vita duéllo conflixére mirándo: dux vitæ mórtuus regnat vivus.",
+            "pt": "A morte e a vida combateram num duelo admirável; o Príncipe da vida, morto, reina vivo.",
+            "renderAllowed": false
+          },
+          {
+            "id": "PASCH.SEQ.4",
+            "latin": "Dic nobis, María, quid vidísti in via?",
+            "pt": "Dizei-nos, Maria, que vistes no caminho?",
+            "renderAllowed": false
+          },
+          {
+            "id": "PASCH.SEQ.5",
+            "latin": "Sepúlcrum Christi vivéntis et glóriam vidi resurgéntis.",
+            "pt": "Vi o sepulcro de Cristo vivo e a glória do Ressuscitado,",
+            "renderAllowed": false
+          },
+          {
+            "id": "PASCH.SEQ.6",
+            "latin": "Angélicos testes, sudárium et vestes.",
+            "pt": "Os Anjos por testemunhas, o sudário e as vestes.",
+            "renderAllowed": false
+          },
+          {
+            "id": "PASCH.SEQ.7",
+            "latin": "Surréxit Christus, spes mea: præcédet vos in Galilǽam.",
+            "pt": "Ressuscitou Cristo, minha esperança; preceder-vos-á na Galileia.",
+            "renderAllowed": false
+          },
+          {
+            "id": "PASCH.SEQ.8",
+            "latin": "Scimus Christum surrexísse a mórtuis vere: tu nobis, victor Rex, miserére. Amen. Allelúja.",
+            "pt": "Sabemos que Cristo verdadeiramente ressuscitou dos mortos; Vós, Rei vencedor, tende piedade de nós. Ámen. Aleluia.",
+            "renderAllowed": false
+          }
+        ],
+        "rubric": {
+          "latin": "Sequentia dicitur usque ad Sabbatum in Albis inclusive.",
+          "pt": "A sequência diz-se até ao Sábado in Albis inclusive.",
+          "spoken": false
+        }
+      },
+      "flags": {
+        "gloria": true,
+        "credo": true,
+        "sequence": true,
+        "canon": "EASTER_DAY",
+        "dismissal": "DOUBLE_ALLELUIA",
+        "chantType": "DOUBLE_ALLELUIA",
+        "nativeResolved": false
+      },
+      "holds": [
+        "Date resolution and commemorations unqualified.",
+        "Historical text retained separately; source controls and reference labels not spoken.",
+        "Offertory source citation Ps 7:26-27 conflicts with Portuguese Sl 117:26-27 and text; proposed Ps 117:26-27, not installed. Saturday source heading Graduale contains two Alleluia verses rather than Gradual. Second verse following final Alleluia pattern retained exactly."
+      ]
+    }
+  ],
+  "canon": [
+    {
+      "key": "COMMUNICANTES_EASTER",
+      "rows": [
+        {
+          "cueId": "AO.SM.C0157",
+          "latin": "Communicántes, et diem sacratíssimum celebrántes Resurrectiónis Dómini nostri Jesu Christi secúndum carnem: sed et memóriam venerántes, in primis gloriósæ semper Vírginis Maríæ, Genetrícis ejúsdem Dei et Dómini nostri",
+          "pt": "Unidos na mesma comunhão e celebrando o dia sacratíssimo da ressurreição de Nosso Senhor Jesus Cristo segundo a carne, e venerando a memória, em primeiro lugar, da gloriosa sempre Virgem Maria, Mãe do mesmo Deus e Senhor nosso",
+          "renderAllowed": false
+        },
+        {
+          "cueId": "AO.SM.C0158",
+          "latin": "Iesu Christi:",
+          "pt": "Jesus Cristo:",
+          "renderAllowed": false
+        },
+        {
+          "cueId": "AO.SM.C0159",
+          "latin": "sed et beati Ioseph, eiusdem Virginis Sponsi, et beatórum Apostolórum ac Mártyrum tuórum, Petri et Pauli, Andréæ, Iacóbi, Ioánnis, Thomæ, Iacóbi, Philíppi, Bartholomaei, Matthaei, Simónis et Thaddaei: Lini, Cleti, Cleméntis, Xysti, Cornélii, Cypriáni, Lauréntii, Chrysógoni, Ioánnis et Pauli, Cosmæ et Damiáni: et ómnium Sanctórum tuórum; quorum méritis precibúsque concédas, ut in ómnibus protectiónis tuæ muniámur auxílio.",
+          "pt": "e também do bem-aventurado José, esposo da mesma Virgem, e dos vossos bem-aventurados Apóstolos e Mártires: Pedro e Paulo, André, Tiago, João, Tomé, Tiago, Filipe, Bartolomeu, Mateus, Simão e Tadeu; Lino, Cleto, Clemente, Xisto, Cornélio, Cipriano, Lourenço, Crisógono, João e Paulo, Cosme e Damião, e de todos os vossos Santos; concedei que, pelos seus méritos e preces, sejamos em tudo amparados pelo auxílio da vossa protecção.",
+          "renderAllowed": false
+        },
+        {
+          "cueId": "AO.SM.C0160",
+          "latin": "Per eúndem Christum, Dóminum nostrum. Amen.",
+          "pt": "Pelo mesmo Cristo, Nosso Senhor. Ámen.",
+          "renderAllowed": false
+        }
+      ],
+      "status": "PRIOR_DRAFT_REUSE_NATIVE_MATCH_PENDING"
+    },
+    {
+      "key": "HANC_IGITUR_REGENERATED",
+      "rows": [
+        {
+          "cueId": "AO.SM.C0161",
+          "latin": "Hanc igitur oblatiónem servitutis nostræ, sed et cunctae famíliæ tuæ, quaesumus, Dómine, ut placátus accípias: quam tibi offérimus pro his quoque, quos regeneráre dignatus es ex aqua et Spíritu Sancto, tríbuens eis remissiónem omnium peccatórum, diésque nostros in tua pace dispónas, atque ab ætérna damnatióne nos éripi, et in electórum tuórum iúbeas grege numerári.",
+          "pt": "Esta oblação da nossa servidão e de toda a vossa família, Vos suplicamos, Senhor, que benignamente aceiteis, a qual Vos oferecemos também por aqueles que Vos dignastes regenerar pela água e pelo Espírito Santo, concedendo-lhes a remissão de todos os pecados; ordenai os nossos dias na vossa paz, livrai-nos da condenação eterna e mandai que sejamos contados no número dos vossos eleitos.",
+          "renderAllowed": false
+        },
+        {
+          "cueId": "AO.SM.C0162",
+          "latin": "Per Christum, Dóminum nostrum. Amen.",
+          "pt": "Por Cristo, Nosso Senhor. Ámen.",
+          "renderAllowed": false
+        }
+      ],
+      "status": "PRIOR_DRAFT_REUSE_NATIVE_MATCH_PENDING"
+    },
+    {
+      "key": "DISMISSAL_PASCHAL",
+      "rows": [
+        {
+          "cueId": "AO.SM.C0259",
+          "latin": "℣. Ite, Missa est, allelúja, allelúja.",
+          "pt": "Ide, a Missa terminou. Aleluia, aleluia.",
+          "renderAllowed": false
+        },
+        {
+          "cueId": "AO.SM.C0260",
+          "latin": "℟. Deo grátias, allelúja, allelúja.",
+          "pt": "Graças a Deus. Aleluia, aleluia.",
+          "renderAllowed": false
+        }
+      ],
+      "status": "PRIOR_DRAFT_REUSE_NATIVE_MATCH_PENDING"
+    }
+  ],
+  "holds": [
+    "No projected native Proper files for April 1–3 on stabilization HEAD 4dc9aed866a0a45c3568bc2dc23b30d6a1e55afd; direct pinned source recovery used instead.",
+    "All drafts require independent printed Missal and Scripture collation, rights clearance and exact native binding. Inherited Preface and Sequence candidates come from preceding review, not fresh resolver output."
+  ]
+}
