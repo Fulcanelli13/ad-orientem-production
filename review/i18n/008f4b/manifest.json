@@ -1,0 +1,71 @@
+{
+  "phase": "008F4B",
+  "productionApproved": false,
+  "baselineSha256": "47bbff8774b7ba04d0cbd4720f84810a5af39241549540d13f6fb013da044b17",
+  "candidate": {
+    "name": "Ad-Orientem-AO-I18N-008F4B-review.zip",
+    "sha256": "97c3e3e9e5572f2f2fec461b4a7cce845873762ce10149a863239fb8ca85c00c",
+    "bytes": 43960049
+  },
+  "kit": {
+    "name": "AO-I18N-008F4B-good-friday-continuity-kit.zip",
+    "sha256": "5e586df0fcfaa1ba8bdf7df3ff29f363a65c3a8902c2194a6d50a3e6f3dd4312",
+    "bytes": 10729
+  },
+  "coverage": {
+    "openingPositions": 12,
+    "johnTextTurns": 100,
+    "johnDeathPause": 1,
+    "completionBoundary": 1,
+    "totalPositions": 114,
+    "manualPauses": 3,
+    "editorialFlags": 6
+  },
+  "qualification": {
+    "nodeVersion": "22.16.0",
+    "modelChecks": 11331,
+    "integrityAndUIChecks": 1029,
+    "sequenceTotal": 12360,
+    "scenarios": 4,
+    "stateVisits": 456,
+    "openingRegression": 1729,
+    "sourceChecks": 416,
+    "totalAssertionsIncludingRegressionAndSourceChecks": 14505,
+    "failed": 0,
+    "offlineInventory": 501,
+    "browserAssertions": 0,
+    "browser": "ERR_BLOCKED_BY_ADMINISTRATOR before local navigation",
+    "sourceWitnesses": {
+      "la": {
+        "sha": "42304b04375b189a573eba0dc0dd1cfc985864a0",
+        "utf8Bytes": 44751,
+        "exactGitBlobHash": true,
+        "spanAndTextChecks": 201
+      },
+      "pl": {
+        "sha": "c81f650af48062bed979c1f6f7e59cdd7e0e70c3",
+        "utf8Bytes": 40864,
+        "exactGitBlobHash": true,
+        "spanAndTextChecks": 215
+      }
+    },
+    "sourceQualificationScope": "Actual GitHub-returned witness strings re-encoded in connector, independently checked Git SHA-1 and retained ledger spans; actual browser file import untested; Node exercises wrong-file rejection and model readiness fixtures.",
+    "serviceWorkerRuntime": "not executed",
+    "resolver": "not executed",
+    "archiveZipIntegrity": "passed"
+  },
+  "archive": {
+    "unchanged": 554,
+    "modified": 2,
+    "added": 2,
+    "removed": 0,
+    "hashes": {
+      "offline-worker.js": "9ab665c2936894021db27dbba013b0f3c146e908c09d2c8700d4f3981fedf664",
+      "good-friday-opening.html": "a51caf6847d7dc632393817f9e34ca02227aeaca99d3e31eab47419aa1fda4b3",
+      "src/pray/good-friday-sequence.mjs": "775183fa40cad5b13f92295c4011dd188fee3e1bb905429f74fe45b5399c060b",
+      "src/pray/good-friday-sequence-ui.mjs": "1ecec1adc2c9d3ccf38f2b852ba60800e7dc13a5c87d4ee5eeea0171c5260f9d"
+    }
+  },
+  "scope": "Same-document opening and John review; preserves mode, form and cursor, validates local sources, invalidates progress when files replaced, explicitly confirms final-turn review completion. No source bytes bundled or stored. Completion boundary placeholder only, not solemn intercessions implementation. Page reload resets session. Native engines and separate Passion reader unchanged. Rights, independent linguistic approval, six John editorial flags, 1962 edition resolver, live Schola, service worker runtime and browser qualification outstanding. GitHub manifest only, patch and replay tests in kit.",
+  "next": "008F4C: solemn intercessions, exact prayer order, invitations, Flectamus genua and Levate, special rubrics, manual posture transitions and conditional edition verification."
+}
