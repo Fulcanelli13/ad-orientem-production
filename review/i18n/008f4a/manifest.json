@@ -1,0 +1,66 @@
+{
+  "phase": "008F4A",
+  "productionApproved": false,
+  "baselineSha256": "158d089a819a6212e58b010932fb75f06d8cf1e216ec226d370231ea121ccff1",
+  "candidate": {
+    "name": "Ad-Orientem-AO-I18N-008F4A-review.zip",
+    "sha256": "47bbff8774b7ba04d0cbd4720f84810a5af39241549540d13f6fb013da044b17",
+    "bytes": 43982344
+  },
+  "kit": {
+    "name": "AO-I18N-008F4A-good-friday-opening-kit.zip",
+    "sha256": "fe831bce3a3adc7bdf7bc19685764d8fc0c94e366ca47354d6bee187afec74d3",
+    "bytes": 14186
+  },
+  "source": {
+    "latinBlob": "42304b04375b189a573eba0dc0dd1cfc985864a0",
+    "path": "Tempora/Quad6-5r.txt",
+    "lines": [
+      11,
+      75
+    ],
+    "editionVerified": false
+  },
+  "coverage": {
+    "reviewPositions": 12,
+    "lessons": [
+      "Osee 6:1–6",
+      "Exodus 12:1–11"
+    ],
+    "responsoryVerses": [
+      5,
+      11
+    ],
+    "manualPauses": 2,
+    "formAlternatives": 2,
+    "passionLink": "JN external local-source review"
+  },
+  "qualification": {
+    "nodeVersion": "22.16.0",
+    "modelAndTextChecks": 714,
+    "inventoryAndHookChecks": 1011,
+    "total": 1725,
+    "failed": 0,
+    "offlineInventory": 499,
+    "browser": "not executed",
+    "serviceWorkerRuntime": "not executed",
+    "resolver": "not executed",
+    "archiveZipIntegrity": "passed"
+  },
+  "archive": {
+    "unchangedFiles": 550,
+    "modified": 2,
+    "added": 4,
+    "removed": 0,
+    "hashes": {
+      "good-friday-opening.html": "2ea48cc6619a2f1c60049144bd705769289949641f9139edeb22e0c695d40201",
+      "src/pray/good-friday-opening-data.mjs": "a0519607eb710052648010e7682d06fbec0e77066b62ecc49faae82536ec6a28",
+      "src/pray/good-friday-opening-ui.mjs": "987d3f2bf64d06c3fc2e49b3e6cbb906bc4519dd75798692921c7c16cf270c14",
+      "src/pray/good-friday-opening.mjs": "199ae438e0b573c862a7ea751daec5dc8eb691c8d811318c0b8bc62b9202b87b",
+      "devotions.html": "14e1ca2908f0abd385c0fc396e807a4491f3f7664b13242ea10a3fbbfc0c3cdd",
+      "offline-worker.js": "1326115f554391d180b0cb39eeac813a3d9834266d160cd83f4c2370b16bd3be"
+    }
+  },
+  "scope": "Separate Polish-gated opening review linked from native Good Friday. Original provisional Polish drafts, manual Latin transcription and normalized role markers. Candidate correction novis to nobis in second prayer and manually expanded Qui tecum. Explicit manual pause states, separate mutually exclusive Passion introductory alternatives. Unknown responsory and Passion-entry faithful posture not inferred. Native cinematic remains unchanged: combined lessons/Passion fixed 8-second scene, timed kneeling at 6 seconds, Vexilla Regis link; opening prostration simplified actors. External John Passion review requires actual local source import; return to native Good Friday rather than preserved opening state. No complete native rite, resolver, actual browser playback, source rights or independent language approval. GitHub manifest only, patch and tests in downloadable kit.",
+  "next": "008F4B: integrate John Passion review with explicit opening-to-Passion continuity, preserve manual death pause and completion gate; then solemn intercessions."
+}
