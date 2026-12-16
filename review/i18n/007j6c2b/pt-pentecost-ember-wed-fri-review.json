@@ -1,0 +1,640 @@
+{
+  "schema": "AO_PT_PENTECOST_EMBER_WED_FRI_REVIEW_V1",
+  "status": "REVIEW_ONLY",
+  "productionApproved": false,
+  "canOpenLiveSession": false,
+  "pins": {
+    "prior": {
+      "ref": "a75a87dfa5b7e4e8c9836bc8a585b184e91a973d",
+      "path": "review/i18n/007j6c2a/pt-pentecost-octave-first-review.json",
+      "blob": "86f1927c998bcbc86191908a40731d7ad38ebd13"
+    }
+  },
+  "days": [
+    {
+      "date": "2027-05-19",
+      "sourcePath": "Tempora/Pasc7-3",
+      "sourcePins": [
+        {
+          "ref": "1766e470e44d124eca3079e84709862ee8dfc7e0",
+          "path": "web/www/missa/Latin/Tempora/Pasc7-3.txt",
+          "blob": "0bbee976f86bca03718fabe918cf43618fdf13a8"
+        },
+        {
+          "ref": "1766e470e44d124eca3079e84709862ee8dfc7e0",
+          "path": "web/www/missa/Portugues/Tempora/Pasc7-3.txt",
+          "blob": "53eedf78ab8e3aa87846b5dedc9da94eac75e65b"
+        }
+      ],
+      "rule": "LectioL1\nno Gloria\nSequentia\nSuffr=Ecclesiæ;Papa;;\nCredo\nPrefatio=Spiritu=hodierna die;",
+      "records": [
+        {
+          "section": "Introitus",
+          "latin": "!Ps 67:8 67:9\nv. Deus, dum egrederéris coram pópulo tuo, iter fáciens eis, hábitans in illis, allelúja: terra mota est, cœli distillavérunt, allelúja, allelúja.\n!Ps. 67:2.\nExsúrgat Deus, et dissipéntur inimíci ejus: et fúgiant, qui odérunt eum, a fácie ejus.\n&Gloria\nv. Deus, dum egrederéris coram pópulo tuo, iter fáciens eis, hábitans in illis, allelúja: terra mota est, cœli distillavérunt, allelúja, allelúja.",
+          "historicalPortuguese": "!Sl 67:8-9\nv. Ó Deus, quando aparecestes perante o vosso povo, aleluia, caminhando e habitando com ele na terra, aleluia: a terra estremeceu e os céus destilaram águas, aleluia, aleluia!\n!Sl 67:2\nErga-se Deus e os seus inimigos sejam dispersos: e os seus perseguidores fujam diante da sua face.\n&Gloria\nv. Ó Deus, quando aparecestes perante o vosso povo, aleluia, caminhando e habitando com ele na terra, aleluia: a terra estremeceu e os céus destilaram águas, aleluia, aleluia!",
+          "ptDraft": "Ó Deus, quando saíeis diante do vosso povo, abrindo-lhe caminho, habitando entre ele, aleluia; a terra tremeu, os céus destilaram, aleluia, aleluia.\nLevante-Se Deus e sejam dispersos os seus inimigos; e fujam da sua face os que O odeiam.\nGlória ao Pai, e ao Filho, e ao Espírito Santo. Como era no princípio, agora e sempre, e por todos os séculos dos séculos. Ámen.\nÓ Deus, quando saíeis diante do vosso povo, abrindo-lhe caminho, habitando entre ele, aleluia; a terra tremeu, os céus destilaram, aleluia, aleluia.",
+          "origin": "LATIN_DERIVED_DRAFT",
+          "edits": [],
+          "conclusion": null,
+          "chant": null,
+          "embeddedGloria": null,
+          "readingResponse": null,
+          "renderAllowed": false
+        },
+        {
+          "section": "OratioL1",
+          "latin": "Præsta, quǽsumus, omnípotens et miséricors Deus: ut Spíritus Sanctus advéniens, templum nos glóriæ suæ dignánter inhabitándo perfíciat.\n$Per Dominum eiusdem",
+          "historicalPortuguese": "Fazei, ó Deus omnipotente e misericordioso, Vos imploramos, que, descendo o Espírito Santo sobre nós, nos torne em suas moradas e em templos dignos da sua glória.\n$Per Dominum eiusdem",
+          "ptDraft": "Concedei, Vos suplicamos, ó Deus omnipotente e misericordioso, que o Espírito Santo, vindo habitar dignamente em nós, nos torne templo da sua glória.",
+          "origin": "LATIN_DERIVED_DRAFT",
+          "edits": [],
+          "conclusion": {
+            "bodyLatin": "Præsta, quǽsumus, omnípotens et miséricors Deus: ut Spíritus Sanctus advéniens, templum nos glóriæ suæ dignánter inhabitándo perfíciat.",
+            "macro": "$Per Dominum eiusdem",
+            "pt": "Por Nosso Senhor Jesus Cristo, vosso Filho, que convosco vive e reina na unidade do mesmo Espírito Santo, Deus, por todos os séculos dos séculos.",
+            "amen": "Ámen.",
+            "audibleTailHeld": false
+          },
+          "chant": null,
+          "embeddedGloria": null,
+          "readingResponse": null,
+          "renderAllowed": false
+        },
+        {
+          "section": "LectioL1",
+          "latin": "Léctio Actuum Apostolórum\n!Act 2:14-21.\nIn diébus illis: Stans Petrus cum úndecim, levávit vocem suam, et locútus est eis: Viri Judǽi, et qui habitátis Jerúsalem univérsi, hoc vobis notum sit, et áuribus percípite verba mea. Non enim, sicut vos æstimátis, hi ébrii sunt, cum sit hora diéi tértia: sed hoc est, quod dictum est per Prophétam Joël: Et erit in novíssimis diébus - dicit Dóminus - effúndam de Spíritu meo super omnem carnem, et prophetábunt fílii vestri et fíliæ vestræ, et júvenes vestri visiónes vidébunt, et senióres vestri sómnia somniábunt. Et quidem super servos meos et super ancíllas meas in diébus illis effúndam de Spíritu meo, et prophetábunt: et dabo prodígia in cœlo sursum et signa in terra deórsum, sánguinem et ignem et vapórem fumi. Sol convertétur in ténebras et luna in sánguinem, antequam véniat dies Dómini magnus et maniféstus. Et erit: omnis, quicúmque invocáverit nomen Dómini, salvus erit. \n$Deo gratias",
+          "historicalPortuguese": "Lição dos Actos dos Apóstolos.\n!Act 2:14-21.\nNaqueles dias, Pedro apresentou-se com os Onze e elevou a voz, dizendo: «Varões judeus e vós todos, habitantes de Jerusalém, aprendei bem isto e escutai atentamente as minhas palavras: Estes homens não estão ébrios, coma pensais, pois é a hora terceira do dia; mas isto que vedes, foi anunciado pelo Profeta Joel: «Acontecerá nos últimos dias, diz o Senhor, que espalharei o meu Espírito sobre toda a carne; vossos filhos e filhas profetizarão; vossos jovens terão visões; e vossos anciãos sonharão. E então, naqueles dias, espalharei o meu Espírito sobre os meus servos e servas, que profetizarão; e praticarei prodígios no alto do céu e sinais cá em baixo, na terra: sangue, fogo, rolos de fumo. O sol se tornará em trevas e a lua em sangue, antes que venha o dia do Senhor, o dia grande e glorioso. Então, todo aquele que invocar o nome do Senhor, será salvo».\n$Deo gratias",
+          "ptDraft": "Lição dos Actos dos Apóstolos.\nNaqueles dias, Pedro apresentou-se com os Onze e elevou a voz, dizendo: «Varões judeus e vós todos, habitantes de Jerusalém, aprendei bem isto e escutai atentamente as minhas palavras: Estes homens não estão ébrios, como pensais, pois é a hora terceira do dia; mas isto que vedes, foi anunciado pelo Profeta Joel: «Acontecerá nos últimos dias, diz o Senhor, que espalharei o meu Espírito sobre toda a carne; vossos filhos e filhas profetizarão; vossos jovens terão visões; e vossos anciãos sonharão. E então, naqueles dias, espalharei o meu Espírito sobre os meus servos e servas, que profetizarão; e praticarei prodígios no alto do céu e sinais cá em baixo, na terra: sangue, fogo, rolos de fumo. O sol se tornará em trevas e a lua em sangue, antes que venha o dia do Senhor, o dia grande e manifesto. Então, todo aquele que invocar o nome do Senhor, será salvo».",
+          "origin": "HISTORICAL_WITNESS_REVIEW",
+          "edits": [
+            {
+              "from": "coma pensais",
+              "to": "como pensais"
+            },
+            {
+              "from": "o dia grande e glorioso",
+              "to": "o dia grande e manifesto"
+            }
+          ],
+          "conclusion": null,
+          "chant": null,
+          "embeddedGloria": null,
+          "readingResponse": {
+            "macro": "$Deo gratias",
+            "latin": "℟. Deo gratias.",
+            "pt": "℟. Graças a Deus.",
+            "renderAllowed": false
+          },
+          "renderAllowed": false
+        },
+        {
+          "section": "GradualeL1",
+          "latin": "Alleluia.\n!Ps 32:6\nVerbo Dómini cœli firmáti sunt, et Spíritu oris ejus omnis virtus eórum.\n_\n#Gloria\nv. Glória in excélsis Deo. Et in terra pax homínibus bonæ voluntátis. Laudámus te. Benedícimus te. Adorámus te. Glorificámus te. Grátias ágimus tibi propter magnam glóriam tuam. Dómine Deus, Rex cæléstis, Deus Pater omnípotens. Dómine Fili unigénite, Jesu Christe. Dómine Deus, Agnus Dei, Fílius Patris. Qui tollis peccáta mundi, miserére nobis. Qui tollis peccáta mundi, súscipe deprecatiónem nostram. Qui sedes ad déxteram Patris, miserére nobis. Quóniam tu solus Sanctus. Tu solus Dóminus. Tu solus Altíssimus, Jesu Christe. Cum Sancto Spíritu + in glória Dei Patris. Amen.",
+          "historicalPortuguese": "Aleluia.\n!Sl 32:6\nV. A palavra do Senhor firmou os céus, e o Espírito da sua boca criou todos os espíritos da milícia celeste.",
+          "ptDraft": "Aleluia.\nPela palavra do Senhor foram firmados os céus, e pelo Espírito da sua boca todo o seu exército.",
+          "origin": "LATIN_DERIVED_DRAFT",
+          "edits": [],
+          "conclusion": null,
+          "chant": {
+            "parts": [
+              {
+                "kind": "ALLELUIA",
+                "latin": "Alleluia.\n!Ps 32:6\nVerbo Dómini cœli firmáti sunt, et Spíritu oris ejus omnis virtus eórum.",
+                "pt": "Aleluia.\nPela palavra do Senhor foram firmados os céus, e pelo Espírito da sua boca todo o seu exército."
+              }
+            ]
+          },
+          "embeddedGloria": {
+            "latin": "v. Glória in excélsis Deo. Et in terra pax homínibus bonæ voluntátis. Laudámus te. Benedícimus te. Adorámus te. Glorificámus te. Grátias ágimus tibi propter magnam glóriam tuam. Dómine Deus, Rex cæléstis, Deus Pater omnípotens. Dómine Fili unigénite, Jesu Christe. Dómine Deus, Agnus Dei, Fílius Patris. Qui tollis peccáta mundi, miserére nobis. Qui tollis peccáta mundi, súscipe deprecatiónem nostram. Qui sedes ad déxteram Patris, miserére nobis. Quóniam tu solus Sanctus. Tu solus Dóminus. Tu solus Altíssimus, Jesu Christe. Cum Sancto Spíritu + in glória Dei Patris. Amen.",
+            "kind": "ORDINARY_GLORIA_REUSE_PENDING",
+            "spokenAsPartOfChant": false
+          },
+          "readingResponse": null,
+          "renderAllowed": false
+        },
+        {
+          "section": "Oratio",
+          "latin": "Mentes nostras, quǽsumus, Dómine, Paráclitus, qui a te procédit, illúminet: et indúcat in omnem, sicut tuus promísit Fílius, veritátem: \n$Qui tecum eiusdem",
+          "historicalPortuguese": "Senhor, Vos suplicamos, permiti que o Paráclito, que procede de Vós, ilumine as nossas almas e nos faça conhecer toda a verdade, como no-lo prometeu vosso Filho.\n$Qui tecum eiusdem",
+          "ptDraft": "Ilumine os nossos espíritos, Vos suplicamos, Senhor, o Paráclito, que de Vós procede, e nos introduza em toda a verdade, como prometeu o vosso Filho.",
+          "origin": "LATIN_DERIVED_DRAFT",
+          "edits": [],
+          "conclusion": {
+            "bodyLatin": "Mentes nostras, quǽsumus, Dómine, Paráclitus, qui a te procédit, illúminet: et indúcat in omnem, sicut tuus promísit Fílius, veritátem:",
+            "macro": "$Qui tecum eiusdem",
+            "pt": "Que convosco vive e reina na unidade do mesmo Espírito Santo, Deus, por todos os séculos dos séculos.",
+            "amen": "Ámen.",
+            "audibleTailHeld": false
+          },
+          "chant": null,
+          "embeddedGloria": null,
+          "readingResponse": null,
+          "renderAllowed": false
+        },
+        {
+          "section": "Lectio",
+          "latin": "Léctio Actuum Apostolórum\n!Acts 5:12-16\nIn diébus illis: Per manus autem Apostolórum fiébant signa et prodígia multa in plebe. Et erant unanímiter omnes in pórticu Salomónis. Ceterórum autem nemo audébat se conjúngere illis: sed magnificábat eos pópulus. Magis autem augebátur credéntium in Dómino multitúdo virórum ac mulíerum, ita ut in pláteas ejícerent infírmos, et pónerent in léctulis ac grabátis, ut, veniénte Petro, saltem umbra illíus obumbráret quemquam illórum, et liberaréntur ab infirmitátibus suis. Concurrébat autem et multitúdo vicinárum civitátum Jerúsalem, afferéntes ægros et vexátos a spirítibus immúndis: qui curabántur omnes.",
+          "historicalPortuguese": "Lição dos Actos dos Apóstolos.\n!Act 5:12-16\nNaqueles dias, os Apóstolos operavam muitos milagres e prodígios no meio do povo. E, unidos todos, estavam sob o pórtico de Salomão. Nenhuma outra pessoa ousava juntar-se a eles2 ainda que todos os louvassem. O número dos homens e das mulheres que acreditavam em Deus crescia cada vez mais, de modo que conduziam os enfermos para as ruas e colocavam-nos em leitos e catres, para que, quando Pedro passasse, ao menos a sua sombra cobrisse alguns deles e os curasse das suas enfermidades. Até das cidades vizinhas corria a multidão a Jerusalém, conduzindo enfermos e outros atormentados pelos espíritos imundos, os quais eram todos curados.",
+          "ptDraft": "Lição dos Actos dos Apóstolos.\nNaqueles dias, os Apóstolos operavam muitos milagres e prodígios no meio do povo. E, unidos todos, estavam sob o pórtico de Salomão. Nenhuma outra pessoa ousava juntar-se a eles; ainda que todos os louvassem. O número dos homens e das mulheres que acreditavam no Senhor crescia cada vez mais, de modo que conduziam os enfermos para as ruas e colocavam-nos em leitos e catres, para que, quando Pedro passasse, ao menos a sua sombra cobrisse alguns deles e os curasse das suas enfermidades. Até das cidades vizinhas corria a multidão a Jerusalém, conduzindo enfermos e outros atormentados pelos espíritos imundos, os quais eram todos curados.",
+          "origin": "HISTORICAL_WITNESS_REVIEW",
+          "edits": [
+            {
+              "from": "juntar-se a eles2",
+              "to": "juntar-se a eles;"
+            },
+            {
+              "from": "acreditavam em Deus",
+              "to": "acreditavam no Senhor"
+            }
+          ],
+          "conclusion": null,
+          "chant": null,
+          "embeddedGloria": null,
+          "readingResponse": null,
+          "renderAllowed": false
+        },
+        {
+          "section": "Graduale",
+          "latin": "Allelúja, allelúja. \nV. (Hic genuflectitur) Veni, Sancte Spíritus, reple tuórum corda fidélium: et tui amóris in eis ignem accénde.",
+          "historicalPortuguese": "Aleluia, aleluia.\nV. (Genuflecte-se) Vinde, ó Espírito Santo; enchei os corações dos vossos fiéis e acendei neles o fogo do vosso amor..",
+          "ptDraft": "Aleluia, aleluia.\n℣. Vinde, Espírito Santo, enchei os corações dos vossos fiéis e acendei neles o fogo do vosso amor.",
+          "origin": "LATIN_DERIVED_DRAFT",
+          "edits": [],
+          "conclusion": null,
+          "chant": {
+            "parts": [
+              {
+                "kind": "ALLELUIA",
+                "latin": "Allelúja, allelúja. \nV. Veni, Sancte Spíritus, reple tuórum corda fidélium: et tui amóris in eis ignem accénde.",
+                "pt": "Aleluia, aleluia.\n℣. Vinde, Espírito Santo, enchei os corações dos vossos fiéis e acendei neles o fogo do vosso amor."
+              }
+            ],
+            "rubric": "(Hic genuflectitur)",
+            "rubricSpoken": false,
+            "anchor": "BEFORE_VENI_SANCTE_SPIRITUS"
+          },
+          "embeddedGloria": null,
+          "readingResponse": null,
+          "renderAllowed": false
+        },
+        {
+          "section": "Evangelium",
+          "latin": "Sequéntia ++ sancti Evangélii secúndum Joánnem\n!Joannes 6:44-52\nIn illo témpore: Dixit Jesus turbis Judæórum: Nemo potest veníre ad me, nisi Pater, qui misit me, tráxerit eum: et ego resuscitábo eum in novíssimo die. Est scriptum in Prophétis: Et erunt omnes docíbiles Dei. Omnis, qui audívit a Patre et dídicit, venit ad me. Non quia Patrem vidit quisquam, nisi is, qui est a Deo, hic vidit Patrem. Amen, amen, dico vobis: qui credit in me, habet vitam ætérnam. Ego sum panis vitæ. Patres vestri manducavérunt manna in desérto, et mórtui sunt. Hic est panis de cœlo descéndens: ut, si quis ex ipso manducáverit, non moriátur. Ego sum panis vivus, qui de cœlo descéndi. Si quis manducáverit ex hoc pane, vivet in ætérnum: et panis, quem ego dabo, caro mea est pro mundi vita.",
+          "historicalPortuguese": "Continuação ++ do Santo Evangelho segundo S. João.\n! Jo 6:44-52.\nNaquele tempo, disse Jesus à multidão dos judeus: «Ninguém pode vir a mim, se o Pai, que me enviou, o não trouxer; e Eu o ressuscitarei no último dia. Está escrito nos Profetas: «Serão todos ensinados por Deus». Todo o que ouviu o Pai e O compreendeu vem a mim. Ninguém viu o Pai senão Aquele que vem de Deus; esse, sim, viu o Pai. Em verdade, em verdade vos digo: aquele que crê em mim possui a vida eterna. Eu sou o pão da vida. Vossos pais comeram o maná do deserto e morreram. Este é o pão descido do céu, a fim de que aquele que comer dele não morra. Eu sou o pão descido do céu. Se alguém comer deste pão, viverá eternamente. O pão que Eu der é a minha carne para a vida do mundo».",
+          "ptDraft": "Continuação ✠ do Santo Evangelho segundo S. João.\nNaquele tempo, disse Jesus à multidão dos judeus: «Ninguém pode vir a mim, se o Pai, que me enviou, o não trouxer; e Eu o ressuscitarei no último dia. Está escrito nos Profetas: «Serão todos ensinados por Deus». Todo o que ouviu o Pai e aprendeu vem a mim. Ninguém viu o Pai senão Aquele que vem de Deus; esse, sim, viu o Pai. Em verdade, em verdade vos digo: aquele que crê em mim possui a vida eterna. Eu sou o pão da vida. Vossos pais comeram o maná do deserto e morreram. Este é o pão descido do céu, a fim de que aquele que comer dele não morra. Eu sou o pão vivo, que desci do céu. Se alguém comer deste pão, viverá eternamente. O pão que Eu der é a minha carne para a vida do mundo».",
+          "origin": "HISTORICAL_WITNESS_REVIEW",
+          "edits": [
+            {
+              "from": "ouviu o Pai e O compreendeu",
+              "to": "ouviu o Pai e aprendeu"
+            },
+            {
+              "from": "Eu sou o pão descido do céu. Se alguém",
+              "to": "Eu sou o pão vivo, que desci do céu. Se alguém"
+            }
+          ],
+          "conclusion": null,
+          "chant": null,
+          "embeddedGloria": null,
+          "readingResponse": null,
+          "renderAllowed": false
+        },
+        {
+          "section": "Offertorium",
+          "latin": "!Ps 118:47-48\nMeditábor in mandátis tuis, quæ diléxi valde: et levábo manus meas ad mandáta tua, quæ diléxi, allelúja.",
+          "historicalPortuguese": "!Sl 118:47-48\nMeditarei nos vossos mandamentos, que muito amo: e erguerei as minhas mãos para cumprir os vossos mandamentos, que muito amo, aleluia.",
+          "ptDraft": "Meditarei nos vossos mandamentos, que muito amo: e erguerei as minhas mãos para cumprir os vossos mandamentos, que muito amo, aleluia.",
+          "origin": "HISTORICAL_WITNESS_REVIEW",
+          "edits": [],
+          "conclusion": null,
+          "chant": null,
+          "embeddedGloria": null,
+          "readingResponse": null,
+          "renderAllowed": false
+        },
+        {
+          "section": "Secreta",
+          "latin": "Accipe, quǽsumus, Dómine, munus oblátum: et dignánter operáre; ut, quod mystériis ágimus, piis efféctibus celebrámus.\n$Per Dominum.",
+          "historicalPortuguese": "Aceitai, Senhor, Vos rogamos, o dom que Vos oferecemos: e dignai-Vos permitir-nos que celebremos piamente os mystérios que desempenhamos.\n$Per Dominum",
+          "ptDraft": "Recebei, Vos suplicamos, Senhor, a oferta apresentada e dignai-Vos operar para que celebremos com piedosos efeitos aquilo que realizamos nos mistérios.",
+          "origin": "LATIN_DERIVED_DRAFT",
+          "edits": [],
+          "conclusion": {
+            "bodyLatin": "Accipe, quǽsumus, Dómine, munus oblátum: et dignánter operáre; ut, quod mystériis ágimus, piis efféctibus celebrámus.",
+            "macro": "$Per Dominum.",
+            "pt": "Por Nosso Senhor Jesus Cristo, vosso Filho, que convosco vive e reina na unidade do Espírito Santo, Deus, por todos os séculos dos séculos.",
+            "amen": "Ámen.",
+            "audibleTailHeld": true
+          },
+          "chant": null,
+          "embeddedGloria": null,
+          "readingResponse": null,
+          "renderAllowed": false
+        },
+        {
+          "section": "Communio",
+          "latin": "!Joannes 14:27\nPacem relínquo vobis, allelúja: pacem meam do vobis, allelúja, allelúja.",
+          "historicalPortuguese": "! Jo 14:27.\nDeixo-vos a paz, aleluia: dou-vos a minha paz, aleluia, aleluia.",
+          "ptDraft": "Deixo-vos a paz, aleluia: dou-vos a minha paz, aleluia, aleluia.",
+          "origin": "HISTORICAL_WITNESS_REVIEW",
+          "edits": [],
+          "conclusion": null,
+          "chant": null,
+          "embeddedGloria": null,
+          "readingResponse": null,
+          "renderAllowed": false
+        },
+        {
+          "section": "Postcommunio",
+          "latin": "Suméntes, Dómine, cœléstia sacraménta, quǽsumus cleméntiam tuam: ut quod temporáliter gérimus ætérnis gáudiis consequámur\n$Per Dominum.",
+          "historicalPortuguese": "Recebendo nós, Senhor, estes divinos sacramentos, imploramos a vossa clemência, a fim de que alcancemos nos gozos eternos o que celebramos durante o tempo.\n$Per Dominum",
+          "ptDraft": "Recebendo, Senhor, os sacramentos celestes, suplicamos a vossa clemência, para que alcancemos nas alegrias eternas aquilo que realizamos no tempo.",
+          "origin": "LATIN_DERIVED_DRAFT",
+          "edits": [],
+          "conclusion": {
+            "bodyLatin": "Suméntes, Dómine, cœléstia sacraménta, quǽsumus cleméntiam tuam: ut quod temporáliter gérimus ætérnis gáudiis consequámur",
+            "macro": "$Per Dominum.",
+            "pt": "Por Nosso Senhor Jesus Cristo, vosso Filho, que convosco vive e reina na unidade do Espírito Santo, Deus, por todos os séculos dos séculos.",
+            "amen": "Ámen.",
+            "audibleTailHeld": false
+          },
+          "chant": null,
+          "embeddedGloria": null,
+          "readingResponse": null,
+          "renderAllowed": false
+        }
+      ],
+      "sequenceRef": "@Tempora/Pasc7-0:Sequentia",
+      "flags": {
+        "gloria": true,
+        "gloriaPlacement": "AFTER_FIRST_LESSON_AND_ALLELUIA",
+        "credo": true,
+        "sequence": true,
+        "canon": "PENTECOST_REGENERATED",
+        "preface": "PENTECOST_TODAY",
+        "nativeResolved": false
+      },
+      "sequenceCandidate": [
+        "Introitus",
+        "OratioL1",
+        "LectioL1",
+        "GradualeL1",
+        "GLORIA",
+        "Oratio",
+        "Lectio",
+        "Graduale",
+        "Sequentia",
+        "Evangelium",
+        "Offertorium",
+        "Secreta",
+        "Communio",
+        "Postcommunio"
+      ],
+      "holds": [
+        "Source rule no Gloria coexists with explicit embedded Gloria; interpreted as delayed Gloria, not total omission. First oration/lesson order is a review candidate; exact ceremonial invitations and posture require independent 1962 rubric confirmation."
+      ]
+    },
+    {
+      "date": "2027-05-21",
+      "sourcePath": "Tempora/Pasc7-5",
+      "sourcePins": [
+        {
+          "ref": "1766e470e44d124eca3079e84709862ee8dfc7e0",
+          "path": "web/www/missa/Latin/Tempora/Pasc7-5.txt",
+          "blob": "3afb7dd212b802ef9fe03050379bfc2b79a33242"
+        },
+        {
+          "ref": "1766e470e44d124eca3079e84709862ee8dfc7e0",
+          "path": "web/www/missa/Portugues/Tempora/Pasc7-5.txt",
+          "blob": "7e023251c562620092ec6a444d5597345734f45e"
+        }
+      ],
+      "rule": "Gloria\nSequentia\nCredo\nPrefatio=Spiritu=hodierna die;\nSuffr=Ecclesiæ;Papa;;",
+      "records": [
+        {
+          "section": "Introitus",
+          "latin": "!Ps 70:8 70:23\nv. Repleátur os meum laude tua, allelúja: ut possim cantáre, allelúja: gaudébunt lábia mea, dum cantávero tibi, allelúja, allelúja.\n!Ps 70:1-2\nIn te, Dómine, sperávi, non confúndar in ætérnum: in justítia tua líbera me et éripe me.\n&Gloria\nv. Repleátur os meum laude tua, allelúja: ut possim cantáre, allelúja: gaudébunt lábia mea, dum cantávero tibi, allelúja, allelúja.",
+          "historicalPortuguese": "!Sl 70:8; 70:23\nv. Que a minha boca se encha com vossos louvores, aleluia: para que eu possa cantar, aleluia. E alegrar-se-ão os meus lábios quando cantarem vossos hinos, aleluia, aleluia.\n!Sl 70:1-2\nSenhor, confio em Vós, não serei confundido para sempre; pois a vossa justiça me livrará e salvará.\n&Gloria\nv. Que a minha boca se encha com vossos louvores, aleluia: para que eu possa cantar, aleluia. E alegrar-se-ão os meus lábios quando cantarem vossos hinos, aleluia, aleluia.",
+          "ptDraft": "Encha-se a minha boca do vosso louvor, aleluia, para que possa cantar, aleluia; alegrar-se-ão os meus lábios quando Vos cantar, aleluia, aleluia.\nEm Vós, Senhor, esperei; não seja confundido eternamente; na vossa justiça livrai-me e salvai-me.\nGlória ao Pai, e ao Filho, e ao Espírito Santo. Como era no princípio, agora e sempre, e por todos os séculos dos séculos. Ámen.\nEncha-se a minha boca do vosso louvor, aleluia, para que possa cantar, aleluia; alegrar-se-ão os meus lábios quando Vos cantar, aleluia, aleluia.",
+          "origin": "LATIN_DERIVED_DRAFT",
+          "edits": [],
+          "conclusion": null,
+          "chant": null,
+          "embeddedGloria": null,
+          "readingResponse": null,
+          "renderAllowed": false
+        },
+        {
+          "section": "Oratio",
+          "latin": "Da, quǽsumus, Ecclésiæ tuæ, miséricors Deus: ut, Sancto Spíritu congregáta, hostíli nullátenus incursióne turbétur.\n$Per Dominum eiusdem",
+          "historicalPortuguese": "Ó Deus misericordioso, Vos suplicamos, concedei à vossa Igreja que, havendo sido instituída pelo Espírito Santo, não seja de modo algum perturbada pelos ataques dos seus inimigos.\n$Per Dominum eiusdem",
+          "ptDraft": "Concedei, Vos suplicamos, à vossa Igreja, ó Deus misericordioso, que, congregada pelo Espírito Santo, não seja perturbada por incursão alguma dos inimigos.",
+          "origin": "LATIN_DERIVED_DRAFT",
+          "edits": [],
+          "conclusion": {
+            "bodyLatin": "Da, quǽsumus, Ecclésiæ tuæ, miséricors Deus: ut, Sancto Spíritu congregáta, hostíli nullátenus incursióne turbétur.",
+            "macro": "$Per Dominum eiusdem",
+            "pt": "Por Nosso Senhor Jesus Cristo, vosso Filho, que convosco vive e reina na unidade do mesmo Espírito Santo, Deus, por todos os séculos dos séculos.",
+            "amen": "Ámen.",
+            "audibleTailHeld": false
+          },
+          "chant": null,
+          "embeddedGloria": null,
+          "readingResponse": null,
+          "renderAllowed": false
+        },
+        {
+          "section": "Lectio",
+          "latin": "Léctio Joélis Prophétæ\n!Joël 2:23-24; 2:26-27\nHæc dicit Dóminus Deus: Exsultáte, fílii Sion, et lætámini in Dómino, Deo vestro: quia dedit vobis doctórem justítiæ, et descéndere fáciet ad vos imbrem matutínum et serótinum, sicut in princípio. Et implebúntur áreæ fruménto et redundábunt torculária vino et óleo. Et comedétis vescéntes et saturabímini, et laudábitis nomen Dómini, Dei vestri, qui fecit mirabília vobíscum: et non confundétur pópulus meus in sempitérnum. Et sciétis, quia in médio Israël ego sum: et ego Dóminus, Deus vester, et non est ámplius: et non confundétur pópulus meus in ætérnum: ait Dóminus omnípotens.",
+          "historicalPortuguese": "Lição do Profeta Joel.\n!Jl 2:23-24; 26-27\nIsto diz o Senhor Deus: «Alegrai-vos, ó filhos de Sião, rejubilai no Senhor, vosso Deus, pois deu-vos um Mestre, que vos ensinará a justiça e fará cair sobre vós, como outrora, as chuvas do outono e da primavera. Vossas eiras encher-se-ão de trigo e os lagares de vinho e de azeite. Comereis com abundância e sereis fartos. E louvareis o nome do Senhor, vosso Deus, que tantas maravilhas praticou para vosso benefício. Meu povo não mais será confundido. Então conhecereis que sou Eu que estou no meio de Israel; que sou o Senhor, vosso Deus; e que outro Deus não existe. Meu povo não será mais confundido»: isto diz o Senhor omnipotente.",
+          "ptDraft": "Lição do Profeta Joel.\nIsto diz o Senhor Deus: «Alegrai-vos, ó filhos de Sião, rejubilai no Senhor, vosso Deus, pois deu-vos um Mestre, que vos ensinará a justiça e fará cair sobre vós, como outrora, as chuvas do outono e da primavera. Vossas eiras encher-se-ão de trigo e os lagares de vinho e de azeite. Comereis com abundância e sereis fartos. E louvareis o nome do Senhor, vosso Deus, que tantas maravilhas praticou para vosso benefício. Meu povo não mais será confundido. Então conhecereis que sou Eu que estou no meio de Israel; que sou o Senhor, vosso Deus; e que outro Deus não existe. Meu povo não será mais confundido»: isto diz o Senhor omnipotente.",
+          "origin": "HISTORICAL_WITNESS_REVIEW",
+          "edits": [],
+          "conclusion": null,
+          "chant": null,
+          "embeddedGloria": null,
+          "readingResponse": null,
+          "renderAllowed": false
+        },
+        {
+          "section": "Graduale",
+          "latin": "Allelúja, allelúja.\n!Ps 12:1\nO quam bonus et suávis est, Dómine, Spíritus tuus in nobis! Allelúja. (Hic genuflectitur)\nV. Veni, Sancte Spíritus, reple tuórum corda fidélium: et tui amóris in eis ignem accénde.",
+          "historicalPortuguese": "Aleluia, aleluia.\n!Sb 12:1\nSenhor, como é bom e suave o vosso Espírito! Aleluia (Genuflecte-se)\nV. Vinde ó Espírito Santo; enchei os corações dos vossos fiéis e acendei neles o fogo do vosso amor.",
+          "ptDraft": "Aleluia, aleluia.\nÓ Senhor, quão bom e suave é em nós o vosso Espírito! Aleluia.\n℣. Vinde, Espírito Santo, enchei os corações dos vossos fiéis e acendei neles o fogo do vosso amor.",
+          "origin": "LATIN_DERIVED_DRAFT",
+          "edits": [],
+          "conclusion": null,
+          "chant": {
+            "parts": [
+              {
+                "kind": "ALLELUIA_1",
+                "latin": "Allelúja, allelúja.\n!Ps 12:1\nO quam bonus et suávis est, Dómine, Spíritus tuus in nobis! Allelúja.",
+                "pt": "Aleluia, aleluia.\nÓ Senhor, quão bom e suave é em nós o vosso Espírito! Aleluia."
+              },
+              {
+                "kind": "ALLELUIA_2",
+                "latin": "V. Veni, Sancte Spíritus, reple tuórum corda fidélium: et tui amóris in eis ignem accénde.",
+                "pt": "℣. Vinde, Espírito Santo, enchei os corações dos vossos fiéis e acendei neles o fogo do vosso amor."
+              }
+            ],
+            "rubric": "(Hic genuflectitur)",
+            "rubricSpoken": false,
+            "anchor": "BEFORE_VENI_SANCTE_SPIRITUS"
+          },
+          "embeddedGloria": null,
+          "readingResponse": null,
+          "renderAllowed": false
+        },
+        {
+          "section": "Evangelium",
+          "latin": "Sequéntia ++ sancti Evangélii secúndum Lucam\n!Luc 5:17-26\nIn illo témpore: Factum est in una diérum, et Jesus sedébat docens. Et erant pharisǽi sedéntes, et legis doctóres, qui vénerant ex omni castéllo Galilǽæ et Judǽæ et Jerúsalem: et virtus Dómini erat ad sanándum eos. Et ecce, viri portántes in lecto hóminem, qui erat paralýticus: et quærébant eum inférre, et pónere ante eum. Et non inveniéntes, qua parte illum inférrent præ turba, ascendérunt supra tectum, et per tégulas summisérunt eum cum lecto in médium ante Jesum. Quorum fidem ut vidit, dixit: Homo, remittúntur tibi peccáta tua. Et cœpérunt cogitáre scribæ et pharisǽi, dicéntes: Quis est hic, qui lóquitur blasphémias ? Quis potest dimíttere peccáta nisi solus Deus? Ut cognóvit autem Jesus cogitatiónes eórum, respóndens dixit ad illos: Quid cogitátis in córdibus vestris? Quid est facílius dícere: Dimittúntur tibi peccáta, an dícere: Surge et ámbula? Ut autem sciátis, quia Fílius hóminis habet potestátem in terra dimitténdi peccáta, ait paralýtico: Tibi dico, surge, tolle lectum tuum et vade in domum tuam. Et conféstim consúrgens coram illis, tulit lectum, in quo jacébat: et ábiit in domum suam, magníficans Deum. Et stupor apprehéndit omnes et magnificábant Deum. Et repléti sunt timóre, dicéntes: Quia vídimus mirabília hódie.",
+          "historicalPortuguese": "Continuação ++ do santo Evangelho segundo S. Lucas.\n!Lc 5:17-26\nNaquele tempo, aconteceu que Jesus ensinava. Estavam ao pé dele, assentados também, alguns fariseus e doutores da lei, que tinham vindo das aldeias da Galileia, da Judeia e de Jerusalém. E o poder do Senhor manifestava-se ali pelas suas curas. Então, eis que uns homens trouxeram num leito um paralítico, diligenciando levá-lo presença de Jesus. Não encontrando lugar, pois a multidão era grande, subiram ao telhado e através das telhas desceram o paralítico no leito, no meio de todos e na presença de Jesus. Vendo Jesus a fé destes homens, disse: «Homem, os teus pecados são-te perdoados». Então os escribas e os fariseus começaram a raciocinar nestas palavras e disseram: «Quem é este que blasfema desta maneira? Quem pode perdoar pecados senão só Deus?». Jesus, conhecendo os pensamentos deles, tomou a palavra e disse: «Que pensais no íntimo dos vossos corações? Qual é mais fácil dizer: são-te perdoados os teus pecados, ou levanta-te e caminha? Pois para que conheçais que o Filho do homem tem poder na terra para perdoar pecados: Eu te ordeno, (disse ao paralítico) levanta-te, leva o teu leito e vai para tua casa!». E naquele mesmo instante levantou-se o paralítico, pegou no leito em que viera deitado e foi para sua casa, dando graças a Deus. Todos ficaram atónitos, dizendo: «Hoje vimos maravilhas!».",
+          "ptDraft": "Continuação ✠ do santo Evangelho segundo S. Lucas.\nNaquele tempo, aconteceu que Jesus ensinava. Estavam ao pé dele, assentados também, alguns fariseus e doutores da lei, que tinham vindo das aldeias da Galileia, da Judeia e de Jerusalém. E o poder do Senhor manifestava-se ali pelas suas curas. Então, eis que uns homens trouxeram num leito um paralítico, diligenciando levá-lo à presença de Jesus. Não encontrando lugar, pois a multidão era grande, subiram ao telhado e através das telhas desceram o paralítico no leito, no meio de todos e na presença de Jesus. Vendo Jesus a fé destes homens, disse: «Homem, os teus pecados são-te perdoados». Então os escribas e os fariseus começaram a raciocinar nestas palavras e disseram: «Quem é este que blasfema desta maneira? Quem pode perdoar pecados senão só Deus?». Jesus, conhecendo os pensamentos deles, tomou a palavra e disse: «Que pensais no íntimo dos vossos corações? Qual é mais fácil dizer: são-te perdoados os teus pecados, ou levanta-te e caminha? Pois para que conheçais que o Filho do homem tem poder na terra para perdoar pecados: Eu te ordeno, (disse ao paralítico) levanta-te, leva o teu leito e vai para tua casa!». E naquele mesmo instante levantou-se o paralítico, pegou no leito em que viera deitado e foi para sua casa, dando graças a Deus. Todos ficaram atónitos e glorificavam a Deus. E, cheios de temor, diziam: «Hoje vimos maravilhas!».",
+          "origin": "HISTORICAL_WITNESS_REVIEW",
+          "edits": [
+            {
+              "from": "levá-lo presença de Jesus",
+              "to": "levá-lo à presença de Jesus"
+            },
+            {
+              "from": "Todos ficaram atónitos, dizendo",
+              "to": "Todos ficaram atónitos e glorificavam a Deus. E, cheios de temor, diziam"
+            }
+          ],
+          "conclusion": null,
+          "chant": null,
+          "embeddedGloria": null,
+          "readingResponse": null,
+          "renderAllowed": false
+        },
+        {
+          "section": "Offertorium",
+          "latin": "!Ps 145:2\nLauda, ánima mea, Dóminum: laudábo Dóminum in vita mea: psallam Deo meo, quámdiu ero, allelúja.",
+          "historicalPortuguese": "!Sl 145:1-2\nÓ minha alma, louva o Senhor! Louvarei o Senhor em toda minha vida: louvarei o Senhor, enquanto eu viver, aleluia.",
+          "ptDraft": "Ó minha alma, louva o Senhor! Louvarei o Senhor em toda minha vida: louvarei o Senhor, enquanto eu viver, aleluia.",
+          "origin": "HISTORICAL_WITNESS_REVIEW",
+          "edits": [],
+          "conclusion": null,
+          "chant": null,
+          "embeddedGloria": null,
+          "readingResponse": null,
+          "renderAllowed": false
+        },
+        {
+          "section": "Secreta",
+          "latin": "Sacrifícia, Dómine, tuis obláta conspéctibus, ignis ille divínus absúmat, qui discipulórum Christi, Fílii tui, per Spíritum Sanctum corda succéndit.\n$Per Dominum eiusdem",
+          "historicalPortuguese": "Que aquele fogo divino, ó Senhor, de que o Espírito Santo abrasou os corações dos discípulos de Jesus Cristo, vosso Filho, consuma o sacrifício que oferecemos diante de vossos olhos.\n$Per Dominum eiusdem",
+          "ptDraft": "Consuma, Senhor, os sacrifícios oferecidos na vossa presença aquele fogo divino que, pelo Espírito Santo, abrasou os corações dos discípulos de Cristo, vosso Filho.",
+          "origin": "LATIN_DERIVED_DRAFT",
+          "edits": [],
+          "conclusion": {
+            "bodyLatin": "Sacrifícia, Dómine, tuis obláta conspéctibus, ignis ille divínus absúmat, qui discipulórum Christi, Fílii tui, per Spíritum Sanctum corda succéndit.",
+            "macro": "$Per Dominum eiusdem",
+            "pt": "Por Nosso Senhor Jesus Cristo, vosso Filho, que convosco vive e reina na unidade do mesmo Espírito Santo, Deus, por todos os séculos dos séculos.",
+            "amen": "Ámen.",
+            "audibleTailHeld": true
+          },
+          "chant": null,
+          "embeddedGloria": null,
+          "readingResponse": null,
+          "renderAllowed": false
+        },
+        {
+          "section": "Communio",
+          "latin": "!Joannes 14:18\nNon vos relínquam órphanos: véniam ad vos íterum, allelúja: et gaudébit cor vestrum, allelúja.",
+          "historicalPortuguese": "!Jo 14:18\nNão vos deixarei órfãos: de novo virei a vós, aleluia: e o vosso coração se alegrará, aleluia.",
+          "ptDraft": "Não vos deixarei órfãos: de novo virei a vós, aleluia: e o vosso coração se alegrará, aleluia.",
+          "origin": "HISTORICAL_WITNESS_REVIEW",
+          "edits": [],
+          "conclusion": null,
+          "chant": null,
+          "embeddedGloria": null,
+          "readingResponse": null,
+          "renderAllowed": false
+        },
+        {
+          "section": "Postcommunio",
+          "latin": "Súmpsimus, Dómine, sacri dona mystérii: humíliter deprecántes; ut, quæ in tui commemoratiónem nos fácere præcepísti, in nostræ profíciant infirmitátis auxílium:\n$Qui vivis",
+          "historicalPortuguese": "Recebemos, Senhor, os dons do divino mystério; e permiti, Vos suplicamos humildemente, que este sacrifício, que mandastes consumar em vossa memória, se torne em auxílio da nossa fraqueza.\n$Qui vivis",
+          "ptDraft": "Recebemos, Senhor, os dons do sagrado mistério, suplicando humildemente que aquilo que nos mandastes fazer em vossa memória aproveite ao auxílio da nossa fraqueza.",
+          "origin": "LATIN_DERIVED_DRAFT",
+          "edits": [],
+          "conclusion": {
+            "bodyLatin": "Súmpsimus, Dómine, sacri dona mystérii: humíliter deprecántes; ut, quæ in tui commemoratiónem nos fácere præcepísti, in nostræ profíciant infirmitátis auxílium:",
+            "macro": "$Qui vivis",
+            "pt": "Vós que viveis e reinais com Deus Pai na unidade do Espírito Santo, Deus, por todos os séculos dos séculos.",
+            "amen": "Ámen.",
+            "audibleTailHeld": false
+          },
+          "chant": null,
+          "embeddedGloria": null,
+          "readingResponse": null,
+          "renderAllowed": false
+        }
+      ],
+      "sequenceRef": "@Tempora/Pasc7-0:Sequentia",
+      "flags": {
+        "gloria": true,
+        "gloriaPlacement": "ORDINARY",
+        "credo": true,
+        "sequence": true,
+        "canon": "PENTECOST_REGENERATED",
+        "preface": "PENTECOST_TODAY",
+        "nativeResolved": false
+      },
+      "sequenceCandidate": [
+        "Introitus",
+        "GLORIA",
+        "Oratio",
+        "Lectio",
+        "Graduale",
+        "Sequentia",
+        "Evangelium",
+        "Offertorium",
+        "Secreta",
+        "Communio",
+        "Postcommunio"
+      ],
+      "holds": [
+        "Latin chant reference Ps 12:1 differs from historical Portuguese Sb 12:1; proposed Wisdom 12:1, not installed."
+      ]
+    }
+  ],
+  "sequence": [
+    {
+      "id": "PENT.SEQ.1",
+      "latin": "Veni, Sancte Spíritus, \net emítte cǽlitus \nlucis tuæ rádium.",
+      "pt": "Vinde, Espírito Santo,\ne enviai do céu\num raio da vossa luz.",
+      "historicalPortuguese": "Vinde, ó Espírito Santo,\ne enviai do céu um raio\nda vossa divina luz.",
+      "renderAllowed": false
+    },
+    {
+      "id": "PENT.SEQ.2",
+      "latin": "Veni, pater páuperum; \nveni, dator múnerum; \nveni, lumen córdium.",
+      "pt": "Vinde, Pai dos pobres;\nvinde, Doador dos dons;\nvinde, Luz dos corações.",
+      "historicalPortuguese": "Vinde, ó pai dos pobres;\nvinde, distribuidor de todos os dons;\nvinde, luz dos corações.",
+      "renderAllowed": false
+    },
+    {
+      "id": "PENT.SEQ.3",
+      "latin": "Consolátor óptime, \ndulcis hospes ánimæ, \ndulce refrigérium.",
+      "pt": "Consolador excelente,\ndoce Hóspede da alma,\ndoce refrigério.",
+      "historicalPortuguese": "Consolador supremo,\ndoce hóspede da alma,\nsuave refrigério!",
+      "renderAllowed": false
+    },
+    {
+      "id": "PENT.SEQ.4",
+      "latin": "In labóre réquies, \nin æstu tempéries, \nin fletu solácium.",
+      "pt": "No trabalho, repouso;\nno ardor, frescura;\nno pranto, consolação.",
+      "historicalPortuguese": "No trabalho sois repouso;\nsois calma no ardor;\ne consolação no pranto.",
+      "renderAllowed": false
+    },
+    {
+      "id": "PENT.SEQ.5",
+      "latin": "O lux beatíssima, \nreple cordis íntima \ntuórum fidélium.",
+      "pt": "Ó luz beatíssima,\nenchei o íntimo dos corações\ndos vossos fiéis.",
+      "historicalPortuguese": "Ó luz felicíssima,\nenchei até ao íntimo os corações\ndos vossos fiéis.",
+      "renderAllowed": false
+    },
+    {
+      "id": "PENT.SEQ.6",
+      "latin": "Sine tuo númine \nnihil est in hómine, \nnihil est innóxium.",
+      "pt": "Sem a vossa assistência,\nnada há no homem,\nnada há sem culpa.",
+      "historicalPortuguese": "Sem a vossa assistência\nnada há bom no homem,\nnada há que seja puro.",
+      "renderAllowed": false
+    },
+    {
+      "id": "PENT.SEQ.7",
+      "latin": "Lava quod est sórdidum, \nriga quod est áridum, \nsana quod est sáucium.",
+      "pt": "Lavai o que está manchado,\nregai o que está árido,\ncurai o que está ferido.",
+      "historicalPortuguese": "Lavai, pois, o que está manchado;\nregai o que está seco;\ncurai o que está enfermo.",
+      "renderAllowed": false
+    },
+    {
+      "id": "PENT.SEQ.8",
+      "latin": "Flecte quod est rígidum, \nfove quod est frígidum,\nrege quod est dévium.",
+      "pt": "Dobrai o que está rígido,\naquecei o que está frio,\nguiai o que está desviado.",
+      "historicalPortuguese": "Abrandai o que é duro;\naquecei o que está frio;\nguiai o que anda errado.",
+      "renderAllowed": false
+    },
+    {
+      "id": "PENT.SEQ.9",
+      "latin": "Da tuis fidélibus, \nin te confidéntibus, \nsacrum septenárium.",
+      "pt": "Dai aos vossos fiéis,\nque em Vós confiam,\nos sete dons sagrados.",
+      "historicalPortuguese": "Concedei aos fiéis,\nque em Vós confiam,\nos sete dons sagrados.",
+      "renderAllowed": false
+    },
+    {
+      "id": "PENT.SEQ.10",
+      "latin": "Da virtútis méritum, \nda salútis éxitum, \nda perénne gáudium. \nAmen. Allelúja.",
+      "pt": "Dai o mérito da virtude,\ndai um fim salutar,\ndai a alegria perpétua.\nÁmen. Aleluia.",
+      "historicalPortuguese": "Dai-lhes o mérito da virtude;\ndai-lhes um fim feliz;\ndai-lhes o gozo eterno.\nAmen. Aleluia.",
+      "renderAllowed": false
+    }
+  ],
+  "preface": {
+    "rawLatin": "!de Spiritu Sancto\nv. Vere dignum et justum est, æquum et salutáre, nos tibi semper et ubíque grátias ágere: Dómine sancte, Pater omnípotens, ætérne Deus: per Christum, Dóminum nostrum. Qui, ascéndens super omnes cælos sedénsque ad déxteram tuam, promíssum Spíritum Sanctum * * in fílios adoptiónis effúdit. Quaprópter profúsis gáudiis totus in orbe terrárum mundus exsúltat. Sed et supérnæ Virtútes atque angélicæ Potestátes hymnum glóriæ tuæ cóncinunt, sine fine dicéntes:",
+    "latin": "Vere dignum et justum est, æquum et salutáre, nos tibi semper et ubíque grátias ágere: Dómine sancte, Pater omnípotens, ætérne Deus: per Christum, Dóminum nostrum. Qui, ascéndens super omnes cælos sedénsque ad déxteram tuam, promíssum Spíritum Sanctum hodiérna die in fílios adoptiónis effúdit. Quaprópter profúsis gáudiis totus in orbe terrárum mundus exsúltat. Sed et supérnæ Virtútes atque angélicæ Potestátes hymnum glóriæ tuæ cóncinunt, sine fine dicéntes:",
+    "pt": "É verdadeiramente digno e justo, equitativo e salutar dar-Vos graças sempre e em toda a parte, Senhor, Pai santo, Deus omnipotente e eterno, por Cristo, Nosso Senhor. Ele, subindo acima de todos os céus e estando sentado à vossa direita, derramou neste dia o Espírito Santo prometido sobre os filhos de adopção. Por isso, em alegrias abundantes, exulta todo o mundo em toda a extensão da terra. E também as Virtudes celestes e as Potestades angélicas cantam o hino da vossa glória, dizendo sem fim:",
+    "insertRule": "Prefatio=Spiritu=hodierna die;",
+    "insertLatin": "hodiérna die",
+    "status": "SOURCE_RULE_EXPANSION_CANDIDATE",
+    "renderAllowed": false
+  },
+  "canon": [
+    {
+      "key": "COMMUNICANTES_PENTECOST",
+      "source": "!A Vigilia Pentecostes usque ad sequens Sábbatum inclusive dicitur: \nv. Communicántes, et diem sacratíssimum Pentecóstes celebrántes, quo Spíritus Sanctus Apóstolis innúmeris linguis appáruit: sed et memóriam venerántes, in primis gloriósæ semper Vírginis Maríæ, Genetrícis Dei et Dómini nostri Jesu Christi: sed et beáti Joseph, ejúsdem Vírginis Sponsi,",
+      "rows": [
+        {
+          "cueId": "AO.SM.C0157",
+          "latin": "Communicántes, et diem sacratíssimum Pentecóstes celebrántes, quo Spíritus Sanctus Apóstolis innúmeris linguis appáruit: sed et memóriam venerántes, in primis gloriósæ semper Vírginis Maríæ, Genetrícis Dei et Dómini nostri",
+          "pt": "Unidos na mesma comunhão e celebrando o dia sacratíssimo de Pentecostes, em que o Espírito Santo apareceu aos Apóstolos em inúmeras línguas, e venerando a memória, em primeiro lugar, da gloriosa sempre Virgem Maria, Mãe do nosso Deus e Senhor",
+          "renderAllowed": false
+        },
+        {
+          "cueId": "AO.SM.C0158",
+          "latin": "Iesu Christi:",
+          "pt": "Jesus Cristo:",
+          "renderAllowed": false
+        },
+        {
+          "cueId": "AO.SM.C0159",
+          "latin": "sed et beati Ioseph, eiusdem Virginis Sponsi, et beatórum Apostolórum ac Mártyrum tuórum, Petri et Pauli, Andréæ, Iacóbi, Ioánnis, Thomæ, Iacóbi, Philíppi, Bartholomaei, Matthaei, Simónis et Thaddaei: Lini, Cleti, Cleméntis, Xysti, Cornélii, Cypriáni, Lauréntii, Chrysógoni, Ioánnis et Pauli, Cosmæ et Damiáni: et ómnium Sanctórum tuórum; quorum méritis precibúsque concédas, ut in ómnibus protectiónis tuæ muniámur auxílio.",
+          "pt": "e também do bem-aventurado José, esposo da mesma Virgem, e dos vossos bem-aventurados Apóstolos e Mártires: Pedro e Paulo, André, Tiago, João, Tomé, Tiago, Filipe, Bartolomeu, Mateus, Simão e Tadeu; Lino, Cleto, Clemente, Xisto, Cornélio, Cipriano, Lourenço, Crisógono, João e Paulo, Cosme e Damião, e de todos os vossos Santos; concedei que, pelos seus méritos e preces, sejamos em tudo amparados pelo auxílio da vossa protecção.",
+          "renderAllowed": false
+        },
+        {
+          "cueId": "AO.SM.C0160",
+          "latin": "Per eúndem Christum, Dóminum nostrum. Amen.",
+          "pt": "Pelo mesmo Cristo, Nosso Senhor. Ámen.",
+          "renderAllowed": false
+        }
+      ],
+      "status": "PRIOR_DRAFT_REUSE_NATIVE_MATCH_PENDING"
+    },
+    {
+      "key": "HANC_IGITUR_REGENERATED",
+      "source": "!A Sabbato sancto usque ad Sabbatum in Albis incl. et a Vigilia Pentecostes usque ad sequens Sabbatum incl. additur: \nquam tibi offérimus pro his quoque, quos regeneráre dignatus es ex aqua et Spíritu Sancto, tríbuens eis remissiónem omnium peccatórum,",
+      "rows": [
+        {
+          "cueId": "AO.SM.C0161",
+          "latin": "Hanc igitur oblatiónem servitutis nostræ, sed et cunctae famíliæ tuæ, quaesumus, Dómine, ut placátus accípias: quam tibi offérimus pro his quoque, quos regeneráre dignatus es ex aqua et Spíritu Sancto, tríbuens eis remissiónem omnium peccatórum, diésque nostros in tua pace dispónas, atque ab ætérna damnatióne nos éripi, et in electórum tuórum iúbeas grege numerári.",
+          "pt": "Esta oblação da nossa servidão e de toda a vossa família, Vos suplicamos, Senhor, que benignamente aceiteis, a qual Vos oferecemos também por aqueles que Vos dignastes regenerar pela água e pelo Espírito Santo, concedendo-lhes a remissão de todos os pecados; ordenai os nossos dias na vossa paz, livrai-nos da condenação eterna e mandai que sejamos contados no número dos vossos eleitos.",
+          "renderAllowed": false
+        },
+        {
+          "cueId": "AO.SM.C0162",
+          "latin": "Per Christum, Dóminum nostrum. Amen.",
+          "pt": "Por Cristo, Nosso Senhor. Ámen.",
+          "renderAllowed": false
+        }
+      ],
+      "status": "PRIOR_DRAFT_REUSE_NATIVE_MATCH_PENDING"
+    }
+  ],
+  "holds": [
+    "No native engine or browser replay. Historical Scripture drafts are selectively edited, not verse-qualified. Embedded Gloria retained as an independent Ordinary component, not translated as a chant stanza.",
+    "No independently approved texts, source-rights clearance or actual calendar resolution. Ember Saturday short and long forms deferred."
+  ]
+}
