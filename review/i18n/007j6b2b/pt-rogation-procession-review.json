@@ -1,0 +1,1639 @@
+{
+  "schema": "AO_PT_ROGATION_PROCESSION_REVIEW_V1",
+  "status": "REVIEW_ONLY",
+  "productionApproved": false,
+  "canOpenLiveSession": false,
+  "pins": {
+    "prior": {
+      "ref": "dd03dd251de7161c68e1bfe9ab26c856cb5bfec8",
+      "path": "review/i18n/007j6b2a/pt-rogation-ascension-review.json",
+      "blob": "08bda9eac32717c7934ece79582d8ce91ace505f"
+    }
+  },
+  "sources": [
+    {
+      "url": "https://ordo.fsspx.org/en/missal/votives/2120",
+      "scope": "Traditional public-domain Latin prayers, transcribed without chant accents; punctuation normalized",
+      "lines": "30–354"
+    },
+    {
+      "url": "https://ordo.fsspx.org/en/missal/rubricae/generales",
+      "scope": "Rubrics 80–90"
+    },
+    {
+      "url": "https://ordo.fsspx.org/en/missal/rubricae/missalis",
+      "scope": "Rubrics 341–347"
+    }
+  ],
+  "opening": [
+    {
+      "latin": "Exsurge, Domine, adjuva nos, et libera nos propter nomen tuum.",
+      "pt": "Levantai-Vos, Senhor, auxiliai-nos e libertai-nos por causa do vosso nome.",
+      "id": "ROG.OPEN.001",
+      "renderAllowed": false
+    },
+    {
+      "latin": "Deus, auribus nostris audivimus: patres nostri annuntiaverunt nobis.",
+      "pt": "Ó Deus, ouvimos com os nossos ouvidos; os nossos pais no-lo anunciaram.",
+      "id": "ROG.OPEN.002",
+      "renderAllowed": false
+    },
+    {
+      "latin": "Gloria Patri, et Filio, et Spiritui Sancto.",
+      "pt": "Glória ao Pai, e ao Filho, e ao Espírito Santo.",
+      "id": "ROG.OPEN.003",
+      "renderAllowed": false
+    },
+    {
+      "latin": "Sicut erat in principio, et nunc, et semper, et in sæcula sæculorum. Amen.",
+      "pt": "Como era no princípio, agora e sempre, e por todos os séculos dos séculos. Ámen.",
+      "id": "ROG.OPEN.004",
+      "renderAllowed": false
+    },
+    {
+      "latin": "Exsurge, Domine, adjuva nos, et libera nos propter nomen tuum.",
+      "pt": "Levantai-Vos, Senhor, auxiliai-nos e libertai-nos por causa do vosso nome.",
+      "id": "ROG.OPEN.005",
+      "renderAllowed": false
+    }
+  ],
+  "litany": [
+    {
+      "latin": "Kyrie eleison.",
+      "pt": "Senhor, tende piedade de nós.",
+      "responseLatin": "",
+      "responsePt": "",
+      "id": "ROG.LIT.001",
+      "renderAllowed": false,
+      "invocationRole": "CANTORS",
+      "responseRole": "SOURCE_UNQUALIFIED"
+    },
+    {
+      "latin": "Christe eleison.",
+      "pt": "Cristo, tende piedade de nós.",
+      "responseLatin": "",
+      "responsePt": "",
+      "id": "ROG.LIT.002",
+      "renderAllowed": false,
+      "invocationRole": "CANTORS",
+      "responseRole": "SOURCE_UNQUALIFIED"
+    },
+    {
+      "latin": "Kyrie eleison.",
+      "pt": "Senhor, tende piedade de nós.",
+      "responseLatin": "",
+      "responsePt": "",
+      "id": "ROG.LIT.003",
+      "renderAllowed": false,
+      "invocationRole": "CANTORS",
+      "responseRole": "SOURCE_UNQUALIFIED"
+    },
+    {
+      "latin": "Pater de cælis Deus",
+      "pt": "Deus Pai do céu",
+      "responseLatin": "miserere nobis.",
+      "responsePt": "tende piedade de nós.",
+      "id": "ROG.LIT.004",
+      "renderAllowed": false,
+      "invocationRole": "CANTORS",
+      "responseRole": "ALL"
+    },
+    {
+      "latin": "Fili Redemptor mundi Deus",
+      "pt": "Deus Filho, Redentor do mundo",
+      "responseLatin": "miserere nobis.",
+      "responsePt": "tende piedade de nós.",
+      "id": "ROG.LIT.005",
+      "renderAllowed": false,
+      "invocationRole": "CANTORS",
+      "responseRole": "ALL"
+    },
+    {
+      "latin": "Spiritus Sancte Deus",
+      "pt": "Deus Espírito Santo",
+      "responseLatin": "miserere nobis.",
+      "responsePt": "tende piedade de nós.",
+      "id": "ROG.LIT.006",
+      "renderAllowed": false,
+      "invocationRole": "CANTORS",
+      "responseRole": "ALL"
+    },
+    {
+      "latin": "Sancta Trinitas unus Deus",
+      "pt": "Santíssima Trindade, um só Deus",
+      "responseLatin": "miserere nobis.",
+      "responsePt": "tende piedade de nós.",
+      "id": "ROG.LIT.007",
+      "renderAllowed": false,
+      "invocationRole": "CANTORS",
+      "responseRole": "ALL"
+    },
+    {
+      "latin": "Sancta Maria",
+      "pt": "Santa Maria",
+      "responseLatin": "ora pro nobis.",
+      "responsePt": "rogai por nós.",
+      "id": "ROG.LIT.008",
+      "renderAllowed": false,
+      "invocationRole": "CANTORS",
+      "responseRole": "ALL"
+    },
+    {
+      "latin": "Sancta Dei Genitrix",
+      "pt": "Santa Mãe de Deus",
+      "responseLatin": "ora pro nobis.",
+      "responsePt": "rogai por nós.",
+      "id": "ROG.LIT.009",
+      "renderAllowed": false,
+      "invocationRole": "CANTORS",
+      "responseRole": "ALL"
+    },
+    {
+      "latin": "Sancta Virgo virginum",
+      "pt": "Santa Virgem das virgens",
+      "responseLatin": "ora pro nobis.",
+      "responsePt": "rogai por nós.",
+      "id": "ROG.LIT.010",
+      "renderAllowed": false,
+      "invocationRole": "CANTORS",
+      "responseRole": "ALL"
+    },
+    {
+      "latin": "Sancte Michael",
+      "pt": "São Miguel",
+      "responseLatin": "ora pro nobis.",
+      "responsePt": "rogai por nós.",
+      "id": "ROG.LIT.011",
+      "renderAllowed": false,
+      "invocationRole": "CANTORS",
+      "responseRole": "ALL"
+    },
+    {
+      "latin": "Sancte Gabriel",
+      "pt": "São Gabriel",
+      "responseLatin": "ora pro nobis.",
+      "responsePt": "rogai por nós.",
+      "id": "ROG.LIT.012",
+      "renderAllowed": false,
+      "invocationRole": "CANTORS",
+      "responseRole": "ALL"
+    },
+    {
+      "latin": "Sancte Raphael",
+      "pt": "São Rafael",
+      "responseLatin": "ora pro nobis.",
+      "responsePt": "rogai por nós.",
+      "id": "ROG.LIT.013",
+      "renderAllowed": false,
+      "invocationRole": "CANTORS",
+      "responseRole": "ALL"
+    },
+    {
+      "latin": "Omnes sancti Angeli et Archangeli",
+      "pt": "Todos os santos Anjos e Arcanjos",
+      "responseLatin": "orate pro nobis.",
+      "responsePt": "rogai por nós.",
+      "id": "ROG.LIT.014",
+      "renderAllowed": false,
+      "invocationRole": "CANTORS",
+      "responseRole": "ALL"
+    },
+    {
+      "latin": "Omnes sancti beatorum Spirituum ordines",
+      "pt": "Todas as santas ordens dos Espíritos bem-aventurados",
+      "responseLatin": "orate pro nobis.",
+      "responsePt": "rogai por nós.",
+      "id": "ROG.LIT.015",
+      "renderAllowed": false,
+      "invocationRole": "CANTORS",
+      "responseRole": "ALL"
+    },
+    {
+      "latin": "Sancte Joannes Baptista",
+      "pt": "São João Baptista",
+      "responseLatin": "ora pro nobis.",
+      "responsePt": "rogai por nós.",
+      "id": "ROG.LIT.016",
+      "renderAllowed": false,
+      "invocationRole": "CANTORS",
+      "responseRole": "ALL"
+    },
+    {
+      "latin": "Sancte Joseph",
+      "pt": "São José",
+      "responseLatin": "ora pro nobis.",
+      "responsePt": "rogai por nós.",
+      "id": "ROG.LIT.017",
+      "renderAllowed": false,
+      "invocationRole": "CANTORS",
+      "responseRole": "ALL"
+    },
+    {
+      "latin": "Omnes sancti Patriarchæ et Prophetæ",
+      "pt": "Todos os santos Patriarcas e Profetas",
+      "responseLatin": "orate pro nobis.",
+      "responsePt": "rogai por nós.",
+      "id": "ROG.LIT.018",
+      "renderAllowed": false,
+      "invocationRole": "CANTORS",
+      "responseRole": "ALL"
+    },
+    {
+      "latin": "Sancte Petre",
+      "pt": "São Pedro",
+      "responseLatin": "ora pro nobis.",
+      "responsePt": "rogai por nós.",
+      "id": "ROG.LIT.019",
+      "renderAllowed": false,
+      "invocationRole": "CANTORS",
+      "responseRole": "ALL"
+    },
+    {
+      "latin": "Sancte Paule",
+      "pt": "São Paulo",
+      "responseLatin": "ora pro nobis.",
+      "responsePt": "rogai por nós.",
+      "id": "ROG.LIT.020",
+      "renderAllowed": false,
+      "invocationRole": "CANTORS",
+      "responseRole": "ALL"
+    },
+    {
+      "latin": "Sancte Andrea",
+      "pt": "Santo André",
+      "responseLatin": "ora pro nobis.",
+      "responsePt": "rogai por nós.",
+      "id": "ROG.LIT.021",
+      "renderAllowed": false,
+      "invocationRole": "CANTORS",
+      "responseRole": "ALL"
+    },
+    {
+      "latin": "Sancte Jacobe",
+      "pt": "São Tiago",
+      "responseLatin": "ora pro nobis.",
+      "responsePt": "rogai por nós.",
+      "id": "ROG.LIT.022",
+      "renderAllowed": false,
+      "invocationRole": "CANTORS",
+      "responseRole": "ALL"
+    },
+    {
+      "latin": "Sancte Joannes",
+      "pt": "São João",
+      "responseLatin": "ora pro nobis.",
+      "responsePt": "rogai por nós.",
+      "id": "ROG.LIT.023",
+      "renderAllowed": false,
+      "invocationRole": "CANTORS",
+      "responseRole": "ALL"
+    },
+    {
+      "latin": "Sancte Thoma",
+      "pt": "São Tomé",
+      "responseLatin": "ora pro nobis.",
+      "responsePt": "rogai por nós.",
+      "id": "ROG.LIT.024",
+      "renderAllowed": false,
+      "invocationRole": "CANTORS",
+      "responseRole": "ALL"
+    },
+    {
+      "latin": "Sancte Jacobe",
+      "pt": "São Tiago",
+      "responseLatin": "ora pro nobis.",
+      "responsePt": "rogai por nós.",
+      "id": "ROG.LIT.025",
+      "renderAllowed": false,
+      "invocationRole": "CANTORS",
+      "responseRole": "ALL"
+    },
+    {
+      "latin": "Sancte Philippe",
+      "pt": "São Filipe",
+      "responseLatin": "ora pro nobis.",
+      "responsePt": "rogai por nós.",
+      "id": "ROG.LIT.026",
+      "renderAllowed": false,
+      "invocationRole": "CANTORS",
+      "responseRole": "ALL"
+    },
+    {
+      "latin": "Sancte Bartholomæe",
+      "pt": "São Bartolomeu",
+      "responseLatin": "ora pro nobis.",
+      "responsePt": "rogai por nós.",
+      "id": "ROG.LIT.027",
+      "renderAllowed": false,
+      "invocationRole": "CANTORS",
+      "responseRole": "ALL"
+    },
+    {
+      "latin": "Sancte Matthæe",
+      "pt": "São Mateus",
+      "responseLatin": "ora pro nobis.",
+      "responsePt": "rogai por nós.",
+      "id": "ROG.LIT.028",
+      "renderAllowed": false,
+      "invocationRole": "CANTORS",
+      "responseRole": "ALL"
+    },
+    {
+      "latin": "Sancte Simon",
+      "pt": "São Simão",
+      "responseLatin": "ora pro nobis.",
+      "responsePt": "rogai por nós.",
+      "id": "ROG.LIT.029",
+      "renderAllowed": false,
+      "invocationRole": "CANTORS",
+      "responseRole": "ALL"
+    },
+    {
+      "latin": "Sancte Thaddæe",
+      "pt": "São Tadeu",
+      "responseLatin": "ora pro nobis.",
+      "responsePt": "rogai por nós.",
+      "id": "ROG.LIT.030",
+      "renderAllowed": false,
+      "invocationRole": "CANTORS",
+      "responseRole": "ALL"
+    },
+    {
+      "latin": "Sancte Matthia",
+      "pt": "São Matias",
+      "responseLatin": "ora pro nobis.",
+      "responsePt": "rogai por nós.",
+      "id": "ROG.LIT.031",
+      "renderAllowed": false,
+      "invocationRole": "CANTORS",
+      "responseRole": "ALL"
+    },
+    {
+      "latin": "Sancte Barnaba",
+      "pt": "São Barnabé",
+      "responseLatin": "ora pro nobis.",
+      "responsePt": "rogai por nós.",
+      "id": "ROG.LIT.032",
+      "renderAllowed": false,
+      "invocationRole": "CANTORS",
+      "responseRole": "ALL"
+    },
+    {
+      "latin": "Sancte Luca",
+      "pt": "São Lucas",
+      "responseLatin": "ora pro nobis.",
+      "responsePt": "rogai por nós.",
+      "id": "ROG.LIT.033",
+      "renderAllowed": false,
+      "invocationRole": "CANTORS",
+      "responseRole": "ALL"
+    },
+    {
+      "latin": "Sancte Marce",
+      "pt": "São Marcos",
+      "responseLatin": "ora pro nobis.",
+      "responsePt": "rogai por nós.",
+      "id": "ROG.LIT.034",
+      "renderAllowed": false,
+      "invocationRole": "CANTORS",
+      "responseRole": "ALL"
+    },
+    {
+      "latin": "Omnes sancti Apostoli et Evangelistæ",
+      "pt": "Todos os santos Apóstolos e Evangelistas",
+      "responseLatin": "orate pro nobis.",
+      "responsePt": "rogai por nós.",
+      "id": "ROG.LIT.035",
+      "renderAllowed": false,
+      "invocationRole": "CANTORS",
+      "responseRole": "ALL"
+    },
+    {
+      "latin": "Omnes sancti Discipuli Domini",
+      "pt": "Todos os santos Discípulos do Senhor",
+      "responseLatin": "orate pro nobis.",
+      "responsePt": "rogai por nós.",
+      "id": "ROG.LIT.036",
+      "renderAllowed": false,
+      "invocationRole": "CANTORS",
+      "responseRole": "ALL"
+    },
+    {
+      "latin": "Omnes sancti Innocentes",
+      "pt": "Todos os santos Inocentes",
+      "responseLatin": "orate pro nobis.",
+      "responsePt": "rogai por nós.",
+      "id": "ROG.LIT.037",
+      "renderAllowed": false,
+      "invocationRole": "CANTORS",
+      "responseRole": "ALL"
+    },
+    {
+      "latin": "Sancte Stephane",
+      "pt": "Santo Estêvão",
+      "responseLatin": "ora pro nobis.",
+      "responsePt": "rogai por nós.",
+      "id": "ROG.LIT.038",
+      "renderAllowed": false,
+      "invocationRole": "CANTORS",
+      "responseRole": "ALL"
+    },
+    {
+      "latin": "Sancte Laurenti",
+      "pt": "São Lourenço",
+      "responseLatin": "ora pro nobis.",
+      "responsePt": "rogai por nós.",
+      "id": "ROG.LIT.039",
+      "renderAllowed": false,
+      "invocationRole": "CANTORS",
+      "responseRole": "ALL"
+    },
+    {
+      "latin": "Sancte Vincenti",
+      "pt": "São Vicente",
+      "responseLatin": "ora pro nobis.",
+      "responsePt": "rogai por nós.",
+      "id": "ROG.LIT.040",
+      "renderAllowed": false,
+      "invocationRole": "CANTORS",
+      "responseRole": "ALL"
+    },
+    {
+      "latin": "Sancti Fabiane et Sebastiane",
+      "pt": "Santos Fabiano e Sebastião",
+      "responseLatin": "orate pro nobis.",
+      "responsePt": "rogai por nós.",
+      "id": "ROG.LIT.041",
+      "renderAllowed": false,
+      "invocationRole": "CANTORS",
+      "responseRole": "ALL"
+    },
+    {
+      "latin": "Sancti Joannes et Paule",
+      "pt": "Santos João e Paulo",
+      "responseLatin": "orate pro nobis.",
+      "responsePt": "rogai por nós.",
+      "id": "ROG.LIT.042",
+      "renderAllowed": false,
+      "invocationRole": "CANTORS",
+      "responseRole": "ALL"
+    },
+    {
+      "latin": "Sancti Cosma et Damiane",
+      "pt": "Santos Cosme e Damião",
+      "responseLatin": "orate pro nobis.",
+      "responsePt": "rogai por nós.",
+      "id": "ROG.LIT.043",
+      "renderAllowed": false,
+      "invocationRole": "CANTORS",
+      "responseRole": "ALL"
+    },
+    {
+      "latin": "Sancti Gervasi et Protasi",
+      "pt": "Santos Gervásio e Protásio",
+      "responseLatin": "orate pro nobis.",
+      "responsePt": "rogai por nós.",
+      "id": "ROG.LIT.044",
+      "renderAllowed": false,
+      "invocationRole": "CANTORS",
+      "responseRole": "ALL"
+    },
+    {
+      "latin": "Omnes sancti Martyres",
+      "pt": "Todos os santos Mártires",
+      "responseLatin": "orate pro nobis.",
+      "responsePt": "rogai por nós.",
+      "id": "ROG.LIT.045",
+      "renderAllowed": false,
+      "invocationRole": "CANTORS",
+      "responseRole": "ALL"
+    },
+    {
+      "latin": "Sancte Silvester",
+      "pt": "São Silvestre",
+      "responseLatin": "ora pro nobis.",
+      "responsePt": "rogai por nós.",
+      "id": "ROG.LIT.046",
+      "renderAllowed": false,
+      "invocationRole": "CANTORS",
+      "responseRole": "ALL"
+    },
+    {
+      "latin": "Sancte Gregori",
+      "pt": "São Gregório",
+      "responseLatin": "ora pro nobis.",
+      "responsePt": "rogai por nós.",
+      "id": "ROG.LIT.047",
+      "renderAllowed": false,
+      "invocationRole": "CANTORS",
+      "responseRole": "ALL"
+    },
+    {
+      "latin": "Sancte Ambrosi",
+      "pt": "Santo Ambrósio",
+      "responseLatin": "ora pro nobis.",
+      "responsePt": "rogai por nós.",
+      "id": "ROG.LIT.048",
+      "renderAllowed": false,
+      "invocationRole": "CANTORS",
+      "responseRole": "ALL"
+    },
+    {
+      "latin": "Sancte Augustine",
+      "pt": "Santo Agostinho",
+      "responseLatin": "ora pro nobis.",
+      "responsePt": "rogai por nós.",
+      "id": "ROG.LIT.049",
+      "renderAllowed": false,
+      "invocationRole": "CANTORS",
+      "responseRole": "ALL"
+    },
+    {
+      "latin": "Sancte Hieronyme",
+      "pt": "São Jerónimo",
+      "responseLatin": "ora pro nobis.",
+      "responsePt": "rogai por nós.",
+      "id": "ROG.LIT.050",
+      "renderAllowed": false,
+      "invocationRole": "CANTORS",
+      "responseRole": "ALL"
+    },
+    {
+      "latin": "Sancte Martine",
+      "pt": "São Martinho",
+      "responseLatin": "ora pro nobis.",
+      "responsePt": "rogai por nós.",
+      "id": "ROG.LIT.051",
+      "renderAllowed": false,
+      "invocationRole": "CANTORS",
+      "responseRole": "ALL"
+    },
+    {
+      "latin": "Sancte Nicolae",
+      "pt": "São Nicolau",
+      "responseLatin": "ora pro nobis.",
+      "responsePt": "rogai por nós.",
+      "id": "ROG.LIT.052",
+      "renderAllowed": false,
+      "invocationRole": "CANTORS",
+      "responseRole": "ALL"
+    },
+    {
+      "latin": "Omnes sancti Pontifices et Confessores",
+      "pt": "Todos os santos Pontífices e Confessores",
+      "responseLatin": "orate pro nobis.",
+      "responsePt": "rogai por nós.",
+      "id": "ROG.LIT.053",
+      "renderAllowed": false,
+      "invocationRole": "CANTORS",
+      "responseRole": "ALL"
+    },
+    {
+      "latin": "Omnes sancti Doctores",
+      "pt": "Todos os santos Doutores",
+      "responseLatin": "orate pro nobis.",
+      "responsePt": "rogai por nós.",
+      "id": "ROG.LIT.054",
+      "renderAllowed": false,
+      "invocationRole": "CANTORS",
+      "responseRole": "ALL"
+    },
+    {
+      "latin": "Sancte Antoni",
+      "pt": "Santo Antão",
+      "responseLatin": "ora pro nobis.",
+      "responsePt": "rogai por nós.",
+      "id": "ROG.LIT.055",
+      "renderAllowed": false,
+      "invocationRole": "CANTORS",
+      "responseRole": "ALL"
+    },
+    {
+      "latin": "Sancte Benedicte",
+      "pt": "São Bento",
+      "responseLatin": "ora pro nobis.",
+      "responsePt": "rogai por nós.",
+      "id": "ROG.LIT.056",
+      "renderAllowed": false,
+      "invocationRole": "CANTORS",
+      "responseRole": "ALL"
+    },
+    {
+      "latin": "Sancte Bernarde",
+      "pt": "São Bernardo",
+      "responseLatin": "ora pro nobis.",
+      "responsePt": "rogai por nós.",
+      "id": "ROG.LIT.057",
+      "renderAllowed": false,
+      "invocationRole": "CANTORS",
+      "responseRole": "ALL"
+    },
+    {
+      "latin": "Sancte Dominice",
+      "pt": "São Domingos",
+      "responseLatin": "ora pro nobis.",
+      "responsePt": "rogai por nós.",
+      "id": "ROG.LIT.058",
+      "renderAllowed": false,
+      "invocationRole": "CANTORS",
+      "responseRole": "ALL"
+    },
+    {
+      "latin": "Sancte Francisce",
+      "pt": "São Francisco",
+      "responseLatin": "ora pro nobis.",
+      "responsePt": "rogai por nós.",
+      "id": "ROG.LIT.059",
+      "renderAllowed": false,
+      "invocationRole": "CANTORS",
+      "responseRole": "ALL"
+    },
+    {
+      "latin": "Omnes sancti Sacerdotes et Levitæ",
+      "pt": "Todos os santos Sacerdotes e Levitas",
+      "responseLatin": "orate pro nobis.",
+      "responsePt": "rogai por nós.",
+      "id": "ROG.LIT.060",
+      "renderAllowed": false,
+      "invocationRole": "CANTORS",
+      "responseRole": "ALL"
+    },
+    {
+      "latin": "Omnes sancti Monachi et Eremitæ",
+      "pt": "Todos os santos Monges e Eremitas",
+      "responseLatin": "orate pro nobis.",
+      "responsePt": "rogai por nós.",
+      "id": "ROG.LIT.061",
+      "renderAllowed": false,
+      "invocationRole": "CANTORS",
+      "responseRole": "ALL"
+    },
+    {
+      "latin": "Sancta Maria Magdalena",
+      "pt": "Santa Maria Madalena",
+      "responseLatin": "ora pro nobis.",
+      "responsePt": "rogai por nós.",
+      "id": "ROG.LIT.062",
+      "renderAllowed": false,
+      "invocationRole": "CANTORS",
+      "responseRole": "ALL"
+    },
+    {
+      "latin": "Sancta Agatha",
+      "pt": "Santa Águeda",
+      "responseLatin": "ora pro nobis.",
+      "responsePt": "rogai por nós.",
+      "id": "ROG.LIT.063",
+      "renderAllowed": false,
+      "invocationRole": "CANTORS",
+      "responseRole": "ALL"
+    },
+    {
+      "latin": "Sancta Lucia",
+      "pt": "Santa Luzia",
+      "responseLatin": "ora pro nobis.",
+      "responsePt": "rogai por nós.",
+      "id": "ROG.LIT.064",
+      "renderAllowed": false,
+      "invocationRole": "CANTORS",
+      "responseRole": "ALL"
+    },
+    {
+      "latin": "Sancta Agnes",
+      "pt": "Santa Inês",
+      "responseLatin": "ora pro nobis.",
+      "responsePt": "rogai por nós.",
+      "id": "ROG.LIT.065",
+      "renderAllowed": false,
+      "invocationRole": "CANTORS",
+      "responseRole": "ALL"
+    },
+    {
+      "latin": "Sancta Cæcilia",
+      "pt": "Santa Cecília",
+      "responseLatin": "ora pro nobis.",
+      "responsePt": "rogai por nós.",
+      "id": "ROG.LIT.066",
+      "renderAllowed": false,
+      "invocationRole": "CANTORS",
+      "responseRole": "ALL"
+    },
+    {
+      "latin": "Sancta Catharina",
+      "pt": "Santa Catarina",
+      "responseLatin": "ora pro nobis.",
+      "responsePt": "rogai por nós.",
+      "id": "ROG.LIT.067",
+      "renderAllowed": false,
+      "invocationRole": "CANTORS",
+      "responseRole": "ALL"
+    },
+    {
+      "latin": "Sancta Anastasia",
+      "pt": "Santa Anastácia",
+      "responseLatin": "ora pro nobis.",
+      "responsePt": "rogai por nós.",
+      "id": "ROG.LIT.068",
+      "renderAllowed": false,
+      "invocationRole": "CANTORS",
+      "responseRole": "ALL"
+    },
+    {
+      "latin": "Omnes sanctæ Virgines et Viduæ",
+      "pt": "Todas as santas Virgens e Viúvas",
+      "responseLatin": "orate pro nobis.",
+      "responsePt": "rogai por nós.",
+      "id": "ROG.LIT.069",
+      "renderAllowed": false,
+      "invocationRole": "CANTORS",
+      "responseRole": "ALL"
+    },
+    {
+      "latin": "Omnes Sancti et Sanctæ Dei",
+      "pt": "Todos os Santos e Santas de Deus",
+      "responseLatin": "intercedite pro nobis.",
+      "responsePt": "intercedei por nós.",
+      "id": "ROG.LIT.070",
+      "renderAllowed": false,
+      "invocationRole": "CANTORS",
+      "responseRole": "ALL"
+    },
+    {
+      "latin": "Propitius esto",
+      "pt": "Sede-nos propício",
+      "responseLatin": "parce nobis, Domine.",
+      "responsePt": "perdoai-nos, Senhor.",
+      "id": "ROG.LIT.071",
+      "renderAllowed": false,
+      "invocationRole": "CANTORS",
+      "responseRole": "ALL"
+    },
+    {
+      "latin": "Propitius esto",
+      "pt": "Sede-nos propício",
+      "responseLatin": "exaudi nos, Domine.",
+      "responsePt": "ouvi-nos, Senhor.",
+      "id": "ROG.LIT.072",
+      "renderAllowed": false,
+      "invocationRole": "CANTORS",
+      "responseRole": "ALL"
+    },
+    {
+      "latin": "Ab omni malo",
+      "pt": "De todo o mal",
+      "responseLatin": "libera nos, Domine.",
+      "responsePt": "livrai-nos, Senhor.",
+      "id": "ROG.LIT.073",
+      "renderAllowed": false,
+      "invocationRole": "CANTORS",
+      "responseRole": "ALL"
+    },
+    {
+      "latin": "Ab omni peccato",
+      "pt": "De todo o pecado",
+      "responseLatin": "libera nos, Domine.",
+      "responsePt": "livrai-nos, Senhor.",
+      "id": "ROG.LIT.074",
+      "renderAllowed": false,
+      "invocationRole": "CANTORS",
+      "responseRole": "ALL"
+    },
+    {
+      "latin": "Ab ira tua",
+      "pt": "Da vossa ira",
+      "responseLatin": "libera nos, Domine.",
+      "responsePt": "livrai-nos, Senhor.",
+      "id": "ROG.LIT.075",
+      "renderAllowed": false,
+      "invocationRole": "CANTORS",
+      "responseRole": "ALL"
+    },
+    {
+      "latin": "A subitanea et improvisa morte",
+      "pt": "Da morte súbita e imprevista",
+      "responseLatin": "libera nos, Domine.",
+      "responsePt": "livrai-nos, Senhor.",
+      "id": "ROG.LIT.076",
+      "renderAllowed": false,
+      "invocationRole": "CANTORS",
+      "responseRole": "ALL"
+    },
+    {
+      "latin": "Ab insidiis diaboli",
+      "pt": "Das ciladas do demónio",
+      "responseLatin": "libera nos, Domine.",
+      "responsePt": "livrai-nos, Senhor.",
+      "id": "ROG.LIT.077",
+      "renderAllowed": false,
+      "invocationRole": "CANTORS",
+      "responseRole": "ALL"
+    },
+    {
+      "latin": "Ab ira, et odio, et omni mala voluntate",
+      "pt": "Da ira, do ódio e de toda a má vontade",
+      "responseLatin": "libera nos, Domine.",
+      "responsePt": "livrai-nos, Senhor.",
+      "id": "ROG.LIT.078",
+      "renderAllowed": false,
+      "invocationRole": "CANTORS",
+      "responseRole": "ALL"
+    },
+    {
+      "latin": "A spiritu fornicationis",
+      "pt": "Do espírito de fornicação",
+      "responseLatin": "libera nos, Domine.",
+      "responsePt": "livrai-nos, Senhor.",
+      "id": "ROG.LIT.079",
+      "renderAllowed": false,
+      "invocationRole": "CANTORS",
+      "responseRole": "ALL"
+    },
+    {
+      "latin": "A fulgure et tempestate",
+      "pt": "Do raio e da tempestade",
+      "responseLatin": "libera nos, Domine.",
+      "responsePt": "livrai-nos, Senhor.",
+      "id": "ROG.LIT.080",
+      "renderAllowed": false,
+      "invocationRole": "CANTORS",
+      "responseRole": "ALL"
+    },
+    {
+      "latin": "A flagello terræmotus",
+      "pt": "Do flagelo dos terramotos",
+      "responseLatin": "libera nos, Domine.",
+      "responsePt": "livrai-nos, Senhor.",
+      "id": "ROG.LIT.081",
+      "renderAllowed": false,
+      "invocationRole": "CANTORS",
+      "responseRole": "ALL"
+    },
+    {
+      "latin": "A peste, fame, et bello",
+      "pt": "Da peste, da fome e da guerra",
+      "responseLatin": "libera nos, Domine.",
+      "responsePt": "livrai-nos, Senhor.",
+      "id": "ROG.LIT.082",
+      "renderAllowed": false,
+      "invocationRole": "CANTORS",
+      "responseRole": "ALL"
+    },
+    {
+      "latin": "A morte perpetua",
+      "pt": "Da morte perpétua",
+      "responseLatin": "libera nos, Domine.",
+      "responsePt": "livrai-nos, Senhor.",
+      "id": "ROG.LIT.083",
+      "renderAllowed": false,
+      "invocationRole": "CANTORS",
+      "responseRole": "ALL"
+    },
+    {
+      "latin": "Per mysterium sanctæ incarnationis tuæ",
+      "pt": "Pelo mistério da vossa santa Encarnação",
+      "responseLatin": "libera nos, Domine.",
+      "responsePt": "livrai-nos, Senhor.",
+      "id": "ROG.LIT.084",
+      "renderAllowed": false,
+      "invocationRole": "CANTORS",
+      "responseRole": "ALL"
+    },
+    {
+      "latin": "Per adventum tuum",
+      "pt": "Pela vossa vinda",
+      "responseLatin": "libera nos, Domine.",
+      "responsePt": "livrai-nos, Senhor.",
+      "id": "ROG.LIT.085",
+      "renderAllowed": false,
+      "invocationRole": "CANTORS",
+      "responseRole": "ALL"
+    },
+    {
+      "latin": "Per nativitatem tuam",
+      "pt": "Pelo vosso nascimento",
+      "responseLatin": "libera nos, Domine.",
+      "responsePt": "livrai-nos, Senhor.",
+      "id": "ROG.LIT.086",
+      "renderAllowed": false,
+      "invocationRole": "CANTORS",
+      "responseRole": "ALL"
+    },
+    {
+      "latin": "Per baptismum et sanctum jejunium tuum",
+      "pt": "Pelo vosso baptismo e santo jejum",
+      "responseLatin": "libera nos, Domine.",
+      "responsePt": "livrai-nos, Senhor.",
+      "id": "ROG.LIT.087",
+      "renderAllowed": false,
+      "invocationRole": "CANTORS",
+      "responseRole": "ALL"
+    },
+    {
+      "latin": "Per crucem et passionem tuam",
+      "pt": "Pela vossa Cruz e Paixão",
+      "responseLatin": "libera nos, Domine.",
+      "responsePt": "livrai-nos, Senhor.",
+      "id": "ROG.LIT.088",
+      "renderAllowed": false,
+      "invocationRole": "CANTORS",
+      "responseRole": "ALL"
+    },
+    {
+      "latin": "Per mortem et sepulturam tuam",
+      "pt": "Pela vossa morte e sepultura",
+      "responseLatin": "libera nos, Domine.",
+      "responsePt": "livrai-nos, Senhor.",
+      "id": "ROG.LIT.089",
+      "renderAllowed": false,
+      "invocationRole": "CANTORS",
+      "responseRole": "ALL"
+    },
+    {
+      "latin": "Per sanctam resurrectionem tuam",
+      "pt": "Pela vossa santa Ressurreição",
+      "responseLatin": "libera nos, Domine.",
+      "responsePt": "livrai-nos, Senhor.",
+      "id": "ROG.LIT.090",
+      "renderAllowed": false,
+      "invocationRole": "CANTORS",
+      "responseRole": "ALL"
+    },
+    {
+      "latin": "Per admirabilem ascensionem tuam",
+      "pt": "Pela vossa admirável Ascensão",
+      "responseLatin": "libera nos, Domine.",
+      "responsePt": "livrai-nos, Senhor.",
+      "id": "ROG.LIT.091",
+      "renderAllowed": false,
+      "invocationRole": "CANTORS",
+      "responseRole": "ALL"
+    },
+    {
+      "latin": "Per adventum Spiritus Sancti Paracliti",
+      "pt": "Pela vinda do Espírito Santo Paráclito",
+      "responseLatin": "libera nos, Domine.",
+      "responsePt": "livrai-nos, Senhor.",
+      "id": "ROG.LIT.092",
+      "renderAllowed": false,
+      "invocationRole": "CANTORS",
+      "responseRole": "ALL"
+    },
+    {
+      "latin": "In die judicii",
+      "pt": "No dia do juízo",
+      "responseLatin": "libera nos, Domine.",
+      "responsePt": "livrai-nos, Senhor.",
+      "id": "ROG.LIT.093",
+      "renderAllowed": false,
+      "invocationRole": "CANTORS",
+      "responseRole": "ALL"
+    },
+    {
+      "latin": "Peccatores",
+      "pt": "Nós, pecadores",
+      "responseLatin": "te rogamus audi nos.",
+      "responsePt": "nós Vos rogamos, ouvi-nos.",
+      "id": "ROG.LIT.094",
+      "renderAllowed": false,
+      "invocationRole": "CANTORS",
+      "responseRole": "ALL"
+    },
+    {
+      "latin": "Ut nobis parcas",
+      "pt": "Que nos perdoeis",
+      "responseLatin": "te rogamus audi nos.",
+      "responsePt": "nós Vos rogamos, ouvi-nos.",
+      "id": "ROG.LIT.095",
+      "renderAllowed": false,
+      "invocationRole": "CANTORS",
+      "responseRole": "ALL"
+    },
+    {
+      "latin": "Ut nobis indulgeas",
+      "pt": "Que useis de indulgência para connosco",
+      "responseLatin": "te rogamus audi nos.",
+      "responsePt": "nós Vos rogamos, ouvi-nos.",
+      "id": "ROG.LIT.096",
+      "renderAllowed": false,
+      "invocationRole": "CANTORS",
+      "responseRole": "ALL"
+    },
+    {
+      "latin": "Ut ad veram pænitentiam nos perducere digneris",
+      "pt": "Que Vos digneis conduzir-nos à verdadeira penitência",
+      "responseLatin": "te rogamus audi nos.",
+      "responsePt": "nós Vos rogamos, ouvi-nos.",
+      "id": "ROG.LIT.097",
+      "renderAllowed": false,
+      "invocationRole": "CANTORS",
+      "responseRole": "ALL"
+    },
+    {
+      "latin": "Ut Ecclesiam tuam sanctam regere et conservare digneris",
+      "pt": "Que Vos digneis reger e conservar a vossa santa Igreja",
+      "responseLatin": "te rogamus audi nos.",
+      "responsePt": "nós Vos rogamos, ouvi-nos.",
+      "id": "ROG.LIT.098",
+      "renderAllowed": false,
+      "invocationRole": "CANTORS",
+      "responseRole": "ALL"
+    },
+    {
+      "latin": "Ut Domnum Apostolicum et omnes ecclesiasticos ordines in sancta religione conservare digneris",
+      "pt": "Que Vos digneis conservar o Sumo Pontífice e todas as ordens eclesiásticas na santa religião",
+      "responseLatin": "te rogamus audi nos.",
+      "responsePt": "nós Vos rogamos, ouvi-nos.",
+      "id": "ROG.LIT.099",
+      "renderAllowed": false,
+      "invocationRole": "CANTORS",
+      "responseRole": "ALL"
+    },
+    {
+      "latin": "Ut inimicos sanctæ Ecclesiæ humiliare digneris",
+      "pt": "Que Vos digneis humilhar os inimigos da santa Igreja",
+      "responseLatin": "te rogamus audi nos.",
+      "responsePt": "nós Vos rogamos, ouvi-nos.",
+      "id": "ROG.LIT.100",
+      "renderAllowed": false,
+      "invocationRole": "CANTORS",
+      "responseRole": "ALL"
+    },
+    {
+      "latin": "Ut regibus et principibus christianis pacem et veram concordiam donare digneris",
+      "pt": "Que Vos digneis conceder aos reis e príncipes cristãos a paz e a verdadeira concórdia",
+      "responseLatin": "te rogamus audi nos.",
+      "responsePt": "nós Vos rogamos, ouvi-nos.",
+      "id": "ROG.LIT.101",
+      "renderAllowed": false,
+      "invocationRole": "CANTORS",
+      "responseRole": "ALL"
+    },
+    {
+      "latin": "Ut cuncto populo christiano pacem et unitatem largiri digneris",
+      "pt": "Que Vos digneis conceder a todo o povo cristão a paz e a unidade",
+      "responseLatin": "te rogamus audi nos.",
+      "responsePt": "nós Vos rogamos, ouvi-nos.",
+      "id": "ROG.LIT.102",
+      "renderAllowed": false,
+      "invocationRole": "CANTORS",
+      "responseRole": "ALL"
+    },
+    {
+      "latin": "Ut omnes errantes ad unitatem Ecclesiæ revocare, et infideles universos ad Evangelii lumen perducere digneris",
+      "pt": "Que Vos digneis reconduzir todos os que erram à unidade da Igreja e conduzir todos os infiéis à luz do Evangelho",
+      "responseLatin": "te rogamus audi nos.",
+      "responsePt": "nós Vos rogamos, ouvi-nos.",
+      "id": "ROG.LIT.103",
+      "renderAllowed": false,
+      "invocationRole": "CANTORS",
+      "responseRole": "ALL"
+    },
+    {
+      "latin": "Ut nosmetipsos in tuo sancto servitio confortare et conservare digneris",
+      "pt": "Que Vos digneis fortalecer-nos e conservar-nos no vosso santo serviço",
+      "responseLatin": "te rogamus audi nos.",
+      "responsePt": "nós Vos rogamos, ouvi-nos.",
+      "id": "ROG.LIT.104",
+      "renderAllowed": false,
+      "invocationRole": "CANTORS",
+      "responseRole": "ALL"
+    },
+    {
+      "latin": "Ut mentes nostras ad cælestia desideria erigas",
+      "pt": "Que eleveis os nossos espíritos aos desejos celestes",
+      "responseLatin": "te rogamus audi nos.",
+      "responsePt": "nós Vos rogamos, ouvi-nos.",
+      "id": "ROG.LIT.105",
+      "renderAllowed": false,
+      "invocationRole": "CANTORS",
+      "responseRole": "ALL"
+    },
+    {
+      "latin": "Ut omnibus benefactoribus nostris sempiterna bona retribuas",
+      "pt": "Que recompenseis todos os nossos benfeitores com os bens eternos",
+      "responseLatin": "te rogamus audi nos.",
+      "responsePt": "nós Vos rogamos, ouvi-nos.",
+      "id": "ROG.LIT.106",
+      "renderAllowed": false,
+      "invocationRole": "CANTORS",
+      "responseRole": "ALL"
+    },
+    {
+      "latin": "Ut animas nostras, fratrum, propinquorum et benefactorum nostrorum ab æterna damnatione eripias",
+      "pt": "Que livreis da condenação eterna as nossas almas e as dos nossos irmãos, parentes e benfeitores",
+      "responseLatin": "te rogamus audi nos.",
+      "responsePt": "nós Vos rogamos, ouvi-nos.",
+      "id": "ROG.LIT.107",
+      "renderAllowed": false,
+      "invocationRole": "CANTORS",
+      "responseRole": "ALL"
+    },
+    {
+      "latin": "Ut fructus terræ dare et conservare digneris",
+      "pt": "Que Vos digneis dar e conservar os frutos da terra",
+      "responseLatin": "te rogamus audi nos.",
+      "responsePt": "nós Vos rogamos, ouvi-nos.",
+      "id": "ROG.LIT.108",
+      "renderAllowed": false,
+      "invocationRole": "CANTORS",
+      "responseRole": "ALL"
+    },
+    {
+      "latin": "Ut omnibus fidelibus defunctis requiem æternam donare digneris",
+      "pt": "Que Vos digneis conceder o descanso eterno a todos os fiéis defuntos",
+      "responseLatin": "te rogamus audi nos.",
+      "responsePt": "nós Vos rogamos, ouvi-nos.",
+      "id": "ROG.LIT.109",
+      "renderAllowed": false,
+      "invocationRole": "CANTORS",
+      "responseRole": "ALL"
+    },
+    {
+      "latin": "Ut nos exaudire digneris",
+      "pt": "Que Vos digneis ouvir-nos",
+      "responseLatin": "te rogamus audi nos.",
+      "responsePt": "nós Vos rogamos, ouvi-nos.",
+      "id": "ROG.LIT.110",
+      "renderAllowed": false,
+      "invocationRole": "CANTORS",
+      "responseRole": "ALL"
+    },
+    {
+      "latin": "Fili Dei",
+      "pt": "Filho de Deus",
+      "responseLatin": "te rogamus audi nos.",
+      "responsePt": "nós Vos rogamos, ouvi-nos.",
+      "id": "ROG.LIT.111",
+      "renderAllowed": false,
+      "invocationRole": "CANTORS",
+      "responseRole": "ALL"
+    },
+    {
+      "latin": "Agnus Dei, qui tollis peccata mundi",
+      "pt": "Cordeiro de Deus, que tirais os pecados do mundo",
+      "responseLatin": "parce nobis, Domine.",
+      "responsePt": "perdoai-nos, Senhor.",
+      "id": "ROG.LIT.112",
+      "renderAllowed": false,
+      "invocationRole": "CANTORS",
+      "responseRole": "ALL"
+    },
+    {
+      "latin": "Agnus Dei, qui tollis peccata mundi",
+      "pt": "Cordeiro de Deus, que tirais os pecados do mundo",
+      "responseLatin": "exaudi nos, Domine.",
+      "responsePt": "ouvi-nos, Senhor.",
+      "id": "ROG.LIT.113",
+      "renderAllowed": false,
+      "invocationRole": "CANTORS",
+      "responseRole": "ALL"
+    },
+    {
+      "latin": "Agnus Dei, qui tollis peccata mundi",
+      "pt": "Cordeiro de Deus, que tirais os pecados do mundo",
+      "responseLatin": "miserere nobis.",
+      "responsePt": "tende piedade de nós.",
+      "id": "ROG.LIT.114",
+      "renderAllowed": false,
+      "invocationRole": "CANTORS",
+      "responseRole": "ALL"
+    },
+    {
+      "latin": "Christe, audi nos.",
+      "pt": "Cristo, ouvi-nos.",
+      "responseLatin": "",
+      "responsePt": "",
+      "id": "ROG.LIT.115",
+      "renderAllowed": false,
+      "invocationRole": "CANTORS",
+      "responseRole": "SOURCE_UNQUALIFIED"
+    },
+    {
+      "latin": "Christe, exaudi nos.",
+      "pt": "Cristo, atendei-nos.",
+      "responseLatin": "",
+      "responsePt": "",
+      "id": "ROG.LIT.116",
+      "renderAllowed": false,
+      "invocationRole": "CANTORS",
+      "responseRole": "SOURCE_UNQUALIFIED"
+    },
+    {
+      "latin": "Kyrie eleison.",
+      "pt": "Senhor, tende piedade de nós.",
+      "responseLatin": "",
+      "responsePt": "",
+      "id": "ROG.LIT.117",
+      "renderAllowed": false,
+      "invocationRole": "CANTORS",
+      "responseRole": "SOURCE_UNQUALIFIED"
+    },
+    {
+      "latin": "Christe eleison.",
+      "pt": "Cristo, tende piedade de nós.",
+      "responseLatin": "",
+      "responsePt": "",
+      "id": "ROG.LIT.118",
+      "renderAllowed": false,
+      "invocationRole": "CANTORS",
+      "responseRole": "SOURCE_UNQUALIFIED"
+    },
+    {
+      "latin": "Kyrie eleison.",
+      "pt": "Senhor, tende piedade de nós.",
+      "responseLatin": "",
+      "responsePt": "",
+      "id": "ROG.LIT.119",
+      "renderAllowed": false,
+      "invocationRole": "CANTORS",
+      "responseRole": "SOURCE_UNQUALIFIED"
+    }
+  ],
+  "pater": [
+    {
+      "latin": "Pater noster, qui es in cælis, sanctificetur nomen tuum. Adveniat regnum tuum. Fiat voluntas tua, sicut in cælo et in terra. Panem nostrum quotidianum da nobis hodie. Et dimitte nobis debita nostra, sicut et nos dimittimus debitoribus nostris.",
+      "pt": "Pai nosso, que estais nos céus, santificado seja o vosso nome. Venha a nós o vosso reino. Seja feita a vossa vontade, assim na terra como no céu. O pão nosso de cada dia nos dai hoje; perdoai-nos as nossas dívidas, assim como nós perdoamos aos nossos devedores.",
+      "speaker": "SILENT_PRAYER",
+      "id": "ROG.PATER.001",
+      "renderAllowed": false
+    },
+    {
+      "latin": "Et ne nos inducas in tentationem.",
+      "pt": "E não nos deixeis cair em tentação.",
+      "speaker": "PRIEST",
+      "id": "ROG.PATER.002",
+      "renderAllowed": false
+    },
+    {
+      "latin": "Sed libera nos a malo.",
+      "pt": "Mas livrai-nos do mal.",
+      "speaker": "ALL",
+      "id": "ROG.PATER.003",
+      "renderAllowed": false
+    }
+  ],
+  "psalm69": [
+    {
+      "latin": "Deus, in adjutorium meum intende: Domine, ad adjuvandum me festina.",
+      "pt": "Ó Deus, vinde em meu auxílio; Senhor, apressai-Vos em socorrer-me.",
+      "id": "ROG.PS.001",
+      "renderAllowed": false
+    },
+    {
+      "latin": "Confundantur et revereantur, qui quærunt animam meam.",
+      "pt": "Sejam confundidos e envergonhados os que procuram a minha alma.",
+      "id": "ROG.PS.002",
+      "renderAllowed": false
+    },
+    {
+      "latin": "Avertantur retrorsum, et erubescant, qui volunt mihi mala.",
+      "pt": "Recuem e cubram-se de vergonha os que me querem mal.",
+      "id": "ROG.PS.003",
+      "renderAllowed": false
+    },
+    {
+      "latin": "Avertantur statim erubescentes, qui dicunt mihi: Euge, euge.",
+      "pt": "Recuem logo envergonhados os que me dizem: Bem feito, bem feito.",
+      "id": "ROG.PS.004",
+      "renderAllowed": false
+    },
+    {
+      "latin": "Exsultent et lætentur in te omnes qui quærunt te, et dicant semper: Magnificetur Dominus: qui diligunt salutare tuum.",
+      "pt": "Exultem e alegrem-se em Vós todos os que Vos procuram; e digam sempre os que amam a vossa salvação: Seja engrandecido o Senhor.",
+      "id": "ROG.PS.005",
+      "renderAllowed": false
+    },
+    {
+      "latin": "Ego vero egenus, et pauper sum: Deus, adjuva me.",
+      "pt": "Eu, porém, sou indigente e pobre; ó Deus, auxiliai-me.",
+      "id": "ROG.PS.006",
+      "renderAllowed": false
+    },
+    {
+      "latin": "Adjutor meus, et liberator meus es tu: Domine, ne moreris.",
+      "pt": "Vós sois o meu auxílio e o meu libertador; Senhor, não tardeis.",
+      "id": "ROG.PS.007",
+      "renderAllowed": false
+    },
+    {
+      "latin": "Gloria Patri, et Filio, et Spiritui Sancto.",
+      "pt": "Glória ao Pai, e ao Filho, e ao Espírito Santo.",
+      "id": "ROG.PS.008",
+      "renderAllowed": false
+    },
+    {
+      "latin": "Sicut erat in principio, et nunc, et semper, et in sæcula sæculorum. Amen.",
+      "pt": "Como era no princípio, agora e sempre, e por todos os séculos dos séculos. Ámen.",
+      "id": "ROG.PS.009",
+      "renderAllowed": false
+    }
+  ],
+  "preces": [
+    {
+      "latin": "Salvos fac servos tuos.",
+      "pt": "Salvai os vossos servos.",
+      "id": "ROG.PREC.001",
+      "renderAllowed": false,
+      "speaker": "PRIEST"
+    },
+    {
+      "latin": "Deus meus sperantes in te.",
+      "pt": "Meu Deus, que em Vós esperam.",
+      "id": "ROG.PREC.002",
+      "renderAllowed": false,
+      "speaker": "ALL"
+    },
+    {
+      "latin": "Esto nobis Domine turris fortitudinis.",
+      "pt": "Sede para nós, Senhor, torre de fortaleza.",
+      "id": "ROG.PREC.003",
+      "renderAllowed": false,
+      "speaker": "PRIEST"
+    },
+    {
+      "latin": "A facie inimici.",
+      "pt": "Diante do inimigo.",
+      "id": "ROG.PREC.004",
+      "renderAllowed": false,
+      "speaker": "ALL"
+    },
+    {
+      "latin": "Nihil proficiat inimicus in nobis.",
+      "pt": "Nada consiga contra nós o inimigo.",
+      "id": "ROG.PREC.005",
+      "renderAllowed": false,
+      "speaker": "PRIEST"
+    },
+    {
+      "latin": "Et filius iniquitatis non apponat nocere nobis.",
+      "pt": "E o filho da iniquidade não volte a fazer-nos mal.",
+      "id": "ROG.PREC.006",
+      "renderAllowed": false,
+      "speaker": "ALL"
+    },
+    {
+      "latin": "Domine non secundum peccata nostra facias nobis.",
+      "pt": "Senhor, não nos trateis segundo os nossos pecados.",
+      "id": "ROG.PREC.007",
+      "renderAllowed": false,
+      "speaker": "PRIEST"
+    },
+    {
+      "latin": "Neque secundum iniquitates nostras retribuas nobis.",
+      "pt": "Nem nos retribuais segundo as nossas iniquidades.",
+      "id": "ROG.PREC.008",
+      "renderAllowed": false,
+      "speaker": "ALL"
+    },
+    {
+      "latin": "Oremus pro Pontifice nostro N.",
+      "pt": "Oremos pelo nosso Pontífice N.",
+      "id": "ROG.PREC.009",
+      "renderAllowed": false,
+      "speaker": "PRIEST"
+    },
+    {
+      "latin": "Dominus conservet eum, et vivificet eum, et beatum faciat eum in terra, et non tradat eum in animam inimicorum ejus.",
+      "pt": "O Senhor o conserve, lhe dê vida e o faça feliz na terra, e não o entregue à vontade dos seus inimigos.",
+      "id": "ROG.PREC.010",
+      "renderAllowed": false,
+      "speaker": "ALL"
+    },
+    {
+      "latin": "Oremus pro benefactoribus nostris.",
+      "pt": "Oremos pelos nossos benfeitores.",
+      "id": "ROG.PREC.011",
+      "renderAllowed": false,
+      "speaker": "PRIEST"
+    },
+    {
+      "latin": "Retribuere dignare Domine, omnibus nobis bona facientibus propter nomen tuum, vitam æternam. Amen.",
+      "pt": "Dignai-Vos, Senhor, recompensar com a vida eterna todos os que nos fazem bem por causa do vosso nome. Ámen.",
+      "id": "ROG.PREC.012",
+      "renderAllowed": false,
+      "speaker": "ALL"
+    },
+    {
+      "latin": "Oremus pro fidelibus defunctis.",
+      "pt": "Oremos pelos fiéis defuntos.",
+      "id": "ROG.PREC.013",
+      "renderAllowed": false,
+      "speaker": "PRIEST"
+    },
+    {
+      "latin": "Requiem æternam dona eis Domine, et lux perpetua luceat eis.",
+      "pt": "Dai-lhes, Senhor, o descanso eterno, e brilhe para eles a luz perpétua.",
+      "id": "ROG.PREC.014",
+      "renderAllowed": false,
+      "speaker": "ALL"
+    },
+    {
+      "latin": "Requiescant in pace.",
+      "pt": "Descansem em paz.",
+      "id": "ROG.PREC.015",
+      "renderAllowed": false,
+      "speaker": "PRIEST"
+    },
+    {
+      "latin": "Amen.",
+      "pt": "Ámen.",
+      "id": "ROG.PREC.016",
+      "renderAllowed": false,
+      "speaker": "ALL"
+    },
+    {
+      "latin": "Pro fratribus nostris absentibus.",
+      "pt": "Pelos nossos irmãos ausentes.",
+      "id": "ROG.PREC.017",
+      "renderAllowed": false,
+      "speaker": "PRIEST"
+    },
+    {
+      "latin": "Salvos fac servos tuos, Deus meus, sperantes in te.",
+      "pt": "Salvai os vossos servos, meu Deus, que em Vós esperam.",
+      "id": "ROG.PREC.018",
+      "renderAllowed": false,
+      "speaker": "ALL"
+    },
+    {
+      "latin": "Mitte eis Domine auxilium de sancto.",
+      "pt": "Enviai-lhes, Senhor, auxílio do santuário.",
+      "id": "ROG.PREC.019",
+      "renderAllowed": false,
+      "speaker": "PRIEST"
+    },
+    {
+      "latin": "Et de Sion tuere eos.",
+      "pt": "E de Sião protegei-os.",
+      "id": "ROG.PREC.020",
+      "renderAllowed": false,
+      "speaker": "ALL"
+    },
+    {
+      "latin": "Domine exaudi orationem meam.",
+      "pt": "Senhor, ouvi a minha oração.",
+      "id": "ROG.PREC.021",
+      "renderAllowed": false,
+      "speaker": "PRIEST"
+    },
+    {
+      "latin": "Et clamor meus ad te veniat.",
+      "pt": "E chegue até Vós o meu clamor.",
+      "id": "ROG.PREC.022",
+      "renderAllowed": false,
+      "speaker": "ALL"
+    },
+    {
+      "latin": "Dominus vobiscum.",
+      "pt": "O Senhor seja convosco.",
+      "id": "ROG.PREC.023",
+      "renderAllowed": false,
+      "speaker": "PRIEST"
+    },
+    {
+      "latin": "Et cum spiritu tuo.",
+      "pt": "E com o vosso espírito.",
+      "id": "ROG.PREC.024",
+      "renderAllowed": false,
+      "speaker": "ALL"
+    }
+  ],
+  "oremus": {
+    "id": "ROG.OR",
+    "latin": "Oremus.",
+    "pt": "Oremos.",
+    "renderAllowed": false
+  },
+  "prayers": [
+    {
+      "latin": "Deus, cui proprium est misereri semper et parcere: suscipe deprecationem nostram; ut nos, et omnes famulos tuos, quos delictorum catena constringit, miseratio tuæ pietatis clementer absolvat.",
+      "pt": "Ó Deus, a quem é próprio ter sempre misericórdia e perdoar, acolhei a nossa súplica, para que a misericórdia da vossa bondade absolva clementemente a nós e a todos os vossos servos que a cadeia dos pecados prende.",
+      "id": "ROG.OR.001",
+      "renderAllowed": false
+    },
+    {
+      "latin": "Exaudi, quæsumus Domine, supplicum preces: et confitentium tibi parce peccatis; ut pariter nobis indulgentiam tribuas benignus et pacem.",
+      "pt": "Ouvi, Vos suplicamos, Senhor, as preces dos suplicantes e perdoai os pecados dos que Vos confessam as suas faltas, para que benignamente nos concedais o perdão e a paz.",
+      "id": "ROG.OR.002",
+      "renderAllowed": false
+    },
+    {
+      "latin": "Ineffabilem nobis Domine misericordiam tuam clementer ostende: ut simul nos et a peccatis omnibus exuas; et a pœnis, quas pro his meremur, eripias.",
+      "pt": "Mostrai-nos clementemente, Senhor, a vossa inefável misericórdia, para que nos despojeis de todos os pecados e nos livreis das penas que por eles merecemos.",
+      "id": "ROG.OR.003",
+      "renderAllowed": false
+    },
+    {
+      "latin": "Deus, qui culpa offenderis, pænitentia placaris: preces populi tui supplicantis propitius respice; et flagella tuæ iracundiæ quæ pro peccatis nostris meremur, averte.",
+      "pt": "Ó Deus, que sois ofendido pela culpa e aplacado pela penitência, olhai propício para as preces do vosso povo suplicante e afastai os flagelos da vossa ira que merecemos pelos nossos pecados.",
+      "id": "ROG.OR.004",
+      "renderAllowed": false
+    },
+    {
+      "latin": "Omnipotens sempiterne Deus, miserere famulo tuo Pontifici nostro N.: et dirige eum secundum tuam clementiam in viam salutis æternæ; ut, te donante, tibi placita cupiat, et tota virtute perficiat.",
+      "pt": "Ó Deus omnipotente e eterno, tende misericórdia do vosso servo, o nosso Pontífice N., e dirigi-o, segundo a vossa clemência, pelo caminho da salvação eterna, para que, por vosso dom, deseje o que Vos agrada e o realize com toda a sua força.",
+      "id": "ROG.OR.005",
+      "renderAllowed": false
+    },
+    {
+      "latin": "Deus, a quo sancta desideria, recta consilia, et justa sunt opera: da servis tuis illam, quam mundus dare non potest, pacem; ut et corda nostra mandatis tuis dedita, et hostium sublata formidine, tempora sint tua protectione tranquilla.",
+      "pt": "Ó Deus, de quem procedem os santos desejos, os rectos conselhos e as obras justas, dai aos vossos servos a paz que o mundo não pode dar, para que os nossos corações sejam dedicados aos vossos mandamentos e, afastado o temor dos inimigos, os nossos tempos sejam tranquilos sob a vossa protecção.",
+      "id": "ROG.OR.006",
+      "renderAllowed": false
+    },
+    {
+      "latin": "Ure igne Sancti Spiritus renes nostros et cor nostrum Domine: ut tibi casto corpore serviamus, et mundo corde placeamus.",
+      "pt": "Abrasai, Senhor, com o fogo do Espírito Santo os nossos rins e o nosso coração, para que Vos sirvamos com corpo casto e Vos agrademos com coração puro.",
+      "id": "ROG.OR.007",
+      "renderAllowed": false
+    },
+    {
+      "latin": "Fidelium Deus omnium conditor et redemptor, animabus famulorum famularumque tuarum remissionem cunctorum tribue peccatorum: ut indulgentiam, quam semper optaverunt, piis supplicationibus consequantur.",
+      "pt": "Ó Deus, Criador e Redentor de todos os fiéis, concedei às almas dos vossos servos e servas a remissão de todos os pecados, para que alcancem pelas piedosas súplicas o perdão que sempre desejaram.",
+      "id": "ROG.OR.008",
+      "renderAllowed": false
+    },
+    {
+      "latin": "Actiones nostras, quæsumus Domine, aspirando præveni, et adjuvando prosequere: ut cuncta nostra oratio et operatio a te semper incipiat, et per te cœpta finiatur.",
+      "pt": "Precedei, Vos suplicamos, Senhor, as nossas acções com a vossa inspiração e acompanhai-as com o vosso auxílio, para que toda a nossa oração e obra comece sempre em Vós e, por Vós começada, por Vós seja concluída.",
+      "id": "ROG.OR.009",
+      "renderAllowed": false
+    },
+    {
+      "latin": "Omnipotens sempiterne Deus, qui vivorum dominaris simul et mortuorum, omniumque misereris, quos tuos fide et opere futuros esse prænoscis: te supplices exoramus; ut pro quibus effundere preces decrevimus, quosque vel præsens sæculum adhuc in carne retinet, vel futurum jam exutos corpore suscepit, intercedentibus omnibus Sanctis tuis, pietatis tuæ clementia, omnium delictorum suorum veniam consequantur.",
+      "pt": "Ó Deus omnipotente e eterno, que sois Senhor dos vivos e dos mortos, e tendes misericórdia de todos os que sabeis de antemão que serão vossos pela fé e pelas obras, humildemente Vos rogamos que aqueles por quem decidimos derramar preces, quer o mundo presente ainda os retenha na carne, quer o futuro já os tenha recebido despojados do corpo, pela intercessão de todos os vossos Santos e pela clemência da vossa bondade, alcancem o perdão de todos os seus pecados.",
+      "id": "ROG.OR.010",
+      "renderAllowed": false
+    }
+  ],
+  "closing": [
+    {
+      "latin": "Per Dominum nostrum Jesum Christum Filium tuum: qui tecum vivit et regnat in unitate Spiritus Sancti Deus, per omnia sæcula sæculorum.",
+      "pt": "Por Nosso Senhor Jesus Cristo, vosso Filho, que convosco vive e reina na unidade do Espírito Santo, Deus, por todos os séculos dos séculos.",
+      "id": "ROG.END.001",
+      "renderAllowed": false
+    },
+    {
+      "latin": "Amen.",
+      "pt": "Ámen.",
+      "id": "ROG.END.002",
+      "renderAllowed": false
+    },
+    {
+      "latin": "Dominus vobiscum.",
+      "pt": "O Senhor seja convosco.",
+      "id": "ROG.END.003",
+      "renderAllowed": false
+    },
+    {
+      "latin": "Et cum spiritu tuo.",
+      "pt": "E com o vosso espírito.",
+      "id": "ROG.END.004",
+      "renderAllowed": false
+    },
+    {
+      "latin": "Exaudiat nos omnipotens et misericors Dominus.",
+      "pt": "Ouça-nos o Senhor omnipotente e misericordioso.",
+      "id": "ROG.END.005",
+      "renderAllowed": false
+    },
+    {
+      "latin": "Amen.",
+      "pt": "Ámen.",
+      "id": "ROG.END.006",
+      "renderAllowed": false
+    },
+    {
+      "latin": "Et fidelium animæ per misericordiam Dei requiescant in pace.",
+      "pt": "E as almas dos fiéis, pela misericórdia de Deus, descansem em paz.",
+      "id": "ROG.END.007",
+      "renderAllowed": false
+    },
+    {
+      "latin": "Amen.",
+      "pt": "Ámen.",
+      "id": "ROG.END.008",
+      "renderAllowed": false
+    }
+  ],
+  "policy": {
+    "initialPosture": "KNEEL",
+    "openingPosture": "STAND",
+    "litanyStartPosture": "KNEEL",
+    "processionRiseAfter": "Sancta Maria",
+    "doubleInvocations": false,
+    "extendedProcession": "REPEAT_LITANY_OR_PENITENTIAL_GRADUAL_PSALMS",
+    "station": "PATRON_ANTIPHON_VERSE_ORATION_THEN_RESUME",
+    "massHandoff": "EXPLICIT",
+    "omitFootPrayersAfterRite": true,
+    "standaloneRogationMassAllowed": false,
+    "sundayCredoException": true,
+    "majorTransfer": "EASTER_SUNDAY_OR_MONDAY_TO_TUESDAY",
+    "minorTransfer": "LOCAL_ORDINARY_THREE_CONSECUTIVE_DAYS"
+  },
+  "holds": [
+    "Transcription from traditional Latin ritual text, not an independently collated printed Missal. Portuguese drafts unapproved; no native cue identities or browser execution.",
+    "Kyrie and Christe standalone phrase delivery, full ritual chant and timing, optional station-specific prayers and extended processional Psalms not qualified.",
+    "Previous Rogation Mass blanket no-Credo flag must be conditional on occurring Sunday per rubric 343; Mass selection remains explicit and calendar concurrence unresolved. No claim of current local permission."
+  ]
+}
