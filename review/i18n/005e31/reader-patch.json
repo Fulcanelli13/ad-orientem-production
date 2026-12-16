@@ -1,0 +1,35 @@
+{
+  "schema": "AO_ES_REVIEW_PATCH_V3",
+  "readerBlob": "9b0e9510aa93ec1f104b968ba004941bb9ddfa2b",
+  "previousReaderBlob": "9b0e9510aa93ec1f104b968ba004941bb9ddfa2b",
+  "readerPath": "app/src/mass/mass-reader.js",
+  "modules": [
+    {
+      "source": "review/i18n/005e29/es-stabilization-review.mjs",
+      "target": "app/src/mass/es-stabilization-review.mjs",
+      "blob": "45e56abb15144e47446c32531f88336f4dd2e2b4"
+    },
+    {
+      "source": "review/i18n/005e30/es-lent-review.mjs",
+      "target": "app/src/mass/es-lent-review.mjs",
+      "blob": "1eacc5ca57f867941afd707801fc3108d081218d"
+    },
+    {
+      "source": "review/i18n/005e31/es-palm-review.mjs",
+      "target": "app/src/mass/es-palm-review.mjs",
+      "blob": "c99fb1946978d261fddb3ed6e79028806343a966"
+    }
+  ],
+  "replacements": [
+    {
+      "from": "import {gospelRefFromLatin, catenaCovers} from \"../scripture/catena-coverage.js\"; /* v1.3A */",
+      "to": "import {gospelRefFromLatin, catenaCovers} from \"../scripture/catena-coverage.js\"; /* v1.3A */\nimport {spanishPalmReview} from \"./es-palm-review.mjs\";"
+    },
+    {
+      "from": "${x.units.map(u=>simple?simpleUnitHTML(u,pm,gm):unitHTML(u,pm,gm)).join(\"\")}${simple?\"\":cat}</section>",
+      "to": "${x.units.map(u=>simple?simpleUnitHTML(u,pm,gm):unitHTML(u,pm,gm)).join(\"\")}${spanishPalmReview({proper:P,block:x,enabled:Q.aoMassPreview===\"es\",lang:S.lang,printing:S.print,schola:!!S.scholaFocus,votive:!!S.votive})}${simple?\"\":cat}</section>"
+    }
+  ],
+  "reviewFlag": "aoMassPreview=es",
+  "productionApproved": false
+}
