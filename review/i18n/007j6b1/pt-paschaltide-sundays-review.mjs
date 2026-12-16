@@ -1,0 +1,22 @@
+// Executed pinned-source qualification: {"checks":74,"rejections":32,"contexts":40,"days":5,"properRecords":45,"newDrafts":44,"reusedSecret":1,"seasonalPrefaceOccurrences":5,"alleluiaParts":10,"historicalCommemorationsHeld":3,"nativeReplays":0,"approvedTexts":0}
+const assert=(v,s)=>{if(!v)throw Error("PT_PASCH:"+s)};
+const eq=(a,b)=>JSON.stringify(a)===JSON.stringify(b);
+const sec=(t,k)=>{let a=t.split("["+k+"]\n");assert(a.length===2,"SECTION");return a[1].split(/\n\[/)[0].trim()};
+export function inspect(old,src,pf,m,c){
+ assert(m.schema==="AO_PT_PASCHALTIDE_SUNDAYS_REVIEW_V1"&&m.status==="REVIEW_ONLY"&&!m.productionApproved&&!m.canOpenLiveSession&&c.language==="pt"&&c.preview===true&&c.production===false&&["LIVE","MISSAL"].includes(c.mode)&&["LOW","MISSA_CANTATA_SIMPLE","MISSA_CANTATA_INCENSE","SOLEMN"].includes(c.form),"GATE");
+ const i=["2027-04-04","2027-04-11","2027-04-18","2027-04-25","2027-05-02"].indexOf(c.date),d=m.days.find(x=>x.date===c.date);assert(i>=0&&d&&d.sourcePath==="Tempora/Pasc"+(i+1)+"-0","OWNER");
+ const la=src[2*i],pt=src[2*i+1];assert(eq(d.records.map(x=>x.section),["Introitus","Oratio","Lectio","Graduale","Evangelium","Offertorium","Secreta","Communio","Postcommunio"]),"SLOTS");
+ for(const r of d.records){assert(r.rawLatin===sec(la,r.section)&&r.historicalPortuguese===sec(pt,r.section)&&r.ptDraft.trim()&&r.renderAllowed===false,"SOURCE");
+ if(r.reference){const s=old.days[2].records.find(x=>x.slot==="SECRET_SET");assert(i===4&&r.section==="Secreta"&&r.rawLatin==="@Tempora/Pasc0-2:Secreta"&&r.latin===s.latin&&r.ptDraft===s.pt&&eq(r.conclusion,s.conclusion),"REFERENCE");}
+ else {assert(r.latin===r.rawLatin,"LATIN");if(["Oratio","Secreta","Postcommunio"].includes(r.section))assert(r.conclusion&&r.latin===r.conclusion.bodyLatin+"\n"+r.conclusion.macro&&r.conclusion.amen==="Ámen."&&r.conclusion.pt.trim(),"ORATION");}}
+ const ch=d.records.find(x=>x.section==="Graduale");assert(eq(ch.chant.parts.map(x=>x.kind),["ALLELUIA_1","ALLELUIA_2"])&&ch.chant.parts.map(x=>x.latin).join("\n")===ch.latin&&ch.chant.parts.every(x=>x.pt.trim()),"CHANT");
+ assert(d.excludedHistoricalSections.length===(i===2?3:0)&&d.excludedHistoricalSections.every(x=>x.renderAllowed===false&&x.latin===sec(la,x.section)&&x.pt===sec(pt,x.section)),"OLDER_COMM");
+ const q=d.flags;assert(q.gloria&&q.credo&&q.chant==="DOUBLE_ALLELUIA"&&q.sequence===false&&q.canon==="ORDINARY"&&q.dismissal==="ORDINARY_ITE"&&q.nativeResolved===false,"FLAGS");
+ const p=old.days[0].records.find(x=>x.slot==="PREFACE");assert(m.preface.latin===p.latin.replace("in hac potíssimum die","in hoc potíssimum")&&m.preface.witness===sec(pf,"Pasch")&&m.preface.witness.includes("hoc potíssimum~")&&m.preface.pt.includes("neste tempo")&&m.preface.renderAllowed===false,"PREFACE");
+ return {canRenderAsReading:false,canOpenLiveSession:false};
+}
+export function qualify(old,src,pf,m){let checks=0,rejections=0,contexts=0;const ck=(v,s)=>{assert(v,s);checks++};const reject=f=>{let ok=false;try{f()}catch(e){ok=String(e).includes("PT_PASCH:")}ck(ok,"REJECT");rejections++};const before=JSON.stringify([old,src,pf]);ck(m.days.length===5,"COUNT");
+ for(const d of m.days){const c={date:d.date,language:"pt",preview:true,production:false,mode:"LIVE",form:"SOLEMN"};for(const form of ["LOW","MISSA_CANTATA_SIMPLE","MISSA_CANTATA_INCENSE","SOLEMN"])for(const mode of ["LIVE","MISSAL"]){const o=inspect(old,src,pf,m,{...c,form,mode});contexts++;ck(!o.canRenderAsReading&&!o.canOpenLiveSession,"HOLD");}
+ for(const mut of [x=>x.records.pop(),x=>x.records[0].renderAllowed=true,x=>x.flags.sequence=true,x=>x.flags.canon="EASTER_DAY",x=>x.flags.dismissal="DOUBLE_ALLELUIA",x=>x.records[3].chant.parts[0].kind="GRADUAL"]){let a=JSON.parse(JSON.stringify(m));mut(a.days.find(x=>x.date===d.date));reject(()=>inspect(old,src,pf,a,c));}}
+ let c={date:m.days[2].date,language:"pt",preview:true,production:false,mode:"LIVE",form:"SOLEMN"};let a=JSON.parse(JSON.stringify(m));a.days[2].excludedHistoricalSections[0].renderAllowed=true;reject(()=>inspect(old,src,pf,a,c));a=JSON.parse(JSON.stringify(m));a.preface.latin=old.days[0].records.find(x=>x.slot==="PREFACE").latin;reject(()=>inspect(old,src,pf,a,c));ck(before===JSON.stringify([old,src,pf]),"IMMUTABLE");
+ return {checks,rejections,contexts,days:5,properRecords:45,newDrafts:44,reusedSecret:1,seasonalPrefaceOccurrences:5,alleluiaParts:10,historicalCommemorationsHeld:3,nativeReplays:0,approvedTexts:0};}
