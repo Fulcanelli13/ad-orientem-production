@@ -1,0 +1,701 @@
+{
+  "schema": "AO_ES_E46H_CONDITIONAL_CANON_V1",
+  "productionApproved": false,
+  "releaseAuthorized": false,
+  "runtimeAllowed": false,
+  "sourceRevision": "126a07f91ede04664108abb6fb20ace3f4de14b9",
+  "inputs": {
+    "session": {
+      "path": "review/i18n/005e46e/session-readiness.json",
+      "blob": "619c6081bca7d7de8dd5cba6e13e052c7b3e2477"
+    },
+    "groups": {
+      "path": "review/i18n/005e46g/grouped-canon-review.json",
+      "blob": "b52f07471935e553e0581e3abb35e886dd3e04c4"
+    },
+    "variants": {
+      "path": "review/i18n/005e14/variant-source-witnesses.json",
+      "blob": "88f9d58b381d97bb09e2ffb2b7002c0d926a2f52"
+    },
+    "nativeCanon": "011bca79750a987dbf77984c20e46fa94b1276c4",
+    "nativeReader": "8ad1095cb34c01d812e699f1e714244dbc698c4e",
+    "holyThursday": "c08213dc0c8680746c1f72d84a86cfbe5471284d"
+  },
+  "variants": [
+    {
+      "key": "C-common1962",
+      "k": "common",
+      "la": {
+        "path": "web/www/missa/Latin/Ordo/Prefationes.txt",
+        "blob": "607d4f170d72a889c1cdf329a6c501ff8b38b380",
+        "lines": [
+          [
+            131,
+            "v. Communicántes, et memóriam venerántes, in primis gloriósæ semper Vírginis Maríæ, Genetrícis Dei et Dómini nostri Jesu Christi: sed et beáti Joseph, ejúsdem Vírginis Sponsi,"
+          ]
+        ]
+      },
+      "es": {
+        "path": "web/www/missa/Espanol/Ordo/Prefationes.txt",
+        "blob": "2eb82176943fb95ee054bff5e2a992ea5d6c31d6",
+        "lines": [
+          [
+            123,
+            "v. Unidos en una misma comunión, veneramos la memoria, en primer lugar, de la gloriosa siempre Virgen María, Madre de Jesucristo, nuestro Dios y Salvador:"
+          ]
+        ]
+      },
+      "pinnedSpanishStatus": "SPANISH_PRESENT_JOSEPH_ABSENT",
+      "olderSpanishWitness": {
+        "key": "C-common1962",
+        "blobSha": "d1fa88fc6fd5b249391aa8027b6669b4b08f575e",
+        "startLine": 126,
+        "endLine": 128,
+        "raw": "[C-common1962]\nv. Unidos en una misma comunión, veneramos la memoria, en primer lugar, de la gloriosa siempre Virgen María, Madre de Jesucristo, nuestro Dios y Salvador; y también la del bienaventurado José, su Esposo,\n"
+      },
+      "nativeLA": "Communicántes, et memóriam venerántes, in primis gloriósæ semper Vírginis Maríæ, Genetrícis Dei et Dómini nostri Iesu Christi:",
+      "latinMatch": true,
+      "esProposal": "En comunión con ellos, veneramos la memoria, en primer lugar, de la gloriosa siempre Virgen María, Madre de nuestro Dios y Señor Jesucristo:",
+      "status": "EDITORIAL_REVIEW_ONLY",
+      "runtimeAllowed": false
+    },
+    {
+      "key": "C-Nat1962",
+      "k": "nat",
+      "la": {
+        "path": "web/www/missa/Latin/Ordo/Prefationes.txt",
+        "blob": "607d4f170d72a889c1cdf329a6c501ff8b38b380",
+        "lines": [
+          [
+            135,
+            "v. Communicántes, et diem sacratíssimum celebrántes, quo beátæ Maríæ intemeráta virgínitas huic mundo édidit Salvatórem: sed et memóriam venerántes, in primis ejúsdem gloriósæ semper Vírginis Maríæ, Genetrícis ejúsdem Dei et Dómini nostri Jesu Christi: sed et beáti Joseph, ejúsdem Vírginis Sponsi,"
+          ]
+        ]
+      },
+      "es": {
+        "path": "web/www/missa/Espanol/Ordo/Prefationes.txt",
+        "blob": "2eb82176943fb95ee054bff5e2a992ea5d6c31d6",
+        "lines": [
+          [
+            126,
+            "Communicating, and keeping this most holy day, on which the spotless virginity of blessed Mary brought forth a Saviour to this world; and also reverencing the memory first of the same glorious Mary, ever Virgin, Mother of the same our God and Lord Jesus Christ: as also of the blessed Joseph, her Spouse,"
+          ]
+        ]
+      },
+      "pinnedSpanishStatus": "ENGLISH_CONTAMINATION",
+      "olderSpanishWitness": {
+        "key": "C-Nat1962",
+        "blobSha": "d1fa88fc6fd5b249391aa8027b6669b4b08f575e",
+        "startLine": 129,
+        "endLine": 131,
+        "raw": "[C-Nat1962]\nUnidos en una misma comunión, y celebrando el día sacratísimo (en la misa del gallo se dice: la noche sacratísima), en que la bienaventurada María, conservando su virginidad, dio al mundo el Salvador, veneramos la memoria, en primer lugar, de la gloriosa siempre Virgen María, Madre del mismo Dios y Señor nuestro Jesucristo; y también la del bienaventurado José, su Esposo,\n"
+      },
+      "nativeLA": "Communicántes, et diem sacratíssimum celebrántes, quo beátæ Maríæ intemeráta virgínitas huic mundo édidit Salvatórem: sed et memóriam venerántes, in primis ejúsdem gloriósæ semper Vírginis Maríæ, Genetrícis ejúsdem Dei et Dómini nostri Jesu Christi:",
+      "latinMatch": true,
+      "esProposal": "Unidos en una misma comunión, y celebrando el día sacratísimo (en la misa del gallo se dice: la noche sacratísima), en que la bienaventurada María, conservando su virginidad, dio al mundo el Salvador, veneramos la memoria, en primer lugar, de la gloriosa siempre Virgen María, Madre del mismo Dios y Señor nuestro Jesucristo:",
+      "status": "EDITORIAL_REVIEW_ONLY",
+      "runtimeAllowed": false
+    },
+    {
+      "key": "C-Epi1962",
+      "k": "epi",
+      "la": {
+        "path": "web/www/missa/Latin/Ordo/Prefationes.txt",
+        "blob": "607d4f170d72a889c1cdf329a6c501ff8b38b380",
+        "lines": [
+          [
+            139,
+            "v. Communicántes, et diem sacratíssimum celebrántes, quo Unigénitus tuus, in tua tecum glória coætérnus, in veritáte carnis nostræ visibíliter corporális appáruit: sed et memóriam venerántes, in primis gloriósæ semper Vírginis Maríæ, Genetrícis ejúsdem Dei et Dómini nostri Jesu Christi: sed et beáti Joseph, ejúsdem Vírginis Sponsi,"
+          ]
+        ]
+      },
+      "es": {
+        "path": "web/www/missa/Espanol/Ordo/Prefationes.txt",
+        "blob": "2eb82176943fb95ee054bff5e2a992ea5d6c31d6",
+        "lines": [
+          [
+            130,
+            "v. Communicating, and keeping this most holy day on which Thine only-begotten Son, who is coeternal with Thee in Thy glory, showed Himself in true flesh and with a visible body like unto us; and also reverencing the memory first of the same glorious Mary, ever Virgin, Mother of the same our God and Lord Jesus Christ: as also of the blessed Joseph, her Spouse,"
+          ]
+        ]
+      },
+      "pinnedSpanishStatus": "ENGLISH_CONTAMINATION",
+      "olderSpanishWitness": {
+        "key": "C-Epi1962",
+        "blobSha": "d1fa88fc6fd5b249391aa8027b6669b4b08f575e",
+        "startLine": 132,
+        "endLine": 135,
+        "raw": "[C-Epi1962]\n!In Epiphania Domini dicitur: \nv. Unidos en una misma comunión, y celebrando el día sacratísimo en que tu Unigénito Hijo, coeterno contigo en tu gloria, se mostró visiblemente en la realidad de nuestra carne, veneramos la memoria, en primer lugar, de la gloriosa siempre Virgen María, Madre del mismo Dios y Señor nuestro Jesucristo; y también la del bienaventurado José, su Esposo,\n"
+      },
+      "nativeLA": "Communicántes, et diem sacratíssimum celebrántes, quo Unigénitus tuus, in tua tecum glória coætérnus, in veritáte carnis nostræ visibíliter corporális appáruit: sed et memóriam venerántes, in primis gloriósæ semper Vírginis Maríæ, Genetrícis ejúsdem Dei et Dómini nostri Jesu Christi:",
+      "latinMatch": true,
+      "esProposal": "Unidos en una misma comunión, y celebrando el día sacratísimo en que tu Unigénito Hijo, coeterno contigo en tu gloria, se mostró visiblemente en la realidad de nuestra carne, veneramos la memoria, en primer lugar, de la gloriosa siempre Virgen María, Madre del mismo Dios y Señor nuestro Jesucristo:",
+      "status": "EDITORIAL_REVIEW_ONLY",
+      "runtimeAllowed": false
+    },
+    {
+      "key": "C-Pasc1962",
+      "k": "pasc",
+      "la": {
+        "path": "web/www/missa/Latin/Ordo/Prefationes.txt",
+        "blob": "607d4f170d72a889c1cdf329a6c501ff8b38b380",
+        "lines": [
+          [
+            143,
+            "v. Communicántes, et diem sacratíssimum celebrántes Resurrectiónis Dómini nostri Jesu Christi secúndum carnem: sed et memóriam venerántes, in primis gloriósæ semper Vírginis Maríæ, Genetrícis ejúsdem Dei et Dómini nostri Jesu Christi: sed et beáti Joseph, ejúsdem Vírginis Sponsi,"
+          ]
+        ]
+      },
+      "es": {
+        "path": "web/www/missa/Espanol/Ordo/Prefationes.txt",
+        "blob": "2eb82176943fb95ee054bff5e2a992ea5d6c31d6",
+        "lines": [
+          [
+            134,
+            "Communicating, and keeping this most holy day of the Resurrection of our Lord Jesus Christ according to the flesh; and also reverencing the memory, first, of the glorious Mary, ever Virgin, Mother of the same our God and Lord Jesus Christ: as also of the blessed Joseph, her Spouse,"
+          ]
+        ]
+      },
+      "pinnedSpanishStatus": "ENGLISH_CONTAMINATION",
+      "olderSpanishWitness": {
+        "key": "C-Pasc1962",
+        "blobSha": "d1fa88fc6fd5b249391aa8027b6669b4b08f575e",
+        "startLine": 136,
+        "endLine": 139,
+        "raw": "[C-Pasc1962]\n!  \nUnidos en una misma comunión, y celebrando el sacratísimo día (la sacratísima noche) de la resurrección según la carne de nuestro Señor Jesucristo, veneramos también la memoria, en primer lugar, de la gloriosa siempre Virgen María, Madre del mismo Dios y Señor nuestro Jesucristo; y también la del bienaventurado José, su Esposo,\n"
+      },
+      "nativeLA": "Communicántes, et diem sacratíssimum celebrántes Resurrectiónis Dómini nostri Jesu Christi secúndum carnem: sed et memóriam venerántes, in primis gloriósæ semper Vírginis Maríæ, Genetrícis ejúsdem Dei et Dómini nostri Jesu Christi:",
+      "latinMatch": true,
+      "esProposal": "Unidos en una misma comunión, y celebrando el sacratísimo día (la sacratísima noche) de la resurrección según la carne de nuestro Señor Jesucristo, veneramos también la memoria, en primer lugar, de la gloriosa siempre Virgen María, Madre del mismo Dios y Señor nuestro Jesucristo:",
+      "status": "EDITORIAL_REVIEW_ONLY",
+      "runtimeAllowed": false
+    },
+    {
+      "key": "C-Asc1962",
+      "k": "asc",
+      "la": {
+        "path": "web/www/missa/Latin/Ordo/Prefationes.txt",
+        "blob": "607d4f170d72a889c1cdf329a6c501ff8b38b380",
+        "lines": [
+          [
+            147,
+            "v. Communicántes, et diem sacratíssimum celebrántes, quo Dóminus noster, unigénitus Fílius tuus, unítam sibi fragilitátis nostræ substántiam in glóriæ tuæ déxtera collocávit: sed et memóriam venerántes, in primis gloriósæ semper Vírginis Maríæ, Genetrícis ejúsdem Dei et Dómini nostri Jesu Christi: sed et beáti Joseph, ejúsdem Vírginis Sponsi,"
+          ]
+        ]
+      },
+      "es": {
+        "path": "web/www/missa/Espanol/Ordo/Prefationes.txt",
+        "blob": "2eb82176943fb95ee054bff5e2a992ea5d6c31d6",
+        "lines": [
+          [
+            138,
+            "v. We pray in union with and keep the most holy day on which thy only-begotten Son our Lord set at the right hand of thy glory the substance of our frail human nature, which he had taken to himself, and also reverence the memory: first of the glorious Mary, ever a Virgin, mother of our God and Lord Jesus Christ: as also of the blessed Joseph, her Spouse,"
+          ]
+        ]
+      },
+      "pinnedSpanishStatus": "ENGLISH_CONTAMINATION",
+      "olderSpanishWitness": {
+        "key": "C-Asc1962",
+        "blobSha": "d1fa88fc6fd5b249391aa8027b6669b4b08f575e",
+        "startLine": 140,
+        "endLine": 143,
+        "raw": "[C-Asc1962]\n!In Ascensione Domini dicitur: \nv. Unidos en una misma comunión, y celebrando el sacratísimo día en que nuestro Señor, tu Unigénito Hijo, colocó a la diestra de tu gloria nuestra frágil naturaleza, unida en Él a su divinidad, veneramos también la memoria, en primer lugar, de la gloriosa siempre Virgen María, Madre del mismo Dios y Señor nuestro Jesucristo; y también la del bienaventurado José, su Esposo,\n"
+      },
+      "nativeLA": "Communicántes, et diem sacratíssimum celebrántes, quo Dóminus noster, unigénitus Fílius tuus, unítam sibi fragilitátis nostræ substántiam in glóriæ tuæ déxtera collocávit: sed et memóriam venerántes, in primis gloriósæ semper Vírginis Maríæ, Genetrícis ejúsdem Dei et Dómini nostri Jesu Christi:",
+      "latinMatch": true,
+      "esProposal": "Unidos en una misma comunión, y celebrando el sacratísimo día en que nuestro Señor, tu Unigénito Hijo, colocó a la diestra de tu gloria nuestra frágil naturaleza, unida en Él a su divinidad, veneramos también la memoria, en primer lugar, de la gloriosa siempre Virgen María, Madre del mismo Dios y Señor nuestro Jesucristo:",
+      "status": "EDITORIAL_REVIEW_ONLY",
+      "runtimeAllowed": false
+    },
+    {
+      "key": "C-Pent1962",
+      "k": "pent",
+      "la": {
+        "path": "web/www/missa/Latin/Ordo/Prefationes.txt",
+        "blob": "607d4f170d72a889c1cdf329a6c501ff8b38b380",
+        "lines": [
+          [
+            151,
+            "v. Communicántes, et diem sacratíssimum Pentecóstes celebrántes, quo Spíritus Sanctus Apóstolis innúmeris linguis appáruit: sed et memóriam venerántes, in primis gloriósæ semper Vírginis Maríæ, Genetrícis Dei et Dómini nostri Jesu Christi: sed et beáti Joseph, ejúsdem Vírginis Sponsi,"
+          ]
+        ]
+      },
+      "es": {
+        "path": "web/www/missa/Espanol/Ordo/Prefationes.txt",
+        "blob": "2eb82176943fb95ee054bff5e2a992ea5d6c31d6",
+        "lines": [
+          [
+            141,
+            "Communicating, and keeping this most holy day of Pentecost, whereon the Holy Ghost appeared to the Holy Apostles in countless tongues; and also reverencing the memory, first, of the glorious Mary, ever Virgin, Mother of the same our God and Lord Jesus Christ:  as also of the blessed Joseph, her Spouse,"
+          ]
+        ]
+      },
+      "pinnedSpanishStatus": "ENGLISH_CONTAMINATION",
+      "olderSpanishWitness": {
+        "key": "C-Pent1962",
+        "blobSha": "d1fa88fc6fd5b249391aa8027b6669b4b08f575e",
+        "startLine": 144,
+        "endLine": 146,
+        "raw": "[C-Pent1962]\nUnidos en una misma comunión, y celebrando el día sacratísimo de Pentecostés, en el que el Espíritu Santo se apareció a los apóstoles en innumerables lenguas, veneramos la memoria, en primer lugar, de la gloriosa siempre Virgen María, Madre del mismo Dios y Señor nuestro Jesucristo; y también la del bienaventurado José, su Esposo,\n"
+      },
+      "nativeLA": "Communicántes, et diem sacratíssimum Pentecóstes celebrántes, quo Spíritus Sanctus Apóstolis innúmeris linguis appáruit: sed et memóriam venerántes, in primis gloriósæ semper Vírginis Maríæ, Genetrícis Dei et Dómini nostri Jesu Christi:",
+      "latinMatch": true,
+      "esProposal": "Unidos en una misma comunión, y celebrando el día sacratísimo de Pentecostés, en el que el Espíritu Santo se apareció a los apóstoles en innumerables lenguas, veneramos la memoria, en primer lugar, de la gloriosa siempre Virgen María, Madre del mismo Dios y Señor nuestro Jesucristo:",
+      "status": "EDITORIAL_REVIEW_ONLY",
+      "runtimeAllowed": false
+    }
+  ],
+  "continuation": {
+    "cueIds": [
+      "AO.SM.C0159",
+      "AO.SM.C0160"
+    ],
+    "la": [
+      "sed et beati Ioseph, eiusdem Virginis Sponsi, et beatórum Apostolórum ac Mártyrum tuórum, Petri et Pauli, Andréæ, Iacóbi, Ioánnis, Thomæ, Iacóbi, Philíppi, Bartholomaei, Matthaei, Simónis et Thaddaei: Lini, Cleti, Cleméntis, Xysti, Cornélii, Cypriáni, Lauréntii, Chrysógoni, Ioánnis et Pauli, Cosmæ et Damiáni: et ómnium Sanctórum tuórum; quorum méritis precibúsque concédas, ut in ómnibus protectiónis tuæ muniámur auxílio.",
+      "Per eúndem Christum, Dóminum nostrum. Amen."
+    ],
+    "source": {
+      "path": "web/www/missa/Latin/Ordo/Ordo.txt",
+      "blob": "dd6f29ff9f05699d04362b896c6d10245c548c73",
+      "lines": [
+        [
+          222,
+          "et beatórum Apostolórum ac Mártyrum tuórum, Petri et Pauli, Andréæ, Jacóbi, Joánnis, Thomæ, Jacóbi, Philíppi, Bartholomǽi, Matthǽi, Simónis et Thaddǽi: Lini, Cleti, Cleméntis, Xysti, Cornélii, Cypriáni, Lauréntii, Chrysógoni, Joánnis et Pauli, Cosmæ et Damiáni: et ómnium Sanctórum tuórum; quorum méritis precibúsque concédas, ut in ómnibus protectiónis tuæ muniámur auxílio. (Jungit manus) Per eúndem Christum, Dóminum nostrum. Amen."
+        ]
+      ]
+    },
+    "josephSource": {
+      "path": "web/www/missa/Latin/Ordo/Prefationes.txt",
+      "blob": "607d4f170d72a889c1cdf329a6c501ff8b38b380",
+      "lines": [
+        [
+          131,
+          "v. Communicántes, et memóriam venerántes, in primis gloriósæ semper Vírginis Maríæ, Genetrícis Dei et Dómini nostri Jesu Christi: sed et beáti Joseph, ejúsdem Vírginis Sponsi,"
+        ]
+      ]
+    },
+    "latinMatch": true,
+    "esProposal": "y también de san José, esposo de la misma Virgen, y de vuestros santos Apóstoles y Mártires Pedro, Pablo, Andrés, Santiago, Juan, Tomás, Santiago, Felipe, Bartolomé, Mateo, Simón y Tadeo, Lino, Cleto, Clemente, Sixto, Cornelio, Cipriano, Lorenzo, Crisógono, Juan y Pablo, Cosme y Damián, y de todos vuestros Santos; por cuyos méritos y oraciones concedednos estar fortalecidos en todo por el auxilio de vuestra protección. Por el mismo Cristo nuestro Señor. Amén.",
+    "status": "GROUP_REVIEW_CANDIDATE",
+    "runtimeAllowed": false
+  },
+  "hanc": {
+    "baseLA": "Hanc igitur oblatiónem servitutis nostræ, sed et cunctae famíliæ tuæ, quaesumus, Dómine, ut placátus accípias: diésque nostros in tua pace dispónas, atque ab ætérna damnatióne nos éripi, et in electórum tuórum iúbeas grege numerári.",
+    "endLA": "Per Christum, Dóminum nostrum. Amen.",
+    "source": {
+      "path": "web/www/missa/Latin/Ordo/Ordo.txt",
+      "blob": "dd6f29ff9f05699d04362b896c6d10245c548c73",
+      "lines": [
+        [
+          225,
+          "v. Hanc ígitur oblatiónem servitútis nostræ, sed et cunctæ famíliæ tuæ,"
+        ],
+        [
+          227,
+          "quǽsumus, Dómine, ut placátus accípias: diésque nostros in tua pace dispónas, atque ab ætérna damnatióne nos éripi, et in electórum tuórum júbeas grege numerári. (Jungit manus) Per Christum, Dóminum nostrum. Amen."
+        ]
+      ]
+    },
+    "insert": {
+      "path": "web/www/missa/Latin/Ordo/Prefationes.txt",
+      "blob": "607d4f170d72a889c1cdf329a6c501ff8b38b380",
+      "lines": [
+        [
+          128,
+          "quam tibi offérimus pro his quoque, quos regeneráre dignatus es ex aqua et Spíritu Sancto, tríbuens eis remissiónem omnium peccatórum,"
+        ]
+      ]
+    },
+    "insertES": {
+      "path": "web/www/missa/Espanol/Ordo/Prefationes.txt",
+      "blob": "2eb82176943fb95ee054bff5e2a992ea5d6c31d6",
+      "lines": [
+        [
+          120,
+          "which we make unto Thee on behalf of these whom Thou hast vouchsafed to bring to a new birth by water and the Holy Ghost, granting them remission of all their sins: "
+        ]
+      ]
+    },
+    "baseMatch": true,
+    "insertLA": "quam tibi offérimus pro his quoque, quos regeneráre dignatus es ex aqua et Spíritu Sancto, tríbuens eis remissiónem omnium peccatórum,",
+    "baseES": "Te rogamos, Señor, que aceptes propicio esta oblación de nuestro servicio y de toda tu familia: dispone nuestros días en tu paz, líbranos de la condenación eterna y manda que seamos contados en el número de tus elegidos.",
+    "insertionES": "que te ofrecemos también por aquellos a quienes te dignaste regenerar por el agua y el Espíritu Santo, concediéndoles el perdón de todos sus pecados,",
+    "endES": "Por Cristo nuestro Señor. Amén.",
+    "runtimeAllowed": false
+  },
+  "consecrations": [
+    {
+      "block": "AO.SM.B052",
+      "source": {
+        "path": "web/www/missa/Latin/Ordo/Ordo.txt",
+        "blob": "dd6f29ff9f05699d04362b896c6d10245c548c73",
+        "lines": [
+          [
+            231,
+            "v. Qui prídie quam paterétur, (Accipit Hostiam,) accépit panem in sanctas ac venerábiles manus suas, (Elevat oculos ad cælum,) et elevátis óculis in cælum ad te Deum, Patrem suum omnipoténtem, (Caput inclinat,) tibi grátias agens, (Signat super Hostiam,) bene + díxit, fregit, dedítque discípulis suis, dicens: Accípite, et manducáte ex hoc omnes. "
+          ],
+          [
+            235,
+            "!!!HOC EST ENIM CORPUS MEUM."
+          ]
+        ]
+      },
+      "comparisons": [
+        {
+          "form": "LOW",
+          "latinMatch": false,
+          "formulaMatch": true,
+          "nativeCueIds": [
+            "AO.SM.C0168",
+            "AO.SM.C0169",
+            "AO.SM.C0170",
+            "AO.SM.C0171",
+            "AO.SM.C0172",
+            "AO.SM.C0173"
+          ],
+          "nativeNormalized": "quipridiequampatereturaccepitpaneminsanctasacuenerabilesmanussuaseleuatisoculisincaelumadtedeumpatremsuumomnipotentemtibigratiasagensbenedixitfregitdeditquediscipulissuisdicensaccipiteetmanducateexhocomneshocestenimcorpusmeum",
+          "sourceNormalized": "quipridiequampatereturaccepitpaneminsanctasacuenerabilesmanussuaseteleuatisoculisincaelumadtedeumpatremsuumomnipotentemtibigratiasagensbenedixitfregitdeditquediscipulissuisdicensaccipiteetmanducateexhocomneshocestenimcorpusmeum"
+        },
+        {
+          "form": "SUNG",
+          "latinMatch": false,
+          "formulaMatch": true,
+          "nativeCueIds": [
+            "AO.SM.C0168",
+            "AO.SM.C0169",
+            "AO.SM.C0170",
+            "AO.SM.C0171",
+            "AO.SM.C0172",
+            "AO.SM.C0173"
+          ],
+          "nativeNormalized": "quipridiequampatereturaccepitpaneminsanctasacuenerabilesmanussuaseleuatisoculisincaelumadtedeumpatremsuumomnipotentemtibigratiasagensbenedixitfregitdeditquediscipulissuisdicensaccipiteetmanducateexhocomneshocestenimcorpusmeum",
+          "sourceNormalized": "quipridiequampatereturaccepitpaneminsanctasacuenerabilesmanussuaseteleuatisoculisincaelumadtedeumpatremsuumomnipotentemtibigratiasagensbenedixitfregitdeditquediscipulissuisdicensaccipiteetmanducateexhocomneshocestenimcorpusmeum"
+        }
+      ],
+      "esProposal": "El cual, el día antes de su pasión, tomó el pan en sus santas y venerables manos y, levantando los ojos al cielo, a Vos, oh Dios, su Padre omnipotente, dándoos gracias, lo + bendijo, lo partió y lo dio a sus discípulos, diciendo: Tomad y comed todos de él:\nPORQUE ESTO ES MI CUERPO.",
+      "scope": "ORDINARY_ONLY",
+      "status": "LATIN_VARIANCE_HELD",
+      "runtimeAllowed": false
+    },
+    {
+      "block": "AO.SM.B053",
+      "source": {
+        "path": "web/www/missa/Latin/Ordo/Ordo.txt",
+        "blob": "dd6f29ff9f05699d04362b896c6d10245c548c73",
+        "lines": [
+          [
+            241,
+            "v. Símili modo postquam cenátum est, (Ambabus manibus accipit Calicem,) accípiens et hunc præclárum Cálicem in sanctas ac venerábiles manus suas: (item Caput inclinat,) item tibi grátias agens, (Sinistra tenens Calicem, dextera signat super eum,) bene + díxit, dedítque discípulis suis, dicens: Accípite, et bíbite ex eo omnes."
+          ],
+          [
+            245,
+            "!!!HIC EST ENIM CALIX SANGUINIS MEI, NOVI ET ÆTERNI TESTAMENTI: MYSTERIUM FIDEI: QUI PRO VOBIS ET PRO MULTIS EFFUNDETUR IN REMISSIONEM PECCATORUM."
+          ],
+          [
+            249,
+            "v. Hæc quotiescúmque fecéritis, in mei memóriam faciétis."
+          ]
+        ]
+      },
+      "comparisons": [
+        {
+          "form": "LOW",
+          "latinMatch": true,
+          "formulaMatch": true,
+          "nativeCueIds": [
+            "AO.SM.C0175",
+            "AO.SM.C0176",
+            "AO.SM.C0177",
+            "AO.SM.C0178",
+            "AO.SM.C0179",
+            "AO.SM.C0180"
+          ],
+          "nativeNormalized": "similimodopostquamcenatumestaccipiensethuncpraeclarumcaliceminsanctasacuenerabilesmanussuasitemtibigratiasagensbenedixitdeditquediscipulissuisdicensaccipiteetbibiteexeoomneshicestenimcalixsanguinismeinouietaeternitestamentimysteriumfideiquiprouobisetpromultiseffundeturinremissionempeccatorumhaecquotiescumquefeceritisinmeimemoriamfacietis",
+          "sourceNormalized": "similimodopostquamcenatumestaccipiensethuncpraeclarumcaliceminsanctasacuenerabilesmanussuasitemtibigratiasagensbenedixitdeditquediscipulissuisdicensaccipiteetbibiteexeoomneshicestenimcalixsanguinismeinouietaeternitestamentimysteriumfideiquiprouobisetpromultiseffundeturinremissionempeccatorumhaecquotiescumquefeceritisinmeimemoriamfacietis"
+        },
+        {
+          "form": "SUNG",
+          "latinMatch": true,
+          "formulaMatch": true,
+          "nativeCueIds": [
+            "AO.SM.C0175",
+            "AO.SM.C0176",
+            "AO.SM.C0177",
+            "AO.SM.C0178",
+            "AO.SM.C0179",
+            "AO.SM.C0180"
+          ],
+          "nativeNormalized": "similimodopostquamcenatumestaccipiensethuncpraeclarumcaliceminsanctasacuenerabilesmanussuasitemtibigratiasagensbenedixitdeditquediscipulissuisdicensaccipiteetbibiteexeoomneshicestenimcalixsanguinismeinouietaeternitestamentimysteriumfideiquiprouobisetpromultiseffundeturinremissionempeccatorumhaecquotiescumquefeceritisinmeimemoriamfacietis",
+          "sourceNormalized": "similimodopostquamcenatumestaccipiensethuncpraeclarumcaliceminsanctasacuenerabilesmanussuasitemtibigratiasagensbenedixitdeditquediscipulissuisdicensaccipiteetbibiteexeoomneshicestenimcalixsanguinismeinouietaeternitestamentimysteriumfideiquiprouobisetpromultiseffundeturinremissionempeccatorumhaecquotiescumquefeceritisinmeimemoriamfacietis"
+        }
+      ],
+      "esProposal": "Igualmente, después de cenar, tomando también este precioso Cáliz en sus venerables y sagradas manos, dándoos también gracias, lo bendijo + y lo dio a sus discípulos, diciendo: Tomad y bebed todos de él:\nPORQUE ÉSTE ES EL CÁLIZ DE MI SANGRE, DEL NUEVO Y ETERNO TESTAMENTO; MISTERIO DE LA FE; SANGRE QUE SERÁ DERRAMADA POR VOSOTROS Y POR MUCHOS PARA PERDÓN DE LOS PECADOS.\nTodas las veces que hiciereis esto, lo haréis en memoria mía.",
+      "scope": "ORDINARY_ONLY",
+      "status": "GROUP_COMPARISON_PASSED_PUBLICATION_HELD",
+      "runtimeAllowed": false
+    }
+  ],
+  "holyThursday": [
+    {
+      "id": "AO.SM.C0157",
+      "la": "Communicántes, et diem sacratíssimum celebrántes, quo Dóminus noster Iesus Christus pro nobis est tráditus: sed et memóriam venerántes, in primis gloriósæ semper Vírginis Maríæ, Genetrícis eiúsdem Dei et Dómini nostri",
+      "source": {
+        "path": "web/www/missa/Latin/Tempora/Quad6-4rm2.txt",
+        "blob": "fc4dd294c86b1f3e6dd6938615fc6ffbc868f10b",
+        "lines": [
+          [
+            171,
+            "Communicántes et diem sacratíssimum celebrántes, quo Dóminus noster Jesus Christus pro nobis est tráditus: sed et memóriam venerántes, in primis gloriósæ semper Vírginis Maríæ, Genetrícis ejúsdem Dei et Dómini nostri Jesu Christi: sed "
+          ]
+        ]
+      },
+      "esProposal": "En comunión con ellos, y celebrando el día sacratísimo en que nuestro Señor Jesucristo fue entregado por nosotros, veneramos también la memoria, en primer lugar, de la gloriosa siempre Virgen María, Madre del mismo Dios y Señor nuestro",
+      "scope": "HOLY_THURSDAY_ONLY",
+      "latinMatch": true,
+      "runtimeAllowed": false
+    },
+    {
+      "id": "AO.SM.C0161",
+      "la": "Hanc ígitur oblatiónem servitútis nostræ, sed et cunctæ famíliæ tuæ, quam tibi offérimus ob diem, in qua Dóminus noster Iesus Christus trádidit discípulis suis Córporis et Sánguinis sui mystéria celebránda: quǽsumus, Dómine, ut placátus accípias: diésque nostros in tua pace dispónas, atque ab ætérna damnatióne nos éripi, et in electórum tuórum iúbeas grege numerári.",
+      "source": {
+        "path": "web/www/missa/Latin/Tempora/Quad6-4rm2.txt",
+        "blob": "fc4dd294c86b1f3e6dd6938615fc6ffbc868f10b",
+        "lines": [
+          [
+            178,
+            "Hanc ígitur oblatiónem servitútis nostræ, sed et cunctæ famíliæ tuæ, quam tibi offérimus ob diem, in qua Dóminus noster Jesus Christus trádidit discípulis suis Córporis et Sánguinis sui mystéria celebránda: quǽsumus, Dómine, ut placátus accípias: diésque nostros in tua pace dispónas, atque ab ætérna damnatióne nos éripi et in electórum tuórum júbeas grege numerári. (Jungit manus) Per eúndem Christum, Dóminum nostrum. Amen. "
+          ]
+        ]
+      },
+      "esProposal": "Te rogamos, Señor, que aceptes propicio esta oblación de nuestro servicio y de toda tu familia, que te ofrecemos por el día en que nuestro Señor Jesucristo confió a sus discípulos la celebración de los misterios de su Cuerpo y Sangre: dispone nuestros días en tu paz, líbranos de la condenación eterna y manda que seamos contados en el número de tus elegidos.",
+      "scope": "HOLY_THURSDAY_ONLY",
+      "latinMatch": true,
+      "runtimeAllowed": false
+    },
+    {
+      "id": "AO.SM.C0162",
+      "la": "Per eúndem Christum Dóminum nostrum. Amen.",
+      "source": {
+        "path": "web/www/missa/Latin/Tempora/Quad6-4rm2.txt",
+        "blob": "fc4dd294c86b1f3e6dd6938615fc6ffbc868f10b",
+        "lines": [
+          [
+            178,
+            "Hanc ígitur oblatiónem servitútis nostræ, sed et cunctæ famíliæ tuæ, quam tibi offérimus ob diem, in qua Dóminus noster Jesus Christus trádidit discípulis suis Córporis et Sánguinis sui mystéria celebránda: quǽsumus, Dómine, ut placátus accípias: diésque nostros in tua pace dispónas, atque ab ætérna damnatióne nos éripi et in electórum tuórum júbeas grege numerári. (Jungit manus) Per eúndem Christum, Dóminum nostrum. Amen. "
+          ]
+        ]
+      },
+      "esProposal": "Por el mismo Cristo nuestro Señor. Amén.",
+      "scope": "HOLY_THURSDAY_ONLY",
+      "latinMatch": true,
+      "runtimeAllowed": false
+    },
+    {
+      "id": "AO.SM.C0168",
+      "la": "Qui prídie, quam pro nostra omniúmque salúte paterétur, hoc est, hódie, accépit panem in sanctas ac venerábiles manus suas,",
+      "source": {
+        "path": "web/www/missa/Latin/Tempora/Quad6-4rm2.txt",
+        "blob": "fc4dd294c86b1f3e6dd6938615fc6ffbc868f10b",
+        "lines": [
+          [
+            184,
+            "Qui prídie, quam pro nostra omniúmque salúte paterétur, hoc est hódie, (Accipit Hostiam,) accépit panem in sanctas ac venerábiles manus suas, (Elevat oculos ad cœlum,) et elevátis óculis in cœlum ad te Deum, Patrem suum omnipoténtem, (Caput inclinat,) tibi grátias agens, (Signat super Hostiam,) bene + dixit, fregit, dedítque discípulis suis, dicens: Accípite, et manducáte ex hoc omnes."
+          ]
+        ]
+      },
+      "esProposal": "El cual, la víspera de padecer por nuestra salvación y la de todos, es decir, hoy, tomó el pan en sus santas y venerables manos,",
+      "scope": "HOLY_THURSDAY_ONLY",
+      "latinMatch": true,
+      "runtimeAllowed": false
+    }
+  ],
+  "gospelBlessings": [
+    {
+      "scope": "SELF",
+      "la": {
+        "path": "web/www/missa/Latin/Ordo/Ordo.txt",
+        "blob": "dd6f29ff9f05699d04362b896c6d10245c548c73",
+        "lines": [
+          [
+            122,
+            "v. Jube, Dómine, benedícere. Dóminus sit in corde meo et in lábiis meis: ut digne et competénter annúntiem Evangélium suum. Amen."
+          ]
+        ]
+      },
+      "es": {
+        "path": "web/www/missa/Espanol/Ordo/Ordo.txt",
+        "blob": "650a580717a7eea84b66d152a7324acb3ed58e68",
+        "lines": [
+          [
+            119,
+            "v. Bendecidme, Señor. El Señor esté en mi corazón y en mis labios para anunciar dignamente y como es debido su santo Evangelio. Amén. \t"
+          ]
+        ]
+      },
+      "nativeLA": "Iube, Dómine, benedícere. Dóminus sit in corde meo et in lábiis meis:\nut digne et competénter annúntiem Evangélium suum. Amen.",
+      "proposal": "Dígnate, Señor, bendecirme. Que el Señor esté en mi corazón y en mis labios, para que anuncie digna y convenientemente su Evangelio. Amén.",
+      "runtimeAllowed": false,
+      "latinMatch": true
+    },
+    {
+      "scope": "DEACON",
+      "la": {
+        "path": "web/www/missa/Latin/Ordo/Ordo.txt",
+        "blob": "dd6f29ff9f05699d04362b896c6d10245c548c73",
+        "lines": [
+          [
+            108,
+            "D. Jube, domne, benedícere."
+          ],
+          [
+            110,
+            "S. Dóminus sit in corde tuo et in lábiis tuis: ut digne et competénter annúnties Evangélium suum: In nómine Patris, et Fílii, + et Spíritus Sancti. Amen."
+          ]
+        ]
+      },
+      "es": {
+        "path": "web/www/missa/Espanol/Ordo/Ordo.txt",
+        "blob": "650a580717a7eea84b66d152a7324acb3ed58e68",
+        "lines": [
+          [
+            106,
+            "D. Bendecidme, Señor. \t"
+          ],
+          [
+            108,
+            "S. El Señor esté en mi corazón y en mis labios para anunciar dignamente y como es debido su santo Evangelio. Amén."
+          ],
+          [
+            109,
+            "v. En el Nombre del Padre, y del Hijo y del Espíritu Santo. Amén."
+          ]
+        ]
+      },
+      "nativeLA": null,
+      "proposal": null,
+      "status": "NATIVE_SOLEMN_SELECTION_HELD",
+      "runtimeAllowed": false
+    }
+  ],
+  "guideCues": [
+    {
+      "id": "AO.SM.C0041",
+      "block": "AO.SM.B013",
+      "la": "[INCENSES THE CROSS AND ALTAR]",
+      "status": "CEREMONIAL_GUIDE_NOT_LATIN_PRAYER",
+      "runtimeAllowed": false
+    },
+    {
+      "id": "AO.SM.C0081",
+      "block": "AO.SM.B023",
+      "la": "[GOES TO THE GOSPEL-SIDE MISSAL]",
+      "status": "CEREMONIAL_GUIDE_NOT_LATIN_PRAYER",
+      "runtimeAllowed": false
+    },
+    {
+      "id": "AO.SM.C0111",
+      "block": "AO.SM.B031",
+      "la": "[MAKES THE CROSS WITH THE PATEN — PLACES THE HOST — SETS THE PATEN ASIDE]",
+      "status": "CEREMONIAL_GUIDE_NOT_LATIN_PRAYER",
+      "runtimeAllowed": false
+    },
+    {
+      "id": "AO.SM.C0115",
+      "block": "AO.SM.B033",
+      "la": "[MAKES THE CROSS WITH THE CHALICE — PLACES AND COVERS IT]",
+      "status": "CEREMONIAL_GUIDE_NOT_LATIN_PRAYER",
+      "runtimeAllowed": false
+    },
+    {
+      "id": "AO.SM.C0117",
+      "block": "AO.SM.B035",
+      "la": "[STANDS ERECT — RAISES EYES AND HANDS — JOINS HANDS]",
+      "status": "CEREMONIAL_GUIDE_NOT_LATIN_PRAYER",
+      "runtimeAllowed": false
+    },
+    {
+      "id": "AO.SM.C0124",
+      "block": "AO.SM.B036",
+      "la": "[CELEBRANT, CLERGY AND PEOPLE ARE INCENSED AS THE SUNG-MASS FORM REQUIRES]",
+      "status": "CEREMONIAL_GUIDE_NOT_LATIN_PRAYER",
+      "runtimeAllowed": false
+    },
+    {
+      "id": "AO.SM.C0129",
+      "block": "AO.SM.B038",
+      "la": "[KISSES THE ALTAR — PREPARES TO TURN TO THE PEOPLE]",
+      "status": "CEREMONIAL_GUIDE_NOT_LATIN_PRAYER",
+      "runtimeAllowed": false
+    },
+    {
+      "id": "AO.SM.C0155",
+      "block": "AO.SM.B048",
+      "la": "[SILENT COMMEMORATION OF THE LIVING]",
+      "status": "CEREMONIAL_GUIDE_NOT_LATIN_PRAYER",
+      "runtimeAllowed": false
+    },
+    {
+      "id": "AO.SM.C0174",
+      "block": "AO.SM.B052",
+      "la": "[GENUFLECTS — ELEVATES THE SACRED HOST — REPLACES IT — GENUFLECTS]",
+      "status": "CEREMONIAL_GUIDE_NOT_LATIN_PRAYER",
+      "runtimeAllowed": false
+    },
+    {
+      "id": "AO.SM.C0181",
+      "block": "AO.SM.B053",
+      "la": "[GENUFLECTS — ELEVATES THE PRECIOUS BLOOD — REPLACES/COVERS THE CHALICE — GENUFLECTS]",
+      "status": "CEREMONIAL_GUIDE_NOT_LATIN_PRAYER",
+      "runtimeAllowed": false
+    },
+    {
+      "id": "AO.SM.C0193",
+      "block": "AO.SM.B057",
+      "la": "[SILENT COMMEMORATION OF THE DEAD]",
+      "status": "CEREMONIAL_GUIDE_NOT_LATIN_PRAYER",
+      "runtimeAllowed": false
+    },
+    {
+      "id": "AO.SM.C0201",
+      "block": "AO.SM.B060",
+      "la": "[UNCOVERS CHALICE — GENUFLECTS — TAKES SACRED HOST]",
+      "status": "CEREMONIAL_GUIDE_NOT_LATIN_PRAYER",
+      "runtimeAllowed": false
+    },
+    {
+      "id": "AO.SM.C0205",
+      "block": "AO.SM.B060",
+      "la": "[REPLACES THE HOST — COVERS THE CHALICE — GENUFLECTS]",
+      "status": "CEREMONIAL_GUIDE_NOT_LATIN_PRAYER",
+      "runtimeAllowed": false
+    },
+    {
+      "id": "AO.SM.C0262",
+      "block": "AO.SM.B091",
+      "la": "[KISSES THE ALTAR — RISES FACING IT]",
+      "status": "CEREMONIAL_GUIDE_NOT_LATIN_PRAYER",
+      "runtimeAllowed": false
+    },
+    {
+      "id": "AO.SM.C0263",
+      "block": "AO.SM.B092",
+      "la": "[ELEVATES EYES AND HANDS — JOINS HANDS — INCLINES HEAD TO THE CROSS]",
+      "status": "CEREMONIAL_GUIDE_NOT_LATIN_PRAYER",
+      "runtimeAllowed": false
+    }
+  ],
+  "findings": [
+    "Pinned Spanish Prefationes contains English in five seasonal Communicantes and H-Pent; older Spanish witnesses are different blobs, retained as editorial comparison.",
+    "Holy Thursday has four contextual replacements; ordinary text must not overwrite them.",
+    "Communion absolution and Memento of the dead remain held."
+  ],
+  "qualification": {
+    "checks": 29,
+    "variantCount": 6,
+    "contaminated": 6,
+    "holyThursday": 4,
+    "consecrationFormulaMatches": 4,
+    "consecrationGroupMatches": 2,
+    "guideCues": 15
+  }
+}
