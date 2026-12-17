@@ -1,0 +1,66 @@
+{
+  "phase": "008F5D",
+  "productionApproved": false,
+  "baselineSha256": "b95514f1f98b2d4ce4691958d0ba06cd04695b65c6b71cfb98577ac8ee88ef08",
+  "candidate": {
+    "name": "Ad-Orientem-AO-I18N-008F5D-review.zip",
+    "sha256": "70d101bcde5f3bbeb5b97d1cf81508e2cddbf08fcdbb7312d70b1e0aea5248e6",
+    "bytes": 44006931
+  },
+  "kit": {
+    "name": "AO-I18N-008F5D-prophecies-kit.zip",
+    "sha256": "3dff6ce15cf0fdee88f1d6cf406c1b4bccfb3a43dcf0782489684afc7eb11093",
+    "bytes": 19200
+  },
+  "source": {
+    "latinBlob": "99bde667a9b0b2b70f5d7e50d5e7006f6483e73c",
+    "path": "Tempora/Quad6-6r.txt",
+    "lines": [
+      122,
+      201
+    ],
+    "editionVerified": false,
+    "normalizedSourceFingerprintChecks": 19
+  },
+  "coverage": {
+    "positionsBlessed": 57,
+    "positionsUnblessed": 58,
+    "newPositionsNet": 20,
+    "readings": 4,
+    "canticles": 3,
+    "canticleUnits": 11,
+    "collects": 4,
+    "manualPrayerPauses": 4,
+    "readingPostures": "SIT",
+    "canticlePosture": "unqualified"
+  },
+  "qualification": {
+    "nodeVersion": "22.16.0",
+    "modelChecks": 27087,
+    "inventoryAndHookChecks": 1048,
+    "total": 28135,
+    "failed": 0,
+    "scenarios": 24,
+    "visits": 1380,
+    "offlineInventory": 512,
+    "archiveZipIntegrity": "passed",
+    "browser": "not executed",
+    "serviceWorkerRuntime": "not executed",
+    "resolver": "not executed"
+  },
+  "archive": {
+    "unchanged": 564,
+    "modified": 4,
+    "added": 1,
+    "removed": 0,
+    "hashes": {
+      "vigil-fire-review.html": "fdd47af3ca08d479e93d3d0e1243db09315ca63b25f84bb19f170757304f9a8c",
+      "src/pray/vigil-fire.mjs": "e3ec21ee4462084bbb447c359e05f48ad3018328797c4ffaa0a21c81183ba69d",
+      "src/pray/vigil-fire-ui.mjs": "b9a7fce333c49cfc8252d02cac135d8f9714b99466dbce96026862f9cbe1d67d",
+      "offline-worker.js": "31990040b7e822caa08bf9006d355f1c444305cb3d067d6652ada99f8aa86b17",
+      "src/pray/vigil-lessons-data.mjs": "2ed19f59495e2f38e182ae3ef814d3fe9cc92c07c48e72ec9326781147091fb2"
+    }
+  },
+  "scope": "Continuous standalone review; four complete readings, three canticles and four collects. Original Polish editorial drafts, not approved Scripture or Missal. One Latin Genesis transcription error detected and corrected by fingerprints. 19 noncryptographic normalized source checks. $Per Dominum expanded provisionally. Canticle reference ranges annotated; posture and precise performers unqualified. Long reading blocks not verse-aligned. Four manual kneeling pauses with all rising, standing for orations. First Litany boundary only. No native cinematic change, actual browser or worker runtime, edition resolution, source rights or independent linguistic approval. GitHub manifest only; full patch and tests in kit.",
+  "next": "008F5E1: first Litany, conditional baptismal font and candidate branches; then blessing of baptismal water and baptism."
+}
