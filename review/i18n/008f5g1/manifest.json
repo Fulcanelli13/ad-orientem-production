@@ -1,0 +1,88 @@
+{
+  "phase": "008F5G1",
+  "productionApproved": false,
+  "baselineSha256": "b8243f3286e71338da9a1c4c8d0ced23cf1a8cfa441dba5ac6a70120ed31e43d",
+  "candidate": {
+    "name": "Ad-Orientem-AO-I18N-008F5G1-review.zip",
+    "sha256": "c0c5c289e4769636e0a30a8bb0a96c1ef775895ffbf3e013a743a2061b8d735e",
+    "bytes": 44030957
+  },
+  "kit": {
+    "name": "AO-I18N-008F5G1-mass-opening-kit.zip",
+    "sha256": "52b269ecd29e5ce1feb07594b108ecc31ae0df70281a69f43b42e4b5e6bce879",
+    "bytes": 17965
+  },
+  "source": {
+    "latinBlob": "99bde667a9b0b2b70f5d7e50d5e7006f6483e73c",
+    "path": "Tempora/Quad6-6r.txt",
+    "lines": [
+      448,
+      487
+    ],
+    "normalizedFingerprintChecks": 13,
+    "editionVerified": false,
+    "bells": "1955 Instructio n.25",
+    "organ": "1958 De musica sacra et sacra liturgia nn.81–84"
+  },
+  "coverage": {
+    "newPositions": 4,
+    "textUnits": 18,
+    "kyrieInvocations": 9,
+    "manualPauses": 2,
+    "positions": {
+      "none": [
+        83,
+        84
+      ],
+      "font": [
+        104,
+        105
+      ],
+      "fontBaptism": [
+        105,
+        106
+      ],
+      "detached": [
+        85,
+        86
+      ],
+      "detachedBaptism": [
+        85,
+        86
+      ]
+    }
+  },
+  "qualification": {
+    "nodeVersion": "22.16.0",
+    "modelChecks": 223529,
+    "inventoryAndHookChecks": 1078,
+    "baptismIndexChecks": 745,
+    "total": 225352,
+    "failed": 0,
+    "scenarios": 120,
+    "mainVisits": 11148,
+    "baptismIndexScenarios": 6,
+    "baptismIndexVisits": 52,
+    "offlineInventory": 518,
+    "archiveZipIntegrity": "passed",
+    "nativeMarch27": "DATE_UNAVAILABLE",
+    "nativeMarch28": "READY",
+    "browser": "not executed",
+    "serviceWorkerRuntime": "not executed",
+    "resolver": "not executed"
+  },
+  "archive": {
+    "unchanged": 571,
+    "modified": 3,
+    "added": 1,
+    "removed": 0,
+    "hashes": {
+      "offline-worker.js": "b8b4a26d7fb30b497aee6899171172197db7729c1d0d0ab57c638be3a150e2f7",
+      "src/pray/vigil-fire.mjs": "4585b531d1f043e0f4b5c80886f62bfc3111d513d0580ba216595676364620f0",
+      "src/pray/vigil-mass-opening-data.mjs": "ec11b592fbeaf29cb34016ec9c47531e6728ef103441441ec760299b23bf4d62",
+      "vigil-fire-review.html": "6e4fb166df00c2c98e3e26c796c811d6206b875aac94575e9325ff6bff8f694e"
+    }
+  },
+  "scope": "Original provisional Polish draft, nine Kyrie invocations with concurrent altar entrance/incensation, Gloria intonation and full hymn, local bell synchronization rule, organ permission not obligation, Vigil Collect and Epistle boundary. Manual salutation/conclusion expansions, no inferred faithful posture. Native March 27 unavailable; March 28 not substituted. Prior baptism hold remains; secondary instruction transcription n.38 differs from pinned Vigil n.37. No native changes, actual browser/runtime, active Schola or approval. GitHub manifest only; full patch and tests in kit.",
+  "next": "008F5G2: Epistle, threefold solemn Alleluia, tract and Gospel, with correct ministerial distinctions."
+}
