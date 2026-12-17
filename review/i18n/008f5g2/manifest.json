@@ -1,0 +1,87 @@
+{
+  "phase": "008F5G2",
+  "productionApproved": false,
+  "baselineSha256": "c0c5c289e4769636e0a30a8bb0a96c1ef775895ffbf3e013a743a2061b8d735e",
+  "candidate": {
+    "name": "Ad-Orientem-AO-I18N-008F5G2-review.zip",
+    "sha256": "9b17c06f7fd4c988cdf8d63784129948deb6cc3d884ac4d7b3bcbcc0788551fc",
+    "bytes": 44035577
+  },
+  "kit": {
+    "name": "AO-I18N-008F5G2-mass-readings-kit.zip",
+    "sha256": "1beea0c2cf9d0978ee630d9e2e078f2595fe1c81adf016658b20b4c694303b0a",
+    "bytes": 20016
+  },
+  "source": {
+    "latinBlob": "99bde667a9b0b2b70f5d7e50d5e7006f6483e73c",
+    "path": "Tempora/Quad6-6r.txt",
+    "lines": [
+      490,
+      541
+    ],
+    "normalizedFingerprintChecks": 22,
+    "editionVerified": false
+  },
+  "coverage": {
+    "newPositions": 11,
+    "textUnitsSolemn": 25,
+    "textUnitsSimple": 24,
+    "alleluiaIntonations": 3,
+    "manualPauses": 6,
+    "positions": {
+      "none": [
+        94,
+        95
+      ],
+      "font": [
+        115,
+        116
+      ],
+      "fontBaptism": [
+        116,
+        117
+      ],
+      "detached": [
+        96,
+        97
+      ],
+      "detachedBaptism": [
+        96,
+        97
+      ]
+    }
+  },
+  "qualification": {
+    "nodeVersion": "22.16.0",
+    "modelChecks": 250263,
+    "inventoryAndHookChecks": 1081,
+    "baptismIndexChecks": 745,
+    "total": 252089,
+    "failed": 0,
+    "scenarios": 120,
+    "mainVisits": 12468,
+    "baptismIndexScenarios": 6,
+    "baptismIndexVisits": 52,
+    "offlineInventory": 519,
+    "archiveZipIntegrity": "passed",
+    "nativeMarch27": "DATE_UNAVAILABLE",
+    "nativeMarch28": "READY",
+    "browser": "not executed",
+    "serviceWorkerRuntime": "not executed",
+    "resolver": "not executed"
+  },
+  "archive": {
+    "unchanged": 572,
+    "modified": 3,
+    "added": 1,
+    "removed": 0,
+    "hashes": {
+      "offline-worker.js": "6162f1d25bb0a47c6b5e477a0965df64f5f4ab58b3283c59275d6a7c2cd1c4d1",
+      "vigil-fire-review.html": "000c9b5a5198ad91d9b54a4c948a3e2611c5d57d76d32436937c6c90950c386f",
+      "src/pray/vigil-fire.mjs": "d5928ef574265075821799609ae2416a7e6d7b3d77ac84a3676e556245b0988a",
+      "src/pray/vigil-mass-readings-data.mjs": "e700a3fc3d4a71ad7497fc787e05798f65b499824cc497a331bd41a3f5bddb06"
+    }
+  },
+  "scope": "Provisional Polish Epistle and Gospel translations, three Alleluia intonations with congregational repetitions, verse and tract, form-specific Gospel preparation and invitation to Offertory. Specific no-Gospel-lights rubric at 518 takes precedence over generic contradiction at 525; cpmpeténter and factu sunt retained and disclosed. Simple-form self-blessing uses existing draft AO.SM.C0080. Gospel standing follows ordinary practice; other faithful postures not inferred. Macros expanded provisionally. Credo and Offertory antiphon omitted; Gloria Patri at Lavabo noted. Manual chant cues, no pitch playback, native changes or active Schola. Baptism hold retained. No browser/worker runtime, approved edition, rights or independent linguistic approval. GitHub manifest only; patch and tests in kit.",
+  "next": "008F5G3: Offertory, Paschal Preface and distinctive Canon prayers, with native exact-text comparison and no Easter Sunday substitution."
+}
