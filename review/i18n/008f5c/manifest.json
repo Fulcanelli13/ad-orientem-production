@@ -1,0 +1,65 @@
+{
+  "phase": "008F5C",
+  "productionApproved": false,
+  "baselineSha256": "d1f7a02d9ae4b5cd6e676aea3deedb17e4a2d3de3af8a9193274392c21154b3d",
+  "candidate": {
+    "name": "Ad-Orientem-AO-I18N-008F5C-review.zip",
+    "sha256": "b95514f1f98b2d4ce4691958d0ba06cd04695b65c6b71cfb98577ac8ee88ef08",
+    "bytes": 43997221
+  },
+  "kit": {
+    "name": "AO-I18N-008F5C-exsultet-kit.zip",
+    "sha256": "384d4f1db02f3b5c3d6a9d5909f90d7daf70b4b9d3acc1307a55cc64546ecb1e",
+    "bytes": 15061
+  },
+  "source": {
+    "latinBlob": "99bde667a9b0b2b70f5d7e50d5e7006f6483e73c",
+    "path": "Tempora/Quad6-6r.txt",
+    "lines": [
+      88,
+      119
+    ],
+    "editionVerified": false,
+    "normalizedSourceFingerprintChecks": 15
+  },
+  "coverage": {
+    "positionsBlessed": 37,
+    "positionsUnblessed": 38,
+    "newPositionsNet": 9,
+    "exsultetCardsIncludingBoundary": 10,
+    "standingCards": 6,
+    "newManualPauses": 3,
+    "dialoguePairs": 3,
+    "fullProclamationDraft": true,
+    "formSpecificBlessing": true
+  },
+  "qualification": {
+    "nodeVersion": "22.16.0",
+    "modelChecks": 17765,
+    "inventoryAndHookChecks": 1045,
+    "total": 18810,
+    "failed": 0,
+    "scenarios": 24,
+    "visits": 900,
+    "offlineInventory": 511,
+    "archiveZipIntegrity": "passed",
+    "browser": "not executed",
+    "serviceWorkerRuntime": "not executed",
+    "resolver": "not executed"
+  },
+  "archive": {
+    "unchanged": 563,
+    "modified": 4,
+    "added": 1,
+    "removed": 0,
+    "hashes": {
+      "vigil-fire-review.html": "8ec47e59f6c34d74957909bdbb2f9656833668c592f81df43c8e42cbae7db7d6",
+      "src/pray/vigil-fire.mjs": "4dbb53daf598e578eed2d6dddea4caf33d1648532c1d6a8c5b90cd91cf631dc7",
+      "src/pray/vigil-fire-ui.mjs": "4e054669541673ce686f2726039f5ce0f9658fe9d0d99bb5ddc9600ae906e5d7",
+      "offline-worker.js": "7e18a5b19dac08892b52e2272a6917807565724ec3b9c181a7cc493151f84428",
+      "src/pray/vigil-exsultet-data.mjs": "04cdd654614afd46fe413f6520dd087fa20f6767d933faabf94c40d893bad9c6"
+    }
+  },
+  "scope": "Continuous review extension; full original literal Polish Exsultet draft, form-specific preparatory blessing, manual incensation, standing during proclamation, dialogue and final Amen. Source line 114 split with recombination fingerprint. Fifteen noncryptographic source fingerprint checks, embedded simple-form line 98 manually transcribed. Solemn annúntiem anomaly retained in Latin and disclosed; Polish follows intended second person. Papal and episcopal N. tokens and vacancy branch unresolved. No actual browser, service worker runtime, approved edition resolution, native cinematic handoff, active Schola or rights/independent approval. GitHub manifest only; full patch and replay tests supplied in kit.",
+  "next": "008F5D: four prophecies, corresponding tracts and orations, separate posture cues and first Litany boundary."
+}
