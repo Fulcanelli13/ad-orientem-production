@@ -1,0 +1,476 @@
+{
+  "schema": "AO_PT_PASSION_EDITORIAL_DECISIONS_007J9D_V1",
+  "status": "REVIEW_ONLY",
+  "productionApproved": false,
+  "canOpenLiveSession": false,
+  "sourceLedgerBlob": "688ee7353a0fef80da1219d933cb8e932ba3bb88",
+  "decisions": [
+    {
+      "index": 0,
+      "latin": "v. Ingrediénte Dómino in sanctam civitátem, Hebræórum púeri resurrectiónem vitæ pronuntiántes,",
+      "preferred": null,
+      "reason": "Legacy draft extends beyond the pinned Latin row; retain precise unit boundary and adjacent continuation separately.",
+      "status": "BOUNDARY_CONFLICT_HELD",
+      "bindings": [
+        {
+          "path": "review/i18n/007j5b/pt-palm-review.json",
+          "pointer": "/procession/records/15",
+          "id": "ENTRY_ANTIPHON",
+          "role": null,
+          "status": "REVIEW_ONLY",
+          "class": "TEXT"
+        },
+        {
+          "path": "review/i18n/007j5b2/pt-palm-completion.json",
+          "pointer": "/procession/units/76",
+          "id": "PALM.RITE.144",
+          "role": null,
+          "status": null,
+          "class": "TEXT"
+        }
+      ]
+    },
+    {
+      "index": 1,
+      "latin": "Ave, Rabbi.",
+      "preferred": "«Salve, Mestre!»",
+      "reason": "Direct equivalent of Ave, Rabbi.",
+      "status": "PREFERRED_EDITORIAL_CANDIDATE",
+      "bindings": [
+        {
+          "path": "review/i18n/007j5b2/pt-palm-completion.json",
+          "pointer": "/passion/aligned/0/15",
+          "id": "PALM.PASSION.0.016",
+          "role": "S",
+          "status": "PROVISIONAL_ROLE_ALIGNMENT",
+          "class": "PASSION_ROLE"
+        },
+        {
+          "path": "review/i18n/007j5c2/pt-mark-luke-alignment.json",
+          "pointer": "/days/0/aligned/0/13",
+          "id": "Quad6-2.PASSION.0.014",
+          "role": "S",
+          "status": "PROVISIONAL_ROLE_ALIGNMENT",
+          "class": "PASSION_ROLE"
+        }
+      ]
+    },
+    {
+      "index": 2,
+      "latin": "Dicit illi Jesus:",
+      "preferred": "Disse-lhe Jesus:",
+      "reason": "Dicit is says, illi is to him/her; do not change to replied.",
+      "status": "PREFERRED_EDITORIAL_CANDIDATE",
+      "bindings": [
+        {
+          "path": "review/i18n/007j5b2/pt-palm-completion.json",
+          "pointer": "/passion/aligned/0/28",
+          "id": "PALM.PASSION.0.029",
+          "role": "C",
+          "status": "PROVISIONAL_ROLE_ALIGNMENT",
+          "class": "PASSION_ROLE"
+        },
+        {
+          "path": "review/i18n/007j5b2/pt-palm-completion.json",
+          "pointer": "/passion/aligned/0/52",
+          "id": "PALM.PASSION.0.053",
+          "role": "C",
+          "status": "PROVISIONAL_ROLE_ALIGNMENT",
+          "class": "PASSION_ROLE"
+        }
+      ]
+    },
+    {
+      "index": 3,
+      "latin": "At illi dixérunt:",
+      "preferred": "Mas eles disseram:",
+      "reason": "Preserve contrast at and direct speech dixérunt.",
+      "status": "PREFERRED_EDITORIAL_CANDIDATE",
+      "bindings": [
+        {
+          "path": "review/i18n/007j5b2/pt-palm-completion.json",
+          "pointer": "/passion/aligned/0/46",
+          "id": "PALM.PASSION.0.047",
+          "role": "C",
+          "status": "PROVISIONAL_ROLE_ALIGNMENT",
+          "class": "PASSION_ROLE"
+        },
+        {
+          "path": "review/i18n/007j5b2/pt-palm-completion.json",
+          "pointer": "/passion/aligned/0/62",
+          "id": "PALM.PASSION.0.063",
+          "role": "C",
+          "status": "PROVISIONAL_ROLE_ALIGNMENT",
+          "class": "PASSION_ROLE"
+        },
+        {
+          "path": "review/i18n/007j5c2/pt-mark-luke-alignment.json",
+          "pointer": "/days/1/aligned/0/36",
+          "id": "Quad6-3.PASSION.0.037",
+          "role": "C",
+          "status": "PROVISIONAL_ROLE_ALIGNMENT",
+          "class": "PASSION_ROLE"
+        }
+      ]
+    },
+    {
+      "index": 4,
+      "latin": "Tu es Rex Judæórum?",
+      "preferred": "«Sois o Rei dos Judeus?»",
+      "reason": "Orthographic consistency only.",
+      "status": "PREFERRED_EDITORIAL_CANDIDATE",
+      "bindings": [
+        {
+          "path": "review/i18n/007j5b2/pt-palm-completion.json",
+          "pointer": "/passion/aligned/0/51",
+          "id": "PALM.PASSION.0.052",
+          "role": "S",
+          "status": "PROVISIONAL_ROLE_ALIGNMENT",
+          "class": "PASSION_ROLE"
+        },
+        {
+          "path": "review/i18n/007j5c2/pt-mark-luke-alignment.json",
+          "pointer": "/days/0/aligned/0/35",
+          "id": "Quad6-2.PASSION.0.036",
+          "role": "S",
+          "status": "PROVISIONAL_ROLE_ALIGNMENT",
+          "class": "PASSION_ROLE"
+        },
+        {
+          "path": "review/i18n/007j5c2/pt-mark-luke-alignment.json",
+          "pointer": "/days/1/aligned/0/41",
+          "id": "Quad6-3.PASSION.0.042",
+          "role": "S",
+          "status": "PROVISIONAL_ROLE_ALIGNMENT",
+          "class": "PASSION_ROLE"
+        }
+      ]
+    },
+    {
+      "index": 5,
+      "latin": "Quid enim mali fecit?",
+      "preferred": "«Pois que mal fez Ele?»",
+      "reason": "Retain enim.",
+      "status": "PREFERRED_EDITORIAL_CANDIDATE",
+      "bindings": [
+        {
+          "path": "review/i18n/007j5b2/pt-palm-completion.json",
+          "pointer": "/passion/aligned/0/69",
+          "id": "PALM.PASSION.0.070",
+          "role": "S",
+          "status": "PROVISIONAL_ROLE_ALIGNMENT",
+          "class": "PASSION_ROLE"
+        },
+        {
+          "path": "review/i18n/007j5c2/pt-mark-luke-alignment.json",
+          "pointer": "/days/0/aligned/0/47",
+          "id": "Quad6-2.PASSION.0.048",
+          "role": "S",
+          "status": "PROVISIONAL_ROLE_ALIGNMENT",
+          "class": "PASSION_ROLE"
+        }
+      ]
+    },
+    {
+      "index": 6,
+      "latin": "Crucifíge, crucifíge eum.",
+      "preferred": "«Crucifica-O, crucifica-O!»",
+      "reason": "Singular imperative crucifige addresses Pilate; not plural.",
+      "status": "PREFERRED_EDITORIAL_CANDIDATE",
+      "bindings": [
+        {
+          "path": "review/i18n/007j5c2/pt-mark-luke-alignment.json",
+          "pointer": "/days/1/aligned/0/53",
+          "id": "Quad6-3.PASSION.0.054",
+          "role": "S",
+          "status": "PROVISIONAL_ROLE_ALIGNMENT",
+          "class": "PASSION_ROLE"
+        },
+        {
+          "path": "review/i18n/007j5e2/pt-john-passion-alignment.json",
+          "pointer": "/result/aligned/0/63",
+          "id": "GF.PASSION.0.064",
+          "role": "S",
+          "status": "PROVISIONAL_ROLE_ALIGNMENT",
+          "class": "PASSION_ROLE"
+        }
+      ]
+    },
+    {
+      "index": 7,
+      "latin": "Respóndit Iesus:",
+      "preferred": "Respondeu Jesus:",
+      "reason": "Latin does not specify indirect object; preserve neutral narrator formulation.",
+      "status": "PREFERRED_EDITORIAL_CANDIDATE",
+      "bindings": [
+        {
+          "path": "review/i18n/007j5e2/pt-john-passion-alignment.json",
+          "pointer": "/result/aligned/0/10",
+          "id": "GF.PASSION.0.011",
+          "role": "C",
+          "status": "PROVISIONAL_ROLE_ALIGNMENT",
+          "class": "PASSION_ROLE"
+        },
+        {
+          "path": "review/i18n/007j5e2/pt-john-passion-alignment.json",
+          "pointer": "/result/aligned/0/40",
+          "id": "GF.PASSION.0.041",
+          "role": "C",
+          "status": "PROVISIONAL_ROLE_ALIGNMENT",
+          "class": "PASSION_ROLE"
+        },
+        {
+          "path": "review/i18n/007j5e2/pt-john-passion-alignment.json",
+          "pointer": "/result/aligned/0/44",
+          "id": "GF.PASSION.0.045",
+          "role": "C",
+          "status": "PROVISIONAL_ROLE_ALIGNMENT",
+          "class": "PASSION_ROLE"
+        },
+        {
+          "path": "review/i18n/007j5e2/pt-john-passion-alignment.json",
+          "pointer": "/result/aligned/0/48",
+          "id": "GF.PASSION.0.049",
+          "role": "C",
+          "status": "PROVISIONAL_ROLE_ALIGNMENT",
+          "class": "PASSION_ROLE"
+        },
+        {
+          "path": "review/i18n/007j5e2/pt-john-passion-alignment.json",
+          "pointer": "/result/aligned/0/72",
+          "id": "GF.PASSION.0.073",
+          "role": "C",
+          "status": "PROVISIONAL_ROLE_ALIGNMENT",
+          "class": "PASSION_ROLE"
+        }
+      ]
+    },
+    {
+      "index": 8,
+      "latin": "Respóndit Pilátus:",
+      "preferred": "Respondeu Pilatos:",
+      "reason": "Latin does not specify indirect object.",
+      "status": "PREFERRED_EDITORIAL_CANDIDATE",
+      "bindings": [
+        {
+          "path": "review/i18n/007j5e2/pt-john-passion-alignment.json",
+          "pointer": "/result/aligned/0/42",
+          "id": "GF.PASSION.0.043",
+          "role": "C",
+          "status": "PROVISIONAL_ROLE_ALIGNMENT",
+          "class": "PASSION_ROLE"
+        },
+        {
+          "path": "review/i18n/007j5e2/pt-john-passion-alignment.json",
+          "pointer": "/result/aligned/0/86",
+          "id": "GF.PASSION.0.087",
+          "role": "C",
+          "status": "PROVISIONAL_ROLE_ALIGNMENT",
+          "class": "PASSION_ROLE"
+        }
+      ]
+    },
+    {
+      "index": 9,
+      "latin": "Dicit eis Pilátus:",
+      "preferred": "Disse-lhes Pilatos:",
+      "reason": "Preserve eis plural indirect object and dicit.",
+      "status": "PREFERRED_EDITORIAL_CANDIDATE",
+      "bindings": [
+        {
+          "path": "review/i18n/007j5e2/pt-john-passion-alignment.json",
+          "pointer": "/result/aligned/0/64",
+          "id": "GF.PASSION.0.065",
+          "role": "C",
+          "status": "PROVISIONAL_ROLE_ALIGNMENT",
+          "class": "PASSION_ROLE"
+        },
+        {
+          "path": "review/i18n/007j5e2/pt-john-passion-alignment.json",
+          "pointer": "/result/aligned/0/80",
+          "id": "GF.PASSION.0.081",
+          "role": "C",
+          "status": "PROVISIONAL_ROLE_ALIGNMENT",
+          "class": "PASSION_ROLE"
+        }
+      ]
+    }
+  ],
+  "boundaryEvidence": [
+    {
+      "id": "PALM.RITE.144",
+      "latin": "v. Ingrediénte Dómino in sanctam civitátem, Hebræórum púeri resurrectiónem vitæ pronuntiántes,",
+      "pt": "Entrando o Senhor na cidade santa, os filhos dos hebreus anunciavam a ressurreição da vida,",
+      "kind": "TEXT_DRAFT"
+    },
+    {
+      "id": "PALM.RITE.145",
+      "latin": "Cum ramis palmárum: «Hosánna, clamábant, in excélsis».",
+      "pt": "Com ramos de palmeiras clamavam: Hosana nas alturas!",
+      "kind": "TEXT_DRAFT"
+    },
+    {
+      "id": "PALM.RITE.146",
+      "latin": "Cum audísset pópulus, quod Jesus veníret Jerosólymam, exiérunt óbviam ei.",
+      "pt": "Quando o povo ouviu que Jesus vinha a Jerusalém, saiu ao seu encontro.",
+      "kind": "TEXT_DRAFT"
+    },
+    {
+      "id": "PALM.RITE.147",
+      "latin": "Cum ramis palmárum: «Hosánna, clamábant, in excélsis».",
+      "pt": "Com ramos de palmeiras clamavam: Hosana nas alturas!",
+      "kind": "TEXT_DRAFT"
+    }
+  ],
+  "markupReview": [
+    {
+      "path": "review/i18n/007j5e2/pt-john-passion-alignment.json",
+      "pointer": "/result/aligned/0/0",
+      "id": "GF.PASSION.0.001",
+      "role": "C",
+      "status": "SEPARATE_DISPLAY_METADATA_REVIEW_REQUIRED",
+      "class": "PASSION_ROLE",
+      "policy": "Retain references, chant roles and source witnesses; do not blindly delete marker characters."
+    },
+    {
+      "path": "review/i18n/007j5e2/pt-john-passion-alignment.json",
+      "pointer": "/result/aligned/1/0",
+      "id": "GF.PASSION.1.001",
+      "role": "C",
+      "status": "SEPARATE_DISPLAY_METADATA_REVIEW_REQUIRED",
+      "class": "PASSION_ROLE",
+      "policy": "Retain references, chant roles and source witnesses; do not blindly delete marker characters."
+    },
+    {
+      "path": "review/i18n/007j6b2a/pt-rogation-ascension-review.json",
+      "pointer": "/forms/0/records/0",
+      "id": "Introitus",
+      "role": null,
+      "status": "SEPARATE_DISPLAY_METADATA_REVIEW_REQUIRED",
+      "class": "TEXT",
+      "policy": "Retain references, chant roles and source witnesses; do not blindly delete marker characters."
+    },
+    {
+      "path": "review/i18n/007j6b2a/pt-rogation-ascension-review.json",
+      "pointer": "/forms/0/records/2",
+      "id": "Lectio",
+      "role": null,
+      "status": "SEPARATE_DISPLAY_METADATA_REVIEW_REQUIRED",
+      "class": "TEXT",
+      "policy": "Retain references, chant roles and source witnesses; do not blindly delete marker characters."
+    },
+    {
+      "path": "review/i18n/007j6b2a/pt-rogation-ascension-review.json",
+      "pointer": "/forms/0/records/3",
+      "id": "Graduale",
+      "role": null,
+      "status": "SEPARATE_DISPLAY_METADATA_REVIEW_REQUIRED",
+      "class": "TEXT",
+      "policy": "Retain references, chant roles and source witnesses; do not blindly delete marker characters."
+    },
+    {
+      "path": "review/i18n/007j6b2a/pt-rogation-ascension-review.json",
+      "pointer": "/forms/0/records/4",
+      "id": "Evangelium",
+      "role": null,
+      "status": "SEPARATE_DISPLAY_METADATA_REVIEW_REQUIRED",
+      "class": "TEXT",
+      "policy": "Retain references, chant roles and source witnesses; do not blindly delete marker characters."
+    },
+    {
+      "path": "review/i18n/007j6b2a/pt-rogation-ascension-review.json",
+      "pointer": "/forms/0/records/5",
+      "id": "Offertorium",
+      "role": null,
+      "status": "SEPARATE_DISPLAY_METADATA_REVIEW_REQUIRED",
+      "class": "TEXT",
+      "policy": "Retain references, chant roles and source witnesses; do not blindly delete marker characters."
+    },
+    {
+      "path": "review/i18n/007j6b2a/pt-rogation-ascension-review.json",
+      "pointer": "/forms/0/records/7",
+      "id": "Communio",
+      "role": null,
+      "status": "SEPARATE_DISPLAY_METADATA_REVIEW_REQUIRED",
+      "class": "TEXT",
+      "policy": "Retain references, chant roles and source witnesses; do not blindly delete marker characters."
+    },
+    {
+      "path": "review/i18n/007j6b2a/pt-rogation-ascension-review.json",
+      "pointer": "/forms/1/records/2",
+      "id": "Lectio",
+      "role": null,
+      "status": "SEPARATE_DISPLAY_METADATA_REVIEW_REQUIRED",
+      "class": "TEXT",
+      "policy": "Retain references, chant roles and source witnesses; do not blindly delete marker characters."
+    },
+    {
+      "path": "review/i18n/007j6b2a/pt-rogation-ascension-review.json",
+      "pointer": "/forms/1/records/4",
+      "id": "Evangelium",
+      "role": null,
+      "status": "SEPARATE_DISPLAY_METADATA_REVIEW_REQUIRED",
+      "class": "TEXT",
+      "policy": "Retain references, chant roles and source witnesses; do not blindly delete marker characters."
+    },
+    {
+      "path": "review/i18n/007j6b2a/pt-rogation-ascension-review.json",
+      "pointer": "/forms/2/records/0",
+      "id": "Introitus",
+      "role": null,
+      "status": "SEPARATE_DISPLAY_METADATA_REVIEW_REQUIRED",
+      "class": "TEXT",
+      "policy": "Retain references, chant roles and source witnesses; do not blindly delete marker characters."
+    },
+    {
+      "path": "review/i18n/007j6b2a/pt-rogation-ascension-review.json",
+      "pointer": "/forms/2/records/2",
+      "id": "Lectio",
+      "role": null,
+      "status": "SEPARATE_DISPLAY_METADATA_REVIEW_REQUIRED",
+      "class": "TEXT",
+      "policy": "Retain references, chant roles and source witnesses; do not blindly delete marker characters."
+    },
+    {
+      "path": "review/i18n/007j6b2a/pt-rogation-ascension-review.json",
+      "pointer": "/forms/2/records/3",
+      "id": "Graduale",
+      "role": null,
+      "status": "SEPARATE_DISPLAY_METADATA_REVIEW_REQUIRED",
+      "class": "TEXT",
+      "policy": "Retain references, chant roles and source witnesses; do not blindly delete marker characters."
+    },
+    {
+      "path": "review/i18n/007j6b2a/pt-rogation-ascension-review.json",
+      "pointer": "/forms/2/records/4",
+      "id": "Evangelium",
+      "role": null,
+      "status": "SEPARATE_DISPLAY_METADATA_REVIEW_REQUIRED",
+      "class": "TEXT",
+      "policy": "Retain references, chant roles and source witnesses; do not blindly delete marker characters."
+    },
+    {
+      "path": "review/i18n/007j6b2a/pt-rogation-ascension-review.json",
+      "pointer": "/forms/2/records/5",
+      "id": "Offertorium",
+      "role": null,
+      "status": "SEPARATE_DISPLAY_METADATA_REVIEW_REQUIRED",
+      "class": "TEXT",
+      "policy": "Retain references, chant roles and source witnesses; do not blindly delete marker characters."
+    },
+    {
+      "path": "review/i18n/007j6b2a/pt-rogation-ascension-review.json",
+      "pointer": "/forms/2/records/7",
+      "id": "Communio",
+      "role": null,
+      "status": "SEPARATE_DISPLAY_METADATA_REVIEW_REQUIRED",
+      "class": "TEXT",
+      "policy": "Retain references, chant roles and source witnesses; do not blindly delete marker characters."
+    }
+  ],
+  "holds": [
+    "No native Passion replay or independent clause-by-clause translation approval.",
+    "No source text overwritten.",
+    "Preserve distinct narrative cues even when wording is identical."
+  ]
+}
