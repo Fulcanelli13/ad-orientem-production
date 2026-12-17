@@ -1,0 +1,63 @@
+{
+  "phase": "008F5B",
+  "productionApproved": false,
+  "baselineSha256": "1b9efc2d79cbaaa30771f81a1195db0c5218bd0ac616fac3f57a7416058042e1",
+  "candidate": {
+    "name": "Ad-Orientem-AO-I18N-008F5B-review.zip",
+    "sha256": "d1f7a02d9ae4b5cd6e676aea3deedb17e4a2d3de3af8a9193274392c21154b3d",
+    "bytes": 43990896
+  },
+  "kit": {
+    "name": "AO-I18N-008F5B-candle-procession-kit.zip",
+    "sha256": "67f843c5ccca0c3ce57384d0ff77092c3eb0ef8f6f6b07ef19cbc3e54845e39e",
+    "bytes": 11531
+  },
+  "source": {
+    "latinBlob": "99bde667a9b0b2b70f5d7e50d5e7006f6483e73c",
+    "path": "Tempora/Quad6-6r.txt",
+    "lines": [
+      30,
+      85
+    ],
+    "editionVerified": false,
+    "candlePrayerFingerprint": "c861e048"
+  },
+  "coverage": {
+    "celebrationDate": "2027-03-27",
+    "inscriptionFormulas": 8,
+    "incenseGrainFormulas": 5,
+    "processionalStations": 3,
+    "genuflectionCues": 3,
+    "positionsBlessed": 28,
+    "positionsUnblessed": 29
+  },
+  "qualification": {
+    "nodeVersion": "22.16.0",
+    "modelChecks": 13565,
+    "inventoryAndHookChecks": 1042,
+    "total": 14607,
+    "failed": 0,
+    "scenarios": 24,
+    "visits": 684,
+    "offlineInventory": 510,
+    "archiveZipIntegrity": "passed",
+    "browser": "not executed",
+    "serviceWorkerRuntime": "not executed",
+    "resolver": "not executed"
+  },
+  "archive": {
+    "unchanged": 562,
+    "modified": 4,
+    "added": 1,
+    "removed": 0,
+    "hashes": {
+      "vigil-fire-review.html": "68e25b35f90624f96345b1596d0d367708aa3aa001328ea1ac06032465b6bfb1",
+      "src/pray/vigil-fire.mjs": "482bb085186ff55b6e6db8ec25ca3aff01d75a626066d0d44e8245268fc4d0c6",
+      "src/pray/vigil-fire-ui.mjs": "4fb1f9dfcb6cbfc93c001dc367a2b838bff4c295106dfbc2af390a29031a8e22",
+      "offline-worker.js": "c99a30453806f4c49a266415ba09a7f4b28360010dde6e4be3719a85436ae38a",
+      "src/pray/vigil-candle-data.mjs": "3a473d16d3bd2a6346685054e934bc5c040f685b5003aacea2e0200f059b979e"
+    }
+  },
+  "scope": "Extends existing Polish-gated fire reader, with 2027 inscription derived from fixed celebration date, explicit grain status choice, conditional blessing, insertion, lighting, blessing of lit candle, and three distinct Lumen Christi stations. Momentary genuflection only at responses; bearer, crucifer and thurifer exceptions documented. Original provisional Polish drafts; two prayer fingerprints, not complete independent text or edition qualification. Simple-form priest dalmatic anomaly held; third-station church lights inferred from general rubric and disclosed. No native/cinematic changes, active Schola, actual browser or worker runtime qualification; no authoritative text approval. GitHub manifest only; full patch and tests supplied in kit.",
+  "next": "008F5C: Exsultet, introductory dialogue, complete proclamation, ministerial variants and manual transition to four prophecies."
+}
