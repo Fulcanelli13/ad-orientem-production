@@ -1,0 +1,77 @@
+{
+  "schema": "AO_PT_SEASONAL_RECONCILIATION_007J9C_V1",
+  "status": "REVIEW_ONLY",
+  "productionApproved": false,
+  "canOpenLiveSession": false,
+  "sourceRef": "22485d21f20b90b2d940bb0499f35cc2e37a9c30",
+  "coverage": [
+    {
+      "path": "review/i18n/007j/pt-christmas-proper-review.json",
+      "blob": "c4ea8bc44e1c724eeccf7fc321dbd59b9ff1a69c",
+      "records": 50,
+      "paired": 50,
+      "missing": 0,
+      "nonStringLatin": 0
+    },
+    {
+      "path": "review/i18n/007j3/pt-epiphany-family-review.json",
+      "blob": "baa69a1891abdf90569843644cee454584964b10",
+      "records": 20,
+      "paired": 20,
+      "missing": 0,
+      "nonStringLatin": 0
+    },
+    {
+      "path": "review/i18n/007j3b/pt-octave-year-review.json",
+      "blob": "5d417524d45128838183ea4bdfe1c0d7dd1956e5",
+      "records": 95,
+      "paired": 95,
+      "missing": 0,
+      "nonStringLatin": 0
+    },
+    {
+      "path": "review/i18n/007j3c/pt-post-epiphany-review.json",
+      "blob": "bb3453c6dfe7a94236be2073e3430cbd214cfaad",
+      "records": 20,
+      "paired": 20,
+      "missing": 0,
+      "nonStringLatin": 0
+    },
+    {
+      "path": "review/i18n/007j4/pt-prelent-review.json",
+      "blob": "058be6f6a23b91aedb18d08039c548142d2dba96",
+      "records": 30,
+      "paired": 30,
+      "missing": 0,
+      "nonStringLatin": 0
+    },
+    {
+      "path": "review/i18n/007j4b/pt-lent-review.json",
+      "blob": "0754220e80212e7afb86c120212ece5a7f7ede72",
+      "records": 55,
+      "paired": 55,
+      "missing": 0,
+      "nonStringLatin": 0
+    }
+  ],
+  "stats": {
+    "packages": 6,
+    "records": 270,
+    "paired": 270,
+    "distinctLatin": 204,
+    "conflicts": 0,
+    "unanimousRepeated": 23,
+    "missing": 0,
+    "nonStringLatin": 0,
+    "markup": 0
+  },
+  "conflicts": [],
+  "missing": [],
+  "nontext": [],
+  "markup": [],
+  "holds": [
+    "Only top-level days slots, records and secondary arrays examined; dawn, ashes rite and other nested structures excluded.",
+    "Exact normalized Latin comparison only; source macros and rubrics not stripped.",
+    "Missing values may represent intentional holds, non-text structures or unresolved drafts; no automatic fill."
+  ]
+}
