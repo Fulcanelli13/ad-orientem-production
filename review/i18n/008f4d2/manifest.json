@@ -1,0 +1,67 @@
+{
+  "phase": "008F4D2",
+  "productionApproved": false,
+  "baselineSha256": "d42fd00a6c8bab5b57884bbb864a48ba9fa54c46a5a466a22a7eef8e53fd44f3",
+  "candidate": {
+    "name": "Ad-Orientem-AO-I18N-008F4D2-review.zip",
+    "sha256": "86441941c295f85e4d8f929c775a5450a0368254b1fe4d797a0d05941b844b9d",
+    "bytes": 43974075
+  },
+  "kit": {
+    "name": "AO-I18N-008F4D2-adoration-chants-kit.zip",
+    "sha256": "696da6b41341f1bc7fd3158eb457c4db2210ae16bc16893506471f4d48a7dab9",
+    "bytes": 12657
+  },
+  "source": {
+    "latinBlob": "42304b04375b189a573eba0dc0dd1cfc985864a0",
+    "path": "Tempora/Quad6-5r.txt",
+    "lines": [
+      177,
+      367
+    ],
+    "editionVerified": false
+  },
+  "coverage": {
+    "ceremonialPositionsPerBranch": 152,
+    "chantGroups": 24,
+    "chantTextUnits": 65,
+    "majorImproperia": 3,
+    "minorImproperia": 9,
+    "transliteratedGreekTrisagionCycles": 3,
+    "pangeLinguaStanzas": 9,
+    "mandatoryDoxology": 1,
+    "independentChantCursor": true
+  },
+  "qualification": {
+    "nodeVersion": "22.16.0",
+    "modelAndTextChecks": 27324,
+    "integrityAndUI": 1032,
+    "total": 28356,
+    "failed": 0,
+    "scenarios": 8,
+    "visits": 1216,
+    "chantStopScenarios": 23,
+    "offlineInventory": 504,
+    "latinSourceLineChecks": 89,
+    "newChantUnitChecks": 65,
+    "archiveZipIntegrity": "passed",
+    "browser": "not executed",
+    "serviceWorkerRuntime": "not executed",
+    "resolver": "not executed"
+  },
+  "archive": {
+    "unchanged": 556,
+    "modified": 4,
+    "added": 1,
+    "removed": 0,
+    "hashes": {
+      "offline-worker.js": "448ca963ae789dd1f4f5db90a33c0bc9b120803b174a433f73b05725542f23db",
+      "src/pray/good-friday-sequence.mjs": "babdbdcd1191d78254df4013d8ae8ad0093fc9ff4fbcd5bb9b06e50090b0a91a",
+      "src/pray/cross-data.mjs": "e864d1221335d6dc8bda3861dab8fd11ed3bf70b51f1e6e97d8aa58869eb08c5",
+      "src/pray/good-friday-sequence-ui.mjs": "f83df78d98c37f191f76e338b9a65d73bb0463c78ed86113ecdf4c46a3aa7485",
+      "src/pray/adoration-chants.mjs": "b4f45d48127b9d9848ec26d2d444316984695f09ab2e0d1bc9191473e10a42a1"
+    }
+  },
+  "scope": "Concurrent manual chant review during ministers' and faithful's adoration. Latin source fingerprints after marker stripping; original literal Polish drafts, not singing adaptations. Third Trisagion allocation inferred from first two cycles; source anomalies preserved. User confirms adoration finished, then mandatory concluding doxology before Communion review boundary. Operator should finish current chant group first; no timing inference, playback, native Schola ticker or actual rite completion claim. Browser and service worker runtime not executed. No approved edition resolution, source rights or independent linguistic approval. GitHub manifest only; full patch and tests in downloadable kit.",
+  "next": "008F4E: transfer from altar of repose, Communion prayers and reception, concluding prayers and departure; then consolidated Good Friday review."
+}
