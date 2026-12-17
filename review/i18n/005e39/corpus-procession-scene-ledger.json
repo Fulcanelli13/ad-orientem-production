@@ -1,0 +1,154 @@
+{
+  "schema": "AO_ES_E39_CORPUS_SCENE_V1",
+  "productionApproved": false,
+  "releaseAuthorized": false,
+  "nativeRepo": "Fulcanelli13/ad-orientem",
+  "nativeRef": "fix/v1.3.1-stabilization-20261215",
+  "readerBlob": "9bbe12f6a861bbb3c0c8fab280bb32d8f036a7e8",
+  "dataBlob": "60f69fce54590b1197f8a263bc561c7febbe5ff1",
+  "order": [
+    "end",
+    "pange",
+    "proc",
+    "tantum",
+    "vr"
+  ],
+  "rows": [
+    {
+      "key": "end",
+      "la": "Benedicamus Domino",
+      "title": {
+        "en": "Mass ends for the procession",
+        "fr": "La messe s’achève pour la procession"
+      },
+      "you": "kneel",
+      "who": {
+        "en": "When the procession follows the Mass, Benedicamus Domino replaces Ite, missa est; the blessing and the Last Gospel are omitted. A second Host, consecrated at the Mass, is placed in the monstrance.",
+        "fr": "Quand la procession suit la messe, le Benedicamus Domino remplace l’Ite, missa est ; la bénédiction et le dernier Évangile sont omis. Une seconde hostie, consacrée à la messe, est placée dans l’ostensoir."
+      },
+      "callback": "()=>RDR(\"The Eucharistic procession is an explicit following action. Benedicamus Domino replaces Ite; the final blessing and Last Gospel are omitted by the Mass reader.\",\"La procession eucharistique suit expressément la messe. Le Benedicamus Domino remplace l’Ite ; la bénédiction finale et le dernier Évangile sont omis.\")",
+      "es": {
+        "title": "La Misa concluye para dar paso a la procesión",
+        "who": "Cuando la procesión sigue a la Misa, Benedicamus Domino sustituye a Ite, missa est; se omiten la bendición y el último Evangelio. Se coloca en la custodia una segunda Hostia, consagrada durante la Misa.",
+        "guide": "La procesión eucarística es una acción posterior explícita. Benedicamus Domino sustituye a Ite; el lector de la Misa omite la bendición final y el último Evangelio."
+      },
+      "runtimeAllowed": false
+    },
+    {
+      "key": "pange",
+      "la": "Pange lingua",
+      "title": {
+        "en": "Pange lingua",
+        "fr": "Pange lingua"
+      },
+      "you": "kneel",
+      "who": {
+        "en": "The priest kneels and incenses the Blessed Sacrament, receives the humeral veil, takes the monstrance and turns: the choir begins Pange lingua.",
+        "fr": "Le prêtre s’agenouille et encense le Saint-Sacrement, reçoit le voile huméral, prend l’ostensoir et se retourne : le chœur entonne le Pange lingua."
+      },
+      "callback": "()=>RDR(\"Begin Pange lingua when the monstrance is actually placed in the celebrant's hands; do not infer this from the calendar or a timer.\",\"Commencez le Pange lingua quand l’ostensoir est réellement remis au célébrant ; ne le déduisez ni du calendrier ni d’une minuterie.\")",
+      "es": {
+        "title": "Pange lingua",
+        "who": "El sacerdote se arrodilla e inciensa el Santísimo Sacramento, recibe el velo humeral, toma la custodia y se vuelve: el coro comienza el Pange lingua.",
+        "guide": "Comienza el Pange lingua cuando la custodia se entrega efectivamente al celebrante; no lo deduzcas del calendario ni de un temporizador."
+      },
+      "runtimeAllowed": false
+    },
+    {
+      "key": "proc",
+      "la": "Processio",
+      "title": {
+        "en": "The Eucharistic procession",
+        "fr": "La procession eucharistique"
+      },
+      "you": "kneel",
+      "who": {
+        "en": "Cross, candles, the faithful, the clergy, the thurifers, and the Blessed Sacrament under the canopy go out through the streets; here, round the church. Petals may be strewn before it.",
+        "fr": "La croix, les cierges, les fidèles, le clergé, les thuriféraires, puis le Saint-Sacrement sous le dais sortent dans les rues ; ici, autour de l’église. On peut semer des pétales devant lui."
+      },
+      "callback": "()=>RDR(\"If participating, follow the procession and join the appointed Eucharistic hymns. Non-participants retain the local reverent posture.\",\"Si vous participez, suivez la procession et chantez les hymnes eucharistiques. Les autres gardent une attitude recueillie.\")",
+      "es": {
+        "title": "Procesión eucarística",
+        "who": "La cruz, los cirios, los fieles, el clero, los turiferarios y el Santísimo Sacramento bajo palio salen por las calles; aquí, alrededor de la iglesia. Pueden esparcirse pétalos delante del Santísimo.",
+        "guide": "Si participas, sigue la procesión y únete a los himnos eucarísticos previstos. Quienes no participan conservan la actitud reverente acostumbrada localmente."
+      },
+      "runtimeAllowed": false
+    },
+    {
+      "key": "tantum",
+      "la": "Tantum ergo",
+      "title": {
+        "en": "Tantum ergo",
+        "fr": "Tantum ergo"
+      },
+      "you": "bow",
+      "who": {
+        "en": "The monstrance is placed again on the altar and incensed while Tantum ergo is sung; all bow at veneremur cernui.",
+        "fr": "On replace l’ostensoir sur l’autel et on l’encense pendant le Tantum ergo ; tous s’inclinent à veneremur cernui."
+      },
+      "callback": "()=>RDR(\"Begin Tantum ergo when the Blessed Sacrament has actually been replaced on the altar.\",\"Commencez le Tantum ergo quand le Saint-Sacrement a réellement été replacé sur l’autel.\")+RP(\"benediction_tantum_ergo\")",
+      "es": {
+        "title": "Tantum ergo",
+        "who": "La custodia se coloca de nuevo sobre el altar y se inciensa mientras se canta Tantum ergo; todos se inclinan al veneremur cernui.",
+        "guide": "Comienza el Tantum ergo cuando el Santísimo Sacramento haya sido colocado efectivamente de nuevo sobre el altar."
+      },
+      "runtimeAllowed": false
+    },
+    {
+      "key": "vr",
+      "la": "Panem de cælo",
+      "title": {
+        "en": "Versicle, prayer and blessing",
+        "fr": "Verset, oraison et bénédiction"
+      },
+      "you": "kneel",
+      "who": {
+        "en": "The versicle and collect of the Blessed Sacrament, then the Eucharistic blessing in silence and the reposition.",
+        "fr": "Le verset et l’oraison du Saint-Sacrement, puis la bénédiction eucharistique en silence et la reposition."
+      },
+      "callback": "()=>swVR(AO_CANON.benedictionPanemVersicleResponse)",
+      "es": {
+        "title": "Versículo, oración y bendición",
+        "who": "El versículo y la oración del Santísimo Sacramento, después la bendición eucarística en silencio y la reposición.",
+        "guide": ""
+      },
+      "runtimeAllowed": false
+    }
+  ],
+  "prayer": [
+    {
+      "id": "benediction_tantum_ergo",
+      "donor": {
+        "la": "Tantum ergo Sacramentum\nVeneremur cernui:\nEt antiquum documentum\nNovo cedat ritui:\nPraestet fides supplementum\nSensuum defectui.\n\nGenitori, Genitoque\nLaus et jubilatio,\nSalus, honor, virtus quoque\nSit et benedictio:\nProcedenti ab utroque\nCompar sit laudatio. Amen.",
+        "en": "Down in adoration falling, Lo! the sacred Host we hail; Lo! o’er ancient forms departing, newer rites of grace prevail; faith for all defects supplying, where the feeble senses fail.\n\nTo the everlasting Father, and the Son who reigns on high, with the Holy Spirit proceeding forth from each eternally, be salvation, honor, blessing, might and endless majesty. Amen.",
+        "fr": "Devant un si grand Sacrement,\nProsternons-nous en adoration;\nQue l’ancien rite cède la place\nAu nouveau rite de grâce;\nQue la foi supplée à la faiblesse\nDe nos sens défaillants.\n\nAu Père et au Fils,\nLouange et jubilation,\nSalut, honneur, puissance aussi\nEt bénédiction;\nÀ Celui qui procède des deux\nSoit semblable louange. Amen."
+      },
+      "es": "Veneremos, pues, postrados,\ntan augusto Sacramento;\ny ceda el antiguo precepto\nante el nuevo rito;\nsupla la fe\nla deficiencia de los sentidos.\n\nAl Padre y al Hijo,\nalabanza y júbilo,\nsalud, honor y poder,\ny también bendición;\nal que procede de ambos\nsea dada igual alabanza. Amén.",
+      "runtimeAllowed": false
+    },
+    {
+      "id": "benedictionPanemVersicleResponse",
+      "donor": {
+        "la": [
+          "Panem de caelo praestitisti eis.",
+          "Omne delectamentum in se habentem."
+        ],
+        "en": [
+          "You have given them Bread from Heaven.",
+          "Having within it all sweetness."
+        ],
+        "fr": [
+          "Vous leur avez donné le Pain du ciel.",
+          "Qui contient en lui toutes délices."
+        ]
+      },
+      "es": [
+        "℣. Les diste pan del cielo.",
+        "℟. Que contiene en sí toda delicia."
+      ],
+      "runtimeAllowed": false
+    }
+  ],
+  "checks": 7,
+  "policy": "Five actual native guide scenes only; no full processional rite claimed. Mass dismissal description retained as donor claim, not independent rubric certification. No runtime changes. Full Pange lingua previously drafted E33; native callback contains guide only."
+}
