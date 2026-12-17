@@ -1,0 +1,77 @@
+{
+  "phase": "008F4D",
+  "productionApproved": false,
+  "baselineSha256": "c3ad6494b24a5cc714cd988eb46d87ce16cf00ecaf303e270efa01ab68ee7ebe",
+  "candidate": {
+    "name": "Ad-Orientem-AO-I18N-008F4D-review.zip",
+    "sha256": "d42fd00a6c8bab5b57884bbb864a48ba9fa54c46a5a466a22a7eef8e53fd44f3",
+    "bytes": 43968410
+  },
+  "kit": {
+    "name": "AO-I18N-008F4D-cross-review-kit.zip",
+    "sha256": "6cacba79ca894d10dac05e3cf66dfd3843d21a0baabd534448c9263a8829bd9d",
+    "bytes": 8800
+  },
+  "coverage": {
+    "openingPositions": 12,
+    "passionPositions": 101,
+    "intercessionPositions": 27,
+    "crossPositionsPerBranch": 11,
+    "chantsBoundary": 1,
+    "totalPositionsPerBranch": 152,
+    "unveilings": 3,
+    "manualKneelingIntervals": 3,
+    "adorationBranches": [
+      "individual",
+      "collective"
+    ],
+    "formAlternatives": [
+      "solemn",
+      "simple"
+    ]
+  },
+  "source": {
+    "latinBlob": "42304b04375b189a573eba0dc0dd1cfc985864a0",
+    "path": "Tempora/Quad6-5r.txt",
+    "lines": [
+      163,
+      176
+    ],
+    "invitationResponseLines": [
+      168,
+      173
+    ],
+    "editionVerified": false
+  },
+  "qualification": {
+    "nodeVersion": "22.16.0",
+    "modelAndTextChecks": 26577,
+    "integrityAndUI": 1030,
+    "total": 27607,
+    "failed": 0,
+    "scenarios": 8,
+    "visits": 1216,
+    "offlineInventory": 503,
+    "latinSourceLineChecks": 24,
+    "newLatinLineChecks": 6,
+    "archiveZipIntegrity": "passed",
+    "browser": "not executed",
+    "serviceWorkerRuntime": "not executed",
+    "resolver": "not executed"
+  },
+  "archive": {
+    "unchanged": 555,
+    "modified": 4,
+    "added": 1,
+    "removed": 0,
+    "hashes": {
+      "good-friday-opening.html": "b749058fd47e9ba49b93a88be7599cc9ea41ae8fc309b324ecfd4ca891cec5d4",
+      "offline-worker.js": "31d5f3844301cc32cd6271b0c15e13ed306ef9269dbbc2fc27ae2cc0f1186291",
+      "src/pray/good-friday-sequence-ui.mjs": "f415f1ae9db4db198f9eb0e2376f16e52c3b3b3afa004e53e376983cf4459667",
+      "src/pray/good-friday-sequence.mjs": "9208e665f4895438d111d3cddeb53da1ffbd0ec44013c0f657be585a207adbd8",
+      "src/pray/cross-data.mjs": "b93647302dd94c22f2282f76fe8bede63920eeb98d630ae4f54a0b8ba8060fe1"
+    }
+  },
+  "scope": "Same-document continuation from intercessions through Cross preparation, transfer, three successive unveilings, three manual silent kneeling pauses, ministers' adoration and explicit individual/collective choice. Collective branch only when directed by parish rector because of crowd. Polish editorial drafts, original Latin invitation-response pairs fingerprint-checked; rubrics summarized, no edition certification. No automatic timer; global faithful posture during individual/collective adoration unqualified. No chant rendering yet; mandatory concluding doxology documented. End boundary signifies review completion only, not actual rite. No native cinematic changes or browser runtime; John source imports remain necessary. GitHub manifest only; patch and replay tests in downloadable kit.",
+  "next": "008F4D2: integrate Improperia, Greek-Latin Trisagion, subsequent chants and mandatory concluding doxology into concurrent adoration review, with separate choir roles and duration-dependent progression. Then 008F4E Communion."
+}
