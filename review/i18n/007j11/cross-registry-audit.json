@@ -1,0 +1,903 @@
+{
+  "schema": "AO_PT_CROSS_REGISTRY_AUDIT_V1",
+  "status": "REVIEW_ONLY",
+  "productionApproved": false,
+  "stats": {
+    "distinctLatin": 1930,
+    "crossDomainGroups": 24,
+    "crossDomainConflicts": 12,
+    "consistentCrossDomain": 12
+  },
+  "conflicts": [
+    {
+      "latin": "mea culpa, mea culpa, mea máxima culpa.",
+      "occurrences": [
+        {
+          "pt": "Por minha culpa, por minha culpa, por minha tão grande culpa.",
+          "ref": {
+            "domain": "ORDINARY_WITNESS",
+            "id": "AO.SM.C0017",
+            "context": "ORDINARY"
+          }
+        },
+        {
+          "pt": "Por minha culpa, por minha culpa, por minha tão grande culpa.",
+          "ref": {
+            "domain": "ORDINARY_WITNESS",
+            "id": "AO.SM.C0022",
+            "context": "ORDINARY"
+          }
+        },
+        {
+          "pt": "por minha culpa, por minha culpa, por minha tão grande culpa.",
+          "ref": {
+            "domain": "ORDINARY_WITNESS",
+            "id": "AO.SM.C0236",
+            "context": "ORDINARY"
+          }
+        },
+        {
+          "pt": "por minha culpa, por minha culpa, por minha máxima culpa.",
+          "ref": {
+            "domain": "CEREMONIAL",
+            "path": "review/i18n/007j5e/pt-good-friday-review.json",
+            "pointer": "/communion/confiteor/1",
+            "kind": "TEXT"
+          }
+        }
+      ],
+      "status": "DO_NOT_MERGE_AUTOMATICALLY"
+    },
+    {
+      "latin": "Amen.",
+      "occurrences": [
+        {
+          "pt": "Amém.",
+          "ref": {
+            "domain": "ORDINARY_WITNESS",
+            "id": "AO.SM.C0020",
+            "context": "ORDINARY"
+          }
+        },
+        {
+          "pt": "Amém.",
+          "ref": {
+            "domain": "ORDINARY_WITNESS",
+            "id": "AO.SM.C0025",
+            "context": "ORDINARY"
+          }
+        },
+        {
+          "pt": "Amém.",
+          "ref": {
+            "domain": "ORDINARY_WITNESS",
+            "id": "AO.SM.C0027",
+            "context": "ORDINARY"
+          }
+        },
+        {
+          "pt": "Amém.",
+          "ref": {
+            "domain": "ORDINARY_WITNESS",
+            "id": "AO.SM.C0133",
+            "context": "ORDINARY"
+          }
+        },
+        {
+          "pt": "Amém.",
+          "ref": {
+            "domain": "ORDINARY_WITNESS",
+            "id": "AO.SM.C0211",
+            "context": "ORDINARY"
+          }
+        },
+        {
+          "pt": "Ámen.",
+          "ref": {
+            "domain": "CEREMONIAL",
+            "path": "review/i18n/007j5c/pt-holy-week-ferias-review.json",
+            "pointer": "/days/0/records/9/prayer/units/3",
+            "kind": "RESPONSE"
+          }
+        },
+        {
+          "pt": "Ámen.",
+          "ref": {
+            "domain": "CEREMONIAL",
+            "path": "review/i18n/007j5c/pt-holy-week-ferias-review.json",
+            "pointer": "/days/1/records/8/prayer/units/3",
+            "kind": "RESPONSE"
+          }
+        },
+        {
+          "pt": "Ámen.",
+          "ref": {
+            "domain": "CEREMONIAL",
+            "path": "review/i18n/007j5c/pt-holy-week-ferias-review.json",
+            "pointer": "/days/2/records/11/prayer/units/3",
+            "kind": "RESPONSE"
+          }
+        },
+        {
+          "pt": "Ámen.",
+          "ref": {
+            "domain": "CEREMONIAL",
+            "path": "review/i18n/007j5e/pt-good-friday-review.json",
+            "pointer": "/communion/rows/3",
+            "kind": "TEXT"
+          }
+        },
+        {
+          "pt": "Ámen.",
+          "ref": {
+            "domain": "CEREMONIAL",
+            "path": "review/i18n/007j6b2b/pt-rogation-procession-review.json",
+            "pointer": "/preces/15",
+            "kind": "TEXT"
+          }
+        },
+        {
+          "pt": "Ámen.",
+          "ref": {
+            "domain": "CEREMONIAL",
+            "path": "review/i18n/007j6b2b/pt-rogation-procession-review.json",
+            "pointer": "/closing/1",
+            "kind": "TEXT"
+          }
+        },
+        {
+          "pt": "Ámen.",
+          "ref": {
+            "domain": "CEREMONIAL",
+            "path": "review/i18n/007j6b2b/pt-rogation-procession-review.json",
+            "pointer": "/closing/5",
+            "kind": "TEXT"
+          }
+        },
+        {
+          "pt": "Ámen.",
+          "ref": {
+            "domain": "CEREMONIAL",
+            "path": "review/i18n/007j6b2b/pt-rogation-procession-review.json",
+            "pointer": "/closing/7",
+            "kind": "TEXT"
+          }
+        },
+        {
+          "pt": "Ámen.",
+          "ref": {
+            "domain": "CEREMONIAL",
+            "path": "review/i18n/007j7a2b/pt-corpus-christi-procession-review.json",
+            "pointer": "/benediction/5",
+            "kind": "TEXT"
+          }
+        }
+      ],
+      "status": "DO_NOT_MERGE_AUTOMATICALLY"
+    },
+    {
+      "latin": "Confíteor Deo omnipoténti, beátæ Maríæ semper Vírgini, beáto Michaéli Archángelo, beáto Ioánni Baptístæ, sanctis Apóstolis Petro et Paulo, ómnibus Sanctis, et tibi, pater: quia peccávi nimis cogitatióne, verbo et opere:",
+      "occurrences": [
+        {
+          "pt": "Eu me confesso a Deus, todo-poderoso, à bem-aventurada sempre Virgem Maria, ao bem-aventurado S. Miguel Arcanjo, ao bem-aventurado S. João Baptista, aos Santos Apóstolos S. Pedro e S. Paulo, a todos os santos, e a vós, Padre: que pequei muitas vezes por pensamentos, palavras e obras:",
+          "ref": {
+            "domain": "ORDINARY_WITNESS",
+            "id": "AO.SM.C0021",
+            "context": "ORDINARY"
+          }
+        },
+        {
+          "pt": "Confesso-me a Deus omnipotente, à bem-aventurada sempre Virgem Maria, ao bem-aventurado São Miguel Arcanjo, ao bem-aventurado São João Baptista, aos santos Apóstolos Pedro e Paulo, a todos os Santos e a vós, padre, que pequei muito por pensamentos, palavras e obras:",
+          "ref": {
+            "domain": "ORDINARY_WITNESS",
+            "id": "AO.SM.C0235",
+            "context": "ORDINARY"
+          }
+        },
+        {
+          "pt": "Confesso a Deus omnipotente, à bem-aventurada sempre Virgem Maria, ao bem-aventurado Miguel Arcanjo, ao bem-aventurado João Baptista, aos santos Apóstolos Pedro e Paulo, a todos os Santos e a vós, padre, que pequei muitíssimo por pensamentos, palavras e obras:",
+          "ref": {
+            "domain": "CEREMONIAL",
+            "path": "review/i18n/007j5e/pt-good-friday-review.json",
+            "pointer": "/communion/confiteor/0",
+            "kind": "TEXT"
+          }
+        }
+      ],
+      "status": "DO_NOT_MERGE_AUTOMATICALLY"
+    },
+    {
+      "latin": "Ideo precor beátam Maríam semper Vírginem, beátum Michaélem Archángelum, beátum Ioánnem Baptístam, sanctos Apóstolos Petrum et Paulum, omnes Sanctos, et te, pater, oráre pro me ad Dóminum, Deum nostrum.",
+      "occurrences": [
+        {
+          "pt": "Portanto, rogo à bem-aventurada sempre Virgem Maria, ao bem-aventurado S. Miguel Arcanjo, ao bem-aventurado S. João Baptista, aos Santos Apóstolos S. Pedro e S. Paulo, a todos os Santos e a vós, Padre, que rogueis por mim a Deus, Nosso Senhor.",
+          "ref": {
+            "domain": "ORDINARY_WITNESS",
+            "id": "AO.SM.C0023",
+            "context": "ORDINARY"
+          }
+        },
+        {
+          "pt": "Por isso rogo à bem-aventurada sempre Virgem Maria, ao bem-aventurado São Miguel Arcanjo, ao bem-aventurado São João Baptista, aos santos Apóstolos Pedro e Paulo, a todos os Santos e a vós, padre, que rogueis por mim ao Senhor, nosso Deus.",
+          "ref": {
+            "domain": "ORDINARY_WITNESS",
+            "id": "AO.SM.C0237",
+            "context": "ORDINARY"
+          }
+        },
+        {
+          "pt": "Por isso rogo à bem-aventurada sempre Virgem Maria, ao bem-aventurado Miguel Arcanjo, ao bem-aventurado João Baptista, aos santos Apóstolos Pedro e Paulo, a todos os Santos e a vós, padre, que rogueis por mim ao Senhor, nosso Deus.",
+          "ref": {
+            "domain": "CEREMONIAL",
+            "path": "review/i18n/007j5e/pt-good-friday-review.json",
+            "pointer": "/communion/confiteor/2",
+            "kind": "TEXT"
+          }
+        }
+      ],
+      "status": "DO_NOT_MERGE_AUTOMATICALLY"
+    },
+    {
+      "latin": "℣. Dómine, exáudi oratiónem meam.",
+      "occurrences": [
+        {
+          "pt": "Ouvi, Senhor, a minha oração.",
+          "ref": {
+            "domain": "ORDINARY_WITNESS",
+            "id": "AO.SM.C0032",
+            "context": "ORDINARY"
+          }
+        },
+        {
+          "pt": "℣. Senhor, ouvi a minha oração.",
+          "ref": {
+            "domain": "CEREMONIAL",
+            "path": "review/i18n/007j5d/pt-holy-thursday-review.json",
+            "pointer": "/mandatum/closing/7",
+            "kind": "TEXT"
+          }
+        }
+      ],
+      "status": "DO_NOT_MERGE_AUTOMATICALLY"
+    },
+    {
+      "latin": "℟. Et clamor meus ad te véniat.",
+      "occurrences": [
+        {
+          "pt": "E que o meu clamor chegue até Vós.",
+          "ref": {
+            "domain": "ORDINARY_WITNESS",
+            "id": "AO.SM.C0033",
+            "context": "ORDINARY"
+          }
+        },
+        {
+          "pt": "℟. E chegue até Vós o meu clamor.",
+          "ref": {
+            "domain": "CEREMONIAL",
+            "path": "review/i18n/007j5d/pt-holy-thursday-review.json",
+            "pointer": "/mandatum/closing/8",
+            "kind": "TEXT"
+          }
+        }
+      ],
+      "status": "DO_NOT_MERGE_AUTOMATICALLY"
+    },
+    {
+      "latin": "℣. Dóminus vobíscum.",
+      "occurrences": [
+        {
+          "pt": "O Senhor esteja convosco.",
+          "ref": {
+            "domain": "ORDINARY_WITNESS",
+            "id": "AO.SM.C0034",
+            "context": "ORDINARY"
+          }
+        },
+        {
+          "pt": "O Senhor esteja convosco.",
+          "ref": {
+            "domain": "ORDINARY_WITNESS",
+            "id": "AO.SM.C0070",
+            "context": "ORDINARY"
+          }
+        },
+        {
+          "pt": "O Senhor esteja convosco.",
+          "ref": {
+            "domain": "ORDINARY_WITNESS",
+            "id": "AO.SM.C0082",
+            "context": "ORDINARY"
+          }
+        },
+        {
+          "pt": "O Senhor esteja convosco.",
+          "ref": {
+            "domain": "ORDINARY_WITNESS",
+            "id": "AO.SM.C0106",
+            "context": "ORDINARY"
+          }
+        },
+        {
+          "pt": "O Senhor esteja convosco.",
+          "ref": {
+            "domain": "ORDINARY_WITNESS",
+            "id": "AO.SM.C0137",
+            "context": "ORDINARY"
+          }
+        },
+        {
+          "pt": "O Senhor esteja convosco.",
+          "ref": {
+            "domain": "ORDINARY_WITNESS",
+            "id": "AO.SM.C0251",
+            "context": "ORDINARY"
+          }
+        },
+        {
+          "pt": "O Senhor esteja convosco.",
+          "ref": {
+            "domain": "ORDINARY_WITNESS",
+            "id": "AO.SM.C0257",
+            "context": "ORDINARY"
+          }
+        },
+        {
+          "pt": "O Senhor esteja convosco.",
+          "ref": {
+            "domain": "ORDINARY_WITNESS",
+            "id": "AO.SM.C0267",
+            "context": "ORDINARY"
+          }
+        },
+        {
+          "pt": "℣. O Senhor seja convosco.",
+          "ref": {
+            "domain": "CEREMONIAL",
+            "path": "review/i18n/007j5d/pt-holy-thursday-review.json",
+            "pointer": "/mandatum/closing/9",
+            "kind": "TEXT"
+          }
+        },
+        {
+          "pt": "℣. O Senhor seja convosco.",
+          "ref": {
+            "domain": "CEREMONIAL",
+            "path": "review/i18n/007j5f1/pt-vigil-opening-font-review.json",
+            "pointer": "/atFont/0",
+            "kind": "TEXT"
+          }
+        }
+      ],
+      "status": "DO_NOT_MERGE_AUTOMATICALLY"
+    },
+    {
+      "latin": "℟. Et cum spíritu tuo.",
+      "occurrences": [
+        {
+          "pt": "E com o teu espírito.",
+          "ref": {
+            "domain": "ORDINARY_WITNESS",
+            "id": "AO.SM.C0035",
+            "context": "ORDINARY"
+          }
+        },
+        {
+          "pt": "E com o teu espírito.",
+          "ref": {
+            "domain": "ORDINARY_WITNESS",
+            "id": "AO.SM.C0071",
+            "context": "ORDINARY"
+          }
+        },
+        {
+          "pt": "E com o teu espírito",
+          "ref": {
+            "domain": "ORDINARY_WITNESS",
+            "id": "AO.SM.C0083",
+            "context": "ORDINARY"
+          }
+        },
+        {
+          "pt": "E com o teu espírito",
+          "ref": {
+            "domain": "ORDINARY_WITNESS",
+            "id": "AO.SM.C0107",
+            "context": "ORDINARY"
+          }
+        },
+        {
+          "pt": "E com o teu espírito.",
+          "ref": {
+            "domain": "ORDINARY_WITNESS",
+            "id": "AO.SM.C0138",
+            "context": "ORDINARY"
+          }
+        },
+        {
+          "pt": "E com o teu espírito",
+          "ref": {
+            "domain": "ORDINARY_WITNESS",
+            "id": "AO.SM.C0220",
+            "context": "ORDINARY"
+          }
+        },
+        {
+          "pt": "E com o teu espírito",
+          "ref": {
+            "domain": "ORDINARY_WITNESS",
+            "id": "AO.SM.C0252",
+            "context": "ORDINARY"
+          }
+        },
+        {
+          "pt": "E com o teu espírito",
+          "ref": {
+            "domain": "ORDINARY_WITNESS",
+            "id": "AO.SM.C0258",
+            "context": "ORDINARY"
+          }
+        },
+        {
+          "pt": "E com o teu espírito",
+          "ref": {
+            "domain": "ORDINARY_WITNESS",
+            "id": "AO.SM.C0268",
+            "context": "ORDINARY"
+          }
+        },
+        {
+          "pt": "℟. E com o vosso espírito.",
+          "ref": {
+            "domain": "CEREMONIAL",
+            "path": "review/i18n/007j5d/pt-holy-thursday-review.json",
+            "pointer": "/mandatum/closing/10",
+            "kind": "TEXT"
+          }
+        },
+        {
+          "pt": "℟. E com o vosso espírito.",
+          "ref": {
+            "domain": "CEREMONIAL",
+            "path": "review/i18n/007j5f1/pt-vigil-opening-font-review.json",
+            "pointer": "/atFont/1",
+            "kind": "TEXT"
+          }
+        }
+      ],
+      "status": "DO_NOT_MERGE_AUTOMATICALLY"
+    },
+    {
+      "latin": "℣. Orémus.",
+      "occurrences": [
+        {
+          "pt": "Oremos.",
+          "ref": {
+            "domain": "ORDINARY_WITNESS",
+            "id": "AO.SM.C0036",
+            "context": "ORDINARY"
+          }
+        },
+        {
+          "pt": "℣. Oremos.",
+          "ref": {
+            "domain": "CEREMONIAL",
+            "path": "review/i18n/007j5d/pt-holy-thursday-review.json",
+            "pointer": "/mandatum/closing/11",
+            "kind": "TEXT"
+          }
+        }
+      ],
+      "status": "DO_NOT_MERGE_AUTOMATICALLY"
+    },
+    {
+      "latin": "Orémus.",
+      "occurrences": [
+        {
+          "pt": "Oremos",
+          "ref": {
+            "domain": "ORDINARY_WITNESS",
+            "id": "AO.SM.C0072",
+            "context": "ORDINARY"
+          }
+        },
+        {
+          "pt": "Oremos.",
+          "ref": {
+            "domain": "ORDINARY_WITNESS",
+            "id": "AO.SM.C0108",
+            "context": "ORDINARY"
+          }
+        },
+        {
+          "pt": "Oremos",
+          "ref": {
+            "domain": "ORDINARY_WITNESS",
+            "id": "AO.SM.C0253",
+            "context": "ORDINARY"
+          }
+        },
+        {
+          "pt": "Oremos.",
+          "ref": {
+            "domain": "CEREMONIAL",
+            "path": "review/i18n/007j5c/pt-holy-week-ferias-review.json",
+            "pointer": "/days/0/records/9/prayer/units/0",
+            "kind": "INVITATION"
+          }
+        },
+        {
+          "pt": "Oremos.",
+          "ref": {
+            "domain": "CEREMONIAL",
+            "path": "review/i18n/007j5c/pt-holy-week-ferias-review.json",
+            "pointer": "/days/1/records/8/prayer/units/0",
+            "kind": "INVITATION"
+          }
+        },
+        {
+          "pt": "Oremos.",
+          "ref": {
+            "domain": "CEREMONIAL",
+            "path": "review/i18n/007j5c/pt-holy-week-ferias-review.json",
+            "pointer": "/days/2/records/11/prayer/units/0",
+            "kind": "INVITATION"
+          }
+        },
+        {
+          "pt": "Oremos.",
+          "ref": {
+            "domain": "CEREMONIAL",
+            "path": "review/i18n/007j5f1/pt-vigil-opening-font-review.json",
+            "pointer": "/atFont/2",
+            "kind": "TEXT"
+          }
+        }
+      ],
+      "status": "DO_NOT_MERGE_AUTOMATICALLY"
+    },
+    {
+      "latin": "℟. Amen.",
+      "occurrences": [
+        {
+          "pt": "Amém.",
+          "ref": {
+            "domain": "ORDINARY_WITNESS",
+            "id": "AO.SM.C0136",
+            "context": "ORDINARY"
+          }
+        },
+        {
+          "pt": "Amém.",
+          "ref": {
+            "domain": "ORDINARY_WITNESS",
+            "id": "AO.SM.C0207",
+            "context": "ORDINARY"
+          }
+        },
+        {
+          "pt": "Amém.",
+          "ref": {
+            "domain": "ORDINARY_WITNESS",
+            "id": "AO.SM.C0218",
+            "context": "ORDINARY"
+          }
+        },
+        {
+          "pt": "Ámen.",
+          "ref": {
+            "domain": "ORDINARY_WITNESS",
+            "id": "AO.SM.C0239",
+            "context": "ORDINARY"
+          }
+        },
+        {
+          "pt": "Ámen.",
+          "ref": {
+            "domain": "ORDINARY_WITNESS",
+            "id": "AO.SM.C0241",
+            "context": "ORDINARY"
+          }
+        },
+        {
+          "pt": "Amém.",
+          "ref": {
+            "domain": "ORDINARY_WITNESS",
+            "id": "AO.SM.C0266",
+            "context": "ORDINARY"
+          }
+        },
+        {
+          "pt": "Amen.",
+          "ref": {
+            "domain": "VARIANT",
+            "id": "AO.SM.C0260",
+            "context": "NATIVE_VARIANT"
+          }
+        },
+        {
+          "pt": "Ámen.",
+          "ref": {
+            "domain": "DEVOTION",
+            "id": "angelus.divinum",
+            "context": "angelus.divinum:RESPONSE:1"
+          }
+        },
+        {
+          "pt": "℟. Ámen.",
+          "ref": {
+            "domain": "CEREMONIAL",
+            "path": "review/i18n/007j5d/pt-holy-thursday-review.json",
+            "pointer": "/mandatum/closing/13",
+            "kind": "TEXT"
+          }
+        },
+        {
+          "pt": "℟. Ámen.",
+          "ref": {
+            "domain": "CEREMONIAL",
+            "path": "review/i18n/007j5f1/pt-vigil-opening-font-review.json",
+            "pointer": "/atFont/4",
+            "kind": "TEXT"
+          }
+        },
+        {
+          "pt": "Ámen.",
+          "ref": {
+            "domain": "CEREMONIAL",
+            "path": "review/i18n/007j5f2/pt-vigil-prophecy-review.json",
+            "pointer": "/lessons/0/collect/amenLatin",
+            "kind": "RESPONSE"
+          }
+        },
+        {
+          "pt": "Ámen.",
+          "ref": {
+            "domain": "CEREMONIAL",
+            "path": "review/i18n/007j5f2/pt-vigil-prophecy-review.json",
+            "pointer": "/lessons/1/collect/amenLatin",
+            "kind": "RESPONSE"
+          }
+        },
+        {
+          "pt": "Ámen.",
+          "ref": {
+            "domain": "CEREMONIAL",
+            "path": "review/i18n/007j5f2/pt-vigil-prophecy-review.json",
+            "pointer": "/lessons/2/collect/amenLatin",
+            "kind": "RESPONSE"
+          }
+        },
+        {
+          "pt": "Ámen.",
+          "ref": {
+            "domain": "CEREMONIAL",
+            "path": "review/i18n/007j5f2/pt-vigil-prophecy-review.json",
+            "pointer": "/lessons/3/collect/amenLatin",
+            "kind": "RESPONSE"
+          }
+        }
+      ],
+      "status": "DO_NOT_MERGE_AUTOMATICALLY"
+    },
+    {
+      "latin": "Per eúndem Christum, Dóminum nostrum. Amen.",
+      "occurrences": [
+        {
+          "pt": "Pelo mesmo Cristo, Nosso Senhor. Ámen.",
+          "ref": {
+            "domain": "ORDINARY_WITNESS",
+            "id": "AO.SM.C0160",
+            "context": "ORDINARY"
+          }
+        },
+        {
+          "pt": "Pelo mesmo Cristo, Nosso Senhor. Amém.",
+          "ref": {
+            "domain": "ORDINARY_WITNESS",
+            "id": "AO.SM.C0191",
+            "context": "ORDINARY"
+          }
+        },
+        {
+          "pt": "Pelo mesmo Cristo, Nosso Senhor. Amém.",
+          "ref": {
+            "domain": "ORDINARY_WITNESS",
+            "id": "AO.SM.C0195",
+            "context": "ORDINARY"
+          }
+        },
+        {
+          "pt": "Pelo mesmo Cristo, Nosso Senhor. Ámen.",
+          "ref": {
+            "domain": "CANON_VARIANT",
+            "id": "AO.SM.C0160",
+            "context": "COMMUNICANTES_COMMON"
+          }
+        },
+        {
+          "pt": "Pelo mesmo Cristo, Nosso Senhor. Ámen.",
+          "ref": {
+            "domain": "CANON_VARIANT",
+            "id": "AO.SM.C0160",
+            "context": "COMMUNICANTES_NATIVITY"
+          }
+        },
+        {
+          "pt": "Pelo mesmo Cristo, Nosso Senhor. Ámen.",
+          "ref": {
+            "domain": "CANON_VARIANT",
+            "id": "AO.SM.C0160",
+            "context": "COMMUNICANTES_EPIPHANY"
+          }
+        },
+        {
+          "pt": "Pelo mesmo Cristo, Nosso Senhor. Ámen.",
+          "ref": {
+            "domain": "CANON_VARIANT",
+            "id": "AO.SM.C0160",
+            "context": "COMMUNICANTES_EASTER"
+          }
+        },
+        {
+          "pt": "Pelo mesmo Cristo, Nosso Senhor. Ámen.",
+          "ref": {
+            "domain": "CANON_VARIANT",
+            "id": "AO.SM.C0160",
+            "context": "COMMUNICANTES_ASCENSION"
+          }
+        },
+        {
+          "pt": "Pelo mesmo Cristo, Nosso Senhor. Ámen.",
+          "ref": {
+            "domain": "CANON_VARIANT",
+            "id": "AO.SM.C0160",
+            "context": "COMMUNICANTES_PENTECOST"
+          }
+        },
+        {
+          "pt": "Pelo mesmo Cristo, Nosso Senhor. Ámen.",
+          "ref": {
+            "domain": "CEREMONIAL",
+            "path": "review/i18n/007j6a1/pt-easter-octave-first-review.json",
+            "pointer": "/canon/0/rows/3",
+            "kind": "CANON"
+          }
+        },
+        {
+          "pt": "Pelo mesmo Cristo, Nosso Senhor. Ámen.",
+          "ref": {
+            "domain": "CEREMONIAL",
+            "path": "review/i18n/007j6a2/pt-easter-octave-end-review.json",
+            "pointer": "/canon/0/rows/3",
+            "kind": "CANON"
+          }
+        },
+        {
+          "pt": "Pelo mesmo Cristo, Nosso Senhor. Ámen.",
+          "ref": {
+            "domain": "CEREMONIAL",
+            "path": "review/i18n/007j6b2a/pt-rogation-ascension-review.json",
+            "pointer": "/canon/rows/3",
+            "kind": "CANON"
+          }
+        },
+        {
+          "pt": "Pelo mesmo Cristo, Nosso Senhor. Ámen.",
+          "ref": {
+            "domain": "CEREMONIAL",
+            "path": "review/i18n/007j6c1/pt-pentecost-vigil-review.json",
+            "pointer": "/canon/0/rows/3",
+            "kind": "CANON"
+          }
+        },
+        {
+          "pt": "Pelo mesmo Cristo, Nosso Senhor. Ámen.",
+          "ref": {
+            "domain": "CEREMONIAL",
+            "path": "review/i18n/007j6c2a/pt-pentecost-octave-first-review.json",
+            "pointer": "/canon/0/rows/3",
+            "kind": "CANON"
+          }
+        },
+        {
+          "pt": "Pelo mesmo Cristo, Nosso Senhor. Ámen.",
+          "ref": {
+            "domain": "CEREMONIAL",
+            "path": "review/i18n/007j6c2b/pt-pentecost-ember-wed-fri-review.json",
+            "pointer": "/canon/0/rows/3",
+            "kind": "CANON"
+          }
+        },
+        {
+          "pt": "Pelo mesmo Cristo, Nosso Senhor. Ámen.",
+          "ref": {
+            "domain": "CEREMONIAL",
+            "path": "review/i18n/007j6c2c/pt-pentecost-ember-saturday-review.json",
+            "pointer": "/canon/0/rows/3",
+            "kind": "CANON"
+          }
+        }
+      ],
+      "status": "DO_NOT_MERGE_AUTOMATICALLY"
+    }
+  ],
+  "macroFamilies": [
+    {
+      "key": "$Per Dominum",
+      "aliases": [
+        "$Per Dominum",
+        "$Per Dominum."
+      ],
+      "ptVariants": [
+        "Por Nosso Senhor Jesus Cristo, vosso Filho, que convosco vive e reina na unidade do Espírito Santo, Deus, por todos os séculos dos séculos."
+      ],
+      "amenVariants": [
+        "Ámen."
+      ],
+      "occurrences": 113,
+      "tailHeld": 37
+    },
+    {
+      "key": "$Qui vivis",
+      "aliases": [
+        "$Qui vivis"
+      ],
+      "ptVariants": [
+        "Vós que viveis e reinais com Deus Pai na unidade do Espírito Santo, Deus, por todos os séculos dos séculos."
+      ],
+      "amenVariants": [
+        "Ámen."
+      ],
+      "occurrences": 5,
+      "tailHeld": 0
+    },
+    {
+      "key": "$Per Dominum eiusdem",
+      "aliases": [
+        "$Per Dominum eiusdem",
+        "$Per Dominum eiusdem."
+      ],
+      "ptVariants": [
+        "Por Nosso Senhor Jesus Cristo, vosso Filho, que convosco vive e reina na unidade do mesmo Espírito Santo, Deus, por todos os séculos dos séculos."
+      ],
+      "amenVariants": [
+        "Ámen."
+      ],
+      "occurrences": 16,
+      "tailHeld": 2
+    },
+    {
+      "key": "$Qui tecum eiusdem",
+      "aliases": [
+        "$Qui tecum eiusdem"
+      ],
+      "ptVariants": [
+        "Que convosco vive e reina na unidade do mesmo Espírito Santo, Deus, por todos os séculos dos séculos."
+      ],
+      "amenVariants": [
+        "Ámen."
+      ],
+      "occurrences": 2,
+      "tailHeld": 0
+    },
+    {
+      "key": "$Per eumdem",
+      "aliases": [
+        "$Per eumdem"
+      ],
+      "ptVariants": [
+        "Pelo mesmo Nosso Senhor Jesus Cristo, vosso Filho, que convosco vive e reina na unidade do Espírito Santo, Deus, por todos os séculos dos séculos."
+      ],
+      "amenVariants": [
+        "Ámen."
+      ],
+      "occurrences": 2,
+      "tailHeld": 1
+    }
+  ],
+  "policy": [
+    "Cross-domain exact Latin comparisons are diagnostics, not automatic changes.",
+    "Conclusion families are editorial evidence only; native expansion and audibility require specific source binding."
+  ]
+}
