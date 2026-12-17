@@ -1,0 +1,1140 @@
+{
+  "schema": "AO_ES_E40_SUPPLEMENT_V1",
+  "productionApproved": false,
+  "releaseAuthorized": false,
+  "sourceBlobs": {
+    "latin": "5c21a9c79278ce91ded999e016539d1f0eb6d2fd",
+    "espanol": "9ef9237de047568f109f56648f75ef5dcfa6a374",
+    "sundays": "3ae2a5d2fe17433f8a2aa4b59b7d8f562ae17045",
+    "context": "e3f720472401e7f13bd3d01a97dc334cfe2d1f30",
+    "qualify": "5ff157747386001ecfef061b5f87c7760a70af23"
+  },
+  "priorQualificationRerun": {
+    "checks": 462,
+    "sourceFiles": 19,
+    "records": 72,
+    "status": {
+      "CHANT_DRAFT": 32,
+      "ORATION_BODY_DRAFT": 23,
+      "READING_EDITION_HELD": 16,
+      "ORATION_ALIAS_DRAFT": 1
+    },
+    "spanishWitnesses": 63,
+    "commemorations": 6,
+    "splitCandidates": 8
+  },
+  "conclusionLedgerBlob": "07b7ebc9bf7482d89f6d16c587217c95c1740db1",
+  "conclusionDonor": {
+    "path": "web/www/missa/Latin/Ordo/Prayers.txt",
+    "blob": "ce8cd5b10867182271c0ba1b721c2383bed6728c",
+    "header": "[Per Dominum]",
+    "lines": [
+      [
+        96,
+        "r. Per Dóminum nostrum Jesum Christum, Fílium tuum: qui tecum vivit et regnat in unitáte Spíritus Sancti Deus, per ómnia sǽcula sæculórum."
+      ],
+      [
+        97,
+        "R. Amen."
+      ]
+    ],
+    "es": "Por nuestro Señor Jesucristo, tu Hijo, que vive y reina contigo en la unidad del Espíritu Santo, Dios, por los siglos de los siglos.",
+    "response": "℟. Amén.",
+    "status": "GENERIC_DONOR_CONTEXT_HELD",
+    "runtimeAllowed": false
+  },
+  "splits": [
+    {
+      "sunday": 1,
+      "key": "Pent01-0a",
+      "sourceBlob": "6d1e60a5a0341cbcb0854a01e2d119831708f86d",
+      "sourceBoundary": {
+        "line": 32,
+        "offset": 87
+      },
+      "gradual": {
+        "slot": "GRADUAL",
+        "la": [
+          [
+            30,
+            "!Ps 40:5; 40:2"
+          ],
+          [
+            31,
+            "Ego dixi: Dómine, miserére mei: sana ánimam meam, quia peccávi tibi."
+          ],
+          [
+            32,
+            "V. Beátus, qui intéllegit super egénum et páuperem: in die mala liberábit eum Dóminus. "
+          ]
+        ],
+        "es": "Sal 40:5; 40:2\nYo dije: Señor, ten misericordia de mí; sana mi alma, porque pequé contra ti.\n℣. Bienaventurado el que atiende al necesitado y al pobre: en el día malo lo librará el Señor."
+      },
+      "alleluia": {
+        "slot": "ALLELUIA_TRACT_SEQUENCE",
+        "la": [
+          [
+            32,
+            "Allelúja, allelúja."
+          ],
+          [
+            33,
+            "!Ps 5:2"
+          ],
+          [
+            34,
+            "Verba mea áuribus pércipe, Dómine: intéllege clamórem meum. Allelúja."
+          ]
+        ],
+        "es": "Aleluya, aleluya.\nSal 5:2\n℣. Escucha mis palabras, Señor; entiende mi clamor. Aleluya."
+      },
+      "status": "PARALLEL_SOURCE_SPLIT_CANDIDATE",
+      "nativeSelection": "UNVERIFIED",
+      "runtimeAllowed": false
+    },
+    {
+      "sunday": 2,
+      "key": "Pent02-0",
+      "sourceBlob": "934264dad5ea530084fc8dfe15eed79edf07c607",
+      "sourceBoundary": {
+        "line": 41,
+        "offset": 68
+      },
+      "gradual": {
+        "slot": "GRADUAL",
+        "la": [
+          [
+            39,
+            "!Ps 119:1-2"
+          ],
+          [
+            40,
+            "Ad Dóminum, cum tribulárer, clamávi, et exaudívit me."
+          ],
+          [
+            41,
+            "V. Dómine, libera ánimam meam a lábiis iníquis, et a lingua dolósa. "
+          ]
+        ],
+        "es": "Sal 119:1-2\nClamé al Señor en mi tribulación y me escuchó.\n℣. Señor, libra mi alma de los labios inicuos y de la lengua engañosa."
+      },
+      "alleluia": {
+        "slot": "ALLELUIA_TRACT_SEQUENCE",
+        "la": [
+          [
+            41,
+            "Allelúja, allelúja."
+          ],
+          [
+            42,
+            "!Ps 7:2"
+          ],
+          [
+            43,
+            "Dómine, Deus meus, in te sperávi: salvum me fac ex ómnibus persequéntibus me et líbera me. Allelúja."
+          ]
+        ],
+        "es": "Aleluya, aleluya.\nSal 7:2\n℣. Señor, Dios mío, en ti he esperado: sálvame de todos los que me persiguen y líbrame. Aleluya."
+      },
+      "status": "PARALLEL_SOURCE_SPLIT_CANDIDATE",
+      "nativeSelection": "UNVERIFIED",
+      "runtimeAllowed": false
+    },
+    {
+      "sunday": 3,
+      "key": "Pent03-0r",
+      "sourceBlob": "5628953fcc4824127c76690438af1c43493fb6b1",
+      "sourceBoundary": {
+        "line": 33,
+        "offset": 81
+      },
+      "gradual": {
+        "slot": "GRADUAL",
+        "la": [
+          [
+            31,
+            "!Ps. 54:23; 54:17; 54:19"
+          ],
+          [
+            32,
+            "Jacta cogitátum tuum in Dómino: et ipse te enútriet."
+          ],
+          [
+            33,
+            "V. Dum clamárem ad Dóminum, exaudívit vocem meam ab his, qui appropínquant mihi. "
+          ]
+        ],
+        "es": "Sal 54:23; 54:17; 54:19\nArroja tu cuidado en el Señor y él te sustentará.\n℣. Cuando clamaba al Señor, escuchó mi voz y me libró de los que se acercan a mí."
+      },
+      "alleluia": {
+        "slot": "ALLELUIA_TRACT_SEQUENCE",
+        "la": [
+          [
+            33,
+            "Allelúja, allelúja."
+          ],
+          [
+            34,
+            "!Ps. 7:12"
+          ],
+          [
+            35,
+            "Deus judex justus, fortis et pátiens, numquid iráscitur per síngulos dies? Allelúja."
+          ]
+        ],
+        "es": "Aleluya, aleluya.\nSal 7:12\n℣. Dios, juez justo, fuerte y paciente, ¿acaso se irrita cada día? Aleluya."
+      },
+      "status": "PARALLEL_SOURCE_SPLIT_CANDIDATE",
+      "nativeSelection": "UNVERIFIED",
+      "runtimeAllowed": false
+    },
+    {
+      "sunday": 4,
+      "key": "Pent04-0",
+      "sourceBlob": "bb3f6bc65d635934faf7cf20092d1bfb38a2db86",
+      "sourceBoundary": {
+        "line": 34,
+        "offset": 0
+      },
+      "gradual": {
+        "slot": "GRADUAL",
+        "la": [
+          [
+            31,
+            "!Ps 78:9; 78:10"
+          ],
+          [
+            32,
+            "Propítius esto, Dómine, peccátis nostris: ne quando dicant gentes: Ubi est Deus eórum?"
+          ],
+          [
+            33,
+            "V. Adjuva nos, Deus, salutáris noster: et propter honórem nóminis tui, Dómine, líbera nos. "
+          ]
+        ],
+        "es": "Sal 78:9; 78:10\nSé propicio, Señor, a nuestros pecados, para que no digan las naciones: ¿Dónde está su Dios?\n℣. Ayúdanos, Dios, salvador nuestro, y por el honor de tu nombre, Señor, líbranos."
+      },
+      "alleluia": {
+        "slot": "ALLELUIA_TRACT_SEQUENCE",
+        "la": [
+          [
+            34,
+            "Allelúja, allelúja."
+          ],
+          [
+            35,
+            "!Ps 9:5; 9:10"
+          ],
+          [
+            36,
+            "Deus, qui sedes super thronum, et júdicas æquitátem: esto refúgium páuperum in tribulatióne. Allelúja."
+          ]
+        ],
+        "es": "Aleluya, aleluya.\nSal 9:5; 9:10\n℣. Dios, que estás sentado sobre el trono y juzgas con equidad, sé refugio de los pobres en la tribulación. Aleluya."
+      },
+      "status": "PARALLEL_SOURCE_SPLIT_CANDIDATE",
+      "nativeSelection": "UNVERIFIED",
+      "runtimeAllowed": false
+    },
+    {
+      "sunday": 5,
+      "key": "Pent05-0",
+      "sourceBlob": "2cc7d77d47defc63e10812988aa49bb5be0b953b",
+      "sourceBoundary": {
+        "line": 34,
+        "offset": 0
+      },
+      "gradual": {
+        "slot": "GRADUAL",
+        "la": [
+          [
+            31,
+            "!Ps 83:10; 83:9"
+          ],
+          [
+            32,
+            "Protéctor noster, áspice, Deus, et réspice super servos tuos. "
+          ],
+          [
+            33,
+            "V. Dómine, Deus virtútum, exáudi preces servórum tuórum. "
+          ]
+        ],
+        "es": "Sal 83:10; 83:9\nProtector nuestro, mira, oh Dios, y vuelve los ojos hacia tus siervos.\n℣. Señor, Dios de los ejércitos, escucha las súplicas de tus siervos."
+      },
+      "alleluia": {
+        "slot": "ALLELUIA_TRACT_SEQUENCE",
+        "la": [
+          [
+            34,
+            "Allelúja, allelúja."
+          ],
+          [
+            35,
+            "!Ps 20:1"
+          ],
+          [
+            36,
+            "Dómine, in virtúte tua lætábitur rex: et super salutáre tuum exsultábit veheménter. Allelúja."
+          ]
+        ],
+        "es": "Aleluya, aleluya.\nSal 20:1\n℣. Señor, en tu poder se alegrará el rey y exultará vehementemente por tu salvación. Aleluya."
+      },
+      "status": "PARALLEL_SOURCE_SPLIT_CANDIDATE",
+      "nativeSelection": "UNVERIFIED",
+      "runtimeAllowed": false
+    },
+    {
+      "sunday": 6,
+      "key": "Pent06-0",
+      "sourceBlob": "69bee3bc296f2f371b1091967a14c4bb07b12d2b",
+      "sourceBoundary": {
+        "line": 34,
+        "offset": 0
+      },
+      "gradual": {
+        "slot": "GRADUAL",
+        "la": [
+          [
+            31,
+            "!Ps 89:13; 89:1"
+          ],
+          [
+            32,
+            "Convértere, Dómine, aliquántulum, et deprecáre super servos tuos. "
+          ],
+          [
+            33,
+            "V. Dómine, refúgium factus es nobis, a generatióne et progénie. "
+          ]
+        ],
+        "es": "Sal 89:13; 89:1\nVuélvete, Señor, un poco, y ten compasión de tus siervos.\n℣. Señor, tú has sido nuestro refugio de generación en generación."
+      },
+      "alleluia": {
+        "slot": "ALLELUIA_TRACT_SEQUENCE",
+        "la": [
+          [
+            34,
+            "Allelúja, allelúja."
+          ],
+          [
+            35,
+            "!Ps 30:2-3"
+          ],
+          [
+            36,
+            "In te, Dómine, sperávi, non confúndar in ætérnum: in justítia tua líbera me et éripe me: inclína ad me aurem tuam, accélera, ut erípias me. Allelúja."
+          ]
+        ],
+        "es": "Aleluya, aleluya.\nSal 30:2-3\n℣. En ti, Señor, he esperado, no quede confundido eternamente; por tu justicia líbrame y sálvame; inclina hacia mí tu oído, apresúrate a librarme. Aleluya."
+      },
+      "status": "PARALLEL_SOURCE_SPLIT_CANDIDATE",
+      "nativeSelection": "UNVERIFIED",
+      "runtimeAllowed": false
+    },
+    {
+      "sunday": 7,
+      "key": "Pent07-0",
+      "sourceBlob": "cd63373d6ad1fac0015b09f084c9634f585066c6",
+      "sourceBoundary": {
+        "line": 34,
+        "offset": 0
+      },
+      "gradual": {
+        "slot": "GRADUAL",
+        "la": [
+          [
+            31,
+            "!Ps 33:12; 33:6"
+          ],
+          [
+            32,
+            "Veníte, fílii, audíte me: timórem Dómini docébo vos."
+          ],
+          [
+            33,
+            "V. Accédite ad eum, et illuminámini: et fácies vestræ non confundéntur. "
+          ]
+        ],
+        "es": "Sal 33:12; 33:6\nVenid, hijos, escuchadme: os enseñaré el temor del Señor.\n℣. Acercaos a él y seréis iluminados, y vuestros rostros no quedarán confundidos."
+      },
+      "alleluia": {
+        "slot": "ALLELUIA_TRACT_SEQUENCE",
+        "la": [
+          [
+            34,
+            "Allelúja, allelúja."
+          ],
+          [
+            35,
+            "!Ps 46:2"
+          ],
+          [
+            36,
+            "Omnes gentes, pláudite mánibus: jubiláte Deo in voce exsultatiónis. Allelúja."
+          ]
+        ],
+        "es": "Aleluya, aleluya.\nSal 46:2\n℣. Pueblos todos, batid palmas; aclamad a Dios con voz de júbilo. Aleluya."
+      },
+      "status": "PARALLEL_SOURCE_SPLIT_CANDIDATE",
+      "nativeSelection": "UNVERIFIED",
+      "runtimeAllowed": false
+    },
+    {
+      "sunday": 8,
+      "key": "Pent08-0",
+      "sourceBlob": "383e8b29b153b404136886ee52500f87ca11259f",
+      "sourceBoundary": {
+        "line": 35,
+        "offset": 0
+      },
+      "gradual": {
+        "slot": "GRADUAL",
+        "la": [
+          [
+            31,
+            "!Ps 30:3"
+          ],
+          [
+            32,
+            "Esto mihi in Deum protectórem, et in locum refúgii, ut salvum me fácias."
+          ],
+          [
+            33,
+            "!Ps 70:1"
+          ],
+          [
+            34,
+            "V. Deus, in te sperávi: Dómine, non confúndar in ætérnum. "
+          ]
+        ],
+        "es": "Sal 30:3; Sal 70:1\nSé para mí un Dios protector y un lugar de refugio, para que me salves.\n℣. Dios, en ti he esperado; Señor, no quede confundido eternamente."
+      },
+      "alleluia": {
+        "slot": "ALLELUIA_TRACT_SEQUENCE",
+        "la": [
+          [
+            35,
+            "Allelúja, allelúja."
+          ],
+          [
+            36,
+            "!Ps 47:2"
+          ],
+          [
+            37,
+            "Magnus Dóminus, et laudábilis valde, in civitáte Dei nostri, in monte sancto ejus. Allelúja."
+          ]
+        ],
+        "es": "Aleluya, aleluya.\nSal 47:2\n℣. Grande es el Señor y muy digno de alabanza, en la ciudad de nuestro Dios, en su monte santo. Aleluya."
+      },
+      "status": "PARALLEL_SOURCE_SPLIT_CANDIDATE",
+      "nativeSelection": "UNVERIFIED",
+      "runtimeAllowed": false
+    }
+  ],
+  "endings": [
+    {
+      "sunday": 1,
+      "key": "Pent01-0a",
+      "header": "[Oratio]",
+      "sourceBlob": "6d1e60a5a0341cbcb0854a01e2d119831708f86d",
+      "macroSource": {
+        "path": "web/www/missa/Latin/Tempora/Pent01-0a.txt",
+        "blob": "6d1e60a5a0341cbcb0854a01e2d119831708f86d",
+        "line": 22,
+        "text": "$Per Dominum"
+      },
+      "donorBlob": "ce8cd5b10867182271c0ba1b721c2383bed6728c",
+      "draft": {
+        "body": "Dios, fortaleza de quienes esperan en ti, asiste propicio a nuestras invocaciones; y, puesto que sin ti nada puede la debilidad mortal, concede el auxilio de tu gracia, para que, cumpliendo tus mandamientos, te agrademos con la voluntad y con las obras.",
+        "conclusion": {
+          "la": "Per Dóminum nostrum Jesum Christum, Fílium tuum: qui tecum vivit et regnat in unitáte Spíritus Sancti Deus, per ómnia sǽcula sæculórum.",
+          "es": "Por nuestro Señor Jesucristo, tu Hijo, que vive y reina contigo en la unidad del Espíritu Santo, Dios, por los siglos de los siglos."
+        },
+        "response": {
+          "la": "R. Amen.",
+          "es": "℟. Amén."
+        }
+      },
+      "status": "GENERIC_CONCLUSION_COMPOSITION_CANDIDATE",
+      "nativeSelection": "UNVERIFIED",
+      "runtimeAllowed": false
+    },
+    {
+      "sunday": 1,
+      "key": "Pent01-0a",
+      "header": "[Secreta]",
+      "sourceBlob": "6d1e60a5a0341cbcb0854a01e2d119831708f86d",
+      "macroSource": {
+        "path": "web/www/missa/Latin/Tempora/Pent01-0a.txt",
+        "blob": "6d1e60a5a0341cbcb0854a01e2d119831708f86d",
+        "line": 47,
+        "text": "$Per Dominum"
+      },
+      "donorBlob": "ce8cd5b10867182271c0ba1b721c2383bed6728c",
+      "draft": {
+        "body": "Recibe propicio, te rogamos, Señor, nuestras hostias dedicadas a ti, y concédenos que nos sirvan de perpetuo auxilio.",
+        "privateConclusion": {
+          "la": "Per Dóminum nostrum Jesum Christum, Fílium tuum: qui tecum vivit et regnat in unitáte Spíritus Sancti Deus, ",
+          "es": "Por nuestro Señor Jesucristo, tu Hijo, que vive y reina contigo en la unidad del Espíritu Santo, Dios, "
+        },
+        "publicConclusion": {
+          "la": "per ómnia sǽcula sæculórum.",
+          "es": "por los siglos de los siglos."
+        },
+        "response": {
+          "la": "R. Amen.",
+          "es": "℟. Amén."
+        }
+      },
+      "status": "GENERIC_CONCLUSION_COMPOSITION_CANDIDATE",
+      "nativeSelection": "UNVERIFIED",
+      "runtimeAllowed": false
+    },
+    {
+      "sunday": 1,
+      "key": "Pent01-0a",
+      "header": "[Postcommunio]",
+      "sourceBlob": "6d1e60a5a0341cbcb0854a01e2d119831708f86d",
+      "macroSource": {
+        "path": "web/www/missa/Latin/Tempora/Pent01-0a.txt",
+        "blob": "6d1e60a5a0341cbcb0854a01e2d119831708f86d",
+        "line": 55,
+        "text": "$Per Dominum"
+      },
+      "donorBlob": "ce8cd5b10867182271c0ba1b721c2383bed6728c",
+      "draft": {
+        "body": "Colmados, Señor, de tan grandes dones, concédenos, te rogamos, recibir los dones saludables y no cesar jamás de alabarte.",
+        "conclusion": {
+          "la": "Per Dóminum nostrum Jesum Christum, Fílium tuum: qui tecum vivit et regnat in unitáte Spíritus Sancti Deus, per ómnia sǽcula sæculórum.",
+          "es": "Por nuestro Señor Jesucristo, tu Hijo, que vive y reina contigo en la unidad del Espíritu Santo, Dios, por los siglos de los siglos."
+        },
+        "response": {
+          "la": "R. Amen.",
+          "es": "℟. Amén."
+        }
+      },
+      "status": "GENERIC_CONCLUSION_COMPOSITION_CANDIDATE",
+      "nativeSelection": "UNVERIFIED",
+      "runtimeAllowed": false
+    },
+    {
+      "sunday": 2,
+      "key": "Pent02-0",
+      "header": "[Oratio]",
+      "sourceBlob": "934264dad5ea530084fc8dfe15eed79edf07c607",
+      "macroSource": {
+        "path": "web/www/missa/Latin/Tempora/Pent02-0.txt",
+        "blob": "934264dad5ea530084fc8dfe15eed79edf07c607",
+        "line": 26,
+        "text": "$Per Dominum"
+      },
+      "donorBlob": "ce8cd5b10867182271c0ba1b721c2383bed6728c",
+      "draft": {
+        "body": "Haz que tengamos perpetuamente, Señor, temor y amor de tu santo nombre, pues nunca privas de tu gobierno a quienes estableces en la firmeza de tu amor.",
+        "conclusion": {
+          "la": "Per Dóminum nostrum Jesum Christum, Fílium tuum: qui tecum vivit et regnat in unitáte Spíritus Sancti Deus, per ómnia sǽcula sæculórum.",
+          "es": "Por nuestro Señor Jesucristo, tu Hijo, que vive y reina contigo en la unidad del Espíritu Santo, Dios, por los siglos de los siglos."
+        },
+        "response": {
+          "la": "R. Amen.",
+          "es": "℟. Amén."
+        }
+      },
+      "status": "GENERIC_CONCLUSION_COMPOSITION_CANDIDATE",
+      "nativeSelection": "UNVERIFIED",
+      "runtimeAllowed": false
+    },
+    {
+      "sunday": 2,
+      "key": "Pent02-0",
+      "header": "[Secreta]",
+      "sourceBlob": "934264dad5ea530084fc8dfe15eed79edf07c607",
+      "macroSource": {
+        "path": "web/www/missa/Latin/Tempora/Pent02-0.txt",
+        "blob": "934264dad5ea530084fc8dfe15eed79edf07c607",
+        "line": 56,
+        "text": "$Per Dominum."
+      },
+      "donorBlob": "ce8cd5b10867182271c0ba1b721c2383bed6728c",
+      "draft": {
+        "body": "Purifíquenos, Señor, la oblación que ha de ser dedicada a tu nombre, y trasládenos de día en día a las obras de la vida celestial.",
+        "privateConclusion": {
+          "la": "Per Dóminum nostrum Jesum Christum, Fílium tuum: qui tecum vivit et regnat in unitáte Spíritus Sancti Deus, ",
+          "es": "Por nuestro Señor Jesucristo, tu Hijo, que vive y reina contigo en la unidad del Espíritu Santo, Dios, "
+        },
+        "publicConclusion": {
+          "la": "per ómnia sǽcula sæculórum.",
+          "es": "por los siglos de los siglos."
+        },
+        "response": {
+          "la": "R. Amen.",
+          "es": "℟. Amén."
+        }
+      },
+      "status": "GENERIC_CONCLUSION_COMPOSITION_CANDIDATE",
+      "nativeSelection": "UNVERIFIED",
+      "runtimeAllowed": false
+    },
+    {
+      "sunday": 2,
+      "key": "Pent02-0",
+      "header": "[Postcommunio]",
+      "sourceBlob": "934264dad5ea530084fc8dfe15eed79edf07c607",
+      "macroSource": {
+        "path": "web/www/missa/Latin/Tempora/Pent02-0.txt",
+        "blob": "934264dad5ea530084fc8dfe15eed79edf07c607",
+        "line": 69,
+        "text": "$Per Dominum"
+      },
+      "donorBlob": "ce8cd5b10867182271c0ba1b721c2383bed6728c",
+      "draft": {
+        "body": "Recibidos los dones sagrados, te rogamos, Señor, que con la frecuente participación en el misterio crezca el efecto de nuestra salvación.",
+        "conclusion": {
+          "la": "Per Dóminum nostrum Jesum Christum, Fílium tuum: qui tecum vivit et regnat in unitáte Spíritus Sancti Deus, per ómnia sǽcula sæculórum.",
+          "es": "Por nuestro Señor Jesucristo, tu Hijo, que vive y reina contigo en la unidad del Espíritu Santo, Dios, por los siglos de los siglos."
+        },
+        "response": {
+          "la": "R. Amen.",
+          "es": "℟. Amén."
+        }
+      },
+      "status": "GENERIC_CONCLUSION_COMPOSITION_CANDIDATE",
+      "nativeSelection": "UNVERIFIED",
+      "runtimeAllowed": false
+    },
+    {
+      "sunday": 3,
+      "key": "Pent03-0r",
+      "header": "[Oratio]",
+      "sourceBlob": "5628953fcc4824127c76690438af1c43493fb6b1",
+      "macroSource": {
+        "path": "web/www/missa/Latin/Tempora/Pent03-0r.txt",
+        "blob": "5628953fcc4824127c76690438af1c43493fb6b1",
+        "line": 23,
+        "text": "$Per Dominum"
+      },
+      "donorBlob": "ce8cd5b10867182271c0ba1b721c2383bed6728c",
+      "draft": {
+        "body": "Dios, protector de quienes esperan en ti, sin el cual nada es fuerte, nada santo: multiplica sobre nosotros tu misericordia, para que, siendo tú nuestro rector y guía, pasemos por los bienes temporales sin perder los eternos.",
+        "conclusion": {
+          "la": "Per Dóminum nostrum Jesum Christum, Fílium tuum: qui tecum vivit et regnat in unitáte Spíritus Sancti Deus, per ómnia sǽcula sæculórum.",
+          "es": "Por nuestro Señor Jesucristo, tu Hijo, que vive y reina contigo en la unidad del Espíritu Santo, Dios, por los siglos de los siglos."
+        },
+        "response": {
+          "la": "R. Amen.",
+          "es": "℟. Amén."
+        }
+      },
+      "status": "GENERIC_CONCLUSION_COMPOSITION_CANDIDATE",
+      "nativeSelection": "UNVERIFIED",
+      "runtimeAllowed": false
+    },
+    {
+      "sunday": 3,
+      "key": "Pent03-0r",
+      "header": "[Secreta]",
+      "sourceBlob": "5628953fcc4824127c76690438af1c43493fb6b1",
+      "macroSource": {
+        "path": "web/www/missa/Latin/Tempora/Pent03-0r.txt",
+        "blob": "5628953fcc4824127c76690438af1c43493fb6b1",
+        "line": 48,
+        "text": "$Per Dominum"
+      },
+      "donorBlob": "ce8cd5b10867182271c0ba1b721c2383bed6728c",
+      "draft": {
+        "body": "Mira, Señor, los dones de la Iglesia suplicante y concede que sean recibidos para la salvación de los creyentes con perpetua santificación.",
+        "privateConclusion": {
+          "la": "Per Dóminum nostrum Jesum Christum, Fílium tuum: qui tecum vivit et regnat in unitáte Spíritus Sancti Deus, ",
+          "es": "Por nuestro Señor Jesucristo, tu Hijo, que vive y reina contigo en la unidad del Espíritu Santo, Dios, "
+        },
+        "publicConclusion": {
+          "la": "per ómnia sǽcula sæculórum.",
+          "es": "por los siglos de los siglos."
+        },
+        "response": {
+          "la": "R. Amen.",
+          "es": "℟. Amén."
+        }
+      },
+      "status": "GENERIC_CONCLUSION_COMPOSITION_CANDIDATE",
+      "nativeSelection": "UNVERIFIED",
+      "runtimeAllowed": false
+    },
+    {
+      "sunday": 3,
+      "key": "Pent03-0r",
+      "header": "[Postcommunio]",
+      "sourceBlob": "5628953fcc4824127c76690438af1c43493fb6b1",
+      "macroSource": {
+        "path": "web/www/missa/Latin/Tempora/Pent03-0r.txt",
+        "blob": "5628953fcc4824127c76690438af1c43493fb6b1",
+        "line": 56,
+        "text": "$Per Dominum"
+      },
+      "donorBlob": "ce8cd5b10867182271c0ba1b721c2383bed6728c",
+      "draft": {
+        "body": "Vivifíquennos, Señor, tus santos dones recibidos, y prepárennos, purificados, para la misericordia eterna.",
+        "conclusion": {
+          "la": "Per Dóminum nostrum Jesum Christum, Fílium tuum: qui tecum vivit et regnat in unitáte Spíritus Sancti Deus, per ómnia sǽcula sæculórum.",
+          "es": "Por nuestro Señor Jesucristo, tu Hijo, que vive y reina contigo en la unidad del Espíritu Santo, Dios, por los siglos de los siglos."
+        },
+        "response": {
+          "la": "R. Amen.",
+          "es": "℟. Amén."
+        }
+      },
+      "status": "GENERIC_CONCLUSION_COMPOSITION_CANDIDATE",
+      "nativeSelection": "UNVERIFIED",
+      "runtimeAllowed": false
+    },
+    {
+      "sunday": 4,
+      "key": "Pent04-0",
+      "header": "[Oratio]",
+      "sourceBlob": "bb3f6bc65d635934faf7cf20092d1bfb38a2db86",
+      "macroSource": {
+        "path": "web/www/missa/Latin/Tempora/Pent04-0.txt",
+        "blob": "bb3f6bc65d635934faf7cf20092d1bfb38a2db86",
+        "line": 23,
+        "text": "$Per Dominum."
+      },
+      "donorBlob": "ce8cd5b10867182271c0ba1b721c2383bed6728c",
+      "draft": {
+        "body": "Concédenos, te rogamos, Señor, que el curso del mundo sea dirigido pacíficamente para nosotros por tu orden, y que tu Iglesia se alegre con tranquila devoción.",
+        "conclusion": {
+          "la": "Per Dóminum nostrum Jesum Christum, Fílium tuum: qui tecum vivit et regnat in unitáte Spíritus Sancti Deus, per ómnia sǽcula sæculórum.",
+          "es": "Por nuestro Señor Jesucristo, tu Hijo, que vive y reina contigo en la unidad del Espíritu Santo, Dios, por los siglos de los siglos."
+        },
+        "response": {
+          "la": "R. Amen.",
+          "es": "℟. Amén."
+        }
+      },
+      "status": "GENERIC_CONCLUSION_COMPOSITION_CANDIDATE",
+      "nativeSelection": "UNVERIFIED",
+      "runtimeAllowed": false
+    },
+    {
+      "sunday": 4,
+      "key": "Pent04-0",
+      "header": "[Secreta]",
+      "sourceBlob": "bb3f6bc65d635934faf7cf20092d1bfb38a2db86",
+      "macroSource": {
+        "path": "web/www/missa/Latin/Tempora/Quad4-6.txt",
+        "blob": "6c5e5b85ae78b6fc82a720fe064e00b528016676",
+        "line": 49,
+        "text": "$Per Dominum"
+      },
+      "donorBlob": "ce8cd5b10867182271c0ba1b721c2383bed6728c",
+      "draft": {
+        "body": "Recibidas nuestras oblaciones, te rogamos, Señor, que te aplaques, y atraigas propicio hacia ti aun nuestras voluntades rebeldes.",
+        "privateConclusion": {
+          "la": "Per Dóminum nostrum Jesum Christum, Fílium tuum: qui tecum vivit et regnat in unitáte Spíritus Sancti Deus, ",
+          "es": "Por nuestro Señor Jesucristo, tu Hijo, que vive y reina contigo en la unidad del Espíritu Santo, Dios, "
+        },
+        "publicConclusion": {
+          "la": "per ómnia sǽcula sæculórum.",
+          "es": "por los siglos de los siglos."
+        },
+        "response": {
+          "la": "R. Amen.",
+          "es": "℟. Amén."
+        }
+      },
+      "status": "GENERIC_CONCLUSION_COMPOSITION_CANDIDATE",
+      "nativeSelection": "UNVERIFIED",
+      "runtimeAllowed": false
+    },
+    {
+      "sunday": 4,
+      "key": "Pent04-0",
+      "header": "[Postcommunio]",
+      "sourceBlob": "bb3f6bc65d635934faf7cf20092d1bfb38a2db86",
+      "macroSource": {
+        "path": "web/www/missa/Latin/Tempora/Pent04-0.txt",
+        "blob": "bb3f6bc65d635934faf7cf20092d1bfb38a2db86",
+        "line": 56,
+        "text": "$Per Dominum"
+      },
+      "donorBlob": "ce8cd5b10867182271c0ba1b721c2383bed6728c",
+      "draft": {
+        "body": "Purifíquennos, te rogamos, Señor, los misterios recibidos y protéjannos con su don.",
+        "conclusion": {
+          "la": "Per Dóminum nostrum Jesum Christum, Fílium tuum: qui tecum vivit et regnat in unitáte Spíritus Sancti Deus, per ómnia sǽcula sæculórum.",
+          "es": "Por nuestro Señor Jesucristo, tu Hijo, que vive y reina contigo en la unidad del Espíritu Santo, Dios, por los siglos de los siglos."
+        },
+        "response": {
+          "la": "R. Amen.",
+          "es": "℟. Amén."
+        }
+      },
+      "status": "GENERIC_CONCLUSION_COMPOSITION_CANDIDATE",
+      "nativeSelection": "UNVERIFIED",
+      "runtimeAllowed": false
+    },
+    {
+      "sunday": 5,
+      "key": "Pent05-0",
+      "header": "[Oratio]",
+      "sourceBlob": "2cc7d77d47defc63e10812988aa49bb5be0b953b",
+      "macroSource": {
+        "path": "web/www/missa/Latin/Tempora/Pent05-0.txt",
+        "blob": "2cc7d77d47defc63e10812988aa49bb5be0b953b",
+        "line": 23,
+        "text": "$Per Dominum"
+      },
+      "donorBlob": "ce8cd5b10867182271c0ba1b721c2383bed6728c",
+      "draft": {
+        "body": "Dios, que preparaste bienes invisibles para quienes te aman, infunde en nuestros corazones el afecto de tu amor, para que, amándote en todas las cosas y sobre todas ellas, alcancemos tus promesas, que superan todo deseo.",
+        "conclusion": {
+          "la": "Per Dóminum nostrum Jesum Christum, Fílium tuum: qui tecum vivit et regnat in unitáte Spíritus Sancti Deus, per ómnia sǽcula sæculórum.",
+          "es": "Por nuestro Señor Jesucristo, tu Hijo, que vive y reina contigo en la unidad del Espíritu Santo, Dios, por los siglos de los siglos."
+        },
+        "response": {
+          "la": "R. Amen.",
+          "es": "℟. Amén."
+        }
+      },
+      "status": "GENERIC_CONCLUSION_COMPOSITION_CANDIDATE",
+      "nativeSelection": "UNVERIFIED",
+      "runtimeAllowed": false
+    },
+    {
+      "sunday": 5,
+      "key": "Pent05-0",
+      "header": "[Secreta]",
+      "sourceBlob": "2cc7d77d47defc63e10812988aa49bb5be0b953b",
+      "macroSource": {
+        "path": "web/www/missa/Latin/Tempora/Pent05-0.txt",
+        "blob": "2cc7d77d47defc63e10812988aa49bb5be0b953b",
+        "line": 49,
+        "text": "$Per Dominum"
+      },
+      "donorBlob": "ce8cd5b10867182271c0ba1b721c2383bed6728c",
+      "draft": {
+        "body": "Sé propicio, Señor, a nuestras súplicas, y recibe benigno estas oblaciones de tus siervos y siervas, para que lo que cada uno ofreció en honor de tu nombre aproveche a todos para la salvación.",
+        "privateConclusion": {
+          "la": "Per Dóminum nostrum Jesum Christum, Fílium tuum: qui tecum vivit et regnat in unitáte Spíritus Sancti Deus, ",
+          "es": "Por nuestro Señor Jesucristo, tu Hijo, que vive y reina contigo en la unidad del Espíritu Santo, Dios, "
+        },
+        "publicConclusion": {
+          "la": "per ómnia sǽcula sæculórum.",
+          "es": "por los siglos de los siglos."
+        },
+        "response": {
+          "la": "R. Amen.",
+          "es": "℟. Amén."
+        }
+      },
+      "status": "GENERIC_CONCLUSION_COMPOSITION_CANDIDATE",
+      "nativeSelection": "UNVERIFIED",
+      "runtimeAllowed": false
+    },
+    {
+      "sunday": 5,
+      "key": "Pent05-0",
+      "header": "[Postcommunio]",
+      "sourceBlob": "2cc7d77d47defc63e10812988aa49bb5be0b953b",
+      "macroSource": {
+        "path": "web/www/missa/Latin/Tempora/Pent05-0.txt",
+        "blob": "2cc7d77d47defc63e10812988aa49bb5be0b953b",
+        "line": 57,
+        "text": "$Per Dominum"
+      },
+      "donorBlob": "ce8cd5b10867182271c0ba1b721c2383bed6728c",
+      "draft": {
+        "body": "A quienes has saciado, Señor, con el don celestial, concédenos, te rogamos, ser purificados de nuestras culpas ocultas y librados de las asechanzas de los enemigos.",
+        "conclusion": {
+          "la": "Per Dóminum nostrum Jesum Christum, Fílium tuum: qui tecum vivit et regnat in unitáte Spíritus Sancti Deus, per ómnia sǽcula sæculórum.",
+          "es": "Por nuestro Señor Jesucristo, tu Hijo, que vive y reina contigo en la unidad del Espíritu Santo, Dios, por los siglos de los siglos."
+        },
+        "response": {
+          "la": "R. Amen.",
+          "es": "℟. Amén."
+        }
+      },
+      "status": "GENERIC_CONCLUSION_COMPOSITION_CANDIDATE",
+      "nativeSelection": "UNVERIFIED",
+      "runtimeAllowed": false
+    },
+    {
+      "sunday": 6,
+      "key": "Pent06-0",
+      "header": "[Oratio]",
+      "sourceBlob": "69bee3bc296f2f371b1091967a14c4bb07b12d2b",
+      "macroSource": {
+        "path": "web/www/missa/Latin/Tempora/Pent06-0.txt",
+        "blob": "69bee3bc296f2f371b1091967a14c4bb07b12d2b",
+        "line": 23,
+        "text": "$Per Dominum"
+      },
+      "donorBlob": "ce8cd5b10867182271c0ba1b721c2383bed6728c",
+      "draft": {
+        "body": "Dios de las virtudes, de quien procede todo lo óptimo, implanta en nuestros corazones el amor de tu nombre y concede en nosotros el aumento de la religión, para que nutras lo que es bueno y, con el celo de la piedad, guardes lo que has nutrido.",
+        "conclusion": {
+          "la": "Per Dóminum nostrum Jesum Christum, Fílium tuum: qui tecum vivit et regnat in unitáte Spíritus Sancti Deus, per ómnia sǽcula sæculórum.",
+          "es": "Por nuestro Señor Jesucristo, tu Hijo, que vive y reina contigo en la unidad del Espíritu Santo, Dios, por los siglos de los siglos."
+        },
+        "response": {
+          "la": "R. Amen.",
+          "es": "℟. Amén."
+        }
+      },
+      "status": "GENERIC_CONCLUSION_COMPOSITION_CANDIDATE",
+      "nativeSelection": "UNVERIFIED",
+      "runtimeAllowed": false
+    },
+    {
+      "sunday": 6,
+      "key": "Pent06-0",
+      "header": "[Secreta]",
+      "sourceBlob": "69bee3bc296f2f371b1091967a14c4bb07b12d2b",
+      "macroSource": {
+        "path": "web/www/missa/Latin/Tempora/Pent06-0.txt",
+        "blob": "69bee3bc296f2f371b1091967a14c4bb07b12d2b",
+        "line": 49,
+        "text": "$Per Dominum."
+      },
+      "donorBlob": "ce8cd5b10867182271c0ba1b721c2383bed6728c",
+      "draft": {
+        "body": "Sé propicio, Señor, a nuestras súplicas y recibe benigno estas oblaciones de tu pueblo; y para que ningún voto sea vano ni ninguna petición quede vacía, concede que alcancemos eficazmente lo que pedimos con fe.",
+        "privateConclusion": {
+          "la": "Per Dóminum nostrum Jesum Christum, Fílium tuum: qui tecum vivit et regnat in unitáte Spíritus Sancti Deus, ",
+          "es": "Por nuestro Señor Jesucristo, tu Hijo, que vive y reina contigo en la unidad del Espíritu Santo, Dios, "
+        },
+        "publicConclusion": {
+          "la": "per ómnia sǽcula sæculórum.",
+          "es": "por los siglos de los siglos."
+        },
+        "response": {
+          "la": "R. Amen.",
+          "es": "℟. Amén."
+        }
+      },
+      "status": "GENERIC_CONCLUSION_COMPOSITION_CANDIDATE",
+      "nativeSelection": "UNVERIFIED",
+      "runtimeAllowed": false
+    },
+    {
+      "sunday": 6,
+      "key": "Pent06-0",
+      "header": "[Postcommunio]",
+      "sourceBlob": "69bee3bc296f2f371b1091967a14c4bb07b12d2b",
+      "macroSource": {
+        "path": "web/www/missa/Latin/Tempora/Pent06-0.txt",
+        "blob": "69bee3bc296f2f371b1091967a14c4bb07b12d2b",
+        "line": 57,
+        "text": "$Per Dominum"
+      },
+      "donorBlob": "ce8cd5b10867182271c0ba1b721c2383bed6728c",
+      "draft": {
+        "body": "Hemos sido colmados, Señor, de tus dones; concédenos, te rogamos, que seamos purificados por su efecto y protegidos por su auxilio.",
+        "conclusion": {
+          "la": "Per Dóminum nostrum Jesum Christum, Fílium tuum: qui tecum vivit et regnat in unitáte Spíritus Sancti Deus, per ómnia sǽcula sæculórum.",
+          "es": "Por nuestro Señor Jesucristo, tu Hijo, que vive y reina contigo en la unidad del Espíritu Santo, Dios, por los siglos de los siglos."
+        },
+        "response": {
+          "la": "R. Amen.",
+          "es": "℟. Amén."
+        }
+      },
+      "status": "GENERIC_CONCLUSION_COMPOSITION_CANDIDATE",
+      "nativeSelection": "UNVERIFIED",
+      "runtimeAllowed": false
+    },
+    {
+      "sunday": 7,
+      "key": "Pent07-0",
+      "header": "[Oratio]",
+      "sourceBlob": "cd63373d6ad1fac0015b09f084c9634f585066c6",
+      "macroSource": {
+        "path": "web/www/missa/Latin/Tempora/Pent07-0.txt",
+        "blob": "cd63373d6ad1fac0015b09f084c9634f585066c6",
+        "line": 23,
+        "text": "$Per Dominum."
+      },
+      "donorBlob": "ce8cd5b10867182271c0ba1b721c2383bed6728c",
+      "draft": {
+        "body": "Dios, cuya providencia no se engaña en sus disposiciones, te suplicamos humildemente que apartes todo lo nocivo y nos concedas todo lo que nos sea provechoso.",
+        "conclusion": {
+          "la": "Per Dóminum nostrum Jesum Christum, Fílium tuum: qui tecum vivit et regnat in unitáte Spíritus Sancti Deus, per ómnia sǽcula sæculórum.",
+          "es": "Por nuestro Señor Jesucristo, tu Hijo, que vive y reina contigo en la unidad del Espíritu Santo, Dios, por los siglos de los siglos."
+        },
+        "response": {
+          "la": "R. Amen.",
+          "es": "℟. Amén."
+        }
+      },
+      "status": "GENERIC_CONCLUSION_COMPOSITION_CANDIDATE",
+      "nativeSelection": "UNVERIFIED",
+      "runtimeAllowed": false
+    },
+    {
+      "sunday": 7,
+      "key": "Pent07-0",
+      "header": "[Secreta]",
+      "sourceBlob": "cd63373d6ad1fac0015b09f084c9634f585066c6",
+      "macroSource": {
+        "path": "web/www/missa/Latin/Tempora/Pent07-0.txt",
+        "blob": "cd63373d6ad1fac0015b09f084c9634f585066c6",
+        "line": 49,
+        "text": "$Per Dominum"
+      },
+      "donorBlob": "ce8cd5b10867182271c0ba1b721c2383bed6728c",
+      "draft": {
+        "body": "Dios, que sancionaste la diversidad de las víctimas de la ley con la perfección de un solo sacrificio, recibe el sacrificio de tus siervos devotos y santifícalo con igual bendición, como los dones de Abel, para que lo que cada uno ofreció en honor de tu majestad aproveche a todos para la salvación.",
+        "privateConclusion": {
+          "la": "Per Dóminum nostrum Jesum Christum, Fílium tuum: qui tecum vivit et regnat in unitáte Spíritus Sancti Deus, ",
+          "es": "Por nuestro Señor Jesucristo, tu Hijo, que vive y reina contigo en la unidad del Espíritu Santo, Dios, "
+        },
+        "publicConclusion": {
+          "la": "per ómnia sǽcula sæculórum.",
+          "es": "por los siglos de los siglos."
+        },
+        "response": {
+          "la": "R. Amen.",
+          "es": "℟. Amén."
+        }
+      },
+      "status": "GENERIC_CONCLUSION_COMPOSITION_CANDIDATE",
+      "nativeSelection": "UNVERIFIED",
+      "runtimeAllowed": false
+    },
+    {
+      "sunday": 7,
+      "key": "Pent07-0",
+      "header": "[Postcommunio]",
+      "sourceBlob": "cd63373d6ad1fac0015b09f084c9634f585066c6",
+      "macroSource": {
+        "path": "web/www/missa/Latin/Tempora/Pent07-0.txt",
+        "blob": "cd63373d6ad1fac0015b09f084c9634f585066c6",
+        "line": 57,
+        "text": "$Per Dominum"
+      },
+      "donorBlob": "ce8cd5b10867182271c0ba1b721c2383bed6728c",
+      "draft": {
+        "body": "Que tu acción medicinal, Señor, nos libre clementemente de nuestras perversidades y nos conduzca a lo que es recto.",
+        "conclusion": {
+          "la": "Per Dóminum nostrum Jesum Christum, Fílium tuum: qui tecum vivit et regnat in unitáte Spíritus Sancti Deus, per ómnia sǽcula sæculórum.",
+          "es": "Por nuestro Señor Jesucristo, tu Hijo, que vive y reina contigo en la unidad del Espíritu Santo, Dios, por los siglos de los siglos."
+        },
+        "response": {
+          "la": "R. Amen.",
+          "es": "℟. Amén."
+        }
+      },
+      "status": "GENERIC_CONCLUSION_COMPOSITION_CANDIDATE",
+      "nativeSelection": "UNVERIFIED",
+      "runtimeAllowed": false
+    },
+    {
+      "sunday": 8,
+      "key": "Pent08-0",
+      "header": "[Oratio]",
+      "sourceBlob": "383e8b29b153b404136886ee52500f87ca11259f",
+      "macroSource": {
+        "path": "web/www/missa/Latin/Tempora/Pent08-0.txt",
+        "blob": "383e8b29b153b404136886ee52500f87ca11259f",
+        "line": 23,
+        "text": "$Per Dominum"
+      },
+      "donorBlob": "ce8cd5b10867182271c0ba1b721c2383bed6728c",
+      "draft": {
+        "body": "Concédenos propicio, te rogamos, Señor, el espíritu de pensar y obrar siempre lo recto, para que quienes sin ti no podemos existir podamos vivir según tú.",
+        "conclusion": {
+          "la": "Per Dóminum nostrum Jesum Christum, Fílium tuum: qui tecum vivit et regnat in unitáte Spíritus Sancti Deus, per ómnia sǽcula sæculórum.",
+          "es": "Por nuestro Señor Jesucristo, tu Hijo, que vive y reina contigo en la unidad del Espíritu Santo, Dios, por los siglos de los siglos."
+        },
+        "response": {
+          "la": "R. Amen.",
+          "es": "℟. Amén."
+        }
+      },
+      "status": "GENERIC_CONCLUSION_COMPOSITION_CANDIDATE",
+      "nativeSelection": "UNVERIFIED",
+      "runtimeAllowed": false
+    },
+    {
+      "sunday": 8,
+      "key": "Pent08-0",
+      "header": "[Secreta]",
+      "sourceBlob": "383e8b29b153b404136886ee52500f87ca11259f",
+      "macroSource": {
+        "path": "web/www/missa/Latin/Tempora/Pent08-0.txt",
+        "blob": "383e8b29b153b404136886ee52500f87ca11259f",
+        "line": 50,
+        "text": "$Per Dominum"
+      },
+      "donorBlob": "ce8cd5b10867182271c0ba1b721c2383bed6728c",
+      "draft": {
+        "body": "Recibe, te rogamos, Señor, los dones que te ofrecemos de tu liberalidad, para que estos sacrosantos misterios, obrando la virtud de tu gracia, nos santifiquen en la conducta de la vida presente y nos conduzcan a los gozos eternos.",
+        "privateConclusion": {
+          "la": "Per Dóminum nostrum Jesum Christum, Fílium tuum: qui tecum vivit et regnat in unitáte Spíritus Sancti Deus, ",
+          "es": "Por nuestro Señor Jesucristo, tu Hijo, que vive y reina contigo en la unidad del Espíritu Santo, Dios, "
+        },
+        "publicConclusion": {
+          "la": "per ómnia sǽcula sæculórum.",
+          "es": "por los siglos de los siglos."
+        },
+        "response": {
+          "la": "R. Amen.",
+          "es": "℟. Amén."
+        }
+      },
+      "status": "GENERIC_CONCLUSION_COMPOSITION_CANDIDATE",
+      "nativeSelection": "UNVERIFIED",
+      "runtimeAllowed": false
+    },
+    {
+      "sunday": 8,
+      "key": "Pent08-0",
+      "header": "[Postcommunio]",
+      "sourceBlob": "383e8b29b153b404136886ee52500f87ca11259f",
+      "macroSource": {
+        "path": "web/www/missa/Latin/Tempora/Pent08-0.txt",
+        "blob": "383e8b29b153b404136886ee52500f87ca11259f",
+        "line": 58,
+        "text": "$Per Dominum"
+      },
+      "donorBlob": "ce8cd5b10867182271c0ba1b721c2383bed6728c",
+      "draft": {
+        "body": "Sea para nosotros, Señor, el misterio celestial restauración del alma y del cuerpo, para que sintamos el efecto de aquello cuyo culto celebramos.",
+        "conclusion": {
+          "la": "Per Dóminum nostrum Jesum Christum, Fílium tuum: qui tecum vivit et regnat in unitáte Spíritus Sancti Deus, per ómnia sǽcula sæculórum.",
+          "es": "Por nuestro Señor Jesucristo, tu Hijo, que vive y reina contigo en la unidad del Espíritu Santo, Dios, por los siglos de los siglos."
+        },
+        "response": {
+          "la": "R. Amen.",
+          "es": "℟. Amén."
+        }
+      },
+      "status": "GENERIC_CONCLUSION_COMPOSITION_CANDIDATE",
+      "nativeSelection": "UNVERIFIED",
+      "runtimeAllowed": false
+    }
+  ],
+  "reviewNotes": [
+    {
+      "sunday": 3,
+      "header": "[Graduale]",
+      "finding": "Existing Spanish witness reads él es mi voz, where the Latin exaudívit vocem meam requires heard my voice. The editorial draft restores that sense; the following ab his clause remains interpretive and requires collation.",
+      "status": "LINGUISTIC_REVIEW_REQUIRED"
+    },
+    {
+      "sunday": 3,
+      "header": "[Graduale]",
+      "finding": "Spanish witness does not expressly render fortis in Deus judex justus, fortis et pátiens; retain fuerte in comparison.",
+      "status": "LINGUISTIC_REVIEW_REQUIRED"
+    },
+    {
+      "sunday": 8,
+      "header": "[Graduale]",
+      "finding": "Spanish witness renders Deus, in te sperávi: Dómine as one address Señor; preserve both divine addresses in comparison.",
+      "status": "LINGUISTIC_REVIEW_REQUIRED"
+    }
+  ],
+  "checks": 124,
+  "policy": "Supplement only; existing E40 unchanged. Split proposals and generic ending composition not native resolver results. No historical or linguistic approval, production or runtime admission."
+}
