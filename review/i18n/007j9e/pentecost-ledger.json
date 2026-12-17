@@ -1,0 +1,1117 @@
+{
+  "schema": "AO_PT_PENTECOST_RECONCILIATION_007J9E_V1",
+  "status": "REVIEW_ONLY",
+  "productionApproved": false,
+  "canOpenLiveSession": false,
+  "sourceRef": "22485d21f20b90b2d940bb0499f35cc2e37a9c30",
+  "coverage": [
+    {
+      "path": "review/i18n/007j6b2b/pt-rogation-procession-review.json",
+      "blob": "4f751ff6426636e99c9aa31e4c191f2b0f8dfb8a",
+      "pairs": 290,
+      "missing": 0,
+      "held": 0,
+      "macroOnly": 0,
+      "markup": 0,
+      "responsePairs": 111
+    },
+    {
+      "path": "review/i18n/007j6b3/pt-post-ascension-review.json",
+      "blob": "1aafd66ab01efe5c8dbbb0f82c863cda394d8c37",
+      "pairs": 12,
+      "missing": 0,
+      "held": 3,
+      "macroOnly": 3,
+      "markup": 1,
+      "responsePairs": 0
+    },
+    {
+      "path": "review/i18n/007j6c1/pt-pentecost-vigil-review.json",
+      "blob": "dee677c806e08c60d53d7834eaf0a49f4639207b",
+      "pairs": 18,
+      "missing": 0,
+      "held": 0,
+      "macroOnly": 3,
+      "markup": 0,
+      "responsePairs": 0
+    },
+    {
+      "path": "review/i18n/007j6c2a/pt-pentecost-octave-first-review.json",
+      "blob": "86f1927c998bcbc86191908a40731d7ad38ebd13",
+      "pairs": 61,
+      "missing": 0,
+      "held": 0,
+      "macroOnly": 12,
+      "markup": 0,
+      "responsePairs": 0
+    },
+    {
+      "path": "review/i18n/007j6c2b/pt-pentecost-ember-wed-fri-review.json",
+      "blob": "413f0f08966755095875b1a32eb28633be6fa3a6",
+      "pairs": 43,
+      "missing": 0,
+      "held": 1,
+      "macroOnly": 7,
+      "markup": 0,
+      "responsePairs": 0
+    },
+    {
+      "path": "review/i18n/007j6c2c/pt-pentecost-ember-saturday-review.json",
+      "blob": "f88a39ea864dfd4637dabd73fa7e9cec38a062f0",
+      "pairs": 55,
+      "missing": 0,
+      "held": 3,
+      "macroOnly": 8,
+      "markup": 0,
+      "responsePairs": 0
+    },
+    {
+      "path": "review/i18n/007j7a1/pt-trinity-sunday-review.json",
+      "blob": "35144e90babb1d46826ebcb3faa58b1374e2c7dd",
+      "pairs": 12,
+      "missing": 0,
+      "held": 4,
+      "macroOnly": 3,
+      "markup": 0,
+      "responsePairs": 0
+    },
+    {
+      "path": "review/i18n/007j7a2a/pt-corpus-christi-mass-review.json",
+      "blob": "340de86bf18a6e71db036ce3c7e6df36f2a77f1f",
+      "pairs": 37,
+      "missing": 0,
+      "held": 1,
+      "macroOnly": 3,
+      "markup": 0,
+      "responsePairs": 0
+    },
+    {
+      "path": "review/i18n/007j7a2b/pt-corpus-christi-procession-review.json",
+      "blob": "f9f6db836e9980c8d1552c4ae2ae15bc326a4ee8",
+      "pairs": 21,
+      "missing": 0,
+      "held": 5,
+      "macroOnly": 0,
+      "markup": 0,
+      "responsePairs": 0
+    },
+    {
+      "path": "review/i18n/007j7a3/pt-sacred-heart-review.json",
+      "blob": "8e6b64ac675db3dcb37957fd3d1f67e0760c8317",
+      "pairs": 16,
+      "missing": 0,
+      "held": 0,
+      "macroOnly": 3,
+      "markup": 0,
+      "responsePairs": 0
+    }
+  ],
+  "stats": {
+    "packages": 10,
+    "pairs": 565,
+    "latinClassGroups": 379,
+    "conflicts": 0,
+    "unanimousRepeated": 45,
+    "missing": 0,
+    "held": 17,
+    "macroOnly": 42,
+    "markup": 1,
+    "responsePairs": 111,
+    "unqualifiedSeparateResponse": 8,
+    "sequenceOccurrences": 68
+  },
+  "conflicts": [],
+  "missing": [],
+  "held": [
+    {
+      "path": "review/i18n/007j6b3/pt-post-ascension-review.json",
+      "pointer": "/excludedHistoricalSections/0",
+      "id": "Commemoratio Oratio",
+      "role": null,
+      "status": null,
+      "class": "TEXT",
+      "reason": "NON_TEXT_OR_EXCLUDED_WITNESS"
+    },
+    {
+      "path": "review/i18n/007j6b3/pt-post-ascension-review.json",
+      "pointer": "/excludedHistoricalSections/1",
+      "id": "Commemoratio Secreta",
+      "role": null,
+      "status": null,
+      "class": "TEXT",
+      "reason": "NON_TEXT_OR_EXCLUDED_WITNESS"
+    },
+    {
+      "path": "review/i18n/007j6b3/pt-post-ascension-review.json",
+      "pointer": "/excludedHistoricalSections/2",
+      "id": "Commemoratio Postcommunio",
+      "role": null,
+      "status": null,
+      "class": "TEXT",
+      "reason": "NON_TEXT_OR_EXCLUDED_WITNESS"
+    },
+    {
+      "path": "review/i18n/007j6c2b/pt-pentecost-ember-wed-fri-review.json",
+      "pointer": "/days/0/records/3/embeddedGloria",
+      "id": null,
+      "role": null,
+      "status": null,
+      "class": "TEXT",
+      "reason": "NON_TEXT_OR_EXCLUDED_WITNESS"
+    },
+    {
+      "path": "review/i18n/007j6c2c/pt-pentecost-ember-saturday-review.json",
+      "pointer": "/records/12/rubric",
+      "id": null,
+      "role": null,
+      "status": null,
+      "class": "TEXT",
+      "reason": "NON_TEXT_OR_EXCLUDED_WITNESS"
+    },
+    {
+      "path": "review/i18n/007j6c2c/pt-pentecost-ember-saturday-review.json",
+      "pointer": "/records/15/embeddedGloria",
+      "id": null,
+      "role": null,
+      "status": null,
+      "class": "TEXT",
+      "reason": "NON_TEXT_OR_EXCLUDED_WITNESS"
+    },
+    {
+      "path": "review/i18n/007j6c2c/pt-pentecost-ember-saturday-review.json",
+      "pointer": "/shortChant",
+      "id": null,
+      "role": null,
+      "status": null,
+      "class": "TEXT",
+      "reason": "SINGLE_DOUBLE_ALLELUIA_AUTHORITY_UNRESOLVED",
+      "latinCandidate": "Allelúja, allelúja.\nV. Veni, Sancte Spíritus, reple tuórum corda fidélium: et tui amóris in eis ignem accénde.",
+      "pt": "Aleluia, aleluia.\n℣. Vinde, Espírito Santo, enchei os corações dos vossos fiéis e acendei neles o fogo do vosso amor."
+    },
+    {
+      "path": "review/i18n/007j7a1/pt-trinity-sunday-review.json",
+      "pointer": "/excludedHistorical/commemorations/0",
+      "id": "Commemoratio Oratio",
+      "role": null,
+      "status": null,
+      "class": "TEXT",
+      "reason": "NON_TEXT_OR_EXCLUDED_WITNESS"
+    },
+    {
+      "path": "review/i18n/007j7a1/pt-trinity-sunday-review.json",
+      "pointer": "/excludedHistorical/commemorations/1",
+      "id": "Commemoratio Secreta",
+      "role": null,
+      "status": null,
+      "class": "TEXT",
+      "reason": "NON_TEXT_OR_EXCLUDED_WITNESS"
+    },
+    {
+      "path": "review/i18n/007j7a1/pt-trinity-sunday-review.json",
+      "pointer": "/excludedHistorical/commemorations/2",
+      "id": "Commemoratio Postcommunio",
+      "role": null,
+      "status": null,
+      "class": "TEXT",
+      "reason": "NON_TEXT_OR_EXCLUDED_WITNESS"
+    },
+    {
+      "path": "review/i18n/007j7a1/pt-trinity-sunday-review.json",
+      "pointer": "/excludedHistorical/lastGospel",
+      "id": null,
+      "role": null,
+      "status": null,
+      "class": "TEXT",
+      "reason": "NON_TEXT_OR_EXCLUDED_WITNESS"
+    },
+    {
+      "path": "review/i18n/007j7a2a/pt-corpus-christi-mass-review.json",
+      "pointer": "/prefaces/excludedHistorical",
+      "id": "NATIVITY",
+      "role": null,
+      "status": null,
+      "class": "PREFACE",
+      "reason": "NON_TEXT_OR_EXCLUDED_WITNESS"
+    },
+    {
+      "path": "review/i18n/007j7a2b/pt-corpus-christi-procession-review.json",
+      "pointer": "/alternate/1",
+      "id": "SACRIS_SOLEMNIIS",
+      "role": null,
+      "status": "TITLE_ONLY_PENDING_TEXT",
+      "class": "TEXT",
+      "reason": "OPTIONAL_TITLE_WITHOUT_TEXT"
+    },
+    {
+      "path": "review/i18n/007j7a2b/pt-corpus-christi-procession-review.json",
+      "pointer": "/alternate/2",
+      "id": "VERBUM_SUPERNUM",
+      "role": null,
+      "status": "TITLE_ONLY_PENDING_TEXT",
+      "class": "TEXT",
+      "reason": "OPTIONAL_TITLE_WITHOUT_TEXT"
+    },
+    {
+      "path": "review/i18n/007j7a2b/pt-corpus-christi-procession-review.json",
+      "pointer": "/alternate/3",
+      "id": "TE_DEUM",
+      "role": null,
+      "status": "TITLE_ONLY_PENDING_TEXT",
+      "class": "TEXT",
+      "reason": "OPTIONAL_TITLE_WITHOUT_TEXT"
+    },
+    {
+      "path": "review/i18n/007j7a2b/pt-corpus-christi-procession-review.json",
+      "pointer": "/alternate/4",
+      "id": "BENEDICTUS",
+      "role": null,
+      "status": "TITLE_ONLY_PENDING_TEXT",
+      "class": "TEXT",
+      "reason": "OPTIONAL_TITLE_WITHOUT_TEXT"
+    },
+    {
+      "path": "review/i18n/007j7a2b/pt-corpus-christi-procession-review.json",
+      "pointer": "/alternate/5",
+      "id": "MAGNIFICAT",
+      "role": null,
+      "status": "TITLE_ONLY_PENDING_TEXT",
+      "class": "TEXT",
+      "reason": "OPTIONAL_TITLE_WITHOUT_TEXT"
+    }
+  ],
+  "macros": [
+    {
+      "path": "review/i18n/007j6b3/pt-post-ascension-review.json",
+      "pointer": "/records/1/conclusion",
+      "id": null,
+      "role": null,
+      "status": null,
+      "class": "CONCLUSION",
+      "macro": "$Per Dominum",
+      "pt": "Por Nosso Senhor Jesus Cristo, vosso Filho, que convosco vive e reina na unidade do Espírito Santo, Deus, por todos os séculos dos séculos.",
+      "amen": "Ámen.",
+      "audibleTailHeld": false
+    },
+    {
+      "path": "review/i18n/007j6b3/pt-post-ascension-review.json",
+      "pointer": "/records/6/conclusion",
+      "id": null,
+      "role": null,
+      "status": null,
+      "class": "CONCLUSION",
+      "macro": "$Per Dominum",
+      "pt": "Por Nosso Senhor Jesus Cristo, vosso Filho, que convosco vive e reina na unidade do Espírito Santo, Deus, por todos os séculos dos séculos.",
+      "amen": "Ámen.",
+      "audibleTailHeld": true
+    },
+    {
+      "path": "review/i18n/007j6b3/pt-post-ascension-review.json",
+      "pointer": "/records/8/conclusion",
+      "id": null,
+      "role": null,
+      "status": null,
+      "class": "CONCLUSION",
+      "macro": "$Per Dominum",
+      "pt": "Por Nosso Senhor Jesus Cristo, vosso Filho, que convosco vive e reina na unidade do Espírito Santo, Deus, por todos os séculos dos séculos.",
+      "amen": "Ámen.",
+      "audibleTailHeld": false
+    },
+    {
+      "path": "review/i18n/007j6c1/pt-pentecost-vigil-review.json",
+      "pointer": "/records/1/conclusion",
+      "id": null,
+      "role": null,
+      "status": null,
+      "class": "CONCLUSION",
+      "macro": "$Per Dominum eiusdem",
+      "pt": "Por Nosso Senhor Jesus Cristo, vosso Filho, que convosco vive e reina na unidade do mesmo Espírito Santo, Deus, por todos os séculos dos séculos.",
+      "amen": "Ámen.",
+      "audibleTailHeld": false
+    },
+    {
+      "path": "review/i18n/007j6c1/pt-pentecost-vigil-review.json",
+      "pointer": "/records/6/conclusion",
+      "id": null,
+      "role": null,
+      "status": null,
+      "class": "CONCLUSION",
+      "macro": "$Per Dominum eiusdem.",
+      "pt": "Por Nosso Senhor Jesus Cristo, vosso Filho, que convosco vive e reina na unidade do mesmo Espírito Santo, Deus, por todos os séculos dos séculos.",
+      "amen": "Ámen.",
+      "audibleTailHeld": true
+    },
+    {
+      "path": "review/i18n/007j6c1/pt-pentecost-vigil-review.json",
+      "pointer": "/records/8/conclusion",
+      "id": null,
+      "role": null,
+      "status": null,
+      "class": "CONCLUSION",
+      "macro": "$Per Dominum eiusdem",
+      "pt": "Por Nosso Senhor Jesus Cristo, vosso Filho, que convosco vive e reina na unidade do mesmo Espírito Santo, Deus, por todos os séculos dos séculos.",
+      "amen": "Ámen.",
+      "audibleTailHeld": false
+    },
+    {
+      "path": "review/i18n/007j6c2a/pt-pentecost-octave-first-review.json",
+      "pointer": "/days/0/records/1/conclusion",
+      "id": null,
+      "role": null,
+      "status": null,
+      "class": "CONCLUSION",
+      "macro": "$Per Dominum eiusdem",
+      "pt": "Por Nosso Senhor Jesus Cristo, vosso Filho, que convosco vive e reina na unidade do mesmo Espírito Santo, Deus, por todos os séculos dos séculos.",
+      "amen": "Ámen.",
+      "audibleTailHeld": null
+    },
+    {
+      "path": "review/i18n/007j6c2a/pt-pentecost-octave-first-review.json",
+      "pointer": "/days/0/records/6/conclusion",
+      "id": null,
+      "role": null,
+      "status": null,
+      "class": "CONCLUSION",
+      "macro": "$Per Dominum eiusdem",
+      "pt": "Por Nosso Senhor Jesus Cristo, vosso Filho, que convosco vive e reina na unidade do mesmo Espírito Santo, Deus, por todos os séculos dos séculos.",
+      "amen": "Ámen.",
+      "audibleTailHeld": null
+    },
+    {
+      "path": "review/i18n/007j6c2a/pt-pentecost-octave-first-review.json",
+      "pointer": "/days/0/records/8/conclusion",
+      "id": null,
+      "role": null,
+      "status": null,
+      "class": "CONCLUSION",
+      "macro": "$Per Dominum eiusdem",
+      "pt": "Por Nosso Senhor Jesus Cristo, vosso Filho, que convosco vive e reina na unidade do mesmo Espírito Santo, Deus, por todos os séculos dos séculos.",
+      "amen": "Ámen.",
+      "audibleTailHeld": null
+    },
+    {
+      "path": "review/i18n/007j6c2a/pt-pentecost-octave-first-review.json",
+      "pointer": "/days/1/records/1/conclusion",
+      "id": null,
+      "role": null,
+      "status": null,
+      "class": "CONCLUSION",
+      "macro": "$Per Dominum eiusdem",
+      "pt": "Por Nosso Senhor Jesus Cristo, vosso Filho, que convosco vive e reina na unidade do mesmo Espírito Santo, Deus, por todos os séculos dos séculos.",
+      "amen": "Ámen.",
+      "audibleTailHeld": null
+    },
+    {
+      "path": "review/i18n/007j6c2a/pt-pentecost-octave-first-review.json",
+      "pointer": "/days/1/records/6/conclusion",
+      "id": null,
+      "role": null,
+      "status": null,
+      "class": "CONCLUSION",
+      "macro": "$Per Dominum.",
+      "pt": "Por Nosso Senhor Jesus Cristo, vosso Filho, que convosco vive e reina na unidade do Espírito Santo, Deus, por todos os séculos dos séculos.",
+      "amen": "Ámen.",
+      "audibleTailHeld": null
+    },
+    {
+      "path": "review/i18n/007j6c2a/pt-pentecost-octave-first-review.json",
+      "pointer": "/days/1/records/8/conclusion",
+      "id": null,
+      "role": null,
+      "status": null,
+      "class": "CONCLUSION",
+      "macro": "$Per Dominum",
+      "pt": "Por Nosso Senhor Jesus Cristo, vosso Filho, que convosco vive e reina na unidade do Espírito Santo, Deus, por todos os séculos dos séculos.",
+      "amen": "Ámen.",
+      "audibleTailHeld": null
+    },
+    {
+      "path": "review/i18n/007j6c2a/pt-pentecost-octave-first-review.json",
+      "pointer": "/days/2/records/1/conclusion",
+      "id": null,
+      "role": null,
+      "status": null,
+      "class": "CONCLUSION",
+      "macro": "$Per Dominum eiusdem",
+      "pt": "Por Nosso Senhor Jesus Cristo, vosso Filho, que convosco vive e reina na unidade do mesmo Espírito Santo, Deus, por todos os séculos dos séculos.",
+      "amen": "Ámen.",
+      "audibleTailHeld": null
+    },
+    {
+      "path": "review/i18n/007j6c2a/pt-pentecost-octave-first-review.json",
+      "pointer": "/days/2/records/6/conclusion",
+      "id": null,
+      "role": null,
+      "status": null,
+      "class": "CONCLUSION",
+      "macro": "$Per Dominum",
+      "pt": "Por Nosso Senhor Jesus Cristo, vosso Filho, que convosco vive e reina na unidade do Espírito Santo, Deus, por todos os séculos dos séculos.",
+      "amen": "Ámen.",
+      "audibleTailHeld": null
+    },
+    {
+      "path": "review/i18n/007j6c2a/pt-pentecost-octave-first-review.json",
+      "pointer": "/days/2/records/8/conclusion",
+      "id": null,
+      "role": null,
+      "status": null,
+      "class": "CONCLUSION",
+      "macro": "$Per Dominum eiusdem",
+      "pt": "Por Nosso Senhor Jesus Cristo, vosso Filho, que convosco vive e reina na unidade do mesmo Espírito Santo, Deus, por todos os séculos dos séculos.",
+      "amen": "Ámen.",
+      "audibleTailHeld": null
+    },
+    {
+      "path": "review/i18n/007j6c2a/pt-pentecost-octave-first-review.json",
+      "pointer": "/days/3/records/1/conclusion",
+      "id": null,
+      "role": null,
+      "status": null,
+      "class": "CONCLUSION",
+      "macro": "$Per Dominum eiusdem",
+      "pt": "Por Nosso Senhor Jesus Cristo, vosso Filho, que convosco vive e reina na unidade do mesmo Espírito Santo, Deus, por todos os séculos dos séculos.",
+      "amen": "Ámen.",
+      "audibleTailHeld": null
+    },
+    {
+      "path": "review/i18n/007j6c2a/pt-pentecost-octave-first-review.json",
+      "pointer": "/days/3/records/6/conclusion",
+      "id": null,
+      "role": null,
+      "status": null,
+      "class": "CONCLUSION",
+      "macro": "$Per Dominum eiusdem",
+      "pt": "Por Nosso Senhor Jesus Cristo, vosso Filho, que convosco vive e reina na unidade do mesmo Espírito Santo, Deus, por todos os séculos dos séculos.",
+      "amen": "Ámen.",
+      "audibleTailHeld": null
+    },
+    {
+      "path": "review/i18n/007j6c2a/pt-pentecost-octave-first-review.json",
+      "pointer": "/days/3/records/8/conclusion",
+      "id": null,
+      "role": null,
+      "status": null,
+      "class": "CONCLUSION",
+      "macro": "$Per Dominum eiusdem",
+      "pt": "Por Nosso Senhor Jesus Cristo, vosso Filho, que convosco vive e reina na unidade do mesmo Espírito Santo, Deus, por todos os séculos dos séculos.",
+      "amen": "Ámen.",
+      "audibleTailHeld": null
+    },
+    {
+      "path": "review/i18n/007j6c2b/pt-pentecost-ember-wed-fri-review.json",
+      "pointer": "/days/0/records/1/conclusion",
+      "id": null,
+      "role": null,
+      "status": null,
+      "class": "CONCLUSION",
+      "macro": "$Per Dominum eiusdem",
+      "pt": "Por Nosso Senhor Jesus Cristo, vosso Filho, que convosco vive e reina na unidade do mesmo Espírito Santo, Deus, por todos os séculos dos séculos.",
+      "amen": "Ámen.",
+      "audibleTailHeld": false
+    },
+    {
+      "path": "review/i18n/007j6c2b/pt-pentecost-ember-wed-fri-review.json",
+      "pointer": "/days/0/records/4/conclusion",
+      "id": null,
+      "role": null,
+      "status": null,
+      "class": "CONCLUSION",
+      "macro": "$Qui tecum eiusdem",
+      "pt": "Que convosco vive e reina na unidade do mesmo Espírito Santo, Deus, por todos os séculos dos séculos.",
+      "amen": "Ámen.",
+      "audibleTailHeld": false
+    },
+    {
+      "path": "review/i18n/007j6c2b/pt-pentecost-ember-wed-fri-review.json",
+      "pointer": "/days/0/records/9/conclusion",
+      "id": null,
+      "role": null,
+      "status": null,
+      "class": "CONCLUSION",
+      "macro": "$Per Dominum.",
+      "pt": "Por Nosso Senhor Jesus Cristo, vosso Filho, que convosco vive e reina na unidade do Espírito Santo, Deus, por todos os séculos dos séculos.",
+      "amen": "Ámen.",
+      "audibleTailHeld": true
+    },
+    {
+      "path": "review/i18n/007j6c2b/pt-pentecost-ember-wed-fri-review.json",
+      "pointer": "/days/0/records/11/conclusion",
+      "id": null,
+      "role": null,
+      "status": null,
+      "class": "CONCLUSION",
+      "macro": "$Per Dominum.",
+      "pt": "Por Nosso Senhor Jesus Cristo, vosso Filho, que convosco vive e reina na unidade do Espírito Santo, Deus, por todos os séculos dos séculos.",
+      "amen": "Ámen.",
+      "audibleTailHeld": false
+    },
+    {
+      "path": "review/i18n/007j6c2b/pt-pentecost-ember-wed-fri-review.json",
+      "pointer": "/days/1/records/1/conclusion",
+      "id": null,
+      "role": null,
+      "status": null,
+      "class": "CONCLUSION",
+      "macro": "$Per Dominum eiusdem",
+      "pt": "Por Nosso Senhor Jesus Cristo, vosso Filho, que convosco vive e reina na unidade do mesmo Espírito Santo, Deus, por todos os séculos dos séculos.",
+      "amen": "Ámen.",
+      "audibleTailHeld": false
+    },
+    {
+      "path": "review/i18n/007j6c2b/pt-pentecost-ember-wed-fri-review.json",
+      "pointer": "/days/1/records/6/conclusion",
+      "id": null,
+      "role": null,
+      "status": null,
+      "class": "CONCLUSION",
+      "macro": "$Per Dominum eiusdem",
+      "pt": "Por Nosso Senhor Jesus Cristo, vosso Filho, que convosco vive e reina na unidade do mesmo Espírito Santo, Deus, por todos os séculos dos séculos.",
+      "amen": "Ámen.",
+      "audibleTailHeld": true
+    },
+    {
+      "path": "review/i18n/007j6c2b/pt-pentecost-ember-wed-fri-review.json",
+      "pointer": "/days/1/records/8/conclusion",
+      "id": null,
+      "role": null,
+      "status": null,
+      "class": "CONCLUSION",
+      "macro": "$Qui vivis",
+      "pt": "Vós que viveis e reinais com Deus Pai na unidade do Espírito Santo, Deus, por todos os séculos dos séculos.",
+      "amen": "Ámen.",
+      "audibleTailHeld": false
+    },
+    {
+      "path": "review/i18n/007j6c2c/pt-pentecost-ember-saturday-review.json",
+      "pointer": "/records/1/conclusion",
+      "id": null,
+      "role": null,
+      "status": null,
+      "class": "CONCLUSION",
+      "macro": "$Per Dominum eiusdem",
+      "pt": "Por Nosso Senhor Jesus Cristo, vosso Filho, que convosco vive e reina na unidade do mesmo Espírito Santo, Deus, por todos os séculos dos séculos.",
+      "amen": "Ámen.",
+      "audibleTailHeld": false
+    },
+    {
+      "path": "review/i18n/007j6c2c/pt-pentecost-ember-saturday-review.json",
+      "pointer": "/records/4/conclusion",
+      "id": null,
+      "role": null,
+      "status": null,
+      "class": "CONCLUSION",
+      "macro": "$Qui tecum eiusdem",
+      "pt": "Que convosco vive e reina na unidade do mesmo Espírito Santo, Deus, por todos os séculos dos séculos.",
+      "amen": "Ámen.",
+      "audibleTailHeld": false
+    },
+    {
+      "path": "review/i18n/007j6c2c/pt-pentecost-ember-saturday-review.json",
+      "pointer": "/records/7/conclusion",
+      "id": null,
+      "role": null,
+      "status": null,
+      "class": "CONCLUSION",
+      "macro": "$Per Dominum",
+      "pt": "Por Nosso Senhor Jesus Cristo, vosso Filho, que convosco vive e reina na unidade do Espírito Santo, Deus, por todos os séculos dos séculos.",
+      "amen": "Ámen.",
+      "audibleTailHeld": false
+    },
+    {
+      "path": "review/i18n/007j6c2c/pt-pentecost-ember-saturday-review.json",
+      "pointer": "/records/10/conclusion",
+      "id": null,
+      "role": null,
+      "status": null,
+      "class": "CONCLUSION",
+      "macro": "$Per Dominum",
+      "pt": "Por Nosso Senhor Jesus Cristo, vosso Filho, que convosco vive e reina na unidade do Espírito Santo, Deus, por todos os séculos dos séculos.",
+      "amen": "Ámen.",
+      "audibleTailHeld": false
+    },
+    {
+      "path": "review/i18n/007j6c2c/pt-pentecost-ember-saturday-review.json",
+      "pointer": "/records/13/conclusion",
+      "id": null,
+      "role": null,
+      "status": null,
+      "class": "CONCLUSION",
+      "macro": "$Per Dominum.",
+      "pt": "Por Nosso Senhor Jesus Cristo, vosso Filho, que convosco vive e reina na unidade do Espírito Santo, Deus, por todos os séculos dos séculos.",
+      "amen": "Ámen.",
+      "audibleTailHeld": false
+    },
+    {
+      "path": "review/i18n/007j6c2c/pt-pentecost-ember-saturday-review.json",
+      "pointer": "/records/16/conclusion",
+      "id": null,
+      "role": null,
+      "status": null,
+      "class": "CONCLUSION",
+      "macro": "$Per Dominum.",
+      "pt": "Por Nosso Senhor Jesus Cristo, vosso Filho, que convosco vive e reina na unidade do Espírito Santo, Deus, por todos os séculos dos séculos.",
+      "amen": "Ámen.",
+      "audibleTailHeld": false
+    },
+    {
+      "path": "review/i18n/007j6c2c/pt-pentecost-ember-saturday-review.json",
+      "pointer": "/records/21/conclusion",
+      "id": null,
+      "role": null,
+      "status": null,
+      "class": "CONCLUSION",
+      "macro": "$Per Dominum.",
+      "pt": "Por Nosso Senhor Jesus Cristo, vosso Filho, que convosco vive e reina na unidade do Espírito Santo, Deus, por todos os séculos dos séculos.",
+      "amen": "Ámen.",
+      "audibleTailHeld": true
+    },
+    {
+      "path": "review/i18n/007j6c2c/pt-pentecost-ember-saturday-review.json",
+      "pointer": "/records/23/conclusion",
+      "id": null,
+      "role": null,
+      "status": null,
+      "class": "CONCLUSION",
+      "macro": "$Per Dominum.",
+      "pt": "Por Nosso Senhor Jesus Cristo, vosso Filho, que convosco vive e reina na unidade do Espírito Santo, Deus, por todos os séculos dos séculos.",
+      "amen": "Ámen.",
+      "audibleTailHeld": false
+    },
+    {
+      "path": "review/i18n/007j7a1/pt-trinity-sunday-review.json",
+      "pointer": "/records/1/conclusion",
+      "id": null,
+      "role": null,
+      "status": null,
+      "class": "CONCLUSION",
+      "macro": "$Per Dominum",
+      "pt": "Por Nosso Senhor Jesus Cristo, vosso Filho, que convosco vive e reina na unidade do Espírito Santo, Deus, por todos os séculos dos séculos.",
+      "amen": "Ámen.",
+      "audibleTailHeld": false
+    },
+    {
+      "path": "review/i18n/007j7a1/pt-trinity-sunday-review.json",
+      "pointer": "/records/6/conclusion",
+      "id": null,
+      "role": null,
+      "status": null,
+      "class": "CONCLUSION",
+      "macro": "$Per Dominum",
+      "pt": "Por Nosso Senhor Jesus Cristo, vosso Filho, que convosco vive e reina na unidade do Espírito Santo, Deus, por todos os séculos dos séculos.",
+      "amen": "Ámen.",
+      "audibleTailHeld": true
+    },
+    {
+      "path": "review/i18n/007j7a1/pt-trinity-sunday-review.json",
+      "pointer": "/records/8/conclusion",
+      "id": null,
+      "role": null,
+      "status": null,
+      "class": "CONCLUSION",
+      "macro": "$Per Dominum",
+      "pt": "Por Nosso Senhor Jesus Cristo, vosso Filho, que convosco vive e reina na unidade do Espírito Santo, Deus, por todos os séculos dos séculos.",
+      "amen": "Ámen.",
+      "audibleTailHeld": false
+    },
+    {
+      "path": "review/i18n/007j7a2a/pt-corpus-christi-mass-review.json",
+      "pointer": "/records/1/conclusion",
+      "id": null,
+      "role": null,
+      "status": null,
+      "class": "CONCLUSION",
+      "macro": "$Qui vivis",
+      "pt": "Vós que viveis e reinais com Deus Pai na unidade do Espírito Santo, Deus, por todos os séculos dos séculos.",
+      "amen": "Ámen.",
+      "audibleTailHeld": false
+    },
+    {
+      "path": "review/i18n/007j7a2a/pt-corpus-christi-mass-review.json",
+      "pointer": "/records/6/conclusion",
+      "id": null,
+      "role": null,
+      "status": null,
+      "class": "CONCLUSION",
+      "macro": "$Per Dominum",
+      "pt": "Por Nosso Senhor Jesus Cristo, vosso Filho, que convosco vive e reina na unidade do Espírito Santo, Deus, por todos os séculos dos séculos.",
+      "amen": "Ámen.",
+      "audibleTailHeld": true
+    },
+    {
+      "path": "review/i18n/007j7a2a/pt-corpus-christi-mass-review.json",
+      "pointer": "/records/8/conclusion",
+      "id": null,
+      "role": null,
+      "status": null,
+      "class": "CONCLUSION",
+      "macro": "$Qui vivis",
+      "pt": "Vós que viveis e reinais com Deus Pai na unidade do Espírito Santo, Deus, por todos os séculos dos séculos.",
+      "amen": "Ámen.",
+      "audibleTailHeld": false
+    },
+    {
+      "path": "review/i18n/007j7a3/pt-sacred-heart-review.json",
+      "pointer": "/records/1/conclusion",
+      "id": null,
+      "role": null,
+      "status": null,
+      "class": "CONCLUSION",
+      "macro": "$Per eumdem",
+      "pt": "Pelo mesmo Nosso Senhor Jesus Cristo, vosso Filho, que convosco vive e reina na unidade do Espírito Santo, Deus, por todos os séculos dos séculos.",
+      "amen": "Ámen.",
+      "audibleTailHeld": false
+    },
+    {
+      "path": "review/i18n/007j7a3/pt-sacred-heart-review.json",
+      "pointer": "/records/6/conclusion",
+      "id": null,
+      "role": null,
+      "status": null,
+      "class": "CONCLUSION",
+      "macro": "$Per eumdem",
+      "pt": "Pelo mesmo Nosso Senhor Jesus Cristo, vosso Filho, que convosco vive e reina na unidade do Espírito Santo, Deus, por todos os séculos dos séculos.",
+      "amen": "Ámen.",
+      "audibleTailHeld": true
+    },
+    {
+      "path": "review/i18n/007j7a3/pt-sacred-heart-review.json",
+      "pointer": "/records/8/conclusion",
+      "id": null,
+      "role": null,
+      "status": null,
+      "class": "CONCLUSION",
+      "macro": "$Qui vivis",
+      "pt": "Vós que viveis e reinais com Deus Pai na unidade do Espírito Santo, Deus, por todos os séculos dos séculos.",
+      "amen": "Ámen.",
+      "audibleTailHeld": false
+    }
+  ],
+  "markup": [
+    {
+      "path": "review/i18n/007j6b3/pt-post-ascension-review.json",
+      "pointer": "/records/5",
+      "id": "Offertorium",
+      "role": null,
+      "status": null,
+      "class": "TEXT"
+    }
+  ],
+  "responseRoles": [
+    {
+      "path": "review/i18n/007j6b2b/pt-rogation-procession-review.json",
+      "pointer": "/litany/0",
+      "id": "ROG.LIT.001",
+      "role": "CANTORS",
+      "status": null,
+      "class": "LITANY_INVOCATION",
+      "responseRole": "SOURCE_UNQUALIFIED",
+      "reason": "NO_SEPARATE_RESPONSE_IN_SOURCE"
+    },
+    {
+      "path": "review/i18n/007j6b2b/pt-rogation-procession-review.json",
+      "pointer": "/litany/1",
+      "id": "ROG.LIT.002",
+      "role": "CANTORS",
+      "status": null,
+      "class": "LITANY_INVOCATION",
+      "responseRole": "SOURCE_UNQUALIFIED",
+      "reason": "NO_SEPARATE_RESPONSE_IN_SOURCE"
+    },
+    {
+      "path": "review/i18n/007j6b2b/pt-rogation-procession-review.json",
+      "pointer": "/litany/2",
+      "id": "ROG.LIT.003",
+      "role": "CANTORS",
+      "status": null,
+      "class": "LITANY_INVOCATION",
+      "responseRole": "SOURCE_UNQUALIFIED",
+      "reason": "NO_SEPARATE_RESPONSE_IN_SOURCE"
+    },
+    {
+      "path": "review/i18n/007j6b2b/pt-rogation-procession-review.json",
+      "pointer": "/litany/114",
+      "id": "ROG.LIT.115",
+      "role": "CANTORS",
+      "status": null,
+      "class": "LITANY_INVOCATION",
+      "responseRole": "SOURCE_UNQUALIFIED",
+      "reason": "NO_SEPARATE_RESPONSE_IN_SOURCE"
+    },
+    {
+      "path": "review/i18n/007j6b2b/pt-rogation-procession-review.json",
+      "pointer": "/litany/115",
+      "id": "ROG.LIT.116",
+      "role": "CANTORS",
+      "status": null,
+      "class": "LITANY_INVOCATION",
+      "responseRole": "SOURCE_UNQUALIFIED",
+      "reason": "NO_SEPARATE_RESPONSE_IN_SOURCE"
+    },
+    {
+      "path": "review/i18n/007j6b2b/pt-rogation-procession-review.json",
+      "pointer": "/litany/116",
+      "id": "ROG.LIT.117",
+      "role": "CANTORS",
+      "status": null,
+      "class": "LITANY_INVOCATION",
+      "responseRole": "SOURCE_UNQUALIFIED",
+      "reason": "NO_SEPARATE_RESPONSE_IN_SOURCE"
+    },
+    {
+      "path": "review/i18n/007j6b2b/pt-rogation-procession-review.json",
+      "pointer": "/litany/117",
+      "id": "ROG.LIT.118",
+      "role": "CANTORS",
+      "status": null,
+      "class": "LITANY_INVOCATION",
+      "responseRole": "SOURCE_UNQUALIFIED",
+      "reason": "NO_SEPARATE_RESPONSE_IN_SOURCE"
+    },
+    {
+      "path": "review/i18n/007j6b2b/pt-rogation-procession-review.json",
+      "pointer": "/litany/118",
+      "id": "ROG.LIT.119",
+      "role": "CANTORS",
+      "status": null,
+      "class": "LITANY_INVOCATION",
+      "responseRole": "SOURCE_UNQUALIFIED",
+      "reason": "NO_SEPARATE_RESPONSE_IN_SOURCE"
+    }
+  ],
+  "sequenceAudit": [
+    {
+      "id": "PENT.SEQ.1",
+      "occurrences": 4,
+      "distinctLatin": 1,
+      "distinctPortuguese": 1
+    },
+    {
+      "id": "PENT.SEQ.2",
+      "occurrences": 4,
+      "distinctLatin": 1,
+      "distinctPortuguese": 1
+    },
+    {
+      "id": "PENT.SEQ.3",
+      "occurrences": 4,
+      "distinctLatin": 1,
+      "distinctPortuguese": 1
+    },
+    {
+      "id": "PENT.SEQ.4",
+      "occurrences": 4,
+      "distinctLatin": 1,
+      "distinctPortuguese": 1
+    },
+    {
+      "id": "PENT.SEQ.5",
+      "occurrences": 4,
+      "distinctLatin": 1,
+      "distinctPortuguese": 1
+    },
+    {
+      "id": "PENT.SEQ.6",
+      "occurrences": 4,
+      "distinctLatin": 1,
+      "distinctPortuguese": 1
+    },
+    {
+      "id": "PENT.SEQ.7",
+      "occurrences": 4,
+      "distinctLatin": 1,
+      "distinctPortuguese": 1
+    },
+    {
+      "id": "PENT.SEQ.8",
+      "occurrences": 4,
+      "distinctLatin": 1,
+      "distinctPortuguese": 1
+    },
+    {
+      "id": "PENT.SEQ.9",
+      "occurrences": 4,
+      "distinctLatin": 1,
+      "distinctPortuguese": 1
+    },
+    {
+      "id": "PENT.SEQ.10",
+      "occurrences": 4,
+      "distinctLatin": 2,
+      "distinctPortuguese": 2
+    },
+    {
+      "id": "CC.SEQ.01",
+      "occurrences": 1,
+      "distinctLatin": 1,
+      "distinctPortuguese": 1
+    },
+    {
+      "id": "CC.SEQ.02",
+      "occurrences": 1,
+      "distinctLatin": 1,
+      "distinctPortuguese": 1
+    },
+    {
+      "id": "CC.SEQ.03",
+      "occurrences": 1,
+      "distinctLatin": 1,
+      "distinctPortuguese": 1
+    },
+    {
+      "id": "CC.SEQ.04",
+      "occurrences": 1,
+      "distinctLatin": 1,
+      "distinctPortuguese": 1
+    },
+    {
+      "id": "CC.SEQ.05",
+      "occurrences": 1,
+      "distinctLatin": 1,
+      "distinctPortuguese": 1
+    },
+    {
+      "id": "CC.SEQ.06",
+      "occurrences": 1,
+      "distinctLatin": 1,
+      "distinctPortuguese": 1
+    },
+    {
+      "id": "CC.SEQ.07",
+      "occurrences": 1,
+      "distinctLatin": 1,
+      "distinctPortuguese": 1
+    },
+    {
+      "id": "CC.SEQ.08",
+      "occurrences": 1,
+      "distinctLatin": 1,
+      "distinctPortuguese": 1
+    },
+    {
+      "id": "CC.SEQ.09",
+      "occurrences": 1,
+      "distinctLatin": 1,
+      "distinctPortuguese": 1
+    },
+    {
+      "id": "CC.SEQ.10",
+      "occurrences": 1,
+      "distinctLatin": 1,
+      "distinctPortuguese": 1
+    },
+    {
+      "id": "CC.SEQ.11",
+      "occurrences": 1,
+      "distinctLatin": 1,
+      "distinctPortuguese": 1
+    },
+    {
+      "id": "CC.SEQ.12",
+      "occurrences": 1,
+      "distinctLatin": 1,
+      "distinctPortuguese": 1
+    },
+    {
+      "id": "CC.SEQ.13",
+      "occurrences": 1,
+      "distinctLatin": 1,
+      "distinctPortuguese": 1
+    },
+    {
+      "id": "CC.SEQ.14",
+      "occurrences": 1,
+      "distinctLatin": 1,
+      "distinctPortuguese": 1
+    },
+    {
+      "id": "CC.SEQ.15",
+      "occurrences": 1,
+      "distinctLatin": 1,
+      "distinctPortuguese": 1
+    },
+    {
+      "id": "CC.SEQ.16",
+      "occurrences": 1,
+      "distinctLatin": 1,
+      "distinctPortuguese": 1
+    },
+    {
+      "id": "CC.SEQ.17",
+      "occurrences": 1,
+      "distinctLatin": 1,
+      "distinctPortuguese": 1
+    },
+    {
+      "id": "CC.SEQ.18",
+      "occurrences": 1,
+      "distinctLatin": 1,
+      "distinctPortuguese": 1
+    },
+    {
+      "id": "CC.SEQ.19",
+      "occurrences": 1,
+      "distinctLatin": 1,
+      "distinctPortuguese": 1
+    },
+    {
+      "id": "CC.SEQ.20",
+      "occurrences": 1,
+      "distinctLatin": 1,
+      "distinctPortuguese": 1
+    },
+    {
+      "id": "CC.SEQ.21",
+      "occurrences": 1,
+      "distinctLatin": 1,
+      "distinctPortuguese": 1
+    },
+    {
+      "id": "CC.SEQ.22",
+      "occurrences": 1,
+      "distinctLatin": 1,
+      "distinctPortuguese": 1
+    },
+    {
+      "id": "CC.SEQ.23",
+      "occurrences": 1,
+      "distinctLatin": 1,
+      "distinctPortuguese": 1
+    },
+    {
+      "id": "CC.SEQ.24",
+      "occurrences": 1,
+      "distinctLatin": 1,
+      "distinctPortuguese": 1
+    },
+    {
+      "id": "CC.ALT.ECCE.1",
+      "occurrences": 1,
+      "distinctLatin": 1,
+      "distinctPortuguese": 1
+    },
+    {
+      "id": "CC.ALT.ECCE.2",
+      "occurrences": 1,
+      "distinctLatin": 1,
+      "distinctPortuguese": 1
+    },
+    {
+      "id": "CC.ALT.ECCE.3",
+      "occurrences": 1,
+      "distinctLatin": 1,
+      "distinctPortuguese": 1
+    },
+    {
+      "id": "CC.ALT.ECCE.4",
+      "occurrences": 1,
+      "distinctLatin": 1,
+      "distinctPortuguese": 1
+    }
+  ],
+  "policy": [
+    "Only explicit schema adapters; exact NFC and whitespace normalization by class; no runtime binding.",
+    "Preserve long and short Ember Saturday applicability; no resolution of disputed Alleluia.",
+    "Historical octaves and obsolete commemorations remain excluded evidence.",
+    "Litany response roles remain separate from invocations; no inferred response.",
+    "Optional title-only hymns are not executable."
+  ]
+}
