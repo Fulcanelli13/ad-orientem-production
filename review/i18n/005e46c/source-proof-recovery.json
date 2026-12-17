@@ -1,0 +1,1133 @@
+{
+  "schema": "AO_ES_E46C_SOURCE_PROOF_RECOVERY_V1",
+  "productionApproved": false,
+  "releaseAuthorized": false,
+  "runtimeAllowed": false,
+  "inputs": {
+    "corpus": "0e11bacde704fa7ba25bdc7ae98da698d03d0596",
+    "nativeValidator": "c50de3d0ddbf262e3abae5b448f977ffdbc1770a",
+    "calendarEvidence": "3d9b0bc602d2298e227c06145fe8d2ec968ab52c",
+    "scriptureRegister": "b8f3fe9b627bc33ce74d25fd99220d379b8bf229"
+  },
+  "pinnedSourceRevision": "126a07f91ede04664108abb6fb20ace3f4de14b9",
+  "sourceWitnesses": {
+    "la": {
+      "path": "web/www/missa/Latin/Tempora/Pent23-0.txt",
+      "blob": "469c4a2799dc76d814731250361cd6d1a831ffc6",
+      "rows": [
+        "!Ps 43:8-9",
+        "Liberásti nos, Dómine, ex affligéntibus nos: et eos, qui nos odérunt, confudísti.",
+        "V. In Deo laudábimur tota die, et in nómine tuo confitébimur in sǽcula. Allelúja, allelúja.",
+        "!Ps 129:1-2",
+        "De profúndis clamávi ad te, Dómine: Dómine, exáudi oratiónem meam. Allelúja."
+      ]
+    },
+    "en": {
+      "path": "web/www/missa/English/Tempora/Pent23-0.txt",
+      "blob": "37bb15ddb895898fe895951ecb9e8b69c3ef4522",
+      "rows": [
+        "!Ps 43:8-9",
+        "You saved us, O Lord, from our foes, and those who hated us You put to shame.",
+        "V. In God we gloried day by day; Your name we praised always. Alleluia, alleluia.",
+        "!Ps 129:1-2",
+        "Out of the depths I have cried to thee, O Lord: Lord, hear my prayer.",
+        "Alleluia."
+      ]
+    },
+    "fr": {
+      "path": "web/www/missa/Francais/Tempora/Pent23-0.txt",
+      "blob": "7085eb20fadc4e2add2893556a8f389908d57187",
+      "rows": [
+        "!Ps 43:8-9",
+        "Vous nous avez délivrés, Seigneur, de ceux qui nous affligeaient, et vous avez couvert de honte ceux qui nous haïssaient.",
+        "V. En Dieu nous nous glorifierons tout le jour, célébrant votre Nom à jamais. Alléluia, alléluia.",
+        "!Ps 129:1-2",
+        "Des profondeurs je crie vers vous, Seigneur ; Seigneur, exaucez ma prière. Alléluia."
+      ]
+    }
+  },
+  "proofs": [
+    {
+      "date": "2026-11-08",
+      "form": "LOW",
+      "key": "PentEpi5-0",
+      "nativeBlob": "379cffd393973c1b4fb75a549025be04c9038354",
+      "donorPath": "Tempora/Pent23-0",
+      "proof": {
+        "status": "SOURCE_VERIFIED_EXACT",
+        "sourceMode": "INTRA_SECTION_TRILINGUAL_BOUNDARY",
+        "sourcePath": "Tempora/Epi5-0",
+        "sourceOrder": [
+          "Graduale#GRADUAL",
+          "Graduale#ALLELUIA"
+        ],
+        "aggregateVerifiedLanguages": [
+          "la",
+          "en",
+          "fr"
+        ],
+        "parts": [
+          {
+            "kind": "GRADUAL",
+            "sourceSectionId": "Graduale#GRADUAL",
+            "sourceRef": "Tempora/Epi5-0:Graduale#GRADUAL",
+            "lat": "Ps 43:8-9\nLiberásti nos, Dómine, ex affligéntibus nos: et eos, qui nos odérunt, confudísti.\n℣. In Deo laudábimur tota die, et in nómine tuo confitébimur in sǽcula.",
+            "en": "Ps 43:8-9\nYou saved us, O Lord, from our foes, and those who hated us You put to shame.\n℣. In God we gloried day by day; Your name we praised always.",
+            "fr": "Ps 43:8-9\nVous nous avez délivrés, Seigneur, de ceux qui nous affligeaient, et vous avez couvert de honte ceux qui nous haïssaient.\n℣. En Dieu nous nous glorifierons tout le jour, célébrant votre Nom à jamais."
+          },
+          {
+            "kind": "ALLELUIA",
+            "sourceSectionId": "Graduale#ALLELUIA",
+            "sourceRef": "Tempora/Epi5-0:Graduale#ALLELUIA",
+            "lat": "Allelúja, allelúja.\nPs 129:1-2\nDe profúndis clamávi ad te, Dómine: Dómine, exáudi oratiónem meam. Allelúja.",
+            "en": "Alleluia, alleluia.\nPs 129:1-2\nOut of the depths I have cried to thee, O Lord: Lord, hear my prayer.\nAlleluia.",
+            "fr": "Alléluia, alléluia.\nPs 129:1-2\nDes profondeurs je crie vers vous, Seigneur ; Seigneur, exaucez ma prière. Alléluia."
+          }
+        ]
+      },
+      "spanishParts": [
+        {
+          "semanticId": "PentEpi5-0/GRADUAL/gradual",
+          "es": "Sal 43:8-9\nNos libraste, Señor, de quienes nos afligían, y confundiste a quienes nos odiaban.\n℣. En Dios nos gloriaremos todo el día y alabaremos tu nombre por los siglos."
+        },
+        {
+          "semanticId": "PentEpi5-0/ALLELUIA/alleluia",
+          "es": "Aleluya, aleluya.\nSal 129:1-2\n℣. Desde lo profundo clamé a ti, Señor; Señor, escucha mi oración. Aleluya."
+        }
+      ],
+      "runtimeAllowed": false,
+      "status": "NATIVE_VALIDATOR_PASSED_ON_RETAINED_SNAPSHOT_WITH_PINNED_DONOR"
+    },
+    {
+      "date": "2026-11-08",
+      "form": "SUNG",
+      "key": "PentEpi5-0",
+      "nativeBlob": "379cffd393973c1b4fb75a549025be04c9038354",
+      "donorPath": "Tempora/Pent23-0",
+      "proof": {
+        "status": "SOURCE_VERIFIED_EXACT",
+        "sourceMode": "INTRA_SECTION_TRILINGUAL_BOUNDARY",
+        "sourcePath": "Tempora/Epi5-0",
+        "sourceOrder": [
+          "Graduale#GRADUAL",
+          "Graduale#ALLELUIA"
+        ],
+        "aggregateVerifiedLanguages": [
+          "la",
+          "en",
+          "fr"
+        ],
+        "parts": [
+          {
+            "kind": "GRADUAL",
+            "sourceSectionId": "Graduale#GRADUAL",
+            "sourceRef": "Tempora/Epi5-0:Graduale#GRADUAL",
+            "lat": "Ps 43:8-9\nLiberásti nos, Dómine, ex affligéntibus nos: et eos, qui nos odérunt, confudísti.\n℣. In Deo laudábimur tota die, et in nómine tuo confitébimur in sǽcula.",
+            "en": "Ps 43:8-9\nYou saved us, O Lord, from our foes, and those who hated us You put to shame.\n℣. In God we gloried day by day; Your name we praised always.",
+            "fr": "Ps 43:8-9\nVous nous avez délivrés, Seigneur, de ceux qui nous affligeaient, et vous avez couvert de honte ceux qui nous haïssaient.\n℣. En Dieu nous nous glorifierons tout le jour, célébrant votre Nom à jamais."
+          },
+          {
+            "kind": "ALLELUIA",
+            "sourceSectionId": "Graduale#ALLELUIA",
+            "sourceRef": "Tempora/Epi5-0:Graduale#ALLELUIA",
+            "lat": "Allelúja, allelúja.\nPs 129:1-2\nDe profúndis clamávi ad te, Dómine: Dómine, exáudi oratiónem meam. Allelúja.",
+            "en": "Alleluia, alleluia.\nPs 129:1-2\nOut of the depths I have cried to thee, O Lord: Lord, hear my prayer.\nAlleluia.",
+            "fr": "Alléluia, alléluia.\nPs 129:1-2\nDes profondeurs je crie vers vous, Seigneur ; Seigneur, exaucez ma prière. Alléluia."
+          }
+        ]
+      },
+      "spanishParts": [
+        {
+          "semanticId": "PentEpi5-0/GRADUAL/gradual",
+          "es": "Sal 43:8-9\nNos libraste, Señor, de quienes nos afligían, y confundiste a quienes nos odiaban.\n℣. En Dios nos gloriaremos todo el día y alabaremos tu nombre por los siglos."
+        },
+        {
+          "semanticId": "PentEpi5-0/ALLELUIA/alleluia",
+          "es": "Aleluya, aleluya.\nSal 129:1-2\n℣. Desde lo profundo clamé a ti, Señor; Señor, escucha mi oración. Aleluya."
+        }
+      ],
+      "runtimeAllowed": false,
+      "status": "NATIVE_VALIDATOR_PASSED_ON_RETAINED_SNAPSHOT_WITH_PINNED_DONOR"
+    },
+    {
+      "date": "2026-11-15",
+      "form": "LOW",
+      "key": "PentEpi6-0",
+      "nativeBlob": "aea472e854a4406402b1eb9f7c9cb839f7cb16aa",
+      "donorPath": "Tempora/Pent23-0",
+      "proof": {
+        "status": "SOURCE_VERIFIED_EXACT",
+        "sourceMode": "INTRA_SECTION_TRILINGUAL_BOUNDARY",
+        "sourcePath": "Tempora/Epi6-0",
+        "sourceOrder": [
+          "Graduale#GRADUAL",
+          "Graduale#ALLELUIA"
+        ],
+        "aggregateVerifiedLanguages": [
+          "la",
+          "en",
+          "fr"
+        ],
+        "parts": [
+          {
+            "kind": "GRADUAL",
+            "sourceSectionId": "Graduale#GRADUAL",
+            "sourceRef": "Tempora/Epi6-0:Graduale#GRADUAL",
+            "lat": "Ps 43:8-9\nLiberásti nos, Dómine, ex affligéntibus nos: et eos, qui nos odérunt, confudísti.\n℣. In Deo laudábimur tota die, et in nómine tuo confitébimur in sǽcula.",
+            "en": "Ps 43:8-9\nYou saved us, O Lord, from our foes, and those who hated us You put to shame.\n℣. In God we gloried day by day; Your name we praised always.",
+            "fr": "Ps 43:8-9\nVous nous avez délivrés, Seigneur, de ceux qui nous affligeaient, et vous avez couvert de honte ceux qui nous haïssaient.\n℣. En Dieu nous nous glorifierons tout le jour, célébrant votre Nom à jamais."
+          },
+          {
+            "kind": "ALLELUIA",
+            "sourceSectionId": "Graduale#ALLELUIA",
+            "sourceRef": "Tempora/Epi6-0:Graduale#ALLELUIA",
+            "lat": "Allelúja, allelúja.\nPs 129:1-2\nDe profúndis clamávi ad te, Dómine: Dómine, exáudi oratiónem meam. Allelúja.",
+            "en": "Alleluia, alleluia.\nPs 129:1-2\nOut of the depths I have cried to thee, O Lord: Lord, hear my prayer.\nAlleluia.",
+            "fr": "Alléluia, alléluia.\nPs 129:1-2\nDes profondeurs je crie vers vous, Seigneur ; Seigneur, exaucez ma prière. Alléluia."
+          }
+        ]
+      },
+      "spanishParts": [
+        {
+          "semanticId": "PentEpi6-0/GRADUAL/gradual",
+          "es": "Sal 43:8-9\nNos libraste, Señor, de quienes nos afligían, y confundiste a quienes nos odiaban.\n℣. En Dios nos gloriaremos todo el día y alabaremos tu nombre por los siglos."
+        },
+        {
+          "semanticId": "PentEpi6-0/ALLELUIA/alleluia",
+          "es": "Aleluya, aleluya.\nSal 129:1-2\n℣. Desde lo profundo clamé a ti, Señor; Señor, escucha mi oración. Aleluya."
+        }
+      ],
+      "runtimeAllowed": false,
+      "status": "NATIVE_VALIDATOR_PASSED_ON_RETAINED_SNAPSHOT_WITH_PINNED_DONOR"
+    },
+    {
+      "date": "2026-11-15",
+      "form": "SUNG",
+      "key": "PentEpi6-0",
+      "nativeBlob": "aea472e854a4406402b1eb9f7c9cb839f7cb16aa",
+      "donorPath": "Tempora/Pent23-0",
+      "proof": {
+        "status": "SOURCE_VERIFIED_EXACT",
+        "sourceMode": "INTRA_SECTION_TRILINGUAL_BOUNDARY",
+        "sourcePath": "Tempora/Epi6-0",
+        "sourceOrder": [
+          "Graduale#GRADUAL",
+          "Graduale#ALLELUIA"
+        ],
+        "aggregateVerifiedLanguages": [
+          "la",
+          "en",
+          "fr"
+        ],
+        "parts": [
+          {
+            "kind": "GRADUAL",
+            "sourceSectionId": "Graduale#GRADUAL",
+            "sourceRef": "Tempora/Epi6-0:Graduale#GRADUAL",
+            "lat": "Ps 43:8-9\nLiberásti nos, Dómine, ex affligéntibus nos: et eos, qui nos odérunt, confudísti.\n℣. In Deo laudábimur tota die, et in nómine tuo confitébimur in sǽcula.",
+            "en": "Ps 43:8-9\nYou saved us, O Lord, from our foes, and those who hated us You put to shame.\n℣. In God we gloried day by day; Your name we praised always.",
+            "fr": "Ps 43:8-9\nVous nous avez délivrés, Seigneur, de ceux qui nous affligeaient, et vous avez couvert de honte ceux qui nous haïssaient.\n℣. En Dieu nous nous glorifierons tout le jour, célébrant votre Nom à jamais."
+          },
+          {
+            "kind": "ALLELUIA",
+            "sourceSectionId": "Graduale#ALLELUIA",
+            "sourceRef": "Tempora/Epi6-0:Graduale#ALLELUIA",
+            "lat": "Allelúja, allelúja.\nPs 129:1-2\nDe profúndis clamávi ad te, Dómine: Dómine, exáudi oratiónem meam. Allelúja.",
+            "en": "Alleluia, alleluia.\nPs 129:1-2\nOut of the depths I have cried to thee, O Lord: Lord, hear my prayer.\nAlleluia.",
+            "fr": "Alléluia, alléluia.\nPs 129:1-2\nDes profondeurs je crie vers vous, Seigneur ; Seigneur, exaucez ma prière. Alléluia."
+          }
+        ]
+      },
+      "spanishParts": [
+        {
+          "semanticId": "PentEpi6-0/GRADUAL/gradual",
+          "es": "Sal 43:8-9\nNos libraste, Señor, de quienes nos afligían, y confundiste a quienes nos odiaban.\n℣. En Dios nos gloriaremos todo el día y alabaremos tu nombre por los siglos."
+        },
+        {
+          "semanticId": "PentEpi6-0/ALLELUIA/alleluia",
+          "es": "Aleluya, aleluya.\nSal 129:1-2\n℣. Desde lo profundo clamé a ti, Señor; Señor, escucha mi oración. Aleluya."
+        }
+      ],
+      "runtimeAllowed": false,
+      "status": "NATIVE_VALIDATOR_PASSED_ON_RETAINED_SNAPSHOT_WITH_PINNED_DONOR"
+    },
+    {
+      "date": "2026-11-22",
+      "form": "LOW",
+      "key": "Pent24-0",
+      "nativeBlob": "44f5eb3dda2cf4bc8c92fae6bc3749794020b9a4",
+      "donorPath": "Tempora/Pent23-0",
+      "proof": {
+        "status": "SOURCE_VERIFIED_EXACT",
+        "sourceMode": "INTRA_SECTION_TRILINGUAL_BOUNDARY",
+        "sourcePath": "Tempora/Pent24-0",
+        "sourceOrder": [
+          "Graduale#GRADUAL",
+          "Graduale#ALLELUIA"
+        ],
+        "aggregateVerifiedLanguages": [
+          "la",
+          "en",
+          "fr"
+        ],
+        "parts": [
+          {
+            "kind": "GRADUAL",
+            "sourceSectionId": "Graduale#GRADUAL",
+            "sourceRef": "Tempora/Pent24-0:Graduale#GRADUAL",
+            "lat": "Ps 43:8-9\nLiberásti nos, Dómine, ex affligéntibus nos: et eos, qui nos odérunt, confudísti.\n℣. In Deo laudábimur tota die, et in nómine tuo confitébimur in sǽcula.",
+            "en": "Ps 43:8-9\nYou saved us, O Lord, from our foes, and those who hated us You put to shame.\n℣. In God we gloried day by day; Your name we praised always.",
+            "fr": "Ps 43:8-9\nVous nous avez délivrés, Seigneur, de ceux qui nous affligeaient, et vous avez couvert de honte ceux qui nous haïssaient.\n℣. En Dieu nous nous glorifierons tout le jour, célébrant votre Nom à jamais."
+          },
+          {
+            "kind": "ALLELUIA",
+            "sourceSectionId": "Graduale#ALLELUIA",
+            "sourceRef": "Tempora/Pent24-0:Graduale#ALLELUIA",
+            "lat": "Allelúja, allelúja.\nPs 129:1-2\nDe profúndis clamávi ad te, Dómine: Dómine, exáudi oratiónem meam. Allelúja.",
+            "en": "Alleluia, alleluia.\nPs 129:1-2\nOut of the depths I have cried to thee, O Lord: Lord, hear my prayer.\nAlleluia.",
+            "fr": "Alléluia, alléluia.\nPs 129:1-2\nDes profondeurs je crie vers vous, Seigneur ; Seigneur, exaucez ma prière. Alléluia."
+          }
+        ]
+      },
+      "spanishParts": [
+        {
+          "semanticId": "Pent24-0/GRADUAL/gradual",
+          "es": "Sal 43:8-9\nNos libraste, Señor, de quienes nos afligían, y confundiste a quienes nos odiaban.\n℣. En Dios nos gloriaremos todo el día y alabaremos tu nombre por los siglos."
+        },
+        {
+          "semanticId": "Pent24-0/ALLELUIA/alleluia",
+          "es": "Aleluya, aleluya.\nSal 129:1-2\n℣. Desde lo profundo clamé a ti, Señor; Señor, escucha mi oración. Aleluya."
+        }
+      ],
+      "runtimeAllowed": false,
+      "status": "NATIVE_VALIDATOR_PASSED_ON_RETAINED_SNAPSHOT_WITH_PINNED_DONOR"
+    },
+    {
+      "date": "2026-11-22",
+      "form": "SUNG",
+      "key": "Pent24-0",
+      "nativeBlob": "44f5eb3dda2cf4bc8c92fae6bc3749794020b9a4",
+      "donorPath": "Tempora/Pent23-0",
+      "proof": {
+        "status": "SOURCE_VERIFIED_EXACT",
+        "sourceMode": "INTRA_SECTION_TRILINGUAL_BOUNDARY",
+        "sourcePath": "Tempora/Pent24-0",
+        "sourceOrder": [
+          "Graduale#GRADUAL",
+          "Graduale#ALLELUIA"
+        ],
+        "aggregateVerifiedLanguages": [
+          "la",
+          "en",
+          "fr"
+        ],
+        "parts": [
+          {
+            "kind": "GRADUAL",
+            "sourceSectionId": "Graduale#GRADUAL",
+            "sourceRef": "Tempora/Pent24-0:Graduale#GRADUAL",
+            "lat": "Ps 43:8-9\nLiberásti nos, Dómine, ex affligéntibus nos: et eos, qui nos odérunt, confudísti.\n℣. In Deo laudábimur tota die, et in nómine tuo confitébimur in sǽcula.",
+            "en": "Ps 43:8-9\nYou saved us, O Lord, from our foes, and those who hated us You put to shame.\n℣. In God we gloried day by day; Your name we praised always.",
+            "fr": "Ps 43:8-9\nVous nous avez délivrés, Seigneur, de ceux qui nous affligeaient, et vous avez couvert de honte ceux qui nous haïssaient.\n℣. En Dieu nous nous glorifierons tout le jour, célébrant votre Nom à jamais."
+          },
+          {
+            "kind": "ALLELUIA",
+            "sourceSectionId": "Graduale#ALLELUIA",
+            "sourceRef": "Tempora/Pent24-0:Graduale#ALLELUIA",
+            "lat": "Allelúja, allelúja.\nPs 129:1-2\nDe profúndis clamávi ad te, Dómine: Dómine, exáudi oratiónem meam. Allelúja.",
+            "en": "Alleluia, alleluia.\nPs 129:1-2\nOut of the depths I have cried to thee, O Lord: Lord, hear my prayer.\nAlleluia.",
+            "fr": "Alléluia, alléluia.\nPs 129:1-2\nDes profondeurs je crie vers vous, Seigneur ; Seigneur, exaucez ma prière. Alléluia."
+          }
+        ]
+      },
+      "spanishParts": [
+        {
+          "semanticId": "Pent24-0/GRADUAL/gradual",
+          "es": "Sal 43:8-9\nNos libraste, Señor, de quienes nos afligían, y confundiste a quienes nos odiaban.\n℣. En Dios nos gloriaremos todo el día y alabaremos tu nombre por los siglos."
+        },
+        {
+          "semanticId": "Pent24-0/ALLELUIA/alleluia",
+          "es": "Aleluya, aleluya.\nSal 129:1-2\n℣. Desde lo profundo clamé a ti, Señor; Señor, escucha mi oración. Aleluya."
+        }
+      ],
+      "runtimeAllowed": false,
+      "status": "NATIVE_VALIDATOR_PASSED_ON_RETAINED_SNAPSHOT_WITH_PINNED_DONOR"
+    }
+  ],
+  "observed": [
+    {
+      "date": "2026-06-14",
+      "key": "Pent03-0r",
+      "observed": {
+        "observedPrincipalId": "tempora:Pent03-0r:2:g",
+        "observedProperSourcePath": "Tempora/Pent03-0r",
+        "canonicalCommemorationIds": [],
+        "orationCounts": {
+          "collects": 1,
+          "secrets": 1,
+          "postcommunions": 1
+        },
+        "evidenceRun": "https://github.com/Fulcanelli13/ad-orientem/actions/runs/39008864503",
+        "reviewScope": "PRODUCTION_ID_AND_ORATION_CARDINALITY_ONLY_NOT_ORIGINAL_BOOK_TEXT",
+        "sourceCertified": false,
+        "publishable": false
+      },
+      "status": "RETAINED_PRODUCTION_ID_ONLY",
+      "runtimeAllowed": false
+    },
+    {
+      "date": "2026-06-21",
+      "key": "Pent04-0",
+      "observed": {
+        "observedPrincipalId": "tempora:Pent04-0:2:g",
+        "observedProperSourcePath": "Tempora/Pent04-0",
+        "canonicalCommemorationIds": [],
+        "orationCounts": {
+          "collects": 1,
+          "secrets": 1,
+          "postcommunions": 1
+        },
+        "evidenceRun": "https://github.com/Fulcanelli13/ad-orientem/actions/runs/39008864503",
+        "reviewScope": "PRODUCTION_ID_AND_ORATION_CARDINALITY_ONLY_NOT_ORIGINAL_BOOK_TEXT",
+        "sourceCertified": false,
+        "publishable": false
+      },
+      "status": "RETAINED_PRODUCTION_ID_ONLY",
+      "runtimeAllowed": false
+    },
+    {
+      "date": "2026-07-19",
+      "key": "Pent08-0",
+      "observed": {
+        "observedPrincipalId": "tempora:Pent08-0:2:g",
+        "observedProperSourcePath": "Tempora/Pent08-0",
+        "canonicalCommemorationIds": [],
+        "orationCounts": {
+          "collects": 1,
+          "secrets": 1,
+          "postcommunions": 1
+        },
+        "evidenceRun": "https://github.com/Fulcanelli13/ad-orientem/actions/runs/39008864503",
+        "reviewScope": "PRODUCTION_ID_AND_ORATION_CARDINALITY_ONLY_NOT_ORIGINAL_BOOK_TEXT",
+        "sourceCertified": false,
+        "publishable": false
+      },
+      "status": "RETAINED_PRODUCTION_ID_ONLY",
+      "runtimeAllowed": false
+    },
+    {
+      "date": "2026-08-02",
+      "key": "Pent10-0",
+      "observed": {
+        "observedPrincipalId": "tempora:Pent10-0:2:g",
+        "observedProperSourcePath": "Tempora/Pent10-0",
+        "canonicalCommemorationIds": [],
+        "orationCounts": {
+          "collects": 1,
+          "secrets": 1,
+          "postcommunions": 1
+        },
+        "evidenceRun": "https://github.com/Fulcanelli13/ad-orientem/actions/runs/39008864503",
+        "reviewScope": "PRODUCTION_ID_AND_ORATION_CARDINALITY_ONLY_NOT_ORIGINAL_BOOK_TEXT",
+        "sourceCertified": false,
+        "publishable": false
+      },
+      "status": "RETAINED_PRODUCTION_ID_ONLY",
+      "runtimeAllowed": false
+    },
+    {
+      "date": "2026-09-27",
+      "key": "Pent18-0",
+      "observed": {
+        "observedPrincipalId": "tempora:Pent18-0:2:g",
+        "observedProperSourcePath": "Tempora/Pent18-0",
+        "canonicalCommemorationIds": [],
+        "orationCounts": {
+          "collects": 1,
+          "secrets": 1,
+          "postcommunions": 1
+        },
+        "evidenceRun": "https://github.com/Fulcanelli13/ad-orientem/actions/runs/39008864503",
+        "reviewScope": "PRODUCTION_ID_AND_ORATION_CARDINALITY_ONLY_NOT_ORIGINAL_BOOK_TEXT",
+        "sourceCertified": false,
+        "publishable": false
+      },
+      "status": "RETAINED_PRODUCTION_ID_ONLY",
+      "runtimeAllowed": false
+    },
+    {
+      "date": "2027-08-29",
+      "key": "Pent15-0",
+      "observed": {
+        "observedPrincipalId": "tempora:Pent15-0:2:g",
+        "observedProperSourcePath": "Tempora/Pent15-0",
+        "canonicalCommemorationIds": [],
+        "orationCounts": {
+          "collects": 1,
+          "secrets": 1,
+          "postcommunions": 1
+        },
+        "evidenceRun": "https://github.com/Fulcanelli13/ad-orientem/actions/runs/39008864503",
+        "reviewScope": "PRODUCTION_ID_AND_ORATION_CARDINALITY_ONLY_NOT_ORIGINAL_BOOK_TEXT",
+        "sourceCertified": false,
+        "publishable": false
+      },
+      "status": "RETAINED_PRODUCTION_ID_ONLY",
+      "runtimeAllowed": false
+    },
+    {
+      "date": "2027-09-12",
+      "key": "Pent17-0",
+      "observed": {
+        "observedPrincipalId": "tempora:Pent17-0:2:g",
+        "observedProperSourcePath": "Tempora/Pent17-0",
+        "canonicalCommemorationIds": [],
+        "orationCounts": {
+          "collects": 1,
+          "secrets": 1,
+          "postcommunions": 1
+        },
+        "evidenceRun": "https://github.com/Fulcanelli13/ad-orientem/actions/runs/39008864503",
+        "reviewScope": "PRODUCTION_ID_AND_ORATION_CARDINALITY_ONLY_NOT_ORIGINAL_BOOK_TEXT",
+        "sourceCertified": false,
+        "publishable": false
+      },
+      "status": "RETAINED_PRODUCTION_ID_ONLY",
+      "runtimeAllowed": false
+    },
+    {
+      "date": "2027-10-03",
+      "key": "Pent20-0",
+      "observed": {
+        "observedPrincipalId": "tempora:Pent20-0:2:g",
+        "observedProperSourcePath": "Tempora/Pent20-0",
+        "canonicalCommemorationIds": [],
+        "orationCounts": {
+          "collects": 1,
+          "secrets": 1,
+          "postcommunions": 1
+        },
+        "evidenceRun": "https://github.com/Fulcanelli13/ad-orientem/actions/runs/39008864503",
+        "reviewScope": "PRODUCTION_ID_AND_ORATION_CARDINALITY_ONLY_NOT_ORIGINAL_BOOK_TEXT",
+        "sourceCertified": false,
+        "publishable": false
+      },
+      "status": "RETAINED_PRODUCTION_ID_ONLY",
+      "runtimeAllowed": false
+    },
+    {
+      "date": "2028-09-03",
+      "key": "Pent13-0",
+      "observed": {
+        "observedPrincipalId": "tempora:Pent13-0:2:g",
+        "observedProperSourcePath": "Tempora/Pent13-0",
+        "canonicalCommemorationIds": [],
+        "orationCounts": {
+          "collects": 1,
+          "secrets": 1,
+          "postcommunions": 1
+        },
+        "evidenceRun": "https://github.com/Fulcanelli13/ad-orientem/actions/runs/39008864503",
+        "reviewScope": "PRODUCTION_ID_AND_ORATION_CARDINALITY_ONLY_NOT_ORIGINAL_BOOK_TEXT",
+        "sourceCertified": false,
+        "publishable": false
+      },
+      "status": "RETAINED_PRODUCTION_ID_ONLY",
+      "runtimeAllowed": false
+    },
+    {
+      "date": "2028-10-15",
+      "key": "Pent19-0",
+      "observed": {
+        "observedPrincipalId": "tempora:Pent19-0:2:g",
+        "observedProperSourcePath": "Tempora/Pent19-0",
+        "canonicalCommemorationIds": [],
+        "orationCounts": {
+          "collects": 1,
+          "secrets": 1,
+          "postcommunions": 1
+        },
+        "evidenceRun": "https://github.com/Fulcanelli13/ad-orientem/actions/runs/39008864503",
+        "reviewScope": "PRODUCTION_ID_AND_ORATION_CARDINALITY_ONLY_NOT_ORIGINAL_BOOK_TEXT",
+        "sourceCertified": false,
+        "publishable": false
+      },
+      "status": "RETAINED_PRODUCTION_ID_ONLY",
+      "runtimeAllowed": false
+    }
+  ],
+  "readings": [
+    {
+      "semanticId": "Pent01-0a/EPISTLE/reading",
+      "sourcePath": "web/www/missa/Latin/Tempora/Pent01-0a.txt",
+      "rawCitation": "!1 Joannnes 4:8-21",
+      "registeredReference": null,
+      "incipitMatch": false,
+      "status": "REGISTER_MATCH_UNRESOLVED",
+      "es": null,
+      "runtimeAllowed": false
+    },
+    {
+      "semanticId": "Pent01-0a/GOSPEL/reading",
+      "sourcePath": "web/www/missa/Latin/Tempora/Pent01-0a.txt",
+      "rawCitation": "!Luc 6:36-42",
+      "registeredReference": null,
+      "incipitMatch": false,
+      "status": "REGISTER_MATCH_UNRESOLVED",
+      "es": null,
+      "runtimeAllowed": false
+    },
+    {
+      "semanticId": "Pent02-0/EPISTLE/reading",
+      "sourcePath": "web/www/missa/Latin/Tempora/Pent02-0.txt",
+      "rawCitation": "!1 John 3:13-18",
+      "registeredReference": "1John 3:13–18",
+      "incipitMatch": true,
+      "status": "REGISTER_INCIPIT_MATCH_READING_EDITION_HELD",
+      "es": null,
+      "runtimeAllowed": false
+    },
+    {
+      "semanticId": "Pent02-0/GOSPEL/reading",
+      "sourcePath": "web/www/missa/Latin/Tempora/Pent02-0.txt",
+      "rawCitation": "!Luc 14:16-24",
+      "registeredReference": "Luke 14:16–24",
+      "incipitMatch": true,
+      "status": "REGISTER_INCIPIT_MATCH_READING_EDITION_HELD",
+      "es": null,
+      "runtimeAllowed": false
+    },
+    {
+      "semanticId": "Pent03-0r/EPISTLE/reading",
+      "sourcePath": "web/www/missa/Latin/Tempora/Pent03-0r.txt",
+      "rawCitation": "!1 Pet. 5:6-11",
+      "registeredReference": null,
+      "incipitMatch": false,
+      "status": "REGISTER_MATCH_UNRESOLVED",
+      "es": null,
+      "runtimeAllowed": false
+    },
+    {
+      "semanticId": "Pent03-0r/GOSPEL/reading",
+      "sourcePath": "web/www/missa/Latin/Tempora/Pent03-0r.txt",
+      "rawCitation": "!Luc 15:1-10",
+      "registeredReference": null,
+      "incipitMatch": false,
+      "status": "REGISTER_MATCH_UNRESOLVED",
+      "es": null,
+      "runtimeAllowed": false
+    },
+    {
+      "semanticId": "Pent04-0/EPISTLE/reading",
+      "sourcePath": "web/www/missa/Latin/Tempora/Pent04-0.txt",
+      "rawCitation": "!Rom 8:18-23",
+      "registeredReference": "Romans 8:18–23",
+      "incipitMatch": true,
+      "status": "REGISTER_INCIPIT_MATCH_READING_EDITION_HELD",
+      "es": null,
+      "runtimeAllowed": false
+    },
+    {
+      "semanticId": "Pent04-0/GOSPEL/reading",
+      "sourcePath": "web/www/missa/Latin/Tempora/Pent04-0.txt",
+      "rawCitation": "!Luc 5:1-11",
+      "registeredReference": "Luke 5:1–11",
+      "incipitMatch": true,
+      "status": "REGISTER_INCIPIT_MATCH_READING_EDITION_HELD",
+      "es": null,
+      "runtimeAllowed": false
+    },
+    {
+      "semanticId": "Pent05-0/EPISTLE/reading",
+      "sourcePath": "web/www/missa/Latin/Tempora/Pent05-0.txt",
+      "rawCitation": "!1 Pet 3:8-15",
+      "registeredReference": "1Peter 3:8–15",
+      "incipitMatch": true,
+      "status": "REGISTER_INCIPIT_MATCH_READING_EDITION_HELD",
+      "es": null,
+      "runtimeAllowed": false
+    },
+    {
+      "semanticId": "Pent05-0/GOSPEL/reading",
+      "sourcePath": "web/www/missa/Latin/Tempora/Pent05-0.txt",
+      "rawCitation": "!Matt 5:20-24",
+      "registeredReference": "Matthew 5:20–24",
+      "incipitMatch": true,
+      "status": "REGISTER_INCIPIT_MATCH_READING_EDITION_HELD",
+      "es": null,
+      "runtimeAllowed": false
+    },
+    {
+      "semanticId": "Pent06-0/EPISTLE/reading",
+      "sourcePath": "web/www/missa/Latin/Tempora/Pent06-0.txt",
+      "rawCitation": "!Rom 6:3-11",
+      "registeredReference": "Romans 6:3–11",
+      "incipitMatch": true,
+      "status": "REGISTER_INCIPIT_MATCH_READING_EDITION_HELD",
+      "es": null,
+      "runtimeAllowed": false
+    },
+    {
+      "semanticId": "Pent06-0/GOSPEL/reading",
+      "sourcePath": "web/www/missa/Latin/Tempora/Pent06-0.txt",
+      "rawCitation": "!Marc 8:1-9",
+      "registeredReference": "Mark 8:1–9",
+      "incipitMatch": true,
+      "status": "REGISTER_INCIPIT_MATCH_READING_EDITION_HELD",
+      "es": null,
+      "runtimeAllowed": false
+    },
+    {
+      "semanticId": "Pent07-0/EPISTLE/reading",
+      "sourcePath": "web/www/missa/Latin/Tempora/Pent07-0.txt",
+      "rawCitation": "!Rom 6:19-23",
+      "registeredReference": "Romans 6:19–23",
+      "incipitMatch": true,
+      "status": "REGISTER_INCIPIT_MATCH_READING_EDITION_HELD",
+      "es": null,
+      "runtimeAllowed": false
+    },
+    {
+      "semanticId": "Pent07-0/GOSPEL/reading",
+      "sourcePath": "web/www/missa/Latin/Tempora/Pent07-0.txt",
+      "rawCitation": "!Matt 7:15-21",
+      "registeredReference": "Matthew 7:15–21",
+      "incipitMatch": true,
+      "status": "REGISTER_INCIPIT_MATCH_READING_EDITION_HELD",
+      "es": null,
+      "runtimeAllowed": false
+    },
+    {
+      "semanticId": "Pent08-0/EPISTLE/reading",
+      "sourcePath": "web/www/missa/Latin/Tempora/Pent08-0.txt",
+      "rawCitation": "!Rom 8:12-17",
+      "registeredReference": "Romans 8:12–17",
+      "incipitMatch": true,
+      "status": "REGISTER_INCIPIT_MATCH_READING_EDITION_HELD",
+      "es": null,
+      "runtimeAllowed": false
+    },
+    {
+      "semanticId": "Pent08-0/GOSPEL/reading",
+      "sourcePath": "web/www/missa/Latin/Tempora/Pent08-0.txt",
+      "rawCitation": "!Luc 16:1-9",
+      "registeredReference": "Luke 16:1–9",
+      "incipitMatch": true,
+      "status": "REGISTER_INCIPIT_MATCH_READING_EDITION_HELD",
+      "es": null,
+      "runtimeAllowed": false
+    },
+    {
+      "semanticId": "Pent09-0/EPISTLE/reading",
+      "sourcePath": "web/www/missa/Latin/Tempora/Pent09-0.txt",
+      "rawCitation": "!1 Cor 10:6-13",
+      "registeredReference": "1Corinthians 10:6–13",
+      "incipitMatch": true,
+      "status": "REGISTER_INCIPIT_MATCH_READING_EDITION_HELD",
+      "es": null,
+      "runtimeAllowed": false
+    },
+    {
+      "semanticId": "Pent09-0/GOSPEL/reading",
+      "sourcePath": "web/www/missa/Latin/Tempora/Pent09-0.txt",
+      "rawCitation": "!Luc 19:41-47",
+      "registeredReference": "Luke 19:41–47",
+      "incipitMatch": true,
+      "status": "REGISTER_INCIPIT_MATCH_READING_EDITION_HELD",
+      "es": null,
+      "runtimeAllowed": false
+    },
+    {
+      "semanticId": "Pent10-0/EPISTLE/reading",
+      "sourcePath": "web/www/missa/Latin/Tempora/Pent10-0.txt",
+      "rawCitation": "!1 Cor 12:2-11",
+      "registeredReference": null,
+      "incipitMatch": false,
+      "status": "REGISTER_MATCH_UNRESOLVED",
+      "es": null,
+      "runtimeAllowed": false
+    },
+    {
+      "semanticId": "Pent10-0/GOSPEL/reading",
+      "sourcePath": "web/www/missa/Latin/Tempora/Pent10-0.txt",
+      "rawCitation": "!Luc 18:9-14",
+      "registeredReference": null,
+      "incipitMatch": false,
+      "status": "REGISTER_MATCH_UNRESOLVED",
+      "es": null,
+      "runtimeAllowed": false
+    },
+    {
+      "semanticId": "Pent11-0/EPISTLE/reading",
+      "sourcePath": "web/www/missa/Latin/Tempora/Pent11-0.txt",
+      "rawCitation": "!1 Cor 15:1-10",
+      "registeredReference": null,
+      "incipitMatch": false,
+      "status": "REGISTER_MATCH_UNRESOLVED",
+      "es": null,
+      "runtimeAllowed": false
+    },
+    {
+      "semanticId": "Pent11-0/GOSPEL/reading",
+      "sourcePath": "web/www/missa/Latin/Tempora/Pent11-0.txt",
+      "rawCitation": "!Marc 7:31-37",
+      "registeredReference": null,
+      "incipitMatch": false,
+      "status": "REGISTER_MATCH_UNRESOLVED",
+      "es": null,
+      "runtimeAllowed": false
+    },
+    {
+      "semanticId": "Pent12-0/EPISTLE/reading",
+      "sourcePath": "web/www/missa/Latin/Tempora/Pent12-0.txt",
+      "rawCitation": "!2 Cor 3:4-9",
+      "registeredReference": "2Corinthians 3:4–9",
+      "incipitMatch": true,
+      "status": "REGISTER_INCIPIT_MATCH_READING_EDITION_HELD",
+      "es": null,
+      "runtimeAllowed": false
+    },
+    {
+      "semanticId": "Pent12-0/GOSPEL/reading",
+      "sourcePath": "web/www/missa/Latin/Tempora/Pent12-0.txt",
+      "rawCitation": "!Luc 10:23-37",
+      "registeredReference": "Luke 10:23–37",
+      "incipitMatch": true,
+      "status": "REGISTER_INCIPIT_MATCH_READING_EDITION_HELD",
+      "es": null,
+      "runtimeAllowed": false
+    },
+    {
+      "semanticId": "Pent13-0/EPISTLE/reading",
+      "sourcePath": "web/www/missa/Latin/Tempora/Pent13-0.txt",
+      "rawCitation": "!Gal 3:16-22",
+      "registeredReference": "Galatians 3:16–22",
+      "incipitMatch": true,
+      "status": "REGISTER_INCIPIT_MATCH_READING_EDITION_HELD",
+      "es": null,
+      "runtimeAllowed": false
+    },
+    {
+      "semanticId": "Pent13-0/GOSPEL/reading",
+      "sourcePath": "web/www/missa/Latin/Tempora/Pent13-0.txt",
+      "rawCitation": "!Luc 17:11-19",
+      "registeredReference": "Luke 17:11–19",
+      "incipitMatch": true,
+      "status": "REGISTER_INCIPIT_MATCH_READING_EDITION_HELD",
+      "es": null,
+      "runtimeAllowed": false
+    },
+    {
+      "semanticId": "Pent14-0/EPISTLE/reading",
+      "sourcePath": "web/www/missa/Latin/Tempora/Pent14-0.txt",
+      "rawCitation": "!Gal 5:16-24",
+      "registeredReference": "Galatians 5:16–24",
+      "incipitMatch": true,
+      "status": "REGISTER_INCIPIT_MATCH_READING_EDITION_HELD",
+      "es": null,
+      "runtimeAllowed": false
+    },
+    {
+      "semanticId": "Pent14-0/GOSPEL/reading",
+      "sourcePath": "web/www/missa/Latin/Tempora/Pent14-0.txt",
+      "rawCitation": "!Matt 6:24-33",
+      "registeredReference": "Matthew 6:24–33",
+      "incipitMatch": true,
+      "status": "REGISTER_INCIPIT_MATCH_READING_EDITION_HELD",
+      "es": null,
+      "runtimeAllowed": false
+    },
+    {
+      "semanticId": "Pent15-0/EPISTLE/reading",
+      "sourcePath": "web/www/missa/Latin/Tempora/Pent15-0.txt",
+      "rawCitation": "!Gal 5:25-26; 6:1-10",
+      "registeredReference": null,
+      "incipitMatch": false,
+      "status": "REGISTER_MATCH_UNRESOLVED",
+      "es": null,
+      "runtimeAllowed": false
+    },
+    {
+      "semanticId": "Pent15-0/GOSPEL/reading",
+      "sourcePath": "web/www/missa/Latin/Tempora/Pent15-0.txt",
+      "rawCitation": null,
+      "registeredReference": null,
+      "incipitMatch": false,
+      "status": "REGISTER_MATCH_UNRESOLVED",
+      "es": null,
+      "runtimeAllowed": false
+    },
+    {
+      "semanticId": "Pent16-0/EPISTLE/reading",
+      "sourcePath": "web/www/missa/Latin/Tempora/Pent16-0.txt",
+      "rawCitation": "!Ephes 3:13-21",
+      "registeredReference": "Ephesians 3:13–21",
+      "incipitMatch": true,
+      "status": "REGISTER_INCIPIT_MATCH_READING_EDITION_HELD",
+      "es": null,
+      "runtimeAllowed": false
+    },
+    {
+      "semanticId": "Pent16-0/GOSPEL/reading",
+      "sourcePath": "web/www/missa/Latin/Tempora/Pent16-0.txt",
+      "rawCitation": "!Luc 14:1-11",
+      "registeredReference": "Luke 14:1–11",
+      "incipitMatch": true,
+      "status": "REGISTER_INCIPIT_MATCH_READING_EDITION_HELD",
+      "es": null,
+      "runtimeAllowed": false
+    },
+    {
+      "semanticId": "Pent17-0/EPISTLE/reading",
+      "sourcePath": "web/www/missa/Latin/Tempora/Pent17-0.txt",
+      "rawCitation": "!Ephes 4:1-6",
+      "registeredReference": "Ephesians 4:1–6",
+      "incipitMatch": true,
+      "status": "REGISTER_INCIPIT_MATCH_READING_EDITION_HELD",
+      "es": null,
+      "runtimeAllowed": false
+    },
+    {
+      "semanticId": "Pent17-0/GOSPEL/reading",
+      "sourcePath": "web/www/missa/Latin/Tempora/Pent17-0.txt",
+      "rawCitation": "!Matt 22:34-46",
+      "registeredReference": "Matthew 22:34–46",
+      "incipitMatch": true,
+      "status": "REGISTER_INCIPIT_MATCH_READING_EDITION_HELD",
+      "es": null,
+      "runtimeAllowed": false
+    },
+    {
+      "semanticId": "Pent18-0/EPISTLE/reading",
+      "sourcePath": "web/www/missa/Latin/Tempora/Pent18-0.txt",
+      "rawCitation": "!1 Cor 1:4-8",
+      "registeredReference": null,
+      "incipitMatch": false,
+      "status": "REGISTER_MATCH_UNRESOLVED",
+      "es": null,
+      "runtimeAllowed": false
+    },
+    {
+      "semanticId": "Pent18-0/GOSPEL/reading",
+      "sourcePath": "web/www/missa/Latin/Tempora/Pent18-0.txt",
+      "rawCitation": "!Matt 9:1-8",
+      "registeredReference": null,
+      "incipitMatch": false,
+      "status": "REGISTER_MATCH_UNRESOLVED",
+      "es": null,
+      "runtimeAllowed": false
+    },
+    {
+      "semanticId": "Pent19-0/EPISTLE/reading",
+      "sourcePath": "web/www/missa/Latin/Tempora/Pent19-0.txt",
+      "rawCitation": "!Ephes 4:23-28",
+      "registeredReference": null,
+      "incipitMatch": false,
+      "status": "REGISTER_MATCH_UNRESOLVED",
+      "es": null,
+      "runtimeAllowed": false
+    },
+    {
+      "semanticId": "Pent19-0/GOSPEL/reading",
+      "sourcePath": "web/www/missa/Latin/Tempora/Pent19-0.txt",
+      "rawCitation": "!Matt 22:1-14",
+      "registeredReference": null,
+      "incipitMatch": false,
+      "status": "REGISTER_MATCH_UNRESOLVED",
+      "es": null,
+      "runtimeAllowed": false
+    },
+    {
+      "semanticId": "Pent20-0/EPISTLE/reading",
+      "sourcePath": "web/www/missa/Latin/Tempora/Pent20-0.txt",
+      "rawCitation": "!Ephes 5:15-21",
+      "registeredReference": null,
+      "incipitMatch": false,
+      "status": "REGISTER_MATCH_UNRESOLVED",
+      "es": null,
+      "runtimeAllowed": false
+    },
+    {
+      "semanticId": "Pent20-0/GOSPEL/reading",
+      "sourcePath": "web/www/missa/Latin/Tempora/Pent20-0.txt",
+      "rawCitation": "!Joannes 4:46-53",
+      "registeredReference": null,
+      "incipitMatch": false,
+      "status": "REGISTER_MATCH_UNRESOLVED",
+      "es": null,
+      "runtimeAllowed": false
+    },
+    {
+      "semanticId": "Pent21-0/EPISTLE/reading",
+      "sourcePath": "web/www/missa/Latin/Tempora/Pent21-0.txt",
+      "rawCitation": "!Ephes 6:10-17",
+      "registeredReference": null,
+      "incipitMatch": false,
+      "status": "REGISTER_MATCH_UNRESOLVED",
+      "es": null,
+      "runtimeAllowed": false
+    },
+    {
+      "semanticId": "Pent21-0/GOSPEL/reading",
+      "sourcePath": "web/www/missa/Latin/Tempora/Pent21-0.txt",
+      "rawCitation": "!Matt 18:23-35",
+      "registeredReference": null,
+      "incipitMatch": false,
+      "status": "REGISTER_MATCH_UNRESOLVED",
+      "es": null,
+      "runtimeAllowed": false
+    },
+    {
+      "semanticId": "Pent22-0/EPISTLE/reading",
+      "sourcePath": "web/www/missa/Latin/Tempora/Pent22-0.txt",
+      "rawCitation": "!Phil 1:6-11",
+      "registeredReference": "Philippians 1:6–11",
+      "incipitMatch": true,
+      "status": "REGISTER_INCIPIT_MATCH_READING_EDITION_HELD",
+      "es": null,
+      "runtimeAllowed": false
+    },
+    {
+      "semanticId": "Pent22-0/GOSPEL/reading",
+      "sourcePath": "web/www/missa/Latin/Tempora/Pent22-0.txt",
+      "rawCitation": "!Matt 22:15-21",
+      "registeredReference": "Matthew 22:15–21",
+      "incipitMatch": true,
+      "status": "REGISTER_INCIPIT_MATCH_READING_EDITION_HELD",
+      "es": null,
+      "runtimeAllowed": false
+    },
+    {
+      "semanticId": "Pent23-0/EPISTLE/reading",
+      "sourcePath": "web/www/missa/Latin/Tempora/Pent23-0.txt",
+      "rawCitation": "!Phil 3:17-21; 4:1-3",
+      "registeredReference": null,
+      "incipitMatch": false,
+      "status": "REGISTER_MATCH_UNRESOLVED",
+      "es": null,
+      "runtimeAllowed": false
+    },
+    {
+      "semanticId": "Pent23-0/GOSPEL/reading",
+      "sourcePath": "web/www/missa/Latin/Tempora/Pent23-0.txt",
+      "rawCitation": "!Matt 9:18-26",
+      "registeredReference": "Matthew 9:18–26",
+      "incipitMatch": true,
+      "status": "REGISTER_INCIPIT_MATCH_READING_EDITION_HELD",
+      "es": null,
+      "runtimeAllowed": false
+    },
+    {
+      "semanticId": "Pent24-0/EPISTLE/reading",
+      "sourcePath": "web/www/missa/Latin/Tempora/Pent24-0.txt",
+      "rawCitation": "!Col 1:9-14",
+      "registeredReference": null,
+      "incipitMatch": false,
+      "status": "REGISTER_MATCH_UNRESOLVED",
+      "es": null,
+      "runtimeAllowed": false
+    },
+    {
+      "semanticId": "Pent24-0/GOSPEL/reading",
+      "sourcePath": "web/www/missa/Latin/Tempora/Pent24-0.txt",
+      "rawCitation": "!Matt 24:15-35",
+      "registeredReference": null,
+      "incipitMatch": false,
+      "status": "REGISTER_MATCH_UNRESOLVED",
+      "es": null,
+      "runtimeAllowed": false
+    },
+    {
+      "semanticId": "PentEpi3-0/EPISTLE/reading",
+      "sourcePath": "web/www/missa/Latin/Tempora/Epi3-0.txt",
+      "rawCitation": "!Rom 12:16-21",
+      "registeredReference": "Romans 12:16–21",
+      "incipitMatch": true,
+      "status": "REGISTER_INCIPIT_MATCH_READING_EDITION_HELD",
+      "es": null,
+      "runtimeAllowed": false
+    },
+    {
+      "semanticId": "PentEpi3-0/GOSPEL/reading",
+      "sourcePath": "web/www/missa/Latin/Tempora/Epi3-0.txt",
+      "rawCitation": "!Matt 8:1-13",
+      "registeredReference": "Matthew 8:1–13",
+      "incipitMatch": true,
+      "status": "REGISTER_INCIPIT_MATCH_READING_EDITION_HELD",
+      "es": null,
+      "runtimeAllowed": false
+    },
+    {
+      "semanticId": "PentEpi4-0/EPISTLE/reading",
+      "sourcePath": "web/www/missa/Latin/Tempora/Epi4-0.txt",
+      "rawCitation": "!Rom 13:8-10",
+      "registeredReference": "Romans 13:8–10",
+      "incipitMatch": true,
+      "status": "REGISTER_INCIPIT_MATCH_READING_EDITION_HELD",
+      "es": null,
+      "runtimeAllowed": false
+    },
+    {
+      "semanticId": "PentEpi4-0/GOSPEL/reading",
+      "sourcePath": "web/www/missa/Latin/Tempora/Epi4-0.txt",
+      "rawCitation": "!Matt 8:23-27",
+      "registeredReference": "Matthew 8:23–27",
+      "incipitMatch": true,
+      "status": "REGISTER_INCIPIT_MATCH_READING_EDITION_HELD",
+      "es": null,
+      "runtimeAllowed": false
+    },
+    {
+      "semanticId": "PentEpi5-0/EPISTLE/reading",
+      "sourcePath": "web/www/missa/Latin/Tempora/Epi1-0.txt",
+      "rawCitation": "!Col 3:12-17",
+      "registeredReference": "Colossians 3:12–17",
+      "incipitMatch": true,
+      "status": "REGISTER_INCIPIT_MATCH_READING_EDITION_HELD",
+      "es": null,
+      "runtimeAllowed": false
+    },
+    {
+      "semanticId": "PentEpi5-0/GOSPEL/reading",
+      "sourcePath": "web/www/missa/Latin/Tempora/Epi5-0.txt",
+      "rawCitation": "!Matt 13:24-30",
+      "registeredReference": "Matthew 13:24–30",
+      "incipitMatch": true,
+      "status": "REGISTER_INCIPIT_MATCH_READING_EDITION_HELD",
+      "es": null,
+      "runtimeAllowed": false
+    },
+    {
+      "semanticId": "PentEpi6-0/EPISTLE/reading",
+      "sourcePath": "web/www/missa/Latin/Tempora/Epi6-0.txt",
+      "rawCitation": "!1 Thess 1:2-10",
+      "registeredReference": "1Thessalonians 1:2–10",
+      "incipitMatch": true,
+      "status": "REGISTER_INCIPIT_MATCH_READING_EDITION_HELD",
+      "es": null,
+      "runtimeAllowed": false
+    },
+    {
+      "semanticId": "PentEpi6-0/GOSPEL/reading",
+      "sourcePath": "web/www/missa/Latin/Tempora/Epi6-0.txt",
+      "rawCitation": "!Matt 13:31-35",
+      "registeredReference": "Matthew 13:31–35",
+      "incipitMatch": true,
+      "status": "REGISTER_INCIPIT_MATCH_READING_EDITION_HELD",
+      "es": null,
+      "runtimeAllowed": false
+    }
+  ],
+  "qualification": {
+    "checks": 121,
+    "proofs": 6,
+    "additionalCalendarIdentities": 10,
+    "readingIncipitMatches": 35,
+    "readingHolds": 56
+  },
+  "notes": [
+    "Actual native validator invoked with retained native text and pinned original donor rows; adapter normalizes source markers only. Does not modify native runtime.",
+    "Fresh 720-selection browser capture not executed: container GitHub DNS unavailable. Calendar ID-only evidence is not paragraph mapping.",
+    "Scripture incipit comparison is not full reading approval."
+  ]
+}
