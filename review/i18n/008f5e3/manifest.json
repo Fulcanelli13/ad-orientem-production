@@ -1,0 +1,84 @@
+{
+  "phase": "008F5E3",
+  "productionApproved": false,
+  "baselineSha256": "33d94c02c09ba7646ef2cc9132fb248a2aa0ef807da27e372a1d86da1048c1c5",
+  "candidate": {
+    "name": "Ad-Orientem-AO-I18N-008F5E3-review.zip",
+    "sha256": "1d0e4bd4abc0dd2045d402f1321ac9e7bb94f855970d0e4323fc89a2c9664b08",
+    "bytes": 44021557
+  },
+  "kit": {
+    "name": "AO-I18N-008F5E3-baptism-source-review-kit.zip",
+    "sha256": "f6e19fc2d32dda479dd19cb84d9c1a5d0a4b65a25c8dc54437eeb6eaced42d52",
+    "bytes": 22504
+  },
+  "source": {
+    "instruction": "https://press.vatican.va/roman_curia/congregations/ccdds/documents/rc_con_ccdds_doc_19551116_maxima-redemptionis_la.html",
+    "instructionNumber": 14,
+    "secondaryWitness": "https://collegiumcaronensis.org/wp-content/uploads/2019/12/rituale-romano-1952-battesimo.pdf",
+    "printedPagesInspected": [
+      [
+        21,
+        24
+      ],
+      [
+        88,
+        91
+      ]
+    ],
+    "pinnedVigilBlob": "99bde667a9b0b2b70f5d7e50d5e7006f6483e73c",
+    "vigilLines": [
+      346,
+      366
+    ],
+    "editionVerified": false,
+    "fullRitualRecovered": false
+  },
+  "coverage": {
+    "candidateTypes": [
+      "infant",
+      "adult"
+    ],
+    "preparationStates": [
+      "anticipated",
+      "unanticipated",
+      "unknown"
+    ],
+    "referenceStages": 8,
+    "additionalPreparationHold": 1,
+    "mainAndParallelHooks": true,
+    "fullTextAvailable": false
+  },
+  "qualification": {
+    "nodeVersion": "22.16.0",
+    "regressionChecks": 186987,
+    "newIndexChecks": 745,
+    "total": 187732,
+    "failed": 0,
+    "mainScenarios": 120,
+    "mainVisits": 9228,
+    "indexScenarios": 6,
+    "indexVisits": 52,
+    "offlineInventory": 515,
+    "syntaxCheck": "passed",
+    "archiveZipIntegrity": "passed",
+    "browser": "not executed",
+    "serviceWorkerRuntime": "not executed",
+    "resolver": "not executed"
+  },
+  "archive": {
+    "unchanged": 567,
+    "modified": 4,
+    "added": 1,
+    "removed": 0,
+    "hashes": {
+      "offline-worker.js": "808fa2e759165e749a11804d1840628825cab23392c6fddc9e27b975390c9025",
+      "src/pray/vigil-baptism-review.mjs": "9f740e1dd93167c5a25c8e5ad61e9914dd9d7f20926e934b1e2a7b5525b313b3",
+      "src/pray/vigil-fire-ui.mjs": "279a4a16b2b86a9a45c9dc80c588c59006280cdf4a024efe06f276f04a5ab5ad",
+      "src/pray/vigil-water-data.mjs": "9324220793132bbe6153431db0a6b27eed101f16c5ef973a64d238ebb8da0513",
+      "vigil-fire-review.html": "366e984cdffbfcf3be590666cb9820516e1db30c4f6c26c0b1ba41aa9da13784"
+    }
+  },
+  "scope": "Reference-index panel within manual baptism boundary, both main and detached tracks. Official 1955 instruction confirms optional anticipation; derivative 1952-based Latin-Italian witness not an authenticated typical edition. Correct resumption references infant II.II.17 and adult II.IV.37 (not n.35). Polish explanatory index only, not complete liturgical prayer translation. No formula, full preparatory text, automatic completion, or personal data. Multiple-infant and other variants remain on hold. External source links require internet; model/static tests only. Native engine untouched. GitHub manifest only; patch and tests in kit.",
+  "next": "008F5F: renewal of baptismal promises and aspersion, for all five font configurations; retain baptism source hold."
+}
