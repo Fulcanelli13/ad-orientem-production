@@ -1,0 +1,32 @@
+{
+  "schema": "AO_PT_NATIVE_ADAPTER_QUALIFICATION_V1",
+  "status": "REVIEW_ONLY",
+  "productionApproved": false,
+  "nativeRepo": "Fulcanelli13/ad-orientem",
+  "nativeRef": "5d4a9084e8b182858fb59eb65c1bd6fa6d3d3e5d",
+  "pins": {
+    "bindings": "659bcc367a2bafa1b8838282317df0971e3df234",
+    "extension": "0fdd787ee8bd34a02be19c8def275d5ff6168241",
+    "adapter": "83b63bd58566a4adc82d8e53ad5d098c5c859f36"
+  },
+  "coverage": {
+    "SUNG": {
+      "translation": 232,
+      "held": 6,
+      "noTranslation": 48
+    },
+    "LOW": {
+      "translation": 205,
+      "held": 6,
+      "noTranslation": 71
+    }
+  },
+  "tests": 1119,
+  "passed": 1119,
+  "holds": [
+    "No actual native application renderer changed or executed.",
+    "Native language, role, posture, chant, card layout and timing remain owned by application.",
+    "Cross-editorial overrides outside ordinary source binding still pending application.",
+    "Actual paragraph binding and browser replay outstanding."
+  ]
+}
