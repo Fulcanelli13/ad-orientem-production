@@ -1,0 +1,639 @@
+{
+  "schema": "AO_ES_E46I_SESSION_COMPOSITION_V1",
+  "productionApproved": false,
+  "releaseAuthorized": false,
+  "runtimeAllowed": false,
+  "inputs": {
+    "base": "619c6081bca7d7de8dd5cba6e13e052c7b3e2477",
+    "parity": "244be38276626ac6196402c37d3e4f3bc585e001",
+    "grouped": "b52f07471935e553e0581e3abb35e886dd3e04c4",
+    "canon": "167a90da00375b29b7e30d27dba2be0846cc01a4",
+    "supplement": "c3a3071d0ed3bac2d3c48ceb6443d0d064791804",
+    "binding": "c056275d9a623034f351860ee48b594af118839b"
+  },
+  "dates": {
+    "2026-11-08": {
+      "blob": "379cffd393973c1b4fb75a549025be04c9038354",
+      "date": "2026-11-08",
+      "sourcePath": "Tempora/Epi5-0",
+      "showGloria": true,
+      "showCredo": true,
+      "riteProfile": "ordinary_mass",
+      "isRequiem": false,
+      "commemorations": []
+    },
+    "2026-11-15": {
+      "blob": "aea472e854a4406402b1eb9f7c9cb839f7cb16aa",
+      "date": "2026-11-15",
+      "sourcePath": "Tempora/Epi6-0",
+      "showGloria": true,
+      "showCredo": true,
+      "riteProfile": "ordinary_mass",
+      "isRequiem": false,
+      "commemorations": []
+    },
+    "2026-11-22": {
+      "blob": "44f5eb3dda2cf4bc8c92fae6bc3749794020b9a4",
+      "date": "2026-11-22",
+      "sourcePath": "Tempora/Pent24-0",
+      "showGloria": true,
+      "showCredo": true,
+      "riteProfile": "ordinary_mass",
+      "isRequiem": false,
+      "commemorations": []
+    }
+  },
+  "qualification": {
+    "checks": 114,
+    "configurations": 6,
+    "coverage": [
+      {
+        "date": "2026-11-08",
+        "form": "LOW",
+        "ordinaryTextUnits": 241,
+        "individual": 203,
+        "groupCount": 17,
+        "ordinaryHolds": 21,
+        "guideCandidates": 15,
+        "properRows": 16,
+        "properHolds": 2,
+        "holds": [
+          {
+            "id": "AO.SM.C0084",
+            "status": "DYNAMIC_GOSPEL_HEADING_DUPLICATION_HELD"
+          },
+          {
+            "id": "AO.SM.C0153",
+            "status": "HELD_TEXTUAL"
+          },
+          {
+            "id": "AO.SM.C0168",
+            "status": "GROUP_BOUNDARY_HELD"
+          },
+          {
+            "id": "AO.SM.C0169",
+            "status": "GROUP_BOUNDARY_HELD"
+          },
+          {
+            "id": "AO.SM.C0170",
+            "status": "GROUP_BOUNDARY_HELD"
+          },
+          {
+            "id": "AO.SM.C0171",
+            "status": "GROUP_BOUNDARY_HELD"
+          },
+          {
+            "id": "AO.SM.C0172",
+            "status": "GROUP_BOUNDARY_HELD"
+          },
+          {
+            "id": "AO.SM.C0173",
+            "status": "GROUP_BOUNDARY_HELD"
+          },
+          {
+            "id": "AO.SM.C0175",
+            "status": "GROUP_BOUNDARY_HELD"
+          },
+          {
+            "id": "AO.SM.C0176",
+            "status": "GROUP_BOUNDARY_HELD"
+          },
+          {
+            "id": "AO.SM.C0177",
+            "status": "GROUP_BOUNDARY_HELD"
+          },
+          {
+            "id": "AO.SM.C0178",
+            "status": "GROUP_BOUNDARY_HELD"
+          },
+          {
+            "id": "AO.SM.C0179",
+            "status": "GROUP_BOUNDARY_HELD"
+          },
+          {
+            "id": "AO.SM.C0180",
+            "status": "GROUP_BOUNDARY_HELD"
+          },
+          {
+            "id": "AO.SM.C0194",
+            "status": "NATIVE_LATIN_OMISSION_HELD"
+          },
+          {
+            "id": "AO.SM.C0240",
+            "status": "NATIVE_RECENSION_CONFLICT_HELD"
+          },
+          {
+            "id": "AO.SM.C0246",
+            "status": "GESTURE_TEXT_REVIEW_HELD"
+          },
+          {
+            "id": "AO.SM.C0271",
+            "status": "LAST_GOSPEL_EDITION_HELD"
+          },
+          {
+            "id": "AO.SM.C0272",
+            "status": "LAST_GOSPEL_EDITION_HELD"
+          },
+          {
+            "id": "AO.SM.C0273",
+            "status": "LAST_GOSPEL_EDITION_HELD"
+          },
+          {
+            "id": "AO.SM.C0274",
+            "status": "LAST_GOSPEL_EDITION_HELD"
+          }
+        ]
+      },
+      {
+        "date": "2026-11-08",
+        "form": "SUNG",
+        "ordinaryTextUnits": 241,
+        "individual": 203,
+        "groupCount": 17,
+        "ordinaryHolds": 21,
+        "guideCandidates": 15,
+        "properRows": 16,
+        "properHolds": 2,
+        "holds": [
+          {
+            "id": "AO.SM.C0084",
+            "status": "DYNAMIC_GOSPEL_HEADING_DUPLICATION_HELD"
+          },
+          {
+            "id": "AO.SM.C0153",
+            "status": "HELD_TEXTUAL"
+          },
+          {
+            "id": "AO.SM.C0168",
+            "status": "GROUP_BOUNDARY_HELD"
+          },
+          {
+            "id": "AO.SM.C0169",
+            "status": "GROUP_BOUNDARY_HELD"
+          },
+          {
+            "id": "AO.SM.C0170",
+            "status": "GROUP_BOUNDARY_HELD"
+          },
+          {
+            "id": "AO.SM.C0171",
+            "status": "GROUP_BOUNDARY_HELD"
+          },
+          {
+            "id": "AO.SM.C0172",
+            "status": "GROUP_BOUNDARY_HELD"
+          },
+          {
+            "id": "AO.SM.C0173",
+            "status": "GROUP_BOUNDARY_HELD"
+          },
+          {
+            "id": "AO.SM.C0175",
+            "status": "GROUP_BOUNDARY_HELD"
+          },
+          {
+            "id": "AO.SM.C0176",
+            "status": "GROUP_BOUNDARY_HELD"
+          },
+          {
+            "id": "AO.SM.C0177",
+            "status": "GROUP_BOUNDARY_HELD"
+          },
+          {
+            "id": "AO.SM.C0178",
+            "status": "GROUP_BOUNDARY_HELD"
+          },
+          {
+            "id": "AO.SM.C0179",
+            "status": "GROUP_BOUNDARY_HELD"
+          },
+          {
+            "id": "AO.SM.C0180",
+            "status": "GROUP_BOUNDARY_HELD"
+          },
+          {
+            "id": "AO.SM.C0194",
+            "status": "NATIVE_LATIN_OMISSION_HELD"
+          },
+          {
+            "id": "AO.SM.C0240",
+            "status": "NATIVE_RECENSION_CONFLICT_HELD"
+          },
+          {
+            "id": "AO.SM.C0246",
+            "status": "GESTURE_TEXT_REVIEW_HELD"
+          },
+          {
+            "id": "AO.SM.C0271",
+            "status": "LAST_GOSPEL_EDITION_HELD"
+          },
+          {
+            "id": "AO.SM.C0272",
+            "status": "LAST_GOSPEL_EDITION_HELD"
+          },
+          {
+            "id": "AO.SM.C0273",
+            "status": "LAST_GOSPEL_EDITION_HELD"
+          },
+          {
+            "id": "AO.SM.C0274",
+            "status": "LAST_GOSPEL_EDITION_HELD"
+          }
+        ]
+      },
+      {
+        "date": "2026-11-15",
+        "form": "LOW",
+        "ordinaryTextUnits": 241,
+        "individual": 203,
+        "groupCount": 17,
+        "ordinaryHolds": 21,
+        "guideCandidates": 15,
+        "properRows": 16,
+        "properHolds": 2,
+        "holds": [
+          {
+            "id": "AO.SM.C0084",
+            "status": "DYNAMIC_GOSPEL_HEADING_DUPLICATION_HELD"
+          },
+          {
+            "id": "AO.SM.C0153",
+            "status": "HELD_TEXTUAL"
+          },
+          {
+            "id": "AO.SM.C0168",
+            "status": "GROUP_BOUNDARY_HELD"
+          },
+          {
+            "id": "AO.SM.C0169",
+            "status": "GROUP_BOUNDARY_HELD"
+          },
+          {
+            "id": "AO.SM.C0170",
+            "status": "GROUP_BOUNDARY_HELD"
+          },
+          {
+            "id": "AO.SM.C0171",
+            "status": "GROUP_BOUNDARY_HELD"
+          },
+          {
+            "id": "AO.SM.C0172",
+            "status": "GROUP_BOUNDARY_HELD"
+          },
+          {
+            "id": "AO.SM.C0173",
+            "status": "GROUP_BOUNDARY_HELD"
+          },
+          {
+            "id": "AO.SM.C0175",
+            "status": "GROUP_BOUNDARY_HELD"
+          },
+          {
+            "id": "AO.SM.C0176",
+            "status": "GROUP_BOUNDARY_HELD"
+          },
+          {
+            "id": "AO.SM.C0177",
+            "status": "GROUP_BOUNDARY_HELD"
+          },
+          {
+            "id": "AO.SM.C0178",
+            "status": "GROUP_BOUNDARY_HELD"
+          },
+          {
+            "id": "AO.SM.C0179",
+            "status": "GROUP_BOUNDARY_HELD"
+          },
+          {
+            "id": "AO.SM.C0180",
+            "status": "GROUP_BOUNDARY_HELD"
+          },
+          {
+            "id": "AO.SM.C0194",
+            "status": "NATIVE_LATIN_OMISSION_HELD"
+          },
+          {
+            "id": "AO.SM.C0240",
+            "status": "NATIVE_RECENSION_CONFLICT_HELD"
+          },
+          {
+            "id": "AO.SM.C0246",
+            "status": "GESTURE_TEXT_REVIEW_HELD"
+          },
+          {
+            "id": "AO.SM.C0271",
+            "status": "LAST_GOSPEL_EDITION_HELD"
+          },
+          {
+            "id": "AO.SM.C0272",
+            "status": "LAST_GOSPEL_EDITION_HELD"
+          },
+          {
+            "id": "AO.SM.C0273",
+            "status": "LAST_GOSPEL_EDITION_HELD"
+          },
+          {
+            "id": "AO.SM.C0274",
+            "status": "LAST_GOSPEL_EDITION_HELD"
+          }
+        ]
+      },
+      {
+        "date": "2026-11-15",
+        "form": "SUNG",
+        "ordinaryTextUnits": 241,
+        "individual": 203,
+        "groupCount": 17,
+        "ordinaryHolds": 21,
+        "guideCandidates": 15,
+        "properRows": 16,
+        "properHolds": 2,
+        "holds": [
+          {
+            "id": "AO.SM.C0084",
+            "status": "DYNAMIC_GOSPEL_HEADING_DUPLICATION_HELD"
+          },
+          {
+            "id": "AO.SM.C0153",
+            "status": "HELD_TEXTUAL"
+          },
+          {
+            "id": "AO.SM.C0168",
+            "status": "GROUP_BOUNDARY_HELD"
+          },
+          {
+            "id": "AO.SM.C0169",
+            "status": "GROUP_BOUNDARY_HELD"
+          },
+          {
+            "id": "AO.SM.C0170",
+            "status": "GROUP_BOUNDARY_HELD"
+          },
+          {
+            "id": "AO.SM.C0171",
+            "status": "GROUP_BOUNDARY_HELD"
+          },
+          {
+            "id": "AO.SM.C0172",
+            "status": "GROUP_BOUNDARY_HELD"
+          },
+          {
+            "id": "AO.SM.C0173",
+            "status": "GROUP_BOUNDARY_HELD"
+          },
+          {
+            "id": "AO.SM.C0175",
+            "status": "GROUP_BOUNDARY_HELD"
+          },
+          {
+            "id": "AO.SM.C0176",
+            "status": "GROUP_BOUNDARY_HELD"
+          },
+          {
+            "id": "AO.SM.C0177",
+            "status": "GROUP_BOUNDARY_HELD"
+          },
+          {
+            "id": "AO.SM.C0178",
+            "status": "GROUP_BOUNDARY_HELD"
+          },
+          {
+            "id": "AO.SM.C0179",
+            "status": "GROUP_BOUNDARY_HELD"
+          },
+          {
+            "id": "AO.SM.C0180",
+            "status": "GROUP_BOUNDARY_HELD"
+          },
+          {
+            "id": "AO.SM.C0194",
+            "status": "NATIVE_LATIN_OMISSION_HELD"
+          },
+          {
+            "id": "AO.SM.C0240",
+            "status": "NATIVE_RECENSION_CONFLICT_HELD"
+          },
+          {
+            "id": "AO.SM.C0246",
+            "status": "GESTURE_TEXT_REVIEW_HELD"
+          },
+          {
+            "id": "AO.SM.C0271",
+            "status": "LAST_GOSPEL_EDITION_HELD"
+          },
+          {
+            "id": "AO.SM.C0272",
+            "status": "LAST_GOSPEL_EDITION_HELD"
+          },
+          {
+            "id": "AO.SM.C0273",
+            "status": "LAST_GOSPEL_EDITION_HELD"
+          },
+          {
+            "id": "AO.SM.C0274",
+            "status": "LAST_GOSPEL_EDITION_HELD"
+          }
+        ]
+      },
+      {
+        "date": "2026-11-22",
+        "form": "LOW",
+        "ordinaryTextUnits": 241,
+        "individual": 203,
+        "groupCount": 17,
+        "ordinaryHolds": 21,
+        "guideCandidates": 15,
+        "properRows": 16,
+        "properHolds": 2,
+        "holds": [
+          {
+            "id": "AO.SM.C0084",
+            "status": "DYNAMIC_GOSPEL_HEADING_DUPLICATION_HELD"
+          },
+          {
+            "id": "AO.SM.C0153",
+            "status": "HELD_TEXTUAL"
+          },
+          {
+            "id": "AO.SM.C0168",
+            "status": "GROUP_BOUNDARY_HELD"
+          },
+          {
+            "id": "AO.SM.C0169",
+            "status": "GROUP_BOUNDARY_HELD"
+          },
+          {
+            "id": "AO.SM.C0170",
+            "status": "GROUP_BOUNDARY_HELD"
+          },
+          {
+            "id": "AO.SM.C0171",
+            "status": "GROUP_BOUNDARY_HELD"
+          },
+          {
+            "id": "AO.SM.C0172",
+            "status": "GROUP_BOUNDARY_HELD"
+          },
+          {
+            "id": "AO.SM.C0173",
+            "status": "GROUP_BOUNDARY_HELD"
+          },
+          {
+            "id": "AO.SM.C0175",
+            "status": "GROUP_BOUNDARY_HELD"
+          },
+          {
+            "id": "AO.SM.C0176",
+            "status": "GROUP_BOUNDARY_HELD"
+          },
+          {
+            "id": "AO.SM.C0177",
+            "status": "GROUP_BOUNDARY_HELD"
+          },
+          {
+            "id": "AO.SM.C0178",
+            "status": "GROUP_BOUNDARY_HELD"
+          },
+          {
+            "id": "AO.SM.C0179",
+            "status": "GROUP_BOUNDARY_HELD"
+          },
+          {
+            "id": "AO.SM.C0180",
+            "status": "GROUP_BOUNDARY_HELD"
+          },
+          {
+            "id": "AO.SM.C0194",
+            "status": "NATIVE_LATIN_OMISSION_HELD"
+          },
+          {
+            "id": "AO.SM.C0240",
+            "status": "NATIVE_RECENSION_CONFLICT_HELD"
+          },
+          {
+            "id": "AO.SM.C0246",
+            "status": "GESTURE_TEXT_REVIEW_HELD"
+          },
+          {
+            "id": "AO.SM.C0271",
+            "status": "LAST_GOSPEL_EDITION_HELD"
+          },
+          {
+            "id": "AO.SM.C0272",
+            "status": "LAST_GOSPEL_EDITION_HELD"
+          },
+          {
+            "id": "AO.SM.C0273",
+            "status": "LAST_GOSPEL_EDITION_HELD"
+          },
+          {
+            "id": "AO.SM.C0274",
+            "status": "LAST_GOSPEL_EDITION_HELD"
+          }
+        ]
+      },
+      {
+        "date": "2026-11-22",
+        "form": "SUNG",
+        "ordinaryTextUnits": 241,
+        "individual": 203,
+        "groupCount": 17,
+        "ordinaryHolds": 21,
+        "guideCandidates": 15,
+        "properRows": 16,
+        "properHolds": 2,
+        "holds": [
+          {
+            "id": "AO.SM.C0084",
+            "status": "DYNAMIC_GOSPEL_HEADING_DUPLICATION_HELD"
+          },
+          {
+            "id": "AO.SM.C0153",
+            "status": "HELD_TEXTUAL"
+          },
+          {
+            "id": "AO.SM.C0168",
+            "status": "GROUP_BOUNDARY_HELD"
+          },
+          {
+            "id": "AO.SM.C0169",
+            "status": "GROUP_BOUNDARY_HELD"
+          },
+          {
+            "id": "AO.SM.C0170",
+            "status": "GROUP_BOUNDARY_HELD"
+          },
+          {
+            "id": "AO.SM.C0171",
+            "status": "GROUP_BOUNDARY_HELD"
+          },
+          {
+            "id": "AO.SM.C0172",
+            "status": "GROUP_BOUNDARY_HELD"
+          },
+          {
+            "id": "AO.SM.C0173",
+            "status": "GROUP_BOUNDARY_HELD"
+          },
+          {
+            "id": "AO.SM.C0175",
+            "status": "GROUP_BOUNDARY_HELD"
+          },
+          {
+            "id": "AO.SM.C0176",
+            "status": "GROUP_BOUNDARY_HELD"
+          },
+          {
+            "id": "AO.SM.C0177",
+            "status": "GROUP_BOUNDARY_HELD"
+          },
+          {
+            "id": "AO.SM.C0178",
+            "status": "GROUP_BOUNDARY_HELD"
+          },
+          {
+            "id": "AO.SM.C0179",
+            "status": "GROUP_BOUNDARY_HELD"
+          },
+          {
+            "id": "AO.SM.C0180",
+            "status": "GROUP_BOUNDARY_HELD"
+          },
+          {
+            "id": "AO.SM.C0194",
+            "status": "NATIVE_LATIN_OMISSION_HELD"
+          },
+          {
+            "id": "AO.SM.C0240",
+            "status": "NATIVE_RECENSION_CONFLICT_HELD"
+          },
+          {
+            "id": "AO.SM.C0246",
+            "status": "GESTURE_TEXT_REVIEW_HELD"
+          },
+          {
+            "id": "AO.SM.C0271",
+            "status": "LAST_GOSPEL_EDITION_HELD"
+          },
+          {
+            "id": "AO.SM.C0272",
+            "status": "LAST_GOSPEL_EDITION_HELD"
+          },
+          {
+            "id": "AO.SM.C0273",
+            "status": "LAST_GOSPEL_EDITION_HELD"
+          },
+          {
+            "id": "AO.SM.C0274",
+            "status": "LAST_GOSPEL_EDITION_HELD"
+          }
+        ]
+      }
+    ]
+  },
+  "notes": [
+    "Ordered generated template review, not effective rendered Mass sessions. Incensation, optional Confiteor and other conditional omissions not applied here.",
+    "Duplicate Gospel heading held for native ownership correction; no production patch.",
+    "Chant split displayed in distinct template slots without changing native paragraph IDs."
+  ]
+}
