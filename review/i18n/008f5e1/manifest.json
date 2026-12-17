@@ -1,0 +1,102 @@
+{
+  "phase": "008F5E1",
+  "productionApproved": false,
+  "baselineSha256": "70d101bcde5f3bbeb5b97d1cf81508e2cddbf08fcdbb7312d70b1e0aea5248e6",
+  "candidate": {
+    "name": "Ad-Orientem-AO-I18N-008F5E1-review.zip",
+    "sha256": "182950cb69d772c8221d0478dca102105bf136acff6ebe07059ab5e9ebf47abd",
+    "bytes": 44010204
+  },
+  "kit": {
+    "name": "AO-I18N-008F5E1-first-litany-kit.zip",
+    "sha256": "5099d6de5b6cd2650494ce4e63f812b1db5d31ad919d1dae05eb642416aa1b08",
+    "bytes": 13775
+  },
+  "source": {
+    "latinBlob": "99bde667a9b0b2b70f5d7e50d5e7006f6483e73c",
+    "path": "Tempora/Quad6-6r.txt",
+    "lines": [
+      [
+        202,
+        260
+      ],
+      [
+        264,
+        264
+      ],
+      [
+        346,
+        346
+      ],
+      [
+        366,
+        370
+      ]
+    ],
+    "editionVerified": false,
+    "latinFingerprintChecks": 49
+  },
+  "coverage": {
+    "invocations": 46,
+    "responses": 46,
+    "litanyGroups": 9,
+    "branches": [
+      "none",
+      "font",
+      "fontBaptism",
+      "detached",
+      "detachedBaptism"
+    ],
+    "positions": {
+      "none": [
+        67,
+        68
+      ],
+      "font": [
+        67,
+        68
+      ],
+      "fontBaptism": [
+        67,
+        68
+      ],
+      "detached": [
+        68,
+        69
+      ],
+      "detachedBaptism": [
+        68,
+        69
+      ]
+    }
+  },
+  "qualification": {
+    "nodeVersion": "22.16.0",
+    "modelChecks": 159836,
+    "inventoryAndHookChecks": 1053,
+    "total": 160889,
+    "failed": 0,
+    "scenarios": 120,
+    "visits": 8148,
+    "offlineInventory": 513,
+    "archiveZipIntegrity": "passed",
+    "browser": "not executed",
+    "serviceWorkerRuntime": "not executed",
+    "resolver": "not executed"
+  },
+  "archive": {
+    "unchanged": 565,
+    "modified": 4,
+    "added": 1,
+    "removed": 0,
+    "hashes": {
+      "offline-worker.js": "65221b9646a9d502f2d3954d889bf15c0475379b755c024d8536b188866e6723",
+      "src/pray/vigil-fire-ui.mjs": "1cb1613c5284551e1cfd241c6d5cd401d713eecffd9ed0ca045ddffef216f918",
+      "src/pray/vigil-fire.mjs": "8ac02c1daa696ea725fba5b3fe2b864c58a54baf12093e3ed43a68df57a3e10e",
+      "vigil-fire-review.html": "51a451c1e1aafa2cbccbcd625c2586069c739eaffbb2e20d88e70b2e6bccb365",
+      "src/pray/vigil-litany-data.mjs": "810b662f1e90530b0da0c3021498fdddb2e60e614a2700ef6a120cfdd9e5c24b"
+    }
+  },
+  "scope": "First Litany, original provisional Polish drafts, source fingerprints, five explicitly selected baptismal configurations. No duplicated invocations. Detached departure after Trinity is a rubrical annotation, not simultaneous active rite; optional repetition from Sancta Maria documented only. No font branches to renewal boundary, other branches to water blessing boundary. No water blessing, baptism or renewal text implemented in this increment. Source grammatical anomaly Omnes sancte preserved. No approved edition resolution, native changes, browser/runtime tests or independent translation and rights clearance. GitHub manifest only; complete patch and replay tests in kit.",
+  "next": "008F5E2: blessing of baptismal water, dialogue and preface, gestures, oil and chrism, transfer to font; account for detached baptistery variant and concurrent Litany."
+}
