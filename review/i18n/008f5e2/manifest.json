@@ -1,0 +1,86 @@
+{
+  "phase": "008F5E2",
+  "productionApproved": false,
+  "baselineSha256": "182950cb69d772c8221d0478dca102105bf136acff6ebe07059ab5e9ebf47abd",
+  "candidate": {
+    "name": "Ad-Orientem-AO-I18N-008F5E2-review.zip",
+    "sha256": "33d94c02c09ba7646ef2cc9132fb248a2aa0ef807da27e372a1d86da1048c1c5",
+    "bytes": 44018368
+  },
+  "kit": {
+    "name": "AO-I18N-008F5E2-water-blessing-kit.zip",
+    "sha256": "b287c4441aa62f4044b99b429cfeca3c2677016e6bced5ae29c9ea80654ddc42",
+    "bytes": 19790
+  },
+  "source": {
+    "latinBlob": "99bde667a9b0b2b70f5d7e50d5e7006f6483e73c",
+    "path": "Tempora/Quad6-6r.txt",
+    "lines": [
+      263,
+      366
+    ],
+    "normalizedFingerprints": 23,
+    "editionVerified": false
+  },
+  "coverage": {
+    "principalTextBlocks": 23,
+    "immersions": 3,
+    "parallelDetachedBaptistery": true,
+    "repeatLitany": true,
+    "mainPositions": {
+      "none": [
+        67,
+        68
+      ],
+      "font": [
+        88,
+        89
+      ],
+      "fontBaptism": [
+        89,
+        90
+      ],
+      "detached": [
+        69,
+        70
+      ],
+      "detachedBaptism": [
+        69,
+        70
+      ]
+    },
+    "parallelPositions": {
+      "detached": 21,
+      "detachedBaptism": 22
+    }
+  },
+  "qualification": {
+    "nodeVersion": "22.16.0",
+    "modelChecks": 185918,
+    "inventoryAndHookChecks": 1066,
+    "total": 186984,
+    "failed": 0,
+    "scenarios": 120,
+    "mainVisits": 9228,
+    "offlineInventory": 514,
+    "archiveZipIntegrity": "passed",
+    "browser": "not executed",
+    "serviceWorkerRuntime": "not executed",
+    "resolver": "not executed"
+  },
+  "archive": {
+    "unchanged": 566,
+    "modified": 4,
+    "added": 1,
+    "removed": 0,
+    "hashes": {
+      "offline-worker.js": "179d28dd2085d3de1cd0bfef9ed4638bb490e3f78095b7e39bbced8e39735a53",
+      "src/pray/vigil-fire-ui.mjs": "99f443a047a362d36290762c5f7f6cc9d0881a372d7fab458a6ff8d2890be0d4",
+      "src/pray/vigil-fire.mjs": "30f20273c44917eaf993308bf29efd0423e15a83bedd57135cf56cbcde48353b",
+      "src/pray/vigil-water-data.mjs": "d340b92527a23b55deaf5f15d2dc1bc5f225cfa4a9ce4105279f000bca74d1b9",
+      "vigil-fire-review.html": "479aa28b4b480702cb5c7caa59669d2073a9671bab4baaf52b8007a375fe7465"
+    }
+  },
+  "scope": "Provisional original Polish texts and manually transcribed Latin, 23 source fingerprints. No-font skip, ordinary font progression and separate detached ministerial track; independent cursor, repeat Litany from Sancta Maria and join gate. Main progress indicator measures main track only. Baptism candidate ceremony remains manual boundary pending Roman Ritual source; no full baptism text. Faithful posture not inferred for water rite. Source anomalies retained; salutation macros manually expanded. Model/static qualification only; no browser or worker runtime, native changes, active Schola, approved edition, rights or independent linguistic approval. GitHub manifest only; full patch and replay tests supplied in kit.",
+  "next": "008F5E3: recover and qualify infant and adult baptism from appropriate Roman Ritual edition, including optional earlier preparatory ceremonies; then renewal of promises."
+}
