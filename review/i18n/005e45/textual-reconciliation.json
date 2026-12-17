@@ -1,0 +1,2103 @@
+{
+  "schema": "AO_ES_E45_TEXT_RECONCILIATION_V1",
+  "productionApproved": false,
+  "releaseAuthorized": false,
+  "runtimeAllowed": false,
+  "inputs": {
+    "corpus": {
+      "path": "review/i18n/005e44/pentecost-consolidated.json",
+      "blob": "0e11bacde704fa7ba25bdc7ae98da698d03d0596"
+    },
+    "terms": {
+      "path": "review/i18n/terminology-master.v1.json",
+      "blob": "a7f73082579358a3e62db3a22251188730e56657"
+    },
+    "easter": {
+      "path": "review/i18n/005e36/easter-review-ledger.json",
+      "blob": "815284d58aeb6f804292b2f430456a08590bb8ad"
+    },
+    "feasts": {
+      "path": "review/i18n/005e38/formularies-ledger.json",
+      "blob": "0f0b0c472c77cff51ddfcd2ffc0ffa75dd13c7ef"
+    },
+    "ember": {
+      "path": "review/i18n/005e39/chants-canon-ledger.json",
+      "blob": "63e45e9002ba7ebe28765b427b7a8dec239c274a"
+    }
+  },
+  "labels": [
+    {
+      "slot": "INTROIT",
+      "termId": "mass.introit",
+      "es": "Introito",
+      "runtimeAllowed": false
+    },
+    {
+      "slot": "COLLECT",
+      "termId": "mass.collect",
+      "es": "Colecta",
+      "runtimeAllowed": false
+    },
+    {
+      "slot": "EPISTLE",
+      "termId": "mass.epistle",
+      "es": "Epístola",
+      "runtimeAllowed": false
+    },
+    {
+      "slot": "GRADUAL",
+      "termId": "mass.gradual",
+      "es": "Gradual",
+      "runtimeAllowed": false
+    },
+    {
+      "slot": "ALLELUIA",
+      "termId": "mass.alleluia",
+      "es": "Aleluya",
+      "runtimeAllowed": false
+    },
+    {
+      "slot": "GOSPEL",
+      "termId": "mass.gospel",
+      "es": "Evangelio",
+      "runtimeAllowed": false
+    },
+    {
+      "slot": "OFFERTORY",
+      "termId": "mass.offertory_chant",
+      "es": "Canto del ofertorio",
+      "runtimeAllowed": false
+    },
+    {
+      "slot": "SECRET",
+      "termId": "mass.secret",
+      "es": "Secreta",
+      "runtimeAllowed": false
+    },
+    {
+      "slot": "COMMUNION",
+      "termId": "mass.communion_chant",
+      "es": "Antífona de comunión",
+      "runtimeAllowed": false
+    },
+    {
+      "slot": "POSTCOMMUNION",
+      "termId": "mass.postcommunion",
+      "es": "Poscomunión",
+      "runtimeAllowed": false
+    }
+  ],
+  "policy": {
+    "pronouns": "Singular divine address; plural faithful; no global replacement.",
+    "hostia": "Víctima or hostia by context; distinct from oblación.",
+    "gratia": "Gracia distinct from misericordia.",
+    "pietas": "Piedad or bondad by context.",
+    "salus": "Salvación or salud by context.",
+    "references": "Display aliases only; no renumbering.",
+    "doxology": "Retain E36 Gloria Patri wording; contextual endings held."
+  },
+  "proposals": [
+    {
+      "id": "E45-T001",
+      "sourceRef": "69bee3bc296f2f371b1091967a14c4bb07b12d2b:Oratio:body",
+      "affectedSlots": [
+        "Pent06-0/COLLECT/body"
+      ],
+      "before": "Dios de las virtudes, de quien procede todo lo óptimo, implanta en nuestros corazones el amor de tu nombre y concede en nosotros el aumento de la religión, para que nutras lo que es bueno y, con el celo de la piedad, guardes lo que has nutrido.",
+      "after": "Dios de los ejércitos, de quien procede todo lo mejor, implanta en nuestros corazones el amor de tu nombre y concede en nosotros el aumento de la religión, para que nutras lo que es bueno y, con el celo de la piedad, guardes lo que has nutrido.",
+      "reason": "Deus virtutum: divine title; avoid misleading abstract virtues.",
+      "status": "EDITORIAL_PROPOSAL",
+      "runtimeAllowed": false
+    },
+    {
+      "id": "E45-T002",
+      "sourceRef": "cd63373d6ad1fac0015b09f084c9634f585066c6:Secreta:body",
+      "affectedSlots": [
+        "Pent07-0/SECRET/body"
+      ],
+      "before": "Dios, que sancionaste la diversidad de las víctimas de la ley con la perfección de un solo sacrificio, recibe el sacrificio de tus siervos devotos y santifícalo con igual bendición, como los dones de Abel, para que lo que cada uno ofreció en honor de tu majestad aproveche a todos para la salvación.",
+      "after": "Dios, que consagraste la diversidad de las víctimas de la Ley mediante la perfección de un único sacrificio, recibe el sacrificio de tus siervos devotos y santifícalo con igual bendición, como los dones de Abel, para que lo que cada uno ofreció en honor de tu majestad aproveche a todos para la salvación.",
+      "reason": "Sanxisti: avoid punitive modern sense of sancionar.",
+      "status": "EDITORIAL_PROPOSAL",
+      "runtimeAllowed": false
+    },
+    {
+      "id": "E45-T003",
+      "sourceRef": "383e8b29b153b404136886ee52500f87ca11259f:Oratio:body",
+      "affectedSlots": [
+        "Pent08-0/COLLECT/body"
+      ],
+      "before": "Concédenos propicio, te rogamos, Señor, el espíritu de pensar y obrar siempre lo recto, para que quienes sin ti no podemos existir podamos vivir según tú.",
+      "after": "Concédenos propicio, te rogamos, Señor, el espíritu de pensar y obrar siempre rectamente, para que quienes sin ti no podemos existir podamos vivir según tú.",
+      "reason": "Spanish idiom.",
+      "status": "EDITORIAL_PROPOSAL",
+      "runtimeAllowed": false
+    },
+    {
+      "id": "E45-T004",
+      "sourceRef": "1c3263fa5a1b321a9b4bc2f00dd2bd500069cef3:Secreta:body",
+      "affectedSlots": [
+        "Pent10-0/SECRET/body"
+      ],
+      "before": "Séante ofrecidos, Señor, los sacrificios a ti consagrados, que nos has concedido presentar en honor de tu nombre para que se conviertan en remedios nuestros.",
+      "after": "Que te sean ofrecidos, Señor, los sacrificios a ti consagrados, que nos has concedido presentar en honor de tu nombre para que se conviertan en remedios nuestros.",
+      "reason": "Remove archaic enclitic.",
+      "status": "EDITORIAL_PROPOSAL",
+      "runtimeAllowed": false
+    },
+    {
+      "id": "E45-T005",
+      "sourceRef": "da5b4cd6cfad7938787fac5b2bd15e3748586288:Oratio:body",
+      "affectedSlots": [
+        "Pent11-0/COLLECT/body"
+      ],
+      "before": "Omnipotente y eterno Dios, que por la abundancia de tu bondad excede los méritos y deseos de quienes te suplican: derrama sobre nosotros tu misericordia, para que perdones lo que teme la conciencia y añadas lo que la oración no se atreve a pedir.",
+      "after": "Omnipotente y eterno Dios, que por la abundancia de tu bondad excedes los méritos y deseos de quienes te suplican: derrama sobre nosotros tu misericordia, para que perdones lo que teme la conciencia y añadas lo que la oración no se atreve a pedir.",
+      "reason": "Second-person agreement: excédis.",
+      "status": "EDITORIAL_PROPOSAL",
+      "runtimeAllowed": false
+    },
+    {
+      "id": "E45-T006",
+      "sourceRef": "d116ba13695c45655c28b5092a6c20be04e4514a:Postcommunio:body",
+      "affectedSlots": [
+        "Pent13-0/POSTCOMMUNION/body"
+      ],
+      "before": "Recibidos los sacramentos celestiales, te rogamos, Señor, que progresemos en el aumento de nuestra redención eterna.",
+      "after": "Recibidos los sacramentos celestiales, te rogamos, Señor, que avancemos hacia una participación cada vez mayor en la redención eterna.",
+      "reason": "Interpretive candidate for augmentum; independent review needed.",
+      "status": "EDITORIAL_PROPOSAL",
+      "runtimeAllowed": false
+    },
+    {
+      "id": "E45-T007",
+      "sourceRef": "b199299c3e7c9cdaa03ff6a6595717a00e909a07:Oratio:body",
+      "affectedSlots": [
+        "Pent14-0/COLLECT/body"
+      ],
+      "before": "Guarda, te rogamos, Señor, a tu Iglesia con perpetua benevolencia; y pues sin ti desfallece la humana mortalidad, sea siempre apartada de lo nocivo y encaminada a lo saludable por tus auxilios.",
+      "after": "Guarda, te rogamos, Señor, a tu Iglesia con perpetua benevolencia; y pues sin ti sucumbe la frágil condición humana, sea siempre apartada de lo nocivo y encaminada a lo saludable por tus auxilios.",
+      "reason": "Clarify humana mortalitas.",
+      "status": "EDITORIAL_PROPOSAL",
+      "runtimeAllowed": false
+    },
+    {
+      "id": "E45-T008",
+      "sourceRef": "5c00f4f55a7f0cf11ccedac5361e68a53510b792:Secreta:body",
+      "affectedSlots": [
+        "Pent16-0/SECRET/body"
+      ],
+      "before": "Purifícanos, te rogamos, Señor, por el efecto del presente sacrificio, y lleva misericordiosamente a cumplimiento en nosotros el que merezcamos participar de él.",
+      "after": "Purifícanos, te rogamos, Señor, por el efecto del presente sacrificio, y obra misericordiosamente en nosotros para que merezcamos participar de él.",
+      "reason": "Remove syntactic calque; retain divine agency.",
+      "status": "EDITORIAL_PROPOSAL",
+      "runtimeAllowed": false
+    },
+    {
+      "id": "E45-T009",
+      "sourceRef": "12148b5f40ddfa4bb516ed6674e43911c2b58b4a:Postcommunio:body",
+      "affectedSlots": [
+        "Pent18-0/POSTCOMMUNION/body"
+      ],
+      "before": "Te damos gracias, Señor, fortalecidos por el don sagrado, y suplicamos a tu misericordia que nos hagas dignos de participar de él.",
+      "after": "Te damos gracias, Señor, fortalecidos por el don sagrado, y suplicamos a tu misericordia que nos perfecciones haciéndonos dignos de participar de él.",
+      "reason": "Restore perfícias.",
+      "status": "EDITORIAL_PROPOSAL",
+      "runtimeAllowed": false
+    },
+    {
+      "id": "E45-T010",
+      "sourceRef": "8804e666d93fec358a44509e0219514c6142719e:Offertorium:chant",
+      "affectedSlots": [
+        "Pent21-0/OFFERTORY/chant"
+      ],
+      "before": "Job 1.1\nHabía en la tierra de Hus un hombre llamado Job, sencillo, recto y temeroso de Dios; Satanás pidió tentarlo y le fue dado por el Señor poder sobre sus bienes y su carne; perdió toda su hacienda y sus hijos, e hirió también su carne con una grave llaga.",
+      "after": "Job 1.1\nHabía en la tierra de Hus un hombre llamado Job, sencillo, recto y temeroso de Dios; Satanás pidió tentarlo y le fue dado por el Señor poder sobre sus bienes y su carne; Satanás destruyó todos los bienes de Job y a sus hijos, e hirió también su carne con una grave llaga.",
+      "reason": "Disambiguate agency of perdidit and vulneravit.",
+      "status": "EDITORIAL_PROPOSAL",
+      "runtimeAllowed": false
+    },
+    {
+      "id": "E45-T011",
+      "sourceRef": "8804e666d93fec358a44509e0219514c6142719e:Secreta:body",
+      "affectedSlots": [
+        "Pent21-0/SECRET/body"
+      ],
+      "before": "Recibe propicio, Señor, las víctimas con las que quisiste ser aplacado y que nos fuese restituida la salvación por tu poderosa bondad.",
+      "after": "Recibe propicio, Señor, las víctimas por las que quisiste ser aplacado y restituirnos la salvación con tu poderosa bondad.",
+      "reason": "Parallel syntax.",
+      "status": "EDITORIAL_PROPOSAL",
+      "runtimeAllowed": false
+    },
+    {
+      "id": "E45-T012",
+      "sourceRef": "01cec142c08d581979614a576bd830a70b04928c:Oratio:body",
+      "affectedSlots": [
+        "Pent24-0/COLLECT/body"
+      ],
+      "before": "Despierta, te rogamos, Señor, la voluntad de tus fieles, para que, llevando a cumplimiento con mayor celo el fruto de la obra divina, reciban mayores remedios de tu bondad.",
+      "after": "Mueve, te rogamos, Señor, las voluntades de tus fieles, para que, llevando a cumplimiento con mayor celo el fruto de la obra divina, reciban mayores remedios de tu bondad.",
+      "reason": "Preserve plural voluntates.",
+      "status": "EDITORIAL_PROPOSAL",
+      "runtimeAllowed": false
+    },
+    {
+      "id": "E45-T013",
+      "sourceRef": "01cec142c08d581979614a576bd830a70b04928c:Postcommunio:body",
+      "affectedSlots": [
+        "Pent24-0/POSTCOMMUNION/body"
+      ],
+      "before": "Concédenos, te rogamos, Señor, que por estos sacramentos que hemos recibido sea curado, mediante el don de su medicina, cuanto haya de vicioso en nuestra alma.",
+      "after": "Concédenos, te rogamos, Señor, que por estos sacramentos que hemos recibido sea curado, mediante el don de su medicina, todo cuanto haya de vicioso en nuestra alma.",
+      "reason": "Explicit quidquid.",
+      "status": "EDITORIAL_PROPOSAL",
+      "runtimeAllowed": false
+    },
+    {
+      "id": "E45-T014",
+      "sourceRef": "a1c27338ee6b8678f1bdb3bc956857723c3e7e29:Postcommunio:body",
+      "affectedSlots": [
+        "PentEpi3-0/POSTCOMMUNION/body"
+      ],
+      "before": "A quienes concedes, Señor, participar de tan grandes misterios, dígnate, te rogamos, hacernos verdaderamente aptos para sus efectos.",
+      "after": "A quienes concedes, Señor, participar de tan grandes misterios, dígnate, te rogamos, disponernos verdaderamente a recibir sus efectos.",
+      "reason": "Idiomatic aptare.",
+      "status": "EDITORIAL_PROPOSAL",
+      "runtimeAllowed": false
+    },
+    {
+      "id": "E45-T015",
+      "sourceRef": "ba220165832a54de3bddfcb5dec0d6d9079cdf6a:Secreta:body",
+      "affectedSlots": [
+        "PentEpi6-0/SECRET/body"
+      ],
+      "before": "Que esta oblación, oh Dios, te rogamos, nos purifique y renueve, nos gobierne y proteja.",
+      "after": "Que esta oblación, oh Dios, te rogamos, nos purifique y renueve, nos guíe y proteja.",
+      "reason": "Devotional register of gubernet.",
+      "status": "EDITORIAL_PROPOSAL",
+      "runtimeAllowed": false
+    }
+  ],
+  "referenceDisplay": [
+    {
+      "sourceRef": "6d1e60a5a0341cbcb0854a01e2d119831708f86d:Introitus:chant",
+      "line": 13,
+      "raw": "!Ps 12:6",
+      "display": "Sal 12:6",
+      "status": "DISPLAY_CANDIDATE",
+      "numbering": "SOURCE_VULGATE_UNCHANGED",
+      "runtimeAllowed": false
+    },
+    {
+      "sourceRef": "6d1e60a5a0341cbcb0854a01e2d119831708f86d:Introitus:chant",
+      "line": 15,
+      "raw": "!Ps 12:1",
+      "display": "Sal 12:1",
+      "status": "DISPLAY_CANDIDATE",
+      "numbering": "SOURCE_VULGATE_UNCHANGED",
+      "runtimeAllowed": false
+    },
+    {
+      "sourceRef": "6d1e60a5a0341cbcb0854a01e2d119831708f86d:Graduale:gradual",
+      "line": 30,
+      "raw": "!Ps 40:5; 40:2",
+      "display": "Sal 40:5; 40:2",
+      "status": "DISPLAY_CANDIDATE",
+      "numbering": "SOURCE_VULGATE_UNCHANGED",
+      "runtimeAllowed": false
+    },
+    {
+      "sourceRef": "6d1e60a5a0341cbcb0854a01e2d119831708f86d:Graduale:alleluia",
+      "line": 33,
+      "raw": "!Ps 5:2",
+      "display": "Sal 5:2",
+      "status": "DISPLAY_CANDIDATE",
+      "numbering": "SOURCE_VULGATE_UNCHANGED",
+      "runtimeAllowed": false
+    },
+    {
+      "sourceRef": "6d1e60a5a0341cbcb0854a01e2d119831708f86d:Offertorium:chant",
+      "line": 42,
+      "raw": "!Ps 5:3-4.",
+      "display": "Sal 5:3-4",
+      "status": "DISPLAY_CANDIDATE",
+      "numbering": "SOURCE_VULGATE_UNCHANGED",
+      "runtimeAllowed": false
+    },
+    {
+      "sourceRef": "6d1e60a5a0341cbcb0854a01e2d119831708f86d:Communio:chant",
+      "line": 50,
+      "raw": "!Ps 9:2-3",
+      "display": "Sal 9:2-3",
+      "status": "DISPLAY_CANDIDATE",
+      "numbering": "SOURCE_VULGATE_UNCHANGED",
+      "runtimeAllowed": false
+    },
+    {
+      "sourceRef": "6d1e60a5a0341cbcb0854a01e2d119831708f86d:Lectio:reading",
+      "line": 26,
+      "raw": "!1 Joannnes 4:8-21",
+      "display": null,
+      "status": "BOOK_ALIAS_HELD",
+      "numbering": "SOURCE_VULGATE_UNCHANGED",
+      "runtimeAllowed": false
+    },
+    {
+      "sourceRef": "6d1e60a5a0341cbcb0854a01e2d119831708f86d:Evangelium:reading",
+      "line": 38,
+      "raw": "!Luc 6:36-42",
+      "display": "Lc 6:36-42",
+      "status": "DISPLAY_CANDIDATE",
+      "numbering": "SOURCE_VULGATE_UNCHANGED",
+      "runtimeAllowed": false
+    },
+    {
+      "sourceRef": "934264dad5ea530084fc8dfe15eed79edf07c607:Introitus:chant",
+      "line": 17,
+      "raw": "!Ps 17:19-20",
+      "display": "Sal 17:19-20",
+      "status": "DISPLAY_CANDIDATE",
+      "numbering": "SOURCE_VULGATE_UNCHANGED",
+      "runtimeAllowed": false
+    },
+    {
+      "sourceRef": "934264dad5ea530084fc8dfe15eed79edf07c607:Introitus:chant",
+      "line": 19,
+      "raw": "!Ps 17:2-3",
+      "display": "Sal 17:2-3",
+      "status": "DISPLAY_CANDIDATE",
+      "numbering": "SOURCE_VULGATE_UNCHANGED",
+      "runtimeAllowed": false
+    },
+    {
+      "sourceRef": "934264dad5ea530084fc8dfe15eed79edf07c607:Graduale:gradual",
+      "line": 39,
+      "raw": "!Ps 119:1-2",
+      "display": "Sal 119:1-2",
+      "status": "DISPLAY_CANDIDATE",
+      "numbering": "SOURCE_VULGATE_UNCHANGED",
+      "runtimeAllowed": false
+    },
+    {
+      "sourceRef": "934264dad5ea530084fc8dfe15eed79edf07c607:Graduale:alleluia",
+      "line": 42,
+      "raw": "!Ps 7:2",
+      "display": "Sal 7:2",
+      "status": "DISPLAY_CANDIDATE",
+      "numbering": "SOURCE_VULGATE_UNCHANGED",
+      "runtimeAllowed": false
+    },
+    {
+      "sourceRef": "934264dad5ea530084fc8dfe15eed79edf07c607:Offertorium:chant",
+      "line": 51,
+      "raw": "!Ps 6:5",
+      "display": "Sal 6:5",
+      "status": "DISPLAY_CANDIDATE",
+      "numbering": "SOURCE_VULGATE_UNCHANGED",
+      "runtimeAllowed": false
+    },
+    {
+      "sourceRef": "934264dad5ea530084fc8dfe15eed79edf07c607:Communio:chant",
+      "line": 64,
+      "raw": "!Ps 12:6",
+      "display": "Sal 12:6",
+      "status": "DISPLAY_CANDIDATE",
+      "numbering": "SOURCE_VULGATE_UNCHANGED",
+      "runtimeAllowed": false
+    },
+    {
+      "sourceRef": "934264dad5ea530084fc8dfe15eed79edf07c607:Lectio:reading",
+      "line": 35,
+      "raw": "!1 John 3:13-18",
+      "display": null,
+      "status": "BOOK_ALIAS_HELD",
+      "numbering": "SOURCE_VULGATE_UNCHANGED",
+      "runtimeAllowed": false
+    },
+    {
+      "sourceRef": "934264dad5ea530084fc8dfe15eed79edf07c607:Evangelium:reading",
+      "line": 47,
+      "raw": "!Luc 14:16-24",
+      "display": "Lc 14:16-24",
+      "status": "DISPLAY_CANDIDATE",
+      "numbering": "SOURCE_VULGATE_UNCHANGED",
+      "runtimeAllowed": false
+    },
+    {
+      "sourceRef": "5628953fcc4824127c76690438af1c43493fb6b1:Introitus:chant",
+      "line": 14,
+      "raw": "!Ps. 24:16; 24:18",
+      "display": "Sal 24:16; 24:18",
+      "status": "DISPLAY_CANDIDATE",
+      "numbering": "SOURCE_VULGATE_UNCHANGED",
+      "runtimeAllowed": false
+    },
+    {
+      "sourceRef": "5628953fcc4824127c76690438af1c43493fb6b1:Introitus:chant",
+      "line": 16,
+      "raw": "!Ps. 24:1-2",
+      "display": "Sal 24:1-2",
+      "status": "DISPLAY_CANDIDATE",
+      "numbering": "SOURCE_VULGATE_UNCHANGED",
+      "runtimeAllowed": false
+    },
+    {
+      "sourceRef": "5628953fcc4824127c76690438af1c43493fb6b1:Graduale:gradual",
+      "line": 31,
+      "raw": "!Ps. 54:23; 54:17; 54:19",
+      "display": "Sal 54:23; 54:17; 54:19",
+      "status": "DISPLAY_CANDIDATE",
+      "numbering": "SOURCE_VULGATE_UNCHANGED",
+      "runtimeAllowed": false
+    },
+    {
+      "sourceRef": "5628953fcc4824127c76690438af1c43493fb6b1:Graduale:alleluia",
+      "line": 34,
+      "raw": "!Ps. 7:12",
+      "display": "Sal 7:12",
+      "status": "DISPLAY_CANDIDATE",
+      "numbering": "SOURCE_VULGATE_UNCHANGED",
+      "runtimeAllowed": false
+    },
+    {
+      "sourceRef": "5628953fcc4824127c76690438af1c43493fb6b1:Offertorium:chant",
+      "line": 43,
+      "raw": "!Ps. 9:11-12 9:13",
+      "display": "Sal 9:11-12 9:13",
+      "status": "DISPLAY_CANDIDATE",
+      "numbering": "SOURCE_VULGATE_UNCHANGED",
+      "runtimeAllowed": false
+    },
+    {
+      "sourceRef": "5628953fcc4824127c76690438af1c43493fb6b1:Communio:chant",
+      "line": 51,
+      "raw": "!Luc 15:10.",
+      "display": "Lc 15:10",
+      "status": "DISPLAY_CANDIDATE",
+      "numbering": "SOURCE_VULGATE_UNCHANGED",
+      "runtimeAllowed": false
+    },
+    {
+      "sourceRef": "5628953fcc4824127c76690438af1c43493fb6b1:Lectio:reading",
+      "line": 27,
+      "raw": "!1 Pet. 5:6-11",
+      "display": null,
+      "status": "BOOK_ALIAS_HELD",
+      "numbering": "SOURCE_VULGATE_UNCHANGED",
+      "runtimeAllowed": false
+    },
+    {
+      "sourceRef": "5628953fcc4824127c76690438af1c43493fb6b1:Evangelium:reading",
+      "line": 39,
+      "raw": "!Luc 15:1-10",
+      "display": "Lc 15:1-10",
+      "status": "DISPLAY_CANDIDATE",
+      "numbering": "SOURCE_VULGATE_UNCHANGED",
+      "runtimeAllowed": false
+    },
+    {
+      "sourceRef": "bb3f6bc65d635934faf7cf20092d1bfb38a2db86:Introitus:chant",
+      "line": 14,
+      "raw": "!Ps 26:1; 26:2",
+      "display": "Sal 26:1; 26:2",
+      "status": "DISPLAY_CANDIDATE",
+      "numbering": "SOURCE_VULGATE_UNCHANGED",
+      "runtimeAllowed": false
+    },
+    {
+      "sourceRef": "bb3f6bc65d635934faf7cf20092d1bfb38a2db86:Introitus:chant",
+      "line": 16,
+      "raw": "!Ps 26:3",
+      "display": "Sal 26:3",
+      "status": "DISPLAY_CANDIDATE",
+      "numbering": "SOURCE_VULGATE_UNCHANGED",
+      "runtimeAllowed": false
+    },
+    {
+      "sourceRef": "bb3f6bc65d635934faf7cf20092d1bfb38a2db86:Graduale:gradual",
+      "line": 31,
+      "raw": "!Ps 78:9; 78:10",
+      "display": "Sal 78:9; 78:10",
+      "status": "DISPLAY_CANDIDATE",
+      "numbering": "SOURCE_VULGATE_UNCHANGED",
+      "runtimeAllowed": false
+    },
+    {
+      "sourceRef": "bb3f6bc65d635934faf7cf20092d1bfb38a2db86:Graduale:alleluia",
+      "line": 35,
+      "raw": "!Ps 9:5; 9:10",
+      "display": "Sal 9:5; 9:10",
+      "status": "DISPLAY_CANDIDATE",
+      "numbering": "SOURCE_VULGATE_UNCHANGED",
+      "runtimeAllowed": false
+    },
+    {
+      "sourceRef": "bb3f6bc65d635934faf7cf20092d1bfb38a2db86:Offertorium:chant",
+      "line": 44,
+      "raw": "!Ps 12:4-5",
+      "display": "Sal 12:4-5",
+      "status": "DISPLAY_CANDIDATE",
+      "numbering": "SOURCE_VULGATE_UNCHANGED",
+      "runtimeAllowed": false
+    },
+    {
+      "sourceRef": "bb3f6bc65d635934faf7cf20092d1bfb38a2db86:Communio:chant",
+      "line": 51,
+      "raw": "!Ps 17:3",
+      "display": "Sal 17:3",
+      "status": "DISPLAY_CANDIDATE",
+      "numbering": "SOURCE_VULGATE_UNCHANGED",
+      "runtimeAllowed": false
+    },
+    {
+      "sourceRef": "bb3f6bc65d635934faf7cf20092d1bfb38a2db86:Lectio:reading",
+      "line": 27,
+      "raw": "!Rom 8:18-23",
+      "display": "Rom 8:18-23",
+      "status": "DISPLAY_CANDIDATE",
+      "numbering": "SOURCE_VULGATE_UNCHANGED",
+      "runtimeAllowed": false
+    },
+    {
+      "sourceRef": "bb3f6bc65d635934faf7cf20092d1bfb38a2db86:Evangelium:reading",
+      "line": 40,
+      "raw": "!Luc 5:1-11",
+      "display": "Lc 5:1-11",
+      "status": "DISPLAY_CANDIDATE",
+      "numbering": "SOURCE_VULGATE_UNCHANGED",
+      "runtimeAllowed": false
+    },
+    {
+      "sourceRef": "2cc7d77d47defc63e10812988aa49bb5be0b953b:Introitus:chant",
+      "line": 14,
+      "raw": "!Ps 26:7; 26:9",
+      "display": "Sal 26:7; 26:9",
+      "status": "DISPLAY_CANDIDATE",
+      "numbering": "SOURCE_VULGATE_UNCHANGED",
+      "runtimeAllowed": false
+    },
+    {
+      "sourceRef": "2cc7d77d47defc63e10812988aa49bb5be0b953b:Introitus:chant",
+      "line": 16,
+      "raw": "!Ps 26:1",
+      "display": "Sal 26:1",
+      "status": "DISPLAY_CANDIDATE",
+      "numbering": "SOURCE_VULGATE_UNCHANGED",
+      "runtimeAllowed": false
+    },
+    {
+      "sourceRef": "2cc7d77d47defc63e10812988aa49bb5be0b953b:Graduale:gradual",
+      "line": 31,
+      "raw": "!Ps 83:10; 83:9",
+      "display": "Sal 83:10; 83:9",
+      "status": "DISPLAY_CANDIDATE",
+      "numbering": "SOURCE_VULGATE_UNCHANGED",
+      "runtimeAllowed": false
+    },
+    {
+      "sourceRef": "2cc7d77d47defc63e10812988aa49bb5be0b953b:Graduale:alleluia",
+      "line": 35,
+      "raw": "!Ps 20:1",
+      "display": "Sal 20:1",
+      "status": "DISPLAY_CANDIDATE",
+      "numbering": "SOURCE_VULGATE_UNCHANGED",
+      "runtimeAllowed": false
+    },
+    {
+      "sourceRef": "2cc7d77d47defc63e10812988aa49bb5be0b953b:Offertorium:chant",
+      "line": 44,
+      "raw": "!Ps 15:7 et 8",
+      "display": "Sal 15:7 y 8",
+      "status": "DISPLAY_CANDIDATE",
+      "numbering": "SOURCE_VULGATE_UNCHANGED",
+      "runtimeAllowed": false
+    },
+    {
+      "sourceRef": "2cc7d77d47defc63e10812988aa49bb5be0b953b:Communio:chant",
+      "line": 52,
+      "raw": "!Ps 26:4",
+      "display": "Sal 26:4",
+      "status": "DISPLAY_CANDIDATE",
+      "numbering": "SOURCE_VULGATE_UNCHANGED",
+      "runtimeAllowed": false
+    },
+    {
+      "sourceRef": "2cc7d77d47defc63e10812988aa49bb5be0b953b:Lectio:reading",
+      "line": 27,
+      "raw": "!1 Pet 3:8-15",
+      "display": null,
+      "status": "BOOK_ALIAS_HELD",
+      "numbering": "SOURCE_VULGATE_UNCHANGED",
+      "runtimeAllowed": false
+    },
+    {
+      "sourceRef": "2cc7d77d47defc63e10812988aa49bb5be0b953b:Evangelium:reading",
+      "line": 40,
+      "raw": "!Matt 5:20-24",
+      "display": "Mt 5:20-24",
+      "status": "DISPLAY_CANDIDATE",
+      "numbering": "SOURCE_VULGATE_UNCHANGED",
+      "runtimeAllowed": false
+    },
+    {
+      "sourceRef": "69bee3bc296f2f371b1091967a14c4bb07b12d2b:Introitus:chant",
+      "line": 14,
+      "raw": "!Ps 27:8-9",
+      "display": "Sal 27:8-9",
+      "status": "DISPLAY_CANDIDATE",
+      "numbering": "SOURCE_VULGATE_UNCHANGED",
+      "runtimeAllowed": false
+    },
+    {
+      "sourceRef": "69bee3bc296f2f371b1091967a14c4bb07b12d2b:Introitus:chant",
+      "line": 16,
+      "raw": "!Ps 27:1",
+      "display": "Sal 27:1",
+      "status": "DISPLAY_CANDIDATE",
+      "numbering": "SOURCE_VULGATE_UNCHANGED",
+      "runtimeAllowed": false
+    },
+    {
+      "sourceRef": "69bee3bc296f2f371b1091967a14c4bb07b12d2b:Graduale:gradual",
+      "line": 31,
+      "raw": "!Ps 89:13; 89:1",
+      "display": "Sal 89:13; 89:1",
+      "status": "DISPLAY_CANDIDATE",
+      "numbering": "SOURCE_VULGATE_UNCHANGED",
+      "runtimeAllowed": false
+    },
+    {
+      "sourceRef": "69bee3bc296f2f371b1091967a14c4bb07b12d2b:Graduale:alleluia",
+      "line": 35,
+      "raw": "!Ps 30:2-3",
+      "display": "Sal 30:2-3",
+      "status": "DISPLAY_CANDIDATE",
+      "numbering": "SOURCE_VULGATE_UNCHANGED",
+      "runtimeAllowed": false
+    },
+    {
+      "sourceRef": "69bee3bc296f2f371b1091967a14c4bb07b12d2b:Offertorium:chant",
+      "line": 44,
+      "raw": "!Ps 16:5; 16:6-7",
+      "display": "Sal 16:5; 16:6-7",
+      "status": "DISPLAY_CANDIDATE",
+      "numbering": "SOURCE_VULGATE_UNCHANGED",
+      "runtimeAllowed": false
+    },
+    {
+      "sourceRef": "69bee3bc296f2f371b1091967a14c4bb07b12d2b:Communio:chant",
+      "line": 52,
+      "raw": "!Ps 26:6",
+      "display": "Sal 26:6",
+      "status": "DISPLAY_CANDIDATE",
+      "numbering": "SOURCE_VULGATE_UNCHANGED",
+      "runtimeAllowed": false
+    },
+    {
+      "sourceRef": "69bee3bc296f2f371b1091967a14c4bb07b12d2b:Lectio:reading",
+      "line": 27,
+      "raw": "!Rom 6:3-11",
+      "display": "Rom 6:3-11",
+      "status": "DISPLAY_CANDIDATE",
+      "numbering": "SOURCE_VULGATE_UNCHANGED",
+      "runtimeAllowed": false
+    },
+    {
+      "sourceRef": "69bee3bc296f2f371b1091967a14c4bb07b12d2b:Evangelium:reading",
+      "line": 40,
+      "raw": "!Marc 8:1-9",
+      "display": "Mc 8:1-9",
+      "status": "DISPLAY_CANDIDATE",
+      "numbering": "SOURCE_VULGATE_UNCHANGED",
+      "runtimeAllowed": false
+    },
+    {
+      "sourceRef": "cd63373d6ad1fac0015b09f084c9634f585066c6:Introitus:chant",
+      "line": 14,
+      "raw": "!Ps 46:2",
+      "display": "Sal 46:2",
+      "status": "DISPLAY_CANDIDATE",
+      "numbering": "SOURCE_VULGATE_UNCHANGED",
+      "runtimeAllowed": false
+    },
+    {
+      "sourceRef": "cd63373d6ad1fac0015b09f084c9634f585066c6:Introitus:chant",
+      "line": 16,
+      "raw": "!Ps 46:3",
+      "display": "Sal 46:3",
+      "status": "DISPLAY_CANDIDATE",
+      "numbering": "SOURCE_VULGATE_UNCHANGED",
+      "runtimeAllowed": false
+    },
+    {
+      "sourceRef": "cd63373d6ad1fac0015b09f084c9634f585066c6:Graduale:gradual",
+      "line": 31,
+      "raw": "!Ps 33:12; 33:6",
+      "display": "Sal 33:12; 33:6",
+      "status": "DISPLAY_CANDIDATE",
+      "numbering": "SOURCE_VULGATE_UNCHANGED",
+      "runtimeAllowed": false
+    },
+    {
+      "sourceRef": "cd63373d6ad1fac0015b09f084c9634f585066c6:Graduale:alleluia",
+      "line": 35,
+      "raw": "!Ps 46:2",
+      "display": "Sal 46:2",
+      "status": "DISPLAY_CANDIDATE",
+      "numbering": "SOURCE_VULGATE_UNCHANGED",
+      "runtimeAllowed": false
+    },
+    {
+      "sourceRef": "cd63373d6ad1fac0015b09f084c9634f585066c6:Offertorium:chant",
+      "line": 44,
+      "raw": "!Dan 3:40",
+      "display": "Dan 3:40",
+      "status": "DISPLAY_CANDIDATE",
+      "numbering": "SOURCE_VULGATE_UNCHANGED",
+      "runtimeAllowed": false
+    },
+    {
+      "sourceRef": "cd63373d6ad1fac0015b09f084c9634f585066c6:Communio:chant",
+      "line": 52,
+      "raw": "!Ps 30:3",
+      "display": "Sal 30:3",
+      "status": "DISPLAY_CANDIDATE",
+      "numbering": "SOURCE_VULGATE_UNCHANGED",
+      "runtimeAllowed": false
+    },
+    {
+      "sourceRef": "cd63373d6ad1fac0015b09f084c9634f585066c6:Lectio:reading",
+      "line": 27,
+      "raw": "!Rom 6:19-23",
+      "display": "Rom 6:19-23",
+      "status": "DISPLAY_CANDIDATE",
+      "numbering": "SOURCE_VULGATE_UNCHANGED",
+      "runtimeAllowed": false
+    },
+    {
+      "sourceRef": "cd63373d6ad1fac0015b09f084c9634f585066c6:Evangelium:reading",
+      "line": 40,
+      "raw": "!Matt 7:15-21",
+      "display": "Mt 7:15-21",
+      "status": "DISPLAY_CANDIDATE",
+      "numbering": "SOURCE_VULGATE_UNCHANGED",
+      "runtimeAllowed": false
+    },
+    {
+      "sourceRef": "383e8b29b153b404136886ee52500f87ca11259f:Introitus:chant",
+      "line": 14,
+      "raw": "!Ps 47:10-11.",
+      "display": "Sal 47:10-11",
+      "status": "DISPLAY_CANDIDATE",
+      "numbering": "SOURCE_VULGATE_UNCHANGED",
+      "runtimeAllowed": false
+    },
+    {
+      "sourceRef": "383e8b29b153b404136886ee52500f87ca11259f:Introitus:chant",
+      "line": 16,
+      "raw": "!Ps 47:2.",
+      "display": "Sal 47:2",
+      "status": "DISPLAY_CANDIDATE",
+      "numbering": "SOURCE_VULGATE_UNCHANGED",
+      "runtimeAllowed": false
+    },
+    {
+      "sourceRef": "383e8b29b153b404136886ee52500f87ca11259f:Graduale:gradual",
+      "line": 31,
+      "raw": "!Ps 30:3",
+      "display": "Sal 30:3",
+      "status": "DISPLAY_CANDIDATE",
+      "numbering": "SOURCE_VULGATE_UNCHANGED",
+      "runtimeAllowed": false
+    },
+    {
+      "sourceRef": "383e8b29b153b404136886ee52500f87ca11259f:Graduale:gradual",
+      "line": 33,
+      "raw": "!Ps 70:1",
+      "display": "Sal 70:1",
+      "status": "DISPLAY_CANDIDATE",
+      "numbering": "SOURCE_VULGATE_UNCHANGED",
+      "runtimeAllowed": false
+    },
+    {
+      "sourceRef": "383e8b29b153b404136886ee52500f87ca11259f:Graduale:alleluia",
+      "line": 36,
+      "raw": "!Ps 47:2",
+      "display": "Sal 47:2",
+      "status": "DISPLAY_CANDIDATE",
+      "numbering": "SOURCE_VULGATE_UNCHANGED",
+      "runtimeAllowed": false
+    },
+    {
+      "sourceRef": "383e8b29b153b404136886ee52500f87ca11259f:Offertorium:chant",
+      "line": 45,
+      "raw": "!Ps 17:28; 17:32",
+      "display": "Sal 17:28; 17:32",
+      "status": "DISPLAY_CANDIDATE",
+      "numbering": "SOURCE_VULGATE_UNCHANGED",
+      "runtimeAllowed": false
+    },
+    {
+      "sourceRef": "383e8b29b153b404136886ee52500f87ca11259f:Communio:chant",
+      "line": 53,
+      "raw": "!Ps 33:9",
+      "display": "Sal 33:9",
+      "status": "DISPLAY_CANDIDATE",
+      "numbering": "SOURCE_VULGATE_UNCHANGED",
+      "runtimeAllowed": false
+    },
+    {
+      "sourceRef": "383e8b29b153b404136886ee52500f87ca11259f:Lectio:reading",
+      "line": 27,
+      "raw": "!Rom 8:12-17",
+      "display": "Rom 8:12-17",
+      "status": "DISPLAY_CANDIDATE",
+      "numbering": "SOURCE_VULGATE_UNCHANGED",
+      "runtimeAllowed": false
+    },
+    {
+      "sourceRef": "383e8b29b153b404136886ee52500f87ca11259f:Evangelium:reading",
+      "line": 41,
+      "raw": "!Luc 16:1-9",
+      "display": "Lc 16:1-9",
+      "status": "DISPLAY_CANDIDATE",
+      "numbering": "SOURCE_VULGATE_UNCHANGED",
+      "runtimeAllowed": false
+    },
+    {
+      "sourceRef": "183c70f49d62b4f796bac2425405676633894a70:Introitus:chant",
+      "line": 14,
+      "raw": "!Ps 53:6-7",
+      "display": "Sal 53:6-7",
+      "status": "DISPLAY_CANDIDATE",
+      "numbering": "SOURCE_VULGATE_UNCHANGED",
+      "runtimeAllowed": false
+    },
+    {
+      "sourceRef": "183c70f49d62b4f796bac2425405676633894a70:Introitus:chant",
+      "line": 16,
+      "raw": "!Ps 53:3",
+      "display": "Sal 53:3",
+      "status": "DISPLAY_CANDIDATE",
+      "numbering": "SOURCE_VULGATE_UNCHANGED",
+      "runtimeAllowed": false
+    },
+    {
+      "sourceRef": "183c70f49d62b4f796bac2425405676633894a70:Graduale:gradual",
+      "line": 31,
+      "raw": "!Ps 8:2",
+      "display": "Sal 8:2",
+      "status": "DISPLAY_CANDIDATE",
+      "numbering": "SOURCE_VULGATE_UNCHANGED",
+      "runtimeAllowed": false
+    },
+    {
+      "sourceRef": "183c70f49d62b4f796bac2425405676633894a70:Graduale:alleluia",
+      "line": 35,
+      "raw": "!Ps 58:2",
+      "display": "Sal 58:2",
+      "status": "DISPLAY_CANDIDATE",
+      "numbering": "SOURCE_VULGATE_UNCHANGED",
+      "runtimeAllowed": false
+    },
+    {
+      "sourceRef": "183c70f49d62b4f796bac2425405676633894a70:Offertorium:chant",
+      "line": 44,
+      "raw": "!Ps 18:9, 10, 11, 12",
+      "display": "Sal 18:9, 10, 11, 12",
+      "status": "DISPLAY_CANDIDATE",
+      "numbering": "SOURCE_VULGATE_UNCHANGED",
+      "runtimeAllowed": false
+    },
+    {
+      "sourceRef": "183c70f49d62b4f796bac2425405676633894a70:Communio:chant",
+      "line": 52,
+      "raw": "!Joann 6:57",
+      "display": "Jn 6:57",
+      "status": "DISPLAY_CANDIDATE",
+      "numbering": "SOURCE_VULGATE_UNCHANGED",
+      "runtimeAllowed": false
+    },
+    {
+      "sourceRef": "183c70f49d62b4f796bac2425405676633894a70:Lectio:reading",
+      "line": 27,
+      "raw": "!1 Cor 10:6-13",
+      "display": "1 Cor 10:6-13",
+      "status": "DISPLAY_CANDIDATE",
+      "numbering": "SOURCE_VULGATE_UNCHANGED",
+      "runtimeAllowed": false
+    },
+    {
+      "sourceRef": "183c70f49d62b4f796bac2425405676633894a70:Evangelium:reading",
+      "line": 40,
+      "raw": "!Luc 19:41-47",
+      "display": "Lc 19:41-47",
+      "status": "DISPLAY_CANDIDATE",
+      "numbering": "SOURCE_VULGATE_UNCHANGED",
+      "runtimeAllowed": false
+    },
+    {
+      "sourceRef": "1c3263fa5a1b321a9b4bc2f00dd2bd500069cef3:Introitus:chant",
+      "line": 14,
+      "raw": "!Ps 54:17-20; 54:23",
+      "display": "Sal 54:17-20; 54:23",
+      "status": "DISPLAY_CANDIDATE",
+      "numbering": "SOURCE_VULGATE_UNCHANGED",
+      "runtimeAllowed": false
+    },
+    {
+      "sourceRef": "1c3263fa5a1b321a9b4bc2f00dd2bd500069cef3:Introitus:chant",
+      "line": 16,
+      "raw": "!Ps 54:2-3",
+      "display": "Sal 54:2-3",
+      "status": "DISPLAY_CANDIDATE",
+      "numbering": "SOURCE_VULGATE_UNCHANGED",
+      "runtimeAllowed": false
+    },
+    {
+      "sourceRef": "1c3263fa5a1b321a9b4bc2f00dd2bd500069cef3:Graduale:gradual",
+      "line": 31,
+      "raw": "!Ps 16:8; 16:2",
+      "display": "Sal 16:8; 16:2",
+      "status": "DISPLAY_CANDIDATE",
+      "numbering": "SOURCE_VULGATE_UNCHANGED",
+      "runtimeAllowed": false
+    },
+    {
+      "sourceRef": "1c3263fa5a1b321a9b4bc2f00dd2bd500069cef3:Graduale:alleluia",
+      "line": 35,
+      "raw": "!Ps 64:2",
+      "display": "Sal 64:2",
+      "status": "DISPLAY_CANDIDATE",
+      "numbering": "SOURCE_VULGATE_UNCHANGED",
+      "runtimeAllowed": false
+    },
+    {
+      "sourceRef": "1c3263fa5a1b321a9b4bc2f00dd2bd500069cef3:Offertorium:chant",
+      "line": 44,
+      "raw": "!Ps 24:1-3",
+      "display": "Sal 24:1-3",
+      "status": "DISPLAY_CANDIDATE",
+      "numbering": "SOURCE_VULGATE_UNCHANGED",
+      "runtimeAllowed": false
+    },
+    {
+      "sourceRef": "1c3263fa5a1b321a9b4bc2f00dd2bd500069cef3:Communio:chant",
+      "line": 52,
+      "raw": "!Ps 50:21",
+      "display": "Sal 50:21",
+      "status": "DISPLAY_CANDIDATE",
+      "numbering": "SOURCE_VULGATE_UNCHANGED",
+      "runtimeAllowed": false
+    },
+    {
+      "sourceRef": "1c3263fa5a1b321a9b4bc2f00dd2bd500069cef3:Lectio:reading",
+      "line": 27,
+      "raw": "!1 Cor 12:2-11",
+      "display": "1 Cor 12:2-11",
+      "status": "DISPLAY_CANDIDATE",
+      "numbering": "SOURCE_VULGATE_UNCHANGED",
+      "runtimeAllowed": false
+    },
+    {
+      "sourceRef": "1c3263fa5a1b321a9b4bc2f00dd2bd500069cef3:Evangelium:reading",
+      "line": 40,
+      "raw": "!Luc 18:9-14",
+      "display": "Lc 18:9-14",
+      "status": "DISPLAY_CANDIDATE",
+      "numbering": "SOURCE_VULGATE_UNCHANGED",
+      "runtimeAllowed": false
+    },
+    {
+      "sourceRef": "da5b4cd6cfad7938787fac5b2bd15e3748586288:Introitus:chant",
+      "line": 14,
+      "raw": "!Ps 67:6-7; 67:36",
+      "display": "Sal 67:6-7; 67:36",
+      "status": "DISPLAY_CANDIDATE",
+      "numbering": "SOURCE_VULGATE_UNCHANGED",
+      "runtimeAllowed": false
+    },
+    {
+      "sourceRef": "da5b4cd6cfad7938787fac5b2bd15e3748586288:Introitus:chant",
+      "line": 16,
+      "raw": "!Ps 67:2",
+      "display": "Sal 67:2",
+      "status": "DISPLAY_CANDIDATE",
+      "numbering": "SOURCE_VULGATE_UNCHANGED",
+      "runtimeAllowed": false
+    },
+    {
+      "sourceRef": "da5b4cd6cfad7938787fac5b2bd15e3748586288:Graduale:gradual",
+      "line": 31,
+      "raw": "!Ps 27:7 27:1",
+      "display": "Sal 27:7 27:1",
+      "status": "DISPLAY_CANDIDATE",
+      "numbering": "SOURCE_VULGATE_UNCHANGED",
+      "runtimeAllowed": false
+    },
+    {
+      "sourceRef": "da5b4cd6cfad7938787fac5b2bd15e3748586288:Graduale:alleluia",
+      "line": 34,
+      "raw": "!Ps 80:2-3",
+      "display": "Sal 80:2-3",
+      "status": "DISPLAY_CANDIDATE",
+      "numbering": "SOURCE_VULGATE_UNCHANGED",
+      "runtimeAllowed": false
+    },
+    {
+      "sourceRef": "da5b4cd6cfad7938787fac5b2bd15e3748586288:Offertorium:chant",
+      "line": 43,
+      "raw": "!Ps 29:2-3",
+      "display": "Sal 29:2-3",
+      "status": "DISPLAY_CANDIDATE",
+      "numbering": "SOURCE_VULGATE_UNCHANGED",
+      "runtimeAllowed": false
+    },
+    {
+      "sourceRef": "da5b4cd6cfad7938787fac5b2bd15e3748586288:Communio:chant",
+      "line": 51,
+      "raw": "!Prov 3:9-10",
+      "display": "Prov 3:9-10",
+      "status": "DISPLAY_CANDIDATE",
+      "numbering": "SOURCE_VULGATE_UNCHANGED",
+      "runtimeAllowed": false
+    },
+    {
+      "sourceRef": "da5b4cd6cfad7938787fac5b2bd15e3748586288:Lectio:reading",
+      "line": 27,
+      "raw": "!1 Cor 15:1-10",
+      "display": "1 Cor 15:1-10",
+      "status": "DISPLAY_CANDIDATE",
+      "numbering": "SOURCE_VULGATE_UNCHANGED",
+      "runtimeAllowed": false
+    },
+    {
+      "sourceRef": "da5b4cd6cfad7938787fac5b2bd15e3748586288:Evangelium:reading",
+      "line": 39,
+      "raw": "!Marc 7:31-37",
+      "display": "Mc 7:31-37",
+      "status": "DISPLAY_CANDIDATE",
+      "numbering": "SOURCE_VULGATE_UNCHANGED",
+      "runtimeAllowed": false
+    },
+    {
+      "sourceRef": "83f334b8cfaa68f3db52d659074b1e2a0ffb26f9:Introitus:chant",
+      "line": 14,
+      "raw": "!Ps 69:2-3",
+      "display": "Sal 69:2-3",
+      "status": "DISPLAY_CANDIDATE",
+      "numbering": "SOURCE_VULGATE_UNCHANGED",
+      "runtimeAllowed": false
+    },
+    {
+      "sourceRef": "83f334b8cfaa68f3db52d659074b1e2a0ffb26f9:Introitus:chant",
+      "line": 16,
+      "raw": "!Ps 69:4",
+      "display": "Sal 69:4",
+      "status": "DISPLAY_CANDIDATE",
+      "numbering": "SOURCE_VULGATE_UNCHANGED",
+      "runtimeAllowed": false
+    },
+    {
+      "sourceRef": "83f334b8cfaa68f3db52d659074b1e2a0ffb26f9:Graduale:gradual",
+      "line": 31,
+      "raw": "!Ps 33:2-3",
+      "display": "Sal 33:2-3",
+      "status": "DISPLAY_CANDIDATE",
+      "numbering": "SOURCE_VULGATE_UNCHANGED",
+      "runtimeAllowed": false
+    },
+    {
+      "sourceRef": "83f334b8cfaa68f3db52d659074b1e2a0ffb26f9:Graduale:alleluia",
+      "line": 34,
+      "raw": "!Ps 87:2",
+      "display": "Sal 87:2",
+      "status": "DISPLAY_CANDIDATE",
+      "numbering": "SOURCE_VULGATE_UNCHANGED",
+      "runtimeAllowed": false
+    },
+    {
+      "sourceRef": "83f334b8cfaa68f3db52d659074b1e2a0ffb26f9:Offertorium:chant",
+      "line": 43,
+      "raw": "!Exod 32:11 32:13; 32:14",
+      "display": "Ex 32:11 32:13; 32:14",
+      "status": "DISPLAY_CANDIDATE",
+      "numbering": "SOURCE_VULGATE_UNCHANGED",
+      "runtimeAllowed": false
+    },
+    {
+      "sourceRef": "83f334b8cfaa68f3db52d659074b1e2a0ffb26f9:Communio:chant",
+      "line": 51,
+      "raw": "!Ps 103:13; 103:14-15",
+      "display": "Sal 103:13; 103:14-15",
+      "status": "DISPLAY_CANDIDATE",
+      "numbering": "SOURCE_VULGATE_UNCHANGED",
+      "runtimeAllowed": false
+    },
+    {
+      "sourceRef": "83f334b8cfaa68f3db52d659074b1e2a0ffb26f9:Lectio:reading",
+      "line": 27,
+      "raw": "!2 Cor 3:4-9",
+      "display": "2 Cor 3:4-9",
+      "status": "DISPLAY_CANDIDATE",
+      "numbering": "SOURCE_VULGATE_UNCHANGED",
+      "runtimeAllowed": false
+    },
+    {
+      "sourceRef": "83f334b8cfaa68f3db52d659074b1e2a0ffb26f9:Evangelium:reading",
+      "line": 39,
+      "raw": "!Luc 10:23-37",
+      "display": "Lc 10:23-37",
+      "status": "DISPLAY_CANDIDATE",
+      "numbering": "SOURCE_VULGATE_UNCHANGED",
+      "runtimeAllowed": false
+    },
+    {
+      "sourceRef": "d116ba13695c45655c28b5092a6c20be04e4514a:Introitus:chant",
+      "line": 14,
+      "raw": "!Ps 73:20; 73:19; 73:23",
+      "display": "Sal 73:20; 73:19; 73:23",
+      "status": "DISPLAY_CANDIDATE",
+      "numbering": "SOURCE_VULGATE_UNCHANGED",
+      "runtimeAllowed": false
+    },
+    {
+      "sourceRef": "d116ba13695c45655c28b5092a6c20be04e4514a:Introitus:chant",
+      "line": 16,
+      "raw": "!Ps 73:1",
+      "display": "Sal 73:1",
+      "status": "DISPLAY_CANDIDATE",
+      "numbering": "SOURCE_VULGATE_UNCHANGED",
+      "runtimeAllowed": false
+    },
+    {
+      "sourceRef": "d116ba13695c45655c28b5092a6c20be04e4514a:Graduale:gradual",
+      "line": 31,
+      "raw": "!Ps 73:20; 73:19; 73:22",
+      "display": "Sal 73:20; 73:19; 73:22",
+      "status": "DISPLAY_CANDIDATE",
+      "numbering": "SOURCE_VULGATE_UNCHANGED",
+      "runtimeAllowed": false
+    },
+    {
+      "sourceRef": "d116ba13695c45655c28b5092a6c20be04e4514a:Graduale:alleluia",
+      "line": 34,
+      "raw": "!Ps 89:1",
+      "display": "Sal 89:1",
+      "status": "DISPLAY_CANDIDATE",
+      "numbering": "SOURCE_VULGATE_UNCHANGED",
+      "runtimeAllowed": false
+    },
+    {
+      "sourceRef": "d116ba13695c45655c28b5092a6c20be04e4514a:Offertorium:chant",
+      "line": 43,
+      "raw": "!Ps 30:15-16",
+      "display": "Sal 30:15-16",
+      "status": "DISPLAY_CANDIDATE",
+      "numbering": "SOURCE_VULGATE_UNCHANGED",
+      "runtimeAllowed": false
+    },
+    {
+      "sourceRef": "d116ba13695c45655c28b5092a6c20be04e4514a:Communio:chant",
+      "line": 51,
+      "raw": "!Sap 16:20",
+      "display": "Sab 16:20",
+      "status": "DISPLAY_CANDIDATE",
+      "numbering": "SOURCE_VULGATE_UNCHANGED",
+      "runtimeAllowed": false
+    },
+    {
+      "sourceRef": "d116ba13695c45655c28b5092a6c20be04e4514a:Lectio:reading",
+      "line": 27,
+      "raw": "!Gal 3:16-22",
+      "display": "Gál 3:16-22",
+      "status": "DISPLAY_CANDIDATE",
+      "numbering": "SOURCE_VULGATE_UNCHANGED",
+      "runtimeAllowed": false
+    },
+    {
+      "sourceRef": "d116ba13695c45655c28b5092a6c20be04e4514a:Evangelium:reading",
+      "line": 39,
+      "raw": "!Luc 17:11-19",
+      "display": "Lc 17:11-19",
+      "status": "DISPLAY_CANDIDATE",
+      "numbering": "SOURCE_VULGATE_UNCHANGED",
+      "runtimeAllowed": false
+    },
+    {
+      "sourceRef": "b199299c3e7c9cdaa03ff6a6595717a00e909a07:Introitus:chant",
+      "line": 14,
+      "raw": "!Ps 83:10-11",
+      "display": "Sal 83:10-11",
+      "status": "DISPLAY_CANDIDATE",
+      "numbering": "SOURCE_VULGATE_UNCHANGED",
+      "runtimeAllowed": false
+    },
+    {
+      "sourceRef": "b199299c3e7c9cdaa03ff6a6595717a00e909a07:Introitus:chant",
+      "line": 16,
+      "raw": "!Ps 83:2-3",
+      "display": "Sal 83:2-3",
+      "status": "DISPLAY_CANDIDATE",
+      "numbering": "SOURCE_VULGATE_UNCHANGED",
+      "runtimeAllowed": false
+    },
+    {
+      "sourceRef": "b199299c3e7c9cdaa03ff6a6595717a00e909a07:Graduale:gradual",
+      "line": 31,
+      "raw": "!Ps 117:8-9",
+      "display": "Sal 117:8-9",
+      "status": "DISPLAY_CANDIDATE",
+      "numbering": "SOURCE_VULGATE_UNCHANGED",
+      "runtimeAllowed": false
+    },
+    {
+      "sourceRef": "b199299c3e7c9cdaa03ff6a6595717a00e909a07:Graduale:alleluia",
+      "line": 34,
+      "raw": "!Ps 94:1.",
+      "display": "Sal 94:1",
+      "status": "DISPLAY_CANDIDATE",
+      "numbering": "SOURCE_VULGATE_UNCHANGED",
+      "runtimeAllowed": false
+    },
+    {
+      "sourceRef": "b199299c3e7c9cdaa03ff6a6595717a00e909a07:Offertorium:chant",
+      "line": 43,
+      "raw": "!Ps 33:8-9",
+      "display": "Sal 33:8-9",
+      "status": "DISPLAY_CANDIDATE",
+      "numbering": "SOURCE_VULGATE_UNCHANGED",
+      "runtimeAllowed": false
+    },
+    {
+      "sourceRef": "b199299c3e7c9cdaa03ff6a6595717a00e909a07:Communio:chant",
+      "line": 51,
+      "raw": "!Matt 6:33",
+      "display": "Mt 6:33",
+      "status": "DISPLAY_CANDIDATE",
+      "numbering": "SOURCE_VULGATE_UNCHANGED",
+      "runtimeAllowed": false
+    },
+    {
+      "sourceRef": "b199299c3e7c9cdaa03ff6a6595717a00e909a07:Lectio:reading",
+      "line": 27,
+      "raw": "!Gal 5:16-24",
+      "display": "Gál 5:16-24",
+      "status": "DISPLAY_CANDIDATE",
+      "numbering": "SOURCE_VULGATE_UNCHANGED",
+      "runtimeAllowed": false
+    },
+    {
+      "sourceRef": "b199299c3e7c9cdaa03ff6a6595717a00e909a07:Evangelium:reading",
+      "line": 39,
+      "raw": "!Matt 6:24-33",
+      "display": "Mt 6:24-33",
+      "status": "DISPLAY_CANDIDATE",
+      "numbering": "SOURCE_VULGATE_UNCHANGED",
+      "runtimeAllowed": false
+    },
+    {
+      "sourceRef": "203de85334611c265e655c5005d4c467e874475f:Introitus:chant",
+      "line": 14,
+      "raw": "!Ps 85:1; 85:2-3",
+      "display": "Sal 85:1; 85:2-3",
+      "status": "DISPLAY_CANDIDATE",
+      "numbering": "SOURCE_VULGATE_UNCHANGED",
+      "runtimeAllowed": false
+    },
+    {
+      "sourceRef": "203de85334611c265e655c5005d4c467e874475f:Introitus:chant",
+      "line": 16,
+      "raw": "!Ps 85:4",
+      "display": "Sal 85:4",
+      "status": "DISPLAY_CANDIDATE",
+      "numbering": "SOURCE_VULGATE_UNCHANGED",
+      "runtimeAllowed": false
+    },
+    {
+      "sourceRef": "203de85334611c265e655c5005d4c467e874475f:Graduale:gradual",
+      "line": 31,
+      "raw": "!Ps 91:2-3",
+      "display": "Sal 91:2-3",
+      "status": "DISPLAY_CANDIDATE",
+      "numbering": "SOURCE_VULGATE_UNCHANGED",
+      "runtimeAllowed": false
+    },
+    {
+      "sourceRef": "203de85334611c265e655c5005d4c467e874475f:Graduale:alleluia",
+      "line": 34,
+      "raw": "!Ps 94:3",
+      "display": "Sal 94:3",
+      "status": "DISPLAY_CANDIDATE",
+      "numbering": "SOURCE_VULGATE_UNCHANGED",
+      "runtimeAllowed": false
+    },
+    {
+      "sourceRef": "203de85334611c265e655c5005d4c467e874475f:Offertorium:chant",
+      "line": 41,
+      "raw": "!Ps 39:2; 39:3; 39:4",
+      "display": "Sal 39:2; 39:3; 39:4",
+      "status": "DISPLAY_CANDIDATE",
+      "numbering": "SOURCE_VULGATE_UNCHANGED",
+      "runtimeAllowed": false
+    },
+    {
+      "sourceRef": "4e546fb0ff8ea788f2bcb845f7358642498ce65d:Communio:chant",
+      "line": 51,
+      "raw": "!Joann 6:52",
+      "display": "Jn 6:52",
+      "status": "DISPLAY_CANDIDATE",
+      "numbering": "SOURCE_VULGATE_UNCHANGED",
+      "runtimeAllowed": false
+    },
+    {
+      "sourceRef": "203de85334611c265e655c5005d4c467e874475f:Lectio:reading",
+      "line": 27,
+      "raw": "!Gal 5:25-26; 6:1-10",
+      "display": "Gál 5:25-26; 6:1-10",
+      "status": "DISPLAY_CANDIDATE",
+      "numbering": "SOURCE_VULGATE_UNCHANGED",
+      "runtimeAllowed": false
+    },
+    {
+      "sourceRef": "5c00f4f55a7f0cf11ccedac5361e68a53510b792:Introitus:chant",
+      "line": 14,
+      "raw": "!Ps 85:3; 85:5",
+      "display": "Sal 85:3; 85:5",
+      "status": "DISPLAY_CANDIDATE",
+      "numbering": "SOURCE_VULGATE_UNCHANGED",
+      "runtimeAllowed": false
+    },
+    {
+      "sourceRef": "5c00f4f55a7f0cf11ccedac5361e68a53510b792:Introitus:chant",
+      "line": 16,
+      "raw": "!Ps 85:1",
+      "display": "Sal 85:1",
+      "status": "DISPLAY_CANDIDATE",
+      "numbering": "SOURCE_VULGATE_UNCHANGED",
+      "runtimeAllowed": false
+    },
+    {
+      "sourceRef": "5c00f4f55a7f0cf11ccedac5361e68a53510b792:Graduale:gradual",
+      "line": 31,
+      "raw": "!Ps 101:16-17",
+      "display": "Sal 101:16-17",
+      "status": "DISPLAY_CANDIDATE",
+      "numbering": "SOURCE_VULGATE_UNCHANGED",
+      "runtimeAllowed": false
+    },
+    {
+      "sourceRef": "5c00f4f55a7f0cf11ccedac5361e68a53510b792:Graduale:alleluia",
+      "line": 34,
+      "raw": "!Ps 97:1",
+      "display": "Sal 97:1",
+      "status": "DISPLAY_CANDIDATE",
+      "numbering": "SOURCE_VULGATE_UNCHANGED",
+      "runtimeAllowed": false
+    },
+    {
+      "sourceRef": "5c00f4f55a7f0cf11ccedac5361e68a53510b792:Offertorium:chant",
+      "line": 43,
+      "raw": "!Ps 39:14; 39:15",
+      "display": "Sal 39:14; 39:15",
+      "status": "DISPLAY_CANDIDATE",
+      "numbering": "SOURCE_VULGATE_UNCHANGED",
+      "runtimeAllowed": false
+    },
+    {
+      "sourceRef": "5c00f4f55a7f0cf11ccedac5361e68a53510b792:Communio:chant",
+      "line": 51,
+      "raw": "!Ps 70:16-17; 70:18",
+      "display": "Sal 70:16-17; 70:18",
+      "status": "DISPLAY_CANDIDATE",
+      "numbering": "SOURCE_VULGATE_UNCHANGED",
+      "runtimeAllowed": false
+    },
+    {
+      "sourceRef": "5c00f4f55a7f0cf11ccedac5361e68a53510b792:Lectio:reading",
+      "line": 27,
+      "raw": "!Ephes 3:13-21",
+      "display": "Ef 3:13-21",
+      "status": "DISPLAY_CANDIDATE",
+      "numbering": "SOURCE_VULGATE_UNCHANGED",
+      "runtimeAllowed": false
+    },
+    {
+      "sourceRef": "5c00f4f55a7f0cf11ccedac5361e68a53510b792:Evangelium:reading",
+      "line": 39,
+      "raw": "!Luc 14:1-11",
+      "display": "Lc 14:1-11",
+      "status": "DISPLAY_CANDIDATE",
+      "numbering": "SOURCE_VULGATE_UNCHANGED",
+      "runtimeAllowed": false
+    },
+    {
+      "sourceRef": "305356033d88b59493897818cd2760d13ebd863f:Introitus:chant",
+      "line": 14,
+      "raw": "!Ps 118:137; 118:124",
+      "display": "Sal 118:137; 118:124",
+      "status": "DISPLAY_CANDIDATE",
+      "numbering": "SOURCE_VULGATE_UNCHANGED",
+      "runtimeAllowed": false
+    },
+    {
+      "sourceRef": "305356033d88b59493897818cd2760d13ebd863f:Introitus:chant",
+      "line": 16,
+      "raw": "!Ps 118:1",
+      "display": "Sal 118:1",
+      "status": "DISPLAY_CANDIDATE",
+      "numbering": "SOURCE_VULGATE_UNCHANGED",
+      "runtimeAllowed": false
+    },
+    {
+      "sourceRef": "305356033d88b59493897818cd2760d13ebd863f:Graduale:gradual",
+      "line": 31,
+      "raw": "!Ps 32:12; 32:6",
+      "display": "Sal 32:12; 32:6",
+      "status": "DISPLAY_CANDIDATE",
+      "numbering": "SOURCE_VULGATE_UNCHANGED",
+      "runtimeAllowed": false
+    },
+    {
+      "sourceRef": "305356033d88b59493897818cd2760d13ebd863f:Graduale:alleluia",
+      "line": 34,
+      "raw": "!Ps 101:2",
+      "display": "Sal 101:2",
+      "status": "DISPLAY_CANDIDATE",
+      "numbering": "SOURCE_VULGATE_UNCHANGED",
+      "runtimeAllowed": false
+    },
+    {
+      "sourceRef": "305356033d88b59493897818cd2760d13ebd863f:Offertorium:chant",
+      "line": 43,
+      "raw": "!Dan 9:17; 9:18; 9:19",
+      "display": "Dan 9:17; 9:18; 9:19",
+      "status": "DISPLAY_CANDIDATE",
+      "numbering": "SOURCE_VULGATE_UNCHANGED",
+      "runtimeAllowed": false
+    },
+    {
+      "sourceRef": "305356033d88b59493897818cd2760d13ebd863f:Communio:chant",
+      "line": 51,
+      "raw": "!Ps 75:12-13",
+      "display": "Sal 75:12-13",
+      "status": "DISPLAY_CANDIDATE",
+      "numbering": "SOURCE_VULGATE_UNCHANGED",
+      "runtimeAllowed": false
+    },
+    {
+      "sourceRef": "305356033d88b59493897818cd2760d13ebd863f:Lectio:reading",
+      "line": 27,
+      "raw": "!Ephes 4:1-6",
+      "display": "Ef 4:1-6",
+      "status": "DISPLAY_CANDIDATE",
+      "numbering": "SOURCE_VULGATE_UNCHANGED",
+      "runtimeAllowed": false
+    },
+    {
+      "sourceRef": "305356033d88b59493897818cd2760d13ebd863f:Evangelium:reading",
+      "line": 39,
+      "raw": "!Matt 22:34-46",
+      "display": "Mt 22:34-46",
+      "status": "DISPLAY_CANDIDATE",
+      "numbering": "SOURCE_VULGATE_UNCHANGED",
+      "runtimeAllowed": false
+    },
+    {
+      "sourceRef": "12148b5f40ddfa4bb516ed6674e43911c2b58b4a:Introitus:chant",
+      "line": 14,
+      "raw": "!Eccli 36:18",
+      "display": "Eclo 36:18",
+      "status": "DISPLAY_CANDIDATE",
+      "numbering": "SOURCE_VULGATE_UNCHANGED",
+      "runtimeAllowed": false
+    },
+    {
+      "sourceRef": "12148b5f40ddfa4bb516ed6674e43911c2b58b4a:Introitus:chant",
+      "line": 16,
+      "raw": "!Ps 121:1",
+      "display": "Sal 121:1",
+      "status": "DISPLAY_CANDIDATE",
+      "numbering": "SOURCE_VULGATE_UNCHANGED",
+      "runtimeAllowed": false
+    },
+    {
+      "sourceRef": "12148b5f40ddfa4bb516ed6674e43911c2b58b4a:Graduale:gradual",
+      "line": 31,
+      "raw": "!Ps 121:1; 121:7",
+      "display": "Sal 121:1; 121:7",
+      "status": "DISPLAY_CANDIDATE",
+      "numbering": "SOURCE_VULGATE_UNCHANGED",
+      "runtimeAllowed": false
+    },
+    {
+      "sourceRef": "12148b5f40ddfa4bb516ed6674e43911c2b58b4a:Graduale:alleluia",
+      "line": 34,
+      "raw": "!Ps 101:16",
+      "display": "Sal 101:16",
+      "status": "DISPLAY_CANDIDATE",
+      "numbering": "SOURCE_VULGATE_UNCHANGED",
+      "runtimeAllowed": false
+    },
+    {
+      "sourceRef": "12148b5f40ddfa4bb516ed6674e43911c2b58b4a:Offertorium:chant",
+      "line": 43,
+      "raw": "!Exodi 24:4; 24:5",
+      "display": "Ex 24:4; 24:5",
+      "status": "DISPLAY_CANDIDATE",
+      "numbering": "SOURCE_VULGATE_UNCHANGED",
+      "runtimeAllowed": false
+    },
+    {
+      "sourceRef": "12148b5f40ddfa4bb516ed6674e43911c2b58b4a:Communio:chant",
+      "line": 51,
+      "raw": "!Ps 95:8-9",
+      "display": "Sal 95:8-9",
+      "status": "DISPLAY_CANDIDATE",
+      "numbering": "SOURCE_VULGATE_UNCHANGED",
+      "runtimeAllowed": false
+    },
+    {
+      "sourceRef": "12148b5f40ddfa4bb516ed6674e43911c2b58b4a:Lectio:reading",
+      "line": 27,
+      "raw": "!1 Cor 1:4-8",
+      "display": "1 Cor 1:4-8",
+      "status": "DISPLAY_CANDIDATE",
+      "numbering": "SOURCE_VULGATE_UNCHANGED",
+      "runtimeAllowed": false
+    },
+    {
+      "sourceRef": "12148b5f40ddfa4bb516ed6674e43911c2b58b4a:Evangelium:reading",
+      "line": 39,
+      "raw": "!Matt 9:1-8",
+      "display": "Mt 9:1-8",
+      "status": "DISPLAY_CANDIDATE",
+      "numbering": "SOURCE_VULGATE_UNCHANGED",
+      "runtimeAllowed": false
+    },
+    {
+      "sourceRef": "1677574533e0c814c2afd9b001b7a5b6f44b22b3:Introitus:chant",
+      "line": 15,
+      "raw": "!Ps 77:1",
+      "display": "Sal 77:1",
+      "status": "DISPLAY_CANDIDATE",
+      "numbering": "SOURCE_VULGATE_UNCHANGED",
+      "runtimeAllowed": false
+    },
+    {
+      "sourceRef": "1677574533e0c814c2afd9b001b7a5b6f44b22b3:Graduale:gradual",
+      "line": 30,
+      "raw": "!Ps 140:2",
+      "display": "Sal 140:2",
+      "status": "DISPLAY_CANDIDATE",
+      "numbering": "SOURCE_VULGATE_UNCHANGED",
+      "runtimeAllowed": false
+    },
+    {
+      "sourceRef": "1677574533e0c814c2afd9b001b7a5b6f44b22b3:Graduale:alleluia",
+      "line": 33,
+      "raw": "!Ps 104:1",
+      "display": "Sal 104:1",
+      "status": "DISPLAY_CANDIDATE",
+      "numbering": "SOURCE_VULGATE_UNCHANGED",
+      "runtimeAllowed": false
+    },
+    {
+      "sourceRef": "1677574533e0c814c2afd9b001b7a5b6f44b22b3:Offertorium:chant",
+      "line": 42,
+      "raw": "!Ps 137:7",
+      "display": "Sal 137:7",
+      "status": "DISPLAY_CANDIDATE",
+      "numbering": "SOURCE_VULGATE_UNCHANGED",
+      "runtimeAllowed": false
+    },
+    {
+      "sourceRef": "1677574533e0c814c2afd9b001b7a5b6f44b22b3:Communio:chant",
+      "line": 50,
+      "raw": "!Ps 118:4-5",
+      "display": "Sal 118:4-5",
+      "status": "DISPLAY_CANDIDATE",
+      "numbering": "SOURCE_VULGATE_UNCHANGED",
+      "runtimeAllowed": false
+    },
+    {
+      "sourceRef": "1677574533e0c814c2afd9b001b7a5b6f44b22b3:Lectio:reading",
+      "line": 26,
+      "raw": "!Ephes 4:23-28",
+      "display": "Ef 4:23-28",
+      "status": "DISPLAY_CANDIDATE",
+      "numbering": "SOURCE_VULGATE_UNCHANGED",
+      "runtimeAllowed": false
+    },
+    {
+      "sourceRef": "1677574533e0c814c2afd9b001b7a5b6f44b22b3:Evangelium:reading",
+      "line": 38,
+      "raw": "!Matt 22:1-14",
+      "display": "Mt 22:1-14",
+      "status": "DISPLAY_CANDIDATE",
+      "numbering": "SOURCE_VULGATE_UNCHANGED",
+      "runtimeAllowed": false
+    },
+    {
+      "sourceRef": "65fb02c3c410c9ae4d969df7d862a7b078e9af89:Introitus:chant",
+      "line": 14,
+      "raw": "!Dan 3:31; 31:29; 31:35",
+      "display": null,
+      "status": "MALFORMED_SOURCE_HELD",
+      "numbering": "SOURCE_VULGATE_UNCHANGED",
+      "runtimeAllowed": false
+    },
+    {
+      "sourceRef": "65fb02c3c410c9ae4d969df7d862a7b078e9af89:Introitus:chant",
+      "line": 16,
+      "raw": "!Ps 118:1",
+      "display": "Sal 118:1",
+      "status": "DISPLAY_CANDIDATE",
+      "numbering": "SOURCE_VULGATE_UNCHANGED",
+      "runtimeAllowed": false
+    },
+    {
+      "sourceRef": "65fb02c3c410c9ae4d969df7d862a7b078e9af89:Graduale:gradual",
+      "line": 31,
+      "raw": "!Ps 144:15-16",
+      "display": "Sal 144:15-16",
+      "status": "DISPLAY_CANDIDATE",
+      "numbering": "SOURCE_VULGATE_UNCHANGED",
+      "runtimeAllowed": false
+    },
+    {
+      "sourceRef": "65fb02c3c410c9ae4d969df7d862a7b078e9af89:Graduale:alleluia",
+      "line": 34,
+      "raw": "!Ps 107:2",
+      "display": "Sal 107:2",
+      "status": "DISPLAY_CANDIDATE",
+      "numbering": "SOURCE_VULGATE_UNCHANGED",
+      "runtimeAllowed": false
+    },
+    {
+      "sourceRef": "65fb02c3c410c9ae4d969df7d862a7b078e9af89:Offertorium:chant",
+      "line": 43,
+      "raw": "!Ps 136:1",
+      "display": "Sal 136:1",
+      "status": "DISPLAY_CANDIDATE",
+      "numbering": "SOURCE_VULGATE_UNCHANGED",
+      "runtimeAllowed": false
+    },
+    {
+      "sourceRef": "8b12aa9457ec70404d12c1233b424e3bd0e2c5be:Communio:chant",
+      "line": 51,
+      "raw": "!Ps 118:49-50",
+      "display": "Sal 118:49-50",
+      "status": "DISPLAY_CANDIDATE",
+      "numbering": "SOURCE_VULGATE_UNCHANGED",
+      "runtimeAllowed": false
+    },
+    {
+      "sourceRef": "65fb02c3c410c9ae4d969df7d862a7b078e9af89:Lectio:reading",
+      "line": 27,
+      "raw": "!Ephes 5:15-21",
+      "display": "Ef 5:15-21",
+      "status": "DISPLAY_CANDIDATE",
+      "numbering": "SOURCE_VULGATE_UNCHANGED",
+      "runtimeAllowed": false
+    },
+    {
+      "sourceRef": "65fb02c3c410c9ae4d969df7d862a7b078e9af89:Evangelium:reading",
+      "line": 39,
+      "raw": "!Joannes 4:46-53",
+      "display": null,
+      "status": "BOOK_ALIAS_HELD",
+      "numbering": "SOURCE_VULGATE_UNCHANGED",
+      "runtimeAllowed": false
+    },
+    {
+      "sourceRef": "8804e666d93fec358a44509e0219514c6142719e:Introitus:chant",
+      "line": 14,
+      "raw": "!Esth 13:9; 13:10-11",
+      "display": "Est 13:9; 13:10-11",
+      "status": "DISPLAY_CANDIDATE",
+      "numbering": "SOURCE_VULGATE_UNCHANGED",
+      "runtimeAllowed": false
+    },
+    {
+      "sourceRef": "8804e666d93fec358a44509e0219514c6142719e:Introitus:chant",
+      "line": 16,
+      "raw": "!Ps 118:1",
+      "display": "Sal 118:1",
+      "status": "DISPLAY_CANDIDATE",
+      "numbering": "SOURCE_VULGATE_UNCHANGED",
+      "runtimeAllowed": false
+    },
+    {
+      "sourceRef": "8804e666d93fec358a44509e0219514c6142719e:Graduale:gradual",
+      "line": 31,
+      "raw": "!Ps 89:1-2",
+      "display": "Sal 89:1-2",
+      "status": "DISPLAY_CANDIDATE",
+      "numbering": "SOURCE_VULGATE_UNCHANGED",
+      "runtimeAllowed": false
+    },
+    {
+      "sourceRef": "8804e666d93fec358a44509e0219514c6142719e:Graduale:alleluia",
+      "line": 35,
+      "raw": "!Ps 113:1",
+      "display": "Sal 113:1",
+      "status": "DISPLAY_CANDIDATE",
+      "numbering": "SOURCE_VULGATE_UNCHANGED",
+      "runtimeAllowed": false
+    },
+    {
+      "sourceRef": "8804e666d93fec358a44509e0219514c6142719e:Offertorium:chant",
+      "line": 44,
+      "raw": "!Job 1.1",
+      "display": "Job 1.1",
+      "status": "DISPLAY_CANDIDATE",
+      "numbering": "SOURCE_VULGATE_UNCHANGED",
+      "runtimeAllowed": false
+    },
+    {
+      "sourceRef": "8804e666d93fec358a44509e0219514c6142719e:Communio:chant",
+      "line": 52,
+      "raw": "!Ps 118:81; 118:84; 118:86",
+      "display": "Sal 118:81; 118:84; 118:86",
+      "status": "DISPLAY_CANDIDATE",
+      "numbering": "SOURCE_VULGATE_UNCHANGED",
+      "runtimeAllowed": false
+    },
+    {
+      "sourceRef": "8804e666d93fec358a44509e0219514c6142719e:Lectio:reading",
+      "line": 27,
+      "raw": "!Ephes 6:10-17",
+      "display": "Ef 6:10-17",
+      "status": "DISPLAY_CANDIDATE",
+      "numbering": "SOURCE_VULGATE_UNCHANGED",
+      "runtimeAllowed": false
+    },
+    {
+      "sourceRef": "8804e666d93fec358a44509e0219514c6142719e:Evangelium:reading",
+      "line": 40,
+      "raw": "!Matt 18:23-35",
+      "display": "Mt 18:23-35",
+      "status": "DISPLAY_CANDIDATE",
+      "numbering": "SOURCE_VULGATE_UNCHANGED",
+      "runtimeAllowed": false
+    },
+    {
+      "sourceRef": "3d817ff7d32eb61a606a96bddfa94193427941ae:Introitus:chant",
+      "line": 14,
+      "raw": "!Ps 129:3-4",
+      "display": "Sal 129:3-4",
+      "status": "DISPLAY_CANDIDATE",
+      "numbering": "SOURCE_VULGATE_UNCHANGED",
+      "runtimeAllowed": false
+    },
+    {
+      "sourceRef": "3d817ff7d32eb61a606a96bddfa94193427941ae:Introitus:chant",
+      "line": 16,
+      "raw": "!Ps 129:1-2",
+      "display": "Sal 129:1-2",
+      "status": "DISPLAY_CANDIDATE",
+      "numbering": "SOURCE_VULGATE_UNCHANGED",
+      "runtimeAllowed": false
+    },
+    {
+      "sourceRef": "3d817ff7d32eb61a606a96bddfa94193427941ae:Graduale:gradual",
+      "line": 31,
+      "raw": "!Ps 132:1-2",
+      "display": "Sal 132:1-2",
+      "status": "DISPLAY_CANDIDATE",
+      "numbering": "SOURCE_VULGATE_UNCHANGED",
+      "runtimeAllowed": false
+    },
+    {
+      "sourceRef": "3d817ff7d32eb61a606a96bddfa94193427941ae:Graduale:alleluia",
+      "line": 35,
+      "raw": "!Ps 113:11",
+      "display": "Sal 113:11",
+      "status": "DISPLAY_CANDIDATE",
+      "numbering": "SOURCE_VULGATE_UNCHANGED",
+      "runtimeAllowed": false
+    },
+    {
+      "sourceRef": "3d817ff7d32eb61a606a96bddfa94193427941ae:Offertorium:chant",
+      "line": 44,
+      "raw": "!Esth 14:12; 14:13",
+      "display": "Est 14:12; 14:13",
+      "status": "DISPLAY_CANDIDATE",
+      "numbering": "SOURCE_VULGATE_UNCHANGED",
+      "runtimeAllowed": false
+    },
+    {
+      "sourceRef": "3d817ff7d32eb61a606a96bddfa94193427941ae:Communio:chant",
+      "line": 52,
+      "raw": "!Ps 16:6",
+      "display": "Sal 16:6",
+      "status": "DISPLAY_CANDIDATE",
+      "numbering": "SOURCE_VULGATE_UNCHANGED",
+      "runtimeAllowed": false
+    },
+    {
+      "sourceRef": "3d817ff7d32eb61a606a96bddfa94193427941ae:Lectio:reading",
+      "line": 27,
+      "raw": "!Phil 1:6-11",
+      "display": null,
+      "status": "BOOK_ALIAS_HELD",
+      "numbering": "SOURCE_VULGATE_UNCHANGED",
+      "runtimeAllowed": false
+    },
+    {
+      "sourceRef": "3d817ff7d32eb61a606a96bddfa94193427941ae:Evangelium:reading",
+      "line": 40,
+      "raw": "!Matt 22:15-21",
+      "display": "Mt 22:15-21",
+      "status": "DISPLAY_CANDIDATE",
+      "numbering": "SOURCE_VULGATE_UNCHANGED",
+      "runtimeAllowed": false
+    },
+    {
+      "sourceRef": "469c4a2799dc76d814731250361cd6d1a831ffc6:Introitus:chant",
+      "line": 14,
+      "raw": "!Jer 29:11; 29:12; 29:14",
+      "display": "Jer 29:11; 29:12; 29:14",
+      "status": "DISPLAY_CANDIDATE",
+      "numbering": "SOURCE_VULGATE_UNCHANGED",
+      "runtimeAllowed": false
+    },
+    {
+      "sourceRef": "469c4a2799dc76d814731250361cd6d1a831ffc6:Introitus:chant",
+      "line": 16,
+      "raw": "!Ps 84:2",
+      "display": "Sal 84:2",
+      "status": "DISPLAY_CANDIDATE",
+      "numbering": "SOURCE_VULGATE_UNCHANGED",
+      "runtimeAllowed": false
+    },
+    {
+      "sourceRef": "469c4a2799dc76d814731250361cd6d1a831ffc6:Graduale:gradual",
+      "line": 31,
+      "raw": "!Ps 43:8-9",
+      "display": "Sal 43:8-9",
+      "status": "DISPLAY_CANDIDATE",
+      "numbering": "SOURCE_VULGATE_UNCHANGED",
+      "runtimeAllowed": false
+    },
+    {
+      "sourceRef": "469c4a2799dc76d814731250361cd6d1a831ffc6:Graduale:alleluia",
+      "line": 34,
+      "raw": "!Ps 129:1-2",
+      "display": "Sal 129:1-2",
+      "status": "DISPLAY_CANDIDATE",
+      "numbering": "SOURCE_VULGATE_UNCHANGED",
+      "runtimeAllowed": false
+    },
+    {
+      "sourceRef": "469c4a2799dc76d814731250361cd6d1a831ffc6:Offertorium:chant",
+      "line": 43,
+      "raw": "!Ps 129:1-2",
+      "display": "Sal 129:1-2",
+      "status": "DISPLAY_CANDIDATE",
+      "numbering": "SOURCE_VULGATE_UNCHANGED",
+      "runtimeAllowed": false
+    },
+    {
+      "sourceRef": "469c4a2799dc76d814731250361cd6d1a831ffc6:Communio:chant",
+      "line": 51,
+      "raw": "!Marc 11:24",
+      "display": "Mc 11:24",
+      "status": "DISPLAY_CANDIDATE",
+      "numbering": "SOURCE_VULGATE_UNCHANGED",
+      "runtimeAllowed": false
+    },
+    {
+      "sourceRef": "469c4a2799dc76d814731250361cd6d1a831ffc6:Lectio:reading",
+      "line": 27,
+      "raw": "!Phil 3:17-21; 4:1-3",
+      "display": null,
+      "status": "BOOK_ALIAS_HELD",
+      "numbering": "SOURCE_VULGATE_UNCHANGED",
+      "runtimeAllowed": false
+    },
+    {
+      "sourceRef": "469c4a2799dc76d814731250361cd6d1a831ffc6:Evangelium:reading",
+      "line": 39,
+      "raw": "!Matt 9:18-26",
+      "display": "Mt 9:18-26",
+      "status": "DISPLAY_CANDIDATE",
+      "numbering": "SOURCE_VULGATE_UNCHANGED",
+      "runtimeAllowed": false
+    },
+    {
+      "sourceRef": "01cec142c08d581979614a576bd830a70b04928c:Lectio:reading",
+      "line": 21,
+      "raw": "!Col 1:9-14",
+      "display": "Col 1:9-14",
+      "status": "DISPLAY_CANDIDATE",
+      "numbering": "SOURCE_VULGATE_UNCHANGED",
+      "runtimeAllowed": false
+    },
+    {
+      "sourceRef": "01cec142c08d581979614a576bd830a70b04928c:Evangelium:reading",
+      "line": 26,
+      "raw": "!Matt 24:15-35",
+      "display": "Mt 24:15-35",
+      "status": "DISPLAY_CANDIDATE",
+      "numbering": "SOURCE_VULGATE_UNCHANGED",
+      "runtimeAllowed": false
+    },
+    {
+      "sourceRef": "a1c27338ee6b8678f1bdb3bc956857723c3e7e29:Lectio:reading",
+      "line": 26,
+      "raw": "!Rom 12:16-21",
+      "display": "Rom 12:16-21",
+      "status": "DISPLAY_CANDIDATE",
+      "numbering": "SOURCE_VULGATE_UNCHANGED",
+      "runtimeAllowed": false
+    },
+    {
+      "sourceRef": "a1c27338ee6b8678f1bdb3bc956857723c3e7e29:Evangelium:reading",
+      "line": 38,
+      "raw": "!Matt 8:1-13",
+      "display": "Mt 8:1-13",
+      "status": "DISPLAY_CANDIDATE",
+      "numbering": "SOURCE_VULGATE_UNCHANGED",
+      "runtimeAllowed": false
+    },
+    {
+      "sourceRef": "819c36cc0e0a07eed18151bdf3924bff13f836e1:Lectio:reading",
+      "line": 21,
+      "raw": "!Rom 13:8-10",
+      "display": "Rom 13:8-10",
+      "status": "DISPLAY_CANDIDATE",
+      "numbering": "SOURCE_VULGATE_UNCHANGED",
+      "runtimeAllowed": false
+    },
+    {
+      "sourceRef": "819c36cc0e0a07eed18151bdf3924bff13f836e1:Evangelium:reading",
+      "line": 29,
+      "raw": "!Matt 8:23-27",
+      "display": "Mt 8:23-27",
+      "status": "DISPLAY_CANDIDATE",
+      "numbering": "SOURCE_VULGATE_UNCHANGED",
+      "runtimeAllowed": false
+    },
+    {
+      "sourceRef": "1ebc53e4c7ca02c8d8d075f5a3281ef7a6f63532:Lectio:reading",
+      "line": 34,
+      "raw": "!Col 3:12-17",
+      "display": "Col 3:12-17",
+      "status": "DISPLAY_CANDIDATE",
+      "numbering": "SOURCE_VULGATE_UNCHANGED",
+      "runtimeAllowed": false
+    },
+    {
+      "sourceRef": "f3dbe1c59c25403307c9a55e945c6fb46a5aaeb2:Evangelium:reading",
+      "line": 31,
+      "raw": "!Matt 13:24-30",
+      "display": "Mt 13:24-30",
+      "status": "DISPLAY_CANDIDATE",
+      "numbering": "SOURCE_VULGATE_UNCHANGED",
+      "runtimeAllowed": false
+    },
+    {
+      "sourceRef": "ba220165832a54de3bddfcb5dec0d6d9079cdf6a:Lectio:reading",
+      "line": 21,
+      "raw": "!1 Thess 1:2-10",
+      "display": "1 Tes 1:2-10",
+      "status": "DISPLAY_CANDIDATE",
+      "numbering": "SOURCE_VULGATE_UNCHANGED",
+      "runtimeAllowed": false
+    },
+    {
+      "sourceRef": "ba220165832a54de3bddfcb5dec0d6d9079cdf6a:Evangelium:reading",
+      "line": 29,
+      "raw": "!Matt 13:31-35",
+      "display": "Mt 13:31-35",
+      "status": "DISPLAY_CANDIDATE",
+      "numbering": "SOURCE_VULGATE_UNCHANGED",
+      "runtimeAllowed": false
+    }
+  ],
+  "crossSeasonParallels": [
+    {
+      "sourceRef": "305356033d88b59493897818cd2760d13ebd863f:Graduale:gradual",
+      "line": 33,
+      "latin": "V. Verbo Dómini cœli firmáti sunt: et spíritu oris ejus omnis virtus eórum. ",
+      "comparison": {
+        "stage": "ember",
+        "key": "Pasc7-3",
+        "header": "[GradualeL1]",
+        "es": "Aleluya.\nSal 32:6\nPor la palabra del Señor fueron afirmados los cielos, y por el espíritu de su boca toda su fuerza."
+      },
+      "status": "SHARED_LATIN_REVIEW_ONLY",
+      "runtimeAllowed": false
+    },
+    {
+      "sourceRef": "65fb02c3c410c9ae4d969df7d862a7b078e9af89:Graduale:gradual",
+      "line": 32,
+      "latin": "Oculi ómnium in te sperant, Dómine: et tu das illis escam in témpore opportúno.~",
+      "comparison": {
+        "stage": "ember",
+        "key": "Pent01-4",
+        "header": "[Graduale]",
+        "es": "Sal 144:15-16\nLos ojos de todos esperan en ti, Señor, y tú les das alimento en el tiempo oportuno.\n℣. Abres tu mano y colmas de bendición a todo viviente. Aleluya, aleluya.\nJn 6:56-57\nMi carne es verdaderamente alimento y mi sangre verdaderamente bebida: el que come mi carne y bebe mi sangre permanece en mí y yo en él. Aleluya."
+      },
+      "status": "SHARED_LATIN_REVIEW_ONLY",
+      "runtimeAllowed": false
+    },
+    {
+      "sourceRef": "65fb02c3c410c9ae4d969df7d862a7b078e9af89:Graduale:gradual",
+      "line": 33,
+      "latin": "V. Aperis tu manum tuam: et imples omne ánimal benedictióne. ",
+      "comparison": {
+        "stage": "ember",
+        "key": "Pent01-4",
+        "header": "[Graduale]",
+        "es": "Sal 144:15-16\nLos ojos de todos esperan en ti, Señor, y tú les das alimento en el tiempo oportuno.\n℣. Abres tu mano y colmas de bendición a todo viviente. Aleluya, aleluya.\nJn 6:56-57\nMi carne es verdaderamente alimento y mi sangre verdaderamente bebida: el que come mi carne y bebe mi sangre permanece en mí y yo en él. Aleluya."
+      },
+      "status": "SHARED_LATIN_REVIEW_ONLY",
+      "runtimeAllowed": false
+    },
+    {
+      "sourceRef": "3d817ff7d32eb61a606a96bddfa94193427941ae:Postcommunio:body",
+      "line": 56,
+      "latin": "Súmpsimus, Dómine, sacri dona mystérii, humíliter deprecántes: ut, quæ in tui commemoratiónem nos fácere præcepísti, in nostræ profíciant infirmitátis auxílium:",
+      "comparison": {
+        "stage": "feasts",
+        "key": "Pasc7-5",
+        "header": "[Postcommunio]",
+        "es": "Hemos recibido, Señor, los dones del sagrado misterio, suplicándote humildemente que lo que mandaste hacer en memoria tuya aproveche como auxilio de nuestra flaqueza."
+      },
+      "status": "SHARED_LATIN_REVIEW_ONLY",
+      "runtimeAllowed": false
+    }
+  ],
+  "coverage": {
+    "uniqueTextPayloads": 255,
+    "spanishPayloads": 199,
+    "readingHolds": 56,
+    "comparativeDonorRecords": 91
+  },
+  "openIssues": [
+    "Independent linguistic approval",
+    "Biblical source rights and edition",
+    "Native paragraph mapping",
+    "Malformed Daniel reference",
+    "Contextual endings and recensions"
+  ],
+  "qualification": {
+    "checks": 670,
+    "proposals": 15,
+    "affectedSlots": 15,
+    "labels": 10,
+    "references": 193,
+    "referenceHolds": 8,
+    "parallels": 4,
+    "coverage": {
+      "uniqueTextPayloads": 255,
+      "spanishPayloads": 199,
+      "readingHolds": 56,
+      "comparativeDonorRecords": 91
+    },
+    "execution": "in-memory checks; editorial proposals not approved"
+  }
+}
