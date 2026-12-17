@@ -1,0 +1,1801 @@
+{
+  "schema": "AO_ES_E46G_GROUPED_CANON_REVIEW_V1",
+  "productionApproved": false,
+  "releaseAuthorized": false,
+  "runtimeAllowed": false,
+  "inputs": {
+    "session": {
+      "path": "review/i18n/005e46e/session-readiness.json",
+      "blob": "619c6081bca7d7de8dd5cba6e13e052c7b3e2477"
+    },
+    "parity": {
+      "path": "review/i18n/005e46f/ordinary-parity.json",
+      "blob": "244be38276626ac6196402c37d3e4f3bc585e001"
+    },
+    "groups": {
+      "path": "review/i18n/005e13/compact-groups.json",
+      "blob": "801889e8cad43997dad902367b7c52403f5a6367"
+    },
+    "drafts": {
+      "path": "review/i18n/005e12/editorial-drafts.json",
+      "blob": "7358c941c065b81b22ba422a7b9d9952c4ba95d3"
+    }
+  },
+  "sourceRevision": "126a07f91ede04664108abb6fb20ace3f4de14b9",
+  "groups": [
+    {
+      "id": "E46G.AO.SM.B016.GROUP",
+      "block": "AO.SM.B016",
+      "cueIds": [
+        "AO.SM.C0053",
+        "AO.SM.C0054"
+      ],
+      "label": "Gloria",
+      "source": {
+        "path": "web/www/missa/Latin/Ordo/Ordo.txt",
+        "blob": "dd6f29ff9f05699d04362b896c6d10245c548c73",
+        "lines": [
+          [
+            89,
+            "v. Glória in excélsis Deo. Et in terra pax homínibus bonæ voluntátis. Laudámus te. Benedícimus te. Adorámus te. Glorificámus te. Grátias ágimus tibi propter magnam glóriam tuam. Dómine Deus, Rex cæléstis, Deus Pater omnípotens. Dómine Fili unigénite, Jesu Christe. Dómine Deus, Agnus Dei, Fílius Patris. Qui tollis peccáta mundi, miserére nobis. Qui tollis peccáta mundi, súscipe deprecatiónem nostram. Qui sedes ad déxteram Patris, miserére nobis. Quóniam tu solus Sanctus. Tu solus Dóminus. Tu solus Altíssimus, Jesu Christe. Cum Sancto Spíritu + in glória Dei Patris. Amen."
+          ]
+        ]
+      },
+      "forms": [
+        {
+          "form": "LOW",
+          "cues": [
+            {
+              "id": "AO.SM.C0053",
+              "la": "Glória in excélsis",
+              "kind": "PUBLIC_TEXT",
+              "type": "text"
+            },
+            {
+              "id": "AO.SM.C0054",
+              "la": "Deo.",
+              "kind": "PUBLIC_TEXT",
+              "type": "text"
+            }
+          ],
+          "latinMatch": true,
+          "cueOrder": [
+            "AO.SM.C0053",
+            "AO.SM.C0054"
+          ]
+        },
+        {
+          "form": "SUNG",
+          "cues": [
+            {
+              "id": "AO.SM.C0053",
+              "la": "Glória in excélsis",
+              "kind": "PUBLIC_TEXT",
+              "type": "text"
+            },
+            {
+              "id": "AO.SM.C0054",
+              "la": "Deo.",
+              "kind": "SCHOLA_PUBLIC",
+              "type": "text"
+            }
+          ],
+          "latinMatch": true,
+          "cueOrder": [
+            "AO.SM.C0053",
+            "AO.SM.C0054"
+          ]
+        }
+      ],
+      "spanishWitness": {
+        "start": 87,
+        "end": 87,
+        "original": "Gloria a Dios en las alturas,",
+        "proposed": "Gloria a Dios en las alturas,"
+      },
+      "esGroup": "Gloria a Dios en las alturas,",
+      "status": "GROUP_DISPLAY_REVIEW_CANDIDATE",
+      "presentation": "One review span only; never distribute over individual cues or alter speaker, timing, posture, or gesture.",
+      "runtimeAllowed": false
+    },
+    {
+      "id": "E46G.AO.SM.B027.GROUP",
+      "block": "AO.SM.B027",
+      "cueIds": [
+        "AO.SM.C0104",
+        "AO.SM.C0105"
+      ],
+      "label": "Credo",
+      "source": {
+        "path": "web/www/missa/Latin/Ordo/Ordo.txt",
+        "blob": "dd6f29ff9f05699d04362b896c6d10245c548c73",
+        "lines": [
+          [
+            142,
+            "v. Credo in unum Deum, Patrem omnipoténtem, factórem cæli et terræ, visibílium ómnium et invisibílium. Et in unum Dóminum Jesum Christum, Fílium Dei unigénitum. Et ex Patre natum ante ómnia sǽcula. Deum de Deo, Lumen de Lúmine, Deum verum de Deo vero. Génitum, non factum, consubstantiálem Patri: per quem ómnia facta sunt. Qui propter nos hómines et propter nostram salútem descéndit de cælis. (Hic genuflectitur) Et incarnátus est de Spíritu Sancto ex María Vírgine: Et homo factus est. Crucifíxus étiam pro nobis: sub Póntio Piláto passus, et sepúltus est. Et resurréxit tértia die, secúndum Scriptúras. Et ascéndit in cælum: sedet ad déxteram Patris. Et íterum ventúrus est cum glória judicáre vivos et mórtuos: cujus regni non erit finis. Et in Spíritum Sanctum, Dóminum et vivificántem: qui ex Patre Filióque procédit. Qui cum Patre et Fílio simul adorátur et conglorificátur: qui locútus est per Prophétas. Et unam sanctam cathólicam et apostólicam Ecclésiam. Confíteor unum baptísma in remissiónem peccatórum. Et exspécto resurrectiónem mortuórum. Et vitam ventúri sæculi. Amen."
+          ]
+        ]
+      },
+      "forms": [
+        {
+          "form": "LOW",
+          "cues": [
+            {
+              "id": "AO.SM.C0104",
+              "la": "Et vitam ✠",
+              "kind": "PUBLIC_TEXT",
+              "type": "text"
+            },
+            {
+              "id": "AO.SM.C0105",
+              "la": "ventúri sæculi. Amen.",
+              "kind": "PUBLIC_TEXT",
+              "type": "text"
+            }
+          ],
+          "latinMatch": true,
+          "cueOrder": [
+            "AO.SM.C0104",
+            "AO.SM.C0105"
+          ]
+        },
+        {
+          "form": "SUNG",
+          "cues": [
+            {
+              "id": "AO.SM.C0104",
+              "la": "Et vitam ✠",
+              "kind": "SCHOLA_PUBLIC",
+              "type": "text"
+            },
+            {
+              "id": "AO.SM.C0105",
+              "la": "ventúri sæculi. Amen.",
+              "kind": "SCHOLA_PUBLIC",
+              "type": "text"
+            }
+          ],
+          "latinMatch": true,
+          "cueOrder": [
+            "AO.SM.C0104",
+            "AO.SM.C0105"
+          ]
+        }
+      ],
+      "spanishWitness": {
+        "start": 137,
+        "end": 153,
+        "original": "Y la vida del + siglo venidero. Amén.",
+        "proposed": "Y la vida + del siglo venidero. Amén."
+      },
+      "esGroup": "Y la vida + del siglo venidero. Amén.",
+      "status": "GROUP_DISPLAY_REVIEW_CANDIDATE",
+      "presentation": "One review span only; never distribute over individual cues or alter speaker, timing, posture, or gesture.",
+      "runtimeAllowed": false
+    },
+    {
+      "id": "E46G.AO.SM.B047.GROUP",
+      "block": "AO.SM.B047",
+      "cueIds": [
+        "AO.SM.C0150",
+        "AO.SM.C0151"
+      ],
+      "label": "Te igitur",
+      "source": {
+        "path": "web/www/missa/Latin/Ordo/Ordo.txt",
+        "blob": "dd6f29ff9f05699d04362b896c6d10245c548c73",
+        "lines": [
+          [
+            216,
+            "v. Te ígitur, clementíssime Pater, per Jesum Christum, Fílium tuum, Dóminum nostrum, súpplices rogámus, ac pétimus, (osculatur Altare et, junctis manibus ante pectus, dicit:) uti accépta hábeas et benedícas, (Signat ter super Hostiam et Calicem simul, dicens:) hæc + dona, hæc + múnera, hæc + sancta sacrifícia illibáta, (Extensis manibus prosequitur:) in primis, quæ tibi offérimus pro Ecclésia tua sancta cathólica: quam pacificáre, custodíre, adunáre et régere dignéris toto orbe terrárum: una cum fámulo tuo Papa nostro N.p  et Antístite nostro N.b  et ómnibus orthodóxis, atque cathólicæ et apostólicæ fídei cultóribus. "
+          ]
+        ]
+      },
+      "forms": [
+        {
+          "form": "LOW",
+          "cues": [
+            {
+              "id": "AO.SM.C0150",
+              "la": "Te igitur, clementíssime Pater, per Iesum Christum, Fílium tuum, Dóminum nostrum, súpplices rogámus, ac pétimus,",
+              "kind": "PRIEST_PRIVATE",
+              "type": "text"
+            },
+            {
+              "id": "AO.SM.C0151",
+              "la": "uti accepta habeas et benedícas,",
+              "kind": "PRIEST_PRIVATE",
+              "type": "text"
+            }
+          ],
+          "latinMatch": true,
+          "cueOrder": [
+            "AO.SM.C0150",
+            "AO.SM.C0151"
+          ]
+        },
+        {
+          "form": "SUNG",
+          "cues": [
+            {
+              "id": "AO.SM.C0150",
+              "la": "Te igitur, clementíssime Pater, per Iesum Christum, Fílium tuum, Dóminum nostrum, súpplices rogámus, ac pétimus,",
+              "kind": "PRIEST_PRIVATE",
+              "type": "text"
+            },
+            {
+              "id": "AO.SM.C0151",
+              "la": "uti accepta habeas et benedícas,",
+              "kind": "PRIEST_PRIVATE",
+              "type": "text"
+            }
+          ],
+          "latinMatch": true,
+          "cueOrder": [
+            "AO.SM.C0150",
+            "AO.SM.C0151"
+          ]
+        }
+      ],
+      "spanishWitness": {
+        "start": 227,
+        "end": 227,
+        "original": "Os rogamos, pues, humildemente, clementísimo Padre, por Jesucristo vuestro Hijo, nuestro Señor, que aceptéis y bendigáis",
+        "proposed": "Os rogamos, pues, humildemente, clementísimo Padre, por Jesucristo vuestro Hijo, nuestro Señor, que aceptéis y bendigáis"
+      },
+      "esGroup": "Os rogamos, pues, humildemente, clementísimo Padre, por Jesucristo vuestro Hijo, nuestro Señor, que aceptéis y bendigáis",
+      "status": "GROUP_DISPLAY_REVIEW_CANDIDATE",
+      "presentation": "One review span only; never distribute over individual cues or alter speaker, timing, posture, or gesture.",
+      "runtimeAllowed": false
+    },
+    {
+      "id": "E46G.AO.SM.B051.GROUP",
+      "block": "AO.SM.B051",
+      "cueIds": [
+        "AO.SM.C0165",
+        "AO.SM.C0166",
+        "AO.SM.C0167"
+      ],
+      "label": "Quam oblationem",
+      "source": {
+        "path": "web/www/missa/Latin/Ordo/Ordo.txt",
+        "blob": "dd6f29ff9f05699d04362b896c6d10245c548c73",
+        "lines": [
+          [
+            229,
+            "v. Quam oblatiónem tu, Deus, in ómnibus, quǽsumus, (Signat ter super Oblata,) bene + díctam, adscríp + tam, ra + tam, rationábilem, acceptabilémque fácere dignéris: (Signat semel super Hostiam,) ut nobis Cor + pus, (et semel super Calicem,) et San + guis fiat dilectíssimi Fílii tui, (Jungit manus,) Dómini nostri Jesu Christi. "
+          ]
+        ]
+      },
+      "forms": [
+        {
+          "form": "LOW",
+          "cues": [
+            {
+              "id": "AO.SM.C0165",
+              "la": "ut nobis Cor ✠ pus,",
+              "kind": "PRIEST_PRIVATE",
+              "type": "text"
+            },
+            {
+              "id": "AO.SM.C0166",
+              "la": "et San ✠ guis fiat",
+              "kind": "PRIEST_PRIVATE",
+              "type": "text"
+            },
+            {
+              "id": "AO.SM.C0167",
+              "la": "dilectíssimi Fílii tui, Dómini nostri Iesu Christi.",
+              "kind": "PRIEST_PRIVATE",
+              "type": "text"
+            }
+          ],
+          "latinMatch": true,
+          "cueOrder": [
+            "AO.SM.C0165",
+            "AO.SM.C0166",
+            "AO.SM.C0167"
+          ]
+        },
+        {
+          "form": "SUNG",
+          "cues": [
+            {
+              "id": "AO.SM.C0165",
+              "la": "ut nobis Cor ✠ pus,",
+              "kind": "PRIEST_PRIVATE",
+              "type": "text"
+            },
+            {
+              "id": "AO.SM.C0166",
+              "la": "et San ✠ guis fiat",
+              "kind": "PRIEST_PRIVATE",
+              "type": "text"
+            },
+            {
+              "id": "AO.SM.C0167",
+              "la": "dilectíssimi Fílii tui, Dómini nostri Iesu Christi.",
+              "kind": "PRIEST_PRIVATE",
+              "type": "text"
+            }
+          ],
+          "latinMatch": true,
+          "cueOrder": [
+            "AO.SM.C0165",
+            "AO.SM.C0166",
+            "AO.SM.C0167"
+          ]
+        }
+      ],
+      "spanishWitness": {
+        "start": 240,
+        "end": 240,
+        "original": "para que se nos convierta en el Cuerpo + y Sangre + de vuestro muy amado Hijo, nuestro Señor Jesucristo.",
+        "proposed": "para que se nos convierta en el Cuerpo + y Sangre + de vuestro muy amado Hijo, nuestro Señor Jesucristo."
+      },
+      "esGroup": "para que se nos convierta en el Cuerpo + y Sangre + de vuestro muy amado Hijo, nuestro Señor Jesucristo.",
+      "status": "GROUP_DISPLAY_REVIEW_CANDIDATE",
+      "presentation": "One review span only; never distribute over individual cues or alter speaker, timing, posture, or gesture.",
+      "runtimeAllowed": false
+    },
+    {
+      "id": "E46G.AO.SM.B052.GROUP",
+      "block": "AO.SM.B052",
+      "cueIds": [
+        "AO.SM.C0168",
+        "AO.SM.C0169",
+        "AO.SM.C0170",
+        "AO.SM.C0171",
+        "AO.SM.C0172",
+        "AO.SM.C0173"
+      ],
+      "label": "Qui pridie",
+      "source": {
+        "path": "web/www/missa/Latin/Ordo/Ordo.txt",
+        "blob": "dd6f29ff9f05699d04362b896c6d10245c548c73",
+        "lines": [
+          [
+            231,
+            "v. Qui prídie quam paterétur, (Accipit Hostiam,) accépit panem in sanctas ac venerábiles manus suas, (Elevat oculos ad cælum,) et elevátis óculis in cælum ad te Deum, Patrem suum omnipoténtem, (Caput inclinat,) tibi grátias agens, (Signat super Hostiam,) bene + díxit, fregit, dedítque discípulis suis, dicens: Accípite, et manducáte ex hoc omnes. "
+          ],
+          [
+            235,
+            "!!!HOC EST ENIM CORPUS MEUM."
+          ]
+        ]
+      },
+      "forms": [
+        {
+          "form": "LOW",
+          "cues": [
+            {
+              "id": "AO.SM.C0168",
+              "la": "Qui prídie quam paterétur, accépit panem in sanctas ac venerábiles manus suas,",
+              "kind": "PRIEST_PRIVATE",
+              "type": "text"
+            },
+            {
+              "id": "AO.SM.C0169",
+              "la": "elevátis óculis in coelum ad te Deum, Patrem suum omnipoténtem,",
+              "kind": "PRIEST_PRIVATE",
+              "type": "text"
+            },
+            {
+              "id": "AO.SM.C0170",
+              "la": "tibi grátias agens,",
+              "kind": "PRIEST_PRIVATE",
+              "type": "text"
+            },
+            {
+              "id": "AO.SM.C0171",
+              "la": "bene ✠ dixit,",
+              "kind": "PRIEST_PRIVATE",
+              "type": "text"
+            },
+            {
+              "id": "AO.SM.C0172",
+              "la": "fregit, dedítque discípulis suis, dicens: Accípite, et manducáte ex hoc omnes.",
+              "kind": "PRIEST_PRIVATE",
+              "type": "text"
+            },
+            {
+              "id": "AO.SM.C0173",
+              "la": "HOC EST ENIM CORPUS MEUM.",
+              "kind": "PRIEST_PRIVATE",
+              "type": "text"
+            }
+          ],
+          "latinMatch": false,
+          "cueOrder": [
+            "AO.SM.C0168",
+            "AO.SM.C0169",
+            "AO.SM.C0170",
+            "AO.SM.C0171",
+            "AO.SM.C0172",
+            "AO.SM.C0173"
+          ]
+        },
+        {
+          "form": "SUNG",
+          "cues": [
+            {
+              "id": "AO.SM.C0168",
+              "la": "Qui prídie quam paterétur, accépit panem in sanctas ac venerábiles manus suas,",
+              "kind": "PRIEST_PRIVATE",
+              "type": "text"
+            },
+            {
+              "id": "AO.SM.C0169",
+              "la": "elevátis óculis in coelum ad te Deum, Patrem suum omnipoténtem,",
+              "kind": "PRIEST_PRIVATE",
+              "type": "text"
+            },
+            {
+              "id": "AO.SM.C0170",
+              "la": "tibi grátias agens,",
+              "kind": "PRIEST_PRIVATE",
+              "type": "text"
+            },
+            {
+              "id": "AO.SM.C0171",
+              "la": "bene ✠ dixit,",
+              "kind": "PRIEST_PRIVATE",
+              "type": "text"
+            },
+            {
+              "id": "AO.SM.C0172",
+              "la": "fregit, dedítque discípulis suis, dicens: Accípite, et manducáte ex hoc omnes.",
+              "kind": "PRIEST_PRIVATE",
+              "type": "text"
+            },
+            {
+              "id": "AO.SM.C0173",
+              "la": "HOC EST ENIM CORPUS MEUM.",
+              "kind": "PRIEST_PRIVATE",
+              "type": "text"
+            }
+          ],
+          "latinMatch": false,
+          "cueOrder": [
+            "AO.SM.C0168",
+            "AO.SM.C0169",
+            "AO.SM.C0170",
+            "AO.SM.C0171",
+            "AO.SM.C0172",
+            "AO.SM.C0173"
+          ]
+        }
+      ],
+      "spanishWitness": {
+        "start": 243,
+        "end": 250,
+        "original": "El cual, el día antes de su pasión (toma la hostia:) tomó el pan en sus santas y venerables manos (eleva sus ojos al cielo) y, levantando los ojos al Cielo, a Vos, oh Dios, su Padre omnipotente, (inclinando la cabeza:) dándoos gracias, (hace la señal de la cruz sobre la Hostia:) lo + bendijo, lo partió y lo dio a sus discípulos, diciendo: Tomad y comed todos de él:\nPORQUE ESTO ES MI CUERPO.",
+        "proposed": "El cual, el día antes de su pasión, tomó el pan en sus santas y venerables manos y, levantando los ojos al cielo, a Vos, oh Dios, su Padre omnipotente, dándoos gracias, lo + bendijo, lo partió y lo dio a sus discípulos, diciendo: Tomad y comed todos de él:\nPORQUE ESTO ES MI CUERPO."
+      },
+      "esGroup": null,
+      "status": "CONSECRATION_VARIANT_HELD",
+      "presentation": "One review span only; never distribute over individual cues or alter speaker, timing, posture, or gesture.",
+      "runtimeAllowed": false
+    },
+    {
+      "id": "E46G.AO.SM.B053.GROUP",
+      "block": "AO.SM.B053",
+      "cueIds": [
+        "AO.SM.C0175",
+        "AO.SM.C0176",
+        "AO.SM.C0177",
+        "AO.SM.C0178",
+        "AO.SM.C0179",
+        "AO.SM.C0180"
+      ],
+      "label": "Simili modo",
+      "source": {
+        "path": "web/www/missa/Latin/Ordo/Ordo.txt",
+        "blob": "dd6f29ff9f05699d04362b896c6d10245c548c73",
+        "lines": [
+          [
+            241,
+            "v. Símili modo postquam cenátum est, (Ambabus manibus accipit Calicem,) accípiens et hunc præclárum Cálicem in sanctas ac venerábiles manus suas: (item Caput inclinat,) item tibi grátias agens, (Sinistra tenens Calicem, dextera signat super eum,) bene + díxit, dedítque discípulis suis, dicens: Accípite, et bíbite ex eo omnes."
+          ],
+          [
+            245,
+            "!!!HIC EST ENIM CALIX SANGUINIS MEI, NOVI ET ÆTERNI TESTAMENTI: MYSTERIUM FIDEI: QUI PRO VOBIS ET PRO MULTIS EFFUNDETUR IN REMISSIONEM PECCATORUM."
+          ],
+          [
+            249,
+            "v. Hæc quotiescúmque fecéritis, in mei memóriam faciétis."
+          ]
+        ]
+      },
+      "forms": [
+        {
+          "form": "LOW",
+          "cues": [
+            {
+              "id": "AO.SM.C0175",
+              "la": "Símili modo postquam coenátum est, accípiens et hunc præclárum Cálicem in sanctas ac venerábiles manus suas:",
+              "kind": "PRIEST_PRIVATE",
+              "type": "text"
+            },
+            {
+              "id": "AO.SM.C0176",
+              "la": "item tibi grátias agens,",
+              "kind": "PRIEST_PRIVATE",
+              "type": "text"
+            },
+            {
+              "id": "AO.SM.C0177",
+              "la": "bene ✠ dixit,",
+              "kind": "PRIEST_PRIVATE",
+              "type": "text"
+            },
+            {
+              "id": "AO.SM.C0178",
+              "la": "dedítque discípulis suis, dicens: Accípite, et bíbite ex eo omnes.",
+              "kind": "PRIEST_PRIVATE",
+              "type": "text"
+            },
+            {
+              "id": "AO.SM.C0179",
+              "la": "HIC EST ENIM CALIX SÁNGUINIS MEI, NOVI ET ÆTÉRNI TESTAMÉNTI: MYSTÉRIUM FÍDEI: QUI PRO VOBIS ET PRO MULTIS EFFUNDÉTUR IN REMISSIÓNEM PECCATÓRUM.",
+              "kind": "PRIEST_PRIVATE",
+              "type": "text"
+            },
+            {
+              "id": "AO.SM.C0180",
+              "la": "Hæc quotiescúmque fecéritis, in mei memóriam faciétis.",
+              "kind": "PRIEST_PRIVATE",
+              "type": "text"
+            }
+          ],
+          "latinMatch": false,
+          "cueOrder": [
+            "AO.SM.C0175",
+            "AO.SM.C0176",
+            "AO.SM.C0177",
+            "AO.SM.C0178",
+            "AO.SM.C0179",
+            "AO.SM.C0180"
+          ]
+        },
+        {
+          "form": "SUNG",
+          "cues": [
+            {
+              "id": "AO.SM.C0175",
+              "la": "Símili modo postquam coenátum est, accípiens et hunc præclárum Cálicem in sanctas ac venerábiles manus suas:",
+              "kind": "PRIEST_PRIVATE",
+              "type": "text"
+            },
+            {
+              "id": "AO.SM.C0176",
+              "la": "item tibi grátias agens,",
+              "kind": "PRIEST_PRIVATE",
+              "type": "text"
+            },
+            {
+              "id": "AO.SM.C0177",
+              "la": "bene ✠ dixit,",
+              "kind": "PRIEST_PRIVATE",
+              "type": "text"
+            },
+            {
+              "id": "AO.SM.C0178",
+              "la": "dedítque discípulis suis, dicens: Accípite, et bíbite ex eo omnes.",
+              "kind": "PRIEST_PRIVATE",
+              "type": "text"
+            },
+            {
+              "id": "AO.SM.C0179",
+              "la": "HIC EST ENIM CALIX SÁNGUINIS MEI, NOVI ET ÆTÉRNI TESTAMÉNTI: MYSTÉRIUM FÍDEI: QUI PRO VOBIS ET PRO MULTIS EFFUNDÉTUR IN REMISSIÓNEM PECCATÓRUM.",
+              "kind": "PRIEST_PRIVATE",
+              "type": "text"
+            },
+            {
+              "id": "AO.SM.C0180",
+              "la": "Hæc quotiescúmque fecéritis, in mei memóriam faciétis.",
+              "kind": "PRIEST_PRIVATE",
+              "type": "text"
+            }
+          ],
+          "latinMatch": false,
+          "cueOrder": [
+            "AO.SM.C0175",
+            "AO.SM.C0176",
+            "AO.SM.C0177",
+            "AO.SM.C0178",
+            "AO.SM.C0179",
+            "AO.SM.C0180"
+          ]
+        }
+      ],
+      "spanishWitness": {
+        "start": 253,
+        "end": 262,
+        "original": "Igualmente, después de cenar, (toma el cáliz en ambas manos:) tomando este precioso Cáliz en sus venerables y sagradas manos, (inclina la cabeza:) dándoos también gracias, (hace la señal de la cruz sobre el cáliz:) lo bendijo + y lo dio a sus discípulos, diciendo: Tomad y bebed todos de él:\nPORQUE ÉSTE ES EL CÁLIZ DE MI SANGRE, DEL NUEVO Y ETERNO TESTAMENTO; MISTERIO DE LA FE; SANGRE QUE SERÁ DERRAMADA POR VOSOTROS Y POR MUCHOS PARA PERDÓN DE LOS PECADOS.\nTodas las veces que hiciereis esto, lo haréis en memoria mía.",
+        "proposed": "Igualmente, después de cenar, tomando también este precioso Cáliz en sus venerables y sagradas manos, dándoos también gracias, lo bendijo + y lo dio a sus discípulos, diciendo: Tomad y bebed todos de él:\nPORQUE ÉSTE ES EL CÁLIZ DE MI SANGRE, DEL NUEVO Y ETERNO TESTAMENTO; MISTERIO DE LA FE; SANGRE QUE SERÁ DERRAMADA POR VOSOTROS Y POR MUCHOS PARA PERDÓN DE LOS PECADOS.\nTodas las veces que hiciereis esto, lo haréis en memoria mía."
+      },
+      "esGroup": null,
+      "status": "CONSECRATION_VARIANT_HELD",
+      "presentation": "One review span only; never distribute over individual cues or alter speaker, timing, posture, or gesture.",
+      "runtimeAllowed": false
+    },
+    {
+      "id": "E46G.AO.SM.B056.GROUP",
+      "block": "AO.SM.B056",
+      "cueIds": [
+        "AO.SM.C0188",
+        "AO.SM.C0189"
+      ],
+      "label": "Supplices te rogamus",
+      "source": {
+        "path": "web/www/missa/Latin/Ordo/Ordo.txt",
+        "blob": "dd6f29ff9f05699d04362b896c6d10245c548c73",
+        "lines": [
+          [
+            259,
+            "v. Súpplices te rogámus, omnípotens Deus: jube hæc perférri per manus sancti Angeli tui in sublíme altáre tuum, in conspéctu divínæ majestátis tuæ: ut, quotquot (Osculatur Altare,) ex hac altáris participatióne sacrosánctum Fílii tui (Jungit manus, et signat semel super Hostiam, et semel super Calicem,) Cor + pus, et Sán + guinem sumpsérimus, (Seipsum signat, dicens:) omni benedictióne cælésti et grátia repleámur. (Jungit manus.) Per eúndem Christum, Dóminum nostrum. Amen."
+          ]
+        ]
+      },
+      "forms": [
+        {
+          "form": "LOW",
+          "cues": [
+            {
+              "id": "AO.SM.C0188",
+              "la": "ut, quotquot ex hac altáris participatióne sacrosánctum Fílii tui",
+              "kind": "PRIEST_PRIVATE",
+              "type": "text"
+            },
+            {
+              "id": "AO.SM.C0189",
+              "la": "Cor ✠ pus, et Sán ✠ guinem sumpsérimus,",
+              "kind": "PRIEST_PRIVATE",
+              "type": "text"
+            }
+          ],
+          "latinMatch": true,
+          "cueOrder": [
+            "AO.SM.C0188",
+            "AO.SM.C0189"
+          ]
+        },
+        {
+          "form": "SUNG",
+          "cues": [
+            {
+              "id": "AO.SM.C0188",
+              "la": "ut, quotquot ex hac altáris participatióne sacrosánctum Fílii tui",
+              "kind": "PRIEST_PRIVATE",
+              "type": "text"
+            },
+            {
+              "id": "AO.SM.C0189",
+              "la": "Cor ✠ pus, et Sán ✠ guinem sumpsérimus,",
+              "kind": "PRIEST_PRIVATE",
+              "type": "text"
+            }
+          ],
+          "latinMatch": true,
+          "cueOrder": [
+            "AO.SM.C0188",
+            "AO.SM.C0189"
+          ]
+        }
+      ],
+      "spanishWitness": {
+        "start": 271,
+        "end": 271,
+        "original": "para que cuantos recibiéremos el sacrosanto Cuerpo + y Sangre + de vuestro Hijo, participando de este altar,",
+        "proposed": "para que cuantos recibiéremos el sacrosanto Cuerpo + y Sangre + de vuestro Hijo, participando de este altar,"
+      },
+      "esGroup": "para que cuantos recibiéremos el sacrosanto Cuerpo + y Sangre + de vuestro Hijo, participando de este altar,",
+      "status": "GROUP_DISPLAY_REVIEW_CANDIDATE",
+      "presentation": "One review span only; never distribute over individual cues or alter speaker, timing, posture, or gesture.",
+      "runtimeAllowed": false
+    }
+  ],
+  "drafts": [
+    {
+      "cueId": "AO.SM.C0016",
+      "block": "AO.SM.B005",
+      "forms": [
+        {
+          "form": "LOW",
+          "cues": [
+            {
+              "id": "AO.SM.C0016",
+              "la": "S. Confíteor Deo omnipoténti, beátæ Maríæ semper Vírgini, beáto Michaéli Archángelo, beáto Ioánni Baptístæ, sanctis Apóstolis Petro et Paulo, ómnibus Sanctis, et vobis, fratres: quia peccávi nimis cogitatióne, verbo et opere:",
+              "kind": "PUBLIC_TEXT",
+              "type": "text"
+            }
+          ],
+          "latinMatch": true
+        },
+        {
+          "form": "SUNG",
+          "cues": [
+            {
+              "id": "AO.SM.C0016",
+              "la": "S. Confíteor Deo omnipoténti, beátæ Maríæ semper Vírgini, beáto Michaéli Archángelo, beáto Ioánni Baptístæ, sanctis Apóstolis Petro et Paulo, ómnibus Sanctis, et vobis, fratres: quia peccávi nimis cogitatióne, verbo et opere:",
+              "kind": "PUBLIC_TEXT",
+              "type": "text"
+            }
+          ],
+          "latinMatch": true
+        }
+      ],
+      "source": {
+        "path": "web/www/missa/Latin/Ordo/Ordo.txt",
+        "blob": "dd6f29ff9f05699d04362b896c6d10245c548c73",
+        "lines": [
+          [
+            32,
+            "v. Confíteor Deo omnipoténti, beátæ Maríæ semper Vírgini, beáto Michaéli Archángelo, beáto Joánni Baptístæ, sanctis Apóstolis Petro et Paulo, ómnibus Sanctis, et vobis, fratres: quia peccávi nimis cogitatióne, verbo et ópere: (Percutit sibi pectus ter, dicens:) mea culpa, mea culpa, mea máxima culpa. Ideo precor beátam Maríam semper Vírginem, beátum Michaélem Archángelum, beátum Joánnem Baptístam, sanctos Apóstolos Petrum et Paulum, omnes Sanctos, et vos, fratres, oráre pro me ad Dóminum, Deum nostrum."
+          ]
+        ]
+      },
+      "original": "Yo pecador me confieso a Dios todopoderoso, a la bienaventurada siempre Virgen María, al bienaventurado San Miguel Arcángel, al bienaventurado San Juan Bautista, a los santos Apóstoles San Pedro y San Pablo, a todos los Santos y a vos, Padre, que pequé mucho con el pensamiento, palabra y obra;",
+      "proposed": "Yo pecador me confieso a Dios todopoderoso, a la bienaventurada siempre Virgen María, al bienaventurado San Miguel Arcángel, al bienaventurado San Juan Bautista, a los santos Apóstoles San Pedro y San Pablo, a todos los Santos y a vosotros, hermanos, que pequé mucho con el pensamiento, palabra y obra;",
+      "anchor": "vobis, fratres",
+      "es": "Yo pecador me confieso a Dios todopoderoso, a la bienaventurada siempre Virgen María, al bienaventurado San Miguel Arcángel, al bienaventurado San Juan Bautista, a los santos Apóstoles San Pedro y San Pablo, a todos los Santos y a vosotros, hermanos, que pequé mucho con el pensamiento, palabra y obra;",
+      "status": "EDITORIAL_DRAFT_SOURCE_BOUND",
+      "reason": null,
+      "runtimeAllowed": false
+    },
+    {
+      "cueId": "AO.SM.C0017",
+      "block": "AO.SM.B005",
+      "forms": [
+        {
+          "form": "LOW",
+          "cues": [
+            {
+              "id": "AO.SM.C0017",
+              "la": "S. mea culpa, mea culpa, mea máxima culpa.",
+              "kind": "PUBLIC_TEXT",
+              "type": "text"
+            }
+          ],
+          "latinMatch": true
+        },
+        {
+          "form": "SUNG",
+          "cues": [
+            {
+              "id": "AO.SM.C0017",
+              "la": "mea culpa, mea culpa, mea máxima culpa.",
+              "kind": "PUBLIC_TEXT",
+              "type": "text"
+            }
+          ],
+          "latinMatch": true
+        }
+      ],
+      "source": {
+        "path": "web/www/missa/Latin/Ordo/Ordo.txt",
+        "blob": "dd6f29ff9f05699d04362b896c6d10245c548c73",
+        "lines": [
+          [
+            32,
+            "v. Confíteor Deo omnipoténti, beátæ Maríæ semper Vírgini, beáto Michaéli Archángelo, beáto Joánni Baptístæ, sanctis Apóstolis Petro et Paulo, ómnibus Sanctis, et vobis, fratres: quia peccávi nimis cogitatióne, verbo et ópere: (Percutit sibi pectus ter, dicens:) mea culpa, mea culpa, mea máxima culpa. Ideo precor beátam Maríam semper Vírginem, beátum Michaélem Archángelum, beátum Joánnem Baptístam, sanctos Apóstolos Petrum et Paulum, omnes Sanctos, et vos, fratres, oráre pro me ad Dóminum, Deum nostrum."
+          ]
+        ]
+      },
+      "original": "por mi culpa, por mi culpa, por mi grandísima culpa.",
+      "proposed": "por mi culpa, por mi culpa, por mi grandísima culpa.",
+      "anchor": "mea culpa",
+      "es": "por mi culpa, por mi culpa, por mi grandísima culpa.",
+      "status": "EDITORIAL_DRAFT_SOURCE_BOUND",
+      "reason": null,
+      "runtimeAllowed": false
+    },
+    {
+      "cueId": "AO.SM.C0018",
+      "block": "AO.SM.B005",
+      "forms": [
+        {
+          "form": "LOW",
+          "cues": [
+            {
+              "id": "AO.SM.C0018",
+              "la": "S. Ideo precor beátam Maríam semper Vírginem, beátum Michaélem Archángelum, beátum Ioánnem Baptístam, sanctos Apóstolos Petrum et Paulum, omnes Sanctos, et vos, fratres, oráre pro me ad Dóminum Deum nostrum.",
+              "kind": "PUBLIC_TEXT",
+              "type": "text"
+            }
+          ],
+          "latinMatch": true
+        },
+        {
+          "form": "SUNG",
+          "cues": [
+            {
+              "id": "AO.SM.C0018",
+              "la": "Ideo precor beátam Maríam semper Vírginem, beátum Michaélem Archángelum, beátum Ioánnem Baptístam, sanctos Apóstolos Petrum et Paulum, omnes Sanctos, et vos, fratres, oráre pro me ad Dóminum Deum nostrum.",
+              "kind": "PUBLIC_TEXT",
+              "type": "text"
+            }
+          ],
+          "latinMatch": true
+        }
+      ],
+      "source": {
+        "path": "web/www/missa/Latin/Ordo/Ordo.txt",
+        "blob": "dd6f29ff9f05699d04362b896c6d10245c548c73",
+        "lines": [
+          [
+            32,
+            "v. Confíteor Deo omnipoténti, beátæ Maríæ semper Vírgini, beáto Michaéli Archángelo, beáto Joánni Baptístæ, sanctis Apóstolis Petro et Paulo, ómnibus Sanctis, et vobis, fratres: quia peccávi nimis cogitatióne, verbo et ópere: (Percutit sibi pectus ter, dicens:) mea culpa, mea culpa, mea máxima culpa. Ideo precor beátam Maríam semper Vírginem, beátum Michaélem Archángelum, beátum Joánnem Baptístam, sanctos Apóstolos Petrum et Paulum, omnes Sanctos, et vos, fratres, oráre pro me ad Dóminum, Deum nostrum."
+          ]
+        ]
+      },
+      "original": "Por tanto, ruego a la bienaventurada siempre Virgen María, al bienaventurado San Miguel Arcángel, al bienaventurado San Juan Bautista, a los Santos Apóstoles San Pedro y San Pablo, a todos los Santos y a vos, Padre, que roguéis por mí a Dios Nuestro Señor.",
+      "proposed": "Por tanto, ruego a la bienaventurada siempre Virgen María, al bienaventurado San Miguel Arcángel, al bienaventurado San Juan Bautista, a los Santos Apóstoles San Pedro y San Pablo, a todos los Santos y a vosotros, hermanos, que roguéis por mí a Dios Nuestro Señor.",
+      "anchor": "vos, fratres",
+      "es": "Por tanto, ruego a la bienaventurada siempre Virgen María, al bienaventurado San Miguel Arcángel, al bienaventurado San Juan Bautista, a los Santos Apóstoles San Pedro y San Pablo, a todos los Santos y a vosotros, hermanos, que roguéis por mí a Dios Nuestro Señor.",
+      "status": "EDITORIAL_DRAFT_SOURCE_BOUND",
+      "reason": null,
+      "runtimeAllowed": false
+    },
+    {
+      "cueId": "AO.SM.C0019",
+      "block": "AO.SM.B006",
+      "forms": [
+        {
+          "form": "LOW",
+          "cues": [
+            {
+              "id": "AO.SM.C0019",
+              "la": "M. Misereátur tui omnípotens Deus, et, dimíssis peccátis tuis, perdúcat te ad vitam ætérnam.",
+              "kind": "PUBLIC_TEXT",
+              "type": "text"
+            }
+          ],
+          "latinMatch": true
+        },
+        {
+          "form": "SUNG",
+          "cues": [
+            {
+              "id": "AO.SM.C0019",
+              "la": "M. Misereátur tui omnípotens Deus, et, dimíssis peccátis tuis, perdúcat te ad vitam ætérnam.",
+              "kind": "PUBLIC_TEXT",
+              "type": "text"
+            }
+          ],
+          "latinMatch": true
+        }
+      ],
+      "source": {
+        "path": "web/www/missa/Latin/Ordo/Ordo.txt",
+        "blob": "dd6f29ff9f05699d04362b896c6d10245c548c73",
+        "lines": [
+          [
+            33,
+            "M. Misereátur tui omnípotens Deus, et, dimíssis peccátis tuis, perdúcat te ad vitam ætérnam."
+          ]
+        ]
+      },
+      "original": "Dios Todopoderoso tenga misericordia de vosotros y, perdonados vuestros pecados, os lleve a la vida eterna.",
+      "proposed": "Dios Todopoderoso tenga misericordia de ti y, perdonados tus pecados, te lleve a la vida eterna.",
+      "anchor": "tui / tuis / te",
+      "es": "Dios Todopoderoso tenga misericordia de ti y, perdonados tus pecados, te lleve a la vida eterna.",
+      "status": "EDITORIAL_DRAFT_SOURCE_BOUND",
+      "reason": null,
+      "runtimeAllowed": false
+    },
+    {
+      "cueId": "AO.SM.C0110",
+      "block": "AO.SM.B031",
+      "forms": [
+        {
+          "form": "LOW",
+          "cues": [
+            {
+              "id": "AO.SM.C0110",
+              "la": "Suscipe, sancte Pater, omnipotens ætérne Deus, hanc immaculátam hóstiam, quam ego indígnus fámulus tuus óffero tibi Deo meo vivo et vero, pro innumerabílibus peccátis, et offensiónibus, et neglegéntiis meis, et pro ómnibus circumstántibus, sed et pro ómnibus fidélibus christiánis vivis atque defúnctis: ut mihi, et illis profíciat ad salútem in vitam ætérnam. Amen.",
+              "kind": "PRIEST_PRIVATE",
+              "type": "text"
+            }
+          ],
+          "latinMatch": true
+        },
+        {
+          "form": "SUNG",
+          "cues": [
+            {
+              "id": "AO.SM.C0110",
+              "la": "Suscipe, sancte Pater, omnipotens ætérne Deus, hanc immaculátam hóstiam, quam ego indígnus fámulus tuus óffero tibi Deo meo vivo et vero, pro innumerabílibus peccátis, et offensiónibus, et neglegéntiis meis, et pro ómnibus circumstántibus, sed et pro ómnibus fidélibus christiánis vivis atque defúnctis: ut mihi, et illis profíciat ad salútem in vitam ætérnam. Amen.",
+              "kind": "PRIEST_PRIVATE",
+              "type": "text"
+            }
+          ],
+          "latinMatch": true
+        }
+      ],
+      "source": {
+        "path": "web/www/missa/Latin/Ordo/Ordo.txt",
+        "blob": "dd6f29ff9f05699d04362b896c6d10245c548c73",
+        "lines": [
+          [
+            153,
+            "v. Súscipe, sancte Pater, omnípotens ætérne Deus, hanc immaculátam hóstiam, quam ego indígnus fámulus tuus óffero tibi Deo meo vivo et vero, pro innumerabílibus peccátis, et offensiónibus, et neglegéntiis meis, et pro ómnibus circumstántibus, sed et pro ómnibus fidélibus christiánis vivis atque defúnctis: ut mihi, et illis profíciat ad salútem in vitam ætérnam. Amen."
+          ]
+        ]
+      },
+      "original": "Recibid, oh Padre santo, omnipotente Dios, esta inmaculada Hostia que yo, indigno sacerdote vuestro, os ofrezco a Vos, mi Dios vivo y verdadero, por mis innumerables pecados, ofensas y negligencias, por todos los que están presentes, y también por todos los fieles cristianos, vivos y difuntos, para que a mí y a ellos nos sea causa de salud para la vida eterna. Amén.",
+      "proposed": "Recibid, oh Padre santo, omnipotente y eterno Dios, esta inmaculada Hostia que yo, indigno siervo vuestro, os ofrezco a Vos, mi Dios vivo y verdadero, por mis innumerables pecados, ofensas y negligencias, por todos los que están presentes, y también por todos los fieles cristianos, vivos y difuntos, para que a mí y a ellos nos sea causa de salud para la vida eterna. Amén.",
+      "anchor": "ætérne / fámulus",
+      "es": "Recibid, oh Padre santo, omnipotente y eterno Dios, esta inmaculada Hostia que yo, indigno siervo vuestro, os ofrezco a Vos, mi Dios vivo y verdadero, por mis innumerables pecados, ofensas y negligencias, por todos los que están presentes, y también por todos los fieles cristianos, vivos y difuntos, para que a mí y a ellos nos sea causa de salud para la vida eterna. Amén.",
+      "status": "EDITORIAL_DRAFT_SOURCE_BOUND",
+      "reason": null,
+      "runtimeAllowed": false
+    },
+    {
+      "cueId": "AO.SM.C0120",
+      "block": "AO.SM.B036",
+      "forms": [
+        {
+          "form": "LOW",
+          "cues": [
+            {
+              "id": "AO.SM.C0120",
+              "la": "Per intercessiónem beáti Michaélis Archángeli, stantis a dextris altáris incénsi, et ómnium electórum suórum, incénsum istud dignétur Dóminus bene ✠ dícere, et in odórem suavitátis accípere. Per Christum, Dóminum nostrum. Amen.",
+              "kind": "PRIEST_PRIVATE",
+              "type": "text"
+            }
+          ],
+          "latinMatch": true
+        },
+        {
+          "form": "SUNG",
+          "cues": [
+            {
+              "id": "AO.SM.C0120",
+              "la": "Per intercessiónem beáti Michaélis Archángeli, stantis a dextris altáris incénsi, et ómnium electórum suórum, incénsum istud dignétur Dóminus bene ✠ dícere, et in odórem suavitátis accípere. Per Christum, Dóminum nostrum. Amen.",
+              "kind": "PRIEST_PRIVATE",
+              "type": "text"
+            }
+          ],
+          "latinMatch": true
+        }
+      ],
+      "source": {
+        "path": "web/www/missa/Latin/Ordo/Ordo.txt",
+        "blob": "dd6f29ff9f05699d04362b896c6d10245c548c73",
+        "lines": [
+          [
+            171,
+            "v. Per intercessiónem beáti Michaélis Archángeli, stantis a dextris altáris incénsi, et ómnium electórum suórum, incénsum istud dignétur Dóminus bene + dícere, et in odórem suavitátis accípere. Per Christum, Dóminum nostrum. Amen."
+          ]
+        ]
+      },
+      "original": "Por la intercesión de San Miguel Arcángel, que asiste a la diestra del altar de los perfumes, y de todos sus elegidos, dígnese el Señor bendecir + este incienso y recibirlo en olor de suavidad. Por Jesucrito Nuestro Señor. Amén.",
+      "proposed": "Por la intercesión de San Miguel Arcángel, que asiste a la diestra del altar de los perfumes, y de todos sus elegidos, dígnese el Señor bendecir + este incienso y recibirlo en olor de suavidad. Por Jesucristo Nuestro Señor. Amén.",
+      "anchor": "Christum",
+      "es": "Por la intercesión de San Miguel Arcángel, que asiste a la diestra del altar de los perfumes, y de todos sus elegidos, dígnese el Señor bendecir + este incienso y recibirlo en olor de suavidad. Por Jesucristo Nuestro Señor. Amén.",
+      "status": "EDITORIAL_DRAFT_SOURCE_BOUND",
+      "reason": null,
+      "runtimeAllowed": false
+    },
+    {
+      "cueId": "AO.SM.C0125",
+      "block": "AO.SM.B037",
+      "forms": [
+        {
+          "form": "LOW",
+          "cues": [
+            {
+              "id": "AO.SM.C0125",
+              "la": "Ps 25, 6–12\nLavábo inter innocéntes manus meas: et circúmdabo altáre tuum, Dómine:\nUt áudiam vocem laudis, et enárrem univérsa mirabília tua.\nDómine, diléxi decórem domus tuæ et locum habitatiónis glóriæ tuæ.\nNe perdas cum ímpiis, Deus, ánimam meam, et cum viris sánguinum vitam meam:\nIn quorum mánibus iniquitátes sunt: déxtera eórum repléta est munéribus.\nEgo autem in innocéntia mea ingréssus sum: rédime me et miserére mei.\nPes meus stetit in dirécto: in ecclésiis benedícam te, Dómine.",
+              "kind": "PRIEST_PRIVATE",
+              "type": "text"
+            }
+          ],
+          "latinMatch": true
+        },
+        {
+          "form": "SUNG",
+          "cues": [
+            {
+              "id": "AO.SM.C0125",
+              "la": "Ps 25, 6–12\nLavábo inter innocéntes manus meas: et circúmdabo altáre tuum, Dómine:\nUt áudiam vocem laudis, et enárrem univérsa mirabília tua.\nDómine, diléxi decórem domus tuæ et locum habitatiónis glóriæ tuæ.\nNe perdas cum ímpiis, Deus, ánimam meam, et cum viris sánguinum vitam meam:\nIn quorum mánibus iniquitátes sunt: déxtera eórum repléta est munéribus.\nEgo autem in innocéntia mea ingréssus sum: rédime me et miserére mei.\nPes meus stetit in dirécto: in ecclésiis benedícam te, Dómine.",
+              "kind": "PRIEST_PRIVATE",
+              "type": "text"
+            }
+          ],
+          "latinMatch": true
+        }
+      ],
+      "source": {
+        "path": "web/www/missa/Latin/Ordo/Ordo.txt",
+        "blob": "dd6f29ff9f05699d04362b896c6d10245c548c73",
+        "lines": [
+          [
+            183,
+            "v. Lavábo inter innocéntes manus meas: et circúmdabo altáre tuum, Dómine: Ut áudiam vocem laudis, et enárrem univérsa mirabília tua. Dómine, diléxi decórem domus tuæ et locum habitatiónis glóriæ tuæ. Ne perdas cum ímpiis, Deus, ánimam meam, et cum viris sánguinum vitam meam: In quorum mánibus iniquitátes sunt: déxtera eórum repléta est munéribus. Ego autem in innocéntia mea ingréssus sum: rédime me et miserére mei. Pes meus stetit in dirécto: in ecclésiis benedícam te, Dómine. "
+          ]
+        ]
+      },
+      "original": "Lavaré mis manos entre los inocentes y estaré, oh Señor, alrededor de vuestro altar. Para escuchar vuestras alabanzas y publicar todas vuestras maravillas. Señor, yo he amado el decoro de vuestra casa y el lugar donde reside vuestra gloria. No perdáis, Señor, mi alma con los impíos, ni mi vida con los hombres sanguinarios. En cuyas manos no hay más que crimer y cuya diestra está llena de sobornos. En cambio yo he amado la inocencia; salvadme y tened piedad de mí. Mis pies han procurado seguir siempre el camino recto; y os bendeciré en vuestras iglesias, Señor.",
+      "proposed": "Lavaré mis manos entre los inocentes y estaré, oh Señor, alrededor de vuestro altar. Para escuchar vuestras alabanzas y publicar todas vuestras maravillas. Señor, yo he amado el decoro de vuestra casa y el lugar donde reside vuestra gloria. No perdáis, Señor, mi alma con los impíos, ni mi vida con los hombres sanguinarios. En cuyas manos no hay más que iniquidades y cuya diestra está llena de sobornos. En cambio yo he amado la inocencia; salvadme y tened piedad de mí. Mis pies han procurado seguir siempre el camino recto; y os bendeciré en vuestras iglesias, Señor.",
+      "anchor": "iniquitátes",
+      "es": "Lavaré mis manos entre los inocentes y estaré, oh Señor, alrededor de vuestro altar. Para escuchar vuestras alabanzas y publicar todas vuestras maravillas. Señor, yo he amado el decoro de vuestra casa y el lugar donde reside vuestra gloria. No perdáis, Señor, mi alma con los impíos, ni mi vida con los hombres sanguinarios. En cuyas manos no hay más que iniquidades y cuya diestra está llena de sobornos. En cambio yo he amado la inocencia; salvadme y tened piedad de mí. Mis pies han procurado seguir siempre el camino recto; y os bendeciré en vuestras iglesias, Señor.",
+      "status": "EDITORIAL_DRAFT_SOURCE_BOUND",
+      "reason": null,
+      "runtimeAllowed": false
+    },
+    {
+      "cueId": "AO.SM.C0128",
+      "block": "AO.SM.B038",
+      "forms": [
+        {
+          "form": "LOW",
+          "cues": [
+            {
+              "id": "AO.SM.C0128",
+              "la": "Súscipe, sancta Trinitas, hanc oblatiónem, quam tibi offérimus ob memóriam passiónis, resurrectiónis, et ascensiónis Iesu Christi, Dómini nostri: et in honórem beátæ Maríæ semper Vírginis, et beáti Ioannis Baptistæ, et sanctórum Apostolórum Petri et Pauli, et istórum et ómnium Sanctórum: ut illis profíciat ad honórem, nobis autem ad salútem: et illi pro nobis intercédere dignéntur in coelis, quorum memóriam ágimus in terris. Per eúndem Christum, Dóminum nostrum. Amen.",
+              "kind": "PRIEST_PRIVATE",
+              "type": "text"
+            }
+          ],
+          "latinMatch": true
+        },
+        {
+          "form": "SUNG",
+          "cues": [
+            {
+              "id": "AO.SM.C0128",
+              "la": "Súscipe, sancta Trinitas, hanc oblatiónem, quam tibi offérimus ob memóriam passiónis, resurrectiónis, et ascensiónis Iesu Christi, Dómini nostri: et in honórem beátæ Maríæ semper Vírginis, et beáti Ioannis Baptistæ, et sanctórum Apostolórum Petri et Pauli, et istórum et ómnium Sanctórum: ut illis profíciat ad honórem, nobis autem ad salútem: et illi pro nobis intercédere dignéntur in coelis, quorum memóriam ágimus in terris. Per eúndem Christum, Dóminum nostrum. Amen.",
+              "kind": "PRIEST_PRIVATE",
+              "type": "text"
+            }
+          ],
+          "latinMatch": true
+        }
+      ],
+      "source": {
+        "path": "web/www/missa/Latin/Ordo/Ordo.txt",
+        "blob": "dd6f29ff9f05699d04362b896c6d10245c548c73",
+        "lines": [
+          [
+            188,
+            "v. Súscipe, sancta Trínitas, hanc oblatiónem, quam tibi offérimus ob memóriam passiónis, resurrectiónis, et ascensiónis Jesu Christi, Dómini nostri: et in honórem beátæ Maríæ semper Vírginis, et beáti Joannis Baptistæ, et sanctórum Apostolórum Petri et Pauli, et istórum et ómnium Sanctórum: ut illis profíciat ad honórem, nobis autem ad salútem: et illi pro nobis intercédere dignéntur in cælis, quorum memóriam ágimus in terris. Per eúndem Christum, Dóminum nostrum. Amen."
+          ]
+        ]
+      },
+      "original": "Recibid, oh Santa Trinidad, esta oblación que os ofrecemos en memoria de la Pasión, Resurrección y Ascensión de nuestro Señor Jesucristo; y en honor de la Bienaventurada siempre Virgen María y de San Juan Bautista y de los Santos Apóstoles Pedro y pablo, y de éstos y de todos los Santos, para que a ellos les ceda en honor y a nosotros en salud, y ellos en los cielos se dignen interceder por nosotros que celebramos su memoria en la tierra. Por el mismo Jesucristo nuestro Señor. Amén.",
+      "proposed": "Recibid, oh Santa Trinidad, esta oblación que os ofrecemos en memoria de la Pasión, Resurrección y Ascensión de nuestro Señor Jesucristo; y en honor de la Bienaventurada siempre Virgen María y de San Juan Bautista y de los Santos Apóstoles Pedro y Pablo, y de éstos y de todos los Santos, para que a ellos les ceda en honor y a nosotros en salud, y ellos en los cielos se dignen interceder por nosotros que celebramos su memoria en la tierra. Por el mismo Jesucristo nuestro Señor. Amén.",
+      "anchor": "Petri et Pauli",
+      "es": "Recibid, oh Santa Trinidad, esta oblación que os ofrecemos en memoria de la Pasión, Resurrección y Ascensión de nuestro Señor Jesucristo; y en honor de la Bienaventurada siempre Virgen María y de San Juan Bautista y de los Santos Apóstoles Pedro y Pablo, y de éstos y de todos los Santos, para que a ellos les ceda en honor y a nosotros en salud, y ellos en los cielos se dignen interceder por nosotros que celebramos su memoria en la tierra. Por el mismo Jesucristo nuestro Señor. Amén.",
+      "status": "EDITORIAL_DRAFT_SOURCE_BOUND",
+      "reason": "Specific coelis/caelis equivalence.",
+      "runtimeAllowed": false
+    },
+    {
+      "cueId": "AO.SM.C0152",
+      "block": "AO.SM.B047",
+      "forms": [
+        {
+          "form": "LOW",
+          "cues": [
+            {
+              "id": "AO.SM.C0152",
+              "la": "hæc ✠ dona, hæc ✠ múnera, hæc ✠ sancta sacrifícia illibáta.",
+              "kind": "PRIEST_PRIVATE",
+              "type": "text"
+            }
+          ],
+          "latinMatch": true
+        },
+        {
+          "form": "SUNG",
+          "cues": [
+            {
+              "id": "AO.SM.C0152",
+              "la": "hæc ✠ dona, hæc ✠ múnera, hæc ✠ sancta sacrifícia illibáta.",
+              "kind": "PRIEST_PRIVATE",
+              "type": "text"
+            }
+          ],
+          "latinMatch": true
+        }
+      ],
+      "source": {
+        "path": "web/www/missa/Latin/Ordo/Ordo.txt",
+        "blob": "dd6f29ff9f05699d04362b896c6d10245c548c73",
+        "lines": [
+          [
+            216,
+            "v. Te ígitur, clementíssime Pater, per Jesum Christum, Fílium tuum, Dóminum nostrum, súpplices rogámus, ac pétimus, (osculatur Altare et, junctis manibus ante pectus, dicit:) uti accépta hábeas et benedícas, (Signat ter super Hostiam et Calicem simul, dicens:) hæc + dona, hæc + múnera, hæc + sancta sacrifícia illibáta, (Extensis manibus prosequitur:) in primis, quæ tibi offérimus pro Ecclésia tua sancta cathólica: quam pacificáre, custodíre, adunáre et régere dignéris toto orbe terrárum: una cum fámulo tuo Papa nostro N.p  et Antístite nostro N.b  et ómnibus orthodóxis, atque cathólicæ et apostólicæ fídei cultóribus. "
+          ]
+        ]
+      },
+      "original": "estos + dones, estos + presentes, estos santos + sacrificios,",
+      "proposed": "estos + dones, estos + presentes, estos santos + sacrificios inmaculados,",
+      "anchor": "illibáta",
+      "es": "estos + dones, estos + presentes, estos santos + sacrificios inmaculados,",
+      "status": "EDITORIAL_DRAFT_SOURCE_BOUND",
+      "reason": null,
+      "runtimeAllowed": false
+    },
+    {
+      "cueId": "AO.SM.C0192",
+      "block": "AO.SM.B057",
+      "forms": [
+        {
+          "form": "LOW",
+          "cues": [
+            {
+              "id": "AO.SM.C0192",
+              "la": "Meménto étiam, Dómine, famulórum famularúmque tuárum N. et N., qui nos præcessérunt cum signo fídei, et dórmiunt in somno pacis.",
+              "kind": "PRIEST_PRIVATE",
+              "type": "text"
+            }
+          ],
+          "latinMatch": true
+        },
+        {
+          "form": "SUNG",
+          "cues": [
+            {
+              "id": "AO.SM.C0192",
+              "la": "Meménto étiam, Dómine, famulórum famularúmque tuárum N. et N., qui nos præcessérunt cum signo fídei, et dórmiunt in somno pacis.",
+              "kind": "PRIEST_PRIVATE",
+              "type": "text"
+            }
+          ],
+          "latinMatch": true
+        }
+      ],
+      "source": {
+        "path": "web/www/missa/Latin/Ordo/Ordo.txt",
+        "blob": "dd6f29ff9f05699d04362b896c6d10245c548c73",
+        "lines": [
+          [
+            262,
+            "v. Meménto étiam, Dómine, famulórum famularúmque tuárum N. et N., qui nos præcessérunt cum signo fídei, et dórmiunt in somno pacis.wait10 (Jungit manus, orat aliquántulum pro iis defunctis, pro quibus orare intendit, deinde extensis manibus prosequitur:) Ipsis, Dómine, et ómnibus in Christo quiescéntibus locum refrigérii, lucis, et pacis, ut indúlgeas, deprecámur. (Jungit manus, et caput inclinat, dicens:) Per eúndem Christum, Dóminum nostrum. Amen."
+          ]
+        ]
+      },
+      "original": "Acordaos también, Señor, de vuestros siervos y siervas N. y N., que, sellados con el sello dela fe, nos precedieron y duermen el sueño de paz.",
+      "proposed": "Acordaos también, Señor, de vuestros siervos y siervas N. y N., que, sellados con el sello de la fe, nos precedieron y duermen el sueño de paz.",
+      "anchor": "signo fídei",
+      "es": "Acordaos también, Señor, de vuestros siervos y siervas N. y N., que, sellados con el sello de la fe, nos precedieron y duermen el sueño de paz.",
+      "status": "EDITORIAL_DRAFT_SOURCE_BOUND",
+      "reason": null,
+      "runtimeAllowed": false
+    },
+    {
+      "cueId": "AO.SM.C0221",
+      "block": "AO.SM.B067",
+      "forms": [
+        {
+          "form": "LOW",
+          "cues": [
+            {
+              "id": "AO.SM.C0221",
+              "la": "Hæc commíxtio et consecrátio Córporis et Sánguinis Dómini nostri Iesu Christi fiat accipiéntibus nobis in vitam ætérnam. Amen.",
+              "kind": "PRIEST_PRIVATE",
+              "type": "text"
+            }
+          ],
+          "latinMatch": true
+        },
+        {
+          "form": "SUNG",
+          "cues": [
+            {
+              "id": "AO.SM.C0221",
+              "la": "Hæc commíxtio et consecrátio Córporis et Sánguinis Dómini nostri Iesu Christi fiat accipiéntibus nobis in vitam ætérnam. Amen.",
+              "kind": "PRIEST_PRIVATE",
+              "type": "text"
+            }
+          ],
+          "latinMatch": true
+        }
+      ],
+      "source": {
+        "path": "web/www/missa/Latin/Ordo/Ordo.txt",
+        "blob": "dd6f29ff9f05699d04362b896c6d10245c548c73",
+        "lines": [
+          [
+            295,
+            "v. Hæc commíxtio, et consecrátio Córporis et Sánguinis Dómini nostri Jesu Christi, fiat accipiéntibus nobis in vitam ætérnam. Amen."
+          ]
+        ]
+      },
+      "original": "Esta mezcla y santificación del Cuerpo y la Sangre de nuestro Señor Jesucristo nos sirva a los que la tomamos para la vida eterna. Amén.",
+      "proposed": "Esta mezcla y consagración del Cuerpo y la Sangre de nuestro Señor Jesucristo nos sirva a los que la tomamos para la vida eterna. Amén.",
+      "anchor": "consecrátio",
+      "es": "Esta mezcla y consagración del Cuerpo y la Sangre de nuestro Señor Jesucristo nos sirva a los que la tomamos para la vida eterna. Amén.",
+      "status": "EDITORIAL_DRAFT_SOURCE_BOUND",
+      "reason": null,
+      "runtimeAllowed": false
+    },
+    {
+      "cueId": "AO.SM.C0225",
+      "block": "AO.SM.B069",
+      "forms": [
+        {
+          "form": "LOW",
+          "cues": [
+            {
+              "id": "AO.SM.C0225",
+              "la": "Dómine Iesu Christe, qui dixísti Apóstolis tuis: Pacem relínquo vobis, pacem meam do vobis:\nne respícias peccáta mea, sed fidem Ecclésiæ tuæ; eámque secúndum voluntátem tuam pacificáre et coadunáre dignéris:\nQui vivis et regnas Deus per ómnia sæcula sæculórum. Amen.",
+              "kind": "PRIEST_PRIVATE",
+              "type": "text"
+            }
+          ],
+          "latinMatch": true
+        },
+        {
+          "form": "SUNG",
+          "cues": [
+            {
+              "id": "AO.SM.C0225",
+              "la": "Dómine Iesu Christe, qui dixísti Apóstolis tuis: Pacem relínquo vobis, pacem meam do vobis:\nne respícias peccáta mea, sed fidem Ecclésiæ tuæ; eámque secúndum voluntátem tuam pacificáre et coadunáre dignéris:\nQui vivis et regnas Deus per ómnia sæcula sæculórum. Amen.",
+              "kind": "PRIEST_PRIVATE",
+              "type": "text"
+            }
+          ],
+          "latinMatch": true
+        }
+      ],
+      "source": {
+        "path": "web/www/missa/Latin/Ordo/Ordo.txt",
+        "blob": "dd6f29ff9f05699d04362b896c6d10245c548c73",
+        "lines": [
+          [
+            312,
+            "v. Dómine Jesu Christe, qui dixísti Apóstolis tuis: Pacem relínquo vobis, pacem meam do vobis: ne respícias peccáta mea, sed fidem Ecclésiæ tuæ; eámque secúndum voluntátem tuam pacificáre et coadunáre dignéris: Qui vivis et regnas Deus per ómnia sǽcula sæculórum. Amen."
+          ]
+        ]
+      },
+      "original": "Señor Jesucristo, que dijisteis a los Apóstoles: La paz os dejo, mi paz os doy; no miréis nuestros pecados, sino la fe de vuestra Iglesia, y dignaos darle la paz y unificarla, conforme a vuestra Voluntad; Vos que, siendo Dios, vivís y reináis por todos los siglos de los siglos. Amén.",
+      "proposed": "Señor Jesucristo, que dijisteis a los Apóstoles: La paz os dejo, mi paz os doy; no miréis mis pecados, sino la fe de vuestra Iglesia, y dignaos darle la paz y unificarla, conforme a vuestra Voluntad; Vos que, siendo Dios, vivís y reináis por todos los siglos de los siglos. Amén.",
+      "anchor": "peccáta mea",
+      "es": "Señor Jesucristo, que dijisteis a los Apóstoles: La paz os dejo, mi paz os doy; no miréis mis pecados, sino la fe de vuestra Iglesia, y dignaos darle la paz y unificarla, conforme a vuestra Voluntad; Vos que, siendo Dios, vivís y reináis por todos los siglos de los siglos. Amén.",
+      "status": "EDITORIAL_DRAFT_SOURCE_BOUND",
+      "reason": null,
+      "runtimeAllowed": false
+    },
+    {
+      "cueId": "AO.SM.C0240",
+      "block": "AO.SM.B079",
+      "forms": [
+        {
+          "form": "LOW",
+          "cues": [
+            {
+              "id": "AO.SM.C0240",
+              "la": "Indulgéntiam, ✠ absolutiónem et remissiónem peccatórum nostrórum tríbuat nobis omnípotens et miséricors Dóminus.",
+              "kind": "PUBLIC_TEXT",
+              "type": "text"
+            }
+          ],
+          "latinMatch": false
+        },
+        {
+          "form": "SUNG",
+          "cues": [
+            {
+              "id": "AO.SM.C0240",
+              "la": "Indulgéntiam, ✠ absolutiónem et remissiónem peccatórum nostrórum tríbuat nobis omnípotens et miséricors Dóminus.",
+              "kind": "PUBLIC_TEXT",
+              "type": "text"
+            }
+          ],
+          "latinMatch": false
+        }
+      ],
+      "source": {
+        "path": "web/www/missa/Latin/Ordo/Communio.txt",
+        "blob": "d200277700376a162001ed71b0aa3706949f78b6",
+        "lines": [
+          [
+            6,
+            "S. Indulgéntiam, + absolutiónem et remissiónem peccatórum vestrórum tríbuat vobis omnípotens et miséricors Dóminus."
+          ]
+        ]
+      },
+      "original": "El Señor todopoderoso y misericordioso os conceda la indulgencia, + la absolución y la remisión de vuestros pecados.",
+      "proposed": "El Señor todopoderoso y misericordioso nos conceda la indulgencia, + la absolución y la remisión de nuestros pecados.",
+      "anchor": "nostrórum / nobis",
+      "es": null,
+      "status": "NATIVE_RECENSION_CONFLICT_HELD",
+      "reason": "Native nostrorum/nobis conflicts with Communio vestrorum/vobis; do not silently change native text.",
+      "runtimeAllowed": false
+    },
+    {
+      "cueId": "AO.SM.C0243",
+      "block": "AO.SM.B081",
+      "forms": [
+        {
+          "form": "LOW",
+          "cues": [
+            {
+              "id": "AO.SM.C0243",
+              "la": "S. Dómine, non sum dignus, ut intres sub tectum meum: sed tantum dic verbo, et sanábitur ánima mea.",
+              "kind": "PUBLIC_TEXT",
+              "type": "text"
+            }
+          ],
+          "latinMatch": true
+        },
+        {
+          "form": "SUNG",
+          "cues": [
+            {
+              "id": "AO.SM.C0243",
+              "la": "Dómine, non sum dignus, ut intres sub tectum meum: sed tantum dic verbo, et sanábitur ánima mea.",
+              "kind": "PUBLIC_TEXT",
+              "type": "text"
+            }
+          ],
+          "latinMatch": true
+        }
+      ],
+      "source": {
+        "path": "web/www/missa/Latin/Ordo/Communio.txt",
+        "blob": "d200277700376a162001ed71b0aa3706949f78b6",
+        "lines": [
+          [
+            11,
+            "S. Dómine, non sum dignus, ut intres sub tectum meum, sed tantum dic verbo, et sanábitur ánima mea. "
+          ]
+        ]
+      },
+      "original": "Señor, yo no soy digno de que entres en mi pobre morada, mas di una sola palabra y mi alma se salvará.",
+      "proposed": "Señor, yo no soy digno de que entres bajo mi techo, mas di una sola palabra y mi alma sanará.",
+      "anchor": "sub tectum meum / sanábitur",
+      "es": "Señor, yo no soy digno de que entres bajo mi techo, mas di una sola palabra y mi alma sanará.",
+      "status": "EDITORIAL_DRAFT_SOURCE_BOUND",
+      "reason": null,
+      "runtimeAllowed": false
+    },
+    {
+      "cueId": "AO.SM.C0244",
+      "block": "AO.SM.B081",
+      "forms": [
+        {
+          "form": "LOW",
+          "cues": [
+            {
+              "id": "AO.SM.C0244",
+              "la": "S. Dómine, non sum dignus, ut intres sub tectum meum: sed tantum dic verbo, et sanábitur ánima mea.",
+              "kind": "PUBLIC_TEXT",
+              "type": "text"
+            }
+          ],
+          "latinMatch": true
+        },
+        {
+          "form": "SUNG",
+          "cues": [
+            {
+              "id": "AO.SM.C0244",
+              "la": "Dómine, non sum dignus, ut intres sub tectum meum: sed tantum dic verbo, et sanábitur ánima mea.",
+              "kind": "PUBLIC_TEXT",
+              "type": "text"
+            }
+          ],
+          "latinMatch": true
+        }
+      ],
+      "source": {
+        "path": "web/www/missa/Latin/Ordo/Communio.txt",
+        "blob": "d200277700376a162001ed71b0aa3706949f78b6",
+        "lines": [
+          [
+            12,
+            "S. Dómine, non sum dignus, ut intres sub tectum meum, sed tantum dic verbo, et sanábitur ánima mea. "
+          ]
+        ]
+      },
+      "original": "Señor, yo no soy digno de que entres en mi pobre morada, mas di una sola palabra y mi alma se salvará.",
+      "proposed": "Señor, yo no soy digno de que entres bajo mi techo, mas di una sola palabra y mi alma sanará.",
+      "anchor": "sub tectum meum / sanábitur",
+      "es": "Señor, yo no soy digno de que entres bajo mi techo, mas di una sola palabra y mi alma sanará.",
+      "status": "EDITORIAL_DRAFT_SOURCE_BOUND",
+      "reason": null,
+      "runtimeAllowed": false
+    },
+    {
+      "cueId": "AO.SM.C0245",
+      "block": "AO.SM.B081",
+      "forms": [
+        {
+          "form": "LOW",
+          "cues": [
+            {
+              "id": "AO.SM.C0245",
+              "la": "S. Dómine, non sum dignus, ut intres sub tectum meum: sed tantum dic verbo, et sanábitur ánima mea.",
+              "kind": "PUBLIC_TEXT",
+              "type": "text"
+            }
+          ],
+          "latinMatch": true
+        },
+        {
+          "form": "SUNG",
+          "cues": [
+            {
+              "id": "AO.SM.C0245",
+              "la": "Dómine, non sum dignus, ut intres sub tectum meum: sed tantum dic verbo, et sanábitur ánima mea.",
+              "kind": "PUBLIC_TEXT",
+              "type": "text"
+            }
+          ],
+          "latinMatch": true
+        }
+      ],
+      "source": {
+        "path": "web/www/missa/Latin/Ordo/Communio.txt",
+        "blob": "d200277700376a162001ed71b0aa3706949f78b6",
+        "lines": [
+          [
+            13,
+            "S. Dómine, non sum dignus, ut intres sub tectum meum, sed tantum dic verbo, et sanábitur ánima mea. "
+          ]
+        ]
+      },
+      "original": "Señor, yo no soy digno de que entres en mi pobre morada, mas di una sola palabra y mi alma se salvará.",
+      "proposed": "Señor, yo no soy digno de que entres bajo mi techo, mas di una sola palabra y mi alma sanará.",
+      "anchor": "sub tectum meum / sanábitur",
+      "es": "Señor, yo no soy digno de que entres bajo mi techo, mas di una sola palabra y mi alma sanará.",
+      "status": "EDITORIAL_DRAFT_SOURCE_BOUND",
+      "reason": null,
+      "runtimeAllowed": false
+    }
+  ],
+  "discrepancies": [
+    {
+      "cueId": "AO.SM.C0156",
+      "block": "AO.SM.B048",
+      "forms": [
+        {
+          "form": "LOW",
+          "la": "et ómnium circumstántium, quorum tibi fides cógnita est et nota devótio, pro quibus tibi offérimus: vel qui tibi ófferunt hoc sacrifícium laudis, pro se suísque ómnibus: pro redemptióne animárum suárum, pro spe salútis et incolumitátis suæ: tibíque reddunt vota sua ætérno Deo, vivo et vero.",
+          "latinMatch": true
+        },
+        {
+          "form": "SUNG",
+          "la": "et ómnium circumstántium, quorum tibi fides cógnita est et nota devótio, pro quibus tibi offérimus: vel qui tibi ófferunt hoc sacrifícium laudis, pro se suísque ómnibus: pro redemptióne animárum suárum, pro spe salútis et incolumitátis suæ: tibíque reddunt vota sua ætérno Deo, vivo et vero.",
+          "latinMatch": true
+        }
+      ],
+      "source": {
+        "path": "web/www/missa/Latin/Ordo/Ordo.txt",
+        "blob": "dd6f29ff9f05699d04362b896c6d10245c548c73",
+        "lines": [
+          [
+            219,
+            "v. Meménto, Dómine, famulórum famularúmque tuarum N. et N. wait10 (Jungit manus, orat aliquantulum pro quibus orare intendit: deinde manibus extensis prosequitur:) et ómnium circumstántium, quorum tibi fides cógnita est et nota devótio, pro quibus tibi offérimus: vel qui tibi ófferunt hoc sacrifícium laudis, pro se suísque ómnibus: pro redemptióne animárum suárum, pro spe salútis et incolumitátis suæ: tibíque reddunt vota sua ætérno Deo, vivo et vero."
+          ]
+        ]
+      },
+      "before": "y de todos los aquí presentes, cuya fe y devota entrega os son bien conocidas; por quienes os ofrezco y también ellos os ofrecen este sacrificio de alabanza por sí y por todos los suyos, por la redención de sus almas, por la esperanza de su salud espiritual y corporal; y os cumplen sus promesas, Dios eterno, vivo y verdadero.",
+      "proposed": "y de todos los aquí presentes, cuya fe y devoción os son conocidas, por quienes os ofrecemos, o que os ofrecen este sacrificio de alabanza por sí y por todos los suyos, por la redención de sus almas, por la esperanza de su salvación y bienestar; y os cumplen sus votos, Dios eterno, vivo y verdadero.",
+      "normalizedMatch": true,
+      "status": "EDITORIAL_PROPOSAL_SOURCE_BOUND",
+      "reason": "Restore offerimus plural and vel.",
+      "runtimeAllowed": false
+    },
+    {
+      "cueId": "AO.SM.C0182",
+      "block": "AO.SM.B054",
+      "forms": [
+        {
+          "form": "LOW",
+          "la": "Unde et mémores, Dómine, nos servi tui, sed et plebs tua sancta, eiusdem Christi Fílii tui, Dómini nostri, tam beátæ passiónis, nec non et ab ínferis resurrectiónis, sed et in coelos gloriósæ ascensiónis:",
+          "latinMatch": true
+        },
+        {
+          "form": "SUNG",
+          "la": "Unde et mémores, Dómine, nos servi tui, sed et plebs tua sancta, eiusdem Christi Fílii tui, Dómini nostri, tam beátæ passiónis, nec non et ab ínferis resurrectiónis, sed et in coelos gloriósæ ascensiónis:",
+          "latinMatch": true
+        }
+      ],
+      "source": {
+        "path": "web/www/missa/Latin/Ordo/Ordo.txt",
+        "blob": "dd6f29ff9f05699d04362b896c6d10245c548c73",
+        "lines": [
+          [
+            253,
+            "v. Unde et mémores, Dómine, nos servi tui, sed et plebs tua sancta, ejúsdem Christi Fílii tui, Dómini nostri, tam beátæ passiónis, nec non et ab ínferis resurrectiónis, sed et in cælos gloriósæ ascensiónis: offérimus præcláræ majestáti tuæ de tuis donis ac datis, (Jungit manus, et signat ter super Hostiam, et Calicem simul, dicens:) Hóstiam + puram, Hóstiam + sanctam, Hóstiam + immaculátam, (Signat semel super Hostiam, dicens:) Panem + sanctum vitæ ætérnæ, (et semel super Calicem, dicens:) et Cálicem + salútis perpétuæ."
+          ]
+        ]
+      },
+      "before": "Por eso, Señor, nosotros, vuestros sacerdotes, y con nosotros vuestro pueblo santo, renovando la memoria de la bendita Pasión del mismo Jesucristo, Señor nuestro, de su Resurrección del sepulcro, como también de su gloriosa Ascensión a los cielos,",
+      "proposed": "Por eso, Señor, nosotros, vuestros siervos, y también vuestro pueblo santo, haciendo memoria de la bienaventurada Pasión del mismo Cristo, vuestro Hijo, Señor nuestro, así como de su Resurrección de entre los muertos y de su gloriosa Ascensión a los cielos,",
+      "normalizedMatch": true,
+      "status": "EDITORIAL_PROPOSAL_SOURCE_BOUND",
+      "reason": "Explicit coel/cael spelling equivalence for this cue only. Restore servi, Filii and ab inferis.",
+      "runtimeAllowed": false
+    },
+    {
+      "cueId": "AO.SM.C0190",
+      "block": "AO.SM.B056",
+      "forms": [
+        {
+          "form": "LOW",
+          "la": "omni benedictióne coelésti et grátia repleámur.",
+          "latinMatch": true
+        },
+        {
+          "form": "SUNG",
+          "la": "omni benedictióne coelésti et grátia repleámur.",
+          "latinMatch": true
+        }
+      ],
+      "source": {
+        "path": "web/www/missa/Latin/Ordo/Ordo.txt",
+        "blob": "dd6f29ff9f05699d04362b896c6d10245c548c73",
+        "lines": [
+          [
+            259,
+            "v. Súpplices te rogámus, omnípotens Deus: jube hæc perférri per manus sancti Angeli tui in sublíme altáre tuum, in conspéctu divínæ majestátis tuæ: ut, quotquot (Osculatur Altare,) ex hac altáris participatióne sacrosánctum Fílii tui (Jungit manus, et signat semel super Hostiam, et semel super Calicem,) Cor + pus, et Sán + guinem sumpsérimus, (Seipsum signat, dicens:) omni benedictióne cælésti et grátia repleámur. (Jungit manus.) Per eúndem Christum, Dóminum nostrum. Amen."
+          ]
+        ]
+      },
+      "before": "seamos colmados de todas las bendiciones + y gracias celestiales.",
+      "proposed": "seamos colmados de toda bendición celestial y gracia.",
+      "normalizedMatch": true,
+      "status": "EDITORIAL_PROPOSAL_SOURCE_BOUND",
+      "reason": "Explicit coel/cael spelling equivalence for this cue only. Restore singular benedictione and gratia.",
+      "runtimeAllowed": false
+    },
+    {
+      "cueId": "AO.SM.C0194",
+      "block": "AO.SM.B057",
+      "forms": [
+        {
+          "form": "LOW",
+          "la": "Ipsis, Dómine, et ómnibus in Christo quiescéntibus locum refrigérii, lucis pacis ut indúlgeas, deprecámur.",
+          "latinMatch": true
+        },
+        {
+          "form": "SUNG",
+          "la": "Ipsis, Dómine, et ómnibus in Christo quiescéntibus locum refrigérii, lucis pacis ut indúlgeas, deprecámur.",
+          "latinMatch": true
+        }
+      ],
+      "source": {
+        "path": "web/www/missa/Latin/Ordo/Ordo.txt",
+        "blob": "dd6f29ff9f05699d04362b896c6d10245c548c73",
+        "lines": [
+          [
+            262,
+            "v. Meménto étiam, Dómine, famulórum famularúmque tuárum N. et N., qui nos præcessérunt cum signo fídei, et dórmiunt in somno pacis.wait10 (Jungit manus, orat aliquántulum pro iis defunctis, pro quibus orare intendit, deinde extensis manibus prosequitur:) Ipsis, Dómine, et ómnibus in Christo quiescéntibus locum refrigérii, lucis, et pacis, ut indúlgeas, deprecámur. (Jungit manus, et caput inclinat, dicens:) Per eúndem Christum, Dóminum nostrum. Amen."
+          ]
+        ]
+      },
+      "before": "A éstos, Señor, y a todos cuantos en Cristo descansan, os rogamos les concedáis el lugar del refrigerio de la luz y de la paz.",
+      "proposed": null,
+      "normalizedMatch": false,
+      "status": "NATIVE_LATIN_OMISSION_HELD",
+      "reason": "Native lucis pacis lacks source et before pacis.",
+      "runtimeAllowed": false
+    },
+    {
+      "cueId": "AO.SM.C0197",
+      "block": "AO.SM.B058",
+      "forms": [
+        {
+          "form": "LOW",
+          "la": "fámulis tuis, de multitúdine miseratiónum tuárum sperántibus, partem áliquam et societátem donáre dignéris, cum tuis sanctis Apóstolis et Martýribus: cum Ioánne, Stéphano, Matthía, Bárnaba, Ignátio, Alexándro, Marcellíno, Petro, Felicitáte, Perpétua, Agatha, Lúcia, Agnéte, Cæcília, Anastásia, et ómnibus Sanctis tuis: intra quorum nos consórtium, non æstimátor mériti, sed véniæ, quaesumus, largítor admítte.",
+          "latinMatch": true
+        },
+        {
+          "form": "SUNG",
+          "la": "fámulis tuis, de multitúdine miseratiónum tuárum sperántibus, partem áliquam et societátem donáre dignéris, cum tuis sanctis Apóstolis et Martýribus: cum Ioánne, Stéphano, Matthía, Bárnaba, Ignátio, Alexándro, Marcellíno, Petro, Felicitáte, Perpétua, Agatha, Lúcia, Agnéte, Cæcília, Anastásia, et ómnibus Sanctis tuis: intra quorum nos consórtium, non æstimátor mériti, sed véniæ, quaesumus, largítor admítte.",
+          "latinMatch": true
+        }
+      ],
+      "source": {
+        "path": "web/www/missa/Latin/Ordo/Ordo.txt",
+        "blob": "dd6f29ff9f05699d04362b896c6d10245c548c73",
+        "lines": [
+          [
+            265,
+            "v. Nobis quoque peccatóribus (Extensis manibus ut prius, secrete prosequitur:) fámulis tuis, de multitúdine miseratiónum tuárum sperántibus, partem áliquam et societátem donáre dignéris, cum tuis sanctis Apóstolis et Martýribus: cum Joánne, Stéphano, Matthía, Bárnaba, Ignátio, Alexándro, Marcellíno, Petro, Felicitáte, Perpétua, Agatha, Lúcia, Agnéte, Cæcília, Anastásia, et ómnibus Sanctis tuis: intra quorum nos consórtium, non æstimátor mériti, sed véniæ, quǽsumus, largítor admítte. (Jungit manus.) Per Christum, Dóminum nostrum. "
+          ]
+        ]
+      },
+      "before": "a vuestros siervos, que confiamos en la muchedumbre de vuestras misericordias, dignaos darnos alguna parte y consorcio con vuestros santos Apóstoles y Mártires Juan, Esteban, Matías, Bernabé, Ignacio, Alejandro, Marcelino, Pedro, Felicidad, Perpetua, Águeda, Lucía, Inés, Cecilia, Anastasia y de todos vuestros Santos: os rogamos nos admitáis en su compañía no por nuestros méritos, sino por vuestra gracia.",
+      "proposed": "a vuestros siervos, que confiamos en la abundancia de vuestras misericordias, dignaos conceder alguna parte y compañía con vuestros santos Apóstoles y Mártires: con Juan, Esteban, Matías, Bernabé, Ignacio, Alejandro, Marcelino, Pedro, Felicidad, Perpetua, Águeda, Lucía, Inés, Cecilia, Anastasia y todos vuestros Santos; en cuya compañía os rogamos nos admitáis, no como quien pondera nuestros méritos, sino como dispensador del perdón.",
+      "normalizedMatch": true,
+      "status": "EDITORIAL_PROPOSAL_SOURCE_BOUND",
+      "reason": "Restore veniae largitor.",
+      "runtimeAllowed": false
+    },
+    {
+      "cueId": "AO.SM.C0208",
+      "block": "AO.SM.B062",
+      "forms": [
+        {
+          "form": "LOW",
+          "la": "Orémus. Præcéptis salutáribus móniti, et divína institutione formáti, audémus dícere:",
+          "latinMatch": true
+        },
+        {
+          "form": "SUNG",
+          "la": "Orémus. Præcéptis salutáribus móniti, et divína institutione formáti, audémus dícere:",
+          "latinMatch": true
+        }
+      ],
+      "source": {
+        "path": "web/www/missa/Latin/Ordo/Ordo.txt",
+        "blob": "dd6f29ff9f05699d04362b896c6d10245c548c73",
+        "lines": [
+          [
+            276,
+            "v. Orémus: Præcéptis salutáribus móniti, et divína institutióne formáti audémus dícere:(Extendit manus.)"
+          ]
+        ]
+      },
+      "before": "Oremos. Aleccionados por los saludables preceptos del Señor y según sus instrucciones, nos atrevemos a decir:",
+      "proposed": "Oremos. Amonestados por los preceptos salvadores y formados por la divina enseñanza, nos atrevemos a decir:",
+      "normalizedMatch": true,
+      "status": "EDITORIAL_PROPOSAL_SOURCE_BOUND",
+      "reason": "Restore divina institutione.",
+      "runtimeAllowed": false
+    },
+    {
+      "cueId": "AO.SM.C0209",
+      "block": "AO.SM.B063",
+      "forms": [
+        {
+          "form": "LOW",
+          "la": "Pater noster, qui es in cælis: sanctificétur nomen tuum: advéniat regnum tuum: fiat volúntas tua, sicut in cælo et in terra. Panem nostrum cotidiánum da nobis hódie: et dimítte nobis débita nostra, sicut et nos dimíttimus debitóribus nostris: et ne nos indúcas in tentatiónem.",
+          "latinMatch": true
+        },
+        {
+          "form": "SUNG",
+          "la": "Pater noster, qui es in cælis: sanctificétur nomen tuum: advéniat regnum tuum: fiat volúntas tua, sicut in cælo et in terra. Panem nostrum cotidiánum da nobis hódie: et dimítte nobis débita nostra, sicut et nos dimíttimus debitóribus nostris: et ne nos indúcas in tentatiónem.",
+          "latinMatch": true
+        }
+      ],
+      "source": {
+        "path": "web/www/missa/Latin/Ordo/Ordo.txt",
+        "blob": "dd6f29ff9f05699d04362b896c6d10245c548c73",
+        "lines": [
+          [
+            277,
+            "v. Pater noster, qui es in cælis. Sanctificétur nomen tuum. Advéniat regnum tuum. Fiat volúntas tua, sicut in cælo et in terra. Panem nostrum quotidiánum da nobis hódie. Et dimítte nobis débita nostra, sicut et nos dimíttimus debitóribus nostris. Et ne nos indúcas in tentatiónem: "
+          ]
+        ]
+      },
+      "before": "Padre nuestro, que estás en los cielos, santificado sea tu nombre; venga a nosotros tu Reino; hágase tu voluntad, así en la tierra como en el cielo. El pan nuestro de cada día dánosle hoy; perdónanos nuestras deudas, así como nosotros perdonamos a nuestros deudores; y no nos dejes caer en la tentación.",
+      "proposed": "Padre nuestro, que estás en los cielos, santificado sea tu nombre; venga a nosotros tu Reino; hágase tu voluntad, así en la tierra como en el cielo. El pan nuestro de cada día dánosle hoy; perdónanos nuestras deudas, así como nosotros perdonamos a nuestros deudores; y no nos dejes caer en la tentación.",
+      "normalizedMatch": true,
+      "status": "EDITORIAL_PROPOSAL_SOURCE_BOUND",
+      "reason": "Explicit cotidianum/quotidianum equivalence.",
+      "runtimeAllowed": false
+    },
+    {
+      "cueId": "AO.SM.C0214",
+      "block": "AO.SM.B064",
+      "forms": [
+        {
+          "form": "LOW",
+          "la": "ut, ope misericórdiæ tuæ adiúti, et a peccáto simus semper líberi et ab omni perturbatióne secúri.",
+          "latinMatch": true
+        },
+        {
+          "form": "SUNG",
+          "la": "ut, ope misericórdiæ tuæ adiúti, et a peccáto simus semper líberi et ab omni perturbatióne secúri.",
+          "latinMatch": true
+        }
+      ],
+      "source": {
+        "path": "web/www/missa/Latin/Ordo/Ordo.txt",
+        "blob": "dd6f29ff9f05699d04362b896c6d10245c548c73",
+        "lines": [
+          [
+            282,
+            "v. Líbera nos, quǽsumus, Dómine, ab ómnibus malis, prætéritis, præséntibus et futúris: et intercedénte beáta et gloriósa semper Vírgine Dei Genetríce María, cum beátis Apóstolis tuis Petro et Paulo, atque Andréa, et ómnibus Sanctis, (Signat se cum Patena a fronte ad pectus,) da propítius pacem in diébus nostris: (Patenam osculatur,) ut, ope misericórdiæ tuæ adjúti, et a peccáto simus semper líberi et ab omni perturbatióne secúri. "
+          ],
+          [
+            284,
+            "v. Per eúndem Dóminum nostrum Jesum Christum, Fílium tuum. "
+          ],
+          [
+            286,
+            "Qui tecum vivit et regnat in unitáte Spíritus Sancti Deus."
+          ]
+        ]
+      },
+      "before": "para que ayudados con el auxilio de vuestra misericordia, seamos libres de pecados y seguros de toda perturbación.",
+      "proposed": "para que, ayudados por vuestra misericordia, estemos siempre libres de pecado y seguros de toda perturbación.",
+      "normalizedMatch": true,
+      "status": "EDITORIAL_PROPOSAL_SOURCE_BOUND",
+      "reason": "Restore semper.",
+      "runtimeAllowed": false
+    },
+    {
+      "cueId": "AO.SM.C0246",
+      "block": "AO.SM.B082",
+      "forms": [
+        {
+          "form": "LOW",
+          "la": "Corpus ✠ Dómini nostri Iesu Christi custódiat ánimam tuam in vitam ætérnam. Amen.",
+          "latinMatch": true
+        },
+        {
+          "form": "SUNG",
+          "la": "Corpus ✠ Dómini nostri Iesu Christi custódiat ánimam tuam in vitam ætérnam. Amen.",
+          "latinMatch": true
+        }
+      ],
+      "source": {
+        "path": "web/www/missa/Latin/Ordo/Communio.txt",
+        "blob": "d200277700376a162001ed71b0aa3706949f78b6",
+        "lines": [
+          [
+            15,
+            "S. Corpus Dómini nostri Jesu Christi custódiat ánimam tuam in vitam ætérnam. Amen. "
+          ]
+        ]
+      },
+      "before": "El Cuerpo de Nuestro Señor Jesucristo guarde tu alma para la vida eterna. Amén.",
+      "proposed": null,
+      "normalizedMatch": true,
+      "status": "GESTURE_TEXT_REVIEW_HELD",
+      "reason": "Native gesture remains independent; no insertion of timing from Spanish text.",
+      "runtimeAllowed": false
+    },
+    {
+      "cueId": "AO.SM.C0261",
+      "block": "AO.SM.B091",
+      "forms": [
+        {
+          "form": "LOW",
+          "la": "Pláceat tibi, sancta Trínitas, obséquium servitútis meæ: et præsta; ut sacrifícium,\nquod óculis tuæ maiestátis indígnus óbtuli, tibi sit acceptábile, mihíque et ómnibus,\npro quibus illud óbtuli, sit, te miseránte, propitiábile. Per Christum Dóminum nostrum. Amen.",
+          "latinMatch": true
+        },
+        {
+          "form": "SUNG",
+          "la": "Pláceat tibi, sancta Trínitas, obséquium servitútis meæ: et præsta; ut sacrifícium,\nquod óculis tuæ maiestátis indígnus óbtuli, tibi sit acceptábile, mihíque et ómnibus,\npro quibus illud óbtuli, sit, te miseránte, propitiábile. Per Christum Dóminum nostrum. Amen.",
+          "latinMatch": true
+        }
+      ],
+      "source": {
+        "path": "web/www/missa/Latin/Ordo/Ordo.txt",
+        "blob": "dd6f29ff9f05699d04362b896c6d10245c548c73",
+        "lines": [
+          [
+            373,
+            "v. Pláceat tibi, sancta Trínitas, obséquium servitútis meæ: et præsta; ut sacrifícium, quod óculis tuæ majestátis indígnus óbtuli, tibi sit acceptábile, mihíque et ómnibus, pro quibus illud óbtuli, sit, te miseránte, propitiábile. Per Christum, Dóminum nostrum. Amen."
+          ]
+        ]
+      },
+      "before": "Que os sea agradable, oh Trinidad Santísima, el tributo de vuestro sacerdote, y haced que el sacrificio que yo, aunque indigno, he ofrecido a vuestra Majestad, merezca vuestra aceptación, y os pido, por vuestra misericordia, que sea de perdón para mí y para todos aquellos por quienes lo he ofrecido. Por Cristo nuestro Señor. Amén.",
+      "proposed": "Séate grato, Santa Trinidad, el obsequio de mi servidumbre; y concede que el sacrificio que, indigno, he ofrecido ante los ojos de tu majestad, te sea aceptable, y sea propiciatorio, por tu misericordia, para mí y para todos aquellos por quienes lo he ofrecido. Por Cristo nuestro Señor. Amén.",
+      "normalizedMatch": true,
+      "status": "EDITORIAL_PROPOSAL_SOURCE_BOUND",
+      "reason": "Restore servitutis and propitiabile; address register requires review.",
+      "runtimeAllowed": false
+    }
+  ],
+  "qualification": {
+    "checks": 141,
+    "groupCues": 23,
+    "groups": {
+      "GROUP_DISPLAY_REVIEW_CANDIDATE": 5,
+      "CONSECRATION_VARIANT_HELD": 2
+    },
+    "drafts": {
+      "EDITORIAL_DRAFT_SOURCE_BOUND": 15,
+      "NATIVE_RECENSION_CONFLICT_HELD": 1
+    },
+    "discrepancies": {
+      "EDITORIAL_PROPOSAL_SOURCE_BOUND": 8,
+      "NATIVE_LATIN_OMISSION_HELD": 1,
+      "GESTURE_TEXT_REVIEW_HELD": 1
+    }
+  },
+  "policy": "No publication, no per-cue allocation of grouped Spanish spans, no native text corrections, no consecration activation."
+}
