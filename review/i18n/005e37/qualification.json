@@ -1,0 +1,33 @@
+{
+  "schema": "AO_ES_E37_QUALIFICATION_V1",
+  "constructionChecks": 129,
+  "qualification": {
+    "checks": 460,
+    "records": 67,
+    "byStatus": {
+      "SOURCE_EDITORIAL_DRAFT": 24,
+      "ORATION_BODY_DRAFT": 17,
+      "READING_EDITION_HELD": 13,
+      "RECENSION_HELD": 6,
+      "ORATION_ALIAS_DRAFT": 1,
+      "PREFACE_EDITORIAL_CANDIDATE": 6
+    },
+    "dates": [
+      "2027-04-11",
+      "2027-04-18",
+      "2027-04-25",
+      "2027-05-02",
+      "2027-05-06",
+      "2027-05-09"
+    ],
+    "genericMacroDonors": 3
+  },
+  "blobs": {
+    "review/i18n/005e37/source-witnesses.json": "3d0d3095cb77c4077d387057d7ef3b1164375f79",
+    "review/i18n/005e37/paschal-source-ledger.json": "f9a5d01e3a0751a10d687cd427a62cabe28220ef",
+    "review/i18n/005e37/preface-and-conclusion-ledger.json": "07b7ebc9bf7482d89f6d16c587217c95c1740db1",
+    "review/i18n/005e36/octave-weekday-ledger.json": "64714ca1d76b3f4d12e20e8e89b9043919623258"
+  },
+  "productionApproved": false,
+  "scope": "Executed against fetched source JSON. Not a native reader or browser test. Replay harness retained but not separately executed."
+}
