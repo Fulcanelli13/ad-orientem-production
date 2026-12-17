@@ -1,0 +1,58 @@
+{
+  "schema": "AO_PT_EXECUTABLE_REVIEW_CORPUS_V1",
+  "status": "REVIEW_ONLY",
+  "productionApproved": false,
+  "canOpenLiveSession": false,
+  "pins": [
+    {
+      "path": "review/i18n/007j10/core-registry.json",
+      "blob": "f36361db11a3caa255544451f5d9d41068d816d5"
+    },
+    {
+      "path": "review/i18n/007j10/proper-registry-a.json",
+      "blob": "e5596826e62589aef873f7cccd7144fef57f46db"
+    },
+    {
+      "path": "review/i18n/007j11/ceremonial-registry-a.json",
+      "blob": "02134d18b83eada0bc6699029e70a8242bd317fb"
+    },
+    {
+      "path": "review/i18n/007j11/ceremonial-registry-b.json",
+      "blob": "457cd5990cd821961cceaf5e13ee8494502c1e39"
+    },
+    {
+      "path": "review/i18n/007j10/review-resolver.mjs",
+      "blob": "b8a376d3ead3cea8e0d2ed176396b4992a88ffbf"
+    },
+    {
+      "path": "review/i18n/007j11/cross-registry-audit.json",
+      "blob": "3f90d21bc23c88ed455d7f5a88c79f679e9d26f7"
+    },
+    {
+      "path": "review/i18n/007j11/corpus-resolver.mjs",
+      "blob": "92409805e71960d71c85f6cbc3a69af8c3030aed"
+    }
+  ],
+  "coverage": {
+    "coreRecords": 294,
+    "properBindings": 558,
+    "ceremonialRecords": 1788,
+    "ceremonialSourcePackages": 26,
+    "ceremonialExcluded": 110,
+    "ceremonialHeld": 21
+  },
+  "qualification": {
+    "core": 294,
+    "proper": 558,
+    "ceremonial": 1788,
+    "held": 21,
+    "defensive": 12,
+    "total": 2652
+  },
+  "holds": [
+    "Review resolver only; not native runtime integration.",
+    "Cross-domain differences are diagnostic and not reconciled automatically.",
+    "Macro families are not executable until native conclusion binding exists.",
+    "Nested and historical-only material remains excluded."
+  ]
+}
