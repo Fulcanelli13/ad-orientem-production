@@ -1,0 +1,34 @@
+{
+  "schema": "AO_PT_NATIVE_PRESENTATION_QUALIFICATION_V1",
+  "status": "REVIEW_ONLY",
+  "productionApproved": false,
+  "nativeRef": "5d4a9084e8b182858fb59eb65c1bd6fa6d3d3e5d",
+  "pins": {
+    "paragraphs": "550118a3f4ad96a0e60025335e8935655458597a",
+    "resolutions": "6aa55ad9218e4eb774b9a76fcfafb296793861b4",
+    "projector": "85f917511937ff38a20a154e4e4382ff34b35eac",
+    "nativeProjection": "2254e00e7c476e79cefc0f5910cd032f3f9f9cef",
+    "nativeState": "975c8c104ccd6b647f18535c413f02859f069409",
+    "nativeGospelHeading": "20758fc120b0fe461122bd3cf985ad98d52a7245"
+  },
+  "counts": {
+    "LIVE": {
+      "translated": 464,
+      "held": 12,
+      "metadata": 30
+    },
+    "MISSAL": {
+      "translated": 464,
+      "held": 12,
+      "metadata": 30
+    }
+  },
+  "checks": 2033,
+  "passed": 2033,
+  "holds": [
+    "Actual native pure LIVE projection function executed in isolation, not renderer or session model.",
+    "Missal projection uses parallel text review fields; native DOM not executed.",
+    "Gospel heading adapter tested with explicit native variant-shaped fixtures, not actual date resolution.",
+    "SIMPLE remains outside this projection because pinned native preferences migrate SIMPLE to LIVE; separate stabilization integration required."
+  ]
+}
