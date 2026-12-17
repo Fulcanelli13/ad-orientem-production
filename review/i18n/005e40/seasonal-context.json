@@ -1,0 +1,696 @@
+{
+  "schema": "AO_ES_E40_SEASONAL_QUALIFICATION_V1",
+  "productionApproved": false,
+  "releaseAuthorized": false,
+  "sourceLedgerBlob": "3ae2a5d2fe17433f8a2aa4b59b7d8f562ae17045",
+  "wrapper": {
+    "path": "web/www/missa/Latin/Tempora/Pent03-0.txt",
+    "blob": "acf8760a8cbd9bdedc21a9da0251d3f06fd82fb9",
+    "aliasLine": [
+      1,
+      "@Tempora/Pent03-0r"
+    ],
+    "selection": "BASE_FORMULARY_RECOVERED_HISTORICAL_WRAPPER_NOT_SELECTED"
+  },
+  "schedule": [
+    {
+      "sunday": 1,
+      "nominalDate": "2027-05-23",
+      "sourceKey": "Pent01-0a",
+      "sourceRule": [
+        [
+          8,
+          "Gloria"
+        ],
+        [
+          9,
+          "Credo"
+        ],
+        [
+          10,
+          "Suffr=Sanctorum;Ecclesiæ;Papa;;"
+        ]
+      ],
+      "status": "DISPLACED_BY_TRINITY_SOURCE_ONLY",
+      "preface": {
+        "candidate": "Trinitate",
+        "donorLedgerBlob": "6af63edd1491c7452403c31c9fc5d52b235ca7ce",
+        "sourceBlob": "607d4f170d72a889c1cdf329a6c501ff8b38b380",
+        "nativeSelection": "UNVERIFIED"
+      },
+      "runtimeAllowed": false
+    },
+    {
+      "sunday": 2,
+      "nominalDate": "2027-05-30",
+      "sourceKey": "Pent02-0",
+      "sourceRule": [
+        [
+          10,
+          "ex Tempora/Pent01-4"
+        ],
+        [
+          11,
+          "Gloria"
+        ],
+        [
+          12,
+          "Credo"
+        ],
+        [
+          13,
+          "Prefatio=Nat"
+        ],
+        [
+          14,
+          "Prefatio1960=Trinitate"
+        ]
+      ],
+      "status": "NOMINAL_DATE_NOT_RESOLVER_QUALIFIED",
+      "preface": {
+        "candidate": "Trinitate",
+        "donorLedgerBlob": "6af63edd1491c7452403c31c9fc5d52b235ca7ce",
+        "sourceBlob": "607d4f170d72a889c1cdf329a6c501ff8b38b380",
+        "nativeSelection": "UNVERIFIED"
+      },
+      "runtimeAllowed": false
+    },
+    {
+      "sunday": 3,
+      "nominalDate": "2027-06-06",
+      "sourceKey": "Pent03-0r",
+      "sourceRule": [
+        [
+          8,
+          "Gloria"
+        ],
+        [
+          9,
+          "Credo"
+        ],
+        [
+          10,
+          "Prefatio=Cord (rubrica divino)"
+        ],
+        [
+          11,
+          "Prefatio1960=Trinitate"
+        ]
+      ],
+      "status": "NOMINAL_DATE_NOT_RESOLVER_QUALIFIED",
+      "preface": {
+        "candidate": "Trinitate",
+        "donorLedgerBlob": "6af63edd1491c7452403c31c9fc5d52b235ca7ce",
+        "sourceBlob": "607d4f170d72a889c1cdf329a6c501ff8b38b380",
+        "nativeSelection": "UNVERIFIED"
+      },
+      "runtimeAllowed": false
+    },
+    {
+      "sunday": 4,
+      "nominalDate": "2027-06-13",
+      "sourceKey": "Pent04-0",
+      "sourceRule": [
+        [
+          8,
+          "Gloria"
+        ],
+        [
+          9,
+          "Credo"
+        ],
+        [
+          10,
+          "Prefatio=Trinitate"
+        ],
+        [
+          11,
+          "Suffr=Sanctorum;Maria3,Ecclesiæ,Papa;;"
+        ]
+      ],
+      "status": "NOMINAL_DATE_NOT_RESOLVER_QUALIFIED",
+      "preface": {
+        "candidate": "Trinitate",
+        "donorLedgerBlob": "6af63edd1491c7452403c31c9fc5d52b235ca7ce",
+        "sourceBlob": "607d4f170d72a889c1cdf329a6c501ff8b38b380",
+        "nativeSelection": "UNVERIFIED"
+      },
+      "runtimeAllowed": false
+    },
+    {
+      "sunday": 5,
+      "nominalDate": "2027-06-20",
+      "sourceKey": "Pent05-0",
+      "sourceRule": [
+        [
+          8,
+          "Gloria"
+        ],
+        [
+          9,
+          "Credo"
+        ],
+        [
+          10,
+          "Prefatio=Trinitate"
+        ],
+        [
+          11,
+          "Suffr=Sanctorum;Maria3,Ecclesiæ,Papa;;"
+        ]
+      ],
+      "status": "NOMINAL_DATE_NOT_RESOLVER_QUALIFIED",
+      "preface": {
+        "candidate": "Trinitate",
+        "donorLedgerBlob": "6af63edd1491c7452403c31c9fc5d52b235ca7ce",
+        "sourceBlob": "607d4f170d72a889c1cdf329a6c501ff8b38b380",
+        "nativeSelection": "UNVERIFIED"
+      },
+      "runtimeAllowed": false
+    },
+    {
+      "sunday": 6,
+      "nominalDate": "2027-06-27",
+      "sourceKey": "Pent06-0",
+      "sourceRule": [
+        [
+          8,
+          "Gloria"
+        ],
+        [
+          9,
+          "Credo"
+        ],
+        [
+          10,
+          "Prefatio=Trinitate"
+        ],
+        [
+          11,
+          "Suffr=Sanctorum;Maria3,Ecclesiæ,Papa;;"
+        ]
+      ],
+      "status": "NOMINAL_DATE_NOT_RESOLVER_QUALIFIED",
+      "preface": {
+        "candidate": "Trinitate",
+        "donorLedgerBlob": "6af63edd1491c7452403c31c9fc5d52b235ca7ce",
+        "sourceBlob": "607d4f170d72a889c1cdf329a6c501ff8b38b380",
+        "nativeSelection": "UNVERIFIED"
+      },
+      "runtimeAllowed": false
+    },
+    {
+      "sunday": 7,
+      "nominalDate": "2027-07-04",
+      "sourceKey": "Pent07-0",
+      "sourceRule": [
+        [
+          8,
+          "Gloria"
+        ],
+        [
+          9,
+          "Credo"
+        ],
+        [
+          10,
+          "Prefatio=Trinitate"
+        ],
+        [
+          11,
+          "Suffr=Sanctorum;Maria3,Ecclesiæ,Papa;;"
+        ]
+      ],
+      "status": "NOMINAL_DATE_NOT_RESOLVER_QUALIFIED",
+      "preface": {
+        "candidate": "Trinitate",
+        "donorLedgerBlob": "6af63edd1491c7452403c31c9fc5d52b235ca7ce",
+        "sourceBlob": "607d4f170d72a889c1cdf329a6c501ff8b38b380",
+        "nativeSelection": "UNVERIFIED"
+      },
+      "runtimeAllowed": false
+    },
+    {
+      "sunday": 8,
+      "nominalDate": "2027-07-11",
+      "sourceKey": "Pent08-0",
+      "sourceRule": [
+        [
+          8,
+          "Gloria"
+        ],
+        [
+          9,
+          "Credo"
+        ],
+        [
+          10,
+          "Prefatio=Trinitate"
+        ],
+        [
+          11,
+          "Suffr=Sanctorum;Maria3,Ecclesiæ,Papa;;"
+        ]
+      ],
+      "status": "NOMINAL_DATE_NOT_RESOLVER_QUALIFIED",
+      "preface": {
+        "candidate": "Trinitate",
+        "donorLedgerBlob": "6af63edd1491c7452403c31c9fc5d52b235ca7ce",
+        "sourceBlob": "607d4f170d72a889c1cdf329a6c501ff8b38b380",
+        "nativeSelection": "UNVERIFIED"
+      },
+      "runtimeAllowed": false
+    }
+  ],
+  "commemorations": [
+    {
+      "key": "Pent02-0",
+      "path": "web/www/missa/Latin/Tempora/Pent02-0.txt",
+      "blob": "934264dad5ea530084fc8dfe15eed79edf07c607",
+      "header": "[Commemoratio Oratio]",
+      "lines": [
+        [
+          29,
+          "!Pro Octava SSmi. Corporis Christi"
+        ],
+        [
+          30,
+          "Deus, qui nobis sub Sacraménto mirábili passiónis tuæ memóriam reliquísti: tríbue, quǽsumus, ita nos Córporis et Sánguinis tui sacra mystéria venerári; ut redemptiónis tuæ fructum in nobis júgiter sentiámus:"
+        ],
+        [
+          31,
+          "$Qui vivis"
+        ]
+      ],
+      "status": "RECENSION_HELD",
+      "es": null,
+      "runtimeAllowed": false
+    },
+    {
+      "key": "Pent02-0",
+      "path": "web/www/missa/Latin/Tempora/Pent02-0.txt",
+      "blob": "934264dad5ea530084fc8dfe15eed79edf07c607",
+      "header": "[Commemoratio Secreta]",
+      "lines": [
+        [
+          59,
+          "!Pro Octava Ssmi Corporis Christi"
+        ],
+        [
+          60,
+          "Ecclésiæ tuæ, quǽsumus, Dómine, unitátis et pacis propítius dona concéde: quæ sub oblátis munéribus mýstice designántur. "
+        ],
+        [
+          61,
+          "$Per Dominum"
+        ]
+      ],
+      "status": "RECENSION_HELD",
+      "es": null,
+      "runtimeAllowed": false
+    },
+    {
+      "key": "Pent02-0",
+      "path": "web/www/missa/Latin/Tempora/Pent02-0.txt",
+      "blob": "934264dad5ea530084fc8dfe15eed79edf07c607",
+      "header": "[Commemoratio Postcommunio]",
+      "lines": [
+        [
+          72,
+          "!Pro Octava Ssmi Corporis Christi"
+        ],
+        [
+          73,
+          "Fac nos, quǽsumus, Dómine, divinitátis tuæ sempitérna fruitióne repléri: quam pretiósi Córporis et Sánguinis tui temporális percéptio præfigúrat:"
+        ],
+        [
+          74,
+          "$Qui vivis"
+        ]
+      ],
+      "status": "RECENSION_HELD",
+      "es": null,
+      "runtimeAllowed": false
+    },
+    {
+      "key": "Pent03-0",
+      "path": "web/www/missa/Latin/Tempora/Pent03-0.txt",
+      "blob": "acf8760a8cbd9bdedc21a9da0251d3f06fd82fb9",
+      "header": "[Commemoratio Oratio]",
+      "lines": [
+        [
+          16,
+          "!Pro Octava sacratissimi Cordis Jesu"
+        ],
+        [
+          17,
+          "@Tempora/Pent02-5:Oratio"
+        ]
+      ],
+      "status": "RECENSION_HELD",
+      "es": null,
+      "runtimeAllowed": false
+    },
+    {
+      "key": "Pent03-0",
+      "path": "web/www/missa/Latin/Tempora/Pent03-0.txt",
+      "blob": "acf8760a8cbd9bdedc21a9da0251d3f06fd82fb9",
+      "header": "[Commemoratio Secreta]",
+      "lines": [
+        [
+          20,
+          "!Pro Octava sacratissimi Cordis Jesu"
+        ],
+        [
+          21,
+          "@Tempora/Pent02-5:Secreta"
+        ]
+      ],
+      "status": "RECENSION_HELD",
+      "es": null,
+      "runtimeAllowed": false
+    },
+    {
+      "key": "Pent03-0",
+      "path": "web/www/missa/Latin/Tempora/Pent03-0.txt",
+      "blob": "acf8760a8cbd9bdedc21a9da0251d3f06fd82fb9",
+      "header": "[Commemoratio Postcommunio]",
+      "lines": [
+        [
+          24,
+          "!Pro Octava sacratissimi Cordis Jesu"
+        ],
+        [
+          25,
+          "@Tempora/Pent02-5:Postcommunio"
+        ]
+      ],
+      "status": "RECENSION_HELD",
+      "es": null,
+      "runtimeAllowed": false
+    }
+  ],
+  "boundaries": [
+    {
+      "sunday": 1,
+      "key": "Pent01-0a",
+      "sourceBlob": "6d1e60a5a0341cbcb0854a01e2d119831708f86d",
+      "markerLine": 32,
+      "markerOffset": 87,
+      "gradual": [
+        [
+          30,
+          "!Ps 40:5; 40:2"
+        ],
+        [
+          31,
+          "Ego dixi: Dómine, miserére mei: sana ánimam meam, quia peccávi tibi."
+        ],
+        [
+          32,
+          "V. Beátus, qui intéllegit super egénum et páuperem: in die mala liberábit eum Dóminus. "
+        ]
+      ],
+      "alleluia": [
+        [
+          32,
+          "Allelúja, allelúja."
+        ],
+        [
+          33,
+          "!Ps 5:2"
+        ],
+        [
+          34,
+          "Verba mea áuribus pércipe, Dómine: intéllege clamórem meum. Allelúja."
+        ]
+      ],
+      "status": "SOURCE_SPLIT_CANDIDATE",
+      "runtimeAllowed": false
+    },
+    {
+      "sunday": 2,
+      "key": "Pent02-0",
+      "sourceBlob": "934264dad5ea530084fc8dfe15eed79edf07c607",
+      "markerLine": 41,
+      "markerOffset": 68,
+      "gradual": [
+        [
+          39,
+          "!Ps 119:1-2"
+        ],
+        [
+          40,
+          "Ad Dóminum, cum tribulárer, clamávi, et exaudívit me."
+        ],
+        [
+          41,
+          "V. Dómine, libera ánimam meam a lábiis iníquis, et a lingua dolósa. "
+        ]
+      ],
+      "alleluia": [
+        [
+          41,
+          "Allelúja, allelúja."
+        ],
+        [
+          42,
+          "!Ps 7:2"
+        ],
+        [
+          43,
+          "Dómine, Deus meus, in te sperávi: salvum me fac ex ómnibus persequéntibus me et líbera me. Allelúja."
+        ]
+      ],
+      "status": "SOURCE_SPLIT_CANDIDATE",
+      "runtimeAllowed": false
+    },
+    {
+      "sunday": 3,
+      "key": "Pent03-0r",
+      "sourceBlob": "5628953fcc4824127c76690438af1c43493fb6b1",
+      "markerLine": 33,
+      "markerOffset": 81,
+      "gradual": [
+        [
+          31,
+          "!Ps. 54:23; 54:17; 54:19"
+        ],
+        [
+          32,
+          "Jacta cogitátum tuum in Dómino: et ipse te enútriet."
+        ],
+        [
+          33,
+          "V. Dum clamárem ad Dóminum, exaudívit vocem meam ab his, qui appropínquant mihi. "
+        ]
+      ],
+      "alleluia": [
+        [
+          33,
+          "Allelúja, allelúja."
+        ],
+        [
+          34,
+          "!Ps. 7:12"
+        ],
+        [
+          35,
+          "Deus judex justus, fortis et pátiens, numquid iráscitur per síngulos dies? Allelúja."
+        ]
+      ],
+      "status": "SOURCE_SPLIT_CANDIDATE",
+      "runtimeAllowed": false
+    },
+    {
+      "sunday": 4,
+      "key": "Pent04-0",
+      "sourceBlob": "bb3f6bc65d635934faf7cf20092d1bfb38a2db86",
+      "markerLine": 34,
+      "markerOffset": 0,
+      "gradual": [
+        [
+          31,
+          "!Ps 78:9; 78:10"
+        ],
+        [
+          32,
+          "Propítius esto, Dómine, peccátis nostris: ne quando dicant gentes: Ubi est Deus eórum?"
+        ],
+        [
+          33,
+          "V. Adjuva nos, Deus, salutáris noster: et propter honórem nóminis tui, Dómine, líbera nos. "
+        ]
+      ],
+      "alleluia": [
+        [
+          34,
+          "Allelúja, allelúja."
+        ],
+        [
+          35,
+          "!Ps 9:5; 9:10"
+        ],
+        [
+          36,
+          "Deus, qui sedes super thronum, et júdicas æquitátem: esto refúgium páuperum in tribulatióne. Allelúja."
+        ]
+      ],
+      "status": "SOURCE_SPLIT_CANDIDATE",
+      "runtimeAllowed": false
+    },
+    {
+      "sunday": 5,
+      "key": "Pent05-0",
+      "sourceBlob": "2cc7d77d47defc63e10812988aa49bb5be0b953b",
+      "markerLine": 34,
+      "markerOffset": 0,
+      "gradual": [
+        [
+          31,
+          "!Ps 83:10; 83:9"
+        ],
+        [
+          32,
+          "Protéctor noster, áspice, Deus, et réspice super servos tuos. "
+        ],
+        [
+          33,
+          "V. Dómine, Deus virtútum, exáudi preces servórum tuórum. "
+        ]
+      ],
+      "alleluia": [
+        [
+          34,
+          "Allelúja, allelúja."
+        ],
+        [
+          35,
+          "!Ps 20:1"
+        ],
+        [
+          36,
+          "Dómine, in virtúte tua lætábitur rex: et super salutáre tuum exsultábit veheménter. Allelúja."
+        ]
+      ],
+      "status": "SOURCE_SPLIT_CANDIDATE",
+      "runtimeAllowed": false
+    },
+    {
+      "sunday": 6,
+      "key": "Pent06-0",
+      "sourceBlob": "69bee3bc296f2f371b1091967a14c4bb07b12d2b",
+      "markerLine": 34,
+      "markerOffset": 0,
+      "gradual": [
+        [
+          31,
+          "!Ps 89:13; 89:1"
+        ],
+        [
+          32,
+          "Convértere, Dómine, aliquántulum, et deprecáre super servos tuos. "
+        ],
+        [
+          33,
+          "V. Dómine, refúgium factus es nobis, a generatióne et progénie. "
+        ]
+      ],
+      "alleluia": [
+        [
+          34,
+          "Allelúja, allelúja."
+        ],
+        [
+          35,
+          "!Ps 30:2-3"
+        ],
+        [
+          36,
+          "In te, Dómine, sperávi, non confúndar in ætérnum: in justítia tua líbera me et éripe me: inclína ad me aurem tuam, accélera, ut erípias me. Allelúja."
+        ]
+      ],
+      "status": "SOURCE_SPLIT_CANDIDATE",
+      "runtimeAllowed": false
+    },
+    {
+      "sunday": 7,
+      "key": "Pent07-0",
+      "sourceBlob": "cd63373d6ad1fac0015b09f084c9634f585066c6",
+      "markerLine": 34,
+      "markerOffset": 0,
+      "gradual": [
+        [
+          31,
+          "!Ps 33:12; 33:6"
+        ],
+        [
+          32,
+          "Veníte, fílii, audíte me: timórem Dómini docébo vos."
+        ],
+        [
+          33,
+          "V. Accédite ad eum, et illuminámini: et fácies vestræ non confundéntur. "
+        ]
+      ],
+      "alleluia": [
+        [
+          34,
+          "Allelúja, allelúja."
+        ],
+        [
+          35,
+          "!Ps 46:2"
+        ],
+        [
+          36,
+          "Omnes gentes, pláudite mánibus: jubiláte Deo in voce exsultatiónis. Allelúja."
+        ]
+      ],
+      "status": "SOURCE_SPLIT_CANDIDATE",
+      "runtimeAllowed": false
+    },
+    {
+      "sunday": 8,
+      "key": "Pent08-0",
+      "sourceBlob": "383e8b29b153b404136886ee52500f87ca11259f",
+      "markerLine": 35,
+      "markerOffset": 0,
+      "gradual": [
+        [
+          31,
+          "!Ps 30:3"
+        ],
+        [
+          32,
+          "Esto mihi in Deum protectórem, et in locum refúgii, ut salvum me fácias."
+        ],
+        [
+          33,
+          "!Ps 70:1"
+        ],
+        [
+          34,
+          "V. Deus, in te sperávi: Dómine, non confúndar in ætérnum. "
+        ]
+      ],
+      "alleluia": [
+        [
+          35,
+          "Allelúja, allelúja."
+        ],
+        [
+          36,
+          "!Ps 47:2"
+        ],
+        [
+          37,
+          "Magnus Dóminus, et laudábilis valde, in civitáte Dei nostri, in monte sancto ejus. Allelúja."
+        ]
+      ],
+      "status": "SOURCE_SPLIT_CANDIDATE",
+      "runtimeAllowed": false
+    }
+  ],
+  "checks": 21
+}
