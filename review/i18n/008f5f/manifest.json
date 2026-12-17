@@ -1,0 +1,86 @@
+{
+  "phase": "008F5F",
+  "productionApproved": false,
+  "baselineSha256": "1d0e4bd4abc0dd2045d402f1321ac9e7bb94f855970d0e4323fc89a2c9664b08",
+  "candidate": {
+    "name": "Ad-Orientem-AO-I18N-008F5F-review.zip",
+    "sha256": "225f5218235eb0180ef32a3f3b1eabc6880bac041023e11c51eec66d1a53ce8d",
+    "bytes": 44025023
+  },
+  "kit": {
+    "name": "AO-I18N-008F5F-renewal-kit.zip",
+    "sha256": "c266d45af50cfd7cc56c16aa3858aaf4b1c1b7b10638794b360b39b831bb60af",
+    "bytes": 16524
+  },
+  "source": {
+    "latinBlob": "99bde667a9b0b2b70f5d7e50d5e7006f6483e73c",
+    "path": "Tempora/Quad6-6r.txt",
+    "lines": [
+      369,
+      400
+    ],
+    "normalizedFingerprintChecks": 20,
+    "editionVerified": false
+  },
+  "coverage": {
+    "newPositions": 7,
+    "textUnits": 20,
+    "renunciations": 3,
+    "professions": 3,
+    "manualPauses": 2,
+    "positions": {
+      "none": [
+        74,
+        75
+      ],
+      "font": [
+        95,
+        96
+      ],
+      "fontBaptism": [
+        96,
+        97
+      ],
+      "detached": [
+        76,
+        77
+      ],
+      "detachedBaptism": [
+        76,
+        77
+      ]
+    },
+    "vernacularRequiresLocalOrdinaryApproval": true
+  },
+  "qualification": {
+    "nodeVersion": "22.16.0",
+    "modelChecks": 202260,
+    "inventoryAndHookChecks": 1072,
+    "baptismIndexChecks": 745,
+    "total": 204077,
+    "failed": 0,
+    "scenarios": 120,
+    "mainVisits": 10068,
+    "baptismIndexScenarios": 6,
+    "baptismIndexVisits": 52,
+    "offlineInventory": 516,
+    "archiveZipIntegrity": "passed",
+    "browser": "not executed",
+    "serviceWorkerRuntime": "not executed",
+    "resolver": "not executed"
+  },
+  "archive": {
+    "unchanged": 569,
+    "modified": 3,
+    "added": 1,
+    "removed": 0,
+    "hashes": {
+      "vigil-fire-review.html": "f8c2fd5b5c55656e4c1626b50c459cc3068da9b7050d9acecb29b62dc4be3895",
+      "src/pray/vigil-fire.mjs": "c37d4bc451a1c6565cbc3d1ad9db3a6197b1b89b5d20ee757afb38cae32f66a8",
+      "offline-worker.js": "9dff63fae3b2e241e52ce42ce730108e77a312e2ea10a7ae96784d57aedc22d9",
+      "src/pray/vigil-renewal-data.mjs": "6828316cc25baf5780e0cee4b63db15c62e92fdb1cd3e140df278fc88cc68f0f"
+    }
+  },
+  "scope": "Original provisional Polish drafts, manually transcribed Latin. Witness anomalies preserved and noted. Three renunciations, three professions, communal Pater noster without added Amen, concluding prayer with communal Amen. Manual preparation and aspersion gates. Ordinary holy water in no-font configuration, previously reserved water otherwise. No faithful posture inferred. Detached join gate and baptism source hold preserved. Vernacular requires local Ordinary approval; not granted here. No native modifications, active Schola, real browser/worker tests, approved edition, rights or independent linguistic approval. GitHub manifest only; patch and tests in downloadable kit.",
+  "next": "008F5F2: second Litany, preparations for Vigil Mass and handoff to Kyrie."
+}
