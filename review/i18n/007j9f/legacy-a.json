@@ -1,0 +1,4042 @@
+{
+  "schema": "AO_PT_LEGACY_RECOVERY_007J9F_A_V1",
+  "status": "REVIEW_ONLY",
+  "productionApproved": false,
+  "canOpenLiveSession": false,
+  "sourceRef": "22485d21f20b90b2d940bb0499f35cc2e37a9c30",
+  "inventory": [
+    {
+      "path": "review/i18n/006a/pt-source-intake.v1.json",
+      "blob": "21bddf43ec1391909affba547b286e7766190588",
+      "schema": "AO_PT_SOURCE_INTAKE_V1",
+      "adapter": "EVIDENCE_INVENTORY_ONLY",
+      "counts": {
+        "probes": 16,
+        "unresolvedPaths": 4,
+        "additionalSources": 5,
+        "gates": 6
+      },
+      "hold": "Source evidence or legacy structural mapping; no preferred translation inferred."
+    },
+    {
+      "path": "review/i18n/006b/pt-ui-packages.json",
+      "blob": "57dad7e0e57031dcb4a873fdab9ee07460d13787",
+      "schema": "AO_PT_UI_DRAFT_V1",
+      "adapter": "UI_REGISTER_INVENTORY",
+      "counts": {
+        "modules": 6,
+        "entries": 162
+      }
+    },
+    {
+      "path": "review/i18n/006d/pt-principal-witnesses.json",
+      "blob": "a4a64417b10c3c2930e48193ec687b311cb28d01",
+      "schema": "AO_PT_PRINCIPAL_WITNESS_AUDIT_V1",
+      "adapter": "EVIDENCE_INVENTORY_ONLY",
+      "counts": {
+        "rows": 12
+      },
+      "hold": "Source evidence or legacy structural mapping; no preferred translation inferred."
+    },
+    {
+      "path": "review/i18n/006e/pt-live65-witness-map.json",
+      "blob": "0a08369611a976909a40a12c285645b7f13534cc",
+      "schema": "AO_PT_LIVE65_WITNESS_MAP_V1",
+      "adapter": "EVIDENCE_INVENTORY_ONLY",
+      "counts": {
+        "limitations": 4,
+        "rows": 65
+      },
+      "hold": "Source evidence or legacy structural mapping; no preferred translation inferred."
+    },
+    {
+      "path": "review/i18n/006e/pt-macro-witnesses.json",
+      "blob": "dc8841a90ad3d43bef04f6a5a35f6a93c3e08ff4",
+      "schema": "AO_PT_MACRO_WITNESSES_V1",
+      "adapter": "EVIDENCE_INVENTORY_ONLY",
+      "counts": {
+        "entries": 20,
+        "holds": 4
+      },
+      "hold": "Source evidence or legacy structural mapping; no preferred translation inferred."
+    },
+    {
+      "path": "review/i18n/006f/pt-review-cue-text.json",
+      "blob": "5b2bb5e2321836cca97eeadf9f715ee4d11453f9",
+      "schema": "AO_PT_REVIEW_CUE_TEXT_V1",
+      "adapter": "SINGLE_CUE_WITNESS",
+      "counts": {
+        "cues": 178
+      }
+    },
+    {
+      "path": "review/i18n/006f/pt-sung-cue-candidates.json",
+      "blob": "0e1a97b0f4de2d329144606b852925e4ecc0baf0",
+      "schema": "AO_PT_SUNG_CUE_CANDIDATES_V1",
+      "adapter": "EVIDENCE_INVENTORY_ONLY",
+      "counts": {
+        "rows": 179
+      },
+      "hold": "Source evidence or legacy structural mapping; no preferred translation inferred."
+    },
+    {
+      "path": "review/i18n/006g/pt-devotional-source-review.json",
+      "blob": "2ae909da687b15b3059f2fed1bcecd5350368777",
+      "schema": "AO_PT_DEVOTIONAL_SOURCE_REVIEW_V1",
+      "adapter": "EVIDENCE_INVENTORY_ONLY",
+      "counts": {
+        "records": 6
+      },
+      "hold": "Source evidence or legacy structural mapping; no preferred translation inferred."
+    },
+    {
+      "path": "review/i18n/006h/pt-ordinary-variants-review.json",
+      "blob": "cca72bc869536bb95dff7f3bbc95c0bab2198cb1",
+      "schema": "AO_PT_ORDINARY_VARIANTS_REVIEW_V1",
+      "adapter": "EVIDENCE_INVENTORY_ONLY",
+      "counts": {
+        "records": 20
+      },
+      "hold": "Source evidence or legacy structural mapping; no preferred translation inferred."
+    },
+    {
+      "path": "review/i18n/006i/pt-devotional-stage-review.json",
+      "blob": "9d8e9859555fa9a2250ec25b781dc94ec3102b33",
+      "schema": "AO_PT_DEVOTIONAL_STAGE_REVIEW_V1",
+      "adapter": "EVIDENCE_INVENTORY_ONLY",
+      "counts": {
+        "entries": 23
+      },
+      "hold": "Source evidence or legacy structural mapping; no preferred translation inferred."
+    },
+    {
+      "path": "review/i18n/006j/pt-lent-easter-proper-audit.json",
+      "blob": "d1a4609b91d2d8f1fa0cc7d39ed2e0d4ed5a801b",
+      "schema": "AO_PT_PRINCIPAL_PROPER_SLOT_AUDIT_V1",
+      "adapter": "EVIDENCE_INVENTORY_ONLY",
+      "counts": {
+        "rows": 12
+      },
+      "hold": "Source evidence or legacy structural mapping; no preferred translation inferred."
+    },
+    {
+      "path": "review/i18n/006k/pt-proper-composition-scenarios.json",
+      "blob": "c6e363b9399ec22889ca67cca8f76016faa67f57",
+      "schema": "AO_PT_PROPER_COMPOSITION_SCENARIOS_V1",
+      "adapter": "COMPOSED_PORTUGUESE_WITNESS_NOT_LATIN_BOUND",
+      "counts": {
+        "formulary": 12,
+        "slots": 132
+      }
+    },
+    {
+      "path": "review/i18n/006k/pt-proper-source-bundle.json",
+      "blob": "5036e69d61baf344d2ad43a761bab0df17ee1262",
+      "schema": "AO_PT_PROPER_SOURCE_BUNDLE_V1",
+      "adapter": "EVIDENCE_INVENTORY_ONLY",
+      "counts": {},
+      "hold": "Source evidence or legacy structural mapping; no preferred translation inferred."
+    },
+    {
+      "path": "review/i18n/006l/pt-reader-package-review.json",
+      "blob": "045430ddea372f70f471ab70b61b332b52fd06cb",
+      "schema": "AO_PT_READER_PACKAGE_REVIEW_V1",
+      "adapter": "PACKAGE_CANONICAL_ID",
+      "counts": {
+        "ordinaryIndex": 211,
+        "variantIndex": 7,
+        "prayerIndex": 18,
+        "held": 25
+      }
+    },
+    {
+      "path": "review/i18n/006m/pt-calendar-editorial.json",
+      "blob": "34c280774b19f809deac785cc6390a006dc3799f",
+      "schema": "AO_PT_CALENDAR_EDITORIAL_V1",
+      "adapter": "CALENDAR_TITLE_INVENTORY",
+      "counts": {
+        "titles": 209,
+        "held": 262,
+        "dates": 735
+      }
+    }
+  ],
+  "cues": [
+    {
+      "id": "AO.SM.C0001",
+      "pt": "Em nome do Pai, + e do Filho, e do Espírito Santo. Amém.",
+      "path": "review/i18n/006f/pt-review-cue-text.json",
+      "pointer": "/byCue/AO.SM.C0001",
+      "status": "PROVISIONAL"
+    },
+    {
+      "id": "AO.SM.C0002",
+      "pt": "Eu irei até ao altar de Deus.",
+      "path": "review/i18n/006f/pt-review-cue-text.json",
+      "pointer": "/byCue/AO.SM.C0002",
+      "status": "PROVISIONAL"
+    },
+    {
+      "id": "AO.SM.C0003",
+      "pt": "Até Deus, que é a alegria da minha juventude.",
+      "path": "review/i18n/006f/pt-review-cue-text.json",
+      "pointer": "/byCue/AO.SM.C0003",
+      "status": "PROVISIONAL"
+    },
+    {
+      "id": "AO.SM.C0004",
+      "pt": "Julgai-me, ó Deus, e defendei a minha causa da gente infiel; livrai-me do homem iníquo e ardiloso.",
+      "path": "review/i18n/006f/pt-review-cue-text.json",
+      "pointer": "/byCue/AO.SM.C0004",
+      "status": "PROVISIONAL"
+    },
+    {
+      "id": "AO.SM.C0005",
+      "pt": "Pois que Vós, ó Deus, sois a minha fortaleza, porque me repelistes? Porque ando triste enquanto o meu inimigo me aflige?",
+      "path": "review/i18n/006f/pt-review-cue-text.json",
+      "pointer": "/byCue/AO.SM.C0005",
+      "status": "PROVISIONAL"
+    },
+    {
+      "id": "AO.SM.C0006",
+      "pt": "Enviai a vossa luz e a vossa verdade; elas me guiarão e conduzirão até ao vosso santo monte, até aos vossos tabernáculos.",
+      "path": "review/i18n/006f/pt-review-cue-text.json",
+      "pointer": "/byCue/AO.SM.C0006",
+      "status": "PROVISIONAL"
+    },
+    {
+      "id": "AO.SM.C0007",
+      "pt": "E irei até ao Altar de Deus; até Deus, que é a alegria da minha juventude.",
+      "path": "review/i18n/006f/pt-review-cue-text.json",
+      "pointer": "/byCue/AO.SM.C0007",
+      "status": "PROVISIONAL"
+    },
+    {
+      "id": "AO.SM.C0008",
+      "pt": "Ó Deus, ó meu Deus, louvar-Vos-ei com a cítara. Porque estás triste, ó minha alma? Porque te perturbas?",
+      "path": "review/i18n/006f/pt-review-cue-text.json",
+      "pointer": "/byCue/AO.SM.C0008",
+      "status": "PROVISIONAL"
+    },
+    {
+      "id": "AO.SM.C0009",
+      "pt": "Confia em Deus, pois ainda O louvarei. Ele é a minha salvação e o meu Deus.",
+      "path": "review/i18n/006f/pt-review-cue-text.json",
+      "pointer": "/byCue/AO.SM.C0009",
+      "status": "PROVISIONAL"
+    },
+    {
+      "id": "AO.SM.C0010",
+      "pt": "Glória ao Pai, e ao Filho, e ao Espírito Santo.",
+      "path": "review/i18n/006f/pt-review-cue-text.json",
+      "pointer": "/byCue/AO.SM.C0010",
+      "status": "PROVISIONAL"
+    },
+    {
+      "id": "AO.SM.C0011",
+      "pt": "Como era no princípio, agora e sempre, e por todos os séculos dos séculos. Amém.",
+      "path": "review/i18n/006f/pt-review-cue-text.json",
+      "pointer": "/byCue/AO.SM.C0011",
+      "status": "PROVISIONAL"
+    },
+    {
+      "id": "AO.SM.C0012",
+      "pt": "Eu irei até ao altar de Deus.",
+      "path": "review/i18n/006f/pt-review-cue-text.json",
+      "pointer": "/byCue/AO.SM.C0012",
+      "status": "PROVISIONAL"
+    },
+    {
+      "id": "AO.SM.C0013",
+      "pt": "Até Deus, que é a alegria da minha juventude.",
+      "path": "review/i18n/006f/pt-review-cue-text.json",
+      "pointer": "/byCue/AO.SM.C0013",
+      "status": "PROVISIONAL"
+    },
+    {
+      "id": "AO.SM.C0014",
+      "pt": "O nosso auxílio está + no nome do Senhor.",
+      "path": "review/i18n/006f/pt-review-cue-text.json",
+      "pointer": "/byCue/AO.SM.C0014",
+      "status": "PROVISIONAL"
+    },
+    {
+      "id": "AO.SM.C0015",
+      "pt": "Que criou o céu e a terra.",
+      "path": "review/i18n/006f/pt-review-cue-text.json",
+      "pointer": "/byCue/AO.SM.C0015",
+      "status": "PROVISIONAL"
+    },
+    {
+      "id": "AO.SM.C0017",
+      "pt": "Por minha culpa, por minha culpa, por minha tão grande culpa.",
+      "path": "review/i18n/006f/pt-review-cue-text.json",
+      "pointer": "/byCue/AO.SM.C0017",
+      "status": "PROVISIONAL"
+    },
+    {
+      "id": "AO.SM.C0018",
+      "pt": "Portanto, rogo à bem-aventurada sempre Virgem Maria, ao bem-aventurado S. Miguel Arcanjo, ao bem-aventurado S. João Baptista, aos Santos Apóstolos S. Pedro e S. Paulo, a todos os Santos e a vós, irmãos, que rogueis por mim a Deus, Nosso Senhor.",
+      "path": "review/i18n/006f/pt-review-cue-text.json",
+      "pointer": "/byCue/AO.SM.C0018",
+      "status": "PROVISIONAL"
+    },
+    {
+      "id": "AO.SM.C0019",
+      "pt": "Compadeça-se de ti o Senhor omnipotente; perdoe os teus pecados e te guie até à vida eterna.",
+      "path": "review/i18n/006f/pt-review-cue-text.json",
+      "pointer": "/byCue/AO.SM.C0019",
+      "status": "PROVISIONAL"
+    },
+    {
+      "id": "AO.SM.C0020",
+      "pt": "Amém.",
+      "path": "review/i18n/006f/pt-review-cue-text.json",
+      "pointer": "/byCue/AO.SM.C0020",
+      "status": "PROVISIONAL"
+    },
+    {
+      "id": "AO.SM.C0022",
+      "pt": "Por minha culpa, por minha culpa, por minha tão grande culpa.",
+      "path": "review/i18n/006f/pt-review-cue-text.json",
+      "pointer": "/byCue/AO.SM.C0022",
+      "status": "PROVISIONAL"
+    },
+    {
+      "id": "AO.SM.C0023",
+      "pt": "Portanto, rogo à bem-aventurada sempre Virgem Maria, ao bem-aventurado S. Miguel Arcanjo, ao bem-aventurado S. João Baptista, aos Santos Apóstolos S. Pedro e S. Paulo, a todos os Santos e a vós, Padre, que rogueis por mim a Deus, Nosso Senhor.",
+      "path": "review/i18n/006f/pt-review-cue-text.json",
+      "pointer": "/byCue/AO.SM.C0023",
+      "status": "PROVISIONAL"
+    },
+    {
+      "id": "AO.SM.C0024",
+      "pt": "Compadeça-se de vós o Senhor omnipotente; perdoe os vossos pecados e vos guie até à vida eterna.",
+      "path": "review/i18n/006f/pt-review-cue-text.json",
+      "pointer": "/byCue/AO.SM.C0024",
+      "status": "PROVISIONAL"
+    },
+    {
+      "id": "AO.SM.C0025",
+      "pt": "Amém.",
+      "path": "review/i18n/006f/pt-review-cue-text.json",
+      "pointer": "/byCue/AO.SM.C0025",
+      "status": "PROVISIONAL"
+    },
+    {
+      "id": "AO.SM.C0026",
+      "pt": "Que o Senhor + omnipotente e misericordioso nos conceda o perdão, a absolvição e a remissão dos nossos pecados.",
+      "path": "review/i18n/006f/pt-review-cue-text.json",
+      "pointer": "/byCue/AO.SM.C0026",
+      "status": "PROVISIONAL"
+    },
+    {
+      "id": "AO.SM.C0027",
+      "pt": "Amém.",
+      "path": "review/i18n/006f/pt-review-cue-text.json",
+      "pointer": "/byCue/AO.SM.C0027",
+      "status": "PROVISIONAL"
+    },
+    {
+      "id": "AO.SM.C0028",
+      "pt": "Ó Deus, volvei-Vos para nós, e alcançaremos a vida.",
+      "path": "review/i18n/006f/pt-review-cue-text.json",
+      "pointer": "/byCue/AO.SM.C0028",
+      "status": "PROVISIONAL"
+    },
+    {
+      "id": "AO.SM.C0029",
+      "pt": "E o vosso povo alegrar-se-á em Vós.",
+      "path": "review/i18n/006f/pt-review-cue-text.json",
+      "pointer": "/byCue/AO.SM.C0029",
+      "status": "PROVISIONAL"
+    },
+    {
+      "id": "AO.SM.C0030",
+      "pt": "Mostrai-nos, Senhor, a vossa misericórdia.",
+      "path": "review/i18n/006f/pt-review-cue-text.json",
+      "pointer": "/byCue/AO.SM.C0030",
+      "status": "PROVISIONAL"
+    },
+    {
+      "id": "AO.SM.C0031",
+      "pt": "E concedei-nos a vossa salvação.",
+      "path": "review/i18n/006f/pt-review-cue-text.json",
+      "pointer": "/byCue/AO.SM.C0031",
+      "status": "PROVISIONAL"
+    },
+    {
+      "id": "AO.SM.C0032",
+      "pt": "Ouvi, Senhor, a minha oração.",
+      "path": "review/i18n/006f/pt-review-cue-text.json",
+      "pointer": "/byCue/AO.SM.C0032",
+      "status": "PROVISIONAL"
+    },
+    {
+      "id": "AO.SM.C0033",
+      "pt": "E que o meu clamor chegue até Vós.",
+      "path": "review/i18n/006f/pt-review-cue-text.json",
+      "pointer": "/byCue/AO.SM.C0033",
+      "status": "PROVISIONAL"
+    },
+    {
+      "id": "AO.SM.C0034",
+      "pt": "O Senhor esteja convosco.",
+      "path": "review/i18n/006f/pt-review-cue-text.json",
+      "pointer": "/byCue/AO.SM.C0034",
+      "status": "PROVISIONAL"
+    },
+    {
+      "id": "AO.SM.C0035",
+      "pt": "E com o teu espírito.",
+      "path": "review/i18n/006f/pt-review-cue-text.json",
+      "pointer": "/byCue/AO.SM.C0035",
+      "status": "PROVISIONAL"
+    },
+    {
+      "id": "AO.SM.C0036",
+      "pt": "Oremos.",
+      "path": "review/i18n/006f/pt-review-cue-text.json",
+      "pointer": "/byCue/AO.SM.C0036",
+      "status": "PROVISIONAL"
+    },
+    {
+      "id": "AO.SM.C0037",
+      "pt": "Afastai de nós, Senhor, Vos imploramos, as nossas iniquidades, para que mereçamos entrar no santuário com as almas purificadas. Por Cristo, Nosso Senhor. Amém.",
+      "path": "review/i18n/006f/pt-review-cue-text.json",
+      "pointer": "/byCue/AO.SM.C0037",
+      "status": "PROVISIONAL"
+    },
+    {
+      "id": "AO.SM.C0040",
+      "pt": "Sê abençoado + por Aquele por cuja honra és queimado. Amém.",
+      "path": "review/i18n/006f/pt-review-cue-text.json",
+      "pointer": "/byCue/AO.SM.C0040",
+      "status": "PROVISIONAL"
+    },
+    {
+      "id": "AO.SM.C0044",
+      "pt": "Senhor, tende piedade de nós.",
+      "path": "review/i18n/006f/pt-review-cue-text.json",
+      "pointer": "/byCue/AO.SM.C0044",
+      "status": "PROVISIONAL"
+    },
+    {
+      "id": "AO.SM.C0045",
+      "pt": "Senhor, tende piedade de nós.",
+      "path": "review/i18n/006f/pt-review-cue-text.json",
+      "pointer": "/byCue/AO.SM.C0045",
+      "status": "PROVISIONAL"
+    },
+    {
+      "id": "AO.SM.C0046",
+      "pt": "Senhor, tende piedade de nós.",
+      "path": "review/i18n/006f/pt-review-cue-text.json",
+      "pointer": "/byCue/AO.SM.C0046",
+      "status": "PROVISIONAL"
+    },
+    {
+      "id": "AO.SM.C0047",
+      "pt": "Cristo, tende piedade de nós.",
+      "path": "review/i18n/006f/pt-review-cue-text.json",
+      "pointer": "/byCue/AO.SM.C0047",
+      "status": "PROVISIONAL"
+    },
+    {
+      "id": "AO.SM.C0048",
+      "pt": "Cristo, tende piedade de nós.",
+      "path": "review/i18n/006f/pt-review-cue-text.json",
+      "pointer": "/byCue/AO.SM.C0048",
+      "status": "PROVISIONAL"
+    },
+    {
+      "id": "AO.SM.C0049",
+      "pt": "Cristo, tende piedade de nós.",
+      "path": "review/i18n/006f/pt-review-cue-text.json",
+      "pointer": "/byCue/AO.SM.C0049",
+      "status": "PROVISIONAL"
+    },
+    {
+      "id": "AO.SM.C0050",
+      "pt": "Senhor, tende piedade de nós.",
+      "path": "review/i18n/006f/pt-review-cue-text.json",
+      "pointer": "/byCue/AO.SM.C0050",
+      "status": "PROVISIONAL"
+    },
+    {
+      "id": "AO.SM.C0051",
+      "pt": "Senhor, tende piedade de nós.",
+      "path": "review/i18n/006f/pt-review-cue-text.json",
+      "pointer": "/byCue/AO.SM.C0051",
+      "status": "PROVISIONAL"
+    },
+    {
+      "id": "AO.SM.C0052",
+      "pt": "Senhor, tende piedade de nós.",
+      "path": "review/i18n/006f/pt-review-cue-text.json",
+      "pointer": "/byCue/AO.SM.C0052",
+      "status": "PROVISIONAL"
+    },
+    {
+      "id": "AO.SM.C0055",
+      "pt": "e paz na terra aos homens de boa vontade. Nós Vos louvamos. Nós Vos bendizemos.",
+      "path": "review/i18n/006f/pt-review-cue-text.json",
+      "pointer": "/byCue/AO.SM.C0055",
+      "status": "PROVISIONAL"
+    },
+    {
+      "id": "AO.SM.C0056",
+      "pt": "Nós Vos adoramos.",
+      "path": "review/i18n/006f/pt-review-cue-text.json",
+      "pointer": "/byCue/AO.SM.C0056",
+      "status": "PROVISIONAL"
+    },
+    {
+      "id": "AO.SM.C0057",
+      "pt": "Nós Vos glorificamos.",
+      "path": "review/i18n/006f/pt-review-cue-text.json",
+      "pointer": "/byCue/AO.SM.C0057",
+      "status": "PROVISIONAL"
+    },
+    {
+      "id": "AO.SM.C0058",
+      "pt": "Nós Vos damos graças",
+      "path": "review/i18n/006f/pt-review-cue-text.json",
+      "pointer": "/byCue/AO.SM.C0058",
+      "status": "PROVISIONAL"
+    },
+    {
+      "id": "AO.SM.C0059",
+      "pt": "pela vossa imensa glória. Ó Senhor Deus, Rei dos céus, Deus Pai todo-poderoso.",
+      "path": "review/i18n/006f/pt-review-cue-text.json",
+      "pointer": "/byCue/AO.SM.C0059",
+      "status": "PROVISIONAL"
+    },
+    {
+      "id": "AO.SM.C0062",
+      "pt": "Senhor Deus, Cordeiro de Deus, Filho de Deus Pai.",
+      "path": "review/i18n/006f/pt-review-cue-text.json",
+      "pointer": "/byCue/AO.SM.C0062",
+      "status": "PROVISIONAL"
+    },
+    {
+      "id": "AO.SM.C0063",
+      "pt": "Vós que tirais os pecados do mundo, tende misericórdia de nós. Vós, que tirais os pecados do mundo,",
+      "path": "review/i18n/006f/pt-review-cue-text.json",
+      "pointer": "/byCue/AO.SM.C0063",
+      "status": "PROVISIONAL"
+    },
+    {
+      "id": "AO.SM.C0064",
+      "pt": "atendei a nossa súplica.",
+      "path": "review/i18n/006f/pt-review-cue-text.json",
+      "pointer": "/byCue/AO.SM.C0064",
+      "status": "PROVISIONAL"
+    },
+    {
+      "id": "AO.SM.C0065",
+      "pt": "Vós, que estais sentado à direita do Pai, tende misericórdia de nós.",
+      "path": "review/i18n/006f/pt-review-cue-text.json",
+      "pointer": "/byCue/AO.SM.C0065",
+      "status": "PROVISIONAL"
+    },
+    {
+      "id": "AO.SM.C0066",
+      "pt": "Só Vós sois o Santo; só Vós, o Senhor; só Vós, o Altíssimo,",
+      "path": "review/i18n/006f/pt-review-cue-text.json",
+      "pointer": "/byCue/AO.SM.C0066",
+      "status": "PROVISIONAL"
+    },
+    {
+      "id": "AO.SM.C0067",
+      "pt": "Jesus Cristo:",
+      "path": "review/i18n/006f/pt-review-cue-text.json",
+      "pointer": "/byCue/AO.SM.C0067",
+      "status": "PROVISIONAL"
+    },
+    {
+      "id": "AO.SM.C0068",
+      "pt": "com o Espírito Santo +",
+      "path": "review/i18n/006f/pt-review-cue-text.json",
+      "pointer": "/byCue/AO.SM.C0068",
+      "status": "PROVISIONAL"
+    },
+    {
+      "id": "AO.SM.C0069",
+      "pt": "na glória de Deus Pai. Amém.",
+      "path": "review/i18n/006f/pt-review-cue-text.json",
+      "pointer": "/byCue/AO.SM.C0069",
+      "status": "PROVISIONAL"
+    },
+    {
+      "id": "AO.SM.C0089",
+      "pt": "Creio",
+      "path": "review/i18n/006f/pt-review-cue-text.json",
+      "pointer": "/byCue/AO.SM.C0089",
+      "status": "PROVISIONAL"
+    },
+    {
+      "id": "AO.SM.C0090",
+      "pt": "em um só Deus.",
+      "path": "review/i18n/006f/pt-review-cue-text.json",
+      "pointer": "/byCue/AO.SM.C0090",
+      "status": "PROVISIONAL"
+    },
+    {
+      "id": "AO.SM.C0091",
+      "pt": "Pai, todo-poderoso, criador do Céu e da Terra, de todas as coisas visíveis e invisíveis.",
+      "path": "review/i18n/006f/pt-review-cue-text.json",
+      "pointer": "/byCue/AO.SM.C0091",
+      "status": "PROVISIONAL"
+    },
+    {
+      "id": "AO.SM.C0092",
+      "pt": "E creio num só Senhor,",
+      "path": "review/i18n/006f/pt-review-cue-text.json",
+      "pointer": "/byCue/AO.SM.C0092",
+      "status": "PROVISIONAL"
+    },
+    {
+      "id": "AO.SM.C0093",
+      "pt": "Jesus Cristo,",
+      "path": "review/i18n/006f/pt-review-cue-text.json",
+      "pointer": "/byCue/AO.SM.C0093",
+      "status": "PROVISIONAL"
+    },
+    {
+      "id": "AO.SM.C0094",
+      "pt": "Filho Unigénito de Deus, nascido do Pai antes de todos os séculos. Deus de Deus, Luz da Luz, Deus verdadeiro de Deus verdadeiro. Gerado, não criado, consubstancial ao Pai: por Ele todas as coisas foram feitas.",
+      "path": "review/i18n/006f/pt-review-cue-text.json",
+      "pointer": "/byCue/AO.SM.C0094",
+      "status": "PROVISIONAL"
+    },
+    {
+      "id": "AO.SM.C0095",
+      "pt": "E por nós, homens, e para nossa salvação desceu dos céus.",
+      "path": "review/i18n/006f/pt-review-cue-text.json",
+      "pointer": "/byCue/AO.SM.C0095",
+      "status": "PROVISIONAL"
+    },
+    {
+      "id": "AO.SM.C0096",
+      "pt": "E encarnou pelo Espírito Santo, no seio da Virgem Maria: E foi feito homem.",
+      "path": "review/i18n/006f/pt-review-cue-text.json",
+      "pointer": "/byCue/AO.SM.C0096",
+      "status": "PROVISIONAL"
+    },
+    {
+      "id": "AO.SM.C0097",
+      "pt": "Também por nós foi crucificado sob Pôncio Pilatos, padeceu e foi sepultado. Ressuscitou ao terceiro dia, conforme as Escrituras, e subiu aos céus, onde está sentado à direita do Pai.",
+      "path": "review/i18n/006f/pt-review-cue-text.json",
+      "pointer": "/byCue/AO.SM.C0097",
+      "status": "PROVISIONAL"
+    },
+    {
+      "id": "AO.SM.C0098",
+      "pt": "De novo há-de vir em sua glória, para julgar os vivos e os mortos; e o seu reino não terá fim.",
+      "path": "review/i18n/006f/pt-review-cue-text.json",
+      "pointer": "/byCue/AO.SM.C0098",
+      "status": "PROVISIONAL"
+    },
+    {
+      "id": "AO.SM.C0099",
+      "pt": "Creio no Espírito Santo, Senhor que dá a vida, e procede do Pai e do Filho;",
+      "path": "review/i18n/006f/pt-review-cue-text.json",
+      "pointer": "/byCue/AO.SM.C0099",
+      "status": "PROVISIONAL"
+    },
+    {
+      "id": "AO.SM.C0100",
+      "pt": "e com o Pai e o Filho",
+      "path": "review/i18n/006f/pt-review-cue-text.json",
+      "pointer": "/byCue/AO.SM.C0100",
+      "status": "PROVISIONAL"
+    },
+    {
+      "id": "AO.SM.C0101",
+      "pt": "é adorado",
+      "path": "review/i18n/006f/pt-review-cue-text.json",
+      "pointer": "/byCue/AO.SM.C0101",
+      "status": "PROVISIONAL"
+    },
+    {
+      "id": "AO.SM.C0102",
+      "pt": "e glorificado: Ele que falou pelos Profetas.",
+      "path": "review/i18n/006f/pt-review-cue-text.json",
+      "pointer": "/byCue/AO.SM.C0102",
+      "status": "PROVISIONAL"
+    },
+    {
+      "id": "AO.SM.C0103",
+      "pt": "Creio na Igreja una, santa, católica e apostólica. Confesso um só baptismo para a remissão dos pecados, espero a ressurreição dos mortos,",
+      "path": "review/i18n/006f/pt-review-cue-text.json",
+      "pointer": "/byCue/AO.SM.C0103",
+      "status": "PROVISIONAL"
+    },
+    {
+      "id": "AO.SM.C0104",
+      "pt": "e + a vida",
+      "path": "review/i18n/006f/pt-review-cue-text.json",
+      "pointer": "/byCue/AO.SM.C0104",
+      "status": "PROVISIONAL"
+    },
+    {
+      "id": "AO.SM.C0105",
+      "pt": "do mundo que há-de vir. Amém.",
+      "path": "review/i18n/006f/pt-review-cue-text.json",
+      "pointer": "/byCue/AO.SM.C0105",
+      "status": "PROVISIONAL"
+    },
+    {
+      "id": "AO.SM.C0106",
+      "pt": "O Senhor esteja convosco.",
+      "path": "review/i18n/006f/pt-review-cue-text.json",
+      "pointer": "/byCue/AO.SM.C0106",
+      "status": "PROVISIONAL"
+    },
+    {
+      "id": "AO.SM.C0107",
+      "pt": "E com o teu espírito",
+      "path": "review/i18n/006f/pt-review-cue-text.json",
+      "pointer": "/byCue/AO.SM.C0107",
+      "status": "PROVISIONAL"
+    },
+    {
+      "id": "AO.SM.C0108",
+      "pt": "Oremos.",
+      "path": "review/i18n/006f/pt-review-cue-text.json",
+      "pointer": "/byCue/AO.SM.C0108",
+      "status": "PROVISIONAL"
+    },
+    {
+      "id": "AO.SM.C0110",
+      "pt": "Recebei, ó Pai santo, Deus omnipotente e eterno, esta hóstia imaculada, que eu, vosso indigno servo, Vos ofereço, ó meu Deus vivo e verdadeiro, pelos meus inumeráveis pecados, ofensas e negligências, por todos os assistentes e por todos os cristãos vivos e mortos, a fim de que sirva de proveito para a minha salvação, para a deles e para a vida eterna. Amém.",
+      "path": "review/i18n/006f/pt-review-cue-text.json",
+      "pointer": "/byCue/AO.SM.C0110",
+      "status": "PROVISIONAL"
+    },
+    {
+      "id": "AO.SM.C0112",
+      "pt": "Ó Deus, + que maravilhosamente criastes a dignidade da natureza humana e que mais prodigiosamente ainda a reformastes,",
+      "path": "review/i18n/006f/pt-review-cue-text.json",
+      "pointer": "/byCue/AO.SM.C0112",
+      "status": "PROVISIONAL"
+    },
+    {
+      "id": "AO.SM.C0113",
+      "pt": "permiti que pela mistura simbólica desta água e deste vinho sejamos participantes da divindade daquele que quis assumir a nossa humanidade, Jesus Cristo, vosso Filho, Nosso Senhor, que, sendo Deus, vive e reina convosco na unidade do Espírito Santo, por todos os séculos dos séculos. Amém.",
+      "path": "review/i18n/006f/pt-review-cue-text.json",
+      "pointer": "/byCue/AO.SM.C0113",
+      "status": "PROVISIONAL"
+    },
+    {
+      "id": "AO.SM.C0114",
+      "pt": "Nós Vos oferecemos, Senhor, o Cálice da salvação; e Vos suplicamos que misericordiosamente o façais subir, como suave perfume, diante da vossa divina majestade, para a nossa salvação e de todo o mundo. Amém.",
+      "path": "review/i18n/006f/pt-review-cue-text.json",
+      "pointer": "/byCue/AO.SM.C0114",
+      "status": "PROVISIONAL"
+    },
+    {
+      "id": "AO.SM.C0116",
+      "pt": "Em humildade e contrição, sejamos recebidos por Vós, Senhor; e assim este sacrifício, ó Deus, se torne agradável aos vossos olhos.",
+      "path": "review/i18n/006f/pt-review-cue-text.json",
+      "pointer": "/byCue/AO.SM.C0116",
+      "status": "PROVISIONAL"
+    },
+    {
+      "id": "AO.SM.C0118",
+      "pt": "Vinde, ó Santificador omnipotente, Deus eterno,",
+      "path": "review/i18n/006f/pt-review-cue-text.json",
+      "pointer": "/byCue/AO.SM.C0118",
+      "status": "PROVISIONAL"
+    },
+    {
+      "id": "AO.SM.C0119",
+      "pt": "e abençoai + este sacrifício, preparado para a glória do vosso Santo Nome.",
+      "path": "review/i18n/006f/pt-review-cue-text.json",
+      "pointer": "/byCue/AO.SM.C0119",
+      "status": "PROVISIONAL"
+    },
+    {
+      "id": "AO.SM.C0120",
+      "pt": "Dignai-Vos Senhor, pela intercessão do bem-aventurado Arcanjo Miguel, que está de pé à direita do altar do incenso, e de todos os vossos eleitos, abençoar + este incenso e aceitá-lo como odor de suavidade. Por Cristo, Senhor nosso. Amém.",
+      "path": "review/i18n/006f/pt-review-cue-text.json",
+      "pointer": "/byCue/AO.SM.C0120",
+      "status": "PROVISIONAL"
+    },
+    {
+      "id": "AO.SM.C0121",
+      "pt": "Que este incenso, por Vós abençoado, suba até Vós, Senhor; e desça sobre nós a vossa misericórdia.",
+      "path": "review/i18n/006f/pt-review-cue-text.json",
+      "pointer": "/byCue/AO.SM.C0121",
+      "status": "PROVISIONAL"
+    },
+    {
+      "id": "AO.SM.C0123",
+      "pt": "Que o Senhor acenda em nós o fogo do seu amor e a chama da eterna caridade. Amém.",
+      "path": "review/i18n/006f/pt-review-cue-text.json",
+      "pointer": "/byCue/AO.SM.C0123",
+      "status": "PROVISIONAL"
+    },
+    {
+      "id": "AO.SM.C0125",
+      "pt": "Lavarei as minhas mãos, como os inocentes, e rodearei, Senhor o vosso altar: Para ouvir a voz dos vossos louvores e publicar todas as vossas maravilhas. Amei, Senhor, o decoro da vossa casa e o lugar onde reside a vossa glória. Não deixeis, ó meu Deus, que a minha alma se perca com os ímpios, nem a minha vida com os homens sanguinários, que têm as mãos manchadas de iniquidades e a mão direita cheia de dádivas. Pois que tenho vivido na inocência, salvai-me e tende misericórdia de mim. Os meus pés continuam firmes no caminho direito: e hei-de bendizer-Vos, Senhor, em todas as assembleias.",
+      "path": "review/i18n/006f/pt-review-cue-text.json",
+      "pointer": "/byCue/AO.SM.C0125",
+      "status": "PROVISIONAL"
+    },
+    {
+      "id": "AO.SM.C0126",
+      "pt": "Glória ao Pai, e ao Filho, e ao Espírito Santo.",
+      "path": "review/i18n/006f/pt-review-cue-text.json",
+      "pointer": "/byCue/AO.SM.C0126",
+      "status": "PROVISIONAL"
+    },
+    {
+      "id": "AO.SM.C0127",
+      "pt": "Como era no princípio, agora e sempre, e por todos os séculos dos séculos. Amém.",
+      "path": "review/i18n/006f/pt-review-cue-text.json",
+      "pointer": "/byCue/AO.SM.C0127",
+      "status": "PROVISIONAL"
+    },
+    {
+      "id": "AO.SM.C0128",
+      "pt": "Recebei, ó Santíssima Trindade, esta oblação, que Vos oferecemos em memória da Paixão, da Ressurreição e da Ascensão de Nosso Senhor Jesus Cristo: e em honra da bem-aventurada sempre Virgem Maria, do bem-aventurado João Baptista e dos Santos Apóstolos Pedro e Paulo, e destes, que estão aqui, e de todos os Santos: para que esta oblação lhes sirva de glória e a nós de salvação: e aqueles, cuja memória honramos na terra, se dignem interceder por nós no céu. Pelo mesmo Jesus Cristo, Nosso Senhor. Amém.",
+      "path": "review/i18n/006f/pt-review-cue-text.json",
+      "pointer": "/byCue/AO.SM.C0128",
+      "status": "PROVISIONAL"
+    },
+    {
+      "id": "AO.SM.C0130",
+      "pt": "Orai, meus irmãos,",
+      "path": "review/i18n/006f/pt-review-cue-text.json",
+      "pointer": "/byCue/AO.SM.C0130",
+      "status": "PROVISIONAL"
+    },
+    {
+      "id": "AO.SM.C0131",
+      "pt": "a fim de que o meu sacrifício, que é também vosso, seja recebido por Deus Pai omnipotente.",
+      "path": "review/i18n/006f/pt-review-cue-text.json",
+      "pointer": "/byCue/AO.SM.C0131",
+      "status": "PROVISIONAL"
+    },
+    {
+      "id": "AO.SM.C0132",
+      "pt": "Que o Senhor receba pelas tuas mãos este sacrifício para a honra e glória do seu Nome, e também para a nossa utilidade e de toda sua santa Igreja.",
+      "path": "review/i18n/006f/pt-review-cue-text.json",
+      "pointer": "/byCue/AO.SM.C0132",
+      "status": "PROVISIONAL"
+    },
+    {
+      "id": "AO.SM.C0133",
+      "pt": "Amém.",
+      "path": "review/i18n/006f/pt-review-cue-text.json",
+      "pointer": "/byCue/AO.SM.C0133",
+      "status": "PROVISIONAL"
+    },
+    {
+      "id": "AO.SM.C0137",
+      "pt": "O Senhor esteja convosco.",
+      "path": "review/i18n/006f/pt-review-cue-text.json",
+      "pointer": "/byCue/AO.SM.C0137",
+      "status": "PROVISIONAL"
+    },
+    {
+      "id": "AO.SM.C0138",
+      "pt": "E com o teu espírito.",
+      "path": "review/i18n/006f/pt-review-cue-text.json",
+      "pointer": "/byCue/AO.SM.C0138",
+      "status": "PROVISIONAL"
+    },
+    {
+      "id": "AO.SM.C0139",
+      "pt": "Corações ao alto.",
+      "path": "review/i18n/006f/pt-review-cue-text.json",
+      "pointer": "/byCue/AO.SM.C0139",
+      "status": "PROVISIONAL"
+    },
+    {
+      "id": "AO.SM.C0140",
+      "pt": "Assim os temos para o Senhor.",
+      "path": "review/i18n/006f/pt-review-cue-text.json",
+      "pointer": "/byCue/AO.SM.C0140",
+      "status": "PROVISIONAL"
+    },
+    {
+      "id": "AO.SM.C0141",
+      "pt": "Demos graças ao Senhor,",
+      "path": "review/i18n/006f/pt-review-cue-text.json",
+      "pointer": "/byCue/AO.SM.C0141",
+      "status": "PROVISIONAL"
+    },
+    {
+      "id": "AO.SM.C0142",
+      "pt": "Nosso Deus.",
+      "path": "review/i18n/006f/pt-review-cue-text.json",
+      "pointer": "/byCue/AO.SM.C0142",
+      "status": "PROVISIONAL"
+    },
+    {
+      "id": "AO.SM.C0143",
+      "pt": "Assim é digno e justo.",
+      "path": "review/i18n/006f/pt-review-cue-text.json",
+      "pointer": "/byCue/AO.SM.C0143",
+      "status": "PROVISIONAL"
+    },
+    {
+      "id": "AO.SM.C0145",
+      "pt": "Santo, Santo, Santo, Senhor Deus do Universo.",
+      "path": "review/i18n/006f/pt-review-cue-text.json",
+      "pointer": "/byCue/AO.SM.C0145",
+      "status": "PROVISIONAL"
+    },
+    {
+      "id": "AO.SM.C0146",
+      "pt": "O céu e a terra proclamam a vossa glória.",
+      "path": "review/i18n/006f/pt-review-cue-text.json",
+      "pointer": "/byCue/AO.SM.C0146",
+      "status": "PROVISIONAL"
+    },
+    {
+      "id": "AO.SM.C0147",
+      "pt": "Hossana nas alturas.",
+      "path": "review/i18n/006f/pt-review-cue-text.json",
+      "pointer": "/byCue/AO.SM.C0147",
+      "status": "PROVISIONAL"
+    },
+    {
+      "id": "AO.SM.C0148",
+      "pt": "Bendito o que vem em nome do Senhor.",
+      "path": "review/i18n/006f/pt-review-cue-text.json",
+      "pointer": "/byCue/AO.SM.C0148",
+      "status": "PROVISIONAL"
+    },
+    {
+      "id": "AO.SM.C0149",
+      "pt": "Hosana nas alturas.",
+      "path": "review/i18n/006f/pt-review-cue-text.json",
+      "pointer": "/byCue/AO.SM.C0149",
+      "status": "PROVISIONAL"
+    },
+    {
+      "id": "AO.SM.C0168",
+      "pt": "O qual, na véspera da sua paixão tomou o pão nas suas santas e veneráveis mãos:",
+      "path": "review/i18n/006f/pt-review-cue-text.json",
+      "pointer": "/byCue/AO.SM.C0168",
+      "status": "PROVISIONAL"
+    },
+    {
+      "id": "AO.SM.C0169",
+      "pt": "e, erguendo os olhos ao céu, a Vós, Deus seu Pai omnipotente,",
+      "path": "review/i18n/006f/pt-review-cue-text.json",
+      "pointer": "/byCue/AO.SM.C0169",
+      "status": "PROVISIONAL"
+    },
+    {
+      "id": "AO.SM.C0170",
+      "pt": "e dando-Vos graças,",
+      "path": "review/i18n/006f/pt-review-cue-text.json",
+      "pointer": "/byCue/AO.SM.C0170",
+      "status": "PROVISIONAL"
+    },
+    {
+      "id": "AO.SM.C0171",
+      "pt": "+ abençoou-o,",
+      "path": "review/i18n/006f/pt-review-cue-text.json",
+      "pointer": "/byCue/AO.SM.C0171",
+      "status": "PROVISIONAL"
+    },
+    {
+      "id": "AO.SM.C0172",
+      "pt": "partiu-o e deu-o aos seus discípulos, dizendo: Tomai todos e comei:",
+      "path": "review/i18n/006f/pt-review-cue-text.json",
+      "pointer": "/byCue/AO.SM.C0172",
+      "status": "PROVISIONAL"
+    },
+    {
+      "id": "AO.SM.C0173",
+      "pt": "POIS ISTO É O MEU CORPO.",
+      "path": "review/i18n/006f/pt-review-cue-text.json",
+      "pointer": "/byCue/AO.SM.C0173",
+      "status": "PROVISIONAL"
+    },
+    {
+      "id": "AO.SM.C0175",
+      "pt": "Do mesmo modo, Jesus, após a Ceia, tomou nas suas santas e veneráveis mãos este precioso Cálice,",
+      "path": "review/i18n/006f/pt-review-cue-text.json",
+      "pointer": "/byCue/AO.SM.C0175",
+      "status": "PROVISIONAL"
+    },
+    {
+      "id": "AO.SM.C0176",
+      "pt": "e, novamente, dando-Vos graças,",
+      "path": "review/i18n/006f/pt-review-cue-text.json",
+      "pointer": "/byCue/AO.SM.C0176",
+      "status": "PROVISIONAL"
+    },
+    {
+      "id": "AO.SM.C0177",
+      "pt": "abençoou-o +",
+      "path": "review/i18n/006f/pt-review-cue-text.json",
+      "pointer": "/byCue/AO.SM.C0177",
+      "status": "PROVISIONAL"
+    },
+    {
+      "id": "AO.SM.C0178",
+      "pt": "e deu-o aos seus discípulos dizendo: Tomai e bebei dele todos,",
+      "path": "review/i18n/006f/pt-review-cue-text.json",
+      "pointer": "/byCue/AO.SM.C0178",
+      "status": "PROVISIONAL"
+    },
+    {
+      "id": "AO.SM.C0179",
+      "pt": "POIS ISTO É O CÁLICE DO MEU SANGUE DO NOVO E ETERNO TESTAMENTO, MISTÉRIO DA FÉ, QUE SERÁ DERRAMADO POR VÓS E POR MUITOS, PARA REMISSÃO DOS PECADOS.",
+      "path": "review/i18n/006f/pt-review-cue-text.json",
+      "pointer": "/byCue/AO.SM.C0179",
+      "status": "PROVISIONAL"
+    },
+    {
+      "id": "AO.SM.C0180",
+      "pt": "Todas as vezes que fizerdes isto, fazei-o em memória de mim.",
+      "path": "review/i18n/006f/pt-review-cue-text.json",
+      "pointer": "/byCue/AO.SM.C0180",
+      "status": "PROVISIONAL"
+    },
+    {
+      "id": "AO.SM.C0182",
+      "pt": "Por este motivo, Senhor, nós, vossos servos, e o vosso povo santo, lembrando-nos da bem-aventurada Paixão do mesmo Cristo, vosso Filho e Senhor nosso, assim como também da sua Ressurreição dos mortos e da sua gloriosa Ascensão aos céus,",
+      "path": "review/i18n/006f/pt-review-cue-text.json",
+      "pointer": "/byCue/AO.SM.C0182",
+      "status": "PROVISIONAL"
+    },
+    {
+      "id": "AO.SM.C0183",
+      "pt": "oferecemos à vossa divina majestade os mesmos dons que nos foram dados:",
+      "path": "review/i18n/006f/pt-review-cue-text.json",
+      "pointer": "/byCue/AO.SM.C0183",
+      "status": "PROVISIONAL"
+    },
+    {
+      "id": "AO.SM.C0184",
+      "pt": "a Hóstia + pura, a Hóstia + santa, a Hóstia + imaculada,",
+      "path": "review/i18n/006f/pt-review-cue-text.json",
+      "pointer": "/byCue/AO.SM.C0184",
+      "status": "PROVISIONAL"
+    },
+    {
+      "id": "AO.SM.C0185",
+      "pt": "o Pão + santo da vida eterna e o Cálice + da salvação perpétua.",
+      "path": "review/i18n/006f/pt-review-cue-text.json",
+      "pointer": "/byCue/AO.SM.C0185",
+      "status": "PROVISIONAL"
+    },
+    {
+      "id": "AO.SM.C0186",
+      "pt": "Sobre estas ofertas dignai-Vos lançar um olhar propício e benévolo e aceitá-las, como Vos dignastes receber os dons do justo Abel, vosso servo, o sacrifício do nosso Patriarca Abraão e o que Vos ofereceu o Sumo sacerdote Melquisedeque, pois este é um sacrifício santo, uma hóstia imaculada.",
+      "path": "review/i18n/006f/pt-review-cue-text.json",
+      "pointer": "/byCue/AO.SM.C0186",
+      "status": "PROVISIONAL"
+    },
+    {
+      "id": "AO.SM.C0187",
+      "pt": "Humildemente Vos rogamos, ó Deus omnipotente, ordeneis que estas ofertas sejam apresentadas no altar sublime pelas mãos do vosso Santo Anjo, na presença da vossa divina majestade,",
+      "path": "review/i18n/006f/pt-review-cue-text.json",
+      "pointer": "/byCue/AO.SM.C0187",
+      "status": "PROVISIONAL"
+    },
+    {
+      "id": "AO.SM.C0190",
+      "pt": "sejam repletos de todas as bênçãos do céu e de todas as graças.",
+      "path": "review/i18n/006f/pt-review-cue-text.json",
+      "pointer": "/byCue/AO.SM.C0190",
+      "status": "PROVISIONAL"
+    },
+    {
+      "id": "AO.SM.C0191",
+      "pt": "Pelo mesmo Cristo, Nosso Senhor. Amém.",
+      "path": "review/i18n/006f/pt-review-cue-text.json",
+      "pointer": "/byCue/AO.SM.C0191",
+      "status": "PROVISIONAL"
+    },
+    {
+      "id": "AO.SM.C0196",
+      "pt": "E também a nós, pecadores,",
+      "path": "review/i18n/006f/pt-review-cue-text.json",
+      "pointer": "/byCue/AO.SM.C0196",
+      "status": "PROVISIONAL"
+    },
+    {
+      "id": "AO.SM.C0197",
+      "pt": "vossos servos, que esperamos na grandeza das vossas misericórdias, dignai-Vos conceder-nos alguma parte na vossa herança e sociedade com vossos Santos Apóstolos e Mártires: João, Estêvão, Matias, Barnabé, Inácio, Alexandre, Marcelino, Pedro, Felicidade, Perpétua, Águeda, Luzia, Inês, Cecília, Anastácia e com todos os Santos, em cuja companhia, Vos pedimos, nos recebais, não em consideração dos nossos merecimentos, mas segundo a liberalidade da vossa misericórdia.",
+      "path": "review/i18n/006f/pt-review-cue-text.json",
+      "pointer": "/byCue/AO.SM.C0197",
+      "status": "PROVISIONAL"
+    },
+    {
+      "id": "AO.SM.C0198",
+      "pt": "Por Cristo, Nosso Senhor.",
+      "path": "review/i18n/006f/pt-review-cue-text.json",
+      "pointer": "/byCue/AO.SM.C0198",
+      "status": "PROVISIONAL"
+    },
+    {
+      "id": "AO.SM.C0199",
+      "pt": "Por quem, Senhor, sempre criais estes bens",
+      "path": "review/i18n/006f/pt-review-cue-text.json",
+      "pointer": "/byCue/AO.SM.C0199",
+      "status": "PROVISIONAL"
+    },
+    {
+      "id": "AO.SM.C0200",
+      "pt": "e os + santificais, + vivificais, + abençoais e no-los concedeis.",
+      "path": "review/i18n/006f/pt-review-cue-text.json",
+      "pointer": "/byCue/AO.SM.C0200",
+      "status": "PROVISIONAL"
+    },
+    {
+      "id": "AO.SM.C0202",
+      "pt": "Por Ele +, com Ele + e n’Ele +,",
+      "path": "review/i18n/006f/pt-review-cue-text.json",
+      "pointer": "/byCue/AO.SM.C0202",
+      "status": "PROVISIONAL"
+    },
+    {
+      "id": "AO.SM.C0203",
+      "pt": "a Vós, ó Deus Pai todo-poderoso +, na unidade do Espírito + Santo",
+      "path": "review/i18n/006f/pt-review-cue-text.json",
+      "pointer": "/byCue/AO.SM.C0203",
+      "status": "PROVISIONAL"
+    },
+    {
+      "id": "AO.SM.C0204",
+      "pt": "pertence, e Vos é dada, toda a honra e glória.",
+      "path": "review/i18n/006f/pt-review-cue-text.json",
+      "pointer": "/byCue/AO.SM.C0204",
+      "status": "PROVISIONAL"
+    },
+    {
+      "id": "AO.SM.C0206",
+      "pt": "Por todos os séculos dos séculos.",
+      "path": "review/i18n/006f/pt-review-cue-text.json",
+      "pointer": "/byCue/AO.SM.C0206",
+      "status": "PROVISIONAL"
+    },
+    {
+      "id": "AO.SM.C0207",
+      "pt": "Amém.",
+      "path": "review/i18n/006f/pt-review-cue-text.json",
+      "pointer": "/byCue/AO.SM.C0207",
+      "status": "PROVISIONAL"
+    },
+    {
+      "id": "AO.SM.C0208",
+      "pt": "Oremos. Instruídos com os salutares preceitos do Salvador e dirigidos pelos seus divinos ensinamentos, ousamos dizer:",
+      "path": "review/i18n/006f/pt-review-cue-text.json",
+      "pointer": "/byCue/AO.SM.C0208",
+      "status": "PROVISIONAL"
+    },
+    {
+      "id": "AO.SM.C0209",
+      "pt": "Pai nosso que estais nos céus; santificado seja o vosso nome; venha a nós o vosso reino; seja feita a vossa vontade, assim na terra como no céu. O pão nosso de cada dia nos dai hoje; perdoai-nos as nossas dívidas, assim como nós perdoamos aos nossos devedores e não nos deixeis cair em tentação:",
+      "path": "review/i18n/006f/pt-review-cue-text.json",
+      "pointer": "/byCue/AO.SM.C0209",
+      "status": "PROVISIONAL"
+    },
+    {
+      "id": "AO.SM.C0210",
+      "pt": "Mas livrai-nos do mal.",
+      "path": "review/i18n/006f/pt-review-cue-text.json",
+      "pointer": "/byCue/AO.SM.C0210",
+      "status": "PROVISIONAL"
+    },
+    {
+      "id": "AO.SM.C0211",
+      "pt": "Amém.",
+      "path": "review/i18n/006f/pt-review-cue-text.json",
+      "pointer": "/byCue/AO.SM.C0211",
+      "status": "PROVISIONAL"
+    },
+    {
+      "id": "AO.SM.C0217",
+      "pt": "Por todos os séculos dos séculos.",
+      "path": "review/i18n/006f/pt-review-cue-text.json",
+      "pointer": "/byCue/AO.SM.C0217",
+      "status": "PROVISIONAL"
+    },
+    {
+      "id": "AO.SM.C0218",
+      "pt": "Amém.",
+      "path": "review/i18n/006f/pt-review-cue-text.json",
+      "pointer": "/byCue/AO.SM.C0218",
+      "status": "PROVISIONAL"
+    },
+    {
+      "id": "AO.SM.C0219",
+      "pt": "Que a paz + do Senhor esteja + sempre + convosco.",
+      "path": "review/i18n/006f/pt-review-cue-text.json",
+      "pointer": "/byCue/AO.SM.C0219",
+      "status": "PROVISIONAL"
+    },
+    {
+      "id": "AO.SM.C0220",
+      "pt": "E com o teu espírito",
+      "path": "review/i18n/006f/pt-review-cue-text.json",
+      "pointer": "/byCue/AO.SM.C0220",
+      "status": "PROVISIONAL"
+    },
+    {
+      "id": "AO.SM.C0221",
+      "pt": "Que esta mistura e esta consagração do Corpo e do Sangue de Nosso Senhor Jesus Cristo sejam penhor de vida eterna para nós que a receberemos. Amém.",
+      "path": "review/i18n/006f/pt-review-cue-text.json",
+      "pointer": "/byCue/AO.SM.C0221",
+      "status": "PROVISIONAL"
+    },
+    {
+      "id": "AO.SM.C0222",
+      "pt": "Cordeiro de Deus, que tirais o pecado do mundo, tende piedade de nós.",
+      "path": "review/i18n/006f/pt-review-cue-text.json",
+      "pointer": "/byCue/AO.SM.C0222",
+      "status": "PROVISIONAL"
+    },
+    {
+      "id": "AO.SM.C0223",
+      "pt": "Cordeiro de Deus, que tirais o pecado do mundo, tende piedade de nós.",
+      "path": "review/i18n/006f/pt-review-cue-text.json",
+      "pointer": "/byCue/AO.SM.C0223",
+      "status": "PROVISIONAL"
+    },
+    {
+      "id": "AO.SM.C0224",
+      "pt": "Cordeiro de Deus, que tirais o pecado do mundo, dai-nos a paz.",
+      "path": "review/i18n/006f/pt-review-cue-text.json",
+      "pointer": "/byCue/AO.SM.C0224",
+      "status": "PROVISIONAL"
+    },
+    {
+      "id": "AO.SM.C0226",
+      "pt": "Senhor Jesus Cristo, Filho do Deus vivo, que, por vontade do Pai, cooperando o Espírito Santo, pela vossa morte destes a vida ao mundo: livrai-nos de todos os males por este vosso sacrossanto Corpo e Sangue. Permiti que cumpra sempre os vossos preceitos e nunca me afaste de Vós, que sendo Deus, viveis e reinais com o mesmo Deus Pai e Espírito Santo por todos os séculos dos séculos. Amém.",
+      "path": "review/i18n/006f/pt-review-cue-text.json",
+      "pointer": "/byCue/AO.SM.C0226",
+      "status": "PROVISIONAL"
+    },
+    {
+      "id": "AO.SM.C0227",
+      "pt": "Senhor Jesus Cristo, que este vosso Corpo, que eu, ainda que indigno, vou receber, não seja para o meu juízo e condenação, mas que, pela vossa misericórdia, sirva à minha alma e ao meu corpo de defesa e de remédio salutar: Vós que, sendo Deus, viveis e reinais com Deus Pai na unidade do Espírito Santo por todos os séculos dos séculos. Amém.",
+      "path": "review/i18n/006f/pt-review-cue-text.json",
+      "pointer": "/byCue/AO.SM.C0227",
+      "status": "PROVISIONAL"
+    },
+    {
+      "id": "AO.SM.C0228",
+      "pt": "Tomarei o Pão do céu e invocarei o nome do Senhor.",
+      "path": "review/i18n/006f/pt-review-cue-text.json",
+      "pointer": "/byCue/AO.SM.C0228",
+      "status": "PROVISIONAL"
+    },
+    {
+      "id": "AO.SM.C0229",
+      "pt": "Senhor, eu não sou digno que entreis na minha morada, mas dizei uma só palavra e a minha alma será salva.",
+      "path": "review/i18n/006f/pt-review-cue-text.json",
+      "pointer": "/byCue/AO.SM.C0229",
+      "status": "PROVISIONAL"
+    },
+    {
+      "id": "AO.SM.C0230",
+      "pt": "Senhor, eu não sou digno que entreis na minha morada, mas dizei uma só palavra e a minha alma será salva.",
+      "path": "review/i18n/006f/pt-review-cue-text.json",
+      "pointer": "/byCue/AO.SM.C0230",
+      "status": "PROVISIONAL"
+    },
+    {
+      "id": "AO.SM.C0231",
+      "pt": "Senhor, eu não sou digno que entreis na minha morada, mas dizei uma só palavra e a minha alma será salva.",
+      "path": "review/i18n/006f/pt-review-cue-text.json",
+      "pointer": "/byCue/AO.SM.C0231",
+      "status": "PROVISIONAL"
+    },
+    {
+      "id": "AO.SM.C0232",
+      "pt": "Que o Corpo de Nosso Senhor Jesus Cristo guarde a minha alma para a vida eterna. Amém.",
+      "path": "review/i18n/006f/pt-review-cue-text.json",
+      "pointer": "/byCue/AO.SM.C0232",
+      "status": "PROVISIONAL"
+    },
+    {
+      "id": "AO.SM.C0233",
+      "pt": "Como retribuirei ao Senhor os bens que Ele se dignou dispensar-me? Tomarei o Cálice da salvação e invocarei o nome do Senhor, louvando-O, e ficarei livre dos meus inimigos.",
+      "path": "review/i18n/006f/pt-review-cue-text.json",
+      "pointer": "/byCue/AO.SM.C0233",
+      "status": "PROVISIONAL"
+    },
+    {
+      "id": "AO.SM.C0234",
+      "pt": "Que o Sangue de Nosso Senhor Jesus Cristo guarde a minha alma para a vida eterna. Amém.",
+      "path": "review/i18n/006f/pt-review-cue-text.json",
+      "pointer": "/byCue/AO.SM.C0234",
+      "status": "PROVISIONAL"
+    },
+    {
+      "id": "AO.SM.C0242",
+      "pt": "Eis o Cordeiro de Deus; eis Aquele que tira os pecados do mundo.",
+      "path": "review/i18n/006f/pt-review-cue-text.json",
+      "pointer": "/byCue/AO.SM.C0242",
+      "status": "PROVISIONAL"
+    },
+    {
+      "id": "AO.SM.C0243",
+      "pt": "Senhor, eu não sou digno que entreis na minha morada, mas dizei uma só palavra e a minha alma será salva.",
+      "path": "review/i18n/006f/pt-review-cue-text.json",
+      "pointer": "/byCue/AO.SM.C0243",
+      "status": "PROVISIONAL"
+    },
+    {
+      "id": "AO.SM.C0244",
+      "pt": "Senhor, eu não sou digno que entreis na minha morada, mas dizei uma só palavra e a minha alma será salva.",
+      "path": "review/i18n/006f/pt-review-cue-text.json",
+      "pointer": "/byCue/AO.SM.C0244",
+      "status": "PROVISIONAL"
+    },
+    {
+      "id": "AO.SM.C0245",
+      "pt": "Senhor, eu não sou digno que entreis na minha morada, mas dizei uma só palavra e a minha alma será salva.",
+      "path": "review/i18n/006f/pt-review-cue-text.json",
+      "pointer": "/byCue/AO.SM.C0245",
+      "status": "PROVISIONAL"
+    },
+    {
+      "id": "AO.SM.C0246",
+      "pt": "Que o Corpo de Nosso Senhor Jesus Cristo guarde a tua alma para a vida eterna. Amen.",
+      "path": "review/i18n/006f/pt-review-cue-text.json",
+      "pointer": "/byCue/AO.SM.C0246",
+      "status": "PROVISIONAL"
+    },
+    {
+      "id": "AO.SM.C0247",
+      "pt": "Que conservemos com pureza de coração, Senhor, o que a boca acaba de receber; e que esta dádiva temporal se torne para nós remédio sempiterno.",
+      "path": "review/i18n/006f/pt-review-cue-text.json",
+      "pointer": "/byCue/AO.SM.C0247",
+      "status": "PROVISIONAL"
+    },
+    {
+      "id": "AO.SM.C0248",
+      "pt": "Senhor, que o vosso Corpo, que recebi, e o vosso sangue, que bebi, se unam intimamente às minhas entranhas; dignai-Vos permitir, Senhor, que não fique em mim mancha alguma de pecado, agora que estou confortado com sacramentos tão puros e santos: Vós, que viveis e reinais em todos os séculos. Amém.",
+      "path": "review/i18n/006f/pt-review-cue-text.json",
+      "pointer": "/byCue/AO.SM.C0248",
+      "status": "PROVISIONAL"
+    },
+    {
+      "id": "AO.SM.C0251",
+      "pt": "O Senhor esteja convosco.",
+      "path": "review/i18n/006f/pt-review-cue-text.json",
+      "pointer": "/byCue/AO.SM.C0251",
+      "status": "PROVISIONAL"
+    },
+    {
+      "id": "AO.SM.C0252",
+      "pt": "E com o teu espírito",
+      "path": "review/i18n/006f/pt-review-cue-text.json",
+      "pointer": "/byCue/AO.SM.C0252",
+      "status": "PROVISIONAL"
+    },
+    {
+      "id": "AO.SM.C0257",
+      "pt": "O Senhor esteja convosco.",
+      "path": "review/i18n/006f/pt-review-cue-text.json",
+      "pointer": "/byCue/AO.SM.C0257",
+      "status": "PROVISIONAL"
+    },
+    {
+      "id": "AO.SM.C0258",
+      "pt": "E com o teu espírito",
+      "path": "review/i18n/006f/pt-review-cue-text.json",
+      "pointer": "/byCue/AO.SM.C0258",
+      "status": "PROVISIONAL"
+    },
+    {
+      "id": "AO.SM.C0261",
+      "pt": "Santíssima Trindade, seja-Vos agradável a homenagem da minha escravidão, a fim de que este sacrifício, que, ainda indignamente, ofereci à vossa divina majestade, seja aceite por Vós, e, pela vossa misericórdia, se torne propiciatório para mim e para todos aqueles por quem o ofereci. Por Cristo, Nosso Senhor. Amém.",
+      "path": "review/i18n/006f/pt-review-cue-text.json",
+      "pointer": "/byCue/AO.SM.C0261",
+      "status": "PROVISIONAL"
+    },
+    {
+      "id": "AO.SM.C0264",
+      "pt": "Que desça sobre vós a bênção do omnipotente Deus:",
+      "path": "review/i18n/006f/pt-review-cue-text.json",
+      "pointer": "/byCue/AO.SM.C0264",
+      "status": "PROVISIONAL"
+    },
+    {
+      "id": "AO.SM.C0265",
+      "pt": "Pai, Filho, + e Espírito Santo.",
+      "path": "review/i18n/006f/pt-review-cue-text.json",
+      "pointer": "/byCue/AO.SM.C0265",
+      "status": "PROVISIONAL"
+    },
+    {
+      "id": "AO.SM.C0266",
+      "pt": "Amém.",
+      "path": "review/i18n/006f/pt-review-cue-text.json",
+      "pointer": "/byCue/AO.SM.C0266",
+      "status": "PROVISIONAL"
+    },
+    {
+      "id": "AO.SM.C0267",
+      "pt": "O Senhor esteja convosco.",
+      "path": "review/i18n/006f/pt-review-cue-text.json",
+      "pointer": "/byCue/AO.SM.C0267",
+      "status": "PROVISIONAL"
+    },
+    {
+      "id": "AO.SM.C0268",
+      "pt": "E com o teu espírito",
+      "path": "review/i18n/006f/pt-review-cue-text.json",
+      "pointer": "/byCue/AO.SM.C0268",
+      "status": "PROVISIONAL"
+    },
+    {
+      "id": "AO.SM.C0269",
+      "pt": "Princípio ++ do santo Evangelho segundo S. João.",
+      "path": "review/i18n/006f/pt-review-cue-text.json",
+      "pointer": "/byCue/AO.SM.C0269",
+      "status": "PROVISIONAL"
+    },
+    {
+      "id": "AO.SM.C0271",
+      "pt": "No princípio era o Verbo, e o Verbo estava com Deus, e o Verbo era Deus. Ele estava no princípio em Deus. Todas as coisas foram feitas por Ele, e sem Ele nada se fez do que foi feito. N’Ele estava a vida, e a vida era a luz dos homens. E a luz resplandece nas trevas, e as trevas não a receberam.",
+      "path": "review/i18n/006f/pt-review-cue-text.json",
+      "pointer": "/byCue/AO.SM.C0271",
+      "status": "PROVISIONAL"
+    },
+    {
+      "id": "AO.SM.C0001",
+      "pt": "Em nome do Pai, + e do Filho, e do Espírito Santo. Amém.",
+      "path": "review/i18n/006l/pt-reader-package-review.json",
+      "pointer": "/packages/0/entries/ao.sm.c0001",
+      "status": "PROVISIONAL"
+    },
+    {
+      "id": "AO.SM.C0002",
+      "pt": "Eu irei até ao altar de Deus.",
+      "path": "review/i18n/006l/pt-reader-package-review.json",
+      "pointer": "/packages/0/entries/ao.sm.c0002",
+      "status": "PROVISIONAL"
+    },
+    {
+      "id": "AO.SM.C0003",
+      "pt": "Até Deus, que é a alegria da minha juventude.",
+      "path": "review/i18n/006l/pt-reader-package-review.json",
+      "pointer": "/packages/0/entries/ao.sm.c0003",
+      "status": "PROVISIONAL"
+    },
+    {
+      "id": "AO.SM.C0004",
+      "pt": "Julgai-me, ó Deus, e defendei a minha causa da gente infiel; livrai-me do homem iníquo e ardiloso.",
+      "path": "review/i18n/006l/pt-reader-package-review.json",
+      "pointer": "/packages/0/entries/ao.sm.c0004",
+      "status": "PROVISIONAL"
+    },
+    {
+      "id": "AO.SM.C0005",
+      "pt": "Pois que Vós, ó Deus, sois a minha fortaleza, porque me repelistes? Porque ando triste enquanto o meu inimigo me aflige?",
+      "path": "review/i18n/006l/pt-reader-package-review.json",
+      "pointer": "/packages/0/entries/ao.sm.c0005",
+      "status": "PROVISIONAL"
+    },
+    {
+      "id": "AO.SM.C0006",
+      "pt": "Enviai a vossa luz e a vossa verdade; elas me guiarão e conduzirão até ao vosso santo monte, até aos vossos tabernáculos.",
+      "path": "review/i18n/006l/pt-reader-package-review.json",
+      "pointer": "/packages/0/entries/ao.sm.c0006",
+      "status": "PROVISIONAL"
+    },
+    {
+      "id": "AO.SM.C0007",
+      "pt": "E irei até ao Altar de Deus; até Deus, que é a alegria da minha juventude.",
+      "path": "review/i18n/006l/pt-reader-package-review.json",
+      "pointer": "/packages/0/entries/ao.sm.c0007",
+      "status": "PROVISIONAL"
+    },
+    {
+      "id": "AO.SM.C0008",
+      "pt": "Ó Deus, ó meu Deus, louvar-Vos-ei com a cítara. Porque estás triste, ó minha alma? Porque te perturbas?",
+      "path": "review/i18n/006l/pt-reader-package-review.json",
+      "pointer": "/packages/0/entries/ao.sm.c0008",
+      "status": "PROVISIONAL"
+    },
+    {
+      "id": "AO.SM.C0009",
+      "pt": "Confia em Deus, pois ainda O louvarei. Ele é a minha salvação e o meu Deus.",
+      "path": "review/i18n/006l/pt-reader-package-review.json",
+      "pointer": "/packages/0/entries/ao.sm.c0009",
+      "status": "PROVISIONAL"
+    },
+    {
+      "id": "AO.SM.C0010",
+      "pt": "Glória ao Pai, e ao Filho, e ao Espírito Santo.",
+      "path": "review/i18n/006l/pt-reader-package-review.json",
+      "pointer": "/packages/0/entries/ao.sm.c0010",
+      "status": "PROVISIONAL"
+    },
+    {
+      "id": "AO.SM.C0011",
+      "pt": "Como era no princípio, agora e sempre, e por todos os séculos dos séculos. Amém.",
+      "path": "review/i18n/006l/pt-reader-package-review.json",
+      "pointer": "/packages/0/entries/ao.sm.c0011",
+      "status": "PROVISIONAL"
+    },
+    {
+      "id": "AO.SM.C0012",
+      "pt": "Eu irei até ao altar de Deus.",
+      "path": "review/i18n/006l/pt-reader-package-review.json",
+      "pointer": "/packages/0/entries/ao.sm.c0012",
+      "status": "PROVISIONAL"
+    },
+    {
+      "id": "AO.SM.C0013",
+      "pt": "Até Deus, que é a alegria da minha juventude.",
+      "path": "review/i18n/006l/pt-reader-package-review.json",
+      "pointer": "/packages/0/entries/ao.sm.c0013",
+      "status": "PROVISIONAL"
+    },
+    {
+      "id": "AO.SM.C0014",
+      "pt": "O nosso auxílio está + no nome do Senhor.",
+      "path": "review/i18n/006l/pt-reader-package-review.json",
+      "pointer": "/packages/0/entries/ao.sm.c0014",
+      "status": "PROVISIONAL"
+    },
+    {
+      "id": "AO.SM.C0015",
+      "pt": "Que criou o céu e a terra.",
+      "path": "review/i18n/006l/pt-reader-package-review.json",
+      "pointer": "/packages/0/entries/ao.sm.c0015",
+      "status": "PROVISIONAL"
+    },
+    {
+      "id": "AO.SM.C0017",
+      "pt": "Por minha culpa, por minha culpa, por minha tão grande culpa.",
+      "path": "review/i18n/006l/pt-reader-package-review.json",
+      "pointer": "/packages/0/entries/ao.sm.c0017",
+      "status": "PROVISIONAL"
+    },
+    {
+      "id": "AO.SM.C0018",
+      "pt": "Portanto, rogo à bem-aventurada sempre Virgem Maria, ao bem-aventurado S. Miguel Arcanjo, ao bem-aventurado S. João Baptista, aos Santos Apóstolos S. Pedro e S. Paulo, a todos os Santos e a vós, irmãos, que rogueis por mim a Deus, Nosso Senhor.",
+      "path": "review/i18n/006l/pt-reader-package-review.json",
+      "pointer": "/packages/0/entries/ao.sm.c0018",
+      "status": "PROVISIONAL"
+    },
+    {
+      "id": "AO.SM.C0019",
+      "pt": "Compadeça-se de ti o Senhor omnipotente; perdoe os teus pecados e te guie até à vida eterna.",
+      "path": "review/i18n/006l/pt-reader-package-review.json",
+      "pointer": "/packages/0/entries/ao.sm.c0019",
+      "status": "PROVISIONAL"
+    },
+    {
+      "id": "AO.SM.C0020",
+      "pt": "Amém.",
+      "path": "review/i18n/006l/pt-reader-package-review.json",
+      "pointer": "/packages/0/entries/ao.sm.c0020",
+      "status": "PROVISIONAL"
+    },
+    {
+      "id": "AO.SM.C0022",
+      "pt": "Por minha culpa, por minha culpa, por minha tão grande culpa.",
+      "path": "review/i18n/006l/pt-reader-package-review.json",
+      "pointer": "/packages/0/entries/ao.sm.c0022",
+      "status": "PROVISIONAL"
+    },
+    {
+      "id": "AO.SM.C0023",
+      "pt": "Portanto, rogo à bem-aventurada sempre Virgem Maria, ao bem-aventurado S. Miguel Arcanjo, ao bem-aventurado S. João Baptista, aos Santos Apóstolos S. Pedro e S. Paulo, a todos os Santos e a vós, Padre, que rogueis por mim a Deus, Nosso Senhor.",
+      "path": "review/i18n/006l/pt-reader-package-review.json",
+      "pointer": "/packages/0/entries/ao.sm.c0023",
+      "status": "PROVISIONAL"
+    },
+    {
+      "id": "AO.SM.C0024",
+      "pt": "Compadeça-se de vós o Senhor omnipotente; perdoe os vossos pecados e vos guie até à vida eterna.",
+      "path": "review/i18n/006l/pt-reader-package-review.json",
+      "pointer": "/packages/0/entries/ao.sm.c0024",
+      "status": "PROVISIONAL"
+    },
+    {
+      "id": "AO.SM.C0025",
+      "pt": "Amém.",
+      "path": "review/i18n/006l/pt-reader-package-review.json",
+      "pointer": "/packages/0/entries/ao.sm.c0025",
+      "status": "PROVISIONAL"
+    },
+    {
+      "id": "AO.SM.C0026",
+      "pt": "Que o Senhor + omnipotente e misericordioso nos conceda o perdão, a absolvição e a remissão dos nossos pecados.",
+      "path": "review/i18n/006l/pt-reader-package-review.json",
+      "pointer": "/packages/0/entries/ao.sm.c0026",
+      "status": "PROVISIONAL"
+    },
+    {
+      "id": "AO.SM.C0027",
+      "pt": "Amém.",
+      "path": "review/i18n/006l/pt-reader-package-review.json",
+      "pointer": "/packages/0/entries/ao.sm.c0027",
+      "status": "PROVISIONAL"
+    },
+    {
+      "id": "AO.SM.C0028",
+      "pt": "Ó Deus, volvei-Vos para nós, e alcançaremos a vida.",
+      "path": "review/i18n/006l/pt-reader-package-review.json",
+      "pointer": "/packages/0/entries/ao.sm.c0028",
+      "status": "PROVISIONAL"
+    },
+    {
+      "id": "AO.SM.C0029",
+      "pt": "E o vosso povo alegrar-se-á em Vós.",
+      "path": "review/i18n/006l/pt-reader-package-review.json",
+      "pointer": "/packages/0/entries/ao.sm.c0029",
+      "status": "PROVISIONAL"
+    },
+    {
+      "id": "AO.SM.C0030",
+      "pt": "Mostrai-nos, Senhor, a vossa misericórdia.",
+      "path": "review/i18n/006l/pt-reader-package-review.json",
+      "pointer": "/packages/0/entries/ao.sm.c0030",
+      "status": "PROVISIONAL"
+    },
+    {
+      "id": "AO.SM.C0031",
+      "pt": "E concedei-nos a vossa salvação.",
+      "path": "review/i18n/006l/pt-reader-package-review.json",
+      "pointer": "/packages/0/entries/ao.sm.c0031",
+      "status": "PROVISIONAL"
+    },
+    {
+      "id": "AO.SM.C0032",
+      "pt": "Ouvi, Senhor, a minha oração.",
+      "path": "review/i18n/006l/pt-reader-package-review.json",
+      "pointer": "/packages/0/entries/ao.sm.c0032",
+      "status": "PROVISIONAL"
+    },
+    {
+      "id": "AO.SM.C0033",
+      "pt": "E que o meu clamor chegue até Vós.",
+      "path": "review/i18n/006l/pt-reader-package-review.json",
+      "pointer": "/packages/0/entries/ao.sm.c0033",
+      "status": "PROVISIONAL"
+    },
+    {
+      "id": "AO.SM.C0034",
+      "pt": "O Senhor esteja convosco.",
+      "path": "review/i18n/006l/pt-reader-package-review.json",
+      "pointer": "/packages/0/entries/ao.sm.c0034",
+      "status": "PROVISIONAL"
+    },
+    {
+      "id": "AO.SM.C0035",
+      "pt": "E com o teu espírito.",
+      "path": "review/i18n/006l/pt-reader-package-review.json",
+      "pointer": "/packages/0/entries/ao.sm.c0035",
+      "status": "PROVISIONAL"
+    },
+    {
+      "id": "AO.SM.C0036",
+      "pt": "Oremos.",
+      "path": "review/i18n/006l/pt-reader-package-review.json",
+      "pointer": "/packages/0/entries/ao.sm.c0036",
+      "status": "PROVISIONAL"
+    },
+    {
+      "id": "AO.SM.C0037",
+      "pt": "Afastai de nós, Senhor, Vos imploramos, as nossas iniquidades, para que mereçamos entrar no santuário com as almas purificadas. Por Cristo, Nosso Senhor. Amém.",
+      "path": "review/i18n/006l/pt-reader-package-review.json",
+      "pointer": "/packages/0/entries/ao.sm.c0037",
+      "status": "PROVISIONAL"
+    },
+    {
+      "id": "AO.SM.C0040",
+      "pt": "Sê abençoado + por Aquele por cuja honra és queimado. Amém.",
+      "path": "review/i18n/006l/pt-reader-package-review.json",
+      "pointer": "/packages/0/entries/ao.sm.c0040",
+      "status": "PROVISIONAL"
+    },
+    {
+      "id": "AO.SM.C0044",
+      "pt": "Senhor, tende piedade de nós.",
+      "path": "review/i18n/006l/pt-reader-package-review.json",
+      "pointer": "/packages/0/entries/ao.sm.c0044",
+      "status": "PROVISIONAL"
+    },
+    {
+      "id": "AO.SM.C0045",
+      "pt": "Senhor, tende piedade de nós.",
+      "path": "review/i18n/006l/pt-reader-package-review.json",
+      "pointer": "/packages/0/entries/ao.sm.c0045",
+      "status": "PROVISIONAL"
+    },
+    {
+      "id": "AO.SM.C0046",
+      "pt": "Senhor, tende piedade de nós.",
+      "path": "review/i18n/006l/pt-reader-package-review.json",
+      "pointer": "/packages/0/entries/ao.sm.c0046",
+      "status": "PROVISIONAL"
+    },
+    {
+      "id": "AO.SM.C0047",
+      "pt": "Cristo, tende piedade de nós.",
+      "path": "review/i18n/006l/pt-reader-package-review.json",
+      "pointer": "/packages/0/entries/ao.sm.c0047",
+      "status": "PROVISIONAL"
+    },
+    {
+      "id": "AO.SM.C0048",
+      "pt": "Cristo, tende piedade de nós.",
+      "path": "review/i18n/006l/pt-reader-package-review.json",
+      "pointer": "/packages/0/entries/ao.sm.c0048",
+      "status": "PROVISIONAL"
+    },
+    {
+      "id": "AO.SM.C0049",
+      "pt": "Cristo, tende piedade de nós.",
+      "path": "review/i18n/006l/pt-reader-package-review.json",
+      "pointer": "/packages/0/entries/ao.sm.c0049",
+      "status": "PROVISIONAL"
+    },
+    {
+      "id": "AO.SM.C0050",
+      "pt": "Senhor, tende piedade de nós.",
+      "path": "review/i18n/006l/pt-reader-package-review.json",
+      "pointer": "/packages/0/entries/ao.sm.c0050",
+      "status": "PROVISIONAL"
+    },
+    {
+      "id": "AO.SM.C0051",
+      "pt": "Senhor, tende piedade de nós.",
+      "path": "review/i18n/006l/pt-reader-package-review.json",
+      "pointer": "/packages/0/entries/ao.sm.c0051",
+      "status": "PROVISIONAL"
+    },
+    {
+      "id": "AO.SM.C0052",
+      "pt": "Senhor, tende piedade de nós.",
+      "path": "review/i18n/006l/pt-reader-package-review.json",
+      "pointer": "/packages/0/entries/ao.sm.c0052",
+      "status": "PROVISIONAL"
+    },
+    {
+      "id": "AO.SM.C0055",
+      "pt": "e paz na terra aos homens de boa vontade. Nós Vos louvamos. Nós Vos bendizemos.",
+      "path": "review/i18n/006l/pt-reader-package-review.json",
+      "pointer": "/packages/0/entries/ao.sm.c0055",
+      "status": "PROVISIONAL"
+    },
+    {
+      "id": "AO.SM.C0056",
+      "pt": "Nós Vos adoramos.",
+      "path": "review/i18n/006l/pt-reader-package-review.json",
+      "pointer": "/packages/0/entries/ao.sm.c0056",
+      "status": "PROVISIONAL"
+    },
+    {
+      "id": "AO.SM.C0057",
+      "pt": "Nós Vos glorificamos.",
+      "path": "review/i18n/006l/pt-reader-package-review.json",
+      "pointer": "/packages/0/entries/ao.sm.c0057",
+      "status": "PROVISIONAL"
+    },
+    {
+      "id": "AO.SM.C0058",
+      "pt": "Nós Vos damos graças",
+      "path": "review/i18n/006l/pt-reader-package-review.json",
+      "pointer": "/packages/0/entries/ao.sm.c0058",
+      "status": "PROVISIONAL"
+    },
+    {
+      "id": "AO.SM.C0059",
+      "pt": "pela vossa imensa glória. Ó Senhor Deus, Rei dos céus, Deus Pai todo-poderoso.",
+      "path": "review/i18n/006l/pt-reader-package-review.json",
+      "pointer": "/packages/0/entries/ao.sm.c0059",
+      "status": "PROVISIONAL"
+    },
+    {
+      "id": "AO.SM.C0062",
+      "pt": "Senhor Deus, Cordeiro de Deus, Filho de Deus Pai.",
+      "path": "review/i18n/006l/pt-reader-package-review.json",
+      "pointer": "/packages/0/entries/ao.sm.c0062",
+      "status": "PROVISIONAL"
+    },
+    {
+      "id": "AO.SM.C0063",
+      "pt": "Vós que tirais os pecados do mundo, tende misericórdia de nós. Vós, que tirais os pecados do mundo,",
+      "path": "review/i18n/006l/pt-reader-package-review.json",
+      "pointer": "/packages/0/entries/ao.sm.c0063",
+      "status": "PROVISIONAL"
+    },
+    {
+      "id": "AO.SM.C0064",
+      "pt": "atendei a nossa súplica.",
+      "path": "review/i18n/006l/pt-reader-package-review.json",
+      "pointer": "/packages/0/entries/ao.sm.c0064",
+      "status": "PROVISIONAL"
+    },
+    {
+      "id": "AO.SM.C0065",
+      "pt": "Vós, que estais sentado à direita do Pai, tende misericórdia de nós.",
+      "path": "review/i18n/006l/pt-reader-package-review.json",
+      "pointer": "/packages/0/entries/ao.sm.c0065",
+      "status": "PROVISIONAL"
+    },
+    {
+      "id": "AO.SM.C0066",
+      "pt": "Só Vós sois o Santo; só Vós, o Senhor; só Vós, o Altíssimo,",
+      "path": "review/i18n/006l/pt-reader-package-review.json",
+      "pointer": "/packages/0/entries/ao.sm.c0066",
+      "status": "PROVISIONAL"
+    },
+    {
+      "id": "AO.SM.C0067",
+      "pt": "Jesus Cristo:",
+      "path": "review/i18n/006l/pt-reader-package-review.json",
+      "pointer": "/packages/0/entries/ao.sm.c0067",
+      "status": "PROVISIONAL"
+    },
+    {
+      "id": "AO.SM.C0068",
+      "pt": "com o Espírito Santo +",
+      "path": "review/i18n/006l/pt-reader-package-review.json",
+      "pointer": "/packages/0/entries/ao.sm.c0068",
+      "status": "PROVISIONAL"
+    },
+    {
+      "id": "AO.SM.C0069",
+      "pt": "na glória de Deus Pai. Amém.",
+      "path": "review/i18n/006l/pt-reader-package-review.json",
+      "pointer": "/packages/0/entries/ao.sm.c0069",
+      "status": "PROVISIONAL"
+    },
+    {
+      "id": "AO.SM.C0089",
+      "pt": "Creio",
+      "path": "review/i18n/006l/pt-reader-package-review.json",
+      "pointer": "/packages/0/entries/ao.sm.c0089",
+      "status": "PROVISIONAL"
+    },
+    {
+      "id": "AO.SM.C0090",
+      "pt": "em um só Deus.",
+      "path": "review/i18n/006l/pt-reader-package-review.json",
+      "pointer": "/packages/0/entries/ao.sm.c0090",
+      "status": "PROVISIONAL"
+    },
+    {
+      "id": "AO.SM.C0091",
+      "pt": "Pai, todo-poderoso, criador do Céu e da Terra, de todas as coisas visíveis e invisíveis.",
+      "path": "review/i18n/006l/pt-reader-package-review.json",
+      "pointer": "/packages/0/entries/ao.sm.c0091",
+      "status": "PROVISIONAL"
+    },
+    {
+      "id": "AO.SM.C0092",
+      "pt": "E creio num só Senhor,",
+      "path": "review/i18n/006l/pt-reader-package-review.json",
+      "pointer": "/packages/0/entries/ao.sm.c0092",
+      "status": "PROVISIONAL"
+    },
+    {
+      "id": "AO.SM.C0093",
+      "pt": "Jesus Cristo,",
+      "path": "review/i18n/006l/pt-reader-package-review.json",
+      "pointer": "/packages/0/entries/ao.sm.c0093",
+      "status": "PROVISIONAL"
+    },
+    {
+      "id": "AO.SM.C0094",
+      "pt": "Filho Unigénito de Deus, nascido do Pai antes de todos os séculos. Deus de Deus, Luz da Luz, Deus verdadeiro de Deus verdadeiro. Gerado, não criado, consubstancial ao Pai: por Ele todas as coisas foram feitas.",
+      "path": "review/i18n/006l/pt-reader-package-review.json",
+      "pointer": "/packages/0/entries/ao.sm.c0094",
+      "status": "PROVISIONAL"
+    },
+    {
+      "id": "AO.SM.C0095",
+      "pt": "E por nós, homens, e para nossa salvação desceu dos céus.",
+      "path": "review/i18n/006l/pt-reader-package-review.json",
+      "pointer": "/packages/0/entries/ao.sm.c0095",
+      "status": "PROVISIONAL"
+    },
+    {
+      "id": "AO.SM.C0096",
+      "pt": "E encarnou pelo Espírito Santo, no seio da Virgem Maria: E foi feito homem.",
+      "path": "review/i18n/006l/pt-reader-package-review.json",
+      "pointer": "/packages/0/entries/ao.sm.c0096",
+      "status": "PROVISIONAL"
+    },
+    {
+      "id": "AO.SM.C0097",
+      "pt": "Também por nós foi crucificado sob Pôncio Pilatos, padeceu e foi sepultado. Ressuscitou ao terceiro dia, conforme as Escrituras, e subiu aos céus, onde está sentado à direita do Pai.",
+      "path": "review/i18n/006l/pt-reader-package-review.json",
+      "pointer": "/packages/0/entries/ao.sm.c0097",
+      "status": "PROVISIONAL"
+    },
+    {
+      "id": "AO.SM.C0098",
+      "pt": "De novo há-de vir em sua glória, para julgar os vivos e os mortos; e o seu reino não terá fim.",
+      "path": "review/i18n/006l/pt-reader-package-review.json",
+      "pointer": "/packages/0/entries/ao.sm.c0098",
+      "status": "PROVISIONAL"
+    },
+    {
+      "id": "AO.SM.C0099",
+      "pt": "Creio no Espírito Santo, Senhor que dá a vida, e procede do Pai e do Filho;",
+      "path": "review/i18n/006l/pt-reader-package-review.json",
+      "pointer": "/packages/0/entries/ao.sm.c0099",
+      "status": "PROVISIONAL"
+    },
+    {
+      "id": "AO.SM.C0100",
+      "pt": "e com o Pai e o Filho",
+      "path": "review/i18n/006l/pt-reader-package-review.json",
+      "pointer": "/packages/0/entries/ao.sm.c0100",
+      "status": "PROVISIONAL"
+    },
+    {
+      "id": "AO.SM.C0101",
+      "pt": "é adorado",
+      "path": "review/i18n/006l/pt-reader-package-review.json",
+      "pointer": "/packages/0/entries/ao.sm.c0101",
+      "status": "PROVISIONAL"
+    },
+    {
+      "id": "AO.SM.C0102",
+      "pt": "e glorificado: Ele que falou pelos Profetas.",
+      "path": "review/i18n/006l/pt-reader-package-review.json",
+      "pointer": "/packages/0/entries/ao.sm.c0102",
+      "status": "PROVISIONAL"
+    },
+    {
+      "id": "AO.SM.C0103",
+      "pt": "Creio na Igreja una, santa, católica e apostólica. Confesso um só baptismo para a remissão dos pecados, espero a ressurreição dos mortos,",
+      "path": "review/i18n/006l/pt-reader-package-review.json",
+      "pointer": "/packages/0/entries/ao.sm.c0103",
+      "status": "PROVISIONAL"
+    },
+    {
+      "id": "AO.SM.C0104",
+      "pt": "e + a vida",
+      "path": "review/i18n/006l/pt-reader-package-review.json",
+      "pointer": "/packages/0/entries/ao.sm.c0104",
+      "status": "PROVISIONAL"
+    },
+    {
+      "id": "AO.SM.C0105",
+      "pt": "do mundo que há-de vir. Amém.",
+      "path": "review/i18n/006l/pt-reader-package-review.json",
+      "pointer": "/packages/0/entries/ao.sm.c0105",
+      "status": "PROVISIONAL"
+    },
+    {
+      "id": "AO.SM.C0106",
+      "pt": "O Senhor esteja convosco.",
+      "path": "review/i18n/006l/pt-reader-package-review.json",
+      "pointer": "/packages/0/entries/ao.sm.c0106",
+      "status": "PROVISIONAL"
+    },
+    {
+      "id": "AO.SM.C0107",
+      "pt": "E com o teu espírito",
+      "path": "review/i18n/006l/pt-reader-package-review.json",
+      "pointer": "/packages/0/entries/ao.sm.c0107",
+      "status": "PROVISIONAL"
+    },
+    {
+      "id": "AO.SM.C0108",
+      "pt": "Oremos.",
+      "path": "review/i18n/006l/pt-reader-package-review.json",
+      "pointer": "/packages/0/entries/ao.sm.c0108",
+      "status": "PROVISIONAL"
+    },
+    {
+      "id": "AO.SM.C0110",
+      "pt": "Recebei, ó Pai santo, Deus omnipotente e eterno, esta hóstia imaculada, que eu, vosso indigno servo, Vos ofereço, ó meu Deus vivo e verdadeiro, pelos meus inumeráveis pecados, ofensas e negligências, por todos os assistentes e por todos os cristãos vivos e mortos, a fim de que sirva de proveito para a minha salvação, para a deles e para a vida eterna. Amém.",
+      "path": "review/i18n/006l/pt-reader-package-review.json",
+      "pointer": "/packages/0/entries/ao.sm.c0110",
+      "status": "PROVISIONAL"
+    },
+    {
+      "id": "AO.SM.C0112",
+      "pt": "Ó Deus, + que maravilhosamente criastes a dignidade da natureza humana e que mais prodigiosamente ainda a reformastes,",
+      "path": "review/i18n/006l/pt-reader-package-review.json",
+      "pointer": "/packages/0/entries/ao.sm.c0112",
+      "status": "PROVISIONAL"
+    },
+    {
+      "id": "AO.SM.C0113",
+      "pt": "permiti que pela mistura simbólica desta água e deste vinho sejamos participantes da divindade daquele que quis assumir a nossa humanidade, Jesus Cristo, vosso Filho, Nosso Senhor, que, sendo Deus, vive e reina convosco na unidade do Espírito Santo, por todos os séculos dos séculos. Amém.",
+      "path": "review/i18n/006l/pt-reader-package-review.json",
+      "pointer": "/packages/0/entries/ao.sm.c0113",
+      "status": "PROVISIONAL"
+    },
+    {
+      "id": "AO.SM.C0114",
+      "pt": "Nós Vos oferecemos, Senhor, o Cálice da salvação; e Vos suplicamos que misericordiosamente o façais subir, como suave perfume, diante da vossa divina majestade, para a nossa salvação e de todo o mundo. Amém.",
+      "path": "review/i18n/006l/pt-reader-package-review.json",
+      "pointer": "/packages/0/entries/ao.sm.c0114",
+      "status": "PROVISIONAL"
+    },
+    {
+      "id": "AO.SM.C0116",
+      "pt": "Em humildade e contrição, sejamos recebidos por Vós, Senhor; e assim este sacrifício, ó Deus, se torne agradável aos vossos olhos.",
+      "path": "review/i18n/006l/pt-reader-package-review.json",
+      "pointer": "/packages/0/entries/ao.sm.c0116",
+      "status": "PROVISIONAL"
+    },
+    {
+      "id": "AO.SM.C0118",
+      "pt": "Vinde, ó Santificador omnipotente, Deus eterno,",
+      "path": "review/i18n/006l/pt-reader-package-review.json",
+      "pointer": "/packages/0/entries/ao.sm.c0118",
+      "status": "PROVISIONAL"
+    },
+    {
+      "id": "AO.SM.C0119",
+      "pt": "e abençoai + este sacrifício, preparado para a glória do vosso Santo Nome.",
+      "path": "review/i18n/006l/pt-reader-package-review.json",
+      "pointer": "/packages/0/entries/ao.sm.c0119",
+      "status": "PROVISIONAL"
+    },
+    {
+      "id": "AO.SM.C0120",
+      "pt": "Dignai-Vos Senhor, pela intercessão do bem-aventurado Arcanjo Miguel, que está de pé à direita do altar do incenso, e de todos os vossos eleitos, abençoar + este incenso e aceitá-lo como odor de suavidade. Por Cristo, Senhor nosso. Amém.",
+      "path": "review/i18n/006l/pt-reader-package-review.json",
+      "pointer": "/packages/0/entries/ao.sm.c0120",
+      "status": "PROVISIONAL"
+    },
+    {
+      "id": "AO.SM.C0121",
+      "pt": "Que este incenso, por Vós abençoado, suba até Vós, Senhor; e desça sobre nós a vossa misericórdia.",
+      "path": "review/i18n/006l/pt-reader-package-review.json",
+      "pointer": "/packages/0/entries/ao.sm.c0121",
+      "status": "PROVISIONAL"
+    },
+    {
+      "id": "AO.SM.C0123",
+      "pt": "Que o Senhor acenda em nós o fogo do seu amor e a chama da eterna caridade. Amém.",
+      "path": "review/i18n/006l/pt-reader-package-review.json",
+      "pointer": "/packages/0/entries/ao.sm.c0123",
+      "status": "PROVISIONAL"
+    },
+    {
+      "id": "AO.SM.C0125",
+      "pt": "Lavarei as minhas mãos, como os inocentes, e rodearei, Senhor o vosso altar: Para ouvir a voz dos vossos louvores e publicar todas as vossas maravilhas. Amei, Senhor, o decoro da vossa casa e o lugar onde reside a vossa glória. Não deixeis, ó meu Deus, que a minha alma se perca com os ímpios, nem a minha vida com os homens sanguinários, que têm as mãos manchadas de iniquidades e a mão direita cheia de dádivas. Pois que tenho vivido na inocência, salvai-me e tende misericórdia de mim. Os meus pés continuam firmes no caminho direito: e hei-de bendizer-Vos, Senhor, em todas as assembleias.",
+      "path": "review/i18n/006l/pt-reader-package-review.json",
+      "pointer": "/packages/0/entries/ao.sm.c0125",
+      "status": "PROVISIONAL"
+    },
+    {
+      "id": "AO.SM.C0126",
+      "pt": "Glória ao Pai, e ao Filho, e ao Espírito Santo.",
+      "path": "review/i18n/006l/pt-reader-package-review.json",
+      "pointer": "/packages/0/entries/ao.sm.c0126",
+      "status": "PROVISIONAL"
+    },
+    {
+      "id": "AO.SM.C0127",
+      "pt": "Como era no princípio, agora e sempre, e por todos os séculos dos séculos. Amém.",
+      "path": "review/i18n/006l/pt-reader-package-review.json",
+      "pointer": "/packages/0/entries/ao.sm.c0127",
+      "status": "PROVISIONAL"
+    },
+    {
+      "id": "AO.SM.C0128",
+      "pt": "Recebei, ó Santíssima Trindade, esta oblação, que Vos oferecemos em memória da Paixão, da Ressurreição e da Ascensão de Nosso Senhor Jesus Cristo: e em honra da bem-aventurada sempre Virgem Maria, do bem-aventurado João Baptista e dos Santos Apóstolos Pedro e Paulo, e destes, que estão aqui, e de todos os Santos: para que esta oblação lhes sirva de glória e a nós de salvação: e aqueles, cuja memória honramos na terra, se dignem interceder por nós no céu. Pelo mesmo Jesus Cristo, Nosso Senhor. Amém.",
+      "path": "review/i18n/006l/pt-reader-package-review.json",
+      "pointer": "/packages/0/entries/ao.sm.c0128",
+      "status": "PROVISIONAL"
+    },
+    {
+      "id": "AO.SM.C0130",
+      "pt": "Orai, meus irmãos,",
+      "path": "review/i18n/006l/pt-reader-package-review.json",
+      "pointer": "/packages/0/entries/ao.sm.c0130",
+      "status": "PROVISIONAL"
+    },
+    {
+      "id": "AO.SM.C0131",
+      "pt": "a fim de que o meu sacrifício, que é também vosso, seja recebido por Deus Pai omnipotente.",
+      "path": "review/i18n/006l/pt-reader-package-review.json",
+      "pointer": "/packages/0/entries/ao.sm.c0131",
+      "status": "PROVISIONAL"
+    },
+    {
+      "id": "AO.SM.C0132",
+      "pt": "Que o Senhor receba pelas tuas mãos este sacrifício para a honra e glória do seu Nome, e também para a nossa utilidade e de toda sua santa Igreja.",
+      "path": "review/i18n/006l/pt-reader-package-review.json",
+      "pointer": "/packages/0/entries/ao.sm.c0132",
+      "status": "PROVISIONAL"
+    },
+    {
+      "id": "AO.SM.C0133",
+      "pt": "Amém.",
+      "path": "review/i18n/006l/pt-reader-package-review.json",
+      "pointer": "/packages/0/entries/ao.sm.c0133",
+      "status": "PROVISIONAL"
+    },
+    {
+      "id": "AO.SM.C0137",
+      "pt": "O Senhor esteja convosco.",
+      "path": "review/i18n/006l/pt-reader-package-review.json",
+      "pointer": "/packages/0/entries/ao.sm.c0137",
+      "status": "PROVISIONAL"
+    },
+    {
+      "id": "AO.SM.C0138",
+      "pt": "E com o teu espírito.",
+      "path": "review/i18n/006l/pt-reader-package-review.json",
+      "pointer": "/packages/0/entries/ao.sm.c0138",
+      "status": "PROVISIONAL"
+    },
+    {
+      "id": "AO.SM.C0139",
+      "pt": "Corações ao alto.",
+      "path": "review/i18n/006l/pt-reader-package-review.json",
+      "pointer": "/packages/0/entries/ao.sm.c0139",
+      "status": "PROVISIONAL"
+    },
+    {
+      "id": "AO.SM.C0140",
+      "pt": "Assim os temos para o Senhor.",
+      "path": "review/i18n/006l/pt-reader-package-review.json",
+      "pointer": "/packages/0/entries/ao.sm.c0140",
+      "status": "PROVISIONAL"
+    },
+    {
+      "id": "AO.SM.C0141",
+      "pt": "Demos graças ao Senhor,",
+      "path": "review/i18n/006l/pt-reader-package-review.json",
+      "pointer": "/packages/0/entries/ao.sm.c0141",
+      "status": "PROVISIONAL"
+    },
+    {
+      "id": "AO.SM.C0142",
+      "pt": "Nosso Deus.",
+      "path": "review/i18n/006l/pt-reader-package-review.json",
+      "pointer": "/packages/0/entries/ao.sm.c0142",
+      "status": "PROVISIONAL"
+    },
+    {
+      "id": "AO.SM.C0143",
+      "pt": "Assim é digno e justo.",
+      "path": "review/i18n/006l/pt-reader-package-review.json",
+      "pointer": "/packages/0/entries/ao.sm.c0143",
+      "status": "PROVISIONAL"
+    },
+    {
+      "id": "AO.SM.C0145",
+      "pt": "Santo, Santo, Santo, Senhor Deus do Universo.",
+      "path": "review/i18n/006l/pt-reader-package-review.json",
+      "pointer": "/packages/0/entries/ao.sm.c0145",
+      "status": "PROVISIONAL"
+    },
+    {
+      "id": "AO.SM.C0146",
+      "pt": "O céu e a terra proclamam a vossa glória.",
+      "path": "review/i18n/006l/pt-reader-package-review.json",
+      "pointer": "/packages/0/entries/ao.sm.c0146",
+      "status": "PROVISIONAL"
+    },
+    {
+      "id": "AO.SM.C0147",
+      "pt": "Hossana nas alturas.",
+      "path": "review/i18n/006l/pt-reader-package-review.json",
+      "pointer": "/packages/0/entries/ao.sm.c0147",
+      "status": "PROVISIONAL"
+    },
+    {
+      "id": "AO.SM.C0148",
+      "pt": "Bendito o que vem em nome do Senhor.",
+      "path": "review/i18n/006l/pt-reader-package-review.json",
+      "pointer": "/packages/0/entries/ao.sm.c0148",
+      "status": "PROVISIONAL"
+    },
+    {
+      "id": "AO.SM.C0149",
+      "pt": "Hosana nas alturas.",
+      "path": "review/i18n/006l/pt-reader-package-review.json",
+      "pointer": "/packages/0/entries/ao.sm.c0149",
+      "status": "PROVISIONAL"
+    },
+    {
+      "id": "AO.SM.C0168",
+      "pt": "O qual, na véspera da sua paixão tomou o pão nas suas santas e veneráveis mãos:",
+      "path": "review/i18n/006l/pt-reader-package-review.json",
+      "pointer": "/packages/0/entries/ao.sm.c0168",
+      "status": "PROVISIONAL"
+    },
+    {
+      "id": "AO.SM.C0169",
+      "pt": "e, erguendo os olhos ao céu, a Vós, Deus seu Pai omnipotente,",
+      "path": "review/i18n/006l/pt-reader-package-review.json",
+      "pointer": "/packages/0/entries/ao.sm.c0169",
+      "status": "PROVISIONAL"
+    },
+    {
+      "id": "AO.SM.C0170",
+      "pt": "e dando-Vos graças,",
+      "path": "review/i18n/006l/pt-reader-package-review.json",
+      "pointer": "/packages/0/entries/ao.sm.c0170",
+      "status": "PROVISIONAL"
+    },
+    {
+      "id": "AO.SM.C0171",
+      "pt": "+ abençoou-o,",
+      "path": "review/i18n/006l/pt-reader-package-review.json",
+      "pointer": "/packages/0/entries/ao.sm.c0171",
+      "status": "PROVISIONAL"
+    },
+    {
+      "id": "AO.SM.C0172",
+      "pt": "partiu-o e deu-o aos seus discípulos, dizendo: Tomai todos e comei:",
+      "path": "review/i18n/006l/pt-reader-package-review.json",
+      "pointer": "/packages/0/entries/ao.sm.c0172",
+      "status": "PROVISIONAL"
+    },
+    {
+      "id": "AO.SM.C0173",
+      "pt": "POIS ISTO É O MEU CORPO.",
+      "path": "review/i18n/006l/pt-reader-package-review.json",
+      "pointer": "/packages/0/entries/ao.sm.c0173",
+      "status": "PROVISIONAL"
+    },
+    {
+      "id": "AO.SM.C0175",
+      "pt": "Do mesmo modo, Jesus, após a Ceia, tomou nas suas santas e veneráveis mãos este precioso Cálice,",
+      "path": "review/i18n/006l/pt-reader-package-review.json",
+      "pointer": "/packages/0/entries/ao.sm.c0175",
+      "status": "PROVISIONAL"
+    },
+    {
+      "id": "AO.SM.C0176",
+      "pt": "e, novamente, dando-Vos graças,",
+      "path": "review/i18n/006l/pt-reader-package-review.json",
+      "pointer": "/packages/0/entries/ao.sm.c0176",
+      "status": "PROVISIONAL"
+    },
+    {
+      "id": "AO.SM.C0177",
+      "pt": "abençoou-o +",
+      "path": "review/i18n/006l/pt-reader-package-review.json",
+      "pointer": "/packages/0/entries/ao.sm.c0177",
+      "status": "PROVISIONAL"
+    },
+    {
+      "id": "AO.SM.C0178",
+      "pt": "e deu-o aos seus discípulos dizendo: Tomai e bebei dele todos,",
+      "path": "review/i18n/006l/pt-reader-package-review.json",
+      "pointer": "/packages/0/entries/ao.sm.c0178",
+      "status": "PROVISIONAL"
+    },
+    {
+      "id": "AO.SM.C0179",
+      "pt": "POIS ISTO É O CÁLICE DO MEU SANGUE DO NOVO E ETERNO TESTAMENTO, MISTÉRIO DA FÉ, QUE SERÁ DERRAMADO POR VÓS E POR MUITOS, PARA REMISSÃO DOS PECADOS.",
+      "path": "review/i18n/006l/pt-reader-package-review.json",
+      "pointer": "/packages/0/entries/ao.sm.c0179",
+      "status": "PROVISIONAL"
+    },
+    {
+      "id": "AO.SM.C0180",
+      "pt": "Todas as vezes que fizerdes isto, fazei-o em memória de mim.",
+      "path": "review/i18n/006l/pt-reader-package-review.json",
+      "pointer": "/packages/0/entries/ao.sm.c0180",
+      "status": "PROVISIONAL"
+    },
+    {
+      "id": "AO.SM.C0182",
+      "pt": "Por este motivo, Senhor, nós, vossos servos, e o vosso povo santo, lembrando-nos da bem-aventurada Paixão do mesmo Cristo, vosso Filho e Senhor nosso, assim como também da sua Ressurreição dos mortos e da sua gloriosa Ascensão aos céus,",
+      "path": "review/i18n/006l/pt-reader-package-review.json",
+      "pointer": "/packages/0/entries/ao.sm.c0182",
+      "status": "PROVISIONAL"
+    },
+    {
+      "id": "AO.SM.C0183",
+      "pt": "oferecemos à vossa divina majestade os mesmos dons que nos foram dados:",
+      "path": "review/i18n/006l/pt-reader-package-review.json",
+      "pointer": "/packages/0/entries/ao.sm.c0183",
+      "status": "PROVISIONAL"
+    },
+    {
+      "id": "AO.SM.C0184",
+      "pt": "a Hóstia + pura, a Hóstia + santa, a Hóstia + imaculada,",
+      "path": "review/i18n/006l/pt-reader-package-review.json",
+      "pointer": "/packages/0/entries/ao.sm.c0184",
+      "status": "PROVISIONAL"
+    },
+    {
+      "id": "AO.SM.C0185",
+      "pt": "o Pão + santo da vida eterna e o Cálice + da salvação perpétua.",
+      "path": "review/i18n/006l/pt-reader-package-review.json",
+      "pointer": "/packages/0/entries/ao.sm.c0185",
+      "status": "PROVISIONAL"
+    },
+    {
+      "id": "AO.SM.C0186",
+      "pt": "Sobre estas ofertas dignai-Vos lançar um olhar propício e benévolo e aceitá-las, como Vos dignastes receber os dons do justo Abel, vosso servo, o sacrifício do nosso Patriarca Abraão e o que Vos ofereceu o Sumo sacerdote Melquisedeque, pois este é um sacrifício santo, uma hóstia imaculada.",
+      "path": "review/i18n/006l/pt-reader-package-review.json",
+      "pointer": "/packages/0/entries/ao.sm.c0186",
+      "status": "PROVISIONAL"
+    },
+    {
+      "id": "AO.SM.C0187",
+      "pt": "Humildemente Vos rogamos, ó Deus omnipotente, ordeneis que estas ofertas sejam apresentadas no altar sublime pelas mãos do vosso Santo Anjo, na presença da vossa divina majestade,",
+      "path": "review/i18n/006l/pt-reader-package-review.json",
+      "pointer": "/packages/0/entries/ao.sm.c0187",
+      "status": "PROVISIONAL"
+    },
+    {
+      "id": "AO.SM.C0190",
+      "pt": "sejam repletos de todas as bênçãos do céu e de todas as graças.",
+      "path": "review/i18n/006l/pt-reader-package-review.json",
+      "pointer": "/packages/0/entries/ao.sm.c0190",
+      "status": "PROVISIONAL"
+    },
+    {
+      "id": "AO.SM.C0191",
+      "pt": "Pelo mesmo Cristo, Nosso Senhor. Amém.",
+      "path": "review/i18n/006l/pt-reader-package-review.json",
+      "pointer": "/packages/0/entries/ao.sm.c0191",
+      "status": "PROVISIONAL"
+    },
+    {
+      "id": "AO.SM.C0196",
+      "pt": "E também a nós, pecadores,",
+      "path": "review/i18n/006l/pt-reader-package-review.json",
+      "pointer": "/packages/0/entries/ao.sm.c0196",
+      "status": "PROVISIONAL"
+    },
+    {
+      "id": "AO.SM.C0197",
+      "pt": "vossos servos, que esperamos na grandeza das vossas misericórdias, dignai-Vos conceder-nos alguma parte na vossa herança e sociedade com vossos Santos Apóstolos e Mártires: João, Estêvão, Matias, Barnabé, Inácio, Alexandre, Marcelino, Pedro, Felicidade, Perpétua, Águeda, Luzia, Inês, Cecília, Anastácia e com todos os Santos, em cuja companhia, Vos pedimos, nos recebais, não em consideração dos nossos merecimentos, mas segundo a liberalidade da vossa misericórdia.",
+      "path": "review/i18n/006l/pt-reader-package-review.json",
+      "pointer": "/packages/0/entries/ao.sm.c0197",
+      "status": "PROVISIONAL"
+    },
+    {
+      "id": "AO.SM.C0198",
+      "pt": "Por Cristo, Nosso Senhor.",
+      "path": "review/i18n/006l/pt-reader-package-review.json",
+      "pointer": "/packages/0/entries/ao.sm.c0198",
+      "status": "PROVISIONAL"
+    },
+    {
+      "id": "AO.SM.C0199",
+      "pt": "Por quem, Senhor, sempre criais estes bens",
+      "path": "review/i18n/006l/pt-reader-package-review.json",
+      "pointer": "/packages/0/entries/ao.sm.c0199",
+      "status": "PROVISIONAL"
+    },
+    {
+      "id": "AO.SM.C0200",
+      "pt": "e os + santificais, + vivificais, + abençoais e no-los concedeis.",
+      "path": "review/i18n/006l/pt-reader-package-review.json",
+      "pointer": "/packages/0/entries/ao.sm.c0200",
+      "status": "PROVISIONAL"
+    },
+    {
+      "id": "AO.SM.C0202",
+      "pt": "Por Ele +, com Ele + e n’Ele +,",
+      "path": "review/i18n/006l/pt-reader-package-review.json",
+      "pointer": "/packages/0/entries/ao.sm.c0202",
+      "status": "PROVISIONAL"
+    },
+    {
+      "id": "AO.SM.C0203",
+      "pt": "a Vós, ó Deus Pai todo-poderoso +, na unidade do Espírito + Santo",
+      "path": "review/i18n/006l/pt-reader-package-review.json",
+      "pointer": "/packages/0/entries/ao.sm.c0203",
+      "status": "PROVISIONAL"
+    },
+    {
+      "id": "AO.SM.C0204",
+      "pt": "pertence, e Vos é dada, toda a honra e glória.",
+      "path": "review/i18n/006l/pt-reader-package-review.json",
+      "pointer": "/packages/0/entries/ao.sm.c0204",
+      "status": "PROVISIONAL"
+    },
+    {
+      "id": "AO.SM.C0206",
+      "pt": "Por todos os séculos dos séculos.",
+      "path": "review/i18n/006l/pt-reader-package-review.json",
+      "pointer": "/packages/0/entries/ao.sm.c0206",
+      "status": "PROVISIONAL"
+    },
+    {
+      "id": "AO.SM.C0207",
+      "pt": "Amém.",
+      "path": "review/i18n/006l/pt-reader-package-review.json",
+      "pointer": "/packages/0/entries/ao.sm.c0207",
+      "status": "PROVISIONAL"
+    },
+    {
+      "id": "AO.SM.C0208",
+      "pt": "Oremos. Instruídos com os salutares preceitos do Salvador e dirigidos pelos seus divinos ensinamentos, ousamos dizer:",
+      "path": "review/i18n/006l/pt-reader-package-review.json",
+      "pointer": "/packages/0/entries/ao.sm.c0208",
+      "status": "PROVISIONAL"
+    },
+    {
+      "id": "AO.SM.C0209",
+      "pt": "Pai nosso que estais nos céus; santificado seja o vosso nome; venha a nós o vosso reino; seja feita a vossa vontade, assim na terra como no céu. O pão nosso de cada dia nos dai hoje; perdoai-nos as nossas dívidas, assim como nós perdoamos aos nossos devedores e não nos deixeis cair em tentação:",
+      "path": "review/i18n/006l/pt-reader-package-review.json",
+      "pointer": "/packages/0/entries/ao.sm.c0209",
+      "status": "PROVISIONAL"
+    },
+    {
+      "id": "AO.SM.C0210",
+      "pt": "Mas livrai-nos do mal.",
+      "path": "review/i18n/006l/pt-reader-package-review.json",
+      "pointer": "/packages/0/entries/ao.sm.c0210",
+      "status": "PROVISIONAL"
+    },
+    {
+      "id": "AO.SM.C0211",
+      "pt": "Amém.",
+      "path": "review/i18n/006l/pt-reader-package-review.json",
+      "pointer": "/packages/0/entries/ao.sm.c0211",
+      "status": "PROVISIONAL"
+    },
+    {
+      "id": "AO.SM.C0217",
+      "pt": "Por todos os séculos dos séculos.",
+      "path": "review/i18n/006l/pt-reader-package-review.json",
+      "pointer": "/packages/0/entries/ao.sm.c0217",
+      "status": "PROVISIONAL"
+    },
+    {
+      "id": "AO.SM.C0218",
+      "pt": "Amém.",
+      "path": "review/i18n/006l/pt-reader-package-review.json",
+      "pointer": "/packages/0/entries/ao.sm.c0218",
+      "status": "PROVISIONAL"
+    },
+    {
+      "id": "AO.SM.C0219",
+      "pt": "Que a paz + do Senhor esteja + sempre + convosco.",
+      "path": "review/i18n/006l/pt-reader-package-review.json",
+      "pointer": "/packages/0/entries/ao.sm.c0219",
+      "status": "PROVISIONAL"
+    },
+    {
+      "id": "AO.SM.C0220",
+      "pt": "E com o teu espírito",
+      "path": "review/i18n/006l/pt-reader-package-review.json",
+      "pointer": "/packages/0/entries/ao.sm.c0220",
+      "status": "PROVISIONAL"
+    },
+    {
+      "id": "AO.SM.C0221",
+      "pt": "Que esta mistura e esta consagração do Corpo e do Sangue de Nosso Senhor Jesus Cristo sejam penhor de vida eterna para nós que a receberemos. Amém.",
+      "path": "review/i18n/006l/pt-reader-package-review.json",
+      "pointer": "/packages/0/entries/ao.sm.c0221",
+      "status": "PROVISIONAL"
+    },
+    {
+      "id": "AO.SM.C0222",
+      "pt": "Cordeiro de Deus, que tirais o pecado do mundo, tende piedade de nós.",
+      "path": "review/i18n/006l/pt-reader-package-review.json",
+      "pointer": "/packages/0/entries/ao.sm.c0222",
+      "status": "PROVISIONAL"
+    },
+    {
+      "id": "AO.SM.C0223",
+      "pt": "Cordeiro de Deus, que tirais o pecado do mundo, tende piedade de nós.",
+      "path": "review/i18n/006l/pt-reader-package-review.json",
+      "pointer": "/packages/0/entries/ao.sm.c0223",
+      "status": "PROVISIONAL"
+    },
+    {
+      "id": "AO.SM.C0224",
+      "pt": "Cordeiro de Deus, que tirais o pecado do mundo, dai-nos a paz.",
+      "path": "review/i18n/006l/pt-reader-package-review.json",
+      "pointer": "/packages/0/entries/ao.sm.c0224",
+      "status": "PROVISIONAL"
+    },
+    {
+      "id": "AO.SM.C0226",
+      "pt": "Senhor Jesus Cristo, Filho do Deus vivo, que, por vontade do Pai, cooperando o Espírito Santo, pela vossa morte destes a vida ao mundo: livrai-nos de todos os males por este vosso sacrossanto Corpo e Sangue. Permiti que cumpra sempre os vossos preceitos e nunca me afaste de Vós, que sendo Deus, viveis e reinais com o mesmo Deus Pai e Espírito Santo por todos os séculos dos séculos. Amém.",
+      "path": "review/i18n/006l/pt-reader-package-review.json",
+      "pointer": "/packages/0/entries/ao.sm.c0226",
+      "status": "PROVISIONAL"
+    },
+    {
+      "id": "AO.SM.C0227",
+      "pt": "Senhor Jesus Cristo, que este vosso Corpo, que eu, ainda que indigno, vou receber, não seja para o meu juízo e condenação, mas que, pela vossa misericórdia, sirva à minha alma e ao meu corpo de defesa e de remédio salutar: Vós que, sendo Deus, viveis e reinais com Deus Pai na unidade do Espírito Santo por todos os séculos dos séculos. Amém.",
+      "path": "review/i18n/006l/pt-reader-package-review.json",
+      "pointer": "/packages/0/entries/ao.sm.c0227",
+      "status": "PROVISIONAL"
+    },
+    {
+      "id": "AO.SM.C0228",
+      "pt": "Tomarei o Pão do céu e invocarei o nome do Senhor.",
+      "path": "review/i18n/006l/pt-reader-package-review.json",
+      "pointer": "/packages/0/entries/ao.sm.c0228",
+      "status": "PROVISIONAL"
+    },
+    {
+      "id": "AO.SM.C0229",
+      "pt": "Senhor, eu não sou digno que entreis na minha morada, mas dizei uma só palavra e a minha alma será salva.",
+      "path": "review/i18n/006l/pt-reader-package-review.json",
+      "pointer": "/packages/0/entries/ao.sm.c0229",
+      "status": "PROVISIONAL"
+    },
+    {
+      "id": "AO.SM.C0230",
+      "pt": "Senhor, eu não sou digno que entreis na minha morada, mas dizei uma só palavra e a minha alma será salva.",
+      "path": "review/i18n/006l/pt-reader-package-review.json",
+      "pointer": "/packages/0/entries/ao.sm.c0230",
+      "status": "PROVISIONAL"
+    },
+    {
+      "id": "AO.SM.C0231",
+      "pt": "Senhor, eu não sou digno que entreis na minha morada, mas dizei uma só palavra e a minha alma será salva.",
+      "path": "review/i18n/006l/pt-reader-package-review.json",
+      "pointer": "/packages/0/entries/ao.sm.c0231",
+      "status": "PROVISIONAL"
+    },
+    {
+      "id": "AO.SM.C0232",
+      "pt": "Que o Corpo de Nosso Senhor Jesus Cristo guarde a minha alma para a vida eterna. Amém.",
+      "path": "review/i18n/006l/pt-reader-package-review.json",
+      "pointer": "/packages/0/entries/ao.sm.c0232",
+      "status": "PROVISIONAL"
+    },
+    {
+      "id": "AO.SM.C0233",
+      "pt": "Como retribuirei ao Senhor os bens que Ele se dignou dispensar-me? Tomarei o Cálice da salvação e invocarei o nome do Senhor, louvando-O, e ficarei livre dos meus inimigos.",
+      "path": "review/i18n/006l/pt-reader-package-review.json",
+      "pointer": "/packages/0/entries/ao.sm.c0233",
+      "status": "PROVISIONAL"
+    },
+    {
+      "id": "AO.SM.C0234",
+      "pt": "Que o Sangue de Nosso Senhor Jesus Cristo guarde a minha alma para a vida eterna. Amém.",
+      "path": "review/i18n/006l/pt-reader-package-review.json",
+      "pointer": "/packages/0/entries/ao.sm.c0234",
+      "status": "PROVISIONAL"
+    },
+    {
+      "id": "AO.SM.C0242",
+      "pt": "Eis o Cordeiro de Deus; eis Aquele que tira os pecados do mundo.",
+      "path": "review/i18n/006l/pt-reader-package-review.json",
+      "pointer": "/packages/0/entries/ao.sm.c0242",
+      "status": "PROVISIONAL"
+    },
+    {
+      "id": "AO.SM.C0243",
+      "pt": "Senhor, eu não sou digno que entreis na minha morada, mas dizei uma só palavra e a minha alma será salva.",
+      "path": "review/i18n/006l/pt-reader-package-review.json",
+      "pointer": "/packages/0/entries/ao.sm.c0243",
+      "status": "PROVISIONAL"
+    },
+    {
+      "id": "AO.SM.C0244",
+      "pt": "Senhor, eu não sou digno que entreis na minha morada, mas dizei uma só palavra e a minha alma será salva.",
+      "path": "review/i18n/006l/pt-reader-package-review.json",
+      "pointer": "/packages/0/entries/ao.sm.c0244",
+      "status": "PROVISIONAL"
+    },
+    {
+      "id": "AO.SM.C0245",
+      "pt": "Senhor, eu não sou digno que entreis na minha morada, mas dizei uma só palavra e a minha alma será salva.",
+      "path": "review/i18n/006l/pt-reader-package-review.json",
+      "pointer": "/packages/0/entries/ao.sm.c0245",
+      "status": "PROVISIONAL"
+    },
+    {
+      "id": "AO.SM.C0246",
+      "pt": "Que o Corpo de Nosso Senhor Jesus Cristo guarde a tua alma para a vida eterna. Amen.",
+      "path": "review/i18n/006l/pt-reader-package-review.json",
+      "pointer": "/packages/0/entries/ao.sm.c0246",
+      "status": "PROVISIONAL"
+    },
+    {
+      "id": "AO.SM.C0247",
+      "pt": "Que conservemos com pureza de coração, Senhor, o que a boca acaba de receber; e que esta dádiva temporal se torne para nós remédio sempiterno.",
+      "path": "review/i18n/006l/pt-reader-package-review.json",
+      "pointer": "/packages/0/entries/ao.sm.c0247",
+      "status": "PROVISIONAL"
+    },
+    {
+      "id": "AO.SM.C0248",
+      "pt": "Senhor, que o vosso Corpo, que recebi, e o vosso sangue, que bebi, se unam intimamente às minhas entranhas; dignai-Vos permitir, Senhor, que não fique em mim mancha alguma de pecado, agora que estou confortado com sacramentos tão puros e santos: Vós, que viveis e reinais em todos os séculos. Amém.",
+      "path": "review/i18n/006l/pt-reader-package-review.json",
+      "pointer": "/packages/0/entries/ao.sm.c0248",
+      "status": "PROVISIONAL"
+    },
+    {
+      "id": "AO.SM.C0251",
+      "pt": "O Senhor esteja convosco.",
+      "path": "review/i18n/006l/pt-reader-package-review.json",
+      "pointer": "/packages/0/entries/ao.sm.c0251",
+      "status": "PROVISIONAL"
+    },
+    {
+      "id": "AO.SM.C0252",
+      "pt": "E com o teu espírito",
+      "path": "review/i18n/006l/pt-reader-package-review.json",
+      "pointer": "/packages/0/entries/ao.sm.c0252",
+      "status": "PROVISIONAL"
+    },
+    {
+      "id": "AO.SM.C0257",
+      "pt": "O Senhor esteja convosco.",
+      "path": "review/i18n/006l/pt-reader-package-review.json",
+      "pointer": "/packages/0/entries/ao.sm.c0257",
+      "status": "PROVISIONAL"
+    },
+    {
+      "id": "AO.SM.C0258",
+      "pt": "E com o teu espírito",
+      "path": "review/i18n/006l/pt-reader-package-review.json",
+      "pointer": "/packages/0/entries/ao.sm.c0258",
+      "status": "PROVISIONAL"
+    },
+    {
+      "id": "AO.SM.C0261",
+      "pt": "Santíssima Trindade, seja-Vos agradável a homenagem da minha escravidão, a fim de que este sacrifício, que, ainda indignamente, ofereci à vossa divina majestade, seja aceite por Vós, e, pela vossa misericórdia, se torne propiciatório para mim e para todos aqueles por quem o ofereci. Por Cristo, Nosso Senhor. Amém.",
+      "path": "review/i18n/006l/pt-reader-package-review.json",
+      "pointer": "/packages/0/entries/ao.sm.c0261",
+      "status": "PROVISIONAL"
+    },
+    {
+      "id": "AO.SM.C0264",
+      "pt": "Que desça sobre vós a bênção do omnipotente Deus:",
+      "path": "review/i18n/006l/pt-reader-package-review.json",
+      "pointer": "/packages/0/entries/ao.sm.c0264",
+      "status": "PROVISIONAL"
+    },
+    {
+      "id": "AO.SM.C0265",
+      "pt": "Pai, Filho, + e Espírito Santo.",
+      "path": "review/i18n/006l/pt-reader-package-review.json",
+      "pointer": "/packages/0/entries/ao.sm.c0265",
+      "status": "PROVISIONAL"
+    },
+    {
+      "id": "AO.SM.C0266",
+      "pt": "Amém.",
+      "path": "review/i18n/006l/pt-reader-package-review.json",
+      "pointer": "/packages/0/entries/ao.sm.c0266",
+      "status": "PROVISIONAL"
+    },
+    {
+      "id": "AO.SM.C0267",
+      "pt": "O Senhor esteja convosco.",
+      "path": "review/i18n/006l/pt-reader-package-review.json",
+      "pointer": "/packages/0/entries/ao.sm.c0267",
+      "status": "PROVISIONAL"
+    },
+    {
+      "id": "AO.SM.C0268",
+      "pt": "E com o teu espírito",
+      "path": "review/i18n/006l/pt-reader-package-review.json",
+      "pointer": "/packages/0/entries/ao.sm.c0268",
+      "status": "PROVISIONAL"
+    },
+    {
+      "id": "AO.SM.C0269",
+      "pt": "Princípio ++ do santo Evangelho segundo S. João.",
+      "path": "review/i18n/006l/pt-reader-package-review.json",
+      "pointer": "/packages/0/entries/ao.sm.c0269",
+      "status": "PROVISIONAL"
+    },
+    {
+      "id": "AO.SM.C0271",
+      "pt": "No princípio era o Verbo, e o Verbo estava com Deus, e o Verbo era Deus. Ele estava no princípio em Deus. Todas as coisas foram feitas por Ele, e sem Ele nada se fez do que foi feito. N’Ele estava a vida, e a vida era a luz dos homens. E a luz resplandece nas trevas, e as trevas não a receberam.",
+      "path": "review/i18n/006l/pt-reader-package-review.json",
+      "pointer": "/packages/0/entries/ao.sm.c0271",
+      "status": "PROVISIONAL"
+    }
+  ],
+  "devotions": [
+    {
+      "id": "rosary.sign",
+      "pt": "v. Em nome do Pai, + e do Filho, e do Espírito Santo. Amém.",
+      "path": "review/i18n/006l/pt-reader-package-review.json",
+      "pointer": "/packages/1/entries/rosary.sign",
+      "status": "PROVISIONAL"
+    },
+    {
+      "id": "rosary.pater",
+      "pt": "v. Pai Nosso, que estais nos céus, santificado seja o vosso Nome, venha a nós o vosso Reino; seja feita a vossa vontade assim na terra como no Céu. O pão nosso de cada dia nos dai hoje; perdoai-nos as nossas dívidas, assim como nós perdoamos aos nossos devedores; e não nos deixeis cair em tentação; mas livrai-nos do mal. Amém.",
+      "path": "review/i18n/006l/pt-reader-package-review.json",
+      "pointer": "/packages/1/entries/rosary.pater",
+      "status": "PROVISIONAL"
+    },
+    {
+      "id": "rosary.ave",
+      "pt": "v. Ave, Maria, Cheia de graça, o Senhor é convosco; bendita sois Vós entre as mulheres, e bendito é o fruto do vosso ventre, Jesus. Santa Maria, Mãe de Deus, rogai por nós, pecadores, agora e na hora da nossa morte. Amém.",
+      "path": "review/i18n/006l/pt-reader-package-review.json",
+      "pointer": "/packages/1/entries/rosary.ave",
+      "status": "PROVISIONAL"
+    },
+    {
+      "id": "rosary.credo",
+      "pt": "v. Creio em Deus, Pai todo-poderoso, Criador do Céu e da Terra; e em Jesus Cristo, seu único Filho, Nosso Senhor, que foi concebido pelo poder do Espírito Santo; nasceu da Virgem Maria; padeceu sob Pôncio Pilatos, foi crucificado, morto e sepultado; desceu à mansão dos mortos; ressuscitou ao terceiro dia; subiu aos Céus, onde está sentado à direita de Deus Pai todo-poderoso, de onde há-de vir a julgar os vivos e os mortos. Creio no Espírito Santo, na santa Igreja Católica; na comunhão dos Santos; na remissão dos pecados; na ressurreição da carne; na vida eterna. Amém.",
+      "path": "review/i18n/006l/pt-reader-package-review.json",
+      "pointer": "/packages/1/entries/rosary.credo",
+      "status": "PROVISIONAL"
+    },
+    {
+      "id": "rosary.gloria",
+      "pt": "V. Glória ao Pai, e ao Filho, * e ao Espírito Santo.\nR. Como era no princípio, agora e sempre, * e por todos os séculos dos séculos. Amém.",
+      "path": "review/i18n/006l/pt-reader-package-review.json",
+      "pointer": "/packages/1/entries/rosary.gloria",
+      "status": "PROVISIONAL"
+    },
+    {
+      "id": "rosary.salve",
+      "pt": "v. Salve Rainha, Mãe de misericórdia,\nvida, doçura, esperança nossa, salve!\nA vós bradamos, os degredados filhos de Eva;\na vós suspiramos, gemendo e chorando\nneste vale de lágrimas.\nEia, pois, advogada nossa,\nesses vossos olhos misericordiosos a nós volvei;\ne depois deste desterro nos mostrai Jesus,\nbendito fruto do vosso ventre;\nó clemente, ó piedosa, ó doce sempre Virgem Maria.",
+      "path": "review/i18n/006l/pt-reader-package-review.json",
+      "pointer": "/packages/1/entries/rosary.salve",
+      "status": "PROVISIONAL"
+    },
+    {
+      "id": "rosary.salvevr",
+      "pt": "V. Rogai por nós, santa Mãe de Deus.\nR. Para que sejamos dignos das promessas de Cristo.",
+      "path": "review/i18n/006l/pt-reader-package-review.json",
+      "pointer": "/packages/1/entries/rosary.salvevr",
+      "status": "PROVISIONAL"
+    },
+    {
+      "id": "angelus.announcement",
+      "pt": "V. O anjo do Senhor anunciou a Maria.\nR. E ela concebeu do Espírito Santo.",
+      "path": "review/i18n/006l/pt-reader-package-review.json",
+      "pointer": "/packages/1/entries/angelus.announcement",
+      "status": "PROVISIONAL"
+    },
+    {
+      "id": "angelus.ave",
+      "pt": "v. Ave, Maria, Cheia de graça, o Senhor é convosco; bendita sois Vós entre as mulheres, e bendito é o fruto do vosso ventre, Jesus. Santa Maria, Mãe de Deus, rogai por nós, pecadores, agora e na hora da nossa morte. Amém.",
+      "path": "review/i18n/006l/pt-reader-package-review.json",
+      "pointer": "/packages/1/entries/angelus.ave",
+      "status": "PROVISIONAL"
+    },
+    {
+      "id": "angelus.intercession",
+      "pt": "V. Rogai por nós, santa Mãe de Deus.\nR. Para que sejamos dignos das promessas de Cristo.",
+      "path": "review/i18n/006l/pt-reader-package-review.json",
+      "pointer": "/packages/1/entries/angelus.intercession",
+      "status": "PROVISIONAL"
+    },
+    {
+      "id": "angelus.oremus",
+      "pt": "v. Oremos.",
+      "path": "review/i18n/006l/pt-reader-package-review.json",
+      "pointer": "/packages/1/entries/angelus.oremus",
+      "status": "PROVISIONAL"
+    },
+    {
+      "id": "angelus.collect",
+      "pt": "v. Infundi, Senhor, Vos pedimos, a vossa graça em nossas almas, para que nós, que pela anunciação do Anjo conhecemos a encarnação de Cristo, vosso Filho, pela sua paixão e cruz sejamos conduzidos à glória da ressurreição. Pelo mesmo Cristo Nosso Senhor. Amém.",
+      "path": "review/i18n/006l/pt-reader-package-review.json",
+      "pointer": "/packages/1/entries/angelus.collect",
+      "status": "PROVISIONAL"
+    },
+    {
+      "id": "angelus.gloria",
+      "pt": "V. Glória ao Pai, e ao Filho, * e ao Espírito Santo.\nR. Como era no princípio, agora e sempre, * e por todos os séculos dos séculos. Amém.",
+      "path": "review/i18n/006l/pt-reader-package-review.json",
+      "pointer": "/packages/1/entries/angelus.gloria",
+      "status": "PROVISIONAL"
+    },
+    {
+      "id": "angelus.fidelium",
+      "pt": "V. E que as almas dos fiéis, pela misericórdia de Deus, descansem em paz.\nR. Amém.",
+      "path": "review/i18n/006l/pt-reader-package-review.json",
+      "pointer": "/packages/1/entries/angelus.fidelium",
+      "status": "PROVISIONAL"
+    },
+    {
+      "id": "regina.antiphon",
+      "pt": "v. Rainha do céu, alegrai-vos, aleluia,\nPorque Aquele que merecestes trazer em vosso seio, aleluia,\nRessuscitou, como disse, aleluia,\nRogai a Deus por nós, aleluia.",
+      "path": "review/i18n/006l/pt-reader-package-review.json",
+      "pointer": "/packages/1/entries/regina.antiphon",
+      "status": "PROVISIONAL"
+    },
+    {
+      "id": "regina.gaude",
+      "pt": "V. Alegrai-vos e exultai, ó Virgem Maria, aleluia.\nR. Porque o Senhor ressuscitou verdadeiramente, aleluia.",
+      "path": "review/i18n/006l/pt-reader-package-review.json",
+      "pointer": "/packages/1/entries/regina.gaude",
+      "status": "PROVISIONAL"
+    },
+    {
+      "id": "regina.oremus",
+      "pt": "v. Oremos.",
+      "path": "review/i18n/006l/pt-reader-package-review.json",
+      "pointer": "/packages/1/entries/regina.oremus",
+      "status": "PROVISIONAL"
+    },
+    {
+      "id": "regina.collect",
+      "pt": "v. Ó Deus, que Vos dignastes alegrar o mundo pela ressurreição do vosso Filho, Nosso Senhor Jesus Cristo, concedei-nos, Vos pedimos, que, por sua Mãe, a Virgem Maria, alcancemos as alegrias da vida eterna. Pelo mesmo Cristo Nosso Senhor. Amém.",
+      "path": "review/i18n/006l/pt-reader-package-review.json",
+      "pointer": "/packages/1/entries/regina.collect",
+      "status": "PROVISIONAL"
+    }
+  ],
+  "titles": [
+    {
+      "id": "tempora:Adv1-0:1:v",
+      "pt": "I Domingo do Advento",
+      "path": "review/i18n/006m/pt-calendar-editorial.json",
+      "pointer": "/entries/0"
+    },
+    {
+      "id": "tempora:Adv1-1:3:v",
+      "pt": "Segunda-feira da I semana do Advento",
+      "path": "review/i18n/006m/pt-calendar-editorial.json",
+      "pointer": "/entries/1"
+    },
+    {
+      "id": "tempora:Adv1-2:3:v",
+      "pt": "Terça-feira da I semana do Advento",
+      "path": "review/i18n/006m/pt-calendar-editorial.json",
+      "pointer": "/entries/2"
+    },
+    {
+      "id": "tempora:Adv1-3:3:v",
+      "pt": "Quarta-feira da I semana do Advento",
+      "path": "review/i18n/006m/pt-calendar-editorial.json",
+      "pointer": "/entries/3"
+    },
+    {
+      "id": "tempora:Adv1-4:3:v",
+      "pt": "Quinta-feira da I semana do Advento",
+      "path": "review/i18n/006m/pt-calendar-editorial.json",
+      "pointer": "/entries/4"
+    },
+    {
+      "id": "commemoration:12-04-barbara:4:r|Sancti/12-04pl",
+      "pt": "Santa Bárbara, virgem e mártir",
+      "path": "review/i18n/006m/pt-calendar-editorial.json",
+      "pointer": "/entries/5"
+    },
+    {
+      "id": "tempora:Adv1-5:3:v",
+      "pt": "Sexta-feira da I semana do Advento",
+      "path": "review/i18n/006m/pt-calendar-editorial.json",
+      "pointer": "/entries/6"
+    },
+    {
+      "id": "tempora:Adv1-6:3:v",
+      "pt": "Sábado da I semana do Advento",
+      "path": "review/i18n/006m/pt-calendar-editorial.json",
+      "pointer": "/entries/7"
+    },
+    {
+      "id": "tempora:Adv2-0:1:v",
+      "pt": "II Domingo do Advento",
+      "path": "review/i18n/006m/pt-calendar-editorial.json",
+      "pointer": "/entries/8"
+    },
+    {
+      "id": "sancti:12-08:1:w",
+      "pt": "Imaculada Conceição da Bem-aventurada Virgem Maria",
+      "path": "review/i18n/006m/pt-calendar-editorial.json",
+      "pointer": "/entries/9"
+    },
+    {
+      "id": "tempora:Adv2-1:3:v",
+      "pt": "Segunda-feira da II semana do Advento",
+      "path": "review/i18n/006m/pt-calendar-editorial.json",
+      "pointer": "/entries/10"
+    },
+    {
+      "id": "tempora:Adv2-2:3:v",
+      "pt": "Terça-feira da II semana do Advento",
+      "path": "review/i18n/006m/pt-calendar-editorial.json",
+      "pointer": "/entries/11"
+    },
+    {
+      "id": "tempora:Adv2-3:3:v",
+      "pt": "Quarta-feira da II semana do Advento",
+      "path": "review/i18n/006m/pt-calendar-editorial.json",
+      "pointer": "/entries/12"
+    },
+    {
+      "id": "tempora:Adv2-4:3:v",
+      "pt": "Quinta-feira da II semana do Advento",
+      "path": "review/i18n/006m/pt-calendar-editorial.json",
+      "pointer": "/entries/13"
+    },
+    {
+      "id": "tempora:Adv2-5:3:v",
+      "pt": "Sexta-feira da II semana do Advento",
+      "path": "review/i18n/006m/pt-calendar-editorial.json",
+      "pointer": "/entries/14"
+    },
+    {
+      "id": "tempora:Adv2-6:3:v",
+      "pt": "Sábado da II semana do Advento",
+      "path": "review/i18n/006m/pt-calendar-editorial.json",
+      "pointer": "/entries/15"
+    },
+    {
+      "id": "tempora:Adv3-0:1:pv",
+      "pt": "III Domingo do Advento",
+      "path": "review/i18n/006m/pt-calendar-editorial.json",
+      "pointer": "/entries/16"
+    },
+    {
+      "id": "tempora:Adv3-1:3:v",
+      "pt": "Segunda-feira da III semana do Advento",
+      "path": "review/i18n/006m/pt-calendar-editorial.json",
+      "pointer": "/entries/17"
+    },
+    {
+      "id": "tempora:Adv3-2:3:v",
+      "pt": "Terça-feira da III semana do Advento",
+      "path": "review/i18n/006m/pt-calendar-editorial.json",
+      "pointer": "/entries/18"
+    },
+    {
+      "id": "tempora:Adv3-3:2:v",
+      "pt": "Quarta-feira das Têmporas do Advento",
+      "path": "review/i18n/006m/pt-calendar-editorial.json",
+      "pointer": "/entries/19"
+    },
+    {
+      "id": "tempora:Adv3-4:2:v",
+      "pt": "Quinta-feira da III semana do Advento",
+      "path": "review/i18n/006m/pt-calendar-editorial.json",
+      "pointer": "/entries/20"
+    },
+    {
+      "id": "tempora:Adv3-5:2:v",
+      "pt": "Sexta-feira das Têmporas do Advento",
+      "path": "review/i18n/006m/pt-calendar-editorial.json",
+      "pointer": "/entries/21"
+    },
+    {
+      "id": "tempora:Adv3-6:2:v",
+      "pt": "Sábado das Têmporas do Advento",
+      "path": "review/i18n/006m/pt-calendar-editorial.json",
+      "pointer": "/entries/22"
+    },
+    {
+      "id": "tempora:Adv4-0:1:v",
+      "pt": "IV Domingo do Advento",
+      "path": "review/i18n/006m/pt-calendar-editorial.json",
+      "pointer": "/entries/23"
+    },
+    {
+      "id": "tempora:Adv4-1:2:v",
+      "pt": "Segunda-feira da IV semana do Advento",
+      "path": "review/i18n/006m/pt-calendar-editorial.json",
+      "pointer": "/entries/24"
+    },
+    {
+      "id": "tempora:Adv4-2:2:v",
+      "pt": "Terça-feira da IV semana do Advento",
+      "path": "review/i18n/006m/pt-calendar-editorial.json",
+      "pointer": "/entries/25"
+    },
+    {
+      "id": "sancti:12-24:1:v",
+      "pt": "Vigília do Natal do Senhor",
+      "path": "review/i18n/006m/pt-calendar-editorial.json",
+      "pointer": "/entries/26"
+    },
+    {
+      "id": "sancti:12-25m1:1:w",
+      "pt": "Natal do Senhor — Missa da noite",
+      "path": "review/i18n/006m/pt-calendar-editorial.json",
+      "pointer": "/entries/27"
+    },
+    {
+      "id": "sancti:12-25m2:1:w",
+      "pt": "Natal do Senhor — Missa da aurora",
+      "path": "review/i18n/006m/pt-calendar-editorial.json",
+      "pointer": "/entries/28"
+    },
+    {
+      "id": "sancti:12-25m3:1:w",
+      "pt": "Natal do Senhor — Missa do dia",
+      "path": "review/i18n/006m/pt-calendar-editorial.json",
+      "pointer": "/entries/29"
+    },
+    {
+      "id": "sancti:12-26:2:r",
+      "pt": "Santo Estêvão, protomártir",
+      "path": "review/i18n/006m/pt-calendar-editorial.json",
+      "pointer": "/entries/30"
+    },
+    {
+      "id": "sancti:12-27:2:w",
+      "pt": "São João, apóstolo e evangelista",
+      "path": "review/i18n/006m/pt-calendar-editorial.json",
+      "pointer": "/entries/31"
+    },
+    {
+      "id": "tempora:Nat1-0:2:w",
+      "pt": "Domingo na oitava do Natal",
+      "path": "review/i18n/006m/pt-calendar-editorial.json",
+      "pointer": "/entries/32"
+    },
+    {
+      "id": "sancti:12-28:2:r",
+      "pt": "Santos Inocentes, mártires",
+      "path": "review/i18n/006m/pt-calendar-editorial.json",
+      "pointer": "/entries/33"
+    },
+    {
+      "id": "tempora:Nat1-1:2:w",
+      "pt": "Dia da oitava do Natal",
+      "path": "review/i18n/006m/pt-calendar-editorial.json",
+      "pointer": "/entries/34"
+    },
+    {
+      "id": "sancti:12-31:4:w",
+      "pt": "São Silvestre, papa e confessor",
+      "path": "review/i18n/006m/pt-calendar-editorial.json",
+      "pointer": "/entries/35"
+    },
+    {
+      "id": "sancti:01-01:1:w",
+      "pt": "Oitava do Natal do Senhor",
+      "path": "review/i18n/006m/pt-calendar-editorial.json",
+      "pointer": "/entries/36"
+    },
+    {
+      "id": ":feria:4:w",
+      "pt": "Féria",
+      "path": "review/i18n/006m/pt-calendar-editorial.json",
+      "pointer": "/entries/37"
+    },
+    {
+      "id": "tempora:Nat2-0:2:w",
+      "pt": "Santíssimo Nome de Jesus",
+      "path": "review/i18n/006m/pt-calendar-editorial.json",
+      "pointer": "/entries/38"
+    },
+    {
+      "id": "sancti:01-06:1:w",
+      "pt": "Epifania do Senhor",
+      "path": "review/i18n/006m/pt-calendar-editorial.json",
+      "pointer": "/entries/39"
+    },
+    {
+      "id": "tempora:Epi1-0:2:w",
+      "pt": "Sagrada Família de Jesus, Maria e José",
+      "path": "review/i18n/006m/pt-calendar-editorial.json",
+      "pointer": "/entries/40"
+    },
+    {
+      "id": "sancti:01-13:2:w",
+      "pt": "Comemoração do Batismo do Senhor",
+      "path": "review/i18n/006m/pt-calendar-editorial.json",
+      "pointer": "/entries/41"
+    },
+    {
+      "id": "sancti:01-14cc:4:r",
+      "pt": "São Félix, presbítero e mártir",
+      "path": "review/i18n/006m/pt-calendar-editorial.json",
+      "pointer": "/entries/42"
+    },
+    {
+      "id": "sancti:01-15:3:w",
+      "pt": "São Paulo, primeiro eremita e confessor",
+      "path": "review/i18n/006m/pt-calendar-editorial.json",
+      "pointer": "/entries/43"
+    },
+    {
+      "id": "sancti:01-15cc:4:w",
+      "pt": "São Mauro, abade",
+      "path": "review/i18n/006m/pt-calendar-editorial.json",
+      "pointer": "/entries/44"
+    },
+    {
+      "id": "sancti:01-16:3:r",
+      "pt": "São Marcelo, papa e mártir",
+      "path": "review/i18n/006m/pt-calendar-editorial.json",
+      "pointer": "/entries/45"
+    },
+    {
+      "id": "tempora:Epi2-0:2:g",
+      "pt": "II Domingo depois da Epifania",
+      "path": "review/i18n/006m/pt-calendar-editorial.json",
+      "pointer": "/entries/46"
+    },
+    {
+      "id": "sancti:01-19:4:r",
+      "pt": "Santos Mário, Marta, Audifax e Ábaco, mártires",
+      "path": "review/i18n/006m/pt-calendar-editorial.json",
+      "pointer": "/entries/47"
+    },
+    {
+      "id": "sancti:01-19o:4:r",
+      "pt": "São Canuto, mártir",
+      "path": "review/i18n/006m/pt-calendar-editorial.json",
+      "pointer": "/entries/48"
+    },
+    {
+      "id": "sancti:01-20:3:r",
+      "pt": "Santos Fabiano e Sebastião, mártires",
+      "path": "review/i18n/006m/pt-calendar-editorial.json",
+      "pointer": "/entries/49"
+    },
+    {
+      "id": "sancti:01-21:3:r",
+      "pt": "Santa Inês, virgem e mártir",
+      "path": "review/i18n/006m/pt-calendar-editorial.json",
+      "pointer": "/entries/50"
+    },
+    {
+      "id": "sancti:01-22:3:r",
+      "pt": "Santos Vicente e Anastásio, mártires",
+      "path": "review/i18n/006m/pt-calendar-editorial.json",
+      "pointer": "/entries/51"
+    },
+    {
+      "id": "sancti:01-23:3:w",
+      "pt": "São Raimundo de Penaforte, confessor",
+      "path": "review/i18n/006m/pt-calendar-editorial.json",
+      "pointer": "/entries/52"
+    },
+    {
+      "id": "sancti:01-23o:4:r",
+      "pt": "Santa Emerenciana, virgem e mártir",
+      "path": "review/i18n/006m/pt-calendar-editorial.json",
+      "pointer": "/entries/53"
+    },
+    {
+      "id": "tempora:Epi3-0:2:g",
+      "pt": "III Domingo depois da Epifania",
+      "path": "review/i18n/006m/pt-calendar-editorial.json",
+      "pointer": "/entries/54"
+    },
+    {
+      "id": "sancti:01-26:3:r",
+      "pt": "São Policarpo, bispo e mártir",
+      "path": "review/i18n/006m/pt-calendar-editorial.json",
+      "pointer": "/entries/55"
+    },
+    {
+      "id": "sancti:01-27:3:w",
+      "pt": "São João Crisóstomo, bispo, confessor e doutor da Igreja",
+      "path": "review/i18n/006m/pt-calendar-editorial.json",
+      "pointer": "/entries/56"
+    },
+    {
+      "id": "sancti:01-28:3:w",
+      "pt": "São Pedro Nolasco, confessor",
+      "path": "review/i18n/006m/pt-calendar-editorial.json",
+      "pointer": "/entries/57"
+    },
+    {
+      "id": "sancti:01-28t:4:r",
+      "pt": "Santa Inês, virgem e mártir — segunda festa",
+      "path": "review/i18n/006m/pt-calendar-editorial.json",
+      "pointer": "/entries/58"
+    },
+    {
+      "id": "sancti:01-29:3:w",
+      "pt": "São Francisco de Sales, bispo, confessor e doutor da Igreja",
+      "path": "review/i18n/006m/pt-calendar-editorial.json",
+      "pointer": "/entries/59"
+    },
+    {
+      "id": "sancti:01-30:3:r",
+      "pt": "Santa Martina, virgem e mártir",
+      "path": "review/i18n/006m/pt-calendar-editorial.json",
+      "pointer": "/entries/60"
+    },
+    {
+      "id": "tempora:Quadp1-0:2:v",
+      "pt": "Domingo da Septuagésima",
+      "path": "review/i18n/006m/pt-calendar-editorial.json",
+      "pointer": "/entries/61"
+    },
+    {
+      "id": "sancti:02-02:2:w",
+      "pt": "Purificação da Bem-aventurada Virgem Maria",
+      "path": "review/i18n/006m/pt-calendar-editorial.json",
+      "pointer": "/entries/62"
+    },
+    {
+      "id": "tempora:Quadp2-0:2:v",
+      "pt": "Domingo da Sexagésima",
+      "path": "review/i18n/006m/pt-calendar-editorial.json",
+      "pointer": "/entries/63"
+    },
+    {
+      "id": "tempora:Quadp3-0:2:v",
+      "pt": "Domingo da Quinquagésima",
+      "path": "review/i18n/006m/pt-calendar-editorial.json",
+      "pointer": "/entries/64"
+    },
+    {
+      "id": "tempora:Quadp3-3:1:v",
+      "pt": "Quarta-feira de Cinzas",
+      "path": "review/i18n/006m/pt-calendar-editorial.json",
+      "pointer": "/entries/65"
+    },
+    {
+      "id": "tempora:Quadp3-4:3:v",
+      "pt": "Quinta-feira depois de Cinzas",
+      "path": "review/i18n/006m/pt-calendar-editorial.json",
+      "pointer": "/entries/66"
+    },
+    {
+      "id": "tempora:Quadp3-5:3:v",
+      "pt": "Sexta-feira depois de Cinzas",
+      "path": "review/i18n/006m/pt-calendar-editorial.json",
+      "pointer": "/entries/67"
+    },
+    {
+      "id": "tempora:Quadp3-6:3:v",
+      "pt": "Sábado depois de Cinzas",
+      "path": "review/i18n/006m/pt-calendar-editorial.json",
+      "pointer": "/entries/68"
+    },
+    {
+      "id": "tempora:Quad1-0:1:v",
+      "pt": "I Domingo da Quaresma",
+      "path": "review/i18n/006m/pt-calendar-editorial.json",
+      "pointer": "/entries/69"
+    },
+    {
+      "id": "tempora:Quad1-1:3:v",
+      "pt": "Segunda-feira da I semana da Quaresma",
+      "path": "review/i18n/006m/pt-calendar-editorial.json",
+      "pointer": "/entries/70"
+    },
+    {
+      "id": "sancti:02-24:2:r",
+      "pt": "São Matias, apóstolo",
+      "path": "review/i18n/006m/pt-calendar-editorial.json",
+      "pointer": "/entries/71"
+    },
+    {
+      "id": "tempora:Quad1-2:3:v",
+      "pt": "Terça-feira da I semana da Quaresma",
+      "path": "review/i18n/006m/pt-calendar-editorial.json",
+      "pointer": "/entries/72"
+    },
+    {
+      "id": "tempora:Quad1-3:2:v",
+      "pt": "Quarta-feira das Têmporas da Quaresma",
+      "path": "review/i18n/006m/pt-calendar-editorial.json",
+      "pointer": "/entries/73"
+    },
+    {
+      "id": "tempora:Quad1-4:3:v",
+      "pt": "Quinta-feira da I semana da Quaresma",
+      "path": "review/i18n/006m/pt-calendar-editorial.json",
+      "pointer": "/entries/74"
+    },
+    {
+      "id": "tempora:Quad1-5:2:v",
+      "pt": "Sexta-feira das Têmporas da Quaresma",
+      "path": "review/i18n/006m/pt-calendar-editorial.json",
+      "pointer": "/entries/75"
+    },
+    {
+      "id": "tempora:Quad1-6:2:v",
+      "pt": "Sábado das Têmporas da Quaresma",
+      "path": "review/i18n/006m/pt-calendar-editorial.json",
+      "pointer": "/entries/76"
+    },
+    {
+      "id": "tempora:Quad2-0:1:v",
+      "pt": "II Domingo da Quaresma",
+      "path": "review/i18n/006m/pt-calendar-editorial.json",
+      "pointer": "/entries/77"
+    },
+    {
+      "id": "tempora:Quad2-1:3:v",
+      "pt": "Segunda-feira da II semana da Quaresma",
+      "path": "review/i18n/006m/pt-calendar-editorial.json",
+      "pointer": "/entries/78"
+    },
+    {
+      "id": "tempora:Quad2-2:3:v",
+      "pt": "Terça-feira da II semana da Quaresma",
+      "path": "review/i18n/006m/pt-calendar-editorial.json",
+      "pointer": "/entries/79"
+    },
+    {
+      "id": "tempora:Quad2-3:3:v",
+      "pt": "Quarta-feira da II semana da Quaresma",
+      "path": "review/i18n/006m/pt-calendar-editorial.json",
+      "pointer": "/entries/80"
+    },
+    {
+      "id": "tempora:Quad2-4:3:v",
+      "pt": "Quinta-feira da II semana da Quaresma",
+      "path": "review/i18n/006m/pt-calendar-editorial.json",
+      "pointer": "/entries/81"
+    },
+    {
+      "id": "tempora:Quad2-5:3:v",
+      "pt": "Sexta-feira da II semana da Quaresma",
+      "path": "review/i18n/006m/pt-calendar-editorial.json",
+      "pointer": "/entries/82"
+    },
+    {
+      "id": "tempora:Quad2-6:3:v",
+      "pt": "Sábado da II semana da Quaresma",
+      "path": "review/i18n/006m/pt-calendar-editorial.json",
+      "pointer": "/entries/83"
+    },
+    {
+      "id": "tempora:Quad3-0:1:v",
+      "pt": "III Domingo da Quaresma",
+      "path": "review/i18n/006m/pt-calendar-editorial.json",
+      "pointer": "/entries/84"
+    },
+    {
+      "id": "tempora:Quad3-1:3:v",
+      "pt": "Segunda-feira da III semana da Quaresma",
+      "path": "review/i18n/006m/pt-calendar-editorial.json",
+      "pointer": "/entries/85"
+    },
+    {
+      "id": "tempora:Quad3-2:3:v",
+      "pt": "Terça-feira da III semana da Quaresma",
+      "path": "review/i18n/006m/pt-calendar-editorial.json",
+      "pointer": "/entries/86"
+    },
+    {
+      "id": "tempora:Quad3-3:3:v",
+      "pt": "Quarta-feira da III semana da Quaresma",
+      "path": "review/i18n/006m/pt-calendar-editorial.json",
+      "pointer": "/entries/87"
+    },
+    {
+      "id": "tempora:Quad3-4:3:v",
+      "pt": "Quinta-feira da III semana da Quaresma",
+      "path": "review/i18n/006m/pt-calendar-editorial.json",
+      "pointer": "/entries/88"
+    },
+    {
+      "id": "tempora:Quad3-5:3:v",
+      "pt": "Sexta-feira da III semana da Quaresma",
+      "path": "review/i18n/006m/pt-calendar-editorial.json",
+      "pointer": "/entries/89"
+    },
+    {
+      "id": "tempora:Quad3-6:3:v",
+      "pt": "Sábado da III semana da Quaresma",
+      "path": "review/i18n/006m/pt-calendar-editorial.json",
+      "pointer": "/entries/90"
+    },
+    {
+      "id": "tempora:Quad4-0:1:pv",
+      "pt": "IV Domingo da Quaresma",
+      "path": "review/i18n/006m/pt-calendar-editorial.json",
+      "pointer": "/entries/91"
+    },
+    {
+      "id": "tempora:Quad4-1:3:v",
+      "pt": "Segunda-feira da IV semana da Quaresma",
+      "path": "review/i18n/006m/pt-calendar-editorial.json",
+      "pointer": "/entries/92"
+    },
+    {
+      "id": "tempora:Quad4-2:3:v",
+      "pt": "Terça-feira da IV semana da Quaresma",
+      "path": "review/i18n/006m/pt-calendar-editorial.json",
+      "pointer": "/entries/93"
+    },
+    {
+      "id": "tempora:Quad4-3:3:v",
+      "pt": "Quarta-feira da IV semana da Quaresma",
+      "path": "review/i18n/006m/pt-calendar-editorial.json",
+      "pointer": "/entries/94"
+    },
+    {
+      "id": "sancti:03-19:1:w",
+      "pt": "São José, esposo da Bem-aventurada Virgem Maria, confessor",
+      "path": "review/i18n/006m/pt-calendar-editorial.json",
+      "pointer": "/entries/95"
+    },
+    {
+      "id": "tempora:Quad4-4:3:v",
+      "pt": "Quinta-feira da IV semana da Quaresma",
+      "path": "review/i18n/006m/pt-calendar-editorial.json",
+      "pointer": "/entries/96"
+    },
+    {
+      "id": "tempora:Quad4-5:3:v",
+      "pt": "Sexta-feira da IV semana da Quaresma",
+      "path": "review/i18n/006m/pt-calendar-editorial.json",
+      "pointer": "/entries/97"
+    },
+    {
+      "id": "tempora:Quad4-6:3:v",
+      "pt": "Sábado da IV semana da Quaresma",
+      "path": "review/i18n/006m/pt-calendar-editorial.json",
+      "pointer": "/entries/98"
+    },
+    {
+      "id": "tempora:Quad5-0:1:v",
+      "pt": "Domingo da Paixão",
+      "path": "review/i18n/006m/pt-calendar-editorial.json",
+      "pointer": "/entries/99"
+    },
+    {
+      "id": "tempora:Quad5-1:3:v",
+      "pt": "Segunda-feira da semana da Paixão",
+      "path": "review/i18n/006m/pt-calendar-editorial.json",
+      "pointer": "/entries/100"
+    },
+    {
+      "id": "tempora:Quad5-2:3:v",
+      "pt": "Terça-feira da semana da Paixão",
+      "path": "review/i18n/006m/pt-calendar-editorial.json",
+      "pointer": "/entries/101"
+    },
+    {
+      "id": "sancti:03-25:1:w",
+      "pt": "Anunciação da Bem-aventurada Virgem Maria",
+      "path": "review/i18n/006m/pt-calendar-editorial.json",
+      "pointer": "/entries/102"
+    },
+    {
+      "id": "tempora:Quad5-3:3:v",
+      "pt": "Quarta-feira da semana da Paixão",
+      "path": "review/i18n/006m/pt-calendar-editorial.json",
+      "pointer": "/entries/103"
+    },
+    {
+      "id": "tempora:Quad5-4:3:v",
+      "pt": "Quinta-feira da semana da Paixão",
+      "path": "review/i18n/006m/pt-calendar-editorial.json",
+      "pointer": "/entries/104"
+    },
+    {
+      "id": "tempora:Quad5-5Feria:3:v",
+      "pt": "Sexta-feira da semana da Paixão",
+      "path": "review/i18n/006m/pt-calendar-editorial.json",
+      "pointer": "/entries/105"
+    },
+    {
+      "id": "tempora:Quad5-6:3:v",
+      "pt": "Sábado da semana da Paixão",
+      "path": "review/i18n/006m/pt-calendar-editorial.json",
+      "pointer": "/entries/106"
+    },
+    {
+      "id": "tempora:Quad6-0r:1:rv",
+      "pt": "Domingo de Ramos",
+      "path": "review/i18n/006m/pt-calendar-editorial.json",
+      "pointer": "/entries/107"
+    },
+    {
+      "id": "tempora:Quad6-1:1:v",
+      "pt": "Segunda-feira da Semana Santa",
+      "path": "review/i18n/006m/pt-calendar-editorial.json",
+      "pointer": "/entries/108"
+    },
+    {
+      "id": "tempora:Quad6-2:1:v",
+      "pt": "Terça-feira da Semana Santa",
+      "path": "review/i18n/006m/pt-calendar-editorial.json",
+      "pointer": "/entries/109"
+    },
+    {
+      "id": "tempora:Quad6-3:1:v",
+      "pt": "Quarta-feira da Semana Santa",
+      "path": "review/i18n/006m/pt-calendar-editorial.json",
+      "pointer": "/entries/110"
+    },
+    {
+      "id": "tempora:Quad6-4r:1:w",
+      "pt": "Quinta-feira Santa — Missa da Ceia do Senhor",
+      "path": "review/i18n/006m/pt-calendar-editorial.json",
+      "pointer": "/entries/111"
+    },
+    {
+      "id": "tempora:Quad6-5r:1:bv",
+      "pt": "Sexta-feira Santa — Paixão e Morte do Senhor",
+      "path": "review/i18n/006m/pt-calendar-editorial.json",
+      "pointer": "/entries/112"
+    },
+    {
+      "id": "tempora:Quad6-6r:1:vw",
+      "pt": "Sábado Santo — Vigília Pascal",
+      "path": "review/i18n/006m/pt-calendar-editorial.json",
+      "pointer": "/entries/113"
+    },
+    {
+      "id": "tempora:Pasc0-0:1:w",
+      "pt": "Domingo da Ressurreição",
+      "path": "review/i18n/006m/pt-calendar-editorial.json",
+      "pointer": "/entries/114"
+    },
+    {
+      "id": "tempora:Pasc0-1:1:w",
+      "pt": "Segunda-feira da oitava da Páscoa",
+      "path": "review/i18n/006m/pt-calendar-editorial.json",
+      "pointer": "/entries/115"
+    },
+    {
+      "id": "tempora:Pasc0-2:1:w",
+      "pt": "Terça-feira da oitava da Páscoa",
+      "path": "review/i18n/006m/pt-calendar-editorial.json",
+      "pointer": "/entries/116"
+    },
+    {
+      "id": "tempora:Pasc0-3:1:w",
+      "pt": "Quarta-feira da oitava da Páscoa",
+      "path": "review/i18n/006m/pt-calendar-editorial.json",
+      "pointer": "/entries/117"
+    },
+    {
+      "id": "tempora:Pasc0-4:1:w",
+      "pt": "Quinta-feira da oitava da Páscoa",
+      "path": "review/i18n/006m/pt-calendar-editorial.json",
+      "pointer": "/entries/118"
+    },
+    {
+      "id": "tempora:Pasc0-5:1:w",
+      "pt": "Sexta-feira da oitava da Páscoa",
+      "path": "review/i18n/006m/pt-calendar-editorial.json",
+      "pointer": "/entries/119"
+    },
+    {
+      "id": "tempora:Pasc0-6:1:w",
+      "pt": "Sábado in Albis",
+      "path": "review/i18n/006m/pt-calendar-editorial.json",
+      "pointer": "/entries/120"
+    },
+    {
+      "id": "tempora:Pasc1-0:1:w",
+      "pt": "Domingo in Albis — Oitava da Páscoa",
+      "path": "review/i18n/006m/pt-calendar-editorial.json",
+      "pointer": "/entries/121"
+    },
+    {
+      "id": "tempora:Pasc2-0:2:w",
+      "pt": "II Domingo depois da Páscoa",
+      "path": "review/i18n/006m/pt-calendar-editorial.json",
+      "pointer": "/entries/122"
+    },
+    {
+      "id": "sancti:04-25:2:r",
+      "pt": "São Marcos, evangelista",
+      "path": "review/i18n/006m/pt-calendar-editorial.json",
+      "pointer": "/entries/123"
+    },
+    {
+      "id": "tempora:Pasc3-0r:2:w",
+      "pt": "III Domingo depois da Páscoa",
+      "path": "review/i18n/006m/pt-calendar-editorial.json",
+      "pointer": "/entries/124"
+    },
+    {
+      "id": "sancti:05-01r:1:w",
+      "pt": "São José Operário",
+      "path": "review/i18n/006m/pt-calendar-editorial.json",
+      "pointer": "/entries/125"
+    },
+    {
+      "id": "tempora:Pasc4-0:2:w",
+      "pt": "IV Domingo depois da Páscoa",
+      "path": "review/i18n/006m/pt-calendar-editorial.json",
+      "pointer": "/entries/126"
+    },
+    {
+      "id": "tempora:Pasc5-0:2:w",
+      "pt": "V Domingo depois da Páscoa",
+      "path": "review/i18n/006m/pt-calendar-editorial.json",
+      "pointer": "/entries/127"
+    },
+    {
+      "id": "sancti:05-11r:2:r",
+      "pt": "Santos Filipe e Tiago, apóstolos",
+      "path": "review/i18n/006m/pt-calendar-editorial.json",
+      "pointer": "/entries/128"
+    },
+    {
+      "id": "tempora:Pasc5-3:2:w",
+      "pt": "Vigília da Ascensão",
+      "path": "review/i18n/006m/pt-calendar-editorial.json",
+      "pointer": "/entries/129"
+    },
+    {
+      "id": "tempora:Pasc5-4:1:w",
+      "pt": "Ascensão do Senhor",
+      "path": "review/i18n/006m/pt-calendar-editorial.json",
+      "pointer": "/entries/130"
+    },
+    {
+      "id": "tempora:Pasc6-0:2:w",
+      "pt": "Domingo depois da Ascensão",
+      "path": "review/i18n/006m/pt-calendar-editorial.json",
+      "pointer": "/entries/131"
+    },
+    {
+      "id": "tempora:Pasc6-6:1:r",
+      "pt": "Vigília de Pentecostes",
+      "path": "review/i18n/006m/pt-calendar-editorial.json",
+      "pointer": "/entries/132"
+    },
+    {
+      "id": "tempora:Pasc7-0:1:r",
+      "pt": "Domingo de Pentecostes",
+      "path": "review/i18n/006m/pt-calendar-editorial.json",
+      "pointer": "/entries/133"
+    },
+    {
+      "id": "tempora:Pasc7-1:1:r",
+      "pt": "Segunda-feira da oitava de Pentecostes",
+      "path": "review/i18n/006m/pt-calendar-editorial.json",
+      "pointer": "/entries/134"
+    },
+    {
+      "id": "tempora:Pasc7-2:1:r",
+      "pt": "Terça-feira da oitava de Pentecostes",
+      "path": "review/i18n/006m/pt-calendar-editorial.json",
+      "pointer": "/entries/135"
+    },
+    {
+      "id": "tempora:Pasc7-3:1:r",
+      "pt": "Quarta-feira das Têmporas de Pentecostes",
+      "path": "review/i18n/006m/pt-calendar-editorial.json",
+      "pointer": "/entries/136"
+    },
+    {
+      "id": "tempora:Pasc7-4:1:r",
+      "pt": "Quinta-feira da oitava de Pentecostes",
+      "path": "review/i18n/006m/pt-calendar-editorial.json",
+      "pointer": "/entries/137"
+    },
+    {
+      "id": "tempora:Pasc7-5:1:r",
+      "pt": "Sexta-feira das Têmporas de Pentecostes",
+      "path": "review/i18n/006m/pt-calendar-editorial.json",
+      "pointer": "/entries/138"
+    },
+    {
+      "id": "tempora:Pasc7-6:1:r",
+      "pt": "Sábado das Têmporas de Pentecostes",
+      "path": "review/i18n/006m/pt-calendar-editorial.json",
+      "pointer": "/entries/139"
+    },
+    {
+      "id": "tempora:Pent01-0r:1:w",
+      "pt": "Santíssima Trindade",
+      "path": "review/i18n/006m/pt-calendar-editorial.json",
+      "pointer": "/entries/140"
+    },
+    {
+      "id": "tempora:Pent01-4:1:w",
+      "pt": "Corpus Christi — Santíssimo Sacramento",
+      "path": "review/i18n/006m/pt-calendar-editorial.json",
+      "pointer": "/entries/141"
+    },
+    {
+      "id": "tempora:Pent02-0r:2:g",
+      "pt": "II Domingo depois de Pentecostes",
+      "path": "review/i18n/006m/pt-calendar-editorial.json",
+      "pointer": "/entries/142"
+    },
+    {
+      "id": "tempora:Pent02-5:1:w",
+      "pt": "Sagrado Coração de Jesus",
+      "path": "review/i18n/006m/pt-calendar-editorial.json",
+      "pointer": "/entries/143"
+    },
+    {
+      "id": "tempora:Pent03-0r:2:g",
+      "pt": "III Domingo depois de Pentecostes",
+      "path": "review/i18n/006m/pt-calendar-editorial.json",
+      "pointer": "/entries/144"
+    },
+    {
+      "id": "tempora:Pent04-0:2:g",
+      "pt": "IV Domingo depois de Pentecostes",
+      "path": "review/i18n/006m/pt-calendar-editorial.json",
+      "pointer": "/entries/145"
+    },
+    {
+      "id": "sancti:06-23:2:v",
+      "pt": "Vigília da Natividade de São João Batista",
+      "path": "review/i18n/006m/pt-calendar-editorial.json",
+      "pointer": "/entries/146"
+    },
+    {
+      "id": "sancti:06-24:1:w",
+      "pt": "Natividade de São João Batista",
+      "path": "review/i18n/006m/pt-calendar-editorial.json",
+      "pointer": "/entries/147"
+    },
+    {
+      "id": "tempora:Pent05-0:2:g",
+      "pt": "V Domingo depois de Pentecostes",
+      "path": "review/i18n/006m/pt-calendar-editorial.json",
+      "pointer": "/entries/148"
+    },
+    {
+      "id": "sancti:06-29:1:r",
+      "pt": "Santos Pedro e Paulo, apóstolos",
+      "path": "review/i18n/006m/pt-calendar-editorial.json",
+      "pointer": "/entries/149"
+    },
+    {
+      "id": "sancti:07-01:1:r",
+      "pt": "Preciosíssimo Sangue de Nosso Senhor Jesus Cristo",
+      "path": "review/i18n/006m/pt-calendar-editorial.json",
+      "pointer": "/entries/150"
+    },
+    {
+      "id": "sancti:07-02:2:w",
+      "pt": "Visitação da Bem-aventurada Virgem Maria",
+      "path": "review/i18n/006m/pt-calendar-editorial.json",
+      "pointer": "/entries/151"
+    },
+    {
+      "id": "tempora:Pent06-0:2:g",
+      "pt": "VI Domingo depois de Pentecostes",
+      "path": "review/i18n/006m/pt-calendar-editorial.json",
+      "pointer": "/entries/152"
+    },
+    {
+      "id": "tempora:Pent07-0:2:g",
+      "pt": "VII Domingo depois de Pentecostes",
+      "path": "review/i18n/006m/pt-calendar-editorial.json",
+      "pointer": "/entries/153"
+    },
+    {
+      "id": "tempora:Pent08-0:2:g",
+      "pt": "VIII Domingo depois de Pentecostes",
+      "path": "review/i18n/006m/pt-calendar-editorial.json",
+      "pointer": "/entries/154"
+    },
+    {
+      "id": "sancti:07-25:2:r",
+      "pt": "São Tiago, apóstolo",
+      "path": "review/i18n/006m/pt-calendar-editorial.json",
+      "pointer": "/entries/155"
+    },
+    {
+      "id": "tempora:Pent09-0:2:g",
+      "pt": "IX Domingo depois de Pentecostes",
+      "path": "review/i18n/006m/pt-calendar-editorial.json",
+      "pointer": "/entries/156"
+    },
+    {
+      "id": "sancti:07-26:2:w",
+      "pt": "Sant'Ana, mãe da Bem-aventurada Virgem Maria",
+      "path": "review/i18n/006m/pt-calendar-editorial.json",
+      "pointer": "/entries/157"
+    },
+    {
+      "id": "tempora:Pent10-0:2:g",
+      "pt": "X Domingo depois de Pentecostes",
+      "path": "review/i18n/006m/pt-calendar-editorial.json",
+      "pointer": "/entries/158"
+    },
+    {
+      "id": "sancti:08-06:2:w",
+      "pt": "Transfiguração de Nosso Senhor Jesus Cristo",
+      "path": "review/i18n/006m/pt-calendar-editorial.json",
+      "pointer": "/entries/159"
+    },
+    {
+      "id": "tempora:Pent11-0:2:g",
+      "pt": "XI Domingo depois de Pentecostes",
+      "path": "review/i18n/006m/pt-calendar-editorial.json",
+      "pointer": "/entries/160"
+    },
+    {
+      "id": "sancti:08-10:2:r",
+      "pt": "São Lourenço, mártir",
+      "path": "review/i18n/006m/pt-calendar-editorial.json",
+      "pointer": "/entries/161"
+    },
+    {
+      "id": "sancti:08-14:2:v",
+      "pt": "Vigília da Assunção da Bem-aventurada Virgem Maria",
+      "path": "review/i18n/006m/pt-calendar-editorial.json",
+      "pointer": "/entries/162"
+    },
+    {
+      "id": "sancti:08-15:1:w",
+      "pt": "Assunção da Bem-aventurada Virgem Maria",
+      "path": "review/i18n/006m/pt-calendar-editorial.json",
+      "pointer": "/entries/163"
+    },
+    {
+      "id": "tempora:Pent12-0:2:g",
+      "pt": "XII Domingo depois de Pentecostes",
+      "path": "review/i18n/006m/pt-calendar-editorial.json",
+      "pointer": "/entries/164"
+    },
+    {
+      "id": "sancti:08-16:2:w",
+      "pt": "São Joaquim, pai da Bem-aventurada Virgem Maria, confessor",
+      "path": "review/i18n/006m/pt-calendar-editorial.json",
+      "pointer": "/entries/165"
+    },
+    {
+      "id": "sancti:08-22:2:w",
+      "pt": "Imaculado Coração de Maria",
+      "path": "review/i18n/006m/pt-calendar-editorial.json",
+      "pointer": "/entries/166"
+    },
+    {
+      "id": "tempora:Pent13-0:2:g",
+      "pt": "XIII Domingo depois de Pentecostes",
+      "path": "review/i18n/006m/pt-calendar-editorial.json",
+      "pointer": "/entries/167"
+    },
+    {
+      "id": "sancti:08-24:2:r",
+      "pt": "São Bartolomeu, apóstolo",
+      "path": "review/i18n/006m/pt-calendar-editorial.json",
+      "pointer": "/entries/168"
+    },
+    {
+      "id": "tempora:Pent14-0:2:g",
+      "pt": "XIV Domingo depois de Pentecostes",
+      "path": "review/i18n/006m/pt-calendar-editorial.json",
+      "pointer": "/entries/169"
+    },
+    {
+      "id": "tempora:Pent15-0:2:g",
+      "pt": "XV Domingo depois de Pentecostes",
+      "path": "review/i18n/006m/pt-calendar-editorial.json",
+      "pointer": "/entries/170"
+    },
+    {
+      "id": "sancti:09-08:2:w",
+      "pt": "Natividade da Bem-aventurada Virgem Maria",
+      "path": "review/i18n/006m/pt-calendar-editorial.json",
+      "pointer": "/entries/171"
+    },
+    {
+      "id": "tempora:Pent16-0:2:g",
+      "pt": "XVI Domingo depois de Pentecostes",
+      "path": "review/i18n/006m/pt-calendar-editorial.json",
+      "pointer": "/entries/172"
+    },
+    {
+      "id": "sancti:09-14:2:r",
+      "pt": "Exaltação da Santa Cruz",
+      "path": "review/i18n/006m/pt-calendar-editorial.json",
+      "pointer": "/entries/173"
+    },
+    {
+      "id": "sancti:09-15:2:w",
+      "pt": "Nossa Senhora das Dores",
+      "path": "review/i18n/006m/pt-calendar-editorial.json",
+      "pointer": "/entries/174"
+    },
+    {
+      "id": "tempora:Pent17-0:2:g",
+      "pt": "XVII Domingo depois de Pentecostes",
+      "path": "review/i18n/006m/pt-calendar-editorial.json",
+      "pointer": "/entries/175"
+    },
+    {
+      "id": "sancti:09-21:2:r",
+      "pt": "São Mateus, apóstolo e evangelista",
+      "path": "review/i18n/006m/pt-calendar-editorial.json",
+      "pointer": "/entries/176"
+    },
+    {
+      "id": "tempora:093-3:2:v",
+      "pt": "Quarta-feira das Têmporas de setembro",
+      "path": "review/i18n/006m/pt-calendar-editorial.json",
+      "pointer": "/entries/177"
+    },
+    {
+      "id": "tempora:093-5:2:v",
+      "pt": "Sexta-feira das Têmporas de setembro",
+      "path": "review/i18n/006m/pt-calendar-editorial.json",
+      "pointer": "/entries/178"
+    },
+    {
+      "id": "tempora:093-6:2:v",
+      "pt": "Sábado das Têmporas de setembro",
+      "path": "review/i18n/006m/pt-calendar-editorial.json",
+      "pointer": "/entries/179"
+    },
+    {
+      "id": "tempora:Pent18-0:2:g",
+      "pt": "XVIII Domingo depois de Pentecostes",
+      "path": "review/i18n/006m/pt-calendar-editorial.json",
+      "pointer": "/entries/180"
+    },
+    {
+      "id": "sancti:09-29:1:w",
+      "pt": "Dedicação de São Miguel Arcanjo",
+      "path": "review/i18n/006m/pt-calendar-editorial.json",
+      "pointer": "/entries/181"
+    },
+    {
+      "id": "tempora:Pent19-0:2:g",
+      "pt": "XIX Domingo depois de Pentecostes",
+      "path": "review/i18n/006m/pt-calendar-editorial.json",
+      "pointer": "/entries/182"
+    },
+    {
+      "id": "sancti:10-07:2:w",
+      "pt": "Nossa Senhora do Rosário",
+      "path": "review/i18n/006m/pt-calendar-editorial.json",
+      "pointer": "/entries/183"
+    },
+    {
+      "id": "tempora:Pent20-0:2:g",
+      "pt": "XX Domingo depois de Pentecostes",
+      "path": "review/i18n/006m/pt-calendar-editorial.json",
+      "pointer": "/entries/184"
+    },
+    {
+      "id": "sancti:10-11:2:w",
+      "pt": "Maternidade da Bem-aventurada Virgem Maria",
+      "path": "review/i18n/006m/pt-calendar-editorial.json",
+      "pointer": "/entries/185"
+    },
+    {
+      "id": "tempora:Pent21-0:2:g",
+      "pt": "XXI Domingo depois de Pentecostes",
+      "path": "review/i18n/006m/pt-calendar-editorial.json",
+      "pointer": "/entries/186"
+    },
+    {
+      "id": "sancti:10-18:2:r",
+      "pt": "São Lucas, evangelista",
+      "path": "review/i18n/006m/pt-calendar-editorial.json",
+      "pointer": "/entries/187"
+    },
+    {
+      "id": "sancti:10-DU:1:w",
+      "pt": "Nosso Senhor Jesus Cristo Rei",
+      "path": "review/i18n/006m/pt-calendar-editorial.json",
+      "pointer": "/entries/188"
+    },
+    {
+      "id": "sancti:10-28:2:r",
+      "pt": "Santos Simão e Judas, apóstolos",
+      "path": "review/i18n/006m/pt-calendar-editorial.json",
+      "pointer": "/entries/189"
+    },
+    {
+      "id": "sancti:11-01:1:w",
+      "pt": "Todos os Santos",
+      "path": "review/i18n/006m/pt-calendar-editorial.json",
+      "pointer": "/entries/190"
+    },
+    {
+      "id": "tempora:Pent23-0:2:g",
+      "pt": "XXIII Domingo depois de Pentecostes",
+      "path": "review/i18n/006m/pt-calendar-editorial.json",
+      "pointer": "/entries/191"
+    },
+    {
+      "id": "sancti:11-02m1:1:b",
+      "pt": "Comemoração de Todos os Fiéis Defuntos — Primeira Missa",
+      "path": "review/i18n/006m/pt-calendar-editorial.json",
+      "pointer": "/entries/192"
+    },
+    {
+      "id": "sancti:11-02m2:1:b",
+      "pt": "Comemoração de Todos os Fiéis Defuntos — Segunda Missa",
+      "path": "review/i18n/006m/pt-calendar-editorial.json",
+      "pointer": "/entries/193"
+    },
+    {
+      "id": "sancti:11-02m3:1:b",
+      "pt": "Comemoração de Todos os Fiéis Defuntos — Terceira Missa",
+      "path": "review/i18n/006m/pt-calendar-editorial.json",
+      "pointer": "/entries/194"
+    },
+    {
+      "id": "tempora:Epi5-0:2:g",
+      "pt": "V Domingo depois da Epifania",
+      "path": "review/i18n/006m/pt-calendar-editorial.json",
+      "pointer": "/entries/195"
+    },
+    {
+      "id": "sancti:11-09:2:w",
+      "pt": "Dedicação da Arquibasílica do Santíssimo Salvador",
+      "path": "review/i18n/006m/pt-calendar-editorial.json",
+      "pointer": "/entries/196"
+    },
+    {
+      "id": "tempora:Epi6-0:2:g",
+      "pt": "VI Domingo depois da Epifania",
+      "path": "review/i18n/006m/pt-calendar-editorial.json",
+      "pointer": "/entries/197"
+    },
+    {
+      "id": "tempora:Pent24-0:2:g",
+      "pt": "XXIV e último Domingo depois de Pentecostes",
+      "path": "review/i18n/006m/pt-calendar-editorial.json",
+      "pointer": "/entries/198"
+    },
+    {
+      "id": "sancti:11-30:2:r",
+      "pt": "Santo André, apóstolo",
+      "path": "review/i18n/006m/pt-calendar-editorial.json",
+      "pointer": "/entries/199"
+    },
+    {
+      "id": "sancti:12-21:2:r",
+      "pt": "São Tomé, apóstolo",
+      "path": "review/i18n/006m/pt-calendar-editorial.json",
+      "pointer": "/entries/200"
+    },
+    {
+      "id": "tempora:Adv4-3:2:v",
+      "pt": "Quarta-feira da IV semana do Advento",
+      "path": "review/i18n/006m/pt-calendar-editorial.json",
+      "pointer": "/entries/201"
+    },
+    {
+      "id": "sancti:01-11cc:4:r",
+      "pt": "São Higino, papa e mártir",
+      "path": "review/i18n/006m/pt-calendar-editorial.json",
+      "pointer": "/entries/202"
+    },
+    {
+      "id": "sancti:01-18r:4:w",
+      "pt": "Santa Prisca, virgem",
+      "path": "review/i18n/006m/pt-calendar-editorial.json",
+      "pointer": "/entries/203"
+    },
+    {
+      "id": "sancti:01-25r:3:w",
+      "pt": "Conversão de São Paulo, apóstolo",
+      "path": "review/i18n/006m/pt-calendar-editorial.json",
+      "pointer": "/entries/204"
+    },
+    {
+      "id": "sancti:02-22:2:w",
+      "pt": "Cátedra de São Pedro",
+      "path": "review/i18n/006m/pt-calendar-editorial.json",
+      "pointer": "/entries/205"
+    },
+    {
+      "id": "sancti:05-31:2:w",
+      "pt": "Realeza da Bem-aventurada Virgem Maria",
+      "path": "review/i18n/006m/pt-calendar-editorial.json",
+      "pointer": "/entries/206"
+    },
+    {
+      "id": "sancti:06-28r:2:v",
+      "pt": "Vigília dos Santos Pedro e Paulo",
+      "path": "review/i18n/006m/pt-calendar-editorial.json",
+      "pointer": "/entries/207"
+    },
+    {
+      "id": "tempora:Pent22-0:2:g",
+      "pt": "XXII Domingo depois de Pentecostes",
+      "path": "review/i18n/006m/pt-calendar-editorial.json",
+      "pointer": "/entries/208"
+    }
+  ]
+}
