@@ -1,0 +1,85 @@
+{
+  "phase": "008F5F2",
+  "productionApproved": false,
+  "baselineSha256": "225f5218235eb0180ef32a3f3b1eabc6880bac041023e11c51eec66d1a53ce8d",
+  "candidate": {
+    "name": "Ad-Orientem-AO-I18N-008F5F2-review.zip",
+    "sha256": "b8243f3286e71338da9a1c4c8d0ced23cf1a8cfa441dba5ac6a70120ed31e43d",
+    "bytes": 44027876
+  },
+  "kit": {
+    "name": "AO-I18N-008F5F2-second-litany-kit.zip",
+    "sha256": "38f7ab72046985d252d1d3ccb34901080a37871ece24488c0fa879a2b85b8dcc",
+    "bytes": 16643
+  },
+  "source": {
+    "latinBlob": "99bde667a9b0b2b70f5d7e50d5e7006f6483e73c",
+    "path": "Tempora/Quad6-6r.txt",
+    "lines": [
+      403,
+      453
+    ],
+    "fingerprintChecks": 31,
+    "editionVerified": false
+  },
+  "coverage": {
+    "newPositions": 5,
+    "litanyGroups": 4,
+    "invocationResponsePairs": 30,
+    "textUnits": 60,
+    "manualPreparationGate": 1,
+    "positions": {
+      "none": [
+        79,
+        80
+      ],
+      "font": [
+        100,
+        101
+      ],
+      "fontBaptism": [
+        101,
+        102
+      ],
+      "detached": [
+        81,
+        82
+      ],
+      "detachedBaptism": [
+        81,
+        82
+      ]
+    }
+  },
+  "qualification": {
+    "nodeVersion": "22.16.0",
+    "modelChecks": 214007,
+    "inventoryAndHookChecks": 1075,
+    "baptismIndexChecks": 745,
+    "total": 215827,
+    "failed": 0,
+    "scenarios": 120,
+    "mainVisits": 10668,
+    "baptismIndexScenarios": 6,
+    "baptismIndexVisits": 52,
+    "offlineInventory": 517,
+    "archiveZipIntegrity": "passed",
+    "browser": "not executed",
+    "serviceWorkerRuntime": "not executed",
+    "resolver": "not executed"
+  },
+  "archive": {
+    "unchanged": 570,
+    "modified": 3,
+    "added": 1,
+    "removed": 0,
+    "hashes": {
+      "offline-worker.js": "4b7585edae1274bebfad454de2ad106f9370623d8a4258cf373a92f9b812ddde",
+      "vigil-fire-review.html": "fcd0e7443e2220781039d8f4028440c9c93d64e6fa10ca7100d127d8c5da5531",
+      "src/pray/vigil-fire.mjs": "d3537411c2e75b011cd57d3319f23fd7e005513bfe7197b0d5e67d24af0dea4c",
+      "src/pray/vigil-second-litany-data.mjs": "d2a0d9784361d5608e166891deec099421f62e7bd059fde53090244cff31ed54"
+    }
+  },
+  "scope": "Complete second Litany original provisional Polish draft, 30 pairs, kneeling in four groups, separate manual preparation completion and Mass Kyrie boundary. Concurrent preparation described, not simulated; priest-cantor contingency documented. Optional ordinations referenced only. Source anomaly nativitátem tuum and punctuation line 436 preserved. No actual Mass text or native handoff, no browser/runtime, approved edition, rights or independent linguistic approval. Existing baptism hold and detached join preserved. GitHub manifest only; patch and tests in kit.",
+  "next": "008F5G1: Kyrie, Gloria, bells and Collect; preserve distinct Vigil entrance omissions, qualify source against native Mass model."
+}
