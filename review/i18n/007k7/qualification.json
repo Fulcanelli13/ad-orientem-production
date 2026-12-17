@@ -1,0 +1,81 @@
+{
+  "schema": "AO_PT_REVIEW_UPDATE_007K7_V1",
+  "status": "REVIEW_ONLY",
+  "productionApproved": false,
+  "pins": [
+    {
+      "path": "review/i18n/007k6/portuguese-review.html",
+      "blob": "dfc5399b16e95d4836978a04f8dd4618d653cbc9"
+    },
+    {
+      "path": "review/i18n/007k7/session-editorial.json",
+      "blob": "ff044a6e28e5ac637f9263f34efdbd982056e77e"
+    },
+    {
+      "path": "review/i18n/007c/pt-calendar-editorial-v2.json",
+      "blob": "3de43f0f78d9891e6e4905e8bd6d5f4025181949"
+    },
+    {
+      "path": "review/i18n/006r/pt-native-ui-labels.json",
+      "blob": "89c6563d7059a231bcfafbc6f16234994acc633c"
+    },
+    {
+      "path": "review/i18n/007k7/chant-boundary-review.json",
+      "blob": "400ed66c44f3d8d99133afcad0d8dfa7b949fb55"
+    },
+    {
+      "path": "review/i18n/007k7/portuguese-review.html",
+      "blob": "8d0326cc0d711f4c40484b774848a561ce5d40cc"
+    }
+  ],
+  "counts": {
+    "titleOccurrences": 263,
+    "speakerCorrections": 4,
+    "calendarTitles": 470,
+    "calendarDates": 735,
+    "uiLabelsStaged": 92,
+    "chantCandidates": 19,
+    "remainingChantHolds": 11,
+    "assertions": 273
+  },
+  "models": [
+    {
+      "form": "LOW",
+      "mode": "LIVE",
+      "cards": 65,
+      "translated": 242,
+      "metadata": 13,
+      "held": 6
+    },
+    {
+      "form": "LOW",
+      "mode": "MISSAL",
+      "cards": 66,
+      "translated": 242,
+      "metadata": 13,
+      "held": 6
+    },
+    {
+      "form": "MISSA_CANTATA_INCENSE",
+      "mode": "LIVE",
+      "cards": 65,
+      "translated": 247,
+      "metadata": 15,
+      "held": 6
+    },
+    {
+      "form": "MISSA_CANTATA_INCENSE",
+      "mode": "MISSAL",
+      "cards": 67,
+      "translated": 247,
+      "metadata": 15,
+      "held": 6
+    }
+  ],
+  "limitations": [
+    "Static calendar lookup from retained editorial date registry, not native date resolver.",
+    "UI labels staged in payload, not fully bound to native language selector.",
+    "HTML JavaScript syntax and data checks only; no browser execution.",
+    "Chant candidates not inserted into session until actual native source proof is available."
+  ]
+}
