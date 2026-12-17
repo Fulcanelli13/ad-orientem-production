@@ -1,0 +1,58 @@
+{
+  "phase": "008F4F",
+  "productionApproved": false,
+  "baselineSha256": "d9e5495575e5a5ea1307aad72037886d473af4a3340053223cd3036daac4f219",
+  "candidate": {
+    "name": "Ad-Orientem-AO-I18N-008F4F-review.zip",
+    "sha256": "f79af3cb6df1b870bf8beab1b24fc45a97dc552bfa2ea2aeab7fb90994810602",
+    "bytes": 43980769
+  },
+  "kit": {
+    "name": "AO-I18N-008F4F-good-friday-qualification-kit.zip",
+    "sha256": "ffbb24b75c951befa92e56f39051a5b01fee59cc12634810acce25ee7a000b25",
+    "bytes": 63740
+  },
+  "coverage": {
+    "ceremonialPositionsPerBranch": 168,
+    "chantGroups": 24,
+    "chantTextUnits": 65,
+    "communionRenderedSourceItems": 30,
+    "nativeGapFindings": 7,
+    "textAndSourceHolds": 3
+  },
+  "qualification": {
+    "nodeVersion": "22.16.0",
+    "regressionChecks": 32419,
+    "additionalModelChecks": 4273,
+    "mockedDOMChecks": 26,
+    "total": 36718,
+    "failed": 0,
+    "fullScenarios": 8,
+    "fullSequenceVisits": 1344,
+    "chantStopAndBranchCases": 184,
+    "rewinds": 184,
+    "offlineInventory": 505,
+    "archiveZipIntegrity": "passed",
+    "browser": "not executed",
+    "serviceWorkerRuntime": "not executed",
+    "resolver": "not executed",
+    "sourceHashReverification": "not rerun; prior verified John witnesses retained"
+  },
+  "archive": {
+    "unchanged": 555,
+    "modified": 7,
+    "added": 0,
+    "removed": 0,
+    "hashes": {
+      "good-friday-opening.html": "ff4ce43b56cbf7e8314f8f008727e15b0672cf42a403d2e921ad40d2e475db02",
+      "offline-worker.js": "80e9ad1ca419de1429e5f0976ceaee3e72427fb2da13b09cf3616a0e705df962",
+      "src/pray/communion-data.mjs": "0882757ec398f5007e3a55bd8a4218f767411e93b0b253bdbf1b608a02a18edf",
+      "src/pray/cross-data.mjs": "71b93c876ac83563006df5bd29aa9bd3903a91dc6fd496858ae4e86bac537121",
+      "src/pray/good-friday-opening-data.mjs": "3f34f75c3f440e2f527f81226b7f4bc5f70fe34e7b4c8b09fbb36999c91ff529",
+      "src/pray/good-friday-opening.mjs": "a6c28f3e0cd67dea4c34c458b5a668ae9e14e1148b4980f0d078567c8fc802c1",
+      "src/pray/good-friday-sequence-ui.mjs": "61296c1c95e2c661309cc579194b972263d29aa575e6eba8062b38978497cc19"
+    }
+  },
+  "scope": "Review-only corrections: restore solemn/simple Passion rubrics, ministerial cues for intercessions and Communion, silent collective adoration notice and end-of-review notice. Seven native cinematic gaps documented, not patched. Cross-reference to Holy Thursday Communion n.29 not recovered in pinned base or revised witnesses; no inferred procedure. Optional Matins responsories, papal name/vacancy, simple-form Confiteor attribution, source anomalies, edition resolution, source rights and independent approval remain outstanding. Native engine unchanged. Mock DOM test covers opening, mode/form, wrong source rejection and back navigation, not full real browser rendering or import. GitHub manifest only; patch, tests and native gap register in downloadable kit.",
+  "next": "008F5A: Easter Vigil source and native inventory, blessing of new fire."
+}
