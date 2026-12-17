@@ -1,0 +1,69 @@
+{
+  "phase": "008F4E",
+  "productionApproved": false,
+  "baselineSha256": "86441941c295f85e4d8f929c775a5450a0368254b1fe4d797a0d05941b844b9d",
+  "candidate": {
+    "name": "Ad-Orientem-AO-I18N-008F4E-review.zip",
+    "sha256": "d9e5495575e5a5ea1307aad72037886d473af4a3340053223cd3036daac4f219",
+    "bytes": 43980183
+  },
+  "kit": {
+    "name": "AO-I18N-008F4E-communion-kit.zip",
+    "sha256": "5f476608a876fea7910c8d47d7dcfc226970838452ac779a68dcd946fd20495d",
+    "bytes": 21141
+  },
+  "source": {
+    "latinBlob": "42304b04375b189a573eba0dc0dd1cfc985864a0",
+    "path": "Tempora/Quad6-5r.txt",
+    "lines": [
+      370,
+      437
+    ],
+    "editionVerified": false
+  },
+  "coverage": {
+    "openingPositions": 12,
+    "passionPositions": 101,
+    "intercessionPositions": 27,
+    "crossPositions": 11,
+    "communionPositions": 17,
+    "totalPositionsPerBranch": 168,
+    "independentChantGroups": 24,
+    "communionSourceTextOccurrences": 28,
+    "processionalAntiphons": 3,
+    "thanksgivingPrayers": 3,
+    "newManualPauses": 3,
+    "optionalPsalmSegments": 34
+  },
+  "qualification": {
+    "nodeVersion": "22.16.0",
+    "modelAndTextChecks": 31385,
+    "integrityAndUI": 1034,
+    "total": 32419,
+    "failed": 0,
+    "scenarios": 8,
+    "visits": 1344,
+    "inventory": 505,
+    "latinSourceLineChecks": 117,
+    "newCommunionSourceLineChecks": 28,
+    "chantStopScenarios": 23,
+    "archiveZipIntegrity": "passed",
+    "browser": "not executed",
+    "serviceWorkerRuntime": "not executed",
+    "resolver": "not executed"
+  },
+  "archive": {
+    "unchanged": 558,
+    "modified": 3,
+    "added": 1,
+    "removed": 0,
+    "hashes": {
+      "offline-worker.js": "e47fcf67c2ec6befd994d2dfe700ea60199dd64d1af984f4541e270a1ebcc401",
+      "src/pray/good-friday-sequence-ui.mjs": "539a530f068117d97a8eaf822cdf58f6f9a88c4511af1be1df257aac04e40486",
+      "src/pray/good-friday-sequence.mjs": "d742c35e34cd7cfc34cf861465384b2bef3dd7b21bd67ee1e304176a9115ace1",
+      "src/pray/communion-data.mjs": "35604c6cd706c83e55bd8b077cd471e6b3518d7978c3bba5b5ed24d2500e4679"
+    }
+  },
+  "scope": "Continuous same-document review from mandatory doxology through Communion and departure. Provisional Polish drafts; source Pater noster anomaly dimittibus preserved in data, candidate dimittimus displayed and disclosed. Confiteor reused from existing Ordinary draft; simple-form attribution and referenced Holy Thursday distribution procedure unqualified. Optional Psalm 21 reused from stripping reader; Matins responsories not included. Three manually gated intervals; no guessed global postures. John requires local-source imports. No production or native cinematic change, no active Schola ticker. Browser, resolver, source rights, independent linguistic approval outstanding. Full patch and test scripts in kit; GitHub manifest only.",
+  "next": "008F4F: consolidate Good Friday qualification, resolve cross-reference and text issues where possible, verify transitions and identify native integration blockers before Easter Vigil."
+}
