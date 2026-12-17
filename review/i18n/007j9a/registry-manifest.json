@@ -1,0 +1,136 @@
+{
+  "schema": "AO_PT_CONSOLIDATED_REGISTRY_MANIFEST_V1",
+  "status": "REVIEW_ONLY",
+  "productionApproved": false,
+  "canOpenLiveSession": false,
+  "pinnedSourceRef": "22485d21f20b90b2d940bb0499f35cc2e37a9c30",
+  "sourceRegistry": {
+    "path": "review/i18n/007j9a/source-registry.json",
+    "blob": "0bfe582664e1897290a1ed2c48ac80da0c505c40"
+  },
+  "indexBuilder": {
+    "path": "review/i18n/007j9a/registry-index.mjs",
+    "blob": "c0262aa0d6c6dc469b4b4bfdcfcbc8243fb62015"
+  },
+  "shards": [
+    {
+      "path": "review/i18n/007j9a/shard-01.json",
+      "blob": "9cdaad44354c42c04a83a213d9f47652e566a433",
+      "bytes": 375958,
+      "indexRange": [
+        0,
+        12
+      ],
+      "packages": 12,
+      "entries": 2061,
+      "paired": 0,
+      "ptOnly": 512,
+      "latinOnly": 0,
+      "unclassified": 1549,
+      "qualificationCommit": "b583ec50481382efd6d53371319af47336f71cc8"
+    },
+    {
+      "path": "review/i18n/007j9a/shard-02.json",
+      "blob": "d4bf20babf447a594cfee00caf211280a95fd33e",
+      "bytes": 1560499,
+      "indexRange": [
+        12,
+        24
+      ],
+      "packages": 12,
+      "entries": 7403,
+      "paired": 0,
+      "ptOnly": 239,
+      "latinOnly": 0,
+      "unclassified": 7164,
+      "qualificationCommit": "8a3205a2e88d7410be214e4edd7df0043274589d"
+    },
+    {
+      "path": "review/i18n/007j9a/shard-03.json",
+      "blob": "f83d1ebd30d3b2b220eb5e9710de8d97f7a7c61c",
+      "bytes": 1040192,
+      "indexRange": [
+        24,
+        36
+      ],
+      "packages": 12,
+      "entries": 4807,
+      "paired": 67,
+      "ptOnly": 271,
+      "latinOnly": 100,
+      "unclassified": 4369,
+      "qualificationCommit": "1d18e19b47fbb3c8df55b1e33f383ddcf8fbde40"
+    },
+    {
+      "path": "review/i18n/007j9a/shard-04.json",
+      "blob": "82634c0ce718b76fadadec70437679bb59c7ab1b",
+      "bytes": 532145,
+      "indexRange": [
+        36,
+        48
+      ],
+      "packages": 12,
+      "entries": 1966,
+      "paired": 760,
+      "ptOnly": 104,
+      "latinOnly": 33,
+      "unclassified": 1069,
+      "qualificationCommit": "ab958edfe0a3eafee229b220b6159b227038ef07"
+    },
+    {
+      "path": "review/i18n/007j9a/shard-05.json",
+      "blob": "d7cf75ea7859f4d6a62e097d0c806e2b6f38c30d",
+      "bytes": 282365,
+      "indexRange": [
+        48,
+        60
+      ],
+      "packages": 12,
+      "entries": 1183,
+      "paired": 966,
+      "ptOnly": 11,
+      "latinOnly": 8,
+      "unclassified": 198,
+      "qualificationCommit": "adae684b2ab2e3a5e5b1eec45e36d7336df6ac6d"
+    },
+    {
+      "path": "review/i18n/007j9a/shard-06.json",
+      "blob": "7c7e7beb258c24a72a3ecc8abfa56f3c29b0cbee",
+      "bytes": 330771,
+      "indexRange": [
+        60,
+        73
+      ],
+      "packages": 13,
+      "entries": 1308,
+      "paired": 819,
+      "ptOnly": 0,
+      "latinOnly": 9,
+      "unclassified": 480,
+      "qualificationCommit": "faf779fa0cfd1577f3562d8db52bcfa69ec68545"
+    }
+  ],
+  "totals": {
+    "packages": 73,
+    "entries": 18728,
+    "paired": 2612,
+    "ptOnly": 1137,
+    "latinOnly": 150,
+    "unclassified": 14829
+  },
+  "qualification": {
+    "sourcePackageBlobMatches": 73,
+    "objectPointersVerifiedDuringGeneration": 18728,
+    "manifestChecks": 82,
+    "nativeReplays": 0,
+    "approvedTexts": 0,
+    "persistedShardBlobsConfirmed": 6,
+    "fullPersistedShardReadback": false
+  },
+  "holds": [
+    "This is a single logical source registry with six physical index shards, not a merged translation payload. Pointer counts are object occurrences, not distinct prayers or approved bilingual texts. Strings in arrays and nested language maps may require dedicated adapters; field-name classification is heuristic, especially in legacy packages.",
+    "Some evidence-only packages contain raw metadata, witness texts, duplicated projections or old editorial proposals. No silent winner selection. Both 007j7b4 final-Sunday packages preserved; reconciliation required.",
+    "Earlier packages 006–007i are inventoried but legacy field semantics need schema-specific extraction. Separately branched work absent from pinned source tree is out of scope.",
+    "Shards 02 and 03 are large; downstream consumers should load them from repository checkout rather than rely on the contents API. No production integration, independent textual approval or rights clearance."
+  ]
+}
