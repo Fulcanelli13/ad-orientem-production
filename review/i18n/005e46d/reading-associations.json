@@ -1,0 +1,3584 @@
+{
+  "schema": "AO_ES_E46D_READING_ASSOCIATIONS_V1",
+  "productionApproved": false,
+  "runtimeAllowed": false,
+  "inputs": {
+    "corpus": "0e11bacde704fa7ba25bdc7ae98da698d03d0596",
+    "prior": "4f1f6911c3e163faebb4951bdcbc44152c0b0c22",
+    "general": {
+      "path": "data/mass/scripture-reading-witness-register.v1.json",
+      "blob": "8343e282125d3109ee2e248d6c2921f07cd5e1fc"
+    },
+    "temporal": {
+      "path": "data/mass/scripture-temporal-sunday-source-audit.v1.json",
+      "blob": "b8f3fe9b627bc33ce74d25fd99220d379b8bf229"
+    },
+    "segmented": {
+      "path": "data/mass/scripture-segmented-proper.v1.json",
+      "blob": "c2016d80e9a6da0b7f98e0603633e3dfffcd9ba2"
+    },
+    "secondary": {
+      "path": "data/mass/scripture-temporal-sunday-second-witness-audit.v1.json",
+      "blob": "4d0bdc6b611d6259330535c5958cc0bcd863d797"
+    }
+  },
+  "rows": [
+    {
+      "semanticId": "Pent01-0a/EPISTLE/reading",
+      "sourceRef": "6d1e60a5a0341cbcb0854a01e2d119831708f86d:Lectio:reading",
+      "rawCitation": "!1 Joannnes 4:8-21",
+      "segments": [
+        {
+          "book": "1 John",
+          "chapter": 4,
+          "verseStart": 8,
+          "verseEnd": 21
+        }
+      ],
+      "aliasWitness": null,
+      "options": [],
+      "status": "PINNED_SOURCE_ONLY_HELD",
+      "es": null,
+      "runtimeAllowed": false
+    },
+    {
+      "semanticId": "Pent01-0a/GOSPEL/reading",
+      "sourceRef": "6d1e60a5a0341cbcb0854a01e2d119831708f86d:Evangelium:reading",
+      "rawCitation": "!Luc 6:36-42",
+      "segments": [
+        {
+          "book": "Luke",
+          "chapter": 6,
+          "verseStart": 36,
+          "verseEnd": 42
+        }
+      ],
+      "aliasWitness": null,
+      "options": [],
+      "status": "PINNED_SOURCE_ONLY_HELD",
+      "es": null,
+      "runtimeAllowed": false
+    },
+    {
+      "semanticId": "Pent02-0/EPISTLE/reading",
+      "sourceRef": "934264dad5ea530084fc8dfe15eed79edf07c607:Lectio:reading",
+      "rawCitation": "!1 John 3:13-18",
+      "segments": [
+        {
+          "book": "1 John",
+          "chapter": 3,
+          "verseStart": 13,
+          "verseEnd": 18
+        }
+      ],
+      "aliasWitness": null,
+      "options": [
+        {
+          "register": "general",
+          "path": "Tempora/Pent02-0",
+          "reference": "1John 3:13–18",
+          "incipit": "carissimi nolite mirari si odit vos mundus nos scimus quoniam translati sumus de morte ad vitam quoniam diligimus",
+          "url": "https://github.com/DivinumOfficium/divinum-officium/blob/master/web/www/missa/Latin/Tempora/Pent02-0.txt",
+          "segments": [
+            {
+              "book": "1 John",
+              "chapter": 3,
+              "verseStart": 13,
+              "verseEnd": 18
+            }
+          ],
+          "citationMatch": true,
+          "incipitMatch": true
+        },
+        {
+          "register": "temporal",
+          "path": "Tempora/Pent02-0",
+          "reference": "1John 3:13–18",
+          "incipit": "carissimi nolite mirari si odit vos mundus nos scimus quoniam translati sumus de morte ad vitam quoniam diligimus",
+          "url": "https://github.com/DivinumOfficium/divinum-officium/blob/master/web/www/missa/Latin/Tempora/Pent02-0.txt",
+          "segments": [
+            {
+              "book": "1 John",
+              "chapter": 3,
+              "verseStart": 13,
+              "verseEnd": 18
+            }
+          ],
+          "citationMatch": true,
+          "incipitMatch": true
+        },
+        {
+          "register": "secondary",
+          "path": "Tempora/Pent02-0",
+          "reference": "1John 3:13–18",
+          "incipit": null,
+          "url": "https://1962missal.com/temporale/dom-ii-post-pentecosten/",
+          "segments": [
+            {
+              "book": "1 John",
+              "chapter": 3,
+              "verseStart": 13,
+              "verseEnd": 18
+            }
+          ],
+          "citationMatch": true,
+          "incipitMatch": false
+        }
+      ],
+      "status": "REGISTER_CITATION_AND_INCIPIT_MATCH",
+      "es": null,
+      "runtimeAllowed": false
+    },
+    {
+      "semanticId": "Pent02-0/GOSPEL/reading",
+      "sourceRef": "934264dad5ea530084fc8dfe15eed79edf07c607:Evangelium:reading",
+      "rawCitation": "!Luc 14:16-24",
+      "segments": [
+        {
+          "book": "Luke",
+          "chapter": 14,
+          "verseStart": 16,
+          "verseEnd": 24
+        }
+      ],
+      "aliasWitness": null,
+      "options": [
+        {
+          "register": "general",
+          "path": "Tempora/Pent02-0",
+          "reference": "Luke 14:16–24",
+          "incipit": "in illo tempore dixit jesus pharisaeis parabolam hanc homo quidam fecit coenam magnam et vocavit multos et misit",
+          "url": "https://github.com/DivinumOfficium/divinum-officium/blob/master/web/www/missa/Latin/Tempora/Pent02-0.txt",
+          "segments": [
+            {
+              "book": "Luke",
+              "chapter": 14,
+              "verseStart": 16,
+              "verseEnd": 24
+            }
+          ],
+          "citationMatch": true,
+          "incipitMatch": true
+        },
+        {
+          "register": "temporal",
+          "path": "Tempora/Pent02-0",
+          "reference": "Luke 14:16–24",
+          "incipit": "in illo tempore dixit jesus pharisaeis parabolam hanc homo quidam fecit coenam magnam et vocavit multos et misit",
+          "url": "https://github.com/DivinumOfficium/divinum-officium/blob/master/web/www/missa/Latin/Tempora/Pent02-0.txt",
+          "segments": [
+            {
+              "book": "Luke",
+              "chapter": 14,
+              "verseStart": 16,
+              "verseEnd": 24
+            }
+          ],
+          "citationMatch": true,
+          "incipitMatch": true
+        },
+        {
+          "register": "secondary",
+          "path": "Tempora/Pent02-0",
+          "reference": "Luke 14:16–24",
+          "incipit": null,
+          "url": "https://1962missal.com/temporale/dom-ii-post-pentecosten/",
+          "segments": [
+            {
+              "book": "Luke",
+              "chapter": 14,
+              "verseStart": 16,
+              "verseEnd": 24
+            }
+          ],
+          "citationMatch": true,
+          "incipitMatch": false
+        }
+      ],
+      "status": "REGISTER_CITATION_AND_INCIPIT_MATCH",
+      "es": null,
+      "runtimeAllowed": false
+    },
+    {
+      "semanticId": "Pent03-0r/EPISTLE/reading",
+      "sourceRef": "5628953fcc4824127c76690438af1c43493fb6b1:Lectio:reading",
+      "rawCitation": "!1 Pet. 5:6-11",
+      "segments": [
+        {
+          "book": "1 Peter",
+          "chapter": 5,
+          "verseStart": 6,
+          "verseEnd": 11
+        }
+      ],
+      "aliasWitness": null,
+      "options": [
+        {
+          "register": "general",
+          "path": "Tempora/Pent03-0",
+          "reference": "1Peter 5:6–11",
+          "incipit": "carissimi humiliamini sub potenti manu dei ut vos exaltet in tempore visitationis omnem sollicitudinem vestram projicientes in eum",
+          "url": "https://github.com/DivinumOfficium/divinum-officium/blob/master/web/www/missa/Latin/Tempora/Pent03-0.txt",
+          "segments": [
+            {
+              "book": "1 Peter",
+              "chapter": 5,
+              "verseStart": 6,
+              "verseEnd": 11
+            }
+          ],
+          "citationMatch": true,
+          "incipitMatch": true
+        },
+        {
+          "register": "secondary",
+          "path": "Tempora/Pent03-0",
+          "reference": "1Peter 5:6–11",
+          "incipit": null,
+          "url": "https://1962missal.com/temporale/dom-iii-post-pentecosten/",
+          "segments": [
+            {
+              "book": "1 Peter",
+              "chapter": 5,
+              "verseStart": 6,
+              "verseEnd": 11
+            }
+          ],
+          "citationMatch": true,
+          "incipitMatch": false
+        }
+      ],
+      "status": "REGISTER_CITATION_AND_INCIPIT_MATCH",
+      "es": null,
+      "runtimeAllowed": false
+    },
+    {
+      "semanticId": "Pent03-0r/GOSPEL/reading",
+      "sourceRef": "5628953fcc4824127c76690438af1c43493fb6b1:Evangelium:reading",
+      "rawCitation": "!Luc 15:1-10",
+      "segments": [
+        {
+          "book": "Luke",
+          "chapter": 15,
+          "verseStart": 1,
+          "verseEnd": 10
+        }
+      ],
+      "aliasWitness": null,
+      "options": [
+        {
+          "register": "general",
+          "path": "Tempora/Pent03-0",
+          "reference": "Luke 15:1–10",
+          "incipit": "in illo tempore erant appropinquantes ad jesum publicani et peccatores ut audirent illum et murmurabant pharisaei et scribae",
+          "url": "https://github.com/DivinumOfficium/divinum-officium/blob/master/web/www/missa/Latin/Tempora/Pent03-0.txt",
+          "segments": [
+            {
+              "book": "Luke",
+              "chapter": 15,
+              "verseStart": 1,
+              "verseEnd": 10
+            }
+          ],
+          "citationMatch": true,
+          "incipitMatch": true
+        },
+        {
+          "register": "secondary",
+          "path": "Tempora/Pent03-0",
+          "reference": "Luke 15:1–10",
+          "incipit": null,
+          "url": "https://1962missal.com/temporale/dom-iii-post-pentecosten/",
+          "segments": [
+            {
+              "book": "Luke",
+              "chapter": 15,
+              "verseStart": 1,
+              "verseEnd": 10
+            }
+          ],
+          "citationMatch": true,
+          "incipitMatch": false
+        }
+      ],
+      "status": "REGISTER_CITATION_AND_INCIPIT_MATCH",
+      "es": null,
+      "runtimeAllowed": false
+    },
+    {
+      "semanticId": "Pent04-0/EPISTLE/reading",
+      "sourceRef": "bb3f6bc65d635934faf7cf20092d1bfb38a2db86:Lectio:reading",
+      "rawCitation": "!Rom 8:18-23",
+      "segments": [
+        {
+          "book": "Romans",
+          "chapter": 8,
+          "verseStart": 18,
+          "verseEnd": 23
+        }
+      ],
+      "aliasWitness": null,
+      "options": [
+        {
+          "register": "general",
+          "path": "Tempora/Pent04-0",
+          "reference": "Romans 8:18–23",
+          "incipit": "fratres existimo quod non sunt condignae passiones hujus temporis ad futuram gloriam quae revelabitur in nobis nam exspectatio",
+          "url": "https://github.com/DivinumOfficium/divinum-officium/blob/master/web/www/missa/Latin/Tempora/Pent04-0.txt",
+          "segments": [
+            {
+              "book": "Romans",
+              "chapter": 8,
+              "verseStart": 18,
+              "verseEnd": 23
+            }
+          ],
+          "citationMatch": true,
+          "incipitMatch": true
+        },
+        {
+          "register": "temporal",
+          "path": "Tempora/Pent04-0",
+          "reference": "Romans 8:18–23",
+          "incipit": "fratres existimo quod non sunt condignae passiones hujus temporis ad futuram gloriam quae revelabitur in nobis nam exspectatio",
+          "url": "https://github.com/DivinumOfficium/divinum-officium/blob/master/web/www/missa/Latin/Tempora/Pent04-0.txt",
+          "segments": [
+            {
+              "book": "Romans",
+              "chapter": 8,
+              "verseStart": 18,
+              "verseEnd": 23
+            }
+          ],
+          "citationMatch": true,
+          "incipitMatch": true
+        },
+        {
+          "register": "secondary",
+          "path": "Tempora/Pent04-0",
+          "reference": "Romans 8:18–23",
+          "incipit": null,
+          "url": "https://1962missal.com/temporale/dom-iv-post-pentecosten/",
+          "segments": [
+            {
+              "book": "Romans",
+              "chapter": 8,
+              "verseStart": 18,
+              "verseEnd": 23
+            }
+          ],
+          "citationMatch": true,
+          "incipitMatch": false
+        }
+      ],
+      "status": "REGISTER_CITATION_AND_INCIPIT_MATCH",
+      "es": null,
+      "runtimeAllowed": false
+    },
+    {
+      "semanticId": "Pent04-0/GOSPEL/reading",
+      "sourceRef": "bb3f6bc65d635934faf7cf20092d1bfb38a2db86:Evangelium:reading",
+      "rawCitation": "!Luc 5:1-11",
+      "segments": [
+        {
+          "book": "Luke",
+          "chapter": 5,
+          "verseStart": 1,
+          "verseEnd": 11
+        }
+      ],
+      "aliasWitness": null,
+      "options": [
+        {
+          "register": "general",
+          "path": "Tempora/Pent04-0",
+          "reference": "Luke 5:1–11",
+          "incipit": "in illo tempore cum turbae irruerent in jesum ut audirent verbum dei et ipse stabat secus stagnum genesareth",
+          "url": "https://github.com/DivinumOfficium/divinum-officium/blob/master/web/www/missa/Latin/Tempora/Pent04-0.txt",
+          "segments": [
+            {
+              "book": "Luke",
+              "chapter": 5,
+              "verseStart": 1,
+              "verseEnd": 11
+            }
+          ],
+          "citationMatch": true,
+          "incipitMatch": true
+        },
+        {
+          "register": "temporal",
+          "path": "Tempora/Pent04-0",
+          "reference": "Luke 5:1–11",
+          "incipit": "in illo tempore cum turbae irruerent in jesum ut audirent verbum dei et ipse stabat secus stagnum genesareth",
+          "url": "https://github.com/DivinumOfficium/divinum-officium/blob/master/web/www/missa/Latin/Tempora/Pent04-0.txt",
+          "segments": [
+            {
+              "book": "Luke",
+              "chapter": 5,
+              "verseStart": 1,
+              "verseEnd": 11
+            }
+          ],
+          "citationMatch": true,
+          "incipitMatch": true
+        },
+        {
+          "register": "secondary",
+          "path": "Tempora/Pent04-0",
+          "reference": "Luke 5:1–11",
+          "incipit": null,
+          "url": "https://1962missal.com/temporale/dom-iv-post-pentecosten/",
+          "segments": [
+            {
+              "book": "Luke",
+              "chapter": 5,
+              "verseStart": 1,
+              "verseEnd": 11
+            }
+          ],
+          "citationMatch": true,
+          "incipitMatch": false
+        }
+      ],
+      "status": "REGISTER_CITATION_AND_INCIPIT_MATCH",
+      "es": null,
+      "runtimeAllowed": false
+    },
+    {
+      "semanticId": "Pent05-0/EPISTLE/reading",
+      "sourceRef": "2cc7d77d47defc63e10812988aa49bb5be0b953b:Lectio:reading",
+      "rawCitation": "!1 Pet 3:8-15",
+      "segments": [
+        {
+          "book": "1 Peter",
+          "chapter": 3,
+          "verseStart": 8,
+          "verseEnd": 15
+        }
+      ],
+      "aliasWitness": null,
+      "options": [
+        {
+          "register": "general",
+          "path": "Tempora/Pent05-0",
+          "reference": "1Peter 3:8–15",
+          "incipit": "carissimi omnes unanimes in oratione estote compatientes fraternitatis amatores misericordes modesti humiles non reddentes malum pro malo nec",
+          "url": "https://github.com/DivinumOfficium/divinum-officium/blob/master/web/www/missa/Latin/Tempora/Pent05-0.txt",
+          "segments": [
+            {
+              "book": "1 Peter",
+              "chapter": 3,
+              "verseStart": 8,
+              "verseEnd": 15
+            }
+          ],
+          "citationMatch": true,
+          "incipitMatch": true
+        },
+        {
+          "register": "temporal",
+          "path": "Tempora/Pent05-0",
+          "reference": "1Peter 3:8–15",
+          "incipit": "carissimi omnes unanimes in oratione estote compatientes fraternitatis amatores misericordes modesti humiles non reddentes malum pro malo nec",
+          "url": "https://github.com/DivinumOfficium/divinum-officium/blob/master/web/www/missa/Latin/Tempora/Pent05-0.txt",
+          "segments": [
+            {
+              "book": "1 Peter",
+              "chapter": 3,
+              "verseStart": 8,
+              "verseEnd": 15
+            }
+          ],
+          "citationMatch": true,
+          "incipitMatch": true
+        },
+        {
+          "register": "secondary",
+          "path": "Tempora/Pent05-0",
+          "reference": "1Peter 3:8–15",
+          "incipit": null,
+          "url": "https://1962missal.com/temporale/dom-v-post-pentecosten/",
+          "segments": [
+            {
+              "book": "1 Peter",
+              "chapter": 3,
+              "verseStart": 8,
+              "verseEnd": 15
+            }
+          ],
+          "citationMatch": true,
+          "incipitMatch": false
+        }
+      ],
+      "status": "REGISTER_CITATION_AND_INCIPIT_MATCH",
+      "es": null,
+      "runtimeAllowed": false
+    },
+    {
+      "semanticId": "Pent05-0/GOSPEL/reading",
+      "sourceRef": "2cc7d77d47defc63e10812988aa49bb5be0b953b:Evangelium:reading",
+      "rawCitation": "!Matt 5:20-24",
+      "segments": [
+        {
+          "book": "Matthew",
+          "chapter": 5,
+          "verseStart": 20,
+          "verseEnd": 24
+        }
+      ],
+      "aliasWitness": null,
+      "options": [
+        {
+          "register": "general",
+          "path": "Tempora/Pent05-0",
+          "reference": "Matthew 5:20–24",
+          "incipit": "in illo tempore dixit jesus discipulis suis nisi abundaverit justitia vestra plus quam scribarum et pharisaeorum non intrabitis",
+          "url": "https://github.com/DivinumOfficium/divinum-officium/blob/master/web/www/missa/Latin/Tempora/Pent05-0.txt",
+          "segments": [
+            {
+              "book": "Matthew",
+              "chapter": 5,
+              "verseStart": 20,
+              "verseEnd": 24
+            }
+          ],
+          "citationMatch": true,
+          "incipitMatch": true
+        },
+        {
+          "register": "temporal",
+          "path": "Tempora/Pent05-0",
+          "reference": "Matthew 5:20–24",
+          "incipit": "in illo tempore dixit jesus discipulis suis nisi abundaverit justitia vestra plus quam scribarum et pharisaeorum non intrabitis",
+          "url": "https://github.com/DivinumOfficium/divinum-officium/blob/master/web/www/missa/Latin/Tempora/Pent05-0.txt",
+          "segments": [
+            {
+              "book": "Matthew",
+              "chapter": 5,
+              "verseStart": 20,
+              "verseEnd": 24
+            }
+          ],
+          "citationMatch": true,
+          "incipitMatch": true
+        },
+        {
+          "register": "secondary",
+          "path": "Tempora/Pent05-0",
+          "reference": "Matthew 5:20–24",
+          "incipit": null,
+          "url": "https://1962missal.com/temporale/dom-v-post-pentecosten/",
+          "segments": [
+            {
+              "book": "Matthew",
+              "chapter": 5,
+              "verseStart": 20,
+              "verseEnd": 24
+            }
+          ],
+          "citationMatch": true,
+          "incipitMatch": false
+        }
+      ],
+      "status": "REGISTER_CITATION_AND_INCIPIT_MATCH",
+      "es": null,
+      "runtimeAllowed": false
+    },
+    {
+      "semanticId": "Pent06-0/EPISTLE/reading",
+      "sourceRef": "69bee3bc296f2f371b1091967a14c4bb07b12d2b:Lectio:reading",
+      "rawCitation": "!Rom 6:3-11",
+      "segments": [
+        {
+          "book": "Romans",
+          "chapter": 6,
+          "verseStart": 3,
+          "verseEnd": 11
+        }
+      ],
+      "aliasWitness": null,
+      "options": [
+        {
+          "register": "general",
+          "path": "Tempora/Pent06-0",
+          "reference": "Romans 6:3–11",
+          "incipit": "fratres quicumque baptizati sumus in christo jesu in morte ipsius baptizati sumus consepulti enim sumus cum illo per",
+          "url": "https://github.com/DivinumOfficium/divinum-officium/blob/master/web/www/missa/Latin/Tempora/Pent06-0.txt",
+          "segments": [
+            {
+              "book": "Romans",
+              "chapter": 6,
+              "verseStart": 3,
+              "verseEnd": 11
+            }
+          ],
+          "citationMatch": true,
+          "incipitMatch": true
+        },
+        {
+          "register": "temporal",
+          "path": "Tempora/Pent06-0",
+          "reference": "Romans 6:3–11",
+          "incipit": "fratres quicumque baptizati sumus in christo jesu in morte ipsius baptizati sumus consepulti enim sumus cum illo per",
+          "url": "https://github.com/DivinumOfficium/divinum-officium/blob/master/web/www/missa/Latin/Tempora/Pent06-0.txt",
+          "segments": [
+            {
+              "book": "Romans",
+              "chapter": 6,
+              "verseStart": 3,
+              "verseEnd": 11
+            }
+          ],
+          "citationMatch": true,
+          "incipitMatch": true
+        },
+        {
+          "register": "secondary",
+          "path": "Tempora/Pent06-0",
+          "reference": "Romans 6:3–11",
+          "incipit": null,
+          "url": "https://1962missal.com/temporale/dom-vi-post-pentecosten/",
+          "segments": [
+            {
+              "book": "Romans",
+              "chapter": 6,
+              "verseStart": 3,
+              "verseEnd": 11
+            }
+          ],
+          "citationMatch": true,
+          "incipitMatch": false
+        }
+      ],
+      "status": "REGISTER_CITATION_AND_INCIPIT_MATCH",
+      "es": null,
+      "runtimeAllowed": false
+    },
+    {
+      "semanticId": "Pent06-0/GOSPEL/reading",
+      "sourceRef": "69bee3bc296f2f371b1091967a14c4bb07b12d2b:Evangelium:reading",
+      "rawCitation": "!Marc 8:1-9",
+      "segments": [
+        {
+          "book": "Mark",
+          "chapter": 8,
+          "verseStart": 1,
+          "verseEnd": 9
+        }
+      ],
+      "aliasWitness": null,
+      "options": [
+        {
+          "register": "general",
+          "path": "Tempora/Pent06-0",
+          "reference": "Mark 8:1–9",
+          "incipit": "in illo tempore cum turba multa esset cum jesu nec haberent quod manducarent convocatis discipulis ait illis misereor",
+          "url": "https://github.com/DivinumOfficium/divinum-officium/blob/master/web/www/missa/Latin/Tempora/Pent06-0.txt",
+          "segments": [
+            {
+              "book": "Mark",
+              "chapter": 8,
+              "verseStart": 1,
+              "verseEnd": 9
+            }
+          ],
+          "citationMatch": true,
+          "incipitMatch": true
+        },
+        {
+          "register": "temporal",
+          "path": "Tempora/Pent06-0",
+          "reference": "Mark 8:1–9",
+          "incipit": "in illo tempore cum turba multa esset cum jesu nec haberent quod manducarent convocatis discipulis ait illis misereor",
+          "url": "https://github.com/DivinumOfficium/divinum-officium/blob/master/web/www/missa/Latin/Tempora/Pent06-0.txt",
+          "segments": [
+            {
+              "book": "Mark",
+              "chapter": 8,
+              "verseStart": 1,
+              "verseEnd": 9
+            }
+          ],
+          "citationMatch": true,
+          "incipitMatch": true
+        },
+        {
+          "register": "secondary",
+          "path": "Tempora/Pent06-0",
+          "reference": "Mark 8:1–9",
+          "incipit": null,
+          "url": "https://1962missal.com/temporale/dom-vi-post-pentecosten/",
+          "segments": [
+            {
+              "book": "Mark",
+              "chapter": 8,
+              "verseStart": 1,
+              "verseEnd": 9
+            }
+          ],
+          "citationMatch": true,
+          "incipitMatch": false
+        }
+      ],
+      "status": "REGISTER_CITATION_AND_INCIPIT_MATCH",
+      "es": null,
+      "runtimeAllowed": false
+    },
+    {
+      "semanticId": "Pent07-0/EPISTLE/reading",
+      "sourceRef": "cd63373d6ad1fac0015b09f084c9634f585066c6:Lectio:reading",
+      "rawCitation": "!Rom 6:19-23",
+      "segments": [
+        {
+          "book": "Romans",
+          "chapter": 6,
+          "verseStart": 19,
+          "verseEnd": 23
+        }
+      ],
+      "aliasWitness": null,
+      "options": [
+        {
+          "register": "general",
+          "path": "Tempora/Pent07-0",
+          "reference": "Romans 6:19–23",
+          "incipit": "fratres humanum dico propter infirmitatem carnis vestrae sicut enim exhibuistis membra vestra servire immunditiae et iniquitati ad iniquitatem",
+          "url": "https://github.com/DivinumOfficium/divinum-officium/blob/master/web/www/missa/Latin/Tempora/Pent07-0.txt",
+          "segments": [
+            {
+              "book": "Romans",
+              "chapter": 6,
+              "verseStart": 19,
+              "verseEnd": 23
+            }
+          ],
+          "citationMatch": true,
+          "incipitMatch": true
+        },
+        {
+          "register": "temporal",
+          "path": "Tempora/Pent07-0",
+          "reference": "Romans 6:19–23",
+          "incipit": "fratres humanum dico propter infirmitatem carnis vestrae sicut enim exhibuistis membra vestra servire immunditiae et iniquitati ad iniquitatem",
+          "url": "https://github.com/DivinumOfficium/divinum-officium/blob/master/web/www/missa/Latin/Tempora/Pent07-0.txt",
+          "segments": [
+            {
+              "book": "Romans",
+              "chapter": 6,
+              "verseStart": 19,
+              "verseEnd": 23
+            }
+          ],
+          "citationMatch": true,
+          "incipitMatch": true
+        },
+        {
+          "register": "secondary",
+          "path": "Tempora/Pent07-0",
+          "reference": "Romans 6:19–23",
+          "incipit": null,
+          "url": "https://1962missal.com/temporale/dom-vii-post-pentecosten/",
+          "segments": [
+            {
+              "book": "Romans",
+              "chapter": 6,
+              "verseStart": 19,
+              "verseEnd": 23
+            }
+          ],
+          "citationMatch": true,
+          "incipitMatch": false
+        }
+      ],
+      "status": "REGISTER_CITATION_AND_INCIPIT_MATCH",
+      "es": null,
+      "runtimeAllowed": false
+    },
+    {
+      "semanticId": "Pent07-0/GOSPEL/reading",
+      "sourceRef": "cd63373d6ad1fac0015b09f084c9634f585066c6:Evangelium:reading",
+      "rawCitation": "!Matt 7:15-21",
+      "segments": [
+        {
+          "book": "Matthew",
+          "chapter": 7,
+          "verseStart": 15,
+          "verseEnd": 21
+        }
+      ],
+      "aliasWitness": null,
+      "options": [
+        {
+          "register": "general",
+          "path": "Tempora/Pent07-0",
+          "reference": "Matthew 7:15–21",
+          "incipit": "in illo tempore dixit jesus discipulis suis attendite a falsis prophetis qui veniunt ad vos in vestimentis ovium",
+          "url": "https://github.com/DivinumOfficium/divinum-officium/blob/master/web/www/missa/Latin/Tempora/Pent07-0.txt",
+          "segments": [
+            {
+              "book": "Matthew",
+              "chapter": 7,
+              "verseStart": 15,
+              "verseEnd": 21
+            }
+          ],
+          "citationMatch": true,
+          "incipitMatch": true
+        },
+        {
+          "register": "temporal",
+          "path": "Tempora/Pent07-0",
+          "reference": "Matthew 7:15–21",
+          "incipit": "in illo tempore dixit jesus discipulis suis attendite a falsis prophetis qui veniunt ad vos in vestimentis ovium",
+          "url": "https://github.com/DivinumOfficium/divinum-officium/blob/master/web/www/missa/Latin/Tempora/Pent07-0.txt",
+          "segments": [
+            {
+              "book": "Matthew",
+              "chapter": 7,
+              "verseStart": 15,
+              "verseEnd": 21
+            }
+          ],
+          "citationMatch": true,
+          "incipitMatch": true
+        },
+        {
+          "register": "secondary",
+          "path": "Tempora/Pent07-0",
+          "reference": "Matthew 7:15–21",
+          "incipit": null,
+          "url": "https://1962missal.com/temporale/dom-vii-post-pentecosten/",
+          "segments": [
+            {
+              "book": "Matthew",
+              "chapter": 7,
+              "verseStart": 15,
+              "verseEnd": 21
+            }
+          ],
+          "citationMatch": true,
+          "incipitMatch": false
+        }
+      ],
+      "status": "REGISTER_CITATION_AND_INCIPIT_MATCH",
+      "es": null,
+      "runtimeAllowed": false
+    },
+    {
+      "semanticId": "Pent08-0/EPISTLE/reading",
+      "sourceRef": "383e8b29b153b404136886ee52500f87ca11259f:Lectio:reading",
+      "rawCitation": "!Rom 8:12-17",
+      "segments": [
+        {
+          "book": "Romans",
+          "chapter": 8,
+          "verseStart": 12,
+          "verseEnd": 17
+        }
+      ],
+      "aliasWitness": null,
+      "options": [
+        {
+          "register": "general",
+          "path": "Tempora/Pent08-0",
+          "reference": "Romans 8:12–17",
+          "incipit": "fratres debitores sumus non carni ut secundum carnem vivamus si enim secundum carnem vixeritis moriemini si autem spiritu",
+          "url": "https://github.com/DivinumOfficium/divinum-officium/blob/master/web/www/missa/Latin/Tempora/Pent08-0.txt",
+          "segments": [
+            {
+              "book": "Romans",
+              "chapter": 8,
+              "verseStart": 12,
+              "verseEnd": 17
+            }
+          ],
+          "citationMatch": true,
+          "incipitMatch": true
+        },
+        {
+          "register": "temporal",
+          "path": "Tempora/Pent08-0",
+          "reference": "Romans 8:12–17",
+          "incipit": "fratres debitores sumus non carni ut secundum carnem vivamus si enim secundum carnem vixeritis moriemini si autem spiritu",
+          "url": "https://github.com/DivinumOfficium/divinum-officium/blob/master/web/www/missa/Latin/Tempora/Pent08-0.txt",
+          "segments": [
+            {
+              "book": "Romans",
+              "chapter": 8,
+              "verseStart": 12,
+              "verseEnd": 17
+            }
+          ],
+          "citationMatch": true,
+          "incipitMatch": true
+        },
+        {
+          "register": "secondary",
+          "path": "Tempora/Pent08-0",
+          "reference": "Romans 8:12–17",
+          "incipit": null,
+          "url": "https://1962missal.com/temporale/dom-viii-post-pentecosten/",
+          "segments": [
+            {
+              "book": "Romans",
+              "chapter": 8,
+              "verseStart": 12,
+              "verseEnd": 17
+            }
+          ],
+          "citationMatch": true,
+          "incipitMatch": false
+        }
+      ],
+      "status": "REGISTER_CITATION_AND_INCIPIT_MATCH",
+      "es": null,
+      "runtimeAllowed": false
+    },
+    {
+      "semanticId": "Pent08-0/GOSPEL/reading",
+      "sourceRef": "383e8b29b153b404136886ee52500f87ca11259f:Evangelium:reading",
+      "rawCitation": "!Luc 16:1-9",
+      "segments": [
+        {
+          "book": "Luke",
+          "chapter": 16,
+          "verseStart": 1,
+          "verseEnd": 9
+        }
+      ],
+      "aliasWitness": null,
+      "options": [
+        {
+          "register": "general",
+          "path": "Tempora/Pent08-0",
+          "reference": "Luke 16:1–9",
+          "incipit": "in illo tempore dixit jesus discipulis suis parabolam hanc homo quidam erat dives qui habebat villicum et hic",
+          "url": "https://github.com/DivinumOfficium/divinum-officium/blob/master/web/www/missa/Latin/Tempora/Pent08-0.txt",
+          "segments": [
+            {
+              "book": "Luke",
+              "chapter": 16,
+              "verseStart": 1,
+              "verseEnd": 9
+            }
+          ],
+          "citationMatch": true,
+          "incipitMatch": true
+        },
+        {
+          "register": "temporal",
+          "path": "Tempora/Pent08-0",
+          "reference": "Luke 16:1–9",
+          "incipit": "in illo tempore dixit jesus discipulis suis parabolam hanc homo quidam erat dives qui habebat villicum et hic",
+          "url": "https://github.com/DivinumOfficium/divinum-officium/blob/master/web/www/missa/Latin/Tempora/Pent08-0.txt",
+          "segments": [
+            {
+              "book": "Luke",
+              "chapter": 16,
+              "verseStart": 1,
+              "verseEnd": 9
+            }
+          ],
+          "citationMatch": true,
+          "incipitMatch": true
+        },
+        {
+          "register": "secondary",
+          "path": "Tempora/Pent08-0",
+          "reference": "Luke 16:1–9",
+          "incipit": null,
+          "url": "https://1962missal.com/temporale/dom-viii-post-pentecosten/",
+          "segments": [
+            {
+              "book": "Luke",
+              "chapter": 16,
+              "verseStart": 1,
+              "verseEnd": 9
+            }
+          ],
+          "citationMatch": true,
+          "incipitMatch": false
+        }
+      ],
+      "status": "REGISTER_CITATION_AND_INCIPIT_MATCH",
+      "es": null,
+      "runtimeAllowed": false
+    },
+    {
+      "semanticId": "Pent09-0/EPISTLE/reading",
+      "sourceRef": "183c70f49d62b4f796bac2425405676633894a70:Lectio:reading",
+      "rawCitation": "!1 Cor 10:6-13",
+      "segments": [
+        {
+          "book": "1 Corinthians",
+          "chapter": 10,
+          "verseStart": 6,
+          "verseEnd": 13
+        }
+      ],
+      "aliasWitness": null,
+      "options": [
+        {
+          "register": "general",
+          "path": "Tempora/Pent09-0",
+          "reference": "1Corinthians 10:6–13",
+          "incipit": "fratres non simus concupiscentes malorum sicut et illi concupierunt neque idololatrae efficiamini sicut quidam ex ipsis quemadmodum scriptum",
+          "url": "https://github.com/DivinumOfficium/divinum-officium/blob/master/web/www/missa/Latin/Tempora/Pent09-0.txt",
+          "segments": [
+            {
+              "book": "1 Corinthians",
+              "chapter": 10,
+              "verseStart": 6,
+              "verseEnd": 13
+            }
+          ],
+          "citationMatch": true,
+          "incipitMatch": true
+        },
+        {
+          "register": "temporal",
+          "path": "Tempora/Pent09-0",
+          "reference": "1Corinthians 10:6–13",
+          "incipit": "fratres non simus concupiscentes malorum sicut et illi concupierunt neque idololatrae efficiamini sicut quidam ex ipsis quemadmodum scriptum",
+          "url": "https://github.com/DivinumOfficium/divinum-officium/blob/master/web/www/missa/Latin/Tempora/Pent09-0.txt",
+          "segments": [
+            {
+              "book": "1 Corinthians",
+              "chapter": 10,
+              "verseStart": 6,
+              "verseEnd": 13
+            }
+          ],
+          "citationMatch": true,
+          "incipitMatch": true
+        },
+        {
+          "register": "secondary",
+          "path": "Tempora/Pent09-0",
+          "reference": "1Corinthians 10:6–13",
+          "incipit": null,
+          "url": "https://1962missal.com/temporale/dom-ix-post-pentecosten/",
+          "segments": [
+            {
+              "book": "1 Corinthians",
+              "chapter": 10,
+              "verseStart": 6,
+              "verseEnd": 13
+            }
+          ],
+          "citationMatch": true,
+          "incipitMatch": false
+        }
+      ],
+      "status": "REGISTER_CITATION_AND_INCIPIT_MATCH",
+      "es": null,
+      "runtimeAllowed": false
+    },
+    {
+      "semanticId": "Pent09-0/GOSPEL/reading",
+      "sourceRef": "183c70f49d62b4f796bac2425405676633894a70:Evangelium:reading",
+      "rawCitation": "!Luc 19:41-47",
+      "segments": [
+        {
+          "book": "Luke",
+          "chapter": 19,
+          "verseStart": 41,
+          "verseEnd": 47
+        }
+      ],
+      "aliasWitness": null,
+      "options": [
+        {
+          "register": "general",
+          "path": "Tempora/Pent09-0",
+          "reference": "Luke 19:41–47",
+          "incipit": "in illo tempore cum appropinquaret jesus jerusalem videns civitatem flevit super illam dicens quia si cognovisses et tu",
+          "url": "https://github.com/DivinumOfficium/divinum-officium/blob/master/web/www/missa/Latin/Tempora/Pent09-0.txt",
+          "segments": [
+            {
+              "book": "Luke",
+              "chapter": 19,
+              "verseStart": 41,
+              "verseEnd": 47
+            }
+          ],
+          "citationMatch": true,
+          "incipitMatch": true
+        },
+        {
+          "register": "temporal",
+          "path": "Tempora/Pent09-0",
+          "reference": "Luke 19:41–47",
+          "incipit": "in illo tempore cum appropinquaret jesus jerusalem videns civitatem flevit super illam dicens quia si cognovisses et tu",
+          "url": "https://github.com/DivinumOfficium/divinum-officium/blob/master/web/www/missa/Latin/Tempora/Pent09-0.txt",
+          "segments": [
+            {
+              "book": "Luke",
+              "chapter": 19,
+              "verseStart": 41,
+              "verseEnd": 47
+            }
+          ],
+          "citationMatch": true,
+          "incipitMatch": true
+        },
+        {
+          "register": "secondary",
+          "path": "Tempora/Pent09-0",
+          "reference": "Luke 19:41–47",
+          "incipit": null,
+          "url": "https://1962missal.com/temporale/dom-ix-post-pentecosten/",
+          "segments": [
+            {
+              "book": "Luke",
+              "chapter": 19,
+              "verseStart": 41,
+              "verseEnd": 47
+            }
+          ],
+          "citationMatch": true,
+          "incipitMatch": false
+        }
+      ],
+      "status": "REGISTER_CITATION_AND_INCIPIT_MATCH",
+      "es": null,
+      "runtimeAllowed": false
+    },
+    {
+      "semanticId": "Pent10-0/EPISTLE/reading",
+      "sourceRef": "1c3263fa5a1b321a9b4bc2f00dd2bd500069cef3:Lectio:reading",
+      "rawCitation": "!1 Cor 12:2-11",
+      "segments": [
+        {
+          "book": "1 Corinthians",
+          "chapter": 12,
+          "verseStart": 2,
+          "verseEnd": 11
+        }
+      ],
+      "aliasWitness": null,
+      "options": [
+        {
+          "register": "general",
+          "path": "Tempora/Pent10-0",
+          "reference": "1 Corinthians 12:2–11",
+          "incipit": "Scitis quoniam cum gentes",
+          "url": "https://missale.online/proprium/en/tempore/dominica_x_post_pentecosten",
+          "segments": [
+            {
+              "book": "1 Corinthians",
+              "chapter": 12,
+              "verseStart": 2,
+              "verseEnd": 11
+            }
+          ],
+          "citationMatch": true,
+          "incipitMatch": true
+        },
+        {
+          "register": "secondary",
+          "path": "Tempora/Pent10-0",
+          "reference": "1 Corinthians 12:2–11",
+          "incipit": null,
+          "url": "https://1962missal.com/temporale/dom-x-post-pentecosten/",
+          "segments": [
+            {
+              "book": "1 Corinthians",
+              "chapter": 12,
+              "verseStart": 2,
+              "verseEnd": 11
+            }
+          ],
+          "citationMatch": true,
+          "incipitMatch": false
+        }
+      ],
+      "status": "REGISTER_CITATION_AND_INCIPIT_MATCH",
+      "es": null,
+      "runtimeAllowed": false
+    },
+    {
+      "semanticId": "Pent10-0/GOSPEL/reading",
+      "sourceRef": "1c3263fa5a1b321a9b4bc2f00dd2bd500069cef3:Evangelium:reading",
+      "rawCitation": "!Luc 18:9-14",
+      "segments": [
+        {
+          "book": "Luke",
+          "chapter": 18,
+          "verseStart": 9,
+          "verseEnd": 14
+        }
+      ],
+      "aliasWitness": null,
+      "options": [
+        {
+          "register": "general",
+          "path": "Tempora/Pent10-0",
+          "reference": "Luke 18:9–14",
+          "incipit": "Dixit Jesus ad quosdam",
+          "url": "https://missale.online/proprium/en/tempore/dominica_x_post_pentecosten",
+          "segments": [
+            {
+              "book": "Luke",
+              "chapter": 18,
+              "verseStart": 9,
+              "verseEnd": 14
+            }
+          ],
+          "citationMatch": true,
+          "incipitMatch": true
+        },
+        {
+          "register": "secondary",
+          "path": "Tempora/Pent10-0",
+          "reference": "Luke 18:9–14",
+          "incipit": null,
+          "url": "https://1962missal.com/temporale/dom-x-post-pentecosten/",
+          "segments": [
+            {
+              "book": "Luke",
+              "chapter": 18,
+              "verseStart": 9,
+              "verseEnd": 14
+            }
+          ],
+          "citationMatch": true,
+          "incipitMatch": false
+        }
+      ],
+      "status": "REGISTER_CITATION_AND_INCIPIT_MATCH",
+      "es": null,
+      "runtimeAllowed": false
+    },
+    {
+      "semanticId": "Pent11-0/EPISTLE/reading",
+      "sourceRef": "da5b4cd6cfad7938787fac5b2bd15e3748586288:Lectio:reading",
+      "rawCitation": "!1 Cor 15:1-10",
+      "segments": [
+        {
+          "book": "1 Corinthians",
+          "chapter": 15,
+          "verseStart": 1,
+          "verseEnd": 10
+        }
+      ],
+      "aliasWitness": null,
+      "options": [
+        {
+          "register": "general",
+          "path": "Tempora/Pent11-0",
+          "reference": "1 Corinthians 15:1–10",
+          "incipit": "Notum vobis facio Evangelium",
+          "url": "https://missale.online/proprium/en/tempore/dominica_xi_post_pentecosten",
+          "segments": [
+            {
+              "book": "1 Corinthians",
+              "chapter": 15,
+              "verseStart": 1,
+              "verseEnd": 10
+            }
+          ],
+          "citationMatch": true,
+          "incipitMatch": true
+        },
+        {
+          "register": "secondary",
+          "path": "Tempora/Pent11-0",
+          "reference": "1 Corinthians 15:1–10",
+          "incipit": null,
+          "url": "https://1962missal.com/temporale/dom-xi-post-pentecosten/",
+          "segments": [
+            {
+              "book": "1 Corinthians",
+              "chapter": 15,
+              "verseStart": 1,
+              "verseEnd": 10
+            }
+          ],
+          "citationMatch": true,
+          "incipitMatch": false
+        }
+      ],
+      "status": "REGISTER_CITATION_AND_INCIPIT_MATCH",
+      "es": null,
+      "runtimeAllowed": false
+    },
+    {
+      "semanticId": "Pent11-0/GOSPEL/reading",
+      "sourceRef": "da5b4cd6cfad7938787fac5b2bd15e3748586288:Evangelium:reading",
+      "rawCitation": "!Marc 7:31-37",
+      "segments": [
+        {
+          "book": "Mark",
+          "chapter": 7,
+          "verseStart": 31,
+          "verseEnd": 37
+        }
+      ],
+      "aliasWitness": null,
+      "options": [
+        {
+          "register": "general",
+          "path": "Tempora/Pent11-0",
+          "reference": "Mark 7:31–37",
+          "incipit": "Exiens Jesus de finibus Tyri",
+          "url": "https://missale.online/proprium/en/tempore/dominica_xi_post_pentecosten",
+          "segments": [
+            {
+              "book": "Mark",
+              "chapter": 7,
+              "verseStart": 31,
+              "verseEnd": 37
+            }
+          ],
+          "citationMatch": true,
+          "incipitMatch": true
+        },
+        {
+          "register": "secondary",
+          "path": "Tempora/Pent11-0",
+          "reference": "Mark 7:31–37",
+          "incipit": null,
+          "url": "https://1962missal.com/temporale/dom-xi-post-pentecosten/",
+          "segments": [
+            {
+              "book": "Mark",
+              "chapter": 7,
+              "verseStart": 31,
+              "verseEnd": 37
+            }
+          ],
+          "citationMatch": true,
+          "incipitMatch": false
+        }
+      ],
+      "status": "REGISTER_CITATION_AND_INCIPIT_MATCH",
+      "es": null,
+      "runtimeAllowed": false
+    },
+    {
+      "semanticId": "Pent12-0/EPISTLE/reading",
+      "sourceRef": "83f334b8cfaa68f3db52d659074b1e2a0ffb26f9:Lectio:reading",
+      "rawCitation": "!2 Cor 3:4-9",
+      "segments": [
+        {
+          "book": "2 Corinthians",
+          "chapter": 3,
+          "verseStart": 4,
+          "verseEnd": 9
+        }
+      ],
+      "aliasWitness": null,
+      "options": [
+        {
+          "register": "general",
+          "path": "Tempora/Pent12-0",
+          "reference": "2Corinthians 3:4–9",
+          "incipit": "fratres fiduciam talem habemus per christum ad deum non quod sufficientes simus cogitare aliquid a nobis quasi ex",
+          "url": "https://github.com/DivinumOfficium/divinum-officium/blob/master/web/www/missa/Latin/Tempora/Pent12-0.txt",
+          "segments": [
+            {
+              "book": "2 Corinthians",
+              "chapter": 3,
+              "verseStart": 4,
+              "verseEnd": 9
+            }
+          ],
+          "citationMatch": true,
+          "incipitMatch": true
+        },
+        {
+          "register": "temporal",
+          "path": "Tempora/Pent12-0",
+          "reference": "2Corinthians 3:4–9",
+          "incipit": "fratres fiduciam talem habemus per christum ad deum non quod sufficientes simus cogitare aliquid a nobis quasi ex",
+          "url": "https://github.com/DivinumOfficium/divinum-officium/blob/master/web/www/missa/Latin/Tempora/Pent12-0.txt",
+          "segments": [
+            {
+              "book": "2 Corinthians",
+              "chapter": 3,
+              "verseStart": 4,
+              "verseEnd": 9
+            }
+          ],
+          "citationMatch": true,
+          "incipitMatch": true
+        },
+        {
+          "register": "secondary",
+          "path": "Tempora/Pent12-0",
+          "reference": "2Corinthians 3:4–9",
+          "incipit": null,
+          "url": "https://1962missal.com/temporale/dom-xii-post-pentecosten/",
+          "segments": [
+            {
+              "book": "2 Corinthians",
+              "chapter": 3,
+              "verseStart": 4,
+              "verseEnd": 9
+            }
+          ],
+          "citationMatch": true,
+          "incipitMatch": false
+        }
+      ],
+      "status": "REGISTER_CITATION_AND_INCIPIT_MATCH",
+      "es": null,
+      "runtimeAllowed": false
+    },
+    {
+      "semanticId": "Pent12-0/GOSPEL/reading",
+      "sourceRef": "83f334b8cfaa68f3db52d659074b1e2a0ffb26f9:Evangelium:reading",
+      "rawCitation": "!Luc 10:23-37",
+      "segments": [
+        {
+          "book": "Luke",
+          "chapter": 10,
+          "verseStart": 23,
+          "verseEnd": 37
+        }
+      ],
+      "aliasWitness": null,
+      "options": [
+        {
+          "register": "general",
+          "path": "Tempora/Pent12-0",
+          "reference": "Luke 10:23–37",
+          "incipit": "in illo tempore dixit jesus discipulis suis beati oculi qui vident quae vos videtis dico enim vobis quod",
+          "url": "https://github.com/DivinumOfficium/divinum-officium/blob/master/web/www/missa/Latin/Tempora/Pent12-0.txt",
+          "segments": [
+            {
+              "book": "Luke",
+              "chapter": 10,
+              "verseStart": 23,
+              "verseEnd": 37
+            }
+          ],
+          "citationMatch": true,
+          "incipitMatch": true
+        },
+        {
+          "register": "temporal",
+          "path": "Tempora/Pent12-0",
+          "reference": "Luke 10:23–37",
+          "incipit": "in illo tempore dixit jesus discipulis suis beati oculi qui vident quae vos videtis dico enim vobis quod",
+          "url": "https://github.com/DivinumOfficium/divinum-officium/blob/master/web/www/missa/Latin/Tempora/Pent12-0.txt",
+          "segments": [
+            {
+              "book": "Luke",
+              "chapter": 10,
+              "verseStart": 23,
+              "verseEnd": 37
+            }
+          ],
+          "citationMatch": true,
+          "incipitMatch": true
+        },
+        {
+          "register": "secondary",
+          "path": "Tempora/Pent12-0",
+          "reference": "Luke 10:23–37",
+          "incipit": null,
+          "url": "https://1962missal.com/temporale/dom-xii-post-pentecosten/",
+          "segments": [
+            {
+              "book": "Luke",
+              "chapter": 10,
+              "verseStart": 23,
+              "verseEnd": 37
+            }
+          ],
+          "citationMatch": true,
+          "incipitMatch": false
+        }
+      ],
+      "status": "REGISTER_CITATION_AND_INCIPIT_MATCH",
+      "es": null,
+      "runtimeAllowed": false
+    },
+    {
+      "semanticId": "Pent13-0/EPISTLE/reading",
+      "sourceRef": "d116ba13695c45655c28b5092a6c20be04e4514a:Lectio:reading",
+      "rawCitation": "!Gal 3:16-22",
+      "segments": [
+        {
+          "book": "Galatians",
+          "chapter": 3,
+          "verseStart": 16,
+          "verseEnd": 22
+        }
+      ],
+      "aliasWitness": null,
+      "options": [
+        {
+          "register": "general",
+          "path": "Tempora/Pent13-0",
+          "reference": "Galatians 3:16–22",
+          "incipit": "fratres abrahae dictae sunt promissiones et semini ejus non dicit et seminibus quasi in multis sed quasi in",
+          "url": "https://github.com/DivinumOfficium/divinum-officium/blob/master/web/www/missa/Latin/Tempora/Pent13-0.txt",
+          "segments": [
+            {
+              "book": "Galatians",
+              "chapter": 3,
+              "verseStart": 16,
+              "verseEnd": 22
+            }
+          ],
+          "citationMatch": true,
+          "incipitMatch": true
+        },
+        {
+          "register": "temporal",
+          "path": "Tempora/Pent13-0",
+          "reference": "Galatians 3:16–22",
+          "incipit": "fratres abrahae dictae sunt promissiones et semini ejus non dicit et seminibus quasi in multis sed quasi in",
+          "url": "https://github.com/DivinumOfficium/divinum-officium/blob/master/web/www/missa/Latin/Tempora/Pent13-0.txt",
+          "segments": [
+            {
+              "book": "Galatians",
+              "chapter": 3,
+              "verseStart": 16,
+              "verseEnd": 22
+            }
+          ],
+          "citationMatch": true,
+          "incipitMatch": true
+        },
+        {
+          "register": "secondary",
+          "path": "Tempora/Pent13-0",
+          "reference": "Galatians 3:16–22",
+          "incipit": null,
+          "url": "https://1962missal.com/temporale/dom-xiii-post-pentecosten/",
+          "segments": [
+            {
+              "book": "Galatians",
+              "chapter": 3,
+              "verseStart": 16,
+              "verseEnd": 22
+            }
+          ],
+          "citationMatch": true,
+          "incipitMatch": false
+        }
+      ],
+      "status": "REGISTER_CITATION_AND_INCIPIT_MATCH",
+      "es": null,
+      "runtimeAllowed": false
+    },
+    {
+      "semanticId": "Pent13-0/GOSPEL/reading",
+      "sourceRef": "d116ba13695c45655c28b5092a6c20be04e4514a:Evangelium:reading",
+      "rawCitation": "!Luc 17:11-19",
+      "segments": [
+        {
+          "book": "Luke",
+          "chapter": 17,
+          "verseStart": 11,
+          "verseEnd": 19
+        }
+      ],
+      "aliasWitness": null,
+      "options": [
+        {
+          "register": "general",
+          "path": "Tempora/Pent13-0",
+          "reference": "Luke 17:11–19",
+          "incipit": "in illo tempore dum iret jesus in jerusalem transibat per mediam samariam et galilaeam et cum ingrederetur quoddam",
+          "url": "https://github.com/DivinumOfficium/divinum-officium/blob/master/web/www/missa/Latin/Tempora/Pent13-0.txt",
+          "segments": [
+            {
+              "book": "Luke",
+              "chapter": 17,
+              "verseStart": 11,
+              "verseEnd": 19
+            }
+          ],
+          "citationMatch": true,
+          "incipitMatch": true
+        },
+        {
+          "register": "temporal",
+          "path": "Tempora/Pent13-0",
+          "reference": "Luke 17:11–19",
+          "incipit": "in illo tempore dum iret jesus in jerusalem transibat per mediam samariam et galilaeam et cum ingrederetur quoddam",
+          "url": "https://github.com/DivinumOfficium/divinum-officium/blob/master/web/www/missa/Latin/Tempora/Pent13-0.txt",
+          "segments": [
+            {
+              "book": "Luke",
+              "chapter": 17,
+              "verseStart": 11,
+              "verseEnd": 19
+            }
+          ],
+          "citationMatch": true,
+          "incipitMatch": true
+        },
+        {
+          "register": "secondary",
+          "path": "Tempora/Pent13-0",
+          "reference": "Luke 17:11–19",
+          "incipit": null,
+          "url": "https://1962missal.com/temporale/dom-xiii-post-pentecosten/",
+          "segments": [
+            {
+              "book": "Luke",
+              "chapter": 17,
+              "verseStart": 11,
+              "verseEnd": 19
+            }
+          ],
+          "citationMatch": true,
+          "incipitMatch": false
+        }
+      ],
+      "status": "REGISTER_CITATION_AND_INCIPIT_MATCH",
+      "es": null,
+      "runtimeAllowed": false
+    },
+    {
+      "semanticId": "Pent14-0/EPISTLE/reading",
+      "sourceRef": "b199299c3e7c9cdaa03ff6a6595717a00e909a07:Lectio:reading",
+      "rawCitation": "!Gal 5:16-24",
+      "segments": [
+        {
+          "book": "Galatians",
+          "chapter": 5,
+          "verseStart": 16,
+          "verseEnd": 24
+        }
+      ],
+      "aliasWitness": null,
+      "options": [
+        {
+          "register": "general",
+          "path": "Tempora/Pent14-0",
+          "reference": "Galatians 5:16–24",
+          "incipit": "fratres spiritu ambulate et desideria carnis non perficietis caro enim concupiscit adversus spiritum spiritus autem adversus carnem haec",
+          "url": "https://github.com/DivinumOfficium/divinum-officium/blob/master/web/www/missa/Latin/Tempora/Pent14-0.txt",
+          "segments": [
+            {
+              "book": "Galatians",
+              "chapter": 5,
+              "verseStart": 16,
+              "verseEnd": 24
+            }
+          ],
+          "citationMatch": true,
+          "incipitMatch": true
+        },
+        {
+          "register": "temporal",
+          "path": "Tempora/Pent14-0",
+          "reference": "Galatians 5:16–24",
+          "incipit": "fratres spiritu ambulate et desideria carnis non perficietis caro enim concupiscit adversus spiritum spiritus autem adversus carnem haec",
+          "url": "https://github.com/DivinumOfficium/divinum-officium/blob/master/web/www/missa/Latin/Tempora/Pent14-0.txt",
+          "segments": [
+            {
+              "book": "Galatians",
+              "chapter": 5,
+              "verseStart": 16,
+              "verseEnd": 24
+            }
+          ],
+          "citationMatch": true,
+          "incipitMatch": true
+        },
+        {
+          "register": "secondary",
+          "path": "Tempora/Pent14-0",
+          "reference": "Galatians 5:16–24",
+          "incipit": null,
+          "url": "https://1962missal.com/temporale/dom-xiv-post-pentecosten/",
+          "segments": [
+            {
+              "book": "Galatians",
+              "chapter": 5,
+              "verseStart": 16,
+              "verseEnd": 24
+            }
+          ],
+          "citationMatch": true,
+          "incipitMatch": false
+        }
+      ],
+      "status": "REGISTER_CITATION_AND_INCIPIT_MATCH",
+      "es": null,
+      "runtimeAllowed": false
+    },
+    {
+      "semanticId": "Pent14-0/GOSPEL/reading",
+      "sourceRef": "b199299c3e7c9cdaa03ff6a6595717a00e909a07:Evangelium:reading",
+      "rawCitation": "!Matt 6:24-33",
+      "segments": [
+        {
+          "book": "Matthew",
+          "chapter": 6,
+          "verseStart": 24,
+          "verseEnd": 33
+        }
+      ],
+      "aliasWitness": null,
+      "options": [
+        {
+          "register": "general",
+          "path": "Tempora/Pent14-0",
+          "reference": "Matthew 6:24–33",
+          "incipit": "in illo tempore dixit jesus discipulis suis nemo potest duobus dominis servire aut enim unum odio habebit et",
+          "url": "https://github.com/DivinumOfficium/divinum-officium/blob/master/web/www/missa/Latin/Tempora/Pent14-0.txt",
+          "segments": [
+            {
+              "book": "Matthew",
+              "chapter": 6,
+              "verseStart": 24,
+              "verseEnd": 33
+            }
+          ],
+          "citationMatch": true,
+          "incipitMatch": true
+        },
+        {
+          "register": "temporal",
+          "path": "Tempora/Pent14-0",
+          "reference": "Matthew 6:24–33",
+          "incipit": "in illo tempore dixit jesus discipulis suis nemo potest duobus dominis servire aut enim unum odio habebit et",
+          "url": "https://github.com/DivinumOfficium/divinum-officium/blob/master/web/www/missa/Latin/Tempora/Pent14-0.txt",
+          "segments": [
+            {
+              "book": "Matthew",
+              "chapter": 6,
+              "verseStart": 24,
+              "verseEnd": 33
+            }
+          ],
+          "citationMatch": true,
+          "incipitMatch": true
+        },
+        {
+          "register": "secondary",
+          "path": "Tempora/Pent14-0",
+          "reference": "Matthew 6:24–33",
+          "incipit": null,
+          "url": "https://1962missal.com/temporale/dom-xiv-post-pentecosten/",
+          "segments": [
+            {
+              "book": "Matthew",
+              "chapter": 6,
+              "verseStart": 24,
+              "verseEnd": 33
+            }
+          ],
+          "citationMatch": true,
+          "incipitMatch": false
+        }
+      ],
+      "status": "REGISTER_CITATION_AND_INCIPIT_MATCH",
+      "es": null,
+      "runtimeAllowed": false
+    },
+    {
+      "semanticId": "Pent15-0/EPISTLE/reading",
+      "sourceRef": "203de85334611c265e655c5005d4c467e874475f:Lectio:reading",
+      "rawCitation": "!Gal 5:25-26; 6:1-10",
+      "segments": [
+        {
+          "book": "Galatians",
+          "chapter": 5,
+          "verseStart": 25,
+          "verseEnd": 26
+        },
+        {
+          "book": "Galatians",
+          "chapter": 6,
+          "verseStart": 1,
+          "verseEnd": 10
+        }
+      ],
+      "aliasWitness": null,
+      "options": [
+        {
+          "register": "segmented",
+          "path": "Tempora/Pent15-0",
+          "reference": "Galatians 5:25–26; 6:1–10",
+          "incipit": "fratres si spiritu vivimus spiritu et ambulemus non efficiamur inanis gloriae cupidi invicem provocantes invicem invidentes fratres et",
+          "url": "https://github.com/DivinumOfficium/divinum-officium/blob/master/web/www/missa/Latin/Tempora/Pent15-0.txt",
+          "segments": [
+            {
+              "book": "Galatians",
+              "chapter": 5,
+              "verseStart": 25,
+              "verseEnd": 26
+            },
+            {
+              "book": "Galatians",
+              "chapter": 6,
+              "verseStart": 1,
+              "verseEnd": 10
+            }
+          ],
+          "citationMatch": true,
+          "incipitMatch": true
+        },
+        {
+          "register": "secondary",
+          "path": "Tempora/Pent15-0",
+          "reference": "Galatians 5:25–26; 6:1–10",
+          "incipit": null,
+          "url": "https://1962missal.com/temporale/dom-xv-post-pentecosten/",
+          "segments": [
+            {
+              "book": "Galatians",
+              "chapter": 5,
+              "verseStart": 25,
+              "verseEnd": 26
+            },
+            {
+              "book": "Galatians",
+              "chapter": 6,
+              "verseStart": 1,
+              "verseEnd": 10
+            }
+          ],
+          "citationMatch": true,
+          "incipitMatch": false
+        }
+      ],
+      "status": "REGISTER_CITATION_AND_INCIPIT_MATCH",
+      "es": null,
+      "runtimeAllowed": false
+    },
+    {
+      "semanticId": "Pent15-0/GOSPEL/reading",
+      "sourceRef": "203de85334611c265e655c5005d4c467e874475f:Evangelium:reading",
+      "rawCitation": "!Luc 7:11-16",
+      "segments": [
+        {
+          "book": "Luke",
+          "chapter": 7,
+          "verseStart": 11,
+          "verseEnd": 16
+        }
+      ],
+      "aliasWitness": {
+        "path": "web/www/missa/Latin/Tempora/Quad4-4.txt",
+        "blob": "6892d7d542d98a59674c38b44420e31028be1b0f",
+        "lines": [
+          [
+            39,
+            "Sequéntia ++ sancti Evangélii secúndum Lucam"
+          ],
+          [
+            40,
+            "!Luc 7:11-16"
+          ],
+          [
+            41,
+            "In illo témpore: Ibat Jesus in civitátem, quæ vocátur Naim: et ibant cum eo discípuli ejus et turba copiósa. Cum autem appropinquáret portæ civitátis, ecce, defúnctus efferebátur fílius únicus matris suæ: et hæc vídua erat, et turba civitátis multa cum illa. Quam cum vidísset Dóminus, misericórdia motus super eam, dixit illi: Noli flere. Et accéssit et tétigit lóculum. - Hi autem, qui portábant, stetérunt - Et ait: Adoléscens, tibi dico, surge. Et resédit, qui erat mórtuus, et cœpit loqui. Et dedit illum matri suæ. Accépit autem omnes timor: et magnificábant Deum, dicéntes: Quia Prophéta magnus surréxit in nobis: et quia Deus visitávit plebem suam."
+          ]
+        ]
+      },
+      "options": [
+        {
+          "register": "general",
+          "path": "Tempora/Pent15-0",
+          "reference": "Luke 7:11–16",
+          "incipit": "Ibat Jesus in civitatem",
+          "url": "https://missale.online/proprium/en/tempore/dominica_xv_post_pentecosten",
+          "segments": [
+            {
+              "book": "Luke",
+              "chapter": 7,
+              "verseStart": 11,
+              "verseEnd": 16
+            }
+          ],
+          "citationMatch": true,
+          "incipitMatch": true
+        },
+        {
+          "register": "secondary",
+          "path": "Tempora/Pent15-0",
+          "reference": "Luke 7:11–16",
+          "incipit": null,
+          "url": "https://1962missal.com/temporale/dom-xv-post-pentecosten/",
+          "segments": [
+            {
+              "book": "Luke",
+              "chapter": 7,
+              "verseStart": 11,
+              "verseEnd": 16
+            }
+          ],
+          "citationMatch": true,
+          "incipitMatch": false
+        }
+      ],
+      "status": "REGISTER_CITATION_AND_INCIPIT_MATCH",
+      "es": null,
+      "runtimeAllowed": false
+    },
+    {
+      "semanticId": "Pent16-0/EPISTLE/reading",
+      "sourceRef": "5c00f4f55a7f0cf11ccedac5361e68a53510b792:Lectio:reading",
+      "rawCitation": "!Ephes 3:13-21",
+      "segments": [
+        {
+          "book": "Ephesians",
+          "chapter": 3,
+          "verseStart": 13,
+          "verseEnd": 21
+        }
+      ],
+      "aliasWitness": null,
+      "options": [
+        {
+          "register": "general",
+          "path": "Tempora/Pent16-0",
+          "reference": "Ephesians 3:13–21",
+          "incipit": "fratres obsecro vos ne deficiatis in tribulationibus meis pro vobis quae est gloria vestra hujus rei gratia flecto",
+          "url": "https://github.com/DivinumOfficium/divinum-officium/blob/master/web/www/missa/Latin/Tempora/Pent16-0.txt",
+          "segments": [
+            {
+              "book": "Ephesians",
+              "chapter": 3,
+              "verseStart": 13,
+              "verseEnd": 21
+            }
+          ],
+          "citationMatch": true,
+          "incipitMatch": true
+        },
+        {
+          "register": "temporal",
+          "path": "Tempora/Pent16-0",
+          "reference": "Ephesians 3:13–21",
+          "incipit": "fratres obsecro vos ne deficiatis in tribulationibus meis pro vobis quae est gloria vestra hujus rei gratia flecto",
+          "url": "https://github.com/DivinumOfficium/divinum-officium/blob/master/web/www/missa/Latin/Tempora/Pent16-0.txt",
+          "segments": [
+            {
+              "book": "Ephesians",
+              "chapter": 3,
+              "verseStart": 13,
+              "verseEnd": 21
+            }
+          ],
+          "citationMatch": true,
+          "incipitMatch": true
+        },
+        {
+          "register": "secondary",
+          "path": "Tempora/Pent16-0",
+          "reference": "Ephesians 3:13–21",
+          "incipit": null,
+          "url": "https://1962missal.com/temporale/dom-xvi-post-pentecosten/",
+          "segments": [
+            {
+              "book": "Ephesians",
+              "chapter": 3,
+              "verseStart": 13,
+              "verseEnd": 21
+            }
+          ],
+          "citationMatch": true,
+          "incipitMatch": false
+        }
+      ],
+      "status": "REGISTER_CITATION_AND_INCIPIT_MATCH",
+      "es": null,
+      "runtimeAllowed": false
+    },
+    {
+      "semanticId": "Pent16-0/GOSPEL/reading",
+      "sourceRef": "5c00f4f55a7f0cf11ccedac5361e68a53510b792:Evangelium:reading",
+      "rawCitation": "!Luc 14:1-11",
+      "segments": [
+        {
+          "book": "Luke",
+          "chapter": 14,
+          "verseStart": 1,
+          "verseEnd": 11
+        }
+      ],
+      "aliasWitness": null,
+      "options": [
+        {
+          "register": "general",
+          "path": "Tempora/Pent16-0",
+          "reference": "Luke 14:1–11",
+          "incipit": "in illo tempore cum intraret jesus in domum cujusdam principis pharisaeorum sabbato manducare panem et ipsi observabant eum",
+          "url": "https://github.com/DivinumOfficium/divinum-officium/blob/master/web/www/missa/Latin/Tempora/Pent16-0.txt",
+          "segments": [
+            {
+              "book": "Luke",
+              "chapter": 14,
+              "verseStart": 1,
+              "verseEnd": 11
+            }
+          ],
+          "citationMatch": true,
+          "incipitMatch": true
+        },
+        {
+          "register": "temporal",
+          "path": "Tempora/Pent16-0",
+          "reference": "Luke 14:1–11",
+          "incipit": "in illo tempore cum intraret jesus in domum cujusdam principis pharisaeorum sabbato manducare panem et ipsi observabant eum",
+          "url": "https://github.com/DivinumOfficium/divinum-officium/blob/master/web/www/missa/Latin/Tempora/Pent16-0.txt",
+          "segments": [
+            {
+              "book": "Luke",
+              "chapter": 14,
+              "verseStart": 1,
+              "verseEnd": 11
+            }
+          ],
+          "citationMatch": true,
+          "incipitMatch": true
+        },
+        {
+          "register": "secondary",
+          "path": "Tempora/Pent16-0",
+          "reference": "Luke 14:1–11",
+          "incipit": null,
+          "url": "https://1962missal.com/temporale/dom-xvi-post-pentecosten/",
+          "segments": [
+            {
+              "book": "Luke",
+              "chapter": 14,
+              "verseStart": 1,
+              "verseEnd": 11
+            }
+          ],
+          "citationMatch": true,
+          "incipitMatch": false
+        }
+      ],
+      "status": "REGISTER_CITATION_AND_INCIPIT_MATCH",
+      "es": null,
+      "runtimeAllowed": false
+    },
+    {
+      "semanticId": "Pent17-0/EPISTLE/reading",
+      "sourceRef": "305356033d88b59493897818cd2760d13ebd863f:Lectio:reading",
+      "rawCitation": "!Ephes 4:1-6",
+      "segments": [
+        {
+          "book": "Ephesians",
+          "chapter": 4,
+          "verseStart": 1,
+          "verseEnd": 6
+        }
+      ],
+      "aliasWitness": null,
+      "options": [
+        {
+          "register": "general",
+          "path": "Tempora/Pent17-0",
+          "reference": "Ephesians 4:1–6",
+          "incipit": "fratres obsecro vos ego vinctus in domino ut digne ambuletis vocatione qua vocati estis cum omni humilitate et",
+          "url": "https://github.com/DivinumOfficium/divinum-officium/blob/master/web/www/missa/Latin/Tempora/Pent17-0.txt",
+          "segments": [
+            {
+              "book": "Ephesians",
+              "chapter": 4,
+              "verseStart": 1,
+              "verseEnd": 6
+            }
+          ],
+          "citationMatch": true,
+          "incipitMatch": true
+        },
+        {
+          "register": "temporal",
+          "path": "Tempora/Pent17-0",
+          "reference": "Ephesians 4:1–6",
+          "incipit": "fratres obsecro vos ego vinctus in domino ut digne ambuletis vocatione qua vocati estis cum omni humilitate et",
+          "url": "https://github.com/DivinumOfficium/divinum-officium/blob/master/web/www/missa/Latin/Tempora/Pent17-0.txt",
+          "segments": [
+            {
+              "book": "Ephesians",
+              "chapter": 4,
+              "verseStart": 1,
+              "verseEnd": 6
+            }
+          ],
+          "citationMatch": true,
+          "incipitMatch": true
+        },
+        {
+          "register": "secondary",
+          "path": "Tempora/Pent17-0",
+          "reference": "Ephesians 4:1–6",
+          "incipit": null,
+          "url": "https://1962missal.com/temporale/dom-xvii-post-pentecosten/",
+          "segments": [
+            {
+              "book": "Ephesians",
+              "chapter": 4,
+              "verseStart": 1,
+              "verseEnd": 6
+            }
+          ],
+          "citationMatch": true,
+          "incipitMatch": false
+        }
+      ],
+      "status": "REGISTER_CITATION_AND_INCIPIT_MATCH",
+      "es": null,
+      "runtimeAllowed": false
+    },
+    {
+      "semanticId": "Pent17-0/GOSPEL/reading",
+      "sourceRef": "305356033d88b59493897818cd2760d13ebd863f:Evangelium:reading",
+      "rawCitation": "!Matt 22:34-46",
+      "segments": [
+        {
+          "book": "Matthew",
+          "chapter": 22,
+          "verseStart": 34,
+          "verseEnd": 46
+        }
+      ],
+      "aliasWitness": null,
+      "options": [
+        {
+          "register": "general",
+          "path": "Tempora/Pent17-0",
+          "reference": "Matthew 22:34–46",
+          "incipit": "in illo tempore accesserunt ad jesum pharisaei et interrogavit eum unus ex eis legis doctor tentans eum magister",
+          "url": "https://github.com/DivinumOfficium/divinum-officium/blob/master/web/www/missa/Latin/Tempora/Pent17-0.txt",
+          "segments": [
+            {
+              "book": "Matthew",
+              "chapter": 22,
+              "verseStart": 34,
+              "verseEnd": 46
+            }
+          ],
+          "citationMatch": true,
+          "incipitMatch": true
+        },
+        {
+          "register": "temporal",
+          "path": "Tempora/Pent17-0",
+          "reference": "Matthew 22:34–46",
+          "incipit": "in illo tempore accesserunt ad jesum pharisaei et interrogavit eum unus ex eis legis doctor tentans eum magister",
+          "url": "https://github.com/DivinumOfficium/divinum-officium/blob/master/web/www/missa/Latin/Tempora/Pent17-0.txt",
+          "segments": [
+            {
+              "book": "Matthew",
+              "chapter": 22,
+              "verseStart": 34,
+              "verseEnd": 46
+            }
+          ],
+          "citationMatch": true,
+          "incipitMatch": true
+        },
+        {
+          "register": "secondary",
+          "path": "Tempora/Pent17-0",
+          "reference": "Matthew 22:34–46",
+          "incipit": null,
+          "url": "https://1962missal.com/temporale/dom-xvii-post-pentecosten/",
+          "segments": [
+            {
+              "book": "Matthew",
+              "chapter": 22,
+              "verseStart": 34,
+              "verseEnd": 46
+            }
+          ],
+          "citationMatch": true,
+          "incipitMatch": false
+        }
+      ],
+      "status": "REGISTER_CITATION_AND_INCIPIT_MATCH",
+      "es": null,
+      "runtimeAllowed": false
+    },
+    {
+      "semanticId": "Pent18-0/EPISTLE/reading",
+      "sourceRef": "12148b5f40ddfa4bb516ed6674e43911c2b58b4a:Lectio:reading",
+      "rawCitation": "!1 Cor 1:4-8",
+      "segments": [
+        {
+          "book": "1 Corinthians",
+          "chapter": 1,
+          "verseStart": 4,
+          "verseEnd": 8
+        }
+      ],
+      "aliasWitness": null,
+      "options": [
+        {
+          "register": "general",
+          "path": "Tempora/Pent18-0",
+          "reference": "1 Corinthians 1:4–8",
+          "incipit": "Gratias ago Deo meo semper pro vobis",
+          "url": "https://missale.online/proprium/en/tempore/dominica_xviii_post_pentecosten",
+          "segments": [
+            {
+              "book": "1 Corinthians",
+              "chapter": 1,
+              "verseStart": 4,
+              "verseEnd": 8
+            }
+          ],
+          "citationMatch": true,
+          "incipitMatch": true
+        },
+        {
+          "register": "secondary",
+          "path": "Tempora/Pent18-0",
+          "reference": "1 Corinthians 1:4–8",
+          "incipit": null,
+          "url": "https://1962missal.com/temporale/dom-xviii-post-pentecosten/",
+          "segments": [
+            {
+              "book": "1 Corinthians",
+              "chapter": 1,
+              "verseStart": 4,
+              "verseEnd": 8
+            }
+          ],
+          "citationMatch": true,
+          "incipitMatch": false
+        }
+      ],
+      "status": "REGISTER_CITATION_AND_INCIPIT_MATCH",
+      "es": null,
+      "runtimeAllowed": false
+    },
+    {
+      "semanticId": "Pent18-0/GOSPEL/reading",
+      "sourceRef": "12148b5f40ddfa4bb516ed6674e43911c2b58b4a:Evangelium:reading",
+      "rawCitation": "!Matt 9:1-8",
+      "segments": [
+        {
+          "book": "Matthew",
+          "chapter": 9,
+          "verseStart": 1,
+          "verseEnd": 8
+        }
+      ],
+      "aliasWitness": null,
+      "options": [
+        {
+          "register": "general",
+          "path": "Tempora/Pent18-0",
+          "reference": "Matthew 9:1–8",
+          "incipit": "Ascendens Jesus in naviculam",
+          "url": "https://missale.online/proprium/en/tempore/dominica_xviii_post_pentecosten",
+          "segments": [
+            {
+              "book": "Matthew",
+              "chapter": 9,
+              "verseStart": 1,
+              "verseEnd": 8
+            }
+          ],
+          "citationMatch": true,
+          "incipitMatch": true
+        },
+        {
+          "register": "secondary",
+          "path": "Tempora/Pent18-0",
+          "reference": "Matthew 9:1–8",
+          "incipit": null,
+          "url": "https://1962missal.com/temporale/dom-xviii-post-pentecosten/",
+          "segments": [
+            {
+              "book": "Matthew",
+              "chapter": 9,
+              "verseStart": 1,
+              "verseEnd": 8
+            }
+          ],
+          "citationMatch": true,
+          "incipitMatch": false
+        }
+      ],
+      "status": "REGISTER_CITATION_AND_INCIPIT_MATCH",
+      "es": null,
+      "runtimeAllowed": false
+    },
+    {
+      "semanticId": "Pent19-0/EPISTLE/reading",
+      "sourceRef": "1677574533e0c814c2afd9b001b7a5b6f44b22b3:Lectio:reading",
+      "rawCitation": "!Ephes 4:23-28",
+      "segments": [
+        {
+          "book": "Ephesians",
+          "chapter": 4,
+          "verseStart": 23,
+          "verseEnd": 28
+        }
+      ],
+      "aliasWitness": null,
+      "options": [
+        {
+          "register": "general",
+          "path": "Tempora/Pent19-0",
+          "reference": "Ephesians 4:23–28",
+          "incipit": "Renovamini spiritu mentis",
+          "url": "https://missale.online/proprium/en/tempore/dominica_xix_post_pentecosten",
+          "segments": [
+            {
+              "book": "Ephesians",
+              "chapter": 4,
+              "verseStart": 23,
+              "verseEnd": 28
+            }
+          ],
+          "citationMatch": true,
+          "incipitMatch": true
+        },
+        {
+          "register": "secondary",
+          "path": "Tempora/Pent19-0",
+          "reference": "Ephesians 4:23–28",
+          "incipit": null,
+          "url": "https://1962missal.com/temporale/dom-xix-post-pentecosten/",
+          "segments": [
+            {
+              "book": "Ephesians",
+              "chapter": 4,
+              "verseStart": 23,
+              "verseEnd": 28
+            }
+          ],
+          "citationMatch": true,
+          "incipitMatch": false
+        }
+      ],
+      "status": "REGISTER_CITATION_AND_INCIPIT_MATCH",
+      "es": null,
+      "runtimeAllowed": false
+    },
+    {
+      "semanticId": "Pent19-0/GOSPEL/reading",
+      "sourceRef": "1677574533e0c814c2afd9b001b7a5b6f44b22b3:Evangelium:reading",
+      "rawCitation": "!Matt 22:1-14",
+      "segments": [
+        {
+          "book": "Matthew",
+          "chapter": 22,
+          "verseStart": 1,
+          "verseEnd": 14
+        }
+      ],
+      "aliasWitness": null,
+      "options": [
+        {
+          "register": "general",
+          "path": "Tempora/Pent19-0",
+          "reference": "Matthew 22:1–14",
+          "incipit": "Loquebatur Jesus principibus sacerdotum",
+          "url": "https://missale.online/proprium/en/tempore/dominica_xix_post_pentecosten",
+          "segments": [
+            {
+              "book": "Matthew",
+              "chapter": 22,
+              "verseStart": 1,
+              "verseEnd": 14
+            }
+          ],
+          "citationMatch": true,
+          "incipitMatch": true
+        },
+        {
+          "register": "secondary",
+          "path": "Tempora/Pent19-0",
+          "reference": "Matthew 22:1–14",
+          "incipit": null,
+          "url": "https://1962missal.com/temporale/dom-xix-post-pentecosten/",
+          "segments": [
+            {
+              "book": "Matthew",
+              "chapter": 22,
+              "verseStart": 1,
+              "verseEnd": 14
+            }
+          ],
+          "citationMatch": true,
+          "incipitMatch": false
+        }
+      ],
+      "status": "REGISTER_CITATION_AND_INCIPIT_MATCH",
+      "es": null,
+      "runtimeAllowed": false
+    },
+    {
+      "semanticId": "Pent20-0/EPISTLE/reading",
+      "sourceRef": "65fb02c3c410c9ae4d969df7d862a7b078e9af89:Lectio:reading",
+      "rawCitation": "!Ephes 5:15-21",
+      "segments": [
+        {
+          "book": "Ephesians",
+          "chapter": 5,
+          "verseStart": 15,
+          "verseEnd": 21
+        }
+      ],
+      "aliasWitness": null,
+      "options": [
+        {
+          "register": "general",
+          "path": "Tempora/Pent20-0",
+          "reference": "Ephesians 5:15–21",
+          "incipit": "Videte quomodo caute ambuletis",
+          "url": "https://missale.online/proprium/en/tempore/dominica_xx_post_pentecosten",
+          "segments": [
+            {
+              "book": "Ephesians",
+              "chapter": 5,
+              "verseStart": 15,
+              "verseEnd": 21
+            }
+          ],
+          "citationMatch": true,
+          "incipitMatch": true
+        },
+        {
+          "register": "secondary",
+          "path": "Tempora/Pent20-0",
+          "reference": "Ephesians 5:15–21",
+          "incipit": null,
+          "url": "https://1962missal.com/temporale/dom-xx-post-pentecosten/",
+          "segments": [
+            {
+              "book": "Ephesians",
+              "chapter": 5,
+              "verseStart": 15,
+              "verseEnd": 21
+            }
+          ],
+          "citationMatch": true,
+          "incipitMatch": false
+        }
+      ],
+      "status": "REGISTER_CITATION_AND_INCIPIT_MATCH",
+      "es": null,
+      "runtimeAllowed": false
+    },
+    {
+      "semanticId": "Pent20-0/GOSPEL/reading",
+      "sourceRef": "65fb02c3c410c9ae4d969df7d862a7b078e9af89:Evangelium:reading",
+      "rawCitation": "!Joannes 4:46-53",
+      "segments": [
+        {
+          "book": "John",
+          "chapter": 4,
+          "verseStart": 46,
+          "verseEnd": 53
+        }
+      ],
+      "aliasWitness": null,
+      "options": [
+        {
+          "register": "general",
+          "path": "Tempora/Pent20-0",
+          "reference": "John 4:46–53",
+          "incipit": "Erat quidam regulus",
+          "url": "https://missale.online/proprium/en/tempore/dominica_xx_post_pentecosten",
+          "segments": [
+            {
+              "book": "John",
+              "chapter": 4,
+              "verseStart": 46,
+              "verseEnd": 53
+            }
+          ],
+          "citationMatch": true,
+          "incipitMatch": true
+        },
+        {
+          "register": "secondary",
+          "path": "Tempora/Pent20-0",
+          "reference": "John 4:46–53",
+          "incipit": null,
+          "url": "https://1962missal.com/temporale/dom-xx-post-pentecosten/",
+          "segments": [
+            {
+              "book": "John",
+              "chapter": 4,
+              "verseStart": 46,
+              "verseEnd": 53
+            }
+          ],
+          "citationMatch": true,
+          "incipitMatch": false
+        }
+      ],
+      "status": "REGISTER_CITATION_AND_INCIPIT_MATCH",
+      "es": null,
+      "runtimeAllowed": false
+    },
+    {
+      "semanticId": "Pent21-0/EPISTLE/reading",
+      "sourceRef": "8804e666d93fec358a44509e0219514c6142719e:Lectio:reading",
+      "rawCitation": "!Ephes 6:10-17",
+      "segments": [
+        {
+          "book": "Ephesians",
+          "chapter": 6,
+          "verseStart": 10,
+          "verseEnd": 17
+        }
+      ],
+      "aliasWitness": null,
+      "options": [
+        {
+          "register": "general",
+          "path": "Tempora/Pent21-0",
+          "reference": "Ephesians 6:10–17",
+          "incipit": "Confortamini in Domino",
+          "url": "https://missale.online/proprium/en/tempore/dominica_xxi_post_pentecosten",
+          "segments": [
+            {
+              "book": "Ephesians",
+              "chapter": 6,
+              "verseStart": 10,
+              "verseEnd": 17
+            }
+          ],
+          "citationMatch": true,
+          "incipitMatch": true
+        },
+        {
+          "register": "secondary",
+          "path": "Tempora/Pent21-0",
+          "reference": "Ephesians 6:10–17",
+          "incipit": null,
+          "url": "https://1962missal.com/temporale/dom-xxi-post-pentecosten/",
+          "segments": [
+            {
+              "book": "Ephesians",
+              "chapter": 6,
+              "verseStart": 10,
+              "verseEnd": 17
+            }
+          ],
+          "citationMatch": true,
+          "incipitMatch": false
+        }
+      ],
+      "status": "REGISTER_CITATION_AND_INCIPIT_MATCH",
+      "es": null,
+      "runtimeAllowed": false
+    },
+    {
+      "semanticId": "Pent21-0/GOSPEL/reading",
+      "sourceRef": "8804e666d93fec358a44509e0219514c6142719e:Evangelium:reading",
+      "rawCitation": "!Matt 18:23-35",
+      "segments": [
+        {
+          "book": "Matthew",
+          "chapter": 18,
+          "verseStart": 23,
+          "verseEnd": 35
+        }
+      ],
+      "aliasWitness": null,
+      "options": [
+        {
+          "register": "general",
+          "path": "Tempora/Pent21-0",
+          "reference": "Matthew 18:23–35",
+          "incipit": "Assimilatum est regnum",
+          "url": "https://missale.online/proprium/en/tempore/dominica_xxi_post_pentecosten",
+          "segments": [
+            {
+              "book": "Matthew",
+              "chapter": 18,
+              "verseStart": 23,
+              "verseEnd": 35
+            }
+          ],
+          "citationMatch": true,
+          "incipitMatch": true
+        },
+        {
+          "register": "secondary",
+          "path": "Tempora/Pent21-0",
+          "reference": "Matthew 18:23–35",
+          "incipit": null,
+          "url": "https://1962missal.com/temporale/dom-xxi-post-pentecosten/",
+          "segments": [
+            {
+              "book": "Matthew",
+              "chapter": 18,
+              "verseStart": 23,
+              "verseEnd": 35
+            }
+          ],
+          "citationMatch": true,
+          "incipitMatch": false
+        }
+      ],
+      "status": "REGISTER_CITATION_AND_INCIPIT_MATCH",
+      "es": null,
+      "runtimeAllowed": false
+    },
+    {
+      "semanticId": "Pent22-0/EPISTLE/reading",
+      "sourceRef": "3d817ff7d32eb61a606a96bddfa94193427941ae:Lectio:reading",
+      "rawCitation": "!Phil 1:6-11",
+      "segments": [
+        {
+          "book": "Philippians",
+          "chapter": 1,
+          "verseStart": 6,
+          "verseEnd": 11
+        }
+      ],
+      "aliasWitness": null,
+      "options": [
+        {
+          "register": "general",
+          "path": "Tempora/Pent22-0",
+          "reference": "Philippians 1:6–11",
+          "incipit": "fratres confidimus in domino jesu quia qui coepit in vobis opus bonum perficiet usque in diem christi jesu",
+          "url": "https://github.com/DivinumOfficium/divinum-officium/blob/master/web/www/missa/Latin/Tempora/Pent22-0.txt",
+          "segments": [
+            {
+              "book": "Philippians",
+              "chapter": 1,
+              "verseStart": 6,
+              "verseEnd": 11
+            }
+          ],
+          "citationMatch": true,
+          "incipitMatch": true
+        },
+        {
+          "register": "temporal",
+          "path": "Tempora/Pent22-0",
+          "reference": "Philippians 1:6–11",
+          "incipit": "fratres confidimus in domino jesu quia qui coepit in vobis opus bonum perficiet usque in diem christi jesu",
+          "url": "https://github.com/DivinumOfficium/divinum-officium/blob/master/web/www/missa/Latin/Tempora/Pent22-0.txt",
+          "segments": [
+            {
+              "book": "Philippians",
+              "chapter": 1,
+              "verseStart": 6,
+              "verseEnd": 11
+            }
+          ],
+          "citationMatch": true,
+          "incipitMatch": true
+        },
+        {
+          "register": "secondary",
+          "path": "Tempora/Pent22-0",
+          "reference": "Philippians 1:6–11",
+          "incipit": null,
+          "url": "https://1962missal.com/temporale/dom-xxii-post-pentecosten/",
+          "segments": [
+            {
+              "book": "Philippians",
+              "chapter": 1,
+              "verseStart": 6,
+              "verseEnd": 11
+            }
+          ],
+          "citationMatch": true,
+          "incipitMatch": false
+        }
+      ],
+      "status": "REGISTER_CITATION_AND_INCIPIT_MATCH",
+      "es": null,
+      "runtimeAllowed": false
+    },
+    {
+      "semanticId": "Pent22-0/GOSPEL/reading",
+      "sourceRef": "3d817ff7d32eb61a606a96bddfa94193427941ae:Evangelium:reading",
+      "rawCitation": "!Matt 22:15-21",
+      "segments": [
+        {
+          "book": "Matthew",
+          "chapter": 22,
+          "verseStart": 15,
+          "verseEnd": 21
+        }
+      ],
+      "aliasWitness": null,
+      "options": [
+        {
+          "register": "general",
+          "path": "Tempora/Pent22-0",
+          "reference": "Matthew 22:15–21",
+          "incipit": "in illo tempore abeuntes pharisaei consilium inierunt ut caperent jesum in sermone et mittunt ei discipulos suos cum",
+          "url": "https://github.com/DivinumOfficium/divinum-officium/blob/master/web/www/missa/Latin/Tempora/Pent22-0.txt",
+          "segments": [
+            {
+              "book": "Matthew",
+              "chapter": 22,
+              "verseStart": 15,
+              "verseEnd": 21
+            }
+          ],
+          "citationMatch": true,
+          "incipitMatch": true
+        },
+        {
+          "register": "temporal",
+          "path": "Tempora/Pent22-0",
+          "reference": "Matthew 22:15–21",
+          "incipit": "in illo tempore abeuntes pharisaei consilium inierunt ut caperent jesum in sermone et mittunt ei discipulos suos cum",
+          "url": "https://github.com/DivinumOfficium/divinum-officium/blob/master/web/www/missa/Latin/Tempora/Pent22-0.txt",
+          "segments": [
+            {
+              "book": "Matthew",
+              "chapter": 22,
+              "verseStart": 15,
+              "verseEnd": 21
+            }
+          ],
+          "citationMatch": true,
+          "incipitMatch": true
+        },
+        {
+          "register": "secondary",
+          "path": "Tempora/Pent22-0",
+          "reference": "Matthew 22:15–21",
+          "incipit": null,
+          "url": "https://1962missal.com/temporale/dom-xxii-post-pentecosten/",
+          "segments": [
+            {
+              "book": "Matthew",
+              "chapter": 22,
+              "verseStart": 15,
+              "verseEnd": 21
+            }
+          ],
+          "citationMatch": true,
+          "incipitMatch": false
+        }
+      ],
+      "status": "REGISTER_CITATION_AND_INCIPIT_MATCH",
+      "es": null,
+      "runtimeAllowed": false
+    },
+    {
+      "semanticId": "Pent23-0/EPISTLE/reading",
+      "sourceRef": "469c4a2799dc76d814731250361cd6d1a831ffc6:Lectio:reading",
+      "rawCitation": "!Phil 3:17-21; 4:1-3",
+      "segments": [
+        {
+          "book": "Philippians",
+          "chapter": 3,
+          "verseStart": 17,
+          "verseEnd": 21
+        },
+        {
+          "book": "Philippians",
+          "chapter": 4,
+          "verseStart": 1,
+          "verseEnd": 3
+        }
+      ],
+      "aliasWitness": null,
+      "options": [
+        {
+          "register": "segmented",
+          "path": "Tempora/Pent23-0",
+          "reference": "Philippians 3:17–21; 4:1–3",
+          "incipit": "fratres imitatores mei estote et observate eos qui ita ambulant sicut habetis formam nostram multi enim ambulant quos",
+          "url": "https://github.com/DivinumOfficium/divinum-officium/blob/master/web/www/missa/Latin/Tempora/Pent23-0.txt",
+          "segments": [
+            {
+              "book": "Philippians",
+              "chapter": 3,
+              "verseStart": 17,
+              "verseEnd": 21
+            },
+            {
+              "book": "Philippians",
+              "chapter": 4,
+              "verseStart": 1,
+              "verseEnd": 3
+            }
+          ],
+          "citationMatch": true,
+          "incipitMatch": true
+        },
+        {
+          "register": "secondary",
+          "path": "Tempora/Pent23-0",
+          "reference": "Philippians 3:17–21; 4:1–3",
+          "incipit": null,
+          "url": "https://1962missal.com/temporale/dom-xxiii-post-pentecosten/",
+          "segments": [
+            {
+              "book": "Philippians",
+              "chapter": 3,
+              "verseStart": 17,
+              "verseEnd": 21
+            },
+            {
+              "book": "Philippians",
+              "chapter": 4,
+              "verseStart": 1,
+              "verseEnd": 3
+            }
+          ],
+          "citationMatch": true,
+          "incipitMatch": false
+        }
+      ],
+      "status": "REGISTER_CITATION_AND_INCIPIT_MATCH",
+      "es": null,
+      "runtimeAllowed": false
+    },
+    {
+      "semanticId": "Pent23-0/GOSPEL/reading",
+      "sourceRef": "469c4a2799dc76d814731250361cd6d1a831ffc6:Evangelium:reading",
+      "rawCitation": "!Matt 9:18-26",
+      "segments": [
+        {
+          "book": "Matthew",
+          "chapter": 9,
+          "verseStart": 18,
+          "verseEnd": 26
+        }
+      ],
+      "aliasWitness": null,
+      "options": [
+        {
+          "register": "general",
+          "path": "Tempora/Pent23-0",
+          "reference": "Matthew 9:18–26",
+          "incipit": "in illo tempore loquente jesu ad turbas ecce princeps unus accessit et adorabat eum dicens domine filia mea",
+          "url": "https://github.com/DivinumOfficium/divinum-officium/blob/master/web/www/missa/Latin/Tempora/Pent23-0.txt",
+          "segments": [
+            {
+              "book": "Matthew",
+              "chapter": 9,
+              "verseStart": 18,
+              "verseEnd": 26
+            }
+          ],
+          "citationMatch": true,
+          "incipitMatch": true
+        },
+        {
+          "register": "temporal",
+          "path": "Tempora/Pent23-0",
+          "reference": "Matthew 9:18–26",
+          "incipit": "in illo tempore loquente jesu ad turbas ecce princeps unus accessit et adorabat eum dicens domine filia mea",
+          "url": "https://github.com/DivinumOfficium/divinum-officium/blob/master/web/www/missa/Latin/Tempora/Pent23-0.txt",
+          "segments": [
+            {
+              "book": "Matthew",
+              "chapter": 9,
+              "verseStart": 18,
+              "verseEnd": 26
+            }
+          ],
+          "citationMatch": true,
+          "incipitMatch": true
+        },
+        {
+          "register": "secondary",
+          "path": "Tempora/Pent23-0",
+          "reference": "Matthew 9:18–26",
+          "incipit": null,
+          "url": "https://1962missal.com/temporale/dom-xxiii-post-pentecosten/",
+          "segments": [
+            {
+              "book": "Matthew",
+              "chapter": 9,
+              "verseStart": 18,
+              "verseEnd": 26
+            }
+          ],
+          "citationMatch": true,
+          "incipitMatch": false
+        }
+      ],
+      "status": "REGISTER_CITATION_AND_INCIPIT_MATCH",
+      "es": null,
+      "runtimeAllowed": false
+    },
+    {
+      "semanticId": "Pent24-0/EPISTLE/reading",
+      "sourceRef": "01cec142c08d581979614a576bd830a70b04928c:Lectio:reading",
+      "rawCitation": "!Col 1:9-14",
+      "segments": [
+        {
+          "book": "Colossians",
+          "chapter": 1,
+          "verseStart": 9,
+          "verseEnd": 14
+        }
+      ],
+      "aliasWitness": null,
+      "options": [
+        {
+          "register": "general",
+          "path": "Tempora/Pent24-0",
+          "reference": "Colossians 1:9–14",
+          "incipit": "Non cessamus pro vobis orantes",
+          "url": "https://missale.online/proprium/en/tempore/dominica_xxiv_et_ultima_post_pentecosten",
+          "segments": [
+            {
+              "book": "Colossians",
+              "chapter": 1,
+              "verseStart": 9,
+              "verseEnd": 14
+            }
+          ],
+          "citationMatch": true,
+          "incipitMatch": true
+        },
+        {
+          "register": "secondary",
+          "path": "Tempora/Pent24-0",
+          "reference": "Colossians 1:9–14",
+          "incipit": null,
+          "url": "https://1962missal.com/temporale/dom-xxiv-post-pentecosten/",
+          "segments": [
+            {
+              "book": "Colossians",
+              "chapter": 1,
+              "verseStart": 9,
+              "verseEnd": 14
+            }
+          ],
+          "citationMatch": true,
+          "incipitMatch": false
+        }
+      ],
+      "status": "REGISTER_CITATION_AND_INCIPIT_MATCH",
+      "es": null,
+      "runtimeAllowed": false
+    },
+    {
+      "semanticId": "Pent24-0/GOSPEL/reading",
+      "sourceRef": "01cec142c08d581979614a576bd830a70b04928c:Evangelium:reading",
+      "rawCitation": "!Matt 24:15-35",
+      "segments": [
+        {
+          "book": "Matthew",
+          "chapter": 24,
+          "verseStart": 15,
+          "verseEnd": 35
+        }
+      ],
+      "aliasWitness": null,
+      "options": [
+        {
+          "register": "general",
+          "path": "Tempora/Pent24-0",
+          "reference": "Matthew 24:15–35",
+          "incipit": "Cum videritis",
+          "url": "https://missale.online/proprium/en/tempore/dominica_xxiv_et_ultima_post_pentecosten",
+          "segments": [
+            {
+              "book": "Matthew",
+              "chapter": 24,
+              "verseStart": 15,
+              "verseEnd": 35
+            }
+          ],
+          "citationMatch": true,
+          "incipitMatch": true
+        },
+        {
+          "register": "secondary",
+          "path": "Tempora/Pent24-0",
+          "reference": "Matthew 24:15–35",
+          "incipit": null,
+          "url": "https://1962missal.com/temporale/dom-xxiv-post-pentecosten/",
+          "segments": [
+            {
+              "book": "Matthew",
+              "chapter": 24,
+              "verseStart": 15,
+              "verseEnd": 35
+            }
+          ],
+          "citationMatch": true,
+          "incipitMatch": false
+        }
+      ],
+      "status": "REGISTER_CITATION_AND_INCIPIT_MATCH",
+      "es": null,
+      "runtimeAllowed": false
+    },
+    {
+      "semanticId": "PentEpi3-0/EPISTLE/reading",
+      "sourceRef": "a1c27338ee6b8678f1bdb3bc956857723c3e7e29:Lectio:reading",
+      "rawCitation": "!Rom 12:16-21",
+      "segments": [
+        {
+          "book": "Romans",
+          "chapter": 12,
+          "verseStart": 16,
+          "verseEnd": 21
+        }
+      ],
+      "aliasWitness": null,
+      "options": [
+        {
+          "register": "general",
+          "path": "Tempora/Epi3-0",
+          "reference": "Romans 12:16–21",
+          "incipit": "fratres nolite esse prudentes apud vosmetipsos nulli malum pro malo reddentes providentes bona non tantum coram deo sed",
+          "url": "https://github.com/DivinumOfficium/divinum-officium/blob/master/web/www/missa/Latin/Tempora/Epi3-0.txt",
+          "segments": [
+            {
+              "book": "Romans",
+              "chapter": 12,
+              "verseStart": 16,
+              "verseEnd": 21
+            }
+          ],
+          "citationMatch": true,
+          "incipitMatch": true
+        },
+        {
+          "register": "general",
+          "path": "Tempora/PentEpi3-0",
+          "reference": "Romans 12:16–21",
+          "incipit": "fratres nolite esse prudentes apud vosmetipsos nulli malum pro malo reddentes providentes bona non tantum coram deo sed",
+          "url": "https://github.com/DivinumOfficium/divinum-officium/blob/master/web/www/missa/Latin/Tempora/PentEpi3-0.txt",
+          "segments": [
+            {
+              "book": "Romans",
+              "chapter": 12,
+              "verseStart": 16,
+              "verseEnd": 21
+            }
+          ],
+          "citationMatch": true,
+          "incipitMatch": true
+        },
+        {
+          "register": "temporal",
+          "path": "Tempora/Epi3-0",
+          "reference": "Romans 12:16–21",
+          "incipit": "fratres nolite esse prudentes apud vosmetipsos nulli malum pro malo reddentes providentes bona non tantum coram deo sed",
+          "url": "https://github.com/DivinumOfficium/divinum-officium/blob/master/web/www/missa/Latin/Tempora/Epi3-0.txt",
+          "segments": [
+            {
+              "book": "Romans",
+              "chapter": 12,
+              "verseStart": 16,
+              "verseEnd": 21
+            }
+          ],
+          "citationMatch": true,
+          "incipitMatch": true
+        }
+      ],
+      "status": "REGISTER_CITATION_AND_INCIPIT_MATCH",
+      "es": null,
+      "runtimeAllowed": false
+    },
+    {
+      "semanticId": "PentEpi3-0/GOSPEL/reading",
+      "sourceRef": "a1c27338ee6b8678f1bdb3bc956857723c3e7e29:Evangelium:reading",
+      "rawCitation": "!Matt 8:1-13",
+      "segments": [
+        {
+          "book": "Matthew",
+          "chapter": 8,
+          "verseStart": 1,
+          "verseEnd": 13
+        }
+      ],
+      "aliasWitness": null,
+      "options": [
+        {
+          "register": "general",
+          "path": "Tempora/Epi3-0",
+          "reference": "Matthew 8:1–13",
+          "incipit": "in illo tempore cum descendisset jesus de monte secutae sunt eum turbae multae et ecce leprosus veniens adorabat",
+          "url": "https://github.com/DivinumOfficium/divinum-officium/blob/master/web/www/missa/Latin/Tempora/Epi3-0.txt",
+          "segments": [
+            {
+              "book": "Matthew",
+              "chapter": 8,
+              "verseStart": 1,
+              "verseEnd": 13
+            }
+          ],
+          "citationMatch": true,
+          "incipitMatch": true
+        },
+        {
+          "register": "general",
+          "path": "Tempora/PentEpi3-0",
+          "reference": "Matthew 8:1–13",
+          "incipit": "in illo tempore cum descendisset jesus de monte secutae sunt eum turbae multae et ecce leprosus veniens adorabat",
+          "url": "https://github.com/DivinumOfficium/divinum-officium/blob/master/web/www/missa/Latin/Tempora/PentEpi3-0.txt",
+          "segments": [
+            {
+              "book": "Matthew",
+              "chapter": 8,
+              "verseStart": 1,
+              "verseEnd": 13
+            }
+          ],
+          "citationMatch": true,
+          "incipitMatch": true
+        },
+        {
+          "register": "temporal",
+          "path": "Tempora/Epi3-0",
+          "reference": "Matthew 8:1–13",
+          "incipit": "in illo tempore cum descendisset jesus de monte secutae sunt eum turbae multae et ecce leprosus veniens adorabat",
+          "url": "https://github.com/DivinumOfficium/divinum-officium/blob/master/web/www/missa/Latin/Tempora/Epi3-0.txt",
+          "segments": [
+            {
+              "book": "Matthew",
+              "chapter": 8,
+              "verseStart": 1,
+              "verseEnd": 13
+            }
+          ],
+          "citationMatch": true,
+          "incipitMatch": true
+        }
+      ],
+      "status": "REGISTER_CITATION_AND_INCIPIT_MATCH",
+      "es": null,
+      "runtimeAllowed": false
+    },
+    {
+      "semanticId": "PentEpi4-0/EPISTLE/reading",
+      "sourceRef": "819c36cc0e0a07eed18151bdf3924bff13f836e1:Lectio:reading",
+      "rawCitation": "!Rom 13:8-10",
+      "segments": [
+        {
+          "book": "Romans",
+          "chapter": 13,
+          "verseStart": 8,
+          "verseEnd": 10
+        }
+      ],
+      "aliasWitness": null,
+      "options": [
+        {
+          "register": "general",
+          "path": "Tempora/Epi4-0",
+          "reference": "Romans 13:8–10",
+          "incipit": "fratres nemini quidquam debeatis nisi ut invicem diligatis qui enim diligit proximum legem implevit nam non adulterabis non",
+          "url": "https://github.com/DivinumOfficium/divinum-officium/blob/master/web/www/missa/Latin/Tempora/Epi4-0.txt",
+          "segments": [
+            {
+              "book": "Romans",
+              "chapter": 13,
+              "verseStart": 8,
+              "verseEnd": 10
+            }
+          ],
+          "citationMatch": true,
+          "incipitMatch": true
+        },
+        {
+          "register": "general",
+          "path": "Tempora/PentEpi4-0",
+          "reference": "Romans 13:8–10",
+          "incipit": "fratres nemini quidquam debeatis nisi ut invicem diligatis qui enim diligit proximum legem implevit nam non adulterabis non",
+          "url": "https://github.com/DivinumOfficium/divinum-officium/blob/master/web/www/missa/Latin/Tempora/PentEpi4-0.txt",
+          "segments": [
+            {
+              "book": "Romans",
+              "chapter": 13,
+              "verseStart": 8,
+              "verseEnd": 10
+            }
+          ],
+          "citationMatch": true,
+          "incipitMatch": true
+        },
+        {
+          "register": "temporal",
+          "path": "Tempora/Epi4-0",
+          "reference": "Romans 13:8–10",
+          "incipit": "fratres nemini quidquam debeatis nisi ut invicem diligatis qui enim diligit proximum legem implevit nam non adulterabis non",
+          "url": "https://github.com/DivinumOfficium/divinum-officium/blob/master/web/www/missa/Latin/Tempora/Epi4-0.txt",
+          "segments": [
+            {
+              "book": "Romans",
+              "chapter": 13,
+              "verseStart": 8,
+              "verseEnd": 10
+            }
+          ],
+          "citationMatch": true,
+          "incipitMatch": true
+        }
+      ],
+      "status": "REGISTER_CITATION_AND_INCIPIT_MATCH",
+      "es": null,
+      "runtimeAllowed": false
+    },
+    {
+      "semanticId": "PentEpi4-0/GOSPEL/reading",
+      "sourceRef": "819c36cc0e0a07eed18151bdf3924bff13f836e1:Evangelium:reading",
+      "rawCitation": "!Matt 8:23-27",
+      "segments": [
+        {
+          "book": "Matthew",
+          "chapter": 8,
+          "verseStart": 23,
+          "verseEnd": 27
+        }
+      ],
+      "aliasWitness": null,
+      "options": [
+        {
+          "register": "general",
+          "path": "Tempora/Epi4-0",
+          "reference": "Matthew 8:23–27",
+          "incipit": "in illo tempore ascendente jesu in naviculam secuti sunt eum discipuli ejus et ecce motus magnus factus est",
+          "url": "https://github.com/DivinumOfficium/divinum-officium/blob/master/web/www/missa/Latin/Tempora/Epi4-0.txt",
+          "segments": [
+            {
+              "book": "Matthew",
+              "chapter": 8,
+              "verseStart": 23,
+              "verseEnd": 27
+            }
+          ],
+          "citationMatch": true,
+          "incipitMatch": true
+        },
+        {
+          "register": "general",
+          "path": "Tempora/PentEpi4-0",
+          "reference": "Matthew 8:23–27",
+          "incipit": "in illo tempore ascendente jesu in naviculam secuti sunt eum discipuli ejus et ecce motus magnus factus est",
+          "url": "https://github.com/DivinumOfficium/divinum-officium/blob/master/web/www/missa/Latin/Tempora/PentEpi4-0.txt",
+          "segments": [
+            {
+              "book": "Matthew",
+              "chapter": 8,
+              "verseStart": 23,
+              "verseEnd": 27
+            }
+          ],
+          "citationMatch": true,
+          "incipitMatch": true
+        },
+        {
+          "register": "temporal",
+          "path": "Tempora/Epi4-0",
+          "reference": "Matthew 8:23–27",
+          "incipit": "in illo tempore ascendente jesu in naviculam secuti sunt eum discipuli ejus et ecce motus magnus factus est",
+          "url": "https://github.com/DivinumOfficium/divinum-officium/blob/master/web/www/missa/Latin/Tempora/Epi4-0.txt",
+          "segments": [
+            {
+              "book": "Matthew",
+              "chapter": 8,
+              "verseStart": 23,
+              "verseEnd": 27
+            }
+          ],
+          "citationMatch": true,
+          "incipitMatch": true
+        }
+      ],
+      "status": "REGISTER_CITATION_AND_INCIPIT_MATCH",
+      "es": null,
+      "runtimeAllowed": false
+    },
+    {
+      "semanticId": "PentEpi5-0/EPISTLE/reading",
+      "sourceRef": "1ebc53e4c7ca02c8d8d075f5a3281ef7a6f63532:Lectio:reading",
+      "rawCitation": "!Col 3:12-17",
+      "segments": [
+        {
+          "book": "Colossians",
+          "chapter": 3,
+          "verseStart": 12,
+          "verseEnd": 17
+        }
+      ],
+      "aliasWitness": null,
+      "options": [
+        {
+          "register": "general",
+          "path": "Tempora/Epi5-0",
+          "reference": "Colossians 3:12–17",
+          "incipit": "fratres induite vos sicut electi dei sancti et dilecti viscera misericordiae benignitatem humilitatem modestiam patientiam supportantes invicem et",
+          "url": "https://github.com/DivinumOfficium/divinum-officium/blob/master/web/www/missa/Latin/Tempora/Epi5-0.txt",
+          "segments": [
+            {
+              "book": "Colossians",
+              "chapter": 3,
+              "verseStart": 12,
+              "verseEnd": 17
+            }
+          ],
+          "citationMatch": true,
+          "incipitMatch": true
+        },
+        {
+          "register": "general",
+          "path": "Tempora/PentEpi5-0",
+          "reference": "Colossians 3:12–17",
+          "incipit": "fratres induite vos sicut electi dei sancti et dilecti viscera misericordiae benignitatem humilitatem modestiam patientiam supportantes invicem et",
+          "url": "https://github.com/DivinumOfficium/divinum-officium/blob/master/web/www/missa/Latin/Tempora/PentEpi5-0.txt",
+          "segments": [
+            {
+              "book": "Colossians",
+              "chapter": 3,
+              "verseStart": 12,
+              "verseEnd": 17
+            }
+          ],
+          "citationMatch": true,
+          "incipitMatch": true
+        },
+        {
+          "register": "temporal",
+          "path": "Tempora/Epi5-0",
+          "reference": "Colossians 3:12–17",
+          "incipit": "fratres induite vos sicut electi dei sancti et dilecti viscera misericordiae benignitatem humilitatem modestiam patientiam supportantes invicem et",
+          "url": "https://github.com/DivinumOfficium/divinum-officium/blob/master/web/www/missa/Latin/Tempora/Epi5-0.txt",
+          "segments": [
+            {
+              "book": "Colossians",
+              "chapter": 3,
+              "verseStart": 12,
+              "verseEnd": 17
+            }
+          ],
+          "citationMatch": true,
+          "incipitMatch": true
+        }
+      ],
+      "status": "REGISTER_CITATION_AND_INCIPIT_MATCH",
+      "es": null,
+      "runtimeAllowed": false
+    },
+    {
+      "semanticId": "PentEpi5-0/GOSPEL/reading",
+      "sourceRef": "f3dbe1c59c25403307c9a55e945c6fb46a5aaeb2:Evangelium:reading",
+      "rawCitation": "!Matt 13:24-30",
+      "segments": [
+        {
+          "book": "Matthew",
+          "chapter": 13,
+          "verseStart": 24,
+          "verseEnd": 30
+        }
+      ],
+      "aliasWitness": null,
+      "options": [
+        {
+          "register": "general",
+          "path": "Tempora/Epi5-0",
+          "reference": "Matthew 13:24–30",
+          "incipit": "in illo tempore dixit jesus turbis parabolam hanc simile factum est regnum coelorum homini qui seminavit bonum semen",
+          "url": "https://github.com/DivinumOfficium/divinum-officium/blob/master/web/www/missa/Latin/Tempora/Epi5-0.txt",
+          "segments": [
+            {
+              "book": "Matthew",
+              "chapter": 13,
+              "verseStart": 24,
+              "verseEnd": 30
+            }
+          ],
+          "citationMatch": true,
+          "incipitMatch": true
+        },
+        {
+          "register": "general",
+          "path": "Tempora/PentEpi5-0",
+          "reference": "Matthew 13:24–30",
+          "incipit": "in illo tempore dixit jesus turbis parabolam hanc simile factum est regnum coelorum homini qui seminavit bonum semen",
+          "url": "https://github.com/DivinumOfficium/divinum-officium/blob/master/web/www/missa/Latin/Tempora/PentEpi5-0.txt",
+          "segments": [
+            {
+              "book": "Matthew",
+              "chapter": 13,
+              "verseStart": 24,
+              "verseEnd": 30
+            }
+          ],
+          "citationMatch": true,
+          "incipitMatch": true
+        },
+        {
+          "register": "temporal",
+          "path": "Tempora/Epi5-0",
+          "reference": "Matthew 13:24–30",
+          "incipit": "in illo tempore dixit jesus turbis parabolam hanc simile factum est regnum coelorum homini qui seminavit bonum semen",
+          "url": "https://github.com/DivinumOfficium/divinum-officium/blob/master/web/www/missa/Latin/Tempora/Epi5-0.txt",
+          "segments": [
+            {
+              "book": "Matthew",
+              "chapter": 13,
+              "verseStart": 24,
+              "verseEnd": 30
+            }
+          ],
+          "citationMatch": true,
+          "incipitMatch": true
+        }
+      ],
+      "status": "REGISTER_CITATION_AND_INCIPIT_MATCH",
+      "es": null,
+      "runtimeAllowed": false
+    },
+    {
+      "semanticId": "PentEpi6-0/EPISTLE/reading",
+      "sourceRef": "ba220165832a54de3bddfcb5dec0d6d9079cdf6a:Lectio:reading",
+      "rawCitation": "!1 Thess 1:2-10",
+      "segments": [
+        {
+          "book": "1 Thessalonians",
+          "chapter": 1,
+          "verseStart": 2,
+          "verseEnd": 10
+        }
+      ],
+      "aliasWitness": null,
+      "options": [
+        {
+          "register": "general",
+          "path": "Tempora/Epi6-0",
+          "reference": "1Thessalonians 1:2–10",
+          "incipit": "fratres gratias agimus deo semper pro omnibus vobis memoriam vestri facientes in orationibus nostris sine intermissione memores operis",
+          "url": "https://github.com/DivinumOfficium/divinum-officium/blob/master/web/www/missa/Latin/Tempora/Epi6-0.txt",
+          "segments": [
+            {
+              "book": "1 Thessalonians",
+              "chapter": 1,
+              "verseStart": 2,
+              "verseEnd": 10
+            }
+          ],
+          "citationMatch": true,
+          "incipitMatch": true
+        },
+        {
+          "register": "general",
+          "path": "Tempora/PentEpi6-0",
+          "reference": "1Thessalonians 1:2–10",
+          "incipit": "fratres gratias agimus deo semper pro omnibus vobis memoriam vestri facientes in orationibus nostris sine intermissione memores operis",
+          "url": "https://github.com/DivinumOfficium/divinum-officium/blob/master/web/www/missa/Latin/Tempora/PentEpi6-0.txt",
+          "segments": [
+            {
+              "book": "1 Thessalonians",
+              "chapter": 1,
+              "verseStart": 2,
+              "verseEnd": 10
+            }
+          ],
+          "citationMatch": true,
+          "incipitMatch": true
+        },
+        {
+          "register": "temporal",
+          "path": "Tempora/Epi6-0",
+          "reference": "1Thessalonians 1:2–10",
+          "incipit": "fratres gratias agimus deo semper pro omnibus vobis memoriam vestri facientes in orationibus nostris sine intermissione memores operis",
+          "url": "https://github.com/DivinumOfficium/divinum-officium/blob/master/web/www/missa/Latin/Tempora/Epi6-0.txt",
+          "segments": [
+            {
+              "book": "1 Thessalonians",
+              "chapter": 1,
+              "verseStart": 2,
+              "verseEnd": 10
+            }
+          ],
+          "citationMatch": true,
+          "incipitMatch": true
+        }
+      ],
+      "status": "REGISTER_CITATION_AND_INCIPIT_MATCH",
+      "es": null,
+      "runtimeAllowed": false
+    },
+    {
+      "semanticId": "PentEpi6-0/GOSPEL/reading",
+      "sourceRef": "ba220165832a54de3bddfcb5dec0d6d9079cdf6a:Evangelium:reading",
+      "rawCitation": "!Matt 13:31-35",
+      "segments": [
+        {
+          "book": "Matthew",
+          "chapter": 13,
+          "verseStart": 31,
+          "verseEnd": 35
+        }
+      ],
+      "aliasWitness": null,
+      "options": [
+        {
+          "register": "general",
+          "path": "Tempora/Epi6-0",
+          "reference": "Matthew 13:31–35",
+          "incipit": "in illo tempore dixit jesus turbis parabolam hanc simile est regnum coelorum grano sinapis quod accipiens homo seminavit",
+          "url": "https://github.com/DivinumOfficium/divinum-officium/blob/master/web/www/missa/Latin/Tempora/Epi6-0.txt",
+          "segments": [
+            {
+              "book": "Matthew",
+              "chapter": 13,
+              "verseStart": 31,
+              "verseEnd": 35
+            }
+          ],
+          "citationMatch": true,
+          "incipitMatch": true
+        },
+        {
+          "register": "general",
+          "path": "Tempora/PentEpi6-0",
+          "reference": "Matthew 13:31–35",
+          "incipit": "in illo tempore dixit jesus turbis parabolam hanc simile est regnum coelorum grano sinapis quod accipiens homo seminavit",
+          "url": "https://github.com/DivinumOfficium/divinum-officium/blob/master/web/www/missa/Latin/Tempora/PentEpi6-0.txt",
+          "segments": [
+            {
+              "book": "Matthew",
+              "chapter": 13,
+              "verseStart": 31,
+              "verseEnd": 35
+            }
+          ],
+          "citationMatch": true,
+          "incipitMatch": true
+        },
+        {
+          "register": "temporal",
+          "path": "Tempora/Epi6-0",
+          "reference": "Matthew 13:31–35",
+          "incipit": "in illo tempore dixit jesus turbis parabolam hanc simile est regnum coelorum grano sinapis quod accipiens homo seminavit",
+          "url": "https://github.com/DivinumOfficium/divinum-officium/blob/master/web/www/missa/Latin/Tempora/Epi6-0.txt",
+          "segments": [
+            {
+              "book": "Matthew",
+              "chapter": 13,
+              "verseStart": 31,
+              "verseEnd": 35
+            }
+          ],
+          "citationMatch": true,
+          "incipitMatch": true
+        }
+      ],
+      "status": "REGISTER_CITATION_AND_INCIPIT_MATCH",
+      "es": null,
+      "runtimeAllowed": false
+    }
+  ],
+  "qualification": {
+    "checks": 113,
+    "statuses": {
+      "PINNED_SOURCE_ONLY_HELD": 2,
+      "REGISTER_CITATION_AND_INCIPIT_MATCH": 54
+    },
+    "segmented": 2
+  },
+  "notes": [
+    "No register claim from a missing incipit or conflicting citation. First Sunday source-only; no automatic date assignment. All Spanish readings held."
+  ]
+}
