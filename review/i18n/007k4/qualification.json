@@ -1,0 +1,181 @@
+{
+  "schema": "AO_PT_PROPER_ADAPTER_QUALIFICATION_V1",
+  "status": "REVIEW_ONLY",
+  "productionApproved": false,
+  "nativeRef": "5d4a9084e8b182858fb59eb65c1bd6fa6d3d3e5d",
+  "pins": {
+    "intake": "66dc5cb916f006d0196b022bcc95195bb5dd4b54",
+    "extension": "5f1d7e0ea670f9758cd892f6176238e6609990e9",
+    "nativeSlots": "e85d4fca62b239b787674643d70fe8c1deab675f",
+    "nativeComposition": "75a8f2317ca0b9dd093a57739d0f1103905aa5aa",
+    "nativeReader": "1c320ff3dc894b07ae3b23673dd0a1a5045385ac",
+    "adapter": "2d8fe4ee3cac9967e1635c9c661d20dadab28e35"
+  },
+  "counts": {
+    "candidates": 338,
+    "held": 220,
+    "projected": 313,
+    "fixtureBoundaryHeld": 25,
+    "fixed": 18,
+    "defensive": 6
+  },
+  "checks": 1332,
+  "passed": 1332,
+  "fixtureBoundaryHolds": [
+    {
+      "path": "review/i18n/007j/pt-christmas-proper-review.json",
+      "pointer": "/days/0/slots/9",
+      "slot": "PREFACE",
+      "status": "NATIVE_PARAGRAPH_BOUNDARY_MISMATCH"
+    },
+    {
+      "path": "review/i18n/007j3c/pt-post-epiphany-review.json",
+      "pointer": "/days/1/slots/9",
+      "slot": "PREFACE",
+      "status": "NATIVE_PARAGRAPH_BOUNDARY_MISMATCH"
+    },
+    {
+      "path": "review/i18n/007j4/pt-prelent-review.json",
+      "pointer": "/days/0/slots/9",
+      "slot": "PREFACE",
+      "status": "NATIVE_PARAGRAPH_BOUNDARY_MISMATCH"
+    },
+    {
+      "path": "review/i18n/007j4/pt-prelent-review.json",
+      "pointer": "/days/1/slots/9",
+      "slot": "PREFACE",
+      "status": "NATIVE_PARAGRAPH_BOUNDARY_MISMATCH"
+    },
+    {
+      "path": "review/i18n/007j4/pt-prelent-review.json",
+      "pointer": "/days/2/slots/9",
+      "slot": "PREFACE",
+      "status": "NATIVE_PARAGRAPH_BOUNDARY_MISMATCH"
+    },
+    {
+      "path": "review/i18n/007j/pt-christmas-proper-review.json",
+      "pointer": "/days/1/slots/9",
+      "slot": "PREFACE",
+      "status": "NATIVE_PARAGRAPH_BOUNDARY_MISMATCH"
+    },
+    {
+      "path": "review/i18n/007j/pt-christmas-proper-review.json",
+      "pointer": "/days/2/slots/9",
+      "slot": "PREFACE",
+      "status": "NATIVE_PARAGRAPH_BOUNDARY_MISMATCH"
+    },
+    {
+      "path": "review/i18n/007j/pt-christmas-proper-review.json",
+      "pointer": "/days/3/slots/9",
+      "slot": "PREFACE",
+      "status": "NATIVE_PARAGRAPH_BOUNDARY_MISMATCH"
+    },
+    {
+      "path": "review/i18n/007j/pt-christmas-proper-review.json",
+      "pointer": "/days/4/slots/9",
+      "slot": "PREFACE",
+      "status": "NATIVE_PARAGRAPH_BOUNDARY_MISMATCH"
+    },
+    {
+      "path": "review/i18n/007j3b/pt-octave-year-review.json",
+      "pointer": "/days/0/slots/9",
+      "slot": "PREFACE",
+      "status": "NATIVE_PARAGRAPH_BOUNDARY_MISMATCH"
+    },
+    {
+      "path": "review/i18n/007j3b/pt-octave-year-review.json",
+      "pointer": "/days/1/slots/9",
+      "slot": "PREFACE",
+      "status": "NATIVE_PARAGRAPH_BOUNDARY_MISMATCH"
+    },
+    {
+      "path": "review/i18n/007j3b/pt-octave-year-review.json",
+      "pointer": "/days/2/slots/9",
+      "slot": "PREFACE",
+      "status": "NATIVE_PARAGRAPH_BOUNDARY_MISMATCH"
+    },
+    {
+      "path": "review/i18n/007j3b/pt-octave-year-review.json",
+      "pointer": "/days/3/slots/9",
+      "slot": "PREFACE",
+      "status": "NATIVE_PARAGRAPH_BOUNDARY_MISMATCH"
+    },
+    {
+      "path": "review/i18n/007j3b/pt-octave-year-review.json",
+      "pointer": "/days/4/slots/9",
+      "slot": "PREFACE",
+      "status": "NATIVE_PARAGRAPH_BOUNDARY_MISMATCH"
+    },
+    {
+      "path": "review/i18n/007j3b/pt-octave-year-review.json",
+      "pointer": "/days/5/slots/9",
+      "slot": "PREFACE",
+      "status": "NATIVE_PARAGRAPH_BOUNDARY_MISMATCH"
+    },
+    {
+      "path": "review/i18n/007j3b/pt-octave-year-review.json",
+      "pointer": "/days/6/slots/9",
+      "slot": "PREFACE",
+      "status": "NATIVE_PARAGRAPH_BOUNDARY_MISMATCH"
+    },
+    {
+      "path": "review/i18n/007j3b/pt-octave-year-review.json",
+      "pointer": "/days/7/slots/9",
+      "slot": "PREFACE",
+      "status": "NATIVE_PARAGRAPH_BOUNDARY_MISMATCH"
+    },
+    {
+      "path": "review/i18n/007j3/pt-epiphany-family-review.json",
+      "pointer": "/days/0/slots/9",
+      "slot": "PREFACE",
+      "status": "NATIVE_PARAGRAPH_BOUNDARY_MISMATCH"
+    },
+    {
+      "path": "review/i18n/007j3/pt-epiphany-family-review.json",
+      "pointer": "/days/1/slots/9",
+      "slot": "PREFACE",
+      "status": "NATIVE_PARAGRAPH_BOUNDARY_MISMATCH"
+    },
+    {
+      "path": "review/i18n/007j3c/pt-post-epiphany-review.json",
+      "pointer": "/days/0/slots/9",
+      "slot": "PREFACE",
+      "status": "NATIVE_PARAGRAPH_BOUNDARY_MISMATCH"
+    },
+    {
+      "path": "review/i18n/007j4b/pt-lent-review.json",
+      "pointer": "/days/0/records/8",
+      "slot": "PREFACE",
+      "status": "PREFACE_WRAPPER_UNVERIFIED"
+    },
+    {
+      "path": "review/i18n/007j4b/pt-lent-review.json",
+      "pointer": "/days/1/records/8",
+      "slot": "PREFACE",
+      "status": "PREFACE_WRAPPER_UNVERIFIED"
+    },
+    {
+      "path": "review/i18n/007j4b/pt-lent-review.json",
+      "pointer": "/days/2/records/8",
+      "slot": "PREFACE",
+      "status": "PREFACE_WRAPPER_UNVERIFIED"
+    },
+    {
+      "path": "review/i18n/007j4b/pt-lent-review.json",
+      "pointer": "/days/3/records/8",
+      "slot": "PREFACE",
+      "status": "PREFACE_WRAPPER_UNVERIFIED"
+    },
+    {
+      "path": "review/i18n/007j4b/pt-lent-review.json",
+      "pointer": "/days/4/records/8",
+      "slot": "PREFACE",
+      "status": "PREFACE_WRAPPER_UNVERIFIED"
+    }
+  ],
+  "limitations": [
+    "Executed native readyEnvelope and composeProperReaderParagraphs with source-derived Latin and synthetic English fixtures, not live resolved dates.",
+    "Full native Proper selector, pre-Gospel chant splitting, macro expansion, and actual DOM remain unqualified.",
+    "No shared-conclusion substitution; no private Secret tail expansion; no approval inferred."
+  ]
+}
