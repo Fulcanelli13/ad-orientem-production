@@ -1,0 +1,975 @@
+{
+  "schema": "AO_ES_E43_CALENDAR_CANDIDATES_V1",
+  "productionApproved": false,
+  "runtimeAllowed": false,
+  "source": "https://isidore.co/divinum/www/horas/Help/Rubrics/General%20Rubrics.html",
+  "notes": [
+    "Nominal Sunday placement only: feast precedence, Trinity substitution, local calendars and actual resolver outcomes are excluded.",
+    "23-slot years omit the XXIII formulary from the nominal Sunday sequence; first slot is a chronological placeholder, not an instruction to celebrate it."
+  ],
+  "qualification": {
+    "checks": 2002,
+    "years": 400,
+    "range": "2000–2399",
+    "execution": "in-memory arithmetic checks against encoded rule, not native resolver"
+  },
+  "distribution": {
+    "23": 9,
+    "24": 83,
+    "25": 100,
+    "26": 92,
+    "27": 87,
+    "28": 29
+  },
+  "examples": [
+    {
+      "year": 2011,
+      "easter": "2011-04-24",
+      "count": 23,
+      "rows": [
+        {
+          "slot": 1,
+          "date": "2011-06-19",
+          "key": "Pent01-0"
+        },
+        {
+          "slot": 2,
+          "date": "2011-06-26",
+          "key": "Pent02-0"
+        },
+        {
+          "slot": 3,
+          "date": "2011-07-03",
+          "key": "Pent03-0"
+        },
+        {
+          "slot": 4,
+          "date": "2011-07-10",
+          "key": "Pent04-0"
+        },
+        {
+          "slot": 5,
+          "date": "2011-07-17",
+          "key": "Pent05-0"
+        },
+        {
+          "slot": 6,
+          "date": "2011-07-24",
+          "key": "Pent06-0"
+        },
+        {
+          "slot": 7,
+          "date": "2011-07-31",
+          "key": "Pent07-0"
+        },
+        {
+          "slot": 8,
+          "date": "2011-08-07",
+          "key": "Pent08-0"
+        },
+        {
+          "slot": 9,
+          "date": "2011-08-14",
+          "key": "Pent09-0"
+        },
+        {
+          "slot": 10,
+          "date": "2011-08-21",
+          "key": "Pent10-0"
+        },
+        {
+          "slot": 11,
+          "date": "2011-08-28",
+          "key": "Pent11-0"
+        },
+        {
+          "slot": 12,
+          "date": "2011-09-04",
+          "key": "Pent12-0"
+        },
+        {
+          "slot": 13,
+          "date": "2011-09-11",
+          "key": "Pent13-0"
+        },
+        {
+          "slot": 14,
+          "date": "2011-09-18",
+          "key": "Pent14-0"
+        },
+        {
+          "slot": 15,
+          "date": "2011-09-25",
+          "key": "Pent15-0"
+        },
+        {
+          "slot": 16,
+          "date": "2011-10-02",
+          "key": "Pent16-0"
+        },
+        {
+          "slot": 17,
+          "date": "2011-10-09",
+          "key": "Pent17-0"
+        },
+        {
+          "slot": 18,
+          "date": "2011-10-16",
+          "key": "Pent18-0"
+        },
+        {
+          "slot": 19,
+          "date": "2011-10-23",
+          "key": "Pent19-0"
+        },
+        {
+          "slot": 20,
+          "date": "2011-10-30",
+          "key": "Pent20-0"
+        },
+        {
+          "slot": 21,
+          "date": "2011-11-06",
+          "key": "Pent21-0"
+        },
+        {
+          "slot": 22,
+          "date": "2011-11-13",
+          "key": "Pent22-0"
+        },
+        {
+          "slot": 23,
+          "date": "2011-11-20",
+          "key": "Pent24-0"
+        }
+      ]
+    },
+    {
+      "year": 2000,
+      "easter": "2000-04-23",
+      "count": 24,
+      "rows": [
+        {
+          "slot": 1,
+          "date": "2000-06-18",
+          "key": "Pent01-0"
+        },
+        {
+          "slot": 2,
+          "date": "2000-06-25",
+          "key": "Pent02-0"
+        },
+        {
+          "slot": 3,
+          "date": "2000-07-02",
+          "key": "Pent03-0"
+        },
+        {
+          "slot": 4,
+          "date": "2000-07-09",
+          "key": "Pent04-0"
+        },
+        {
+          "slot": 5,
+          "date": "2000-07-16",
+          "key": "Pent05-0"
+        },
+        {
+          "slot": 6,
+          "date": "2000-07-23",
+          "key": "Pent06-0"
+        },
+        {
+          "slot": 7,
+          "date": "2000-07-30",
+          "key": "Pent07-0"
+        },
+        {
+          "slot": 8,
+          "date": "2000-08-06",
+          "key": "Pent08-0"
+        },
+        {
+          "slot": 9,
+          "date": "2000-08-13",
+          "key": "Pent09-0"
+        },
+        {
+          "slot": 10,
+          "date": "2000-08-20",
+          "key": "Pent10-0"
+        },
+        {
+          "slot": 11,
+          "date": "2000-08-27",
+          "key": "Pent11-0"
+        },
+        {
+          "slot": 12,
+          "date": "2000-09-03",
+          "key": "Pent12-0"
+        },
+        {
+          "slot": 13,
+          "date": "2000-09-10",
+          "key": "Pent13-0"
+        },
+        {
+          "slot": 14,
+          "date": "2000-09-17",
+          "key": "Pent14-0"
+        },
+        {
+          "slot": 15,
+          "date": "2000-09-24",
+          "key": "Pent15-0"
+        },
+        {
+          "slot": 16,
+          "date": "2000-10-01",
+          "key": "Pent16-0"
+        },
+        {
+          "slot": 17,
+          "date": "2000-10-08",
+          "key": "Pent17-0"
+        },
+        {
+          "slot": 18,
+          "date": "2000-10-15",
+          "key": "Pent18-0"
+        },
+        {
+          "slot": 19,
+          "date": "2000-10-22",
+          "key": "Pent19-0"
+        },
+        {
+          "slot": 20,
+          "date": "2000-10-29",
+          "key": "Pent20-0"
+        },
+        {
+          "slot": 21,
+          "date": "2000-11-05",
+          "key": "Pent21-0"
+        },
+        {
+          "slot": 22,
+          "date": "2000-11-12",
+          "key": "Pent22-0"
+        },
+        {
+          "slot": 23,
+          "date": "2000-11-19",
+          "key": "Pent23-0"
+        },
+        {
+          "slot": 24,
+          "date": "2000-11-26",
+          "key": "Pent24-0"
+        }
+      ]
+    },
+    {
+      "year": 2001,
+      "easter": "2001-04-15",
+      "count": 25,
+      "rows": [
+        {
+          "slot": 1,
+          "date": "2001-06-10",
+          "key": "Pent01-0"
+        },
+        {
+          "slot": 2,
+          "date": "2001-06-17",
+          "key": "Pent02-0"
+        },
+        {
+          "slot": 3,
+          "date": "2001-06-24",
+          "key": "Pent03-0"
+        },
+        {
+          "slot": 4,
+          "date": "2001-07-01",
+          "key": "Pent04-0"
+        },
+        {
+          "slot": 5,
+          "date": "2001-07-08",
+          "key": "Pent05-0"
+        },
+        {
+          "slot": 6,
+          "date": "2001-07-15",
+          "key": "Pent06-0"
+        },
+        {
+          "slot": 7,
+          "date": "2001-07-22",
+          "key": "Pent07-0"
+        },
+        {
+          "slot": 8,
+          "date": "2001-07-29",
+          "key": "Pent08-0"
+        },
+        {
+          "slot": 9,
+          "date": "2001-08-05",
+          "key": "Pent09-0"
+        },
+        {
+          "slot": 10,
+          "date": "2001-08-12",
+          "key": "Pent10-0"
+        },
+        {
+          "slot": 11,
+          "date": "2001-08-19",
+          "key": "Pent11-0"
+        },
+        {
+          "slot": 12,
+          "date": "2001-08-26",
+          "key": "Pent12-0"
+        },
+        {
+          "slot": 13,
+          "date": "2001-09-02",
+          "key": "Pent13-0"
+        },
+        {
+          "slot": 14,
+          "date": "2001-09-09",
+          "key": "Pent14-0"
+        },
+        {
+          "slot": 15,
+          "date": "2001-09-16",
+          "key": "Pent15-0"
+        },
+        {
+          "slot": 16,
+          "date": "2001-09-23",
+          "key": "Pent16-0"
+        },
+        {
+          "slot": 17,
+          "date": "2001-09-30",
+          "key": "Pent17-0"
+        },
+        {
+          "slot": 18,
+          "date": "2001-10-07",
+          "key": "Pent18-0"
+        },
+        {
+          "slot": 19,
+          "date": "2001-10-14",
+          "key": "Pent19-0"
+        },
+        {
+          "slot": 20,
+          "date": "2001-10-21",
+          "key": "Pent20-0"
+        },
+        {
+          "slot": 21,
+          "date": "2001-10-28",
+          "key": "Pent21-0"
+        },
+        {
+          "slot": 22,
+          "date": "2001-11-04",
+          "key": "Pent22-0"
+        },
+        {
+          "slot": 23,
+          "date": "2001-11-11",
+          "key": "Pent23-0"
+        },
+        {
+          "slot": 24,
+          "date": "2001-11-18",
+          "key": "PentEpi6-0"
+        },
+        {
+          "slot": 25,
+          "date": "2001-11-25",
+          "key": "Pent24-0"
+        }
+      ]
+    },
+    {
+      "year": 2007,
+      "easter": "2007-04-08",
+      "count": 26,
+      "rows": [
+        {
+          "slot": 1,
+          "date": "2007-06-03",
+          "key": "Pent01-0"
+        },
+        {
+          "slot": 2,
+          "date": "2007-06-10",
+          "key": "Pent02-0"
+        },
+        {
+          "slot": 3,
+          "date": "2007-06-17",
+          "key": "Pent03-0"
+        },
+        {
+          "slot": 4,
+          "date": "2007-06-24",
+          "key": "Pent04-0"
+        },
+        {
+          "slot": 5,
+          "date": "2007-07-01",
+          "key": "Pent05-0"
+        },
+        {
+          "slot": 6,
+          "date": "2007-07-08",
+          "key": "Pent06-0"
+        },
+        {
+          "slot": 7,
+          "date": "2007-07-15",
+          "key": "Pent07-0"
+        },
+        {
+          "slot": 8,
+          "date": "2007-07-22",
+          "key": "Pent08-0"
+        },
+        {
+          "slot": 9,
+          "date": "2007-07-29",
+          "key": "Pent09-0"
+        },
+        {
+          "slot": 10,
+          "date": "2007-08-05",
+          "key": "Pent10-0"
+        },
+        {
+          "slot": 11,
+          "date": "2007-08-12",
+          "key": "Pent11-0"
+        },
+        {
+          "slot": 12,
+          "date": "2007-08-19",
+          "key": "Pent12-0"
+        },
+        {
+          "slot": 13,
+          "date": "2007-08-26",
+          "key": "Pent13-0"
+        },
+        {
+          "slot": 14,
+          "date": "2007-09-02",
+          "key": "Pent14-0"
+        },
+        {
+          "slot": 15,
+          "date": "2007-09-09",
+          "key": "Pent15-0"
+        },
+        {
+          "slot": 16,
+          "date": "2007-09-16",
+          "key": "Pent16-0"
+        },
+        {
+          "slot": 17,
+          "date": "2007-09-23",
+          "key": "Pent17-0"
+        },
+        {
+          "slot": 18,
+          "date": "2007-09-30",
+          "key": "Pent18-0"
+        },
+        {
+          "slot": 19,
+          "date": "2007-10-07",
+          "key": "Pent19-0"
+        },
+        {
+          "slot": 20,
+          "date": "2007-10-14",
+          "key": "Pent20-0"
+        },
+        {
+          "slot": 21,
+          "date": "2007-10-21",
+          "key": "Pent21-0"
+        },
+        {
+          "slot": 22,
+          "date": "2007-10-28",
+          "key": "Pent22-0"
+        },
+        {
+          "slot": 23,
+          "date": "2007-11-04",
+          "key": "Pent23-0"
+        },
+        {
+          "slot": 24,
+          "date": "2007-11-11",
+          "key": "PentEpi5-0"
+        },
+        {
+          "slot": 25,
+          "date": "2007-11-18",
+          "key": "PentEpi6-0"
+        },
+        {
+          "slot": 26,
+          "date": "2007-11-25",
+          "key": "Pent24-0"
+        }
+      ]
+    },
+    {
+      "year": 2002,
+      "easter": "2002-03-31",
+      "count": 27,
+      "rows": [
+        {
+          "slot": 1,
+          "date": "2002-05-26",
+          "key": "Pent01-0"
+        },
+        {
+          "slot": 2,
+          "date": "2002-06-02",
+          "key": "Pent02-0"
+        },
+        {
+          "slot": 3,
+          "date": "2002-06-09",
+          "key": "Pent03-0"
+        },
+        {
+          "slot": 4,
+          "date": "2002-06-16",
+          "key": "Pent04-0"
+        },
+        {
+          "slot": 5,
+          "date": "2002-06-23",
+          "key": "Pent05-0"
+        },
+        {
+          "slot": 6,
+          "date": "2002-06-30",
+          "key": "Pent06-0"
+        },
+        {
+          "slot": 7,
+          "date": "2002-07-07",
+          "key": "Pent07-0"
+        },
+        {
+          "slot": 8,
+          "date": "2002-07-14",
+          "key": "Pent08-0"
+        },
+        {
+          "slot": 9,
+          "date": "2002-07-21",
+          "key": "Pent09-0"
+        },
+        {
+          "slot": 10,
+          "date": "2002-07-28",
+          "key": "Pent10-0"
+        },
+        {
+          "slot": 11,
+          "date": "2002-08-04",
+          "key": "Pent11-0"
+        },
+        {
+          "slot": 12,
+          "date": "2002-08-11",
+          "key": "Pent12-0"
+        },
+        {
+          "slot": 13,
+          "date": "2002-08-18",
+          "key": "Pent13-0"
+        },
+        {
+          "slot": 14,
+          "date": "2002-08-25",
+          "key": "Pent14-0"
+        },
+        {
+          "slot": 15,
+          "date": "2002-09-01",
+          "key": "Pent15-0"
+        },
+        {
+          "slot": 16,
+          "date": "2002-09-08",
+          "key": "Pent16-0"
+        },
+        {
+          "slot": 17,
+          "date": "2002-09-15",
+          "key": "Pent17-0"
+        },
+        {
+          "slot": 18,
+          "date": "2002-09-22",
+          "key": "Pent18-0"
+        },
+        {
+          "slot": 19,
+          "date": "2002-09-29",
+          "key": "Pent19-0"
+        },
+        {
+          "slot": 20,
+          "date": "2002-10-06",
+          "key": "Pent20-0"
+        },
+        {
+          "slot": 21,
+          "date": "2002-10-13",
+          "key": "Pent21-0"
+        },
+        {
+          "slot": 22,
+          "date": "2002-10-20",
+          "key": "Pent22-0"
+        },
+        {
+          "slot": 23,
+          "date": "2002-10-27",
+          "key": "Pent23-0"
+        },
+        {
+          "slot": 24,
+          "date": "2002-11-03",
+          "key": "PentEpi4-0"
+        },
+        {
+          "slot": 25,
+          "date": "2002-11-10",
+          "key": "PentEpi5-0"
+        },
+        {
+          "slot": 26,
+          "date": "2002-11-17",
+          "key": "PentEpi6-0"
+        },
+        {
+          "slot": 27,
+          "date": "2002-11-24",
+          "key": "Pent24-0"
+        }
+      ]
+    },
+    {
+      "year": 2008,
+      "easter": "2008-03-23",
+      "count": 28,
+      "rows": [
+        {
+          "slot": 1,
+          "date": "2008-05-18",
+          "key": "Pent01-0"
+        },
+        {
+          "slot": 2,
+          "date": "2008-05-25",
+          "key": "Pent02-0"
+        },
+        {
+          "slot": 3,
+          "date": "2008-06-01",
+          "key": "Pent03-0"
+        },
+        {
+          "slot": 4,
+          "date": "2008-06-08",
+          "key": "Pent04-0"
+        },
+        {
+          "slot": 5,
+          "date": "2008-06-15",
+          "key": "Pent05-0"
+        },
+        {
+          "slot": 6,
+          "date": "2008-06-22",
+          "key": "Pent06-0"
+        },
+        {
+          "slot": 7,
+          "date": "2008-06-29",
+          "key": "Pent07-0"
+        },
+        {
+          "slot": 8,
+          "date": "2008-07-06",
+          "key": "Pent08-0"
+        },
+        {
+          "slot": 9,
+          "date": "2008-07-13",
+          "key": "Pent09-0"
+        },
+        {
+          "slot": 10,
+          "date": "2008-07-20",
+          "key": "Pent10-0"
+        },
+        {
+          "slot": 11,
+          "date": "2008-07-27",
+          "key": "Pent11-0"
+        },
+        {
+          "slot": 12,
+          "date": "2008-08-03",
+          "key": "Pent12-0"
+        },
+        {
+          "slot": 13,
+          "date": "2008-08-10",
+          "key": "Pent13-0"
+        },
+        {
+          "slot": 14,
+          "date": "2008-08-17",
+          "key": "Pent14-0"
+        },
+        {
+          "slot": 15,
+          "date": "2008-08-24",
+          "key": "Pent15-0"
+        },
+        {
+          "slot": 16,
+          "date": "2008-08-31",
+          "key": "Pent16-0"
+        },
+        {
+          "slot": 17,
+          "date": "2008-09-07",
+          "key": "Pent17-0"
+        },
+        {
+          "slot": 18,
+          "date": "2008-09-14",
+          "key": "Pent18-0"
+        },
+        {
+          "slot": 19,
+          "date": "2008-09-21",
+          "key": "Pent19-0"
+        },
+        {
+          "slot": 20,
+          "date": "2008-09-28",
+          "key": "Pent20-0"
+        },
+        {
+          "slot": 21,
+          "date": "2008-10-05",
+          "key": "Pent21-0"
+        },
+        {
+          "slot": 22,
+          "date": "2008-10-12",
+          "key": "Pent22-0"
+        },
+        {
+          "slot": 23,
+          "date": "2008-10-19",
+          "key": "Pent23-0"
+        },
+        {
+          "slot": 24,
+          "date": "2008-10-26",
+          "key": "PentEpi3-0"
+        },
+        {
+          "slot": 25,
+          "date": "2008-11-02",
+          "key": "PentEpi4-0"
+        },
+        {
+          "slot": 26,
+          "date": "2008-11-09",
+          "key": "PentEpi5-0"
+        },
+        {
+          "slot": 27,
+          "date": "2008-11-16",
+          "key": "PentEpi6-0"
+        },
+        {
+          "slot": 28,
+          "date": "2008-11-23",
+          "key": "Pent24-0"
+        }
+      ]
+    }
+  ],
+  "target": {
+    "year": 2027,
+    "easter": "2027-03-28",
+    "count": 27,
+    "rows": [
+      {
+        "slot": 1,
+        "date": "2027-05-23",
+        "key": "Pent01-0"
+      },
+      {
+        "slot": 2,
+        "date": "2027-05-30",
+        "key": "Pent02-0"
+      },
+      {
+        "slot": 3,
+        "date": "2027-06-06",
+        "key": "Pent03-0"
+      },
+      {
+        "slot": 4,
+        "date": "2027-06-13",
+        "key": "Pent04-0"
+      },
+      {
+        "slot": 5,
+        "date": "2027-06-20",
+        "key": "Pent05-0"
+      },
+      {
+        "slot": 6,
+        "date": "2027-06-27",
+        "key": "Pent06-0"
+      },
+      {
+        "slot": 7,
+        "date": "2027-07-04",
+        "key": "Pent07-0"
+      },
+      {
+        "slot": 8,
+        "date": "2027-07-11",
+        "key": "Pent08-0"
+      },
+      {
+        "slot": 9,
+        "date": "2027-07-18",
+        "key": "Pent09-0"
+      },
+      {
+        "slot": 10,
+        "date": "2027-07-25",
+        "key": "Pent10-0"
+      },
+      {
+        "slot": 11,
+        "date": "2027-08-01",
+        "key": "Pent11-0"
+      },
+      {
+        "slot": 12,
+        "date": "2027-08-08",
+        "key": "Pent12-0"
+      },
+      {
+        "slot": 13,
+        "date": "2027-08-15",
+        "key": "Pent13-0"
+      },
+      {
+        "slot": 14,
+        "date": "2027-08-22",
+        "key": "Pent14-0"
+      },
+      {
+        "slot": 15,
+        "date": "2027-08-29",
+        "key": "Pent15-0"
+      },
+      {
+        "slot": 16,
+        "date": "2027-09-05",
+        "key": "Pent16-0"
+      },
+      {
+        "slot": 17,
+        "date": "2027-09-12",
+        "key": "Pent17-0"
+      },
+      {
+        "slot": 18,
+        "date": "2027-09-19",
+        "key": "Pent18-0"
+      },
+      {
+        "slot": 19,
+        "date": "2027-09-26",
+        "key": "Pent19-0"
+      },
+      {
+        "slot": 20,
+        "date": "2027-10-03",
+        "key": "Pent20-0"
+      },
+      {
+        "slot": 21,
+        "date": "2027-10-10",
+        "key": "Pent21-0"
+      },
+      {
+        "slot": 22,
+        "date": "2027-10-17",
+        "key": "Pent22-0"
+      },
+      {
+        "slot": 23,
+        "date": "2027-10-24",
+        "key": "Pent23-0"
+      },
+      {
+        "slot": 24,
+        "date": "2027-10-31",
+        "key": "PentEpi4-0"
+      },
+      {
+        "slot": 25,
+        "date": "2027-11-07",
+        "key": "PentEpi5-0"
+      },
+      {
+        "slot": 26,
+        "date": "2027-11-14",
+        "key": "PentEpi6-0"
+      },
+      {
+        "slot": 27,
+        "date": "2027-11-21",
+        "key": "Pent24-0"
+      }
+    ]
+  }
+}
