@@ -1,0 +1,26 @@
+{
+  "schema": "AO_ES_E40_QUALIFICATION_V1",
+  "constructionChecks": 206,
+  "qualification": {
+    "checks": 462,
+    "sourceFiles": 19,
+    "records": 72,
+    "status": {
+      "CHANT_DRAFT": 32,
+      "ORATION_BODY_DRAFT": 23,
+      "READING_EDITION_HELD": 16,
+      "ORATION_ALIAS_DRAFT": 1
+    },
+    "spanishWitnesses": 63,
+    "commemorations": 6,
+    "splitCandidates": 8
+  },
+  "blobs": {
+    "latin-witnesses.json": "5c21a9c79278ce91ded999e016539d1f0eb6d2fd",
+    "espanol-witnesses.json": "9ef9237de047568f109f56648f75ef5dcfa6a374",
+    "sunday-ledger.json": "3ae2a5d2fe17433f8a2aa4b59b7d8f562ae17045",
+    "seasonal-context.json": "e3f720472401e7f13bd3d01a97dc334cfe2d1f30"
+  },
+  "productionApproved": false,
+  "scope": "Source assertions executed in connector environment, replay harness not separately run, no native reader or browser."
+}
