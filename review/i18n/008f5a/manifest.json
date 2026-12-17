@@ -1,0 +1,109 @@
+{
+  "phase": "008F5A",
+  "productionApproved": false,
+  "baselineSha256": "f79af3cb6df1b870bf8beab1b24fc45a97dc552bfa2ea2aeab7fb90994810602",
+  "candidate": {
+    "name": "Ad-Orientem-AO-I18N-008F5A-review.zip",
+    "sha256": "1b9efc2d79cbaaa30771f81a1195db0c5218bd0ac616fac3f57a7416058042e1",
+    "bytes": 43986897
+  },
+  "kit": {
+    "name": "AO-I18N-008F5A-vigil-fire-kit.zip",
+    "sha256": "e0c819e0a3d3a5d5b5f43eec74a0ce74d5e1b2a7983aac7bfb66c1d89f70fba1",
+    "bytes": 11218
+  },
+  "source": {
+    "path": "Tempora/Quad6-6r.txt",
+    "latinBlob": "99bde667a9b0b2b70f5d7e50d5e7006f6483e73c",
+    "polishWitness": "f2e31262d5a822dd257459f2e83866d6964df177",
+    "olderLatinBlob": "a0a6ef61ecfc007185c0c9fab4c72f7cda278751",
+    "lines": [
+      11,
+      27
+    ],
+    "editionVerified": false,
+    "sectionInventory": {
+      "newFire": [
+        11,
+        29
+      ],
+      "candle": [
+        30,
+        59
+      ],
+      "procession": [
+        60,
+        87
+      ],
+      "exsultet": [
+        88,
+        121
+      ],
+      "lessons": [
+        122,
+        201
+      ],
+      "firstLitany": [
+        202,
+        262
+      ],
+      "water": [
+        263,
+        368
+      ],
+      "renewal": [
+        369,
+        402
+      ],
+      "secondLitany": [
+        403,
+        447
+      ],
+      "mass": [
+        448,
+        814
+      ]
+    }
+  },
+  "coverage": {
+    "reviewPositions": 6,
+    "bilingualItems": 5,
+    "forms": 2,
+    "locations": 3,
+    "manualPauses": 2,
+    "nativeSceneCount": 7,
+    "nativeGapFindings": 6
+  },
+  "qualification": {
+    "nodeVersion": "22.16.0",
+    "modelChecks": 1420,
+    "inventoryAndHookChecks": 1034,
+    "total": 2454,
+    "failed": 0,
+    "scenarios": 12,
+    "visits": 72,
+    "offlineInventory": 509,
+    "prayerFingerprint": "436bc40",
+    "archiveZipIntegrity": "passed",
+    "browser": "not executed",
+    "serviceWorkerRuntime": "not executed",
+    "resolver": "not executed"
+  },
+  "archive": {
+    "unchanged": 559,
+    "modified": 3,
+    "added": 4,
+    "removed": 0,
+    "hashes": {
+      "index.html": "26824ed02d473d4752db16326ba46ee97c7ef5783ea3e832f69fb3e1f4fc14d3",
+      "devotions.html": "a6a09de706cbf7178008fede0d5a1f402c6609f400cf6d1ed154efc9d34bccb9",
+      "offline-worker.js": "f573f585d65b120bfd61d5686d5512e78afc796be1257f0e7b1c686483a324d6",
+      "vigil-fire-review.html": "13dab562ac22acd566b573a5267b625f399d2ed1b6f32d8fa1f815c7eea71c5f",
+      "src/pray/vigil-fire-data.mjs": "34b971efc49f3693b1234a2895d67bf807bdc03662cbdafbd500ea68b2a98286",
+      "src/pray/vigil-fire.mjs": "3869e397d7a06dc95ab7840518e2e538e00f434971069531bc23da48c92d5d2d",
+      "src/pray/vigil-fire-ui.mjs": "cc3c461776472b3e2b603d8d671c2ce3a08df1a4c77870069965ba35368ec87e"
+    }
+  },
+  "scope": "Standalone Polish-gated Vigil new-fire reader; provisional original Polish draft, manual Latin transcription and one noncryptographic source fingerprint. Expanded salutation macro not independently resolved. Three allowed locations, two ceremonial forms and manual aspersion/incensation gates. Faithful posture not inferred. Six static native gaps, not patched; missing March 27 native proper. No actual browser, worker runtime, authoritative edition, source rights or independent translation qualification. GitHub manifest only; patch, tests and native gap register in downloadable kit.",
+  "next": "008F5B: Paschal candle inscriptions, current celebration year, conditional blessing and insertion of incense grains, lighting and candle blessing, three Lumen Christi stations with differentiated roles and genuflections."
+}
